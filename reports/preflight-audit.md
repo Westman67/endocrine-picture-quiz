@@ -7,11 +7,11 @@
 | **Physiology** | E1–E4, E7, E8 + EX.1–EX.5, EX.7, EX.11 | 119 | 68 | 49 | 2 |
 | **Pathology** | E5 + EX.4–EX.6, EX.8, EX.9, EX.12 | 44 | 23 | 18 | 3 |
 | **Pharmacology** | E6 + EX.4, EX.5, EX.10 | 17 | 10 | 7 | 0 |
-| **Clinical Cases** | E9 (9 two-question integrated cases) | 18 | 18 | 0 | 0 |
-| **Combined** | E1–E9 + EX.1–EX.12 | 198 | 119 | 74 | 5 |
+| **Clinical Cases** | E9 (9 integrated cases, 7 masked visuals + 15 clinical reasoning items) | 22 | 22 | 0 | 0 |
+| **Combined** | E1–E9 + EX.1–EX.12 | 202 | 123 | 74 | 5 |
 
 ## Verification Gate Results
-- `npm test`: **9/9 passing** across all 4 populated sections (`Physiology`, `Pathology`, `Pharmacology`, `Clinical Cases`), covering `E1–E9` + `EX.1–EX.12`, lineage, assets, schema v2, 3 canonical categories, option-length parity (0 length-flagged across all 155 items), Keanne Button, Learn/Exam timing, Clinical Cases Learn/Exam + Practice All Cases, and rotation/filtering.
+- `npm test`: **9/9 passing** across all 4 populated sections (`Physiology`, `Pathology`, `Pharmacology`, `Clinical Cases`), covering `E1–E9` + `EX.1–EX.12`, all 7 E9 masked diagrams/algorithms, lineage, assets, schema v2, 3 canonical categories, option-length parity (0 length-flagged across all 202 items), Keanne Button, Learn/Exam timing, Clinical Cases Learn/Exam + Practice All Cases, and rotation/filtering.
 - `scripts/audit_question_quality.py --data data --strict`: **0 hard errors | 0 review leads** across all 4 sections (fixed silent no-op bug when passing a single section folder, added fail-closed empty-target guard plus ASCII formula and inline page-tag checks).
 - `npm run build` & `scripts/validate_bank.py --all --data dist/data --published`: all 5 section manifests valid, **337** published WebP images verified (fixed `[a-z0-9]+` regex parity in `validate_bank.py`), zero raw originals in `dist/`, zero files > 1 MiB, zero orphaned assets (`17` unreferenced files / `8.47 MB` pruned), and `dist 2`–`dist 12` iCloud duplicates cleaned (`build.mjs` now stages in `os.tmpdir()`).
 - **Post-Audit Macro & Micro Improvements:**

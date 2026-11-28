@@ -80,8 +80,9 @@ test('all four endocrine banks pass full lineage, asset, and schema v2 checks', 
     assert.ok(bank.length >= 115, `expected >= 115 physiology questions, got ${bank.length}`);
     assert.ok(pathBank.length >= 44, `expected >= 44 pathology questions, got ${pathBank.length}`);
     assert.ok(pharmBank.length >= 17, `expected >= 17 pharmacology questions, got ${pharmBank.length}`);
-    assert.ok(casesBank.length >= 18, `expected >= 18 clinical-cases questions, got ${casesBank.length}`);
+    assert.ok(casesBank.length >= 22, `expected >= 22 clinical-cases questions, got ${casesBank.length}`);
     assert.equal(casesList.length, 9, `expected 9 E9 clinical cases, got ${casesList.length}`);
+    assert.ok(casesBank.filter(q => q.visual_kind === 'image').length >= 7, 'expected all 7 E9 visual questions');
     validateBankIntegrity(bank, sources, 'physiology');
     validateBankIntegrity(pathBank, pathSources, 'pathology');
     validateBankIntegrity(pharmBank, pharmSources, 'pharmacology');
