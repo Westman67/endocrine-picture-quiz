@@ -1702,25 +1702,25 @@
       "source_origin": "lecture",
       "category": "Diagrams/Graphs/Tables",
       "visual_kind": "image",
-      "format_type": "incorrect_statement",
+      "format_type": "comparison",
       "reasoning_order": 2,
       "study_skill": "mechanism",
-      "question_type": "Pathway Diagram (INCORRECT)",
+      "question_type": "Comparison",
       "tested_concept": "Insulin/IGF1 IRS branching (PI3K/AKT vs MAPK)",
-      "stem": "In this receptor signaling diagram, which functional statement comparing the indicated left kinase branch against the right branch is INCORRECT?",
+      "stem": "In this receptor signaling diagram, which functional comparison accurately contrasts the indicated left kinase branch against the right GRB2/SOS/MAPK branch?",
       "options": [
-        "AKT regulates mTOR (translation/autophagy) and FOXO (metabolic stress)",
-        "The indicated left branch converts membrane PIP₂ into PIP₃ to activate PDK1",
-        "The right GRB2/SOS/MAPK branch mediates insulin's primary metabolic effects",
-        "IRS serves as a tyrosine-phosphorylated docking platform for both branches"
+        "The left branch drives cell proliferation via ERK, whereas the right branch converts membrane PIP₂ to PIP₃",
+        "The left branch phosphorylates IRS independently of the receptor, whereas the right branch activates AKT",
+        "The left PI3K/AKT branch mediates insulin's primary metabolic effects, whereas the right MAPK branch drives growth",
+        "The left branch enters the nucleus directly as a dimer, whereas the right branch regulates mTOR and FOXO"
       ],
       "correct_index": 2,
-      "explanation": "Step 1. Autophosphorylated INSR/IGF1R phosphorylates IRS, which branches left through PI3K/PIP₃/PDK1/AKT/mTOR and right through GRB2/SOS/Ras/Raf/MEK/ERK. Step 2. Per & Tran p.4, the PI3K/AKT branch mediates insulin's primary metabolic actions, whereas the GRB2/SOS/MAPK branch regulates cell growth and differentiation.",
+      "explanation": "Step 1. Autophosphorylated INSR/IGF1R phosphorylates the docking protein IRS, which splits left through PI3K/PIP₃/PDK1/AKT (regulating mTOR and FOXO) and right through GRB2/SOS/Ras/Raf/MEK/ERK. Step 2. The left PI3K/AKT branch mediates insulin's primary metabolic effects (glucose uptake, glycogen/lipid synthesis), whereas the right GRB2/SOS/MAPK branch regulates cell growth and differentiation.",
       "choice_rationales": [
-        "AKT does regulate both mTOR (translation and autophagy) and FOXO (metabolic stress response), as stated.",
-        "The indicated enzyme (PI3K) converts PIP₂ into PIP₃ to recruit and activate PDK1 and AKT, as depicted directly in the diagram.",
-        "This statement is INCORRECT (making it the keyed answer): the left PI3K/AKT branch—not the right MAPK branch—mediates insulin/IGF1's primary metabolic actions, whereas MAPK drives growth and differentiation.",
-        "IRS is indeed a large adaptor phosphorylated on multiple tyrosine residues to dock both PI3K and GRB2."
+        "Incorrect: this reverses the two branches—PI3K on the left converts membrane PIP₂ into PIP₃ to activate PDK1/AKT, whereas ERK belongs to the right GRB2/SOS/MAPK growth branch.",
+        "Incorrect: the ligand-bound receptor tyrosine kinase phosphorylates IRS first as a shared docking platform for both pathways, and AKT sits downstream of the left PI3K branch rather than the right branch.",
+        "Correct: the left PI3K/PIP₃/PDK1/AKT branch drives insulin's primary metabolic actions (including mTOR and FOXO regulation), while the right GRB2/SOS/MAPK branch drives cell growth and differentiation.",
+        "Incorrect: neither branch enters the nucleus directly as a steroid-style receptor dimer, and mTOR/FOXO are regulated by AKT on the left branch rather than the right MAPK branch."
       ],
       "visual_clues": [
         "Tyrosine-phosphorylated IRS branches left into PI3K → PIP₃ → PDK1 → AKT → mTOR (metabolic) and right into GRB2 → SOS → Ras → Raf → MEK → ERK (mitogenic)."
@@ -6748,25 +6748,25 @@
       "collection": "EX.3",
       "category": "Questions",
       "visual_kind": "text",
-      "question_type": "incorrect_statement",
-      "format_type": "incorrect_statement",
+      "question_type": "Clinical Reasoning",
+      "format_type": "vignette",
       "reasoning_order": 2,
       "study_skill": "mechanism",
       "tested_concept": "X-linked inheritance and euthyroid lab profile of TBG deficiency",
-      "stem": "Which of the following statements regarding plasma hormone-binding proteins is INCORRECT?",
+      "stem": "A healthy 19-year-old man with no hypothyroid symptoms has low total serum T₄ alongside normal free T₄ and normal TSH; family pedigree testing confirms congenital thyroxine-binding globulin (TBG) deficiency. Which inheritance pattern and plasma-binding principle best fit this condition?",
       "options": [
-        "Thyroxine-binding globulin (TBG) deficiency is inherited in an autosomal dominant pattern",
-        "Thyroid hormones bound to circulating TBG are biologically inactive until unbound",
-        "Androgen-binding carrier proteins help lipophilic sex steroids dissolve in plasma",
-        "Levels of both total serum cortisol and CBG rise physiologically during pregnancy"
+        "X-linked inheritance; protein-bound T₄ is biologically inactive, so normal free T₄ preserves euthyroidism",
+        "Autosomal dominant inheritance; protein-bound T₄ is the active fraction, so low TBG causes hypothyroidism",
+        "Autosomal recessive inheritance; pregnancy estrogen suppresses hepatic CBG and TBG synthesis together",
+        "Mitochondrial inheritance; lipophilic hormones circulate freely in plasma without needing carrier proteins"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Congenital TBG deficiency is inherited in an X-linked pattern (therefore presenting predominantly in males) and is clinically benign because free T₄ and TSH remain normal despite low total T₄. Step 2. Bound hormone serves as an inactive plasma reservoir, binding proteins solubilize hydrophobic steroids, and pregnancy estrogen raises CBG (and TBG) along with total hormone levels.",
+      "explanation": "Step 1. Congenital TBG deficiency is inherited in an X-linked pattern (presenting predominantly in males) and is clinically benign because over 99% of circulating T₄ is protein-bound and biologically inactive, so normal unbound free T₄ and TSH maintain euthyroidism. Step 2. Plasma binding proteins (TBG, CBG, SHBG) solubilize hydrophobic hormones and act as an inactive reservoir, and elevated estrogen in pregnancy increases hepatic synthesis of binding globulins alongside total hormone levels.",
       "choice_rationales": [
-        "TBG deficiency is X-linked—not autosomal dominant—so males are predominantly affected, showing low total T₄ with normal free T₄ and normal TSH.",
-        "Over 99% of circulating T₃ and T₄ is protein-bound and biologically inactive, acting as a circulating buffer while unbound hormone enters cells.",
-        "Hydrophobic sex steroids require carrier proteins such as SHBG and albumin to circulate stably in aqueous plasma.",
-        "Elevated estrogen during pregnancy stimulates hepatic CBG synthesis, raising total cortisol alongside CBG while keeping free cortisol regulated."
+        "Correct: congenital TBG deficiency is X-linked, and because protein-bound T₄ is biologically inactive, intact free T₄ and TSH keep affected men clinically euthyroid despite low total T₄.",
+        "Incorrect: TBG deficiency is X-linked (not autosomal dominant), and unbound free hormone—not protein-bound T₄—is the biologically active fraction that regulates TSH and target tissues.",
+        "Incorrect: TBG deficiency follows X-linked inheritance rather than autosomal recessive inheritance, and pregnancy estrogen stimulates (rather than suppresses) hepatic CBG and TBG synthesis.",
+        "Incorrect: TBG deficiency is X-linked rather than mitochondrial, and lipophilic thyroid and sex-steroid hormones require carrier proteins (TBG, SHBG, albumin) to dissolve and circulate stably in aqueous plasma."
       ],
       "condition_name": "X-Linked TBG Deficiency",
       "condition_overview": "X-linked TBG deficiency lowers total T₄ without causing clinical hypothyroidism because free T₄ and TSH remain normal—a classic newborn-screening lab pitfall.",

@@ -1474,25 +1474,25 @@
       "source_origin": "lecture",
       "category": "Questions",
       "visual_kind": "text",
-      "format_type": "incorrect_statement",
+      "format_type": "comparison",
       "reasoning_order": 3,
       "study_skill": "interpretation",
-      "question_type": "Diagnostic Workup (Incorrect Statement)",
+      "question_type": "Comparison",
       "tested_concept": "Water deprivation and desmopressin test distinguishing primary polydipsia, central DI, and nephrogenic DI",
-      "stem": "A patient with polyuria (>3 L/day) undergoes a formal water deprivation test followed by desmopressin (DDAVP) administration. Which of the following statements about interpreting this test is INCORRECT?",
+      "stem": "A patient with chronic polyuria (>3 L/day) undergoes a formal water deprivation test followed by desmopressin (DDAVP) administration. Which response pattern correctly distinguishes primary polydipsia, complete central diabetes insipidus (DI), and complete nephrogenic DI?",
       "options": [
-        "In primary polydipsia, water deprivation alone concentrates the urine normally because endogenous ADH and renal V₂ receptors are intact",
-        "In complete nephrogenic DI, desmopressin raises urine osmolality >50% because it bypasses renal V₂ receptor resistance",
-        "In complete nephrogenic DI, urine remains dilute during water deprivation and fails to concentrate after desmopressin",
-        "In complete central DI, urine remains dilute during water deprivation but concentrates markedly after desmopressin"
+        "Primary polydipsia stays dilute after deprivation; central DI fails to concentrate after DDAVP; nephrogenic DI concentrates >50% after DDAVP",
+        "Primary polydipsia concentrates during deprivation; central DI concentrates >50% after DDAVP; nephrogenic DI stays dilute after both",
+        "Primary polydipsia concentrates solely after DDAVP; central DI concentrates during deprivation; nephrogenic DI concentrates >50% after DDAVP",
+        "Primary polydipsia stays dilute after both; central DI concentrates during deprivation; nephrogenic DI concentrates markedly after DDAVP"
       ],
       "correct_index": 1,
-      "explanation": "Step 1. Water deprivation tests endogenous ADH secretion and renal responsiveness: primary polydipsia concentrates urine during deprivation alone, whereas both central and nephrogenic DI fail to concentrate. Step 2. Adding desmopressin separates central DI (urine concentrates markedly because kidneys are intact) from nephrogenic DI (urine stays dilute because renal collecting ducts are unresponsive to ADH/desmopressin)—making the claim that desmopressin bypasses renal V₂ resistance incorrect.",
+      "explanation": "Step 1. Water deprivation tests endogenous ADH release and renal responsiveness: patients with primary (psychogenic) polydipsia have intact ADH and renal V₂ receptors so urine concentrates during water restriction alone, whereas both complete central and nephrogenic DI remain dilute. Step 2. Adding exogenous desmopressin (DDAVP, a V₂ agonist) separates complete central DI (urine osmolality rises >50% because kidneys are responsive) from complete nephrogenic DI (urine remains dilute because renal collecting ducts are resistant to ADH/DDAVP).",
       "choice_rationales": [
-        "This statement is correct: patients with primary (psychogenic) polydipsia have an intact neurohypophysis and kidney, so water restriction restores normal urine concentration.",
-        "This statement is incorrect: desmopressin is a V₂ receptor agonist and cannot bypass renal V₂ receptor or AQP2 resistance in nephrogenic DI.",
-        "This statement is correct: in nephrogenic DI, collecting-duct principal cells are insensitive to both endogenous AVP and exogenous desmopressin.",
-        "This statement is correct: exogenous desmopressin replaces missing endogenous ADH in central DI, driving a robust rise in urine osmolality."
+        "Incorrect: primary polydipsia concentrates urine during water deprivation alone, central DI responds briskly (>50% rise) to DDAVP, and nephrogenic DI fails to respond to DDAVP due to renal V₂/AQP2 resistance.",
+        "Correct: intact ADH concentrates urine during water deprivation in primary polydipsia; exogenous DDAVP restores urine concentration (>50% rise) in central DI; nephrogenic DI stays dilute after both deprivation and DDAVP.",
+        "Incorrect: primary polydipsia does not require exogenous DDAVP to concentrate urine, central DI lacks endogenous ADH to concentrate during deprivation alone, and DDAVP cannot bypass renal resistance in nephrogenic DI.",
+        "Incorrect: primary polydipsia concentrates during deprivation rather than staying dilute after both steps, and complete central DI requires exogenous DDAVP while nephrogenic DI remains refractory to DDAVP."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
