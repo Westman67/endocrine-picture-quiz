@@ -1732,15 +1732,18 @@
       "case_context": null,
       "condition_name": "Papillary Thyroid Carcinoma",
       "condition_overview": "Because papillary carcinoma is diagnosed by its nuclear cytology (Orphan Annie eyes, grooves, pseudoinclusions), fine-needle aspiration (FNA) readily diagnoses it—whereas follicular carcinoma requires surgical excision to demonstrate capsular or vascular invasion.",
-      "choice_images": {
-        "1": [
+      "choice_images": [
+        null,
+        [
           {
             "image": "assets/display/supp-bc-ptc-histology-68f913dba5af327f.webp",
-            "caption": "High-magnification papillary thyroid carcinoma histology showing classic overlapping optically clear nuclei ('Orphan Annie eyes')",
-            "source": "3rd party (Bootcamp Endocrinology)"
+            "caption": "3rd party (Bootcamp): High-magnification papillary thyroid carcinoma histology showing classic overlapping optically clear nuclei ('Orphan Annie eyes')",
+            "source": "Bootcamp Endocrinology/Papillary thyroid carcinoma - Histology.png"
           }
-        ]
-      }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-ex6-thyroid-synthesis-wolff-chaikoff",

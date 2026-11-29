@@ -3,13 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#11695d">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const saved = localStorage.getItem('endo-quiz-color-scheme');
+      if (saved === 'light' || saved === 'dark') {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch {}
+  </script>
+  <meta name="theme-color" content="#11695d" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1d19" media="(prefers-color-scheme: dark)">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <title>Endocrine · Picture Quiz</title>
   <link rel="stylesheet" href="./styles.css">
   <link rel="manifest" href="./manifest.webmanifest">
 </head>
 <body>
+  <a href="#app" class="skip-link sr-only">Skip to main content</a>
   <header class="top">
     <a href="./" class="brand">
       <span class="brand-mark" aria-hidden="true">E</span>
@@ -24,10 +35,14 @@
         <button id="home" class="quiet">Practice</button>
         <button id="review" class="quiet">Source review</button>
         <button id="progress" class="quiet">Your progress</button>
+        <button id="theme-toggle" class="quiet theme-toggle" type="button" title="Toggle light or dark theme">
+          <span class="theme-opt-dark"><span aria-hidden="true">☾</span><span class="sr-only">Switch to dark theme</span></span>
+          <span class="theme-opt-light"><span aria-hidden="true">☀</span><span class="sr-only">Switch to light theme</span></span>
+        </button>
       </nav>
     </div>
   </header>
-  <main id="app"><p class="notice">Loading your local question bank…</p></main>
+  <main id="app" tabindex="-1"><p class="notice">Loading your local question bank…</p></main>
   <div id="toast" role="status" aria-live="polite"></div>
   <footer id="app-footer"><span id="footer-title">Endocrine · Picture Quiz</span> <span>Local study tool · Not clinical guidance</span></footer>
   <script type="module" src="./app.js"></script>

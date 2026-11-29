@@ -17,6 +17,55 @@ let storageLocked=false,lecturesOpen=false,exLecturesOpen=false,sectionFiltersOp
 const EX_TITLES={'EX.1':'Development','EX.2':'Histology','EX.3':'Receptors','EX.4':'Hypothal-Pit','EX.5':'AVP & SIADH','EX.6':'Thyroid','EX.7':'Ca²⁺ & PO₄³⁻','EX.8':'Adrenal & CAH','EX.9':'MEN & NETs','EX.10':'Meds & Labs','EX.11':'Appetite','EX.12':'Diabetes'};let byId={};const root=$('#app');let timer;
 
 const IMAGE_TONES=[['normal','Tone: Normal'],['contrast','Tone: High Contrast'],['brighten','Tone: Brighten']];
+const THEME_KEY='endo-quiz-color-scheme';
+
+function applyStoredTheme(){
+    const meta=document.querySelector('meta[name="color-scheme"]');
+    if(!meta)return;
+    let saved=null;
+    try{saved=localStorage.getItem(THEME_KEY);}catch{}
+    meta.content=(saved==='light'||saved==='dark')?saved:'light dark';
+}
+function toggleTheme(){
+    const meta=document.querySelector('meta[name="color-scheme"]');
+    if(!meta)return;
+    const systemDark=window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const systemScheme=systemDark?'dark':'light';
+    const current=meta.content==='dark'?'dark':meta.content==='light'?'light':systemScheme;
+    const target=current==='dark'?'light':'dark';
+    if(target===systemScheme){
+        try{localStorage.removeItem(THEME_KEY);}catch{}
+        meta.content='light dark';
+    }else{
+        try{localStorage.setItem(THEME_KEY,target);}catch{}
+        meta.content=target;
+    }
+}
+window.addEventListener('storage',event=>{if(event.key===THEME_KEY)applyStoredTheme();});
+
+function confirmDialog(title,message,confirmLabel='Continue',cancelLabel='Cancel'){
+    return new Promise(resolve=>{
+        const dialog=document.createElement('dialog');
+        dialog.className='confirm-dialog';
+        dialog.setAttribute('aria-labelledby','confirm-dialog-title');
+        dialog.setAttribute('closedby','any');
+        dialog.innerHTML=`<h1 id="confirm-dialog-title">${esc(title)}</h1>
+            <p class="muted">${esc(message)}</p>
+            <div class="row mt" style="justify-content:flex-end">
+                <button type="button" id="confirm-cancel" autofocus>${esc(cancelLabel)}</button>
+                <button type="button" id="confirm-ok" class="primary">${esc(confirmLabel)}</button>
+            </div>`;
+        let decided=false;
+        dialog.querySelector('#confirm-cancel').onclick=()=>{decided=true;dialog.close();resolve(false);};
+        dialog.querySelector('#confirm-ok').onclick=()=>{decided=true;dialog.close();resolve(true);};
+        dialog.addEventListener('close',()=>{dialog.remove();if(!decided)resolve(false);});
+        document.body.append(dialog);
+        dialog.showModal();
+    });
+}
+function setPageTitle(prefix){
+    document.title=prefix?`${prefix} · ${CONFIG.title}`:CONFIG.title;
+}
 
 if('serviceWorker' in navigator && window.location.protocol.startsWith('http')){
     navigator.serviceWorker.register('./sw.js').catch(()=>{});
@@ -106,17 +155,17 @@ function visualFeedback(q){
 }
 function resetZoom(){zoom=1;original=false;imageTone='normal';}
 function coverageMarkup(){const lectures=sortLectureIds([...manifest.sources.filter(s=>s.source_origin==='lecture').map(s=>s.lecture_id),...bank.filter(q=>q.source_origin==='lecture').map(q=>q.collection)]);return `<section class="coverage-section"><div class="row spread"><div><p class="eyebrow">Know what is covered</p><h2>Lecture coverage</h2></div><span class="fine">Coverage is not a mastery score</span></div><div class="grid">${lectures.map(id=>{const qs=bank.filter(q=>q.collection===id),info=coverage.lectures?.[id],sources=manifest.sources.filter(s=>s.lecture_id===id),gaps=Array.isArray(info?.gaps)?info.gaps:[],unscored=sources.filter(s=>s.status!=='USABLE').length;return `<article class="card coverage-card"><div class="row spread"><h3>${esc(id)}</h3><span class="tag">${esc(info?.status||'Reviewed and integrated')}</span></div><p class="fine">${qs.length} ${qs.length===1?'question':'questions'} · ${new Set(qs.map(q=>q.source_group_id)).size} scored ${new Set(qs.map(q=>q.source_group_id)).size===1?'source':'sources'} · ${unscored} unscored ${unscored===1?'capture':'captures'}</p><details><summary>Tested topics and remaining gaps</summary><h4>Tested in this bank</h4><ul>${(info?.tested_summary||[...new Set(qs.map(q=>q.tested_concept))]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><h4>Still missing or incomplete</h4>${gaps.length?`<ul>${gaps.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'<p class="fine">No open high-yield gaps recorded for this lecture.</p>'}${info?.next_capture?`<p class="fine">${esc(info.next_capture)}</p>`:''}<p class="fine">${esc(info?.basis||'Tested concepts are derived from the current scored question bank.')}</p></details></article>`;}).join('')}</div></section>`;}
-function openCase(definition) {
-    if(p.session&&!p.session.complete&&!confirm('Start a different case? This replaces the unfinished case.'))return;
+async function openCase(definition) {
+    if(p.session&&!p.session.complete&&!(await confirmDialog('Start a different case?','This replaces your unfinished case session.','Start case')))return;
     p.session=caseSession(definition,byId,settings.mode);
     save();
     resetZoom();
     quiz();
     window.scrollTo(0,0);
 }
-function openAllCases(caseList) {
+async function openAllCases(caseList) {
     if(!caseList.length)return;
-    if(p.session&&!p.session.complete&&!confirm('Start a new session with all matching cases? This replaces the unfinished session.'))return;
+    if(p.session&&!p.session.complete&&!(await confirmDialog('Start all matching cases?','This replaces your unfinished session.','Start all cases')))return;
     p.session=allCasesSession(caseList,byId,settings.mode);
     save();
     resetZoom();
@@ -126,6 +175,7 @@ function openAllCases(caseList) {
 
 function caseHome() {
     screen='home';
+    setPageTitle('');
     if(!cases.length){
         root.innerHTML=`<section class="summary"><p class="eyebrow">${esc(CONFIG.eyebrow)}</p><h1>Clinical Cases</h1><div class="card mt"><h2>Coming soon</h2><p class="muted">${esc(CONFIG.description)}</p><p class="mt"><a href="?bank=physiology" class="button primary">Practice Physiology</a> <a href="?bank=pathology" class="button">Practice Pathology</a></p></div></section>`;
         return;
@@ -408,8 +458,8 @@ function combinedHome() {
     });
     $('#combined-mode').onchange=event=>{settings.mode=event.target.value;saveSettings();};
     $('#combined-length').onchange=event=>{settings.length=event.target.value;saveSettings();};
-    bind('start',()=>{
-        if(p.session&&!p.session.complete&&!confirm('Start a new session? Your scored progress is kept, but the unfinished session will be replaced.'))return;
+    bind('start',async ()=>{
+        if(p.session&&!p.session.complete&&!(await confirmDialog('Start a new session?','Your scored progress is kept, but the unfinished session will be replaced.','Start session')))return;
         const pools=STUDY_SECTIONS.filter(section=>selected.has(section.id))
             .map(section=>skillPool.filter(q=>q.studySection===section.id));
         p.session=combinedSession(pools,settings.mode,settings.length,Math.random,settings.resurface?{progress:withGlobalSeen(p)}:{});
@@ -419,8 +469,8 @@ function combinedHome() {
         window.scrollTo(0,0);
     });
     if(weakest){
-        bind('drill-weakest',()=>{
-            if(p.session&&!p.session.complete&&!confirm('Start a new session? Your scored progress is kept, but the unfinished session will be replaced.'))return;
+        bind('drill-weakest',async ()=>{
+            if(p.session&&!p.session.complete&&!(await confirmDialog('Start a new session?','Your scored progress is kept, but the unfinished session will be replaced.','Start drill')))return;
             const weakMatchingCases=new Set(bank.filter(q=>q.case_id&&q.study_skill===weakest.key).map(q=>q.case_id));
             const pools=STUDY_SECTIONS.map(section=>bank.filter(q=>q.studySection===section.id&&(q.case_id?weakMatchingCases.has(q.case_id):q.study_skill===weakest.key)));
             p.session=combinedSession(pools,'learn','10',Math.random,{progress:withGlobalSeen(p)});
@@ -434,7 +484,7 @@ function combinedHome() {
     });
 }
 
-function home(){if(caseMode)return caseHome();if(combinedMode)return combinedHome();screen='home';if(!bank.length){root.innerHTML=`<section class="summary"><p class="eyebrow">${esc(CONFIG.eyebrow)}</p><h1>${esc(CONFIG.title)}</h1><div class="card mt"><h2>Coming soon</h2><p class="muted">${esc(CONFIG.description)}</p><p class="mt"><a href="?bank=physiology" class="button primary">Practice Physiology</a> <a href="?bank=pathology" class="button">Practice Pathology</a></p></div></section>`;return;}const gp=withGlobalSeen(p),pool=filtered(bank,gp,settings),scopePool=filtered(bank,gp,{...settings,filter:'all'}),seen=scopePool.filter(q=>gp.groups[q.source_group_id]?.times_seen).length,unseen=filtered(bank,gp,{...settings,filter:'unseen'}).length,missed=filtered(bank,gp,{...settings,filter:'incorrect'}).length,lectures=sortLectureIds(bank.filter(q=>q.source_origin==='lecture').map(q=>q.collection)),chosenLectures=settings.collection==='all'?lectures:settings.collection,categories=CONTENT_CATEGORIES,chosenCategories=settings.category==='all'?categories:(Array.isArray(settings.category)?settings.category:[settings.category]),lectureFiltered=settings.filter!=='all'||settings.origin!=='all'||(settings.category!=='all'&&chosenCategories.length<categories.length)||settings.skill!=='all',count=sessionSize(pool.length,settings.length),weakest=weakestSkillInfo();
+function home(){if(caseMode)return caseHome();if(combinedMode)return combinedHome();screen='home';setPageTitle('');if(!bank.length){root.innerHTML=`<section class="summary"><p class="eyebrow">${esc(CONFIG.eyebrow)}</p><h1>${esc(CONFIG.title)}</h1><div class="card mt"><h2>Coming soon</h2><p class="muted">${esc(CONFIG.description)}</p><p class="mt"><a href="?bank=physiology" class="button primary">Practice Physiology</a> <a href="?bank=pathology" class="button">Practice Pathology</a></p></div></section>`;return;}const gp=withGlobalSeen(p),pool=filtered(bank,gp,settings),scopePool=filtered(bank,gp,{...settings,filter:'all'}),seen=scopePool.filter(q=>gp.groups[q.source_group_id]?.times_seen).length,unseen=filtered(bank,gp,{...settings,filter:'unseen'}).length,missed=filtered(bank,gp,{...settings,filter:'incorrect'}).length,lectures=sortLectureIds(bank.filter(q=>q.source_origin==='lecture').map(q=>q.collection)),chosenLectures=settings.collection==='all'?lectures:settings.collection,categories=CONTENT_CATEGORIES,chosenCategories=settings.category==='all'?categories:(Array.isArray(settings.category)?settings.category:[settings.category]),lectureFiltered=settings.filter!=='all'||settings.origin!=='all'||(settings.category!=='all'&&chosenCategories.length<categories.length)||settings.skill!=='all',count=sessionSize(pool.length,settings.length),weakest=weakestSkillInfo();
  root.innerHTML=`<section class="hero"><div class="intro"><p class="eyebrow">${esc(CONFIG.eyebrow)}</p><h1>Look closely.<br>Learn what matters.</h1><p class="muted">${esc(CONFIG.description)} ${bank.some(q=>q.visual_kind==='text')?'Every visual question starts with the image.':'Every question starts with the image.'}</p><div class="stats"><div class="card stat"><strong>${scopePool.length}</strong><span>${scopePool.length===bank.length?'Verified questions':'Selected questions'}</span></div><div class="card stat"><strong>${new Set(scopePool.map(q=>q.source_group_id)).size}</strong><span>Source groups</span></div><div class="card stat"><strong>${missed}</strong><span>To revisit</span></div></div><span class="tag">${seen} / ${scopePool.length} from seen sources · ${unseen} unseen</span>${weakest?`<p class="mt"><button id="drill-weakest" class="quiet">Drill weakest skill: ${esc(weakest.label)} (${weakest.pct}%)</button></p>`:''}<p class="fine mt">Reviewed images from the selected Endocrine collection. See coverage below for included topics and remaining gaps. Related questions share source history.</p></div><div class="card practice-panel"><p class="eyebrow">Make this session yours</p><h2>Choose your practice</h2><fieldset class="box-group"><legend>Mode</legend><div class="mode-boxes">${[['learn','Learn','Feedback after each answer'],['exam','Exam','Feedback at the end']].map(([value,title,description])=>`<label class="select-box"><input type="radio" name="mode" value="${value}" aria-label="${title}" ${settings.mode===value?'checked':''}><span class="box-face"><strong>${title}</strong><small>${description}</small></span></label>`).join('')}</div></fieldset><fieldset class="box-group"><legend>Session length</legend><div class="length-boxes">${[['10','10','10 questions'],['20','20','20 questions'],['40','40','40 questions'],['all','All available','All available'],['endless','Endless','Endless practice']].map(([value,title,label])=>`<label class="select-box ${value==='all'||value==='endless'?'wide':''}"><input type="radio" name="length" value="${value}" aria-label="${label}" ${settings.length===value?'checked':''}><span class="box-face"><strong>${title}</strong></span></label>`).join('')}</div></fieldset>${(()=>{
     const coreLectures=lectures.filter(id=>!id.startsWith('EX.'));
     const exLectures=lectures.filter(id=>id.startsWith('EX.'));
@@ -457,8 +507,8 @@ function home(){if(caseMode)return caseHome();if(combinedMode)return combinedHom
     }catch{content.textContent='Lecture coverage could not load. Close and reopen to retry.';}
  };
  if(weakest){
-    bind('drill-weakest',()=>{
-        if(p.session&&!p.session.complete&&!confirm('Start a new session? Your scored progress is kept, but the unfinished session will be replaced.'))return;
+    bind('drill-weakest',async ()=>{
+        if(p.session&&!p.session.complete&&!(await confirmDialog('Start a new session?','Your scored progress is kept, but the unfinished session will be replaced.','Start drill')))return;
         p.session=session(weakest.pool,'learn','10',Math.random,{progress:withGlobalSeen(p)});
         save();resetZoom();quiz();window.scrollTo(0,0);
     });
@@ -475,7 +525,7 @@ function home(){if(caseMode)return caseHome();if(combinedMode)return combinedHom
  bind('clear-core-lectures',()=>{setGroup(coreIds,false);$('#clear-core-lectures')?.focus({preventScroll:true});});
  bind('all-ex-lectures',()=>{exLecturesOpen=true;setGroup(exIds,true);$('#all-ex-lectures')?.focus({preventScroll:true});});
  bind('clear-ex-lectures',()=>{exLecturesOpen=true;setGroup(exIds,false);$('#clear-ex-lectures')?.focus({preventScroll:true});});
- bind('start',()=>{if(p.session&&!p.session.complete&&!confirm('Start a new session? Your scored progress is kept, but the unfinished session will be replaced.'))return;p.session=session(pool,settings.mode,settings.length,Math.random,settings.resurface?{progress:withGlobalSeen(p)}:{});save();resetZoom();quiz();window.scrollTo(0,0);});bind('resume',()=>{resetZoom();quiz();window.scrollTo(0,0);});
+ bind('start',async ()=>{if(p.session&&!p.session.complete&&!(await confirmDialog('Start a new session?','Your scored progress is kept, but the unfinished session will be replaced.','Start session')))return;p.session=session(pool,settings.mode,settings.length,Math.random,settings.resurface?{progress:withGlobalSeen(p)}:{});save();resetZoom();quiz();window.scrollTo(0,0);});bind('resume',()=>{resetZoom();quiz();window.scrollTo(0,0);});
  bind('resume-parked',()=>{
     const active=p.session&&!p.session.complete?p.session:null;
     p.session=p.parkedSession;
@@ -695,7 +745,7 @@ function toggleChoiceStrike(it, choiceIndex){
     });
 }
 
-function quiz(){screen='quiz';const s=p.session;if(!s?.items.length)return home();const it=s.items[s.index],q=byId[it.id];if(!q)return home();it.struck??=[];see(p,q,it);save();const caseQuestion=Boolean(q.case_id),tableQuestion=q.visual_kind==='table',textQuestion=q.visual_kind==='text';
+function quiz(){screen='quiz';const s=p.session;if(!s?.items.length)return home();const it=s.items[s.index],q=byId[it.id];if(!q)return home();it.struck??=[];see(p,q,it);save();setPageTitle(`Q${s.index+1}/${s.items.length}`);const caseQuestion=Boolean(q.case_id),tableQuestion=q.visual_kind==='table',textQuestion=q.visual_kind==='text';
  const caseGroupLocked=!caseQuestion||s.items.filter(entry=>byId[entry.id]?.case_id===q.case_id).every(entry=>entry.locked);
  const reveal=canReveal(s,it)&&(!caseQuestion||s.complete||(caseMode&&s.mode==='learn')||(combinedMode&&s.mode==='learn'&&caseGroupLocked));
  const scenario=caseQuestion?q.scenario:q.case_context;
@@ -703,7 +753,7 @@ function quiz(){screen='quiz';const s=p.session;if(!s?.items.length)return home(
  const isMarked=Boolean(p.questions[q.question_id]?.marked);
  const keyRange=caseQuestion?`A–${'ABCDE'[it.order.length-1]}`:`1–${it.order.length}`;
  const prevScroll=window.scrollY;
- root.innerHTML=`<div class="quiz-meta"><span>${s.complete?'Session review':caseMode?`Clinical Cases · ${s.mode==='learn'?'Learn':'Exam'}`:s.mode==='learn'?'Learn mode':'Exam mode'} · ${section?esc(section)+' · ':''}${esc(q.collection)}</span><span>${s.index+1} / ${s.items.length} ${s.endless?'· Endless':''}</span><progress max="${s.items.length}" value="${s.index+1}"></progress><button id="finish" class="pill-btn">${s.complete?'Back to results':caseMode&&s.case_id!=='all'?'Finish case':'Finish session'}</button></div><section class="quiz-layout${textQuestion?' text-only':''}">${tableQuestion?tableMarkup(q.context_table,reveal):textQuestion?'':imageMarkup(q,reveal)}<div class="card question"><div class="question-heading" id="question-heading"><p class="eyebrow">${esc(q.category)} · ${caseQuestion?(textQuestion?'Clinical Case':'Clinical Case · Visual'):textQuestion?(CONFIG.id==='pharmacology'?'Pharmacology':'Concept question'):'Visual practical'}</p>${scenario?`<p class="case-scenario">${esc(scenario)}</p>`:''}<h2>${esc(caseQuestion?q.lead_in:q.stem)}</h2></div><div class="choices">${it.order.map((k,pos)=>`<button class="choice ${it.draft===k?'selected':''} ${it.struck.includes(k)?'struck':''} ${reveal&&k===q.correct_index?'correct':''} ${reveal&&it.draft===k&&!it.correct?'wrong':''} ${reveal&&it.draft===k&&it.overridden?'overridden':''}" data-choice="${k}" aria-pressed="${it.draft===k}" ${it.locked||s.complete?'disabled':''}><span class="letter">${caseQuestion?'ABCDE'[pos]:pos+1}</span><span class="choice-text">${esc(q.options[k])}</span></button>`).join('')}</div><div class="controls"><button id="back" ${s.index===0?'disabled':''} aria-keyshortcuts="ArrowLeft">← Back</button><button id="submit" class="primary" ${it.draft===null||it.locked||s.complete?'disabled':''}>${it.locked?'Answer locked':'Submit answer'}</button><button id="next" aria-keyshortcuts="ArrowRight">${s.index===s.items.length-1&&!s.endless?'Finish':'Next'} →</button></div><div class="row mt"><button id="mark" class="pill-btn" aria-pressed="${isMarked}">${isMarked?'★ Marked':'☆ Mark for review'}</button>${tableQuestion||textQuestion?'':`<button id="flag" class="pill-btn">${p.flags[q.question_id]?.status==='open'?'Image flagged':'Flag image'}</button>`}</div><p class="fine">${keyRange} choose · Right-click or Shift+${keyRange} strike out · Enter submit/next · ←/→ navigate · M mark${tableQuestion||textQuestion?'':' · F flag · Z zoom'}${reveal&&!tableQuestion&&!textQuestion?' · O original':''}<br>You can skip and return without losing a draft.</p>${!reveal&&it.locked?`<p class="notice">Answer saved. Feedback appears after ${combinedMode&&caseQuestion&&s.mode==='learn'?'both questions of this case are answered':caseMode&&s.case_id!=='all'?'the case':combinedMode?'the session':'the exam'}.</p>`:''}${reveal?feedback(q,it):''}</div></section>`;
+ root.innerHTML=`<div class="quiz-meta"><span>${s.complete?'Session review':caseMode?`Clinical Cases · ${s.mode==='learn'?'Learn':'Exam'}`:s.mode==='learn'?'Learn mode':'Exam mode'} · ${section?esc(section)+' · ':''}${esc(q.collection)}</span><span>${s.index+1} / ${s.items.length} ${s.endless?'· Endless':''}</span><progress max="${s.items.length}" value="${s.index+1}"></progress><button id="finish" class="pill-btn">${s.complete?'Back to results':caseMode&&s.case_id!=='all'?'Finish case':'Finish session'}</button></div><section class="quiz-layout${textQuestion?' text-only':''}">${tableQuestion?tableMarkup(q.context_table,reveal):textQuestion?'':imageMarkup(q,reveal)}<div class="card question"><div class="question-heading" id="question-heading"><p class="eyebrow">${esc(q.category)} · ${caseQuestion?(textQuestion?'Clinical Case':'Clinical Case · Visual'):textQuestion?(CONFIG.id==='pharmacology'?'Pharmacology':'Concept question'):'Visual practical'}</p>${scenario?`<p class="case-scenario">${esc(scenario)}</p>`:''}<h1 class="quiz-stem">${esc(caseQuestion?q.lead_in:q.stem)}</h1></div><div class="choices">${it.order.map((k,pos)=>`<button class="choice ${it.draft===k?'selected':''} ${it.struck.includes(k)?'struck':''} ${reveal&&k===q.correct_index?'correct':''} ${reveal&&it.draft===k&&!it.correct?'wrong':''} ${reveal&&it.draft===k&&it.overridden?'overridden':''}" data-choice="${k}" aria-pressed="${it.draft===k}" ${it.locked||s.complete?'disabled':''}><span class="letter">${caseQuestion?'ABCDE'[pos]:pos+1}</span><span class="choice-text">${esc(q.options[k])}</span></button>`).join('')}</div><div class="controls"><button id="back" ${s.index===0?'disabled':''} aria-keyshortcuts="ArrowLeft">← Back</button><button id="submit" class="primary" ${it.draft===null||it.locked||s.complete?'disabled':''}>${it.locked?'Answer locked':'Submit answer'}</button><button id="next" aria-keyshortcuts="ArrowRight">${s.index===s.items.length-1&&!s.endless?'Finish':'Next'} →</button></div><div class="row mt"><button id="mark" class="pill-btn" aria-pressed="${isMarked}">${isMarked?'★ Marked':'☆ Mark for review'}</button>${tableQuestion||textQuestion?'':`<button id="flag" class="pill-btn">${p.flags[q.question_id]?.status==='open'?'Image flagged':'Flag image'}</button>`}</div><p class="fine">${keyRange} choose · Right-click or Shift+${keyRange} strike out · Enter submit/next · ←/→ navigate · M mark${tableQuestion||textQuestion?'':' · F flag · Z zoom'}${reveal&&!tableQuestion&&!textQuestion?' · O original':''}<br>You can skip and return without losing a draft.</p>${!reveal&&it.locked?`<p class="notice">Answer saved. Feedback appears after ${combinedMode&&caseQuestion&&s.mode==='learn'?'both questions of this case are answered':caseMode&&s.case_id!=='all'?'the case':combinedMode?'the session':'the exam'}.</p>`:''}${reveal?feedback(q,it):''}</div></section>`;
  document.querySelectorAll('[data-choice]').forEach(el=>{
     el.onclick=()=>{
         if(it.locked||s.complete)return;
@@ -723,7 +773,7 @@ function quiz(){screen='quiz';const s=p.session;if(!s?.items.length)return home(
         toggleChoiceStrike(it,Number(el.dataset.choice));
     };
  });
- bind('submit',()=>{if(answer(p,q,it)){save();quiz();window.scrollTo(0,prevScroll);}});bind('back',()=>move(-1));bind('next',()=>move(1));bind('finish',()=>{if(s.complete)results();else if(confirm(caseMode&&s.case_id!=='all'?'Finish this case? Unanswered questions will be reported separately.':'Finish this session? Unanswered questions will be reported separately.'))finish();});
+ bind('submit',()=>{if(answer(p,q,it)){save();quiz();window.scrollTo(0,prevScroll);}});bind('back',()=>move(-1));bind('next',()=>move(1));bind('finish',async ()=>{if(s.complete)results();else if(await confirmDialog(caseMode&&s.case_id!=='all'?'Finish this case?':'Finish this session?','Unanswered questions will be reported separately.','Finish'))finish();});
  bind('mark',()=>{
     const st=p.questions[q.question_id]??={times_seen:0,times_answered:0,correct_count:0,incorrect_count:0,last_result:null,marked:false};
     st.marked=!st.marked;
@@ -766,7 +816,7 @@ function quiz(){screen='quiz';const s=p.session;if(!s?.items.length)return home(
 function move(delta){const s=p.session;if(s.index+delta<0)return;if(s.index+delta>=s.items.length){if(s.endless&&!s.complete){if(combinedMode){const wanted=new Set(s.pool);s.items.push(...combinedSession(STUDY_SECTIONS.map(section=>bank.filter(q=>q.studySection===section.id&&wanted.has(q.question_id))),s.mode,'all').items);}else{const prior=byId[s.items.at(-1).id].source_group_id;s.items.push(...ordered(bank.filter(q=>s.pool.includes(q.question_id)),Math.random,prior).map(q=>item(q)));}}else{return s.complete?results():finish();}}s.index+=delta;resetZoom();save();quiz();window.scrollTo(0,0);}
 function finish(){const s=p.session;if(!s.complete){s.complete=true;s.result_index=p.exams.length;p.exams.push({date:new Date().toISOString(),mode:s.mode,...(caseMode?{case_id:s.case_id}:{}),...totals(s)});save();}results();}
 function scoreBreakdown(s,keyFor){const out={};s.items.filter(it=>byId[it.id]).forEach(it=>{const q=byId[it.id],key=keyFor(q);let b=out[key]??={correct:0,answered:0};if(it.locked){b.answered++;if(it.correct)b.correct++;}});return out;}
-function results(){screen='results';const s=p.session,validItems=s.items.filter(it=>byId[it.id]),t=totals(s),categories=scoreBreakdown(s,q=>q.category),concepts=scoreBreakdown(s,q=>q.tested_concept),
+function results(){screen='results';setPageTitle('Results');const s=p.session,validItems=s.items.filter(it=>byId[it.id]),t=totals(s),categories=scoreBreakdown(s,q=>q.category),concepts=scoreBreakdown(s,q=>q.tested_concept),
 skills=studySkillStats(validItems.map(it=>({...it,study_skill:byId[it.id].study_skill})),it=>({
     correct:Number(it.locked&&!!it.correct),answered:Number(it.locked),
 })),focus=s.items.map((it,i)=>({it,i,q:byId[it.id]})).filter(({it,q})=>q&&(it.locked&&!it.correct||p.questions[q.question_id]?.marked));
@@ -804,15 +854,15 @@ function sessionHistory(){
     return `<section class="mt"><h3>Session history</h3><ol class="history-list">${view([0,10])}</ol>
         ${recent.length>10?`<details><summary>Earlier sessions (${recent.length-10})</summary><ol class="history-list">${view([10,recent.length-10])}</ol></details>`:''}</section>`;
 }
-function progress(){screen='progress';const stats=Object.values(p.questions),n=stats.reduce((a,s)=>a+s.times_answered,0),c=stats.reduce((a,s)=>a+s.correct_count,0);root.innerHTML=`<section class="summary"><p class="eyebrow">Your local record</p><h1>Keep your progress.</h1><p class="muted">${n} answered attempts · ${n?Math.round(100*c/n):0}% correct. Browser data does not automatically sync between devices or site addresses.</p><div class="card"><div class="row"><button id="export">Export progress</button>${localStorage.getItem(LEGACY_KEY)?'<button id="legacy-export">Export previous combined progress</button>':''}<label class="file-label">Import progress<input id="import" type="file" accept=".json,application/json"></label><button id="reset">Reset progress</button></div><p class="fine mt">Export before changing browsers, moving to a hosted URL, or clearing browser storage. Import replaces this browser’s progress only after confirmation.</p>${skillReport(studySkillStats(bank,q=>{
+function progress(){screen='progress';setPageTitle('Your progress');const stats=Object.values(p.questions),n=stats.reduce((a,s)=>a+s.times_answered,0),c=stats.reduce((a,s)=>a+s.correct_count,0);root.innerHTML=`<section class="summary"><p class="eyebrow">Your local record</p><h1>Keep your progress.</h1><p class="muted">${n} answered attempts · ${n?Math.round(100*c/n):0}% correct. Browser data does not automatically sync between devices or site addresses.</p><div class="card"><div class="row"><button id="export">Export progress</button>${localStorage.getItem(LEGACY_KEY)?'<button id="legacy-export">Export previous combined progress</button>':''}<label class="file-label">Import progress<input id="import" type="file" accept=".json,application/json"></label><button id="reset">Reset progress</button></div><p class="fine mt">Export before changing browsers, moving to a hosted URL, or clearing browser storage. Import replaces this browser’s progress only after confirmation.</p>${skillReport(studySkillStats(bank,q=>{
     const row=p.questions[q.question_id];
     return row?{correct:row.correct_count,answered:row.times_answered}:null;
 }))}${lectureReport()}${sessionHistory()}<h3 class="mt">Concept practice</h3>${Object.entries(p.concepts).map(([k,v])=>`<p class="fine">${esc(k)} · ${v.correct} correct / ${v.correct+v.incorrect} answered</p>`).join('')||'<p class="fine">Your first session will appear here.</p>'}</div></section>`;
- document.querySelectorAll('[data-drill-lecture]').forEach(btn=>btn.onclick=()=>{
+ document.querySelectorAll('[data-drill-lecture]').forEach(btn=>btn.onclick=async ()=>{
     const lectureId=btn.dataset.drillLecture;
     const pool=bank.filter(q=>q.collection===lectureId);
     if(!pool.length)return;
-    if(p.session&&!p.session.complete&&!confirm('Start a new session? Your scored progress is kept, but the unfinished session will be replaced.'))return;
+    if(p.session&&!p.session.complete&&!(await confirmDialog('Start a new session?','Your scored progress is kept, but the unfinished session will be replaced.','Start session')))return;
     if(combinedMode){
         const matchingCases=new Set(pool.filter(q=>q.case_id).map(q=>q.case_id));
         const pools=STUDY_SECTIONS.map(section=>bank.filter(q=>q.studySection===section.id&&(q.collection===lectureId||matchingCases.has(q.case_id))));
@@ -822,7 +872,7 @@ function progress(){screen='progress';const stats=Object.values(p.questions),n=s
     }
     save();resetZoom();quiz();window.scrollTo(0,0);
  });
- bind('legacy-export',()=>{try{download('endocrine-previous-combined-progress.json',JSON.parse(localStorage.getItem(LEGACY_KEY)));}catch{toast('Previous progress could not be read.');}});bind('export',()=>download(CONFIG.exportName,p));bind('reset',()=>{if(confirm('Reset all local progress, sessions, flags, and review decisions? Source images and questions will not change.')){storageLocked=false;p=empty();if(CONFIG.id==='pathology')p.supplementaryProgressImported=true;save();progress();}});$('#import').onchange=async e=>{try{let f=e.target.files[0];if(!f)return;if(f.size>5e6)throw Error('File is too large.');let incoming=validateImport(JSON.parse(await f.text()),bank,caseMode?cases:[],retired);if(confirm('Replace this browser’s progress with this export?')){storageLocked=false;p=incoming;reconcileFlags(p,remediation);save();progress();toast('Progress imported.');}}catch(e){toast(e.message);}};
+ bind('legacy-export',()=>{try{download('endocrine-previous-combined-progress.json',JSON.parse(localStorage.getItem(LEGACY_KEY)));}catch{toast('Previous progress could not be read.');}});bind('export',()=>download(CONFIG.exportName,p));bind('reset',async ()=>{if(await confirmDialog('Reset local progress?','Reset all local progress, sessions, flags, and review decisions? Source images and questions will not change.','Reset progress')){storageLocked=false;p=empty();if(CONFIG.id==='pathology')p.supplementaryProgressImported=true;save();progress();}});$('#import').onchange=async e=>{try{let f=e.target.files[0];if(!f)return;if(f.size>5e6)throw Error('File is too large.');let incoming=validateImport(JSON.parse(await f.text()),bank,caseMode?cases:[],retired);if(await confirmDialog('Import progress file?','Replace this browser’s progress with this export?','Import progress')){storageLocked=false;p=incoming;reconcileFlags(p,remediation);save();progress();toast('Progress imported.');}}catch(e){toast(e.message);}finally{e.target.value='';}};
 }
 
 const reviewPageSize=48;
@@ -845,6 +895,7 @@ function applyReviewDecision(sourceId,action){
 
 async function review(page=0){
  screen='review';
+ setPageTitle('Source review');
  root.innerHTML='<p class="notice">Loading source review…</p>';
  const loading=root.firstElementChild;
  try{await getManifest();}
@@ -1115,4 +1166,4 @@ try{
             .then(entries=>applyNavCounts(Object.fromEntries(entries)));
     });
  }
-bind('home',()=>{home();window.scrollTo(0,0);});bind('review',()=>{review();window.scrollTo(0,0);});bind('progress',()=>{progress();window.scrollTo(0,0);});home();}catch(e){root.innerHTML=`<div class="notice warning"><h2>The quiz could not load</h2><p>${esc(e.message)}</p><p>Use Start Quiz.command or serve this folder locally. Do not open index.html directly with a file URL.</p></div>`;}
+bind('home',()=>{home();window.scrollTo(0,0);});bind('review',()=>{review();window.scrollTo(0,0);});bind('progress',()=>{progress();window.scrollTo(0,0);});bind('theme-toggle',toggleTheme);home();}catch(e){root.innerHTML=`<div class="notice warning"><h2>The quiz could not load</h2><p>${esc(e.message)}</p><p>Use Start Quiz.command or serve this folder locally. Do not open index.html directly with a file URL.</p></div>`;}

@@ -21,8 +21,10 @@ function publishPath(asset) {
         const input = path.join(root, asset);
         const sourceSize = fs.statSync(input).size;
         const convert = asset.endsWith('.png') || asset.startsWith('assets/originals/') || sourceSize > maxImageBytes;
-        const key = createHash('sha256').update(asset).digest('hex');
-        const output = convert ? `assets/zoom/${key}.webp` : asset;
+        const key = createHash('sha256').update(asset).digest('hex').slice(0, 24);
+        const tier = convert || asset.startsWith('assets/zoom/') ? 'zoom' : 'display';
+        // Always emit opaque hash-only filenames in dist/ so clinical/diagnosis slugs never leak in published URLs.
+        const output = `assets/${tier}/${key}.webp`;
         assets.set(asset, {input, output, convert});
     }
     return assets.get(asset).output;
