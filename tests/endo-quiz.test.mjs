@@ -268,7 +268,11 @@ test('combinedSession keeps every multi-question clinical case contiguous and ne
 
 test('NotebookLM Hub parses fenced JSON and plain-text MCQs into engine-compatible questions', () => {
     assert.equal(DEFAULT_NOTEBOOK_URL, 'https://notebooklm.link.google/xMisacWgpUIP');
-    assert.ok(DEFAULT_PROMPTS.some(pr => pr.lecture === 'E7' && pr.prompt.includes('Objective 7')));
+    assert.equal(DEFAULT_PROMPTS.length, 12, `expected 12 pre-loaded NotebookLM prompts, got ${DEFAULT_PROMPTS.length}`);
+    for (const code of ['EE1', 'EE2', 'EE3', 'EE4', 'EE5', 'EE6', 'EE7', 'EE8', 'EE9']) {
+        assert.ok(DEFAULT_PROMPTS.some(pr => pr.lecture === code && pr.prompt.length > 5000), `missing full Studio prompt for ${code}`);
+    }
+    assert.equal(DEFAULT_PROMPTS.filter(pr => pr.group === 'cumulative').length, 3);
     const wrapped = buildJsonImportPrompt(DEFAULT_PROMPTS[0].prompt, 12);
     assert.match(wrapped, /generate 12 nonoverlapping/i);
     assert.match(wrapped, /choice_rationales/);

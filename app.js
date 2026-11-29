@@ -549,7 +549,7 @@ function combinedHome() {
     });
 }
 
-let notebookDecks=[],notebookCustomPrompts=[],notebookUrl=DEFAULT_NOTEBOOK_URL,notebookUrlEditing=false,notebookPromptCount=10;
+let notebookDecks=[],notebookCustomPrompts=[],notebookUrl=DEFAULT_NOTEBOOK_URL,notebookUrlEditing=false,notebookPromptCount=10,notebookPromptFilter='all';
 function loadNotebookState(){
     try{const d=JSON.parse(localStorage.getItem(NOTEBOOK_STORAGE.decks)||'[]');notebookDecks=Array.isArray(d)?d:[];}catch{notebookDecks=[];}
     try{const cp=JSON.parse(localStorage.getItem(NOTEBOOK_STORAGE.prompts)||'[]');notebookCustomPrompts=Array.isArray(cp)?cp:[];}catch{notebookCustomPrompts=[];}
@@ -565,6 +565,12 @@ function notebookHome(){
     screen='home';
     setPageTitle('');
     const allPrompts=[...DEFAULT_PROMPTS,...notebookCustomPrompts];
+    const shownPrompts=allPrompts.filter(pr=>{
+        if(notebookPromptFilter==='cumulative')return pr.group==='cumulative';
+        if(notebookPromptFilter==='lecture')return pr.group==='lecture';
+        if(notebookPromptFilter==='custom')return !pr.builtin;
+        return true;
+    });
     const totalQs=bank.length;
     root.innerHTML=`<section class="summary notebook-hub">
         <p class="eyebrow">${esc(CONFIG.eyebrow)}</p>
@@ -620,11 +626,19 @@ function notebookHome(){
 
         <div class="card mt">
             <div class="row spread">
-                <div><h2 class="no-margin">NotebookLM Studio Prompt Library</h2><p class="fine no-margin">Use <strong>Copy Studio Prompt</strong> for NotebookLM Studio’s native Quiz box, or <strong>Copy JSON Import Prompt</strong> in NotebookLM Chat to paste questions straight back here.</p></div>
+                <div><h2 class="no-margin">NotebookLM Studio Prompt Library</h2><p class="fine no-margin">All 11 Studio prompts from your Endocrine notebook (<code>EE1–EE9</code> + both 20-Q cumulative reviews) plus your reusable template. Use <strong>Copy Studio Prompt</strong> for NotebookLM Studio, or <strong>Copy JSON Import Prompt</strong> in NotebookLM Chat to paste questions straight back here.</p></div>
                 <div class="row"><label for="nb-json-count" class="no-margin">JSON Qs</label><select id="nb-json-count" style="width:auto">${[5,10,15,20].map(n=>`<option value="${n}" ${n===notebookPromptCount?'selected':''}>${n}</option>`).join('')}</select></div>
             </div>
+            <div class="filter-pills" role="group" aria-label="Filter NotebookLM prompts">
+                ${[
+                    ['all',`All (${allPrompts.length})`],
+                    ['cumulative',`Cumulative & Template (${allPrompts.filter(x=>x.group==='cumulative').length})`],
+                    ['lecture',`EE1–EE9 Lectures (${allPrompts.filter(x=>x.group==='lecture').length})`],
+                    ...(notebookCustomPrompts.length?[['custom',`Custom (${notebookCustomPrompts.length})`]]:[]),
+                ].map(([val,label])=>`<button type="button" data-nb-pfilter="${val}" aria-pressed="${notebookPromptFilter===val}">${label}</button>`).join('')}
+            </div>
             <div class="nb-prompt-list mt">
-                ${allPrompts.map((pr,idx)=>{
+                ${shownPrompts.map((pr,idx)=>{
                     const studioId=`nb-studio-${idx}`;
                     const jsonId=`nb-json-${idx}`;
                     return `<article class="nb-prompt-card">
@@ -702,6 +716,7 @@ function notebookHome(){
     bind('nb-resume',()=>{resetZoom();quiz();window.scrollTo({top:0,left:0,behavior:'instant'});});
     const countSel=$('#nb-json-count');
     if(countSel)countSel.onchange=()=>{notebookPromptCount=Number(countSel.value)||10;notebookHome();};
+    root.querySelectorAll('[data-nb-pfilter]').forEach(btn=>btn.onclick=()=>{notebookPromptFilter=btn.dataset.nbPfilter;notebookHome();});
 
     const rawBox=$('#nb-import-raw'), statusEl=$('#nb-parse-status');
     const previewParse=()=>{
