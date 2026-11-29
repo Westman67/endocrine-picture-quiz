@@ -924,6 +924,78 @@ dialog img { max-width: 100%; max-height: 75vh; object-fit: contain; }
 
 .report-list { font-size: 13px; line-height: 1.6; }
 .report-list a { color: var(--green); }
+
+/* NotebookLM Hub & Copy-Button feedback */
+.notebook-hub { max-width: 920px; }
+.nb-deck-list, .nb-prompt-list { display: grid; gap: 14px; }
+.nb-deck-card, .nb-prompt-card {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px 18px;
+  background: var(--surface-soft);
+}
+.nb-deck-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.nb-card-title { margin: 6px 0 4px; font-size: 16px; color: var(--ink-strong); }
+.prompt-preview {
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12.5px;
+  line-height: 1.55;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  max-height: 360px;
+  overflow: auto;
+}
+.copy-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+.copy-button {
+  min-inline-size: 44px;
+  min-block-size: 40px;
+}
+.copy-button[data-copied] {
+  border-color: var(--correct-border);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--correct-border) 35%, transparent);
+}
+.copy-button[data-failed] {
+  border-color: var(--wrong-border);
+}
+.copy-tip {
+  position: absolute;
+  inset-block-end: calc(100% + 6px);
+  inset-inline-start: 50%;
+  transform: translateX(-50%);
+  padding: 4px 9px;
+  border-radius: 8px;
+  background: var(--nav-active-bg);
+  color: var(--nav-active-ink);
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity .15s ease;
+  z-index: 20;
+}
+.copy-button[data-copied] + .copy-tip,
+.copy-button[data-failed] + .copy-tip {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .copy-tip { transition: opacity .08s linear; }
+}
 .sr-only:where(:not(:focus-within, :active)) {
   position: absolute !important;
   width: 1px !important;

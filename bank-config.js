@@ -64,9 +64,23 @@ export const COMBINED = {
     homeUrl: '?bank=combined',
 };
 
+export const NOTEBOOK = {
+    id: 'notebook',
+    progressKey: 'endocrine-notebook-quiz-v1',
+    preferencesKey: 'endocrine-notebook-preferences-v1',
+    exportName: 'endocrine-notebook-progress.json',
+    title: 'Endocrine · NotebookLM Hub',
+    brand: 'NOTEBOOKLM HUB',
+    eyebrow: 'Endocrine · NotebookLM Hub',
+    description: 'Copy tailored NotebookLM Studio Quiz prompts, launch your Endocrine notebook, and import NotebookLM quizzes to study offline in Learn or Exam mode.',
+    footer: 'Endocrine · NotebookLM Hub · Local quiz importer',
+    homeUrl: '?bank=notebook',
+};
+
 export function resolveBankConfig(search = '') {
     const params = new URLSearchParams(search);
     const bank = params.get('bank');
+    if (bank === NOTEBOOK.id) return NOTEBOOK;
     if (bank === CLINICAL_CASES.id || (bank === 'pathology' && params.get('mode') === 'cases')) return CLINICAL_CASES;
     if (bank === COMBINED.id) return COMBINED;
     if (bank === PHARMACOLOGY.id) return PHARMACOLOGY;

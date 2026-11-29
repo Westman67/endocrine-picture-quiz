@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { empty, filtered, session, see, answer, override, totals, canReveal, validateImport, ordered, caseSession, allCasesSession, combinedSession, CONTENT_CATEGORIES } from '../engine.js';
-import { BANKS, CLINICAL_CASES, PHARMACOLOGY, COMBINED, STUDY_SECTIONS, resolveBankConfig } from '../bank-config.js';
+import { BANKS, CLINICAL_CASES, PHARMACOLOGY, COMBINED, NOTEBOOK, STUDY_SECTIONS, resolveBankConfig } from '../bank-config.js';
+import { DEFAULT_NOTEBOOK_URL, DEFAULT_PROMPTS, buildJsonImportPrompt, parseNotebookQuizInput, toAppQuestions } from '../notebook.js';
 
 const base = path.resolve(import.meta.dirname, '..');
 const physBankPayload = JSON.parse(fs.readFileSync(path.join(base, 'data/physiology/question-bank.json'), 'utf8'));
@@ -30,14 +31,16 @@ test('4-section Endocrine bank config resolves cleanly with isolated storage key
     assert.equal(resolveBankConfig('?bank=pharmacology').id, 'pharmacology');
     assert.equal(resolveBankConfig('?bank=clinical-cases').id, 'clinical-cases');
     assert.equal(resolveBankConfig('?bank=combined').id, 'combined');
+    assert.equal(resolveBankConfig('?bank=notebook').id, 'notebook');
     const keys = new Set([
         BANKS.physiology.progressKey,
         BANKS.pathology.progressKey,
         PHARMACOLOGY.progressKey,
         CLINICAL_CASES.progressKey,
         COMBINED.progressKey,
+        NOTEBOOK.progressKey,
     ]);
-    assert.equal(keys.size, 5);
+    assert.equal(keys.size, 6);
     for (const k of keys) assert.match(k, /^endocrine-/);
 });
 
@@ -261,4 +264,57 @@ test('combinedSession keeps every multi-question clinical case contiguous and ne
             );
         }
     }
+});
+
+test('NotebookLM Hub parses fenced JSON and plain-text MCQs into engine-compatible questions', () => {
+    assert.equal(DEFAULT_NOTEBOOK_URL, 'https://notebooklm.link.google/xMisacWgpUIP');
+    assert.ok(DEFAULT_PROMPTS.some(pr => pr.lecture === 'E7' && pr.prompt.includes('Objective 7')));
+    const wrapped = buildJsonImportPrompt(DEFAULT_PROMPTS[0].prompt, 12);
+    assert.match(wrapped, /generate 12 nonoverlapping/i);
+    assert.match(wrapped, /choice_rationales/);
+
+    const fencedJson = 'Here are your questions:\n```json\n' + JSON.stringify([
+        {
+            stem: 'A 3-year-old child with familial AVP deficiency undergoes hypertonic saline copeptin testing. Which result confirms central AVP deficiency?',
+            options: ['Baseline copeptin >21.4 pmol/L', 'Stimulated copeptin <4.9 pmol/L', 'Stimulated copeptin >4.9 pmol/L', 'Unchanged serum osmolality <270 mOsm/kg'],
+            correct_index: 1,
+            explanation: 'Step 1. Hypertonic saline raises serum Na+ >150 mmol/L to maximally stimulate AVP/copeptin. Step 2. Stimulated copeptin <4.9 pmol/L confirms AVP deficiency.',
+            choice_rationales: [
+                'Baseline copeptin >21.4 pmol/L diagnoses nephrogenic AVP resistance without stimulation.',
+                'Correct: stimulated copeptin below 4.9 pmol/L confirms central AVP deficiency.',
+                'Stimulated copeptin >4.9 pmol/L indicates primary polydipsia with intact neurohypophysis.',
+                'Hypertonic saline raises serum osmolality above 300 mOsm/kg rather than keeping it <270.',
+            ],
+            tested_concept: 'Copeptin diagnostic thresholds',
+            study_skill: 'interpretation',
+        },
+    ]) + '\n```';
+    const jsonRes = parseNotebookQuizInput(fencedJson);
+    assert.equal(jsonRes.format, 'json');
+    assert.equal(jsonRes.questions.length, 1);
+
+    const plainText = `
+1. Which modification converts native vasopressin into desmopressin (DDAVP) with selective V2 agonism?
+A) Replacing L-Arg8 with D-Arg8
+B) Adding a C-terminal disulfide bridge
+C) Removing the proline at position 7
+D) Substituting phenylalanine at position 1
+Answer: A
+Explanation: Substituting D-Arg8 confers selective V2 agonism while Cys1 deamination extends half-life to ~12 hours.
+`;
+    const textRes = parseNotebookQuizInput(plainText);
+    assert.equal(textRes.format, 'text');
+    assert.equal(textRes.questions.length, 1);
+    assert.equal(textRes.questions[0].correct_index, 0);
+
+    const appQs = toAppQuestions([...jsonRes.questions, ...textRes.questions], { deckId: 'test1', title: 'E7 Notebook Set', collection: 'E7' });
+    assert.equal(appQs.length, 2);
+    const p = empty();
+    const s = session(appQs, 'learn', 'all');
+    const q0 = appQs.find(q => q.question_id === s.items[0].id);
+    s.items[0].draft = q0.correct_index;
+    assert.ok(answer(p, q0, s.items[0]));
+    p.session = s;
+    assert.deepEqual(validateImport(JSON.parse(JSON.stringify(p)), appQs), p);
+    assert.throws(() => parseNotebookQuizInput('   '), /Paste NotebookLM/);
 });
