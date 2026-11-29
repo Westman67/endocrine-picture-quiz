@@ -736,7 +736,7 @@ function notebookHome(){
 
     const doImport=mode=>{
         const res=previewParse();
-        if(!res){toast('Paste valid NotebookLM JSON or numbered A–D questions first.');return;}
+        if(!res){toast(statusEl?.textContent||'Paste valid NotebookLM JSON or numbered A–D questions first.');return;}
         const lecture=($('#nb-deck-lecture')?.value||'Notebook').trim()||'Notebook';
         const title=($('#nb-deck-title')?.value||'').trim()||`${lecture} NotebookLM Set (${res.questions.length} Qs)`;
         const deckId=`${Date.now().toString(36)}-${Math.random().toString(36).slice(2,6)}`;

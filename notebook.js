@@ -149,8 +149,9 @@ export function buildJsonImportPrompt(studioPrompt, count = 10) {
 ---
 OUTPUT FORMAT FOR ENDOCRINE QUIZ APP IMPORT (RETURN ONLY VALID JSON):
 Now generate ${n} nonoverlapping NBME-style single-best-answer questions strictly following the objectives and quality rules above. Avoid dual-statement ("Statement 1 / Statement 2") items and avoid "Which of the following is INCORRECT?" stems.
+CRITICAL JSON RULES: Output ONLY a valid JSON array inside a \`\`\`json code block. Do NOT include citation numbers or brackets (like [1], [2]) anywhere inside or after JSON values. Use standard straight double quotes (") only and no trailing commas.
 
-Return ONLY a valid JSON array inside a \`\`\`json code block, with each object containing:
+Each object in the JSON array must contain:
 - "stem": string (complete self-contained clinical vignette or mechanistic question)
 - "options": array of exactly 4 parallel, balanced-length answer choices (strings, no leading A/B/C/D labels)
 - "correct_index": integer 0, 1, 2, or 3 (vary evenly across questions)
@@ -164,6 +165,117 @@ function cleanOptionText(text) {
     return String(text || '').replace(/^\s*(?:\(?[A-E]\)|[A-E][.):-])\s+/i, '').trim();
 }
 
+function sanitizeJsonString(raw) {
+    let s = String(raw || '')
+        .replace(/^\uFEFF/, '')
+        .replace(/[\u200B-\u200D\u2060]/g, '')
+        .replace(/^\s*json\s*\n/i, '')
+        .trim();
+
+    // State-aware pass: escape raw control characters inside JSON strings and strip
+    // NotebookLM citation pills/numbers (e.g. [1], [1, 2], or stray digits) sitting outside strings.
+    let out = '';
+    let inStr = false;
+    let esc = false;
+    let lastNonWsOutside = '';
+    for (let i = 0; i < s.length; i++) {
+        const ch = s[i];
+        if (inStr) {
+            if (esc) {
+                out += ch;
+                esc = false;
+            } else if (ch === '\\') {
+                out += ch;
+                esc = true;
+            } else if (ch === '"') {
+                out += ch;
+                inStr = false;
+                lastNonWsOutside = '"';
+            } else if (ch === '\n') {
+                out += '\\n';
+            } else if (ch === '\r') {
+                // drop bare CR inside string
+            } else if (ch === '\t') {
+                out += '\\t';
+            } else {
+                out += ch;
+            }
+            continue;
+        }
+        if (ch === '"' || ch === '\u201C' || ch === '\u201D') {
+            out += '"';
+            inStr = true;
+            continue;
+        }
+        // Strip NotebookLM citation brackets like [1] or [1, 2] immediately following a closed value
+        if (ch === '[' && (lastNonWsOutside === '"' || lastNonWsOutside === '}' || lastNonWsOutside === ']')) {
+            const rest = s.slice(i);
+            const citeMatch = rest.match(/^\[\s*\d+(?:\s*[-,–]\s*\d+)*\s*\]/);
+            if (citeMatch) {
+                i += citeMatch[0].length - 1;
+                continue;
+            }
+        }
+        // Strip bare NotebookLM superscript citation digits glued after a closed string/brace/bracket before comma/close
+        if (/\d/.test(ch) && (lastNonWsOutside === '"' || lastNonWsOutside === '}' || lastNonWsOutside === ']')) {
+            const rest = s.slice(i);
+            const bareCite = rest.match(/^\d+(?:\s*,\s*\d+)*(?=\s*[,}\]\r\n])/);
+            if (bareCite) {
+                i += bareCite[0].length - 1;
+                continue;
+            }
+        }
+        out += ch;
+        if (!/\s/.test(ch)) lastNonWsOutside = ch;
+    }
+    // Remove trailing commas before ] or }
+    out = out.replace(/,\s*([}\]])/g, '$1');
+    return out;
+}
+
+function extractBalancedObjects(sanitized) {
+    // Recover complete top-level {...} objects even if NotebookLM truncated the final item.
+    const objs = [];
+    let inStr = false;
+    let esc = false;
+    let depth = 0;
+    let start = -1;
+    for (let i = 0; i < sanitized.length; i++) {
+        const ch = sanitized[i];
+        if (inStr) {
+            if (esc) esc = false;
+            else if (ch === '\\') esc = true;
+            else if (ch === '"') inStr = false;
+            continue;
+        }
+        if (ch === '"') {
+            inStr = true;
+            continue;
+        }
+        if (ch === '{') {
+            if (depth === 0) start = i;
+            depth++;
+        } else if (ch === '}') {
+            depth--;
+            if (depth === 0 && start >= 0) {
+                const slice = sanitized.slice(start, i + 1);
+                try {
+                    const obj = JSON.parse(slice);
+                    if (obj && typeof obj === 'object' && (obj.stem || obj.question || obj.prompt)) {
+                        objs.push(obj);
+                    }
+                } catch {
+                    // skip broken object
+                }
+                start = -1;
+            } else if (depth < 0) {
+                depth = 0;
+            }
+        }
+    }
+    return objs;
+}
+
 function extractJsonCandidates(raw) {
     const candidates = [];
     const fenceRegex = /```(?:json)?\s*([\s\S]*?)```/gi;
@@ -171,14 +283,21 @@ function extractJsonCandidates(raw) {
     while ((match = fenceRegex.exec(raw)) !== null) {
         candidates.push(match[1].trim());
     }
+    // Also handle unclosed ```json fence (when NotebookLM truncates mid-response)
+    const openFence = raw.match(/```(?:json)?\s*([\s\S]+)$/i);
+    if (openFence && !candidates.length) {
+        candidates.push(openFence[1].trim());
+    }
     const trimmed = raw.trim();
-    if (trimmed.startsWith('[') || trimmed.startsWith('{')) {
+    if (trimmed.startsWith('[') || trimmed.startsWith('{') || /^json\s*\n/i.test(trimmed)) {
         candidates.push(trimmed);
     } else {
         const firstBracket = trimmed.indexOf('[');
         const lastBracket = trimmed.lastIndexOf(']');
         if (firstBracket >= 0 && lastBracket > firstBracket) {
             candidates.push(trimmed.slice(firstBracket, lastBracket + 1));
+        } else if (firstBracket >= 0) {
+            candidates.push(trimmed.slice(firstBracket));
         }
         const firstBrace = trimmed.indexOf('{');
         const lastBrace = trimmed.lastIndexOf('}');
@@ -189,14 +308,19 @@ function extractJsonCandidates(raw) {
     return candidates;
 }
 
-function resolveCorrectIndex(rawItem, options) {
-    if (Number.isInteger(rawItem.correct_index) && rawItem.correct_index >= 0 && rawItem.correct_index < options.length) {
-        return rawItem.correct_index;
+function resolveCorrectIndex(rawItem, options, rawOpts = []) {
+    for (const key of ['correct_index', 'answer_index', 'correctIndex', 'answerIndex']) {
+        const val = rawItem[key];
+        if (Number.isInteger(val) && val >= 0 && val < options.length) return val;
+        if (typeof val === 'string' && /^\d+$/.test(val.trim())) {
+            const n = Number(val.trim());
+            if (n >= 0 && n < options.length) return n;
+        }
     }
-    if (Number.isInteger(rawItem.answer_index) && rawItem.answer_index >= 0 && rawItem.answer_index < options.length) {
-        return rawItem.answer_index;
-    }
-    const ans = String(rawItem.correct_answer ?? rawItem.answer ?? rawItem.correct ?? '').trim();
+    const flaggedIdx = rawOpts.findIndex(o => o && typeof o === 'object' && (o.isCorrect === true || o.is_correct === true || o.correct === true));
+    if (flaggedIdx >= 0 && flaggedIdx < options.length) return flaggedIdx;
+
+    const ans = String(rawItem.correct_answer ?? rawItem.correctAnswer ?? rawItem.correct_option ?? rawItem.correctOption ?? rawItem.answer ?? rawItem.correct ?? '').trim();
     if (!ans) return -1;
     const letterMatch = ans.match(/^\(?([A-E])\)?(?:[.):-\s]|$)/i);
     if (letterMatch) {
@@ -216,12 +340,13 @@ function resolveCorrectIndex(rawItem, options) {
 
 function normalizeParsedItem(rawItem, idx, warnings) {
     const stem = String(rawItem.stem || rawItem.question || rawItem.prompt || '').trim();
-    const rawOpts = Array.isArray(rawItem.options)
-        ? rawItem.options
-        : Array.isArray(rawItem.choices)
-            ? rawItem.choices
+    const rawSource = rawItem.options ?? rawItem.choices ?? rawItem.answerOptions;
+    const rawOpts = Array.isArray(rawSource)
+        ? rawSource
+        : (rawSource && typeof rawSource === 'object')
+            ? Object.values(rawSource)
             : [];
-    const options = rawOpts.map(o => cleanOptionText(typeof o === 'string' ? o : (o?.text || o?.label || ''))).filter(Boolean);
+    const options = rawOpts.map(o => cleanOptionText(typeof o === 'string' ? o : (o?.text || o?.label || o?.option || ''))).filter(Boolean);
     if (!stem) {
         warnings.push(`Skipped item #${idx + 1}: missing question stem.`);
         return null;
@@ -230,18 +355,18 @@ function normalizeParsedItem(rawItem, idx, warnings) {
         warnings.push(`Skipped item #${idx + 1}: expected 2–5 options, found ${options.length}.`);
         return null;
     }
-    const correctIndex = resolveCorrectIndex(rawItem, options);
+    const correctIndex = resolveCorrectIndex(rawItem, options, rawOpts);
     if (correctIndex < 0) {
         warnings.push(`Skipped item #${idx + 1}: could not determine correct answer.`);
         return null;
     }
-    const explanation = String(rawItem.explanation || rawItem.rationale || '').trim()
+    const explanation = String(rawItem.explanation || rawItem.rationale || rawItem.hint || '').trim()
         || `The keyed answer is ${options[correctIndex]}. Review the NotebookLM source for the full mechanistic breakdown.`;
     const rawRats = Array.isArray(rawItem.choice_rationales)
         ? rawItem.choice_rationales
         : Array.isArray(rawItem.rationales)
             ? rawItem.rationales
-            : [];
+            : rawOpts.map(o => (o && typeof o === 'object' ? (o.rationale || o.explanation || '') : ''));
     const choiceRationales = options.map((opt, i) => {
         const candidate = String(rawRats[i] || '').trim();
         if (candidate.length >= 20 && candidate !== explanation) return candidate;
@@ -328,30 +453,46 @@ export function parseNotebookQuizInput(raw) {
 
     const warnings = [];
     for (const candidate of extractJsonCandidates(text)) {
-        try {
-            const data = JSON.parse(candidate);
-            const list = Array.isArray(data)
-                ? data
-                : Array.isArray(data?.questions)
-                    ? data.questions
-                    : Array.isArray(data?.items)
-                        ? data.items
-                        : null;
-            if (list && list.length) {
-                const questions = list
-                    .map((entry, idx) => normalizeParsedItem(entry, idx, warnings))
-                    .filter(Boolean);
-                if (questions.length) return { format: 'json', questions, warnings };
+        const cleaned = sanitizeJsonString(candidate);
+        for (const attempt of [candidate, cleaned]) {
+            try {
+                const data = JSON.parse(attempt);
+                const list = Array.isArray(data)
+                    ? data
+                    : Array.isArray(data?.questions)
+                        ? data.questions
+                        : Array.isArray(data?.items)
+                            ? data.items
+                            : (data && typeof data === 'object' && (data.stem || data.question))
+                                ? [data]
+                                : null;
+                if (list && list.length) {
+                    const questions = list
+                        .map((entry, idx) => normalizeParsedItem(entry, idx, warnings))
+                        .filter(Boolean);
+                    if (questions.length) return { format: 'json', questions, warnings };
+                }
+            } catch {
+                // Try repaired candidate or object recovery
             }
-        } catch {
-            // Try next candidate or plain-text parser
+        }
+        // Fallback: recover complete question objects from partially truncated or noisy JSON
+        const recovered = extractBalancedObjects(cleaned);
+        if (recovered.length) {
+            const questions = recovered
+                .map((entry, idx) => normalizeParsedItem(entry, idx, warnings))
+                .filter(Boolean);
+            if (questions.length) {
+                warnings.push(`Recovered ${questions.length} complete question(s) from repaired/partial JSON.`);
+                return { format: 'json', questions, warnings };
+            }
         }
     }
 
     const plain = parsePlainTextMcqs(text, warnings);
     if (plain.length) return { format: 'text', questions: plain, warnings };
 
-    throw Error('Could not parse any valid questions. Paste either a JSON array (from "Copy JSON Import Prompt") or numbered A–D questions with an "Answer:" line.');
+    throw Error('Could not parse any valid questions. Paste either NotebookLM JSON (from "Copy JSON Import Prompt") or numbered A–D questions with an "Answer:" line.');
 }
 
 export function toAppQuestions(parsedQuestions, { deckId, title, collection = 'Notebook' }) {

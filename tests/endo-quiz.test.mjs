@@ -321,4 +321,42 @@ Explanation: Substituting D-Arg8 confers selective V2 agonism while Cys1 deamina
     p.session = s;
     assert.deepEqual(validateImport(JSON.parse(JSON.stringify(p)), appQs), p);
     assert.throws(() => parseNotebookQuizInput('   '), /Paste NotebookLM/);
+
+    // NotebookLM real-world quirks: leading "json\n", inline [1]/[1, 2] citation markers, trailing commas, truncated tail, and answerOptions/isCorrect objects
+    const noisyNotebookJson = `json
+[
+  {
+    "stem": "Which receptor mediates apical AQP2 insertion in collecting duct principal cells?",
+    "options": ["V1a receptor", "V2 receptor", "V3 receptor", "Oxytocin receptor",],
+    "correct_index": "1",
+    "explanation": "Step 1. Basolateral V2 receptors activate Gs/cAMP/PKA.
+Step 2. AQP2 channels insert into the apical membrane."[1, 2],
+    "choice_rationales": [
+      "V1a drives vascular smooth muscle constriction via Gq."[1],
+      "Correct: V2 activates Gs/cAMP/PKA to insert apical AQP2 channels."[2],
+      "V3 stimulates anterior pituitary ACTH release via Gq.",
+      "Oxytocin triggers myoepithelial contraction rather than AQP2 insertion.",
+    ],
+  },
+  {
+    "question": "Truncated second item that never finished`;
+    const repaired = parseNotebookQuizInput(noisyNotebookJson);
+    assert.equal(repaired.format, 'json');
+    assert.equal(repaired.questions.length, 1);
+    assert.equal(repaired.questions[0].correct_index, 1);
+
+    const nativeObjJson = JSON.stringify({
+        questions: [{
+            question: 'Which enzyme converts T4 to T3 in peripheral tissues?',
+            answerOptions: [
+                { text: 'Thyroid peroxidase', isCorrect: false, rationale: 'TPO iodinates thyroglobulin inside follicular colloid.' },
+                { text: 'Type II deiodinase', isCorrect: true, rationale: 'Type II deiodinase removes outer-ring iodine from T4 to form active T3.' },
+                { text: 'Aromatase', isCorrect: false, rationale: 'Aromatase converts androgens into estrogens in adipose and gonads.' },
+                { text: 'PNMT', isCorrect: false, rationale: 'PNMT methylates norepinephrine into epinephrine in the adrenal medulla.' },
+            ],
+        }],
+    });
+    const nativeParsed = parseNotebookQuizInput(nativeObjJson);
+    assert.equal(nativeParsed.questions.length, 1);
+    assert.equal(nativeParsed.questions[0].correct_index, 1);
 });
