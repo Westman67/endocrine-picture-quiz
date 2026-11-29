@@ -4882,20 +4882,20 @@
       "study_skill": "interpretation",
       "question_type": "E9 Case Review · Visual GnRH Circuit",
       "tested_concept": "Hypothalamic GnRH regulation circuit: ↑TRH from primary hypothyroidism stimulating prolactin, which lowers kisspeptin (↓kiss) to inhibit GnRH",
-      "stem": "Which set correctly identifies Hormone X, Mediator Y, and Signal Z in this hypothalamic-pituitary circuit?",
+      "stem": "In this hypothalamic-pituitary GnRH control circuit, how do Hormone X and Mediator Y explain this man's low testosterone (150 ng/dL), and which upstream factor at Signal Z can also raise Hormone X in primary hypothyroidism?",
       "options": [
-        "Hormone X = GH; Mediator Y = ↑IGF-1; Signal Z = ↑somatostatin from primary hypothyroidism",
-        "Hormone X = ACTH; Mediator Y = ↑CRH; Signal Z = ↑cortisol suppressing anterior pituitary lactotropes",
-        "Hormone X = TSH; Mediator Y = ↓dopamine; Signal Z = ↑T₄ suppressing hypothalamic GnRH pulses",
-        "Hormone X = Prolactin; Mediator Y = ↓kisspeptin; Signal Z = ↑TRH stimulating pituitary Hormone X"
+        "Prolactin lowers kisspeptin to inhibit GnRH; elevated TRH stimulates prolactin",
+        "Growth hormone raises IGF-1 to inhibit GnRH; elevated somatostatin stimulates GH",
+        "ACTH raises CRH to inhibit GnRH; elevated cortisol stimulates pituitary ACTH",
+        "TSH lowers dopamine to inhibit GnRH; elevated T₄ stimulates pituitary TSH"
       ],
-      "correct_index": 3,
-      "explanation": "Step 1. In the anterior pituitary, Hormone X is prolactin, which suppresses hypothalamic GnRH pulse generation by lowering kisspeptin signaling (Mediator Y, ↓kiss)—the same mediator reduced by high FGF21/low leptin during starvation—thereby reducing FSH/LH and causing hypogonadism. Step 2. In primary hypothyroidism, loss of thyroid feedback elevates hypothalamic TRH (Signal Z), which cross-stimulates anterior pituitary lactotropes to elevate prolactin.",
+      "correct_index": 0,
+      "explanation": "Step 1. Markedly elevated prolactin (Hormone X) inhibits hypothalamic kisspeptin (Mediator Y = ↓kisspeptin), suppressing pulsatile GnRH and pituitary LH/FSH so testicular testosterone falls. Step 2. In untreated primary hypothyroidism, loss of thyroid feedback elevates hypothalamic TRH (Signal Z = ↑TRH), which cross-stimulates pituitary lactotrophs to raise prolactin.",
       "choice_rationales": [
-        "GH and IGF-1 are not stimulated by primary hypothyroidism via TRH and do not mediate prolactin-induced GnRH suppression.",
-        "ACTH and cortisol appear separately on the lower-right Cushing/stress branch rather than the anterior pituitary prolactin pathway.",
-        "TSH does not inhibit GnRH through kisspeptin, and primary hypothyroidism features low T₄ with high TRH rather than elevated T₄.",
-        "Accurately identifies anterior pituitary prolactin (Hormone X), suppressed kisspeptin (Mediator Y), and elevated TRH (Signal Z) from primary hypothyroidism."
+        "Correct: elevated prolactin (Hormone X) lowers kisspeptin (Mediator Y) to suppress GnRH/LH/testosterone, and elevated TRH (Signal Z) stimulates prolactin in primary hypothyroidism.",
+        "Incorrect: somatostatin inhibits rather than stimulates GH, and this patient's prolactin is 300 ng/mL pointing to lactotroph excess rather than a GH/IGF-1 circuit.",
+        "Incorrect: cortisol exerts negative feedback to suppress rather than stimulate pituitary ACTH, and CRH is not the signal linking primary hypothyroidism to galactorrhea.",
+        "Incorrect: T₄ suppresses rather than stimulates TSH, and prolactin—not TSH—directly inhibits kisspeptin to cause hypogonadotropic hypogonadism."
       ],
       "visual_clues": [
         "Primary Hypothyroidism sends Signal Z upward to stimulate Anterior Pituitary Hormone X",
@@ -4933,20 +4933,20 @@
       "study_skill": "management",
       "question_type": "E9 Case Review · Diagnostics & Therapy",
       "tested_concept": "Acromegaly closed-epiphysis thickening, IGF-1 integrated index, oral glucose GH suppression test, and long-acting somatostatin analogs",
-      "stem": "Which laboratory index, dynamic confirmatory test, and medical therapy best fit this patient's anterior pituitary neoplasm?",
+      "stem": "Which screening laboratory test and dynamic confirmatory study best establish the diagnosis of acromegaly in this patient?",
       "options": [
-        "Morning serum cortisol; arginine stimulation test to confirm excess; oral cabergoline monotherapy",
-        "Serum IGF-1; oral glucose load GH suppression test plus MRI; long-acting octreotide or lanreotide",
-        "24-hour urine free GH; cosyntropin stimulation test to confirm excess; high-dose levothyroxine suppression",
-        "Serum prolactin alone; water deprivation test to confirm excess; intranasal desmopressin (DDAVP)"
+        "Random serum GH level confirmed with a water deprivation test",
+        "Serum IGF-1 level confirmed with an oral glucose GH suppression test",
+        "24-hour urinary free cortisol confirmed with high-dose dexamethasone",
+        "Serum prolactin level confirmed with a cosyntropin stimulation test"
       ],
       "correct_index": 1,
-      "explanation": "Step 1. Because adult epiphyseal plates are fused, autonomous GH secretion from a somatotrope adenoma (the second most common functional pituitary tumor after prolactinoma) thickens bone and soft tissue (acromegaly, compressing digital nerves) rather than lengthening long bones (gigantism). Step 2. Serum IGF-1 (half-life hours vs. minutes for pulsatile GH) is the most sensitive index; suspected excess is confirmed with an oral glucose load GH suppression test (deficiency uses stimulation such as arginine), pituitary MRI defines tumor extent, and long-acting somatostatin analogs (octreotide/lanreotide) suppress GH medically.",
+      "explanation": "Step 1. Because pituitary GH is pulsatile, random GH levels are unreliable; serum IGF-1 provides a stable integrated index of GH excess, and failure of GH to suppress during an oral glucose tolerance test (followed by pituitary MRI) confirms acromegaly. Step 2. Transsphenoidal surgery is first-line, while long-acting somatostatin analogs (octreotide, lanreotide) provide medical control when resection is incomplete.",
       "choice_rationales": [
-        "Stimulation tests such as arginine evaluate GH deficiency rather than excess, and somatostatin analogs—not cabergoline—are standard medical therapy for acromegaly.",
-        "Matches IGF-1 as the integrated GH index, oral glucose GH suppression plus pituitary MRI, and long-acting somatostatin analogs.",
-        "Cosyntropin evaluates adrenal reserve and levothyroxine replaces thyroid hormone rather than suppressing somatotrope adenomas.",
-        "Water deprivation and DDAVP evaluate and treat diabetes insipidus, not GH excess."
+        "Incorrect: random GH levels fluctuate widely due to pulsatile secretion, and water deprivation evaluates diabetes insipidus rather than GH excess.",
+        "Correct: screen suspected acromegaly with serum IGF-1 (integrated index of pulsatile GH) and confirm with failed GH suppression after an oral glucose load.",
+        "Incorrect: 24-hour urinary free cortisol and dexamethasone suppression evaluate Cushing syndrome rather than somatotroph GH excess.",
+        "Incorrect: prolactin and cosyntropin stimulation evaluate lactotroph excess and adrenal insufficiency rather than acromegaly."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -5132,25 +5132,25 @@
       "source_origin": "lecture",
       "category": "Questions",
       "visual_kind": "text",
-      "format_type": "matching",
+      "format_type": "vignette",
       "reasoning_order": 2,
       "study_skill": "management",
-      "question_type": "E9 Case Review · Transporters & Therapeutics",
+      "question_type": "E9 Case Review · Mechanism",
       "tested_concept": "GLUT1 (brain/RBC/placenta) & GLUT2 (pancreas/liver/kidney) vs. insulin-dependent GLUT4 (muscle/fat); why sulfonylureas/GLP-1 fail in T1DM; 24-hour glargine/detemir",
-      "stem": "Which matching set accurately answers these three clinical questions?",
+      "stem": "Which glucose transporters allow the brain, RBCs, liver, and pancreas to take up glucose independently of insulin, and why do oral sulfonylureas fail as monotherapy in type 1 diabetes?",
       "options": [
-        "GLUT4 supplies brain/RBCs; sulfonylureas act directly on muscle receptors; insulin pumps infuse 24-hour glargine",
-        "GLUT1 (brain/RBC/placenta) & GLUT2 (pancreas/liver/kidney) are insulin-independent; glargine/detemir last 24 h",
-        "GLUT2 is insulin-dependent in muscle and fat; GLP-1 agonists regenerate β-cells acutely; NPH and regular last 24 hours",
-        "Brain switches immediately to ketones on day 1; sulfonylureas replace insulin granules; detemir is a rapid mealtime bolus"
+        "GLUT1 and GLUT2 are insulin-independent; sulfonylureas require functioning β-cells to release insulin",
+        "GLUT4 is insulin-independent in brain and RBCs; sulfonylureas act directly on skeletal muscle GLUT4",
+        "GLUT2 is insulin-dependent in liver and fat; sulfonylureas block hepatic gluconeogenesis without β-cells",
+        "GLUT1 is restricted to skeletal muscle; sulfonylureas replace basal 24-hour glargine/detemir insulin"
       ],
-      "correct_index": 1,
-      "explanation": "Step 1. The Case 3 slide emphasizes insulin-independent GLUT1 (brain, red blood cells, placenta—tissues that cannot wait for insulin; brain adapts slowly to ketones) and GLUT2 (pancreas, liver, kidney) versus insulin-dependent GLUT4 (skeletal muscle and adipose tissue). Step 2. Serum glucose metabolism inside the β-cell is the primary insulin trigger (incretins modify it), so sulfonylureas (closing β-cell KATP channels) and GLP-1 agonists fail without β-cell stores; basal therapy uses 24-hour glargine (Lantus) or detemir, whereas pumps infuse short-acting insulin (so a kinked catheter triggers rapid DKA).",
+      "correct_index": 0,
+      "explanation": "Step 1. GLUT1 (brain, RBCs, placenta) and GLUT2 (pancreas, liver, kidney) transport glucose independently of insulin, whereas GLUT4 (skeletal muscle and adipose tissue) requires insulin for membrane translocation. Step 2. Sulfonylureas (binding K_ATP SUR subunits) and GLP-1 agonists stimulate endogenous β-cell insulin release and therefore fail in β-cell-depleted type 1 diabetes, which requires exogenous insulin (such as 24-hour basal glargine/detemir plus mealtime boluses).",
       "choice_rationales": [
-        "Brain and RBCs use insulin-independent GLUT1 (not GLUT4), sulfonylureas act on β-cell KATP channels, and pumps infuse short-acting insulin.",
-        "Correctly maps GLUT1/GLUT2 vs. GLUT4, explains why β-cell-dependent oral/incretin agents fail in T1DM, and identifies glargine and detemir as 24-hour basal insulins.",
-        "GLUT4 (not GLUT2) is the insulin-dependent transporter in muscle and fat, GLP-1 drugs cannot acutely replace destroyed β-cells, and glargine/detemir are the 24-hour basal insulins.",
-        "Brain adaptation to ketones requires prolonged starvation, sulfonylureas need stored β-cell insulin, and detemir is a long-acting basal insulin."
+        "Correct: GLUT1 (brain/RBC/placenta) and GLUT2 (pancreas/liver/kidney) are insulin-independent, and sulfonylureas cannot work once autoimmune destruction eliminates pancreatic β-cells.",
+        "Incorrect: GLUT4 is the insulin-dependent transporter in skeletal muscle and adipose tissue (not brain/RBCs), and sulfonylureas act on pancreatic β-cell K_ATP channels rather than muscle GLUT4.",
+        "Incorrect: GLUT2 is insulin-independent in pancreas, liver, and kidney, and sulfonylureas require intact β-cells to trigger insulin secretion rather than directly blocking gluconeogenesis.",
+        "Incorrect: GLUT1 supplies brain, RBCs, and placenta rather than skeletal muscle, and sulfonylureas cannot substitute for 24-hour basal insulin (glargine/detemir) in type 1 diabetes."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -5241,20 +5241,20 @@
       "study_skill": "management",
       "question_type": "E9 Case Review · Differential Diagnosis",
       "tested_concept": "Insulinoma (high insulin + high C-peptide) vs. exogenous insulin (low C-peptide), neuroglycopenia vs. catecholamines",
-      "stem": "What is the diagnosis, how would exogenous insulin overdose differ on labs, and what drives his two symptom clusters?",
+      "stem": "What is the most likely diagnosis in this patient, and how would laboratory results differ in surreptitious exogenous insulin overdose?",
       "options": [
-        "Insulinoma; exogenous insulin gives low C-peptide; neuroglycopenia causes confusion, catecholamines cause tremor",
-        "Exogenous insulin overdose; insulinoma shows high insulin with low C-peptide; symptoms stem from acute cortisol",
-        "Type 1 diabetes; exogenous insulin raises both insulin and C-peptide equally; palpitations stem from hypokalemia",
-        "Reactive postprandial hypoglycemia; insulinoma lowers both insulin and C-peptide; confusion reflects excess glucagon"
+        "Insulinoma; exogenous insulin overdose shows high insulin with suppressed C-peptide",
+        "Exogenous insulin overdose; insulinoma shows low insulin with suppressed C-peptide",
+        "Sulfonylurea overdose; exogenous insulin overdose shows markedly elevated C-peptide",
+        "Glucagonoma; exogenous insulin overdose shows normal glucose with elevated C-peptide"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Because C-peptide is cleaved and co-secreted 1:1 with endogenous insulin from pancreatic β-cells, fasting hypoglycemia (<50 mg/dL) with both elevated insulin and elevated C-peptide confirms endogenous hyperinsulinism (insulinoma), whereas exogenous insulin overdose yields high insulin with suppressed C-peptide. Step 2. Confusion, headache, and visual changes reflect reduced brain metabolism (neuroglycopenia), while palpitations, sweating, and tremor result from sympathetic catecholamine release.",
+      "explanation": "Step 1. Fasting hypoglycemia (<50 mg/dL) with both elevated insulin and elevated C-peptide (negative drug screen) confirms endogenous hyperinsulinemia from an insulinoma, whereas exogenous commercial insulin lacks C-peptide and suppresses endogenous β-cell secretion (high insulin, low C-peptide). Step 2. His confusion/headache/visual symptoms reflect CNS neuroglycopenia, while palpitations, sweating, and tremor reflect rapid sympathetic catecholamine release.",
       "choice_rationales": [
-        "Matches insulinoma (high endogenous insulin + high C-peptide), distinguishes exogenous insulin (low C-peptide), and separates neuroglycopenic from catecholaminergic symptoms.",
-        "Reverses insulinoma versus exogenous insulin C-peptide patterns, and cortisol is too slow to drive immediate autonomic tremor and palpitations.",
-        "Exogenous insulin contains no C-peptide, and acute palpitations reflect sympathetic catecholamines rather than hypokalemia.",
-        "Fasting morning hypoglycemia with elevated insulin and C-peptide indicates an insulinoma rather than reactive postprandial hypoglycemia."
+        "Correct: co-elevated insulin and C-peptide confirm endogenous insulinoma, whereas exogenous insulin overdose suppresses endogenous β-cells to produce high insulin with low C-peptide.",
+        "Incorrect: exogenous insulin produces low rather than elevated C-peptide, and an insulinoma secretes high (not low) insulin and C-peptide.",
+        "Incorrect: his drug screen is negative for sulfonylureas, and exogenous insulin suppresses rather than elevates endogenous C-peptide.",
+        "Incorrect: glucagonoma causes hyperglycemia rather than fasting hypoglycemia (<50 mg/dL), and exogenous insulin lowers rather than raises C-peptide."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -5393,20 +5393,20 @@
       "study_skill": "mechanism",
       "question_type": "E9 Case Review · Vitamin D, FGF23 & Calcitonin",
       "tested_concept": "Three 1α-hydroxylase activators (↑PTH, ↓Ca²⁺, ↓PO₄³⁻/↓FGF23), measuring 25-OH vitamin D, and non-essential calcitonin (post-thyroidectomy Ca²⁺ issue is parathyroid injury)",
-      "stem": "Which option correctly lists the three factors that increase renal 1α-hydroxylase, the vitamin D form measured for stores, and the clinical role of calcitonin?",
+      "stem": "Which triad of physiological signals activates renal 1α-hydroxylase to form active 1,25-(OH)₂ vitamin D, and which vitamin D metabolite is measured to assess body stores?",
       "options": [
-        "↑PTH, ↑Ca²⁺, ↑FGF23 raise 1α-hydroxylase; measure 1,25-(OH)₂D for stores; calcitonin replacement is required after thyroidectomy",
-        "↓PTH, ↑Ca²⁺, ↑PO₄³⁻ raise 1α-hydroxylase; measure 24-OH vitamin D for stores; calcitonin drives gut Ca²⁺ absorption",
-        "↑PTH, ↓Ca²⁺, ↓PO₄³⁻ (↓FGF23) raise 1α-hydroxylase; check 25-OH vit D; calcitonin is non-essential",
-        "↑Calcitonin, ↑PO₄³⁻, ↑FGF23 raise 1α-hydroxylase; measure free calcitonin for stores; FGF23 stimulates active calcitriol synthesis"
+        "Elevated PTH, low Ca²⁺, and low PO₄³⁻ (low FGF23); measure serum 25-OH vitamin D",
+        "Elevated calcitonin, high Ca²⁺, and high FGF23; measure serum 1,25-(OH)₂ vitamin D",
+        "Low PTH, high PO₄³⁻, and high Ca²⁺; measure serum 25-OH vitamin D",
+        "Elevated FGF23, low PTH, and high calcitonin; measure serum 1,25-(OH)₂ vitamin D"
       ],
-      "correct_index": 2,
-      "explanation": "Step 1. The Case 5 slide highlights three factors that increase renal 1α-hydroxylase activity to form 1,25-dihydroxyvitamin D: increased PTH, decreased serum Ca²⁺, and decreased serum PO₄³⁻ (which lowers bone-derived FGF23, removing FGF23's inhibition of 1α-hydroxylase). Step 2. Measure circulating 25-hydroxyvitamin D to assess vitamin D stores (24-hydroxylase makes an inactive metabolite); calcitonin plays a limited, non-essential role in routine human Ca²⁺ regulation, and post-thyroidectomy hypocalcemia reflects temporary parathyroid injury rather than calcitonin loss.",
+      "correct_index": 0,
+      "explanation": "Step 1. Renal 1α-hydroxylase is stimulated by three drivers: elevated PTH, low serum Ca²⁺, and low serum PO₄³⁻ (which lowers bone-derived FGF23, removing FGF23's inhibition of 1α-hydroxylase independently of PTH). Step 2. Serum 25-OH vitamin D is measured to assess vitamin D stores (not 1,25-(OH)₂D), and calcitonin is physiologically non-essential in humans (post-thyroidectomy hypocalcemia reflects parathyroid injury rather than calcitonin loss).",
       "choice_rationales": [
-        "High Ca²⁺ and high FGF23 suppress rather than raise 1α-hydroxylase, 25-OH vitamin D reflects stores, and thyroidectomy does not require calcitonin replacement.",
-        "Low PTH and high Ca²⁺ suppress 1α-hydroxylase, and 24-hydroxylase produces an inactive vitamin D metabolite.",
-        "Matches all three Case 5 1α-hydroxylase stimulators (↑PTH, ↓Ca²⁺, ↓PO₄³⁻/↓FGF23), 25-OH vitamin D store measurement, and non-essential calcitonin.",
-        "FGF23 inhibits (not stimulates) 1α-hydroxylase, and PTH rather than calcitonin promotes calcitriol synthesis."
+        "Correct: elevated PTH, hypocalcemia, and hypophosphatemia (via lower FGF23) all activate renal 1α-hydroxylase, and serum 25-OH vitamin D reflects body stores.",
+        "Incorrect: hypercalcemia and high FGF23 suppress rather than activate 1α-hydroxylase, and 25-OH vitamin D (not 1,25-(OH)₂D) is the standard store assay.",
+        "Incorrect: low PTH, hyperphosphatemia, and hypercalcemia all inhibit rather than stimulate renal 1α-hydroxylase.",
+        "Incorrect: FGF23 directly inhibits renal 1α-hydroxylase, calcitonin is non-essential, and 25-OH vitamin D is measured to assess stores."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -5445,20 +5445,20 @@
       "study_skill": "management",
       "question_type": "E9 Case Review · Thyroid Autoimmunity & Kinetics",
       "tested_concept": "Hashimoto thyroiditis, anti-TPO/anti-Tg antibodies as markers of lymphocytic injury, chronic high TSH causing goiter, and levothyroxine ~7-day half-life (recheck ~4–5 weeks)",
-      "stem": "What is the diagnosis, what do the positive thyroid antibodies represent, and when should thyroid labs be rechecked after initiating oral levothyroxine?",
+      "stem": "After initiating oral levothyroxine (T₄) for Hashimoto thyroiditis in this patient, when should thyroid labs be rechecked and why?",
       "options": [
-        "Graves disease; antibodies stimulate TSH receptors directly; recheck serum TSH the next morning after the first dose",
-        "Secondary pituitary hypothyroidism; antibodies block hypothalamic TRH release; recheck serum T₃ after 48 hours",
-        "Subacute thyroiditis; antibodies destroy pituitary thyrotropes; levothyroxine half-life is 6 hours needing TID dosing",
-        "Hashimoto thyroiditis; antibodies mark lymphocytic injury; recheck in ~4–5 weeks steady state (T₄ half-life ~7 days)"
+        "In 24–48 hours because oral T₄ has a 12-hour half-life and suppresses TSH immediately",
+        "In 4–5 weeks because oral T₄ has a ~7-day half-life requiring 4–5 half-lives to reach steady state",
+        "In 6–12 months because anti-TPO antibodies must clear completely before TSH can normalize",
+        "In 3–5 days because peripheral deiodination converts the entire T₄ dose into T₃ within 72 hours"
       ],
-      "correct_index": 3,
-      "explanation": "Step 1. High TSH (18.8 mIU/mL) with low T₄ (3.9 μg/dL), negative TSH-receptor antibody, and positive anti-thyroid antibodies diagnoses autoimmune primary hypothyroidism (Hashimoto thyroiditis; sustained high TSH over years can also cause goiter). Anti-thyroperoxidase and anti-thyroglobulin antibodies mark proteins exposed by lymphocytic destruction rather than directly causing it. Step 2. Oral levothyroxine (T₄) has a ~7-day half-life (a missed dose can be taken later the same day) and takes 4–5 half-lives (~4–5 weeks) to reach steady state before rechecking TSH/T₄.",
+      "correct_index": 1,
+      "explanation": "Step 1. Positive anti-TPO/anti-thyroglobulin antibodies in this patient mark autoimmune lymphocytic injury in Hashimoto thyroiditis (with elevated TSH driving goiter). Step 2. Because oral levothyroxine (T₄) has a long circulating half-life of ~7 days, reaching steady state requires ~4–5 half-lives (~4–5 weeks), making 4–5 weeks the proper interval before rechecking TSH and free T₄.",
       "choice_rationales": [
-        "Graves disease shows suppressed TSH, elevated T₄, and positive TSH-receptor antibody, and next-day labs precede steady state.",
-        "Secondary pituitary hypothyroidism produces low or inappropriately normal TSH rather than TSH 18.8 mIU/mL.",
-        "Levothyroxine has an ~1-week (not 6-hour) half-life, enabling stable once-daily oral dosing.",
-        "Correctly identifies Hashimoto thyroiditis, notes antibodies as markers of lymphocytic injury, and links the ~7-day T₄ half-life to rechecking at ~4–5 weeks."
+        "Incorrect: T₄ has a ~7-day (not 12-hour) half-life, so checking labs at 24–48 hours reflects a non-steady-state level and misguides dose titration.",
+        "Correct: levothyroxine's ~7-day half-life requires 4–5 half-lives (~4–5 weeks) to achieve steady state before rechecking TSH and T₄.",
+        "Incorrect: thyroid antibodies are markers of lymphocytic injury and do not need to disappear before steady-state TSH normalization at 4–5 weeks.",
+        "Incorrect: T₄ circulates bound to TBG with a ~7-day half-life rather than converting completely to T₃ within 72 hours."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -5493,20 +5493,20 @@
       "study_skill": "mechanism",
       "question_type": "E9 Case Review · Thyroid Physiology",
       "tested_concept": "Pituitary local T₄→T₃ negative feedback, ~70% BMR energy use, low erythropoietin anemia, and pulse 50/min athlete/stroke-volume caveat",
-      "stem": "Which statement best integrates her low metabolic rate, mild anemia, resting pulse of 50/min, and pituitary TSH feedback?",
+      "stem": "Which physiological mechanism best explains how the anterior pituitary senses circulating thyroid hormone for TSH negative feedback, and what clinical caveat must be checked before attributing her pulse of 50/min strictly to hypothyroidism?",
       "options": [
-        "Pituitary converts T₄ to T₃ for feedback; low BMR (~70%) & low erythropoietin fit; pulse 50 fits athletes",
-        "Circulating reverse T₃ drives pituitary negative feedback; BMR is ~10% of energy use; pulse 50 confirms severe cardiogenic shock",
-        "Peripheral T₃ assay is preferred over T₄; TRH destroys marrow erythroblasts directly; bradycardia lowers stroke volume reflexively",
-        "Anti-TPO antibodies hemolyze red cells directly; BMR rises in hypothyroidism; T₄ cannot cross into anterior pituitary cells"
+        "Pituitary cells convert T₄ locally into T₃ for feedback; confirm she is not an endurance athlete with high stroke volume",
+        "Pituitary cells respond directly to reverse T₃; confirm she is not taking high-dose oral levothyroxine",
+        "Pituitary cells sense total TBG-bound T₄ directly; confirm she does not have compensatory hypermetabolic anemia",
+        "Hypothalamic TRH ignores circulating T₄ completely; confirm her pulse reflects beta-adrenergic excess"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Circulating T₄ is the dominant negative-feedback signal at the pituitary, where local deiodinase converts T₄ to active T₃ (peripheral deiodinase yields active T₃ or inactive reverse T₃, and the US T₃ assay is relatively poor). Step 2. Because basal metabolic rate represents ~70% of total energy use, hypothyroidism causes cold intolerance, weight gain, and fatigue, while diminished thyroid support of erythropoietin explains her mild anemia; clinically, a resting pulse of 50/min can also be normal in endurance athletes with higher stroke volume maintaining cardiac output.",
+      "explanation": "Step 1. Anterior pituitary thyrotropes take up circulating T₄ and locally convert it into active T₃ to mediate TSH negative feedback, while low thyroid hormone reduces basal metabolic rate (~70% of daily energy use) and lowers erythropoietin to cause mild anemia. Step 2. Although hypothyroidism causes bradycardia, a resting heart rate of 50/min can also be normal in conditioned endurance athletes with high stroke volume, so athletic history should be checked.",
       "choice_rationales": [
-        "Integrates pituitary local T₄→T₃ feedback, ~70% BMR energy use, reduced erythropoietin anemia, and the resting pulse 50/min athlete/stroke-volume caveat.",
-        "Reverse T₃ is inactive, BMR accounts for ~70% (not 10%) of energy expenditure, and a pulse of 50 with BP 100/64 does not confirm cardiogenic shock.",
-        "The T₃ assay is poor (TSH and T₄ are preferred), TRH does not destroy marrow erythroblasts, and higher stroke volume compensates for slower heart rate.",
-        "Anti-TPO antibodies mark thyroid lymphocytic injury rather than causing hemolysis, and hypothyroidism lowers BMR."
+        "Correct: pituitary thyrotropes locally convert T₄ to T₃ for negative feedback, and a resting pulse of 50/min requires checking athletic conditioning (high stroke volume).",
+        "Incorrect: reverse T₃ is biologically inactive and does not mediate TSH suppression, and excess levothyroxine causes tachycardia rather than bradycardia.",
+        "Incorrect: pituitary negative feedback senses unbound free hormone converted to T₃ (not TBG-bound total T₄), and hypothyroidism causes hypometabolic reduced-EPO anemia.",
+        "Incorrect: thyroid hormone suppresses both pituitary TSH and hypothalamic TRH, and β-adrenergic excess raises heart rate rather than lowering it to 50/min."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -5543,20 +5543,20 @@
       "study_skill": "management",
       "question_type": "E9 Case Review · Visual Feedback Loop",
       "tested_concept": "ACTH-independent Cushing syndrome (exogenous glucocorticoids most common; adrenal tumor if no steroid history) and mandatory post-adrenalectomy stress-dose steroid coverage",
-      "stem": "In this pituitary-adrenal feedback loop, Hormone X is low while Hormone Y is high. What is the most common cause in the general population, and what postoperative precaution is mandatory even after unilateral adrenalectomy?",
+      "stem": "In this pituitary-adrenal feedback diagram, Hormone X is suppressed while Hormone Y is markedly elevated. After excluding exogenous glucocorticoids and resecting a unilateral cortisol-producing adrenal adenoma, what postoperative precaution is mandatory?",
       "options": [
-        "X = ACTH, Y = cortisol; exogenous steroids most common; discharge on steroids until contralateral gland recovers",
-        "X = CRH, Y = aldosterone; pituitary Cushing disease most common; discharge without steroids to speed recovery",
-        "X = cortisol, Y = ACTH; ectopic lung ACTH most common; prescribe ketoconazole lifelong after adrenalectomy",
-        "X = ACTH, Y = DHEA; primary adrenal insufficiency most common; start lifelong fludrocortisone monotherapy"
+        "Discharge on temporary glucocorticoid replacement with stress-dose teaching until the contralateral adrenal recovers",
+        "Withhold all postoperative steroids immediately so pituitary ACTH surges within 24 hours",
+        "Start lifelong fludrocortisone monotherapy because unilateral adrenalectomy eliminates aldosterone permanently",
+        "Perform bilateral transsphenoidal hypophysectomy to prevent rebound ACTH hypersecretion"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. The anterior pituitary releases ACTH (Hormone X) to stimulate adrenal zona fasciculata cortisol (Hormone Y), which feeds back negatively on hypothalamic CRH and pituitary ACTH. High cortisol with suppressed ACTH defines ACTH-independent Cushing syndrome—most commonly caused by chronic exogenous glucocorticoid therapy (treated by tapering) or, when corticosteroid history is absent, a cortisol-secreting adrenal tumor confirmed by abdominal CT. Step 2. Even after unilateral adrenalectomy, the contralateral adrenal has been chronically suppressed by low ACTH, so the patient must be discharged on maintenance and stress-dose steroids until morning cortisol recovers.",
+      "explanation": "Step 1. Suppressed ACTH (Hormone X) with elevated cortisol (Hormone Y) defines ACTH-independent Cushing syndrome—most commonly caused by exogenous glucocorticoids in the general population, or by an autonomous adrenal tumor when steroid exposure is excluded. Step 2. Chronic excess cortisol suppresses pituitary ACTH and atrophies the contralateral normal adrenal gland, so patients must be discharged on temporary glucocorticoid replacement with stress-dose instructions until contralateral morning cortisol recovers.",
       "choice_rationales": [
-        "Matches the ACTH–cortisol negative feedback loop, identifies exogenous glucocorticoids as the most common cause, and notes mandatory post-adrenalectomy steroid coverage.",
-        "Hormone X is pituitary ACTH (not CRH), pituitary Cushing disease elevates ACTH, and discharging without steroids risks fatal adrenal crisis.",
-        "Reverses Hormone X and Y; ectopic ACTH elevates ACTH, and ketoconazole is rarely used due to broad steroid-synthesis blockade and electrolyte toxicity.",
-        "High cortisol with suppressed ACTH indicates Cushing syndrome rather than adrenal insufficiency."
+        "Correct: chronic ACTH suppression atrophies the contralateral adrenal gland, requiring temporary postoperative glucocorticoid replacement and stress-dose teaching until recovery.",
+        "Incorrect: withholding glucocorticoids after unilateral adenoma resection precipitates acute adrenal crisis because the suppressed contralateral gland cannot immediately produce cortisol.",
+        "Incorrect: zona glomerulosa aldosterone is regulated primarily by the renin-angiotensin system (not ACTH) and remains intact in the remaining contralateral adrenal gland.",
+        "Incorrect: bilateral transsphenoidal hypophysectomy is completely inappropriate because pituitary corticotrophs are suppressed rather than neoplastic in an adrenal adenoma."
       ],
       "visual_clues": [
         "Pituitary Gland sending a stimulatory (+) arrow via Hormone X to the Adrenal Glands",
@@ -5649,20 +5649,20 @@
       "study_skill": "management",
       "question_type": "E9 Case Review · Visual Adrenal Insufficiency",
       "tested_concept": "Primary (Type A: ↓cortisol + ↓aldosterone, salt craving, high POMC/ACTH/MSH mucosal hyperpigmentation, hydrocortisone + fludrocortisone) vs. secondary (Type B: ↓ACTH/cortisol)",
-      "stem": "Which type and hormone pattern in this diagram match his presentation, what drives his salt craving and oral hyperpigmentation, and what replacement regimen is required?",
+      "stem": "Which endocrine pattern in this diagram matches his presentation of salt craving, hypotension, and oral mucosal hyperpigmentation, and what daily hormone replacement is required?",
       "options": [
-        "Type B (secondary, ↓ACTH/cortisol); high renin darkens oral mucosa; replace with hydrocortisone monotherapy",
-        "Type A (primary, ↓aldosterone alone); high cortisol causes salt craving; treat with spironolactone and salt restriction",
-        "Type B (secondary, ↓aldosterone/ACTH); pituitary failure raises MSH; treat with oral potassium chloride and fludrocortisone",
-        "Type A (primary, ↓cortisol/aldosterone); salt loss and high POMC/ACTH/MSH; replace hydrocortisone + fludrocortisone"
+        "Type A (primary: low cortisol and low aldosterone, high ACTH); replace hydrocortisone plus fludrocortisone",
+        "Type B (secondary: low ACTH and low cortisol, normal aldosterone); replace hydrocortisone plus fludrocortisone",
+        "Type A (primary: low cortisol and normal aldosterone, low ACTH); replace hydrocortisone monotherapy",
+        "Type B (secondary: high ACTH and low aldosterone, normal cortisol); replace fludrocortisone monotherapy"
       ],
-      "correct_index": 3,
-      "explanation": "Step 1. Damaged adrenal cortex (Type A, primary hypoadrenocorticism / Addison disease, most often autoimmune) lowers both cortisol (hypoglycemia, nausea) and aldosterone (Pattern A)—causing renal sodium wasting, hypotension (106/54), and intense salt craving—whereas Type B (secondary hypoadrenocorticism) stops pituitary ACTH (Pattern B: ↓ACTH, ↓adrenal stimulation, ↓cortisol) while sparing aldosterone and lacking hyperpigmentation. Step 2. Lost cortisol feedback in Type A overproduces POMC, raising ACTH and overlapping MSH melanocyte-stimulating activity to darken skin and oral mucosa; therapy replaces glucocorticoid (hydrocortisone) plus mineralocorticoid (fludrocortisone).",
+      "correct_index": 0,
+      "explanation": "Step 1. Salt craving (mineralocorticoid loss) combined with oral mucosal hyperpigmentation (loss of cortisol feedback elevating POMC → ACTH + MSH) localizes to primary adrenal insufficiency (Type A: low cortisol, low aldosterone, high ACTH), whereas secondary pituitary disease (Type B) preserves RAAS-driven aldosterone and lacks hyperpigmentation. Step 2. Primary adrenal insufficiency requires replacing both glucocorticoid (hydrocortisone) and mineralocorticoid (fludrocortisone).",
       "choice_rationales": [
-        "Secondary pituitary ACTH deficiency (Type B) lowers ACTH (preventing POMC-mediated hyperpigmentation) and spares mineralocorticoid aldosterone.",
-        "Primary adrenal insufficiency loses both cortisol and aldosterone (not aldosterone alone), and aldosterone loss—not cortisol excess—drives salt craving.",
-        "Secondary hypoadrenocorticism lowers ACTH/MSH rather than raising MSH and spares aldosterone.",
-        "Matches Type A primary adrenal insufficiency (↓cortisol + ↓aldosterone), links renal salt wasting and POMC/ACTH/MSH excess to his exam, and prescribes hydrocortisone + fludrocortisone."
+        "Correct: Type A (primary adrenal insufficiency) loses both cortisol and aldosterone with high POMC/ACTH/MSH hyperpigmentation, requiring hydrocortisone plus fludrocortisone.",
+        "Incorrect: Type B (secondary/pituitary) preserves RAAS-regulated aldosterone (no salt craving/fludrocortisone need) and has low ACTH without mucosal hyperpigmentation.",
+        "Incorrect: primary adrenal insufficiency destroys all cortical zones (losing aldosterone too) and causes markedly elevated—not low—ACTH.",
+        "Incorrect: secondary insufficiency has low ACTH and low cortisol with preserved aldosterone, never high ACTH with isolated aldosterone loss."
       ],
       "visual_clues": [
         "Left branch (Type A): damaged adrenal gland on top of kidney causing Pattern A hormone deficits",
@@ -5702,20 +5702,20 @@
       "study_skill": "interpretation",
       "question_type": "E9 Case Review · Visual Addison Flowchart",
       "tested_concept": "Addison etiology flowchart: APS 1 (hypoparathyroidism/candidiasis), APS 2 (autoimmune thyroid/T1DM with falling A1C clue), and antibody-negative male plasma VLCFA → adrenoleukodystrophy",
-      "stem": "Which set correctly identifies Diagnosis A, Diagnosis B, Test C, and Diagnosis D on this flowchart, and what clue in type 1 diabetes should prompt evaluation?",
+      "stem": "A 21-year-old man with confirmed primary adrenal insufficiency has negative adrenal autoantibodies. Based on this diagnostic flowchart, what test is ordered at Test C and what condition does it evaluate at Diagnosis D?",
       "options": [
-        "A = MEN1; B = MEN2A; C = serum calcitonin; D = pheochromocytoma; clue = sudden severe hyperglycemia in T1DM",
-        "A = Isolated Addison; B = Graves disease; C = serum ferritin; D = hemochromatosis; clue = worsening ketosis in T1DM",
-        "A = APS 2; B = APS 1; C = 24-hour urine cortisol; D = PPNAD; clue = sudden rise in hemoglobin A1C in T1DM",
-        "A = APS 1; B = APS 2; C = plasma VLCFA; D = adrenoleukodystrophy; clue = unexplained glucose/A1C drop in T1DM"
+        "Plasma very-long-chain fatty acids (VLCFA) to evaluate for adrenoleukodystrophy",
+        "Serum calcitonin and RET sequencing to evaluate for medullary thyroid carcinoma",
+        "Late-night salivary cortisol to evaluate for primary pigmented nodular adrenal disease",
+        "Serum 21-hydroxylase antibodies to evaluate for autoimmune polyglandular syndrome type 1"
       ],
-      "correct_index": 3,
-      "explanation": "Step 1. With positive adrenal antibodies, hypoparathyroidism plus mucosal candidiasis diagnoses autoimmune polyglandular syndrome type 1 (Diagnosis A, APS 1), whereas autoimmune thyroid disease or type 1 diabetes diagnoses APS 2 (Diagnosis B). With negative adrenal antibodies in a male, check plasma very long chain fatty acids (Test C, VLCFA) to diagnose X-linked adrenoleukodystrophy (Diagnosis D; if negative or female, perform adrenal imaging for infiltration, hemorrhage, or infarction). Step 2. Because cortisol opposes insulin, a sudden unexplained drop in blood glucose or A1C in a patient with type 1 diabetes is a classic clinical red flag for emerging adrenal insufficiency (and megaloblastic anemia suggests coexisting pernicious anemia from intrinsic factor deficiency).",
+      "correct_index": 0,
+      "explanation": "Step 1. In confirmed primary adrenal insufficiency, positive adrenal antibodies branch into APS 1 (Diagnosis A: hypoparathyroidism/mucocutaneous candidiasis) or APS 2 (Diagnosis B: autoimmune thyroid disease/T1DM, where an unexplained drop in glucose or A1C can signal emerging adrenal insufficiency). Step 2. In an antibody-negative male, the flowchart branches right to plasma VLCFA (Test C) to screen for X-linked adrenoleukodystrophy (Diagnosis D).",
       "choice_rationales": [
-        "MEN1/MEN2A and pheochromocytoma are tumor syndromes rather than autoimmune polyglandular/VLCFA etiologies of Addison disease, and adrenal insufficiency lowers glucose in T1DM.",
-        "Isolated autoimmune Addison has no associated conditions, and antibody-negative males are screened with plasma VLCFA for adrenoleukodystrophy.",
-        "Swaps APS 1 and APS 2, misidentifies VLCFA/adrenoleukodystrophy, and reverses the direction of T1DM glycemic change.",
-        "Correctly maps Diagnosis A (APS 1), Diagnosis B (APS 2), Test C (plasma VLCFA), Diagnosis D (adrenoleukodystrophy), and the unexplained glucose/A1C drop in T1DM."
+        "Correct: in an antibody-negative male on this Addison etiology flowchart, Test C is plasma very-long-chain fatty acids (VLCFA) to screen for X-linked adrenoleukodystrophy (Diagnosis D).",
+        "Incorrect: calcitonin and RET testing evaluate MEN 2 / medullary thyroid carcinoma, which is not on the primary adrenal insufficiency diagnostic flowchart.",
+        "Incorrect: late-night salivary cortisol evaluates hypercortisolism (Cushing syndrome / PPNAD) rather than antibody-negative primary adrenal insufficiency.",
+        "Incorrect: adrenal autoantibodies are already negative in this patient, and positive antibodies branch to APS 1 (hypoparathyroidism/candidiasis) or APS 2 (thyroid/T1DM) rather than Test C."
       ],
       "visual_clues": [
         "Positive adrenal antibodies branch into Hypoparathyroidism/Mucosal candidiasis (Diagnosis A) and Autoimmune thyroid disease/Type 1 diabetes (Diagnosis B)",
@@ -5755,20 +5755,20 @@
       "study_skill": "management",
       "question_type": "E9 Case Review · Visual Workup Algorithm",
       "tested_concept": "Hyperprolactinemia algorithm: repeat prolactin, check TSH (high TRH raises prolactin), treat hypothyroidism vs. MRI/CT, and non-surgical pituitary enlargement in pregnancy/hypothyroidism",
-      "stem": "Which sequence correctly identifies Lab Test A, Action B, and Study C in this workup flowchart, and how should an enlarged pituitary be managed in pregnancy or severe primary hypothyroidism?",
+      "stem": "In this hyperprolactinemia workup flowchart, if Lab Test A returns elevated in a woman with galactorrhea and amenorrhea, what is Lab Test A and what is the appropriate management at Action B?",
       "options": [
-        "A = Serum LH; B = Start cabergoline; C = Adrenal CT; any enlarged pituitary on scan requires urgent neurosurgery",
-        "A = Serum IGF-1; B = Start octreotide; C = Pelvic ultrasound; pituitary enlargement in pregnancy requires immediate resection",
-        "A = TSH level; B = Treat hypothyroidism; C = MRI/CT; pregnancy or hypothyroid enlargement is non-surgical",
-        "A = Free cortisol; B = Taper steroids; C = Thyroid ultrasound; normal TSH confirms posterior pituitary ADH overproduction"
+        "Serum IGF-1; start long-acting octreotide and repeat levels in 6–12 weeks",
+        "Serum TSH; treat primary hypothyroidism with levothyroxine rather than surgery",
+        "Serum free cortisol; taper glucocorticoids and obtain a thyroid ultrasound",
+        "Serum LH and FSH; perform urgent transsphenoidal resection of the pituitary"
       ],
-      "correct_index": 2,
-      "explanation": "Step 1. After reviewing medications/physiologic causes and repeating prolactin, the algorithm checks serum TSH (Lab Test A) because primary hypothyroidism raises hypothalamic TRH, which can cross-stimulate lactotropes; an elevated TSH routes to treating hypothyroidism (Action B) and repeating PRL/TSH in 6–12 weeks, whereas a normal TSH routes to pituitary MRI or CT (Study C). Step 2. Pituitary size depends on clinical context: pregnancy causes physiologic lactotrope enlargement (no neurosurgery) and severe primary hypothyroidism enlarges thyrotropes (shrinks with levothyroxine)—whereas this patient's normal TSH, negative pregnancy tests, high prolactin, and chiasmal field loss indicate a prolactinoma.",
+      "correct_index": 1,
+      "explanation": "Step 1. After repeating prolactin and excluding pregnancy and dopamine-blocking drugs, the flowchart tests serum TSH (Lab Test A) because primary hypothyroidism elevates hypothalamic TRH, which stimulates both thyrotropes and lactotropes. Step 2. If TSH is elevated, Action B is treating hypothyroidism (then rechecking PRL and TSH in 6–12 weeks); pituitary enlargement from pregnancy or severe primary hypothyroidism is non-surgical, whereas a normal TSH leads to pituitary MRI/CT (Study C).",
       "choice_rationales": [
-        "TSH (not LH) screens for TRH-driven hyperprolactinemia, and operating on physiologic pregnancy or hypothyroid pituitary enlargement is unnecessary and harmful.",
-        "IGF-1 screens for acromegaly rather than hyperprolactinemia, and physiologic pituitary enlargement in pregnancy must not go to neurosurgery.",
-        "Accurately identifies TSH (Lab Test A), treating hypothyroidism (Action B), MRI/CT (Study C), and non-surgical management of pregnancy/hypothyroid pituitary enlargement.",
-        "Free cortisol evaluates Cushing syndrome rather than hyperprolactinemia, and normal TSH does not indicate posterior pituitary ADH excess."
+        "Incorrect: serum IGF-1 and octreotide apply to suspected acromegaly (GH excess), not the initial hyperprolactinemia flowchart after excluding medications and pregnancy.",
+        "Correct: Lab Test A is serum TSH and Action B is treating primary hypothyroidism—resolving TRH-driven hyperprolactinemia and reversible pituitary enlargement without surgery.",
+        "Incorrect: free cortisol evaluates Cushing syndrome rather than hyperprolactinemia, and a thyroid ultrasound does not evaluate pituitary adenomas at Study C.",
+        "Incorrect: low LH/FSH is a downstream consequence of hyperprolactinemia rather than Lab Test A, and pituitary enlargement from hypothyroidism or pregnancy is managed medically, not surgically."
       ],
       "visual_clues": [
         "After Repeat Prolactin confirms an Elevated level, the pathway checks Lab Test A",
@@ -5812,20 +5812,20 @@
       "study_skill": "interpretation",
       "question_type": "E9 Case Review · Visual Ovulation Pathway",
       "tested_concept": "Prolactin inhibition of Kiss1 neurons/kisspeptin lowering pulsatile GnRH and LH/FSH (amenorrhea), optic chiasm compression, and non-tumor causes (dopamine blockers, stalk damage, pregnancy)",
-      "stem": "Which set accurately identifies Hormone X, Neuron Y/Signal Y, the site of her visual loss, and two non-tumor causes of Hormone X elevation?",
+      "stem": "In this woman with galactorrhea, amenorrhea, and bilateral peripheral visual field loss, elevated Hormone X acts on Neuron Y/Signal Y to suppress pulsatile GnRH. Which pairing correctly identifies Hormone X and Neuron Y/Signal Y?",
       "options": [
-        "X = Estrogen; Y = Somatostatin/GH; visual site = optic radiation; non-tumor causes = cabergoline and bromocriptine",
-        "X = Prolactin; Y = Kiss1/kisspeptin; site = optic chiasm; causes = dopamine blockers & stalk damage",
-        "X = FSH; Y = Dopamine neuron/TRH; visual site = retina; non-tumor causes = levothyroxine and octreotide",
-        "X = Oxytocin; Y = CRH neuron/cortisol; visual site = optic nerve head; non-tumor causes = ketoconazole and fludrocortisone"
+        "Prolactin inhibiting Kiss1 neurons and kisspeptin release",
+        "Estrogen inhibiting somatostatin neurons and growth hormone release",
+        "Follicle-stimulating hormone inhibiting dopamine neurons and TRH release",
+        "Oxytocin inhibiting CRH neurons and pituitary ACTH release"
       ],
-      "correct_index": 1,
-      "explanation": "Step 1. Elevated prolactin (Hormone X) acts via its receptor on hypothalamic Kiss1 neurons (Neuron Y) to suppress kisspeptin (Signal Y), disrupting pulsatile GnRH secretion and lowering pituitary LH and FSH—halting ovarian stimulation and causing amenorrhea/infertility. Step 2. Bilateral peripheral (temporal) visual loss localizes compression of the sellar mass to the optic chiasm; non-tumor causes of hyperprolactinemia on the Case 9 slide include physiologic pregnancy/lactation, dopamine-blocking drugs (antipsychotics, metoclopramide), primary hypothyroidism, and pituitary stalk damage interrupting hypothalamic dopamine delivery.",
+      "correct_index": 0,
+      "explanation": "Step 1. Elevated prolactin (Hormone X) suppresses hypothalamic Kiss1 neurons and kisspeptin signaling (Neuron Y/Signal Y), which reduces pulsatile GnRH release and lowers pituitary LH/FSH to cause amenorrhea and anovulation. Step 2. Her bilateral peripheral visual field loss reflects superior macroadenoma compression of the optic chiasm; non-tumor causes of hyperprolactinemia include dopamine-blocking drugs, pituitary stalk damage, pregnancy, and primary hypothyroidism.",
       "choice_rationales": [
-        "Cabergoline and bromocriptine lower prolactin rather than raising it, and bilateral peripheral field loss localizes to the optic chiasm rather than the optic radiation.",
-        "Correctly maps prolactin (Hormone X), Kiss1 neuron/kisspeptin (Neuron Y/Signal Y), optic chiasm compression, and dopamine-blocker/stalk-damage causes.",
-        "Levothyroxine treats hypothyroid hyperprolactinemia rather than causing it, and FSH stimulates rather than inhibits the ovary.",
-        "Oxytocin is a posterior pituitary hormone unrelated to Kiss1-mediated anovulation, and bilateral peripheral field loss reflects chiasmal compression."
+        "Correct: elevated prolactin (Hormone X) inhibits hypothalamic Kiss1 neurons/kisspeptin (Neuron Y/Signal Y), blunting pulsatile GnRH and causing amenorrhea.",
+        "Incorrect: estrogen does not suppress GnRH via somatostatin to cause galactorrhea, and somatostatin regulates GH/TSH rather than ovulatory GnRH pulses.",
+        "Incorrect: FSH is suppressed downstream rather than acting as Hormone X, and dopamine inhibits prolactin rather than driving ovulatory GnRH pulses.",
+        "Incorrect: oxytocin drives milk ejection rather than causing chronic amenorrhea via CRH/ACTH inhibition."
       ],
       "visual_clues": [
         "Elevated Hormone X binds its Receptor on Neuron Y, decreasing Signal Y and downstream GnRH neuron activity",

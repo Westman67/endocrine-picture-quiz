@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { empty, filtered, session, see, answer, override, totals, canReveal, validateImport, ordered, caseSession, allCasesSession, combinedSession, CONTENT_CATEGORIES } from '../engine.js';
 import { BANKS, CLINICAL_CASES, PHARMACOLOGY, COMBINED, NOTEBOOK, STUDY_SECTIONS, resolveBankConfig } from '../bank-config.js';
-import { DEFAULT_NOTEBOOK_URL, DEFAULT_PROMPTS, buildJsonImportPrompt, parseNotebookQuizInput, toAppQuestions } from '../notebook.js';
+import { DEFAULT_NOTEBOOK_URL, DEFAULT_PROMPTS, DEFAULT_DECKS, buildJsonImportPrompt, parseNotebookQuizInput, toAppQuestions } from '../notebook.js';
 
 const base = path.resolve(import.meta.dirname, '..');
 const physBankPayload = JSON.parse(fs.readFileSync(path.join(base, 'data/physiology/question-bank.json'), 'utf8'));
@@ -359,4 +359,10 @@ Step 2. AQP2 channels insert into the apical membrane."[1, 2],
     const nativeParsed = parseNotebookQuizInput(nativeObjJson);
     assert.equal(nativeParsed.questions.length, 1);
     assert.equal(nativeParsed.questions[0].correct_index, 1);
+    assert.throws(() => parseNotebookQuizInput(wrapped), /looks like a NotebookLM prompt/i);
+
+    assert.equal(DEFAULT_DECKS.length, 2, 'expected 2 built-in EE1-EE9 NotebookLM decks');
+    const builtInQs = DEFAULT_DECKS.flatMap(d => d.questions);
+    assert.equal(builtInQs.length, 30, `expected 30 built-in cross-lecture questions, got ${builtInQs.length}`);
+    validateBankIntegrity(builtInQs, [], 'notebook-builtin');
 });

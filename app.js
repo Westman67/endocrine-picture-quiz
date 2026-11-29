@@ -1,7 +1,7 @@
 import {LEGACY_KEY,SUPPLEMENTARY_KEY,splitLegacyProgress,mergeSupplementaryProgress} from './progress-migration.js';
 import {empty,filtered,session,item,ordered,see,answer,override,totals,canReveal,validateImport,reconcileFlags,defaultSettings,normalizeSettings,sessionSize,sortLectureIds,caseSession,allCasesSession,combinedSession,CONTENT_CATEGORIES,STUDY_SKILLS,FILTER_KINDS,normalizeFilterList,effectiveFilters,studySkillStats,distinctClues} from './engine.js';
 import {BANKS,PHARMACOLOGY,STUDY_SECTIONS,CLINICAL_CASES,COMBINED,NOTEBOOK,resolveBankConfig} from './bank-config.js';
-import {DEFAULT_NOTEBOOK_URL,DEFAULT_PROTOCOL_DOC_URL,NOTEBOOK_STORAGE,DEFAULT_PROMPTS,PROMPT_ARCHITECT_TEMPLATE,buildJsonImportPrompt,parseNotebookQuizInput,toAppQuestions} from './notebook.js';
+import {DEFAULT_NOTEBOOK_URL,DEFAULT_PROTOCOL_DOC_URL,NOTEBOOK_STORAGE,DEFAULT_PROMPTS,DEFAULT_DECKS,PROMPT_ARCHITECT_TEMPLATE,buildJsonImportPrompt,parseNotebookQuizInput,toAppQuestions} from './notebook.js';
 const query=new URLSearchParams(window.location.search);
 const CONFIG=resolveBankConfig(window.location.search);
 const thirdPartyLink=CONFIG.id==='pathology'&&(query.get('bank')==='supplementary'||query.get('origin')==='third_party');
@@ -557,8 +557,9 @@ function loadNotebookState(){
 }
 function saveNotebookDecks(){try{localStorage.setItem(NOTEBOOK_STORAGE.decks,JSON.stringify(notebookDecks));}catch{toast('Notebook decks could not be saved locally.');}}
 function saveNotebookPrompts(){try{localStorage.setItem(NOTEBOOK_STORAGE.prompts,JSON.stringify(notebookCustomPrompts));}catch{toast('Custom prompts could not be saved locally.');}}
+function allNotebookDecks(){return [...notebookDecks,...DEFAULT_DECKS];}
 function syncNotebookBank(){
-    bank=notebookDecks.flatMap(deck=>Array.isArray(deck.questions)?deck.questions:[]);
+    bank=allNotebookDecks().flatMap(deck=>Array.isArray(deck.questions)?deck.questions:[]);
     byId=Object.fromEntries(bank.map(q=>[q.question_id,q]));
 }
 function notebookHome(){
@@ -571,11 +572,12 @@ function notebookHome(){
         if(notebookPromptFilter==='custom')return !pr.builtin;
         return true;
     });
+    const decks=allNotebookDecks();
     const totalQs=bank.length;
     root.innerHTML=`<section class="summary notebook-hub">
         <p class="eyebrow">${esc(CONFIG.eyebrow)}</p>
         <h1>NotebookLM Quiz Hub</h1>
-        <p class="muted">Copy a tailored Studio Quiz prompt, generate questions inside your Endocrine NotebookLM notebook, and paste the output below to practice offline in Learn or Exam mode with Keanne Button and full rationales.</p>
+        <p class="muted">Practice ready-to-study <strong>EE1–EE9 cross-lecture integration decks</strong> generated directly from your NotebookLM Studio prompts below, or copy any prompt into NotebookLM and import additional JSON/text quizzes offline.</p>
         <div class="row mt">
             <a class="button primary" href="${esc(notebookUrl)}" target="_blank" rel="noopener noreferrer">Open NotebookLM ↗</a>
             <button type="button" id="nb-toggle-url" class="pill-btn">${notebookUrlEditing?'Close URL editor':'Change Notebook URL'}</button>
@@ -585,15 +587,15 @@ function notebookHome(){
 
         <div class="card mt">
             <div class="row spread">
-                <div><h2 class="no-margin">Saved Notebook Decks</h2><p class="fine no-margin">${notebookDecks.length} ${notebookDecks.length===1?'deck':'decks'} · ${totalQs} imported ${totalQs===1?'question':'questions'} stored locally in this browser</p></div>
+                <div><h2 class="no-margin">Ready-to-Study &amp; Imported Decks</h2><p class="fine no-margin">${decks.length} ${decks.length===1?'deck':'decks'} · ${totalQs} ${totalQs===1?'question':'questions'} ready offline (${DEFAULT_DECKS.length} built-in from your EE1–EE9 prompts + ${notebookDecks.length} imported)</p></div>
                 ${p.session&&!p.session.complete?'<button type="button" id="nb-resume" class="primary">Resume saved session</button>':''}
             </div>
-            ${notebookDecks.length?`<div class="nb-deck-list mt">${notebookDecks.map(deck=>{
+            <div class="nb-deck-list mt">${decks.map(deck=>{
                 const n=deck.questions.length;
                 const answered=deck.questions.filter(q=>p.questions[q.question_id]?.times_answered>0).length;
                 return `<div class="nb-deck-card">
                     <div>
-                        <span class="tag">${esc(deck.collection||'Notebook')}</span>
+                        <span class="tag">${esc(deck.collection||'Notebook')}</span>${deck.builtin?' <span class="tag tag-done">Built-in</span>':''}
                         <h3 class="nb-card-title">${esc(deck.title)}</h3>
                         <p class="fine no-margin">${n} ${n===1?'question':'questions'} · ${answered}/${n} answered</p>
                     </div>
@@ -601,10 +603,10 @@ function notebookHome(){
                         <button type="button" class="primary" data-nb-start="${esc(deck.id)}" data-nb-mode="learn">Learn</button>
                         <button type="button" data-nb-start="${esc(deck.id)}" data-nb-mode="exam">Exam</button>
                         <button type="button" class="pill-btn" data-nb-export="${esc(deck.id)}">Export JSON</button>
-                        <button type="button" class="pill-btn" data-nb-delete="${esc(deck.id)}">Delete</button>
+                        ${deck.builtin?'':`<button type="button" class="pill-btn" data-nb-delete="${esc(deck.id)}">Delete</button>`}
                     </div>
                 </div>`;
-            }).join('')}</div>`:'<p class="notice mt">No imported NotebookLM decks yet. Copy a prompt below, run it in NotebookLM, and paste the quiz into the importer to practice offline.</p>'}
+            }).join('')}</div>
         </div>
 
         <div class="card mt">
@@ -757,14 +759,14 @@ function notebookHome(){
     bind('nb-import-save',()=>doImport(null));
 
     root.querySelectorAll('[data-nb-start]').forEach(btn=>btn.onclick=async ()=>{
-        const deck=notebookDecks.find(d=>d.id===btn.dataset.nbStart);
+        const deck=allNotebookDecks().find(d=>d.id===btn.dataset.nbStart);
         if(!deck?.questions?.length)return;
         if(p.session&&!p.session.complete&&!(await confirmDialog('Start a new session?','Your scored progress is kept, but the unfinished session will be replaced.','Start session')))return;
         p.session=session(deck.questions,btn.dataset.nbMode==='exam'?'exam':'learn','all');
         save();resetZoom();window.scrollTo({top:0,left:0,behavior:'instant'});quiz();window.scrollTo({top:0,left:0,behavior:'instant'});
     });
     root.querySelectorAll('[data-nb-export]').forEach(btn=>btn.onclick=()=>{
-        const deck=notebookDecks.find(d=>d.id===btn.dataset.nbExport);
+        const deck=allNotebookDecks().find(d=>d.id===btn.dataset.nbExport);
         if(!deck)return;
         download(`${deck.title.toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,48)||'notebook-deck'}.json`,deck.questions);
     });
@@ -1443,7 +1445,7 @@ try{
  let b,rem=null;
  if(notebookMode){
     loadNotebookState();
-    b={questions:notebookDecks.flatMap(d=>Array.isArray(d.questions)?d.questions:[]),cases:[],retired_questions:[],bank_version:'notebook-local'};
+    b={questions:allNotebookDecks().flatMap(d=>Array.isArray(d.questions)?d.questions:[]),cases:[],retired_questions:[],bank_version:'notebook-local'};
  }else{
     [b,rem]=await Promise.all([
         combinedMode?loadCombined():fetchData(CONFIG,'question-bank'),
@@ -1490,7 +1492,8 @@ try{
     if(combLink&&totalAll>0)combLink.insertAdjacentHTML('beforeend',` <span class="tab-count">${totalAll}</span>`);
     try{
         const localDecks=JSON.parse(localStorage.getItem(NOTEBOOK_STORAGE.decks)||'[]');
-        const nbCount=Array.isArray(localDecks)?localDecks.reduce((sum,d)=>sum+(Array.isArray(d.questions)?d.questions.length:0),0):0;
+        const builtInCount=DEFAULT_DECKS.reduce((sum,d)=>sum+d.questions.length,0);
+        const nbCount=builtInCount+(Array.isArray(localDecks)?localDecks.reduce((sum,d)=>sum+(Array.isArray(d.questions)?d.questions.length:0),0):0);
         const nbLink=document.querySelector('#bank-switch a[data-nav-bank="notebook"]');
         if(nbLink&&nbCount>0)nbLink.insertAdjacentHTML('beforeend',` <span class="tab-count">${nbCount}</span>`);
     }catch{}
