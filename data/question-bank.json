@@ -1162,7 +1162,7 @@
       "study_skill": "mechanism",
       "question_type": "Embryology Diagram (3rd Party)",
       "tested_concept": "Embryonic thyroid descent and congenital hypothyroidism",
-      "stem": "In this embryonic schematic of thyroid descent from the tongue (foramen cecum) to the anterior neck, what clinical consequence did the E1 lecturer emphasize if thyroid descent arrests along this migration tract?",
+      "stem": "In this embryonic schematic of thyroid descent from the tongue (foramen cecum) to the anterior neck, what clinical consequence most commonly occurs if thyroid descent arrests along this migration tract?",
       "options": [
         "Medullary thyroid carcinoma from neural crest arrest in the hyoid",
         "Congenital hypothyroidism because ectopic arrested tissue fails to function",
@@ -1170,7 +1170,7 @@
         "Central diabetes insipidus from failure of neurohypophyseal outgrowth"
       ],
       "correct_index": 1,
-      "explanation": "Step 1. The schematic traces midline thyroid descent from the foramen cecum at the base of the tongue past the hyoid via the thyroglossal duct. Step 2. As emphasized in E1 Tran1, thyroid tissue that becomes arrested along its descent from the tongue fails to function normally, causing congenital hypothyroidism.",
+      "explanation": "Step 1. The schematic traces midline thyroid descent from the foramen cecum at the base of the tongue past the hyoid via the thyroglossal duct. Step 2. Thyroid tissue that arrests along its descent from the tongue fails to function normally, causing congenital hypothyroidism.",
       "choice_rationales": [
         "Medullary thyroid carcinoma arises from parafollicular C cells (which lecture notes are now considered endodermal, not neural crest).",
         "Arrest of embryonic thyroid migration along the thyroglossal tract produces non-functioning ectopic tissue and congenital hypothyroidism.",
@@ -2815,21 +2815,21 @@
       "reasoning_order": 3,
       "study_skill": "mechanism",
       "question_type": "Mechanism",
-      "tested_concept": "Growth hormone direct catabolic/diabetogenic vs indirect IGF-1 anabolic actions",
-      "stem": "A healthy adult undergoes a 48-hour fast with declining portal insulin levels. Which coordinated endocrine profile best explains how growth hormone (GH) preserves glucose for the brain during fasting?",
+      "tested_concept": "Permissive role of thyroid hormone in pituitary GH synthesis and long hepatic IGF-1 half-life (~20 h) vs. pulsatile GH",
+      "stem": "A 6-year-old boy with untreated congenital hypothyroidism shows marked linear growth deceleration alongside blunted pituitary growth hormone (GH) output. Which two physiological principles best explain his impaired GH synthesis and why clinicians screen the GH axis with serum IGF-1 rather than a single random GH level?",
       "options": [
-        "Falling pituitary GH and rising hepatic IGF-1 drive skeletal muscle glucose uptake",
-        "Rising pituitary GH and high hepatic IGF-1 accelerate triglyceride storage in adipocytes",
-        "Falling pituitary GH and high thyroid hormone convert muscle glycogen into serum glucose",
-        "Rising pituitary GH with low insulin and low hepatic IGF-1 drives lipolysis and insulin resistance"
+        "Thyroid hormone is permissively required for pituitary GH synthesis; hepatic IGF-1 has a long ~20-hour half-life compared with pulsatile GH",
+        "Thyroid hormone directly cleaves circulating GH into active IGF-1; serum GH maintains a steady 20-hour half-life without pulsatility",
+        "Pituitary TSH directly activates skeletal growth-plate IGF-1 receptors; hepatic IGF-1 clears from plasma in under 5 minutes",
+        "Thyroid hormone suppresses hypothalamic somatostatin permanently; random GH reflects 24-hour secretion better than protein-bound IGF-1"
       ],
-      "correct_index": 3,
-      "explanation": "Step 1. During fasting, low insulin suppresses hepatic IGF-1 synthesis while pituitary GH rises; direct GH actions on adipose tissue and liver stimulate lipolysis, free fatty acid mobilization, and peripheral insulin resistance (diabetogenic effect) to spare glucose for the brain. Step 2. In the fed state, higher insulin permits hepatic IGF-1 production (~20-hour half-life vs. brief pulsatile GH) to mediate anabolic linear growth, and thyroid hormone is permissively required for normal pituitary GH synthesis.",
+      "correct_index": 0,
+      "explanation": "Step 1. Normal thyroid hormone levels are permissively required for anterior pituitary somatotrophs to synthesize and secrete growth hormone, so untreated hypothyroidism blunts GH-driven linear growth. Step 2. Because pituitary GH is released in brief intermittent pulses with a short circulating half-life whereas hepatic IGF-1 circulates bound to binding proteins with a much longer half-life (~20 hours), serum IGF-1 provides a stable integrated index of overall GH axis activity.",
       "choice_rationales": [
-        "Incorrect: fasting raises rather than lowers pituitary GH and lowers rather than raises hepatic IGF-1, shifting peripheral tissues away from glucose uptake to preserve glucose for the brain.",
-        "Incorrect: fasting lowers hepatic IGF-1 because insulin is low, and direct GH action promotes triglyceride breakdown (lipolysis) rather than adipocyte triglyceride storage.",
-        "Incorrect: pituitary GH increases during fasting rather than falling, and skeletal muscle lacks glucose-6-phosphatase to export glycogen directly into serum glucose (while thyroid hormone acts permissively for GH synthesis).",
-        "Correct: low insulin during fasting uncouples elevated GH from hepatic IGF-1 generation, letting direct GH signaling drive adipose lipolysis and peripheral insulin resistance to spare glucose for the brain."
+        "Correct: thyroid hormone acts permissively to enable normal pituitary GH synthesis, and hepatic IGF-1 circulates with a long ~20-hour half-life that integrates intermittent GH pulses.",
+        "Incorrect: thyroid hormone supports pituitary GH gene expression rather than cleaving GH into IGF-1, and pituitary GH is secreted in brief pulses rather than maintaining a steady 20-hour half-life.",
+        "Incorrect: linear bone growth requires GH and IGF-1 rather than direct TSH action on growth plates, and hepatic IGF-1 has a long ~20-hour half-life rather than clearing in under 5 minutes.",
+        "Incorrect: random single GH measurements are unreliable because GH is pulsatile and often undetectable between bursts, making longer-lived IGF-1 the preferred integrated screen."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -3188,21 +3188,21 @@
       "reasoning_order": 2,
       "study_skill": "morphology",
       "question_type": "High-Power Histopathology (H&E)",
-      "tested_concept": "Thyroid follicular epithelial cells vs calcitonin-secreting parafollicular C cells",
-      "stem": "In this high-power thyroid follicle micrograph, cells at A line the pink colloid lumen (C), whereas the circled cell at B sits outside the luminal border in the parafollicular space. What hormone is secreted by cell B, and what is its embryologic origin?",
+      "tested_concept": "Thyroid follicular epithelial cells vs. calcitonin-secreting parafollicular C cells (E1 endoderm lineage reconciled)",
+      "stem": "In this high-power thyroid follicle micrograph, cells at A line the pink colloid lumen (C), whereas the circled cell at B sits outside the luminal border in the parafollicular space. What hormone is secreted by cell B, and what primary physiologic signal triggers its release?",
       "options": [
-        "Parathyroid hormone (PTH); derived from the third and fourth pharyngeal pouches",
-        "Thyroxine (T₄); derived from foregut endoderm of the floor of the pharynx",
-        "Calcitonin; derived from neural crest cells via the ultimobranchial body",
-        "Thyroglobulin; derived from oral ectoderm of Rathke pouch"
+        "Parathyroid hormone (PTH); triggered by low ionized serum Ca²⁺ via CaSR",
+        "Thyroxine (T₄); triggered by anterior pituitary TSH acting on follicular colloid",
+        "Calcitonin; triggered by elevated serum Ca²⁺ outside the HPT feedback axis",
+        "Thyroglobulin; triggered by low serum PO₄³⁻ via hypothalamic TRH pulses"
       ],
       "correct_index": 2,
-      "explanation": "Step 1. Simple cuboidal follicular epithelial cells (A) surround central thyroglobulin-rich colloid (C), while the paler parafollicular C cell (B, black circle) sits basally adjacent to the follicle without contacting the lumen. Step 2. Parafollicular C cells arise from neural crest cells migrating via the ultimobranchial body and secrete calcitonin, which lowers serum Ca²⁺ by inhibiting osteoclasts.",
+      "explanation": "Step 1. Simple cuboidal follicular epithelial cells (A) surround central thyroglobulin-rich colloid (C) to synthesize T₄ and T₃ under TSH control, whereas the paler parafollicular C cell (B, black circle) sits basally adjacent to the follicle without contacting the lumen. Step 2. Parafollicular C cells secrete calcitonin directly in response to elevated serum Ca²⁺ independent of the hypothalamic-pituitary-thyroid axis (and updated developmental evidence emphasized in lecture assigns C cells to endoderm rather than the older neural crest model).",
       "choice_rationales": [
-        "PTH is secreted by parathyroid chief cells, which are anatomically separate from thyroid follicles.",
-        "T₄ and T₃ are synthesized by the endoderm-derived follicular epithelial cells (A), not parafollicular C cells (B).",
-        "Parafollicular C cells (B) originate from neural crest / ultimobranchial body and secrete calcitonin (and give rise to medullary thyroid carcinoma).",
-        "Thyroglobulin is secreted into the colloid (C) by follicular cells (A), not by oral-ectoderm-derived cells."
+        "Incorrect: PTH is secreted by anatomically separate parathyroid chief cells in response to low ionized Ca²⁺, not by parafollicular cells inside the thyroid gland.",
+        "Incorrect: T₄ is synthesized by TSH-responsive follicular epithelial cells (A) lining the colloid lumen rather than the extraluminal parafollicular cell at B.",
+        "Correct: cell B is a parafollicular (C) cell that secretes calcitonin directly in response to hypercalcemia independent of pituitary TSH (and derives from endoderm per updated lecture embryology).",
+        "Incorrect: thyroglobulin is the colloid precursor protein synthesized by follicular cells (A) under TSH control, not a hormone released by cell B in response to low PO₄³⁻."
       ],
       "visual_clues": [
         "A: simple cuboidal follicular epithelium bordering the lumen",
@@ -3511,7 +3511,7 @@
       "study_skill": "mechanism",
       "question_type": "Neuroendocrine Signaling Diagram",
       "tested_concept": "Leptin dual action on POMC (anorexigenic) and NPY/AgRP (orexigenic) arcuate neurons",
-      "stem": "In this arcuate nucleus appetite circuit, adipose-derived leptin sends a stimulatory (+) signal to neuronal population A (anorexigenic) and an inhibitory (−) signal to population B (orexigenic). Which neuropeptides correspond to A and B?",
+      "stem": "In this hypothalamic appetite circuit, adipose-derived leptin sends a stimulatory (+) signal to neuronal population A (anorexigenic) and an inhibitory (−) signal to population B (orexigenic). Which neuropeptides correspond to A and B?",
       "options": [
         "A: POMC/CART (α-MSH, decreases appetite); B: NPY/AgRP (increases appetite)",
         "A: NPY/AgRP (increases appetite); B: POMC/CART (decreases appetite)",
@@ -4120,7 +4120,7 @@
       "study_skill": "interpretation",
       "question_type": "Quantitative Reasoning",
       "tested_concept": "Free-water deficit calculation: 0.6 × lean body weight × (Na − 140) / 140",
-      "stem": "A 50-kg adolescent (lean body weight 50 kg) with chronic hypernatremia has a measured serum Na⁺ of 154 mmol/L. Using the E7 free-water deficit formula [0.6 × lean body weight × (Na_measured − 140) / 140], what is the estimated free-water deficit, and over what minimum time should Na⁺ be lowered from 154 to 140 mmol/L?",
+      "stem": "A 50-kg adolescent (lean body weight 50 kg) with chronic hypernatremia has a measured serum Na⁺ of 154 mmol/L. Using the free-water deficit formula [0.6 × lean body weight × (Na_measured − 140) / 140], what is the estimated free-water deficit, and over what minimum time should Na⁺ be lowered from 154 to 140 mmol/L?",
       "options": [
         "3.0 L free-water deficit; lower over 4 hours using rapid D5W boluses",
         "1.5 L free-water deficit; lower over 6 hours (2.3 mmol/L per hour)",
@@ -4472,7 +4472,7 @@
       "tested_concept": "Dual effector theory of longitudinal bone growth and liver igf1-/- knockout preservation of growth",
       "stem": "In this liver-specific igf1-/- knockout model, circulating plasma IGF-1 drops by ~75%, yet the animal still grows near-normally because GH acts directly on bone to induce Local X. What does this experiment demonstrate under the dual effector theory?",
       "options": [
-        "GH recruits prechondrocytes directly and induces local bone IGF-1 (Local X); neither alone suffices",
+        "GH recruits prechondrocytes directly and induces local bone IGF-1 (Local X); both are required",
         "Circulating hepatic IGF-1 is unnecessary for bone growth because pituitary GH binds insulin receptors on osteoclasts",
         "Exogenous IGF-1 injections fully restore normal adult height in Laron syndrome without needing GH-receptor signaling",
         "Liver igf1-/- knockout animals grow normally because thyroid hormone directly replaces epiphyseal IGF-1 transcription"
@@ -6710,9 +6710,9 @@
       "stem": "Hormone A and Hormone D in this graded dose-response plot are two synthetic thyroid hormone analogs. Based on their curves, which analog requires a lower concentration to reach half-maximal response, and how does its maximal efficacy compare?",
       "options": [
         "Hormone A requires a lower concentration (higher potency) and achieves greater maximal efficacy",
-        "Hormone D requires a lower concentration (higher potency) and achieves greater maximal efficacy",
-        "Hormone A and Hormone D require identical concentrations to reach half-maximal response",
-        "Hormone D requires a lower concentration (higher potency) while matching Hormone A efficacy"
+        "Hormone D is shifted farther left (higher potency) and attains a higher maximal plateau",
+        "Hormone A and Hormone D share an identical EC₅₀ but differ in receptor binding reversibility",
+        "Hormone D reaches half-maximal effect at a lower dose while matching Hormone A's plateau"
       ],
       "correct_index": 0,
       "explanation": "Step 1. Potency is reflected by horizontal position (EC₅₀): Hormone A lies farthest left (EC₅₀ ≈ 10⁻⁷), requiring roughly 500-fold less concentration than Hormone D (EC₅₀ ≈ 5×10⁻⁵) to reach half-maximal effect. Step 2. Maximal efficacy (Eₘₐₓ) is shown by plateau height: Hormone A reaches 1.00 (full agonist), whereas Hormone D plateaus below 1.00 (lower efficacy / partial agonist).",

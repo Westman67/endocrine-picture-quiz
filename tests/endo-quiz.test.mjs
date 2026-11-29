@@ -82,6 +82,8 @@ test('all four endocrine banks pass full lineage, asset, and schema v2 checks', 
     assert.equal(bank.filter(q => q.collection === 'E9' && q.visual_kind === 'image').length, 7, 'expected all 7 E9 visual questions in physiology');
     assert.ok(pathBank.length >= 44, `expected >= 44 pathology questions, got ${pathBank.length}`);
     assert.ok(pharmBank.length >= 17, `expected >= 17 pharmacology questions, got ${pharmBank.length}`);
+    const brickRqs = [...bank, ...pathBank, ...pharmBank].filter(q => q.question_id.includes('-rq-'));
+    assert.equal(brickRqs.length, 43, `expected all 43 EX.1-EX.5 Brick practice questions per E0 scope, got ${brickRqs.length}`);
     assert.ok(Array.isArray(casesBank) && Array.isArray(casesList), 'clinical-cases ready stub must expose arrays');
     validateBankIntegrity(bank, sources, 'physiology');
     validateBankIntegrity(pathBank, pathSources, 'pathology');

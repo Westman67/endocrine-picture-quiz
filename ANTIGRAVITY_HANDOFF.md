@@ -22,6 +22,7 @@ All lectures through **E9** (with E9's 20 unique, self-contained mini-case revie
 | **Combined** | `?bank=combined` | Loads all 4 sections | **E1–E9 + EX.1–EX.12** | **200** | 121 | 74 | 5 | 111 img / 2 table / 87 text |
 
 - **Retired questions:** `1` in `data/physiology/` (duplicate E1 item) and `22` in `data/clinical-cases/` (moved/deduplicated E9 IDs preserved in `retired_questions` so existing learner `localStorage` imports never break).
+- **E0 Scholar Rx Bricks Scope Policy:** Per `E0 - Scholar Rx Bricks Scope`, **all Brick practice questions are quizzed** (all `43/43` `EX.1–EX.5` Brick practice questions for Quiz 1 are retained active), **supplementary boxes inside Bricks are NOT quizzed**, and **cell signaling & thyroid cancer details are NOT quizzed beyond their Brick practice-question basics**. When ingesting `E10+`, extract all Brick practice questions for `EX.6–EX.11` while strictly excluding Brick supplementary boxes.
 - **Content categories (strictly 3 canonical buckets across all sections):**
   - `Physiology`: `Imaging` (15), `Diagrams/Graphs/Tables` (64), `Questions` (60)
   - `Pathology`: `Imaging` (19), `Diagrams/Graphs/Tables` (11), `Questions` (14)

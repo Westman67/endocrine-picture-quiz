@@ -2011,18 +2011,18 @@
       "tested_concept": "MEN 1 (menin) vs MEN 2A vs MEN 2B (RET) tumor triads",
       "stem": "A 19-year-old man with a tall marfanoid build and multiple benign mucosal neuromas on his lips and tongue is diagnosed with medullary thyroid carcinoma and pheochromocytoma, with normal serum calcium and PTH. Which syndrome and underlying gene mutation explain this presentation?",
       "options": [
-        "MEN 2A — autosomal dominant RET mutation featuring mucosal neuromas and marfanoid habitus",
-        "MEN 2A — autosomal dominant loss-of-function mutation in the MEN1 (menin) tumor suppressor",
-        "MEN 1 — autosomal dominant gain-of-function mutation in the RET proto-oncogene",
-        "MEN 2B — autosomal dominant gain-of-function mutation in the RET proto-oncogene"
+        "MEN 2A — autosomal dominant RET mutation presenting with parathyroid hyperplasia and pheochromocytoma",
+        "MEN 2A — autosomal dominant MEN1 (menin) tumor suppressor loss with mucosal neuromas",
+        "MEN 1 — autosomal dominant MEN1 (menin) tumor suppressor loss with pituitary, parathyroid, and pancreatic tumors",
+        "MEN 2B — autosomal dominant RET gain-of-function mutation with mucosal neuromas and marfanoid habitus"
       ],
       "correct_index": 3,
       "explanation": "Step 1. The combination of medullary thyroid carcinoma, pheochromocytoma, mucosal neuromas (present in 100% of patients), and marfanoid habitus—without hyperparathyroidism—defines MEN 2B (1 P + 3 Ms). Step 2. Both MEN 2A and MEN 2B are caused by autosomal dominant gain-of-function mutations in the RET proto-oncogene, whereas MEN 1 (3 Ps: pituitary, parathyroid, pancreas) results from loss of the MEN1 (menin) tumor suppressor.",
       "choice_rationales": [
-        "Mucosal neuromas and marfanoid habitus distinguish MEN 2B from MEN 2A (which has hyperparathyroidism instead).",
-        "MEN 2A is caused by RET (not MEN1) and includes parathyroid hyperplasia rather than mucosal neuromas.",
-        "MEN 1 is caused by MEN1 (menin) tumor suppressor loss and presents with pituitary, parathyroid, and pancreatic tumors.",
-        "MEN 2B (RET gain-of-function) uniquely adds mucosal neuromas and marfanoid habitus to medullary thyroid carcinoma and pheochromocytoma, while sparing the parathyroids."
+        "Incorrect: MEN 2A shares medullary thyroid carcinoma and pheochromocytoma via RET mutations, but features parathyroid hyperplasia rather than mucosal neuromas and marfanoid habitus.",
+        "Incorrect: MEN 2A is caused by RET proto-oncogene mutations rather than MEN1 (menin) loss, and mucosal neuromas are a hallmark of MEN 2B rather than MEN 2A.",
+        "Incorrect: MEN 1 results from MEN1 (menin) tumor suppressor loss and produces pituitary, parathyroid, and pancreatic tumors (3 Ps) rather than medullary thyroid carcinoma and mucosal neuromas.",
+        "Correct: MEN 2B (RET gain-of-function) uniquely adds mucosal neuromas and marfanoid habitus to medullary thyroid carcinoma and pheochromocytoma while sparing the parathyroids."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
