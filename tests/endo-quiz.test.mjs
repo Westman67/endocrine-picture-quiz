@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { empty, filtered, session, see, answer, override, totals, canReveal, validateImport, ordered, caseSession, allCasesSession, CONTENT_CATEGORIES } from '../engine.js';
+import { empty, filtered, session, see, answer, override, totals, canReveal, validateImport, ordered, caseSession, allCasesSession, combinedSession, CONTENT_CATEGORIES } from '../engine.js';
 import { BANKS, CLINICAL_CASES, PHARMACOLOGY, COMBINED, STUDY_SECTIONS, resolveBankConfig } from '../bank-config.js';
 
 const base = path.resolve(import.meta.dirname, '..');
@@ -219,4 +219,46 @@ test('clinical cases support Learn/Exam modes and Practice All Cases session val
     const pAll = empty();
     pAll.session = allS;
     assert.deepEqual(validateImport(JSON.parse(JSON.stringify(pAll)), activeQuestions, activeCases), pAll);
+});
+
+test('combinedSession keeps every multi-question clinical case contiguous and never truncates mid-case', () => {
+    const mkCase = (cid, n) => Array.from({ length: n }, (_, i) => ({
+        ...bank[i],
+        question_id: `${cid}-q${i + 1}`,
+        case_id: cid,
+        source_group_id: `${cid}-g${i + 1}`,
+        studySection: 'clinical-cases',
+    }));
+    const caseA = mkCase('case-a', 3);
+    const caseB = mkCase('case-b', 2);
+    const caseC = mkCase('case-c', 3);
+    const physPool = bank.slice(0, 6).map(q => ({ ...q, studySection: 'physiology' }));
+    const pathPool = pathBank.slice(0, 4).map(q => ({ ...q, studySection: 'pathology' }));
+    const allCasesPool = [...caseA, ...caseB, ...caseC];
+    const mixedPool = [...physPool.slice(0, 3), ...caseA, ...physPool.slice(3, 6), ...caseB];
+    const byId = Object.fromEntries([...physPool, ...pathPool, ...allCasesPool].map(q => [q.question_id, q]));
+
+    for (const [pools, length] of [
+        [[physPool, pathPool, allCasesPool], 'all'],
+        [[physPool, pathPool, allCasesPool], '10'],
+        [[physPool, pathPool, allCasesPool], '5'],
+        [[mixedPool, pathPool], 'all'],
+        [[mixedPool, pathPool], '7'],
+    ]) {
+        const s = combinedSession(pools, 'learn', length, () => 0.37, { progress: empty() });
+        const ids = s.items.map(it => it.id);
+        for (const [cid, expected] of [['case-a', caseA], ['case-b', caseB], ['case-c', caseC]]) {
+            const positions = ids.map((id, idx) => (byId[id]?.case_id === cid ? idx : -1)).filter(idx => idx >= 0);
+            if (!positions.length) continue;
+            assert.equal(positions.length, expected.length, `length=${length}: ${cid} truncated (${positions.length}/${expected.length})`);
+            for (let i = 1; i < positions.length; i++) {
+                assert.equal(positions[i], positions[i - 1] + 1, `length=${length}: ${cid} split across positions ${positions}`);
+            }
+            assert.deepEqual(
+                positions.map(idx => ids[idx]),
+                expected.map(q => q.question_id),
+                `length=${length}: ${cid} out of original case order`
+            );
+        }
+    }
 });

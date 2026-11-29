@@ -79,19 +79,29 @@ export function combinedSession(sectionPools, mode, length, rng = Math.random, o
     const limit = length === 'all' || length === 'endless' ? Infinity : Number(length);
     const progress = limit !== Infinity ? options.progress : null;
     const queues = sectionPools.map(questions => {
-        if (!questions[0]?.case_id) {
-            const chosen = progress ? resurfaceSelect(questions, limit, progress, rng, options.now) : questions;
-            return ordered(chosen, rng).map(question => [question]);
-        }
-        const blocks = new Map();
+        const standalone = [];
+        const caseBlocks = new Map();
         for (const question of questions) {
-            if (!blocks.has(question.case_id)) blocks.set(question.case_id, []);
-            blocks.get(question.case_id).push(question);
+            if (question.case_id) {
+                if (!caseBlocks.has(question.case_id)) caseBlocks.set(question.case_id, []);
+                caseBlocks.get(question.case_id).push(question);
+            } else {
+                standalone.push(question);
+            }
         }
-        const grouped = [...blocks.values()];
-        return progress
-            ? weightedOrder(grouped, block => Math.max(...block.map(q => resurfaceWeight(progress, q, options.now))), rng)
-            : shuffle(grouped, rng);
+        const chosenStandalone = progress && standalone.length
+            ? resurfaceSelect(standalone, limit, progress, rng, options.now)
+            : standalone;
+        const singleBlocks = chosenStandalone.length ? ordered(chosenStandalone, rng).map(q => [q]) : [];
+        const groupedCases = [...caseBlocks.values()];
+        const orderedCases = groupedCases.length
+            ? (progress
+                ? weightedOrder(groupedCases, block => Math.max(...block.map(q => resurfaceWeight(progress, q, options.now))), rng)
+                : shuffle(groupedCases, rng))
+            : [];
+        if (!singleBlocks.length) return orderedCases;
+        if (!orderedCases.length) return singleBlocks;
+        return shuffle([...singleBlocks, ...orderedCases], rng);
     });
     const caseVisuals = new Set(sectionPools.flat().filter(q => q.case_id).flatMap(visualKeys));
     const questions = [];
