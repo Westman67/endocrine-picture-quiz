@@ -501,6 +501,7 @@ textarea { min-height: 70px; }
   grid-template-columns: minmax(0, 1.45fr) minmax(310px, 1fr);
   gap: 25px;
   align-items: start;
+  overflow-anchor: none;
 }
 .quiz-layout.text-only { grid-template-columns: minmax(0, 780px); justify-content: center; }
 
@@ -569,7 +570,7 @@ textarea { min-height: 70px; }
   }
 }
 
-.question { padding: 25px; }
+.question { padding: 25px; overflow-anchor: none; }
 .question-heading h2 { margin-bottom: 22px; }
 .question-heading .eyebrow { margin-bottom: 14px; }
 .choices { display: grid; gap: 10px; }
@@ -602,7 +603,7 @@ textarea { min-height: 70px; }
 .choice.struck .choice-text { text-decoration: line-through; text-decoration-thickness: 1.5px; }
 
 .controls { display: flex; gap: 9px; margin-top: 20px; justify-content: space-between; flex-wrap: wrap; }
-.feedback { border-top: 1px solid var(--line); margin-top: 23px; padding-top: 20px; }
+.feedback { border-top: 1px solid var(--line); margin-top: 23px; padding-top: 20px; overflow-anchor: none; }
 .feedback p, .feedback li { font-size: 14px; line-height: 1.65; }
 .feedback-head { align-items: center; gap: 12px; margin-bottom: 8px; }
 .feedback-head .result { margin: 0; }

@@ -39,7 +39,20 @@ try {
         await page.locator('button.choice').first().click();
         await page.locator('#submit').click();
         if (bank === 'physiology') await checkChoices(page);
+        // Regression check: scroll to bottom of Q1 feedback, click Next, then submit Q2 — scroll must not jump!
+        await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+        await page.locator('#next').click();
+        await page.locator('button.choice').first().waitFor();
+        const yBeforeSubmit = await page.evaluate(() => window.scrollY);
+        assert.ok(yBeforeSubmit <= 5, `${bank}: expected Q2 to open at top, got scrollY=${yBeforeSubmit}`);
+        await page.locator('button.choice').first().click();
+        const yAtSubmit = await page.evaluate(() => window.scrollY);
+        await page.locator('#submit').click();
+        await page.waitForTimeout(100);
+        const yAfterSubmit = await page.evaluate(() => window.scrollY);
+        assert.ok(Math.abs(yAfterSubmit - yAtSubmit) <= 5, `${bank}: page scrolled on submit (${yAtSubmit} -> ${yAfterSubmit})`);
         await page.locator('#finish').click();
+        await page.locator('#confirm-ok').click();
         assert.deepEqual(errors, []);
         console.log(`OK ${bank}: started, answered, and finished without errors`);
         await page.close();
