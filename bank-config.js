@@ -13,7 +13,7 @@ export const BANKS = Object.fromEntries(BANK_OPTIONS.map(({ id, label, href }) =
     brand: `${label.toUpperCase()} PICTURE QUIZ`,
     eyebrow: `Endocrine · ${label}`,
     description: id === 'physiology'
-        ? 'Practice E1–E4, E7, and E8 lectures plus EX RxBricks (EX.1–EX.5, EX.7, EX.11) covering embryology, histology, hormone physiology, receptor signaling, hypothalamic-pituitary axes, posterior pituitary water balance, calcium/vitamin D, appetite control, and GH/prolactin.'
+        ? 'Practice E1–E4 and E7–E9 lectures plus EX RxBricks (EX.1–EX.5, EX.7, EX.11) covering embryology, histology, hormone physiology, receptor signaling, hypothalamic-pituitary axes, posterior pituitary water balance, calcium/vitamin D, appetite control, GH/prolactin, and E9 integrated endocrine case review.'
         : 'Practice E5 pituitary pathology plus EX RxBricks (EX.4–EX.6, EX.8, EX.9, EX.12) covering pituitary syndromes, water balance/SIADH, thyroid, adrenal/CAH, MEN syndromes, and diabetes.',
     footer: `Endocrine · ${label} · Local picture quiz`,
     homeUrl: href,
@@ -28,7 +28,7 @@ export const CLINICAL_CASES = {
     title: 'Endocrine · Clinical Cases',
     brand: 'CLINICAL CASES',
     eyebrow: 'Endocrine · Clinical Cases',
-    description: 'Work through E9’s 9 integrated endocrine mini-cases covering prolactinoma, acromegaly, type 1 diabetes, insulinoma, primary hyperparathyroidism, Hashimoto thyroiditis, Cushing syndrome, and primary adrenal insufficiency.',
+    description: 'Dedicated multi-question endocrine clinical case sets will appear here as small-group case sessions are added. E9 integrated mini-case review now lives in Physiology (after E8).',
     footer: 'Endocrine · Clinical Cases',
     homeUrl: '?bank=clinical-cases',
 };

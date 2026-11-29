@@ -77,12 +77,12 @@ function validateBankIntegrity(questions, manifestSources, label) {
 }
 
 test('all four endocrine banks pass full lineage, asset, and schema v2 checks', () => {
-    assert.ok(bank.length >= 115, `expected >= 115 physiology questions, got ${bank.length}`);
+    assert.ok(bank.length >= 139, `expected >= 139 physiology questions, got ${bank.length}`);
+    assert.equal(bank.filter(q => q.collection === 'E9').length, 20, 'expected 20 E9 questions in physiology');
+    assert.equal(bank.filter(q => q.collection === 'E9' && q.visual_kind === 'image').length, 7, 'expected all 7 E9 visual questions in physiology');
     assert.ok(pathBank.length >= 44, `expected >= 44 pathology questions, got ${pathBank.length}`);
     assert.ok(pharmBank.length >= 17, `expected >= 17 pharmacology questions, got ${pharmBank.length}`);
-    assert.ok(casesBank.length >= 22, `expected >= 22 clinical-cases questions, got ${casesBank.length}`);
-    assert.equal(casesList.length, 9, `expected 9 E9 clinical cases, got ${casesList.length}`);
-    assert.ok(casesBank.filter(q => q.visual_kind === 'image').length >= 7, 'expected all 7 E9 visual questions');
+    assert.ok(Array.isArray(casesBank) && Array.isArray(casesList), 'clinical-cases ready stub must expose arrays');
     validateBankIntegrity(bank, sources, 'physiology');
     validateBankIntegrity(pathBank, pathSources, 'pathology');
     validateBankIntegrity(pharmBank, pharmSources, 'pharmacology');
@@ -105,6 +105,7 @@ test('all E1-E9 lectures and all 12 EX.1-EX.12 RxBricks plus labeled third-party
 test('option length parity stays within protocol ceilings across all four sections', () => {
     for (const [label, qs] of [['physiology', bank], ['pathology', pathBank], ['pharmacology', pharmBank], ['clinical-cases', casesBank]]) {
         const lectureQs = qs.filter(q => q.source_origin !== 'third_party');
+        if (!lectureQs.length) continue;
         let longest = 0;
         const flagged = [];
         for (const q of lectureQs) {
@@ -165,6 +166,7 @@ test('source groups rotate before repeat and filters respect origin and EX colle
     assert.ok(filtered(bank, p, { origin: 'third_party' }).every(x => x.source_origin === 'third_party'));
     assert.ok(filtered(bank, p, { collection: ['E7'] }).length === 10);
     assert.ok(filtered(bank, p, { collection: ['E8'] }).length === 10);
+    assert.ok(filtered(bank, p, { collection: ['E9'] }).length === 20);
     assert.ok(filtered(bank, p, { collection: ['EX.7'] }).every(x => x.collection === 'EX.7'));
     assert.ok(filtered(pathBank, p, { collection: ['EX.6'] }).every(x => x.collection === 'EX.6'));
     assert.ok(filtered(pharmBank, p, { collection: ['E6'] }).length === 10);
@@ -193,20 +195,26 @@ test('canonical 3-bucket content categories support multi-select filtering acros
 });
 
 test('clinical cases support Learn/Exam modes and Practice All Cases session validation', () => {
-    const byId = Object.fromEntries(casesBank.map(q => [q.question_id, q]));
+    const activeCases = casesList.length
+        ? casesList
+        : [{ case_id: 'case-fixture-1', lecture: 'Fixture', title: 'Fixture Case', question_ids: bank.slice(0, 2).map(q => q.question_id) }];
+    const activeQuestions = casesList.length
+        ? casesBank
+        : bank.slice(0, 2).map(q => ({ ...q, case_id: 'case-fixture-1' }));
+    const byId = Object.fromEntries(activeQuestions.map(q => [q.question_id, q]));
     for (const mode of ['learn', 'exam']) {
-        const s = caseSession(casesList[0], byId, mode);
+        const s = caseSession(activeCases[0], byId, mode);
         assert.equal(s.mode, mode);
-        assert.equal(s.items.length, casesList[0].question_ids.length);
+        assert.equal(s.items.length, activeCases[0].question_ids.length);
         const p = empty();
         p.session = s;
-        assert.deepEqual(validateImport(JSON.parse(JSON.stringify(p)), casesBank, casesList), p);
+        assert.deepEqual(validateImport(JSON.parse(JSON.stringify(p)), activeQuestions, activeCases), p);
     }
-    const allS = allCasesSession(casesList, byId, 'learn');
+    const allS = allCasesSession(activeCases, byId, 'learn');
     assert.equal(allS.case_id, 'all');
     assert.equal(allS.mode, 'learn');
-    assert.equal(allS.items.length, casesBank.length);
+    assert.equal(allS.items.length, activeQuestions.length);
     const pAll = empty();
     pAll.session = allS;
-    assert.deepEqual(validateImport(JSON.parse(JSON.stringify(pAll)), casesBank, casesList), pAll);
+    assert.deepEqual(validateImport(JSON.parse(JSON.stringify(pAll)), activeQuestions, activeCases), pAll);
 });

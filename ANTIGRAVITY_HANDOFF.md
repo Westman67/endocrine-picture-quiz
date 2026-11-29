@@ -1,6 +1,6 @@
 # Endocrine Picture Quiz — Comprehensive Antigravity Handoff
 
-**Last updated:** 2026-11-28  
+**Last updated:** 2026-11-29  
 **Repository root:** `/Users/chriselwell/Desktop/Picture Quiz/Endocrine/Endo Quiz App`  
 **Git remote:** `https://github.com/Westman67/endocrine-picture-quiz.git` (`main`, synced with `origin/main`)  
 **Live GitHub Pages URL:** `https://westman67.github.io/endocrine-picture-quiz/`
@@ -11,22 +11,22 @@
 
 The **Endocrine Picture Quiz** is a local-first, zero-dependency vanilla JS/HTML/CSS browser application with a GitHub Pages production build (`dist/`). It uses a **single shared application engine** (`app.js`, `engine.js`, `bank-config.js`) serving **four isolated study sections** plus **Combined Practice**, each with isolated `localStorage` progress and preference keys.
 
-All lectures through **E9** (including the rebuilt E9 Clinical Cases bank with all 7 extracted E9 diagrams/algorithms and expanded RLS pp. 1–17 slide answer keys) plus all **12 Scholar Rx Bricks (`EX.1–EX.12`)** are authored, visually verified, quality-audited (`0 hard errors | 0 review leads` across all four sections), tested (`9/9` passing), built (`dist/`), and pushed to `main`.
+All lectures through **E9** (with E9's 20 unique, self-contained mini-case review questions — including all 7 masked E9 diagrams/algorithms — moved into **Physiology** directly after **E8**, and 2 pure E4/E8 duplicates trimmed) plus all **12 Scholar Rx Bricks (`EX.1–EX.12`)** are authored, visually verified, quality-audited (`0 hard errors | 0 review leads` across all four sections), tested (`9/9` passing), built (`dist/`), and pushed to `main`. `Clinical Cases` is kept as a clean ready stub for upcoming dedicated case sessions.
 
 | Section | URL Param | Data Directory | Lectures & EX RxBricks | Total | Core | EX | 3rd Party | Visual / Table / Text |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Physiology** | `?bank=physiology` (default) | `data/physiology/` *(mirrored in root `data/`)* | E1–E4, E7, E8 + EX.1–5, EX.7, EX.11 | **119** | 68 | 49 | 2 | 70 img / 2 table / 47 text |
+| **Physiology** | `?bank=physiology` (default) | `data/physiology/` *(mirrored in root `data/`)* | E1–E4, E7–E9 + EX.1–5, EX.7, EX.11 | **139** | 88 | 49 | 2 | 77 img / 2 table / 60 text |
 | **Pathology** | `?bank=pathology` | `data/pathology/` | E5 + EX.4–6, EX.8–9, EX.12 | **44** | 23 | 18 | 3 | 30 img / 0 table / 14 text |
 | **Pharmacology** | `?bank=pharmacology` | `data/pharmacology/` | E6 + EX.4, EX.5, EX.10 | **17** | 10 | 7 | 0 | 4 img / 0 table / 13 text |
-| **Clinical Cases** | `?bank=clinical-cases` | `data/clinical-cases/` | E9 (9 integrated cases, 2–3 Qs each) | **22** | 22 | 0 | 0 | 7 img / 0 table / 15 text |
-| **Combined** | `?bank=combined` | Loads all 4 sections | **E1–E9 + EX.1–EX.12** | **202** | 123 | 74 | 5 | 111 img / 2 table / 89 text |
+| **Clinical Cases** | `?bank=clinical-cases` | `data/clinical-cases/` | Ready stub (E9 moved to Physiology) | **0** | 0 | 0 | 0 | 0 img / 0 table / 0 text |
+| **Combined** | `?bank=combined` | Loads all 4 sections | **E1–E9 + EX.1–EX.12** | **200** | 121 | 74 | 5 | 111 img / 2 table / 87 text |
 
-- **Retired questions:** `1` in `data/physiology/` (duplicate E1 item retired cleanly; preserved in `retired_questions` so existing learner `localStorage` imports never break).
+- **Retired questions:** `1` in `data/physiology/` (duplicate E1 item) and `22` in `data/clinical-cases/` (moved/deduplicated E9 IDs preserved in `retired_questions` so existing learner `localStorage` imports never break).
 - **Content categories (strictly 3 canonical buckets across all sections):**
-  - `Physiology`: `Imaging` (16), `Diagrams/Graphs/Tables` (56), `Questions` (47)
+  - `Physiology`: `Imaging` (15), `Diagrams/Graphs/Tables` (64), `Questions` (60)
   - `Pathology`: `Imaging` (19), `Diagrams/Graphs/Tables` (11), `Questions` (14)
   - `Pharmacology`: `Imaging` (1), `Diagrams/Graphs/Tables` (3), `Questions` (13)
-  - `Clinical Cases`: `Diagrams/Graphs/Tables` (7), `Questions` (15)
+  - `Clinical Cases`: ready stub (0)
 
 ---
 
@@ -67,10 +67,10 @@ Endo Quiz App/
 │   ├── question-bank.json      # Legacy root mirror of data/physiology/question-bank.json (MUST stay in sync!)
 │   ├── source-manifest.json    # Legacy root mirror of data/physiology/source-manifest.json (MUST stay in sync!)
 │   ├── coverage.json           # Legacy root mirror of data/physiology/coverage.json (MUST stay in sync!)
-│   ├── physiology/             # E1–E4, E7, E8 + EX.1–5, EX.7, EX.11 (119 Qs)
+│   ├── physiology/             # E1–E4, E7–E9 + EX.1–5, EX.7, EX.11 (139 Qs)
 │   ├── pathology/              # E5 + EX.4–6, EX.8–9, EX.12 (44 Qs)
 │   ├── pharmacology/           # E6 + EX.4, EX.5, EX.10 (17 Qs)
-│   └── clinical-cases/         # E9 (9 cases, 22 Qs, 7 visuals)
+│   └── clinical-cases/         # Ready stub (0 Qs; E9 moved into Physiology)
 ├── scripts/
 │   ├── build.mjs               # Builds dist/ with content-hashed cache-busting, verifies asset paths ([a-z0-9]+)
 │   ├── validate_bank.py        # Fail-closed schema, lineage, manifest, asset, and published dist/ validator

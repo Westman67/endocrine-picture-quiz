@@ -4,16 +4,16 @@
 
 | Section | Lectures & EX RxBricks | Total Items | Core Lectures | EX RxBricks | 3rd Party |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **Physiology** | E1–E4, E7, E8 + EX.1–EX.5, EX.7, EX.11 | 119 | 68 | 49 | 2 |
+| **Physiology** | E1–E4, E7–E9 + EX.1–EX.5, EX.7, EX.11 | 139 | 88 | 49 | 2 |
 | **Pathology** | E5 + EX.4–EX.6, EX.8, EX.9, EX.12 | 44 | 23 | 18 | 3 |
 | **Pharmacology** | E6 + EX.4, EX.5, EX.10 | 17 | 10 | 7 | 0 |
-| **Clinical Cases** | E9 (9 integrated cases, 7 masked visuals + 15 clinical reasoning items) | 22 | 22 | 0 | 0 |
-| **Combined** | E1–E9 + EX.1–EX.12 | 202 | 123 | 74 | 5 |
+| **Clinical Cases** | Ready stub (E9 moved to Physiology after E8) | 0 | 0 | 0 | 0 |
+| **Combined** | E1–E9 + EX.1–EX.12 | 200 | 121 | 74 | 5 |
 
 ## Verification Gate Results
-- `npm test`: **9/9 passing** across all 4 populated sections (`Physiology`, `Pathology`, `Pharmacology`, `Clinical Cases`), covering `E1–E9` + `EX.1–EX.12`, all 7 E9 masked diagrams/algorithms, lineage, assets, schema v2, 3 canonical categories, option-length parity (0 length-flagged across all 202 items), Keanne Button, Learn/Exam timing, Clinical Cases Learn/Exam + Practice All Cases, and rotation/filtering.
-- `scripts/audit_question_quality.py --data data --strict`: **0 hard errors | 0 review leads** across all 4 sections (fixed silent no-op bug when passing a single section folder, added fail-closed empty-target guard plus ASCII formula and inline page-tag checks).
-- `npm run build` & `scripts/validate_bank.py --all --data dist/data --published`: all 5 section manifests valid, **337** published WebP images verified (fixed `[a-z0-9]+` regex parity in `validate_bank.py`), zero raw originals in `dist/`, zero files > 1 MiB, zero orphaned assets (`17` unreferenced files / `8.47 MB` pruned), and `dist 2`–`dist 12` iCloud duplicates cleaned (`build.mjs` now stages in `os.tmpdir()`).
+- `npm test`: **9/9 passing** across all 4 sections (`Physiology`, `Pathology`, `Pharmacology`, `Clinical Cases` stub + engine case tests), covering `E1–E9` + `EX.1–EX.12`, all 20 unique self-contained E9 items (including all 7 E9 masked diagrams/algorithms) positioned in Physiology directly after E8, lineage, assets, schema v2, 3 canonical categories, option-length parity (0 length-flagged across all 200 items), Keanne Button, Learn/Exam timing, Clinical Cases Learn/Exam + Practice All Cases, and rotation/filtering.
+- `scripts/audit_question_quality.py --data data --strict`: **0 hard errors | 0 review leads** across all 4 sections (Physiology 139, Pathology 44, Pharmacology 17, Clinical Cases ready stub).
+- `npm run build`, `scripts/validate_bank.py --all --data dist/data --published`, and skill `lint_questions.py --data dist/data --app-root dist --strict`: all 5 section manifests valid, **355** published WebP images verified with opaque 24-hex URLs (`0 url_leak`), zero raw originals in `dist/`, zero files > 1 MiB, and `dist/data/section-counts.json` = `{"clinical-cases":0,"pathology":44,"pharmacology":17,"physiology":139,"total":200}`.
 - **Post-Audit Macro & Micro Improvements:**
   - **PWA & Caching:** Isolated service worker cache to `endo-quiz-offline-<version>` with prefix-scoped cleanup (no cross-app collision with sibling quizzes on `westman67.github.io`), added `icon.svg` + complete `manifest.webmanifest`, and generated lightweight `data/section-counts.json` (83 bytes) to eliminate redundant 4-bank nav fetches.
   - **UI & Responsive Fixes:** Eliminated `1280px` desktop header right-edge overflow (stacked 2-line brand lockup) and `"Diagrams/Graphs/Tables"` box text clipping; converted mobile `<= 850px` `.bank-switch` into a single horizontal-scroll bar; consolidated all `@media(max-width:850px)` blocks; aligned `.file-label` ("Import progress") height with buttons; added `.pill-btn` affordance on secondary controls, `a.button` empty-state styles, clean `.choice-text` strikeout (badge uncrossed), and footer disclaimer preservation (`#footer-title`).
