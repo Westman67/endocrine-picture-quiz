@@ -9,9 +9,9 @@
 
 ## 1. Executive Summary & Current State
 
-The **Endocrine Picture Quiz** is a local-first, zero-dependency vanilla JS/HTML/CSS browser application with a GitHub Pages production build (`dist/`). It uses a **single shared application engine** (`app.js`, `engine.js`, `bank-config.js`) serving **four isolated study sections** plus **Combined Practice**, each with isolated `localStorage` progress and preference keys.
+The **Endocrine Picture Quiz** is a local-first, zero-dependency vanilla JS/HTML/CSS browser application with a GitHub Pages production build (`dist/`). It uses a **single shared application engine** (`app.js`, `engine.js`, `bank-config.js`, `notebook.js`) serving **four isolated study sections**, **Combined Practice**, and the **NotebookLM Quiz Hub (`?bank=notebook`)**, each with isolated `localStorage` progress and preference keys.
 
-All lectures through **E9** (with E9's 20 unique, self-contained mini-case review questions — including all 7 masked E9 diagrams/algorithms — moved into **Physiology** directly after **E8**, and 2 pure E4/E8 duplicates trimmed) plus all **12 Scholar Rx Bricks (`EX.1–EX.12`)** are authored, visually verified, quality-audited (`0 hard errors | 0 review leads` across all four sections), tested (`9/9` passing), built (`dist/`), and pushed to `main`. `Clinical Cases` is kept as a clean ready stub for upcoming dedicated case sessions.
+All lectures through **E9** (with E9's 20 unique, self-contained mini-case review questions — including all 7 masked E9 diagrams/algorithms — moved into **Physiology** directly after **E8**, and 2 pure E4/E8 duplicates trimmed) plus all **12 Scholar Rx Bricks (`EX.1–EX.12`)** and **30 built-in `EE1–EE9` cross-lecture NotebookLM review questions** (`16` Comprehensive Integration + `14` Clinical Vignette & Lab Localization) are authored, visually verified, quality-audited (`0 hard errors | 0 review leads` across all four core sections, `0` content lint warnings across all 230 items), tested (`11/11` passing), live-browser verified (`1280×800` & `390×844` light/dark), built (`dist/`), and pushed to `main`. `Clinical Cases` is kept as a clean ready stub for upcoming dedicated case sessions.
 
 | Section | URL Param | Data Directory | Lectures & EX RxBricks | Total | Core | EX | 3rd Party | Visual / Table / Text |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -20,6 +20,7 @@ All lectures through **E9** (with E9's 20 unique, self-contained mini-case revie
 | **Pharmacology** | `?bank=pharmacology` | `data/pharmacology/` | E6 + EX.4, EX.5, EX.10 | **17** | 10 | 7 | 0 | 4 img / 0 table / 13 text |
 | **Clinical Cases** | `?bank=clinical-cases` | `data/clinical-cases/` | Ready stub (E9 moved to Physiology) | **0** | 0 | 0 | 0 | 0 img / 0 table / 0 text |
 | **Combined** | `?bank=combined` | Loads all 4 sections | **E1–E9 + EX.1–EX.12** | **200** | 121 | 74 | 5 | 111 img / 2 table / 87 text |
+| **Notebook** | `?bank=notebook` | `notebook.js` + `localStorage` | 2 built-in `EE1–EE9` decks + 12 Studio prompts + importer | **30** | — | — | — | 30 text (+ user-imported decks) |
 
 - **Retired questions:** `1` in `data/physiology/` (duplicate E1 item) and `22` in `data/clinical-cases/` (moved/deduplicated E9 IDs preserved in `retired_questions` so existing learner `localStorage` imports never break).
 - **E0 Scholar Rx Bricks Scope Policy:** Per `E0 - Scholar Rx Bricks Scope`, **all Brick practice questions are quizzed** (all `43/43` `EX.1–EX.5` Brick practice questions for Quiz 1 are retained active), **supplementary boxes inside Bricks are NOT quizzed**, and **cell signaling & thyroid cancer details are NOT quizzed beyond their Brick practice-question basics**. When ingesting `E10+`, extract all Brick practice questions for `EX.6–EX.11` while strictly excluding Brick supplementary boxes.
@@ -52,10 +53,11 @@ Treat all upstream study/image directories as **strictly read-only**. Only write
 ```text
 Endo Quiz App/
 ├── index.html                  # Single-page shell (top nav, view nav, main #app, toast, footer)
-├── styles.css                  # Light-theme responsive UI styles, mobile breakpoints, image controls
-├── app.js                      # UI views: home(), combinedHome(), caseHome(), quiz(), results(), progress(), review()
-├── engine.js                   # Pure quiz logic: filtering, source-group rotation, resurface weighting, scoring, Keanne Button, import/export validation
-├── bank-config.js              # Section definitions (Physiology, Pathology, Pharmacology, Clinical Cases, Combined) & isolated storage keys
+├── styles.css                  # Light/dark responsive UI styles, mobile breakpoints, scroll-fade tabs, image controls
+├── app.js                      # UI views: home(), combinedHome(), caseHome(), notebookHome(), quiz(), results(), progress(), review()
+├── engine.js                   # Pure quiz logic: filtering, source-group rotation, contiguous case sessions, scoring, Keanne Button, import/export
+├── bank-config.js              # Section definitions (Physiology, Pathology, Pharmacology, Clinical Cases, Combined, Notebook) & isolated storage keys
+├── notebook.js                 # NotebookLM Quiz Hub: 2 built-in EE1–EE9 decks (30 Qs), 12 verbatim Studio prompts, hardened JSON/plain-text parser
 ├── progress-migration.js       # Legacy single-bank & supplementary localStorage progress migration
 ├── sw.js / manifest.webmanifest# PWA offline caching
 ├── Start Quiz.command          # Double-click macOS launcher (serves locally via scripts/serve.py)
@@ -79,7 +81,7 @@ Endo Quiz App/
 │   ├── serve.py                # Local HTTP server with explicit .webp MIME type registration
 │   └── smoke.mjs               # UI smoke test runner
 ├── tests/
-│   └── endo-quiz.test.mjs      # 8 Node unit tests (bank integrity, E1–E9 + EX.1–12 coverage, option-length parity, Keanne Button, Learn/Exam timing, rotation, 3-bucket categories)
+│   └── endo-quiz.test.mjs      # 11 Node unit tests (bank integrity, E1–E9 + EX.1–12 & 43/43 EX.1–5 RQ coverage, option-length parity, Keanne Button, Learn/Exam timing, rotation, 3-bucket categories, contiguous Combined Practice cases, NotebookLM parser + 30 built-in Qs)
 ├── reports/
 │   └── preflight-audit.md      # Human-readable audit ledger updated after each lecture batch
 └── dist/                       # Production build output (generated by `npm run build`)
@@ -103,7 +105,7 @@ Endo Quiz App/
   - `"Imaging"` — all histology, pathology, IHC, radiology, ultrasound, gross/clinical photos
   - `"Diagrams/Graphs/Tables"` — all schematic diagrams, pathways, graphs, curves, and tables
   - `"Questions"` — text-only conceptual, calculation, and clinical vignette questions (`visual_kind: "text"`)
-- **Valid `format_type` enum:** `"vignette"`, `"except"`, `"two_statement"`, `"incorrect_statement"`, `"matching"`, `"comparison"` (do NOT invent values like `"interpretation"` — `tests/endo-quiz.test.mjs` enforces this enum).
+- **Valid `format_type` enum:** `"vignette"`, `"except"`, `"two_statement"`, `"incorrect_statement"`, `"matching"`, `"comparison"` (do NOT invent values like `"interpretation"` — `tests/endo-quiz.test.mjs` enforces this enum). **Default house style:** positive single-best-answer NBME stems (`vignette`, `comparison`, `matching`, sparing `except`), crisp single-focus options (avoid stuffing 3–4 semicolon-separated sub-questions into one option), `0` `incorrect_statement` stems by default, and `two_statement` kept strictly opt-in only.
 - **Valid `reasoning_order`:** integer `1`, `2`, or `3` (target mostly `2` and `3`).
 - **Valid `study_skill`:** `"morphology"`, `"interpretation"`, `"stain"`, `"mechanism"`, `"management"`.
 - **Valid `visual_kind`:** `"image"`, `"table"`, `"text"`.
@@ -124,8 +126,8 @@ Endo Quiz App/
 
 Enforced in `tests/endo-quiz.test.mjs` and `scripts/audit_question_quality.py --strict`:
 
-- **Correct-is-longest:** `≤ 45%` per section (target `≤ 30%`; currently Physiology 23.5%, Pathology 22.5%, Pharmacology 21.4%, Clinical Cases 38.9%).
-- **Length-flagged** (`correct >= 1.2 × max_other` AND `correct - max_other >= 10` chars): `≤ 3%` per section (currently `0` across all 155 questions).
+- **Correct-is-longest:** `≤ 45%` per section (target `≤ 35%`; currently Physiology 29.2%, Pathology 24.4%, Pharmacology 23.5%).
+- **Length-flagged** (`correct >= 1.2 × max_other` AND `correct - max_other >= 10` chars): `≤ 3%` per section (currently `0.0%` across all 200 core/EX questions and all 30 built-in NotebookLM questions).
 - **Answer-position balance:** Distribute `correct_index` evenly across `0, 1, 2, 3`.
 - **Zero absolute giveaway words** in options (`always`, `never`, `exclusively`, `all of the above`, `none of the above`).
 - **Scientific Unicode:** Use `Ca²⁺`, `PO₄³⁻`, `T₃`, `T₄`, `V₁`, `V₂`, `V₃`, `D₂`, `H⁺`, `Na⁺`, `K⁺`, `≥`, `≤`, `×`, `→`, `μg/dL` (avoid plain ASCII `Ca2+`, `T4`, `PO4`).
@@ -176,7 +178,7 @@ Run all commands from `/Users/chriselwell/Desktop/Picture Quiz/Endocrine/Endo Qu
 ```bash
 export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
 
-# 1. Unit tests (8 tests) + manifest/bank validation + production build (dist/)
+# 1. Unit tests (11 tests) + manifest/bank validation + production build (dist/)
 npm run build
 
 # 2. Validate published dist/ (verifies every image resolves, no raw originals, no files > 1 MiB)
@@ -201,15 +203,15 @@ git push origin main
 
 ### Already Built & Verified
 
-- **Top navigation:** Live question count badges on all 4 sections (83, 40, 14, 18) + Combined Practice (155).
-- **Single-section home (`app.js`):** Separate Lectures grid (E1–E8) and collapsible EX RxBricks dropdown (`<details id="ex-lectures">`) with short topic labels and `Select all EX` / `Clear EX` buttons; 3-box multi-select Content type filter (`Imaging`, `Diagrams/Graphs/Tables`, `Questions`).
-- **Combined Practice (`combinedHome`):** Multi-section checkboxes, per-section filter overrides, 3-box Content type filter, and `Select all` / `Core E1–E9 only` / `EX RxBricks only` / `Clear` lecture buttons.
-- **Clinical Cases (`caseHome`):** 9 E9 case cards showing accurate question + visual counts, study-skill filter, and accurate `Clinical Case` vs. `Clinical Case · Visual` eyebrows.
-- **Quiz view:** Fit-to-frame zoom default, opt-in zoom/pan/tone/fullscreen, dynamic "Compare with teaching visual" toggle, `1–4` / `Enter` / `←→` / `M` / `F` / `Z` shortcuts, right-click or `Shift+1–4` choice strikeout, locked scoring + Keanne Button override, and guarded `coverageMarkup()` (fixed `info.gaps` crash).
+- **Top navigation:** 6-tab switcher with live question count badges (`Physiology 139`, `Pathology 44`, `Pharmacology 17`, `Clinical Cases`, `Combined 200`, `Notebook 30`), single-row fit at `1280px` with zero overflow, horizontal scroll-fade edge hints (`@property` scroll-driven mask + `IntersectionObserver` fallback), automatic active-tab `scrollIntoView` on mobile, and light/dark theme toggle.
+- **Single-section home (`app.js`):** Separate Lectures grid (`E1–E4, E7–E9` in Physiology) and collapsible EX RxBricks dropdown (`<details id="ex-lectures">`) with short topic labels and `Select all EX` / `Clear EX` buttons; 3-box multi-select Content type filter (`Imaging`, `Diagrams/Graphs/Tables`, `Questions`).
+- **Combined Practice (`combinedHome`):** Multi-section checkboxes, per-section filter overrides, 3-box Content type filter, `Select all` / `Core E1–E9 only` / `EX RxBricks only` / `Clear` lecture buttons, and guaranteed contiguous multi-question clinical case blocks (never split across filters, mixed pools, or session caps).
+- **Clinical Cases (`caseHome`):** Clean ready stub with Learn/Exam mode toggle and **"Practice all cases"** support ready for upcoming case sets (`HT-Pituitary_Cases_for_Small_groups_2026.docx`, etc.).
+- **NotebookLM Quiz Hub (`?bank=notebook`, `notebook.js`):** Isolated tab (excluded from `STUDY_SECTIONS` and Combined Practice) with **2 built-in ready-to-study `EE1–EE9` cross-lecture decks (`30` questions)**, direct links to the user's NotebookLM notebook and Prompt Generator Google Doc, all **11 verbatim Studio prompts + cumulative template** with filter pills and accessible Invoker Command copy buttons, plus a hardened JSON/plain-text quiz importer (strips NotebookLM `[1]`/`[1, 2]` citation pills, repairs trailing commas/newlines/truncated arrays, supports `answerOptions`/`isCorrect`, detects pasted prompts, and runs imported decks in full Learn/Exam mode offline).
+- **Quiz view:** Zero scroll jump on Submit/Keanne (click-time `scrollY` lock + `overflow-anchor: none`), fit-to-frame zoom default, opt-in zoom/pan/tone/fullscreen, dynamic "Compare with teaching visual" toggle, `1–4` / `Enter` / `←→` / `M` / `F` / `Z` shortcuts, right-click or `Shift+1–4` choice strikeout, locked scoring + Keanne Button override, and guarded `coverageMarkup()`.
 
 ### High-Value Next Tasks Well-Suited to Antigravity
 
-1. **Interactive browser visual QA (desktop + mobile):** Serve via `npm start`, open in Antigravity's built-in browser, and visually verify all 5 views (Physiology, Pathology, Pharmacology, Clinical Cases, Combined Practice), dark/contrast image tones, mobile responsive layout (`<= 850px`), and `npm run test:ui`.
-2. **Optional Clinical Cases UX upgrades:** Add a "Practice all cases" button or Learn/Exam mode toggle on `caseHome()` if you want immediate per-question feedback during cases (currently `caseSession` defaults to exam mode with feedback at case end).
-3. **Optional iCloud duplicate cleanup:** The repo root currently contains untracked macOS/iCloud duplicate folders `dist 2` through `dist 12` (ignored by git). Ask before deleting them, and keep only `dist/`.
-4. **Ingest E10+** as new lectures are added to the Obsidian vault and `Picture Quiz/Endocrine` folder using the Section 6 playbook above.
+1. **Ingest Quiz 2 / Weeks 3–4 content when ready:** Add `E10` (Thyroid Physiology) and subsequent lectures, `HT-Pituitary_Cases_for_Small_groups_2026.docx` into the `Clinical Cases` tab, and `EX.6–EX.11` Brick practice questions per `E0` scope using the Section 6 playbook above.
+2. **Optional NotebookLM per-lecture decks:** Import or author additional per-lecture `EE1–EE9` decks in `?bank=notebook` if desired.
+3. **Optional iCloud duplicate cleanup:** Ask before removing any untracked macOS/iCloud duplicate folders (`dist 2`…`dist 12`, ignored by git) and keep only `dist/`.

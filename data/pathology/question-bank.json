@@ -1427,20 +1427,20 @@
       "study_skill": "mechanism",
       "question_type": "Pathophysiology",
       "tested_concept": "Hypopituitarism >75% threshold, classic sequence of anterior hormone loss, and proportionate short stature",
-      "stem": "A child develops progressive anterior pituitary destruction from an expanding suprasellar mass. At what threshold of gland loss does clinical hypopituitarism typically emerge, and what hormone-loss sequence and growth pattern are classic?",
+      "stem": "A child with a slowly expanding suprasellar mass develops proportionate linear growth deceleration as anterior pituitary destruction progresses. At what approximate threshold of gland loss does clinical hypopituitarism emerge, and what hormone-loss sequence is classic?",
       "options": [
-        ">25% gland loss; ACTH → TSH → PRL → FSH/LH → GH sequence; disproportionate short-limb dwarfism",
-        ">50% gland loss; PRL → ACTH → TSH → GH → FSH/LH sequence; disproportionate macrocephalic short stature",
-        ">75% gland loss; GH → FSH/LH → TSH → ACTH → PRL sequence; proportionate short stature",
-        ">90% gland loss; TSH → GH → ACTH → FSH/LH → PRL sequence; tall marfanoid skeletal habitus"
+        ">25% gland loss; ACTH → TSH → PRL → FSH/LH → GH",
+        ">50% gland loss; PRL → ACTH → TSH → GH → FSH/LH",
+        ">75% gland loss; GH → FSH/LH → TSH → ACTH → PRL",
+        ">90% gland loss; TSH → GH → ACTH → FSH/LH → PRL"
       ],
       "correct_index": 2,
       "explanation": "Step 1. Because the anterior pituitary has large functional reserve, clinical hypopituitarism typically requires destruction of >75% of the parenchyma, with anterior hormones characteristically lost in the sequence GH → FSH/LH → TSH → ACTH → PRL. Step 2. Because GH/IGF-1 drives balanced axial and appendicular linear growth, childhood GH deficiency produces proportionate short stature—unlike disproportionate skeletal dysplasias such as achondroplasia.",
       "choice_rationales": [
-        "Incorrect: the anterior pituitary has substantial functional reserve so >25% loss remains subclinical, GH is lost earliest rather than last, and GH deficiency causes proportionate rather than short-limb dwarfism.",
-        "Incorrect: clinical hypopituitarism typically requires >75% (not >50%) parenchymal destruction, prolactin is lost last rather than first, and disproportionate short stature characterizes achondroplasia rather than GH deficiency.",
-        "Correct: anterior hypopituitarism usually manifests after >75% gland destruction in the classic sequence GH → FSH/LH → TSH → ACTH → PRL, and pediatric GH loss produces proportionate short stature.",
-        "Incorrect: although severe loss (>75%) is required, TSH is not lost first, and GH deficiency impairs linear growth to cause proportionate short stature rather than a tall marfanoid habitus."
+        "The anterior pituitary has substantial functional reserve, so >25% destruction does not yet cause clinical failure, and ACTH is typically spared until late rather than lost first.",
+        "Loss of >50% of the anterior pituitary still leaves adequate reserve, and prolactin is characteristically lost last rather than first.",
+        "Correct. Clinical hypopituitarism typically appears once >75% of anterior pituitary parenchyma is destroyed, following the classic loss sequence GH → FSH/LH → TSH → ACTH → PRL with proportionate short stature in children.",
+        "Hypopituitarism emerges earlier than >90% loss (typically >75%), and GH and gonadotropins are lost before TSH rather than after it."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -1479,20 +1479,20 @@
       "study_skill": "interpretation",
       "question_type": "Comparison",
       "tested_concept": "Water deprivation and desmopressin test distinguishing primary polydipsia, central DI, and nephrogenic DI",
-      "stem": "A patient with chronic polyuria (>3 L/day) undergoes a formal water deprivation test followed by desmopressin (DDAVP) administration. Which response pattern correctly distinguishes primary polydipsia, complete central diabetes insipidus (DI), and complete nephrogenic DI?",
+      "stem": "A patient with chronic polyuria (>3 L/day) undergoes a formal water deprivation test followed by desmopressin (DDAVP). Urine stays dilute (<200 mOsm/kg) throughout water restriction, then urine osmolality rises by >50% after DDAVP. Which diagnosis explains this response?",
       "options": [
-        "Primary polydipsia stays dilute after deprivation; central DI fails to concentrate after DDAVP; nephrogenic DI concentrates >50% after DDAVP",
-        "Primary polydipsia concentrates during deprivation; central DI concentrates >50% after DDAVP; nephrogenic DI stays dilute after both",
-        "Primary polydipsia concentrates solely after DDAVP; central DI concentrates during deprivation; nephrogenic DI concentrates >50% after DDAVP",
-        "Primary polydipsia stays dilute after both; central DI concentrates during deprivation; nephrogenic DI concentrates markedly after DDAVP"
+        "Primary (psychogenic) polydipsia with intact ADH release",
+        "Complete central diabetes insipidus (AVP deficiency)",
+        "Complete nephrogenic diabetes insipidus (AVP resistance)",
+        "Syndrome of inappropriate antidiuretic hormone (SIAD)"
       ],
       "correct_index": 1,
       "explanation": "Step 1. Water deprivation tests endogenous ADH release and renal responsiveness: patients with primary (psychogenic) polydipsia have intact ADH and renal V₂ receptors so urine concentrates during water restriction alone, whereas both complete central and nephrogenic DI remain dilute. Step 2. Adding exogenous desmopressin (DDAVP, a V₂ agonist) separates complete central DI (urine osmolality rises >50% because kidneys are responsive) from complete nephrogenic DI (urine remains dilute because renal collecting ducts are resistant to ADH/DDAVP).",
       "choice_rationales": [
-        "Incorrect: primary polydipsia concentrates urine during water deprivation alone, central DI responds briskly (>50% rise) to DDAVP, and nephrogenic DI fails to respond to DDAVP due to renal V₂/AQP2 resistance.",
-        "Correct: intact ADH concentrates urine during water deprivation in primary polydipsia; exogenous DDAVP restores urine concentration (>50% rise) in central DI; nephrogenic DI stays dilute after both deprivation and DDAVP.",
-        "Incorrect: primary polydipsia does not require exogenous DDAVP to concentrate urine, central DI lacks endogenous ADH to concentrate during deprivation alone, and DDAVP cannot bypass renal resistance in nephrogenic DI.",
-        "Incorrect: primary polydipsia concentrates during deprivation rather than staying dilute after both steps, and complete central DI requires exogenous DDAVP while nephrogenic DI remains refractory to DDAVP."
+        "Primary polydipsia concentrates urine during water deprivation itself because endogenous ADH secretion and renal V₂ receptors are intact.",
+        "Correct. In complete central diabetes insipidus, absent endogenous ADH prevents concentration during water deprivation, but intact renal V₂ receptors respond to exogenous DDAVP with a >50% jump in urine osmolality.",
+        "Complete nephrogenic diabetes insipidus stays dilute after both water deprivation and exogenous DDAVP because renal collecting ducts resist ADH/V₂ stimulation.",
+        "SIAD causes inappropriate water retention with concentrated urine and euvolemic hyponatremia rather than polyuria with persistently dilute urine."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",

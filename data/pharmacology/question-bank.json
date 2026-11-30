@@ -592,20 +592,20 @@
       "study_skill": "management",
       "question_type": "Indication Matching",
       "tested_concept": "Gonadotropin agent selection for hypogonadotropic infertility, IVF, and cryptorchidism",
-      "stem": "In matching pituitary/placental gonadotropin preparations to clinical indications, which regimen-to-indication pairing is completely accurate?",
+      "stem": "A woman with hypogonadotropic anovulatory infertility is started on controlled ovarian stimulation using pituitary/placental gonadotropin preparations. Which staged regimen correctly stimulates follicular maturation and then triggers ovulation?",
       "options": [
-        "Cryptorchidism: IV octreotide infusion; IVF endometrial priming: high-dose recombinant GH",
-        "Hypogonadotropic female infertility: hCG alone for 12 days; cryptorchidism: chronic daily leuprolide depot",
-        "Hypogonadotropic male infertility: oral progesterone monotherapy; IVF oocyte maturation: oral cabergoline",
-        "Hypogonadotropic female infertility: FSH analog for 7–12 days followed by hCG; cryptorchidism: 3 hCG injections over 5 days"
+        "Oral octreotide for 10 days followed by daily bromocriptine",
+        "Daily hCG alone for 12 days followed by continuous leuprolide",
+        "FSH analog for 7–12 days followed by a single hCG trigger",
+        "Oral progesterone for 14 days followed by recombinant GH"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "explanation": "Step 1. FSH matures ovarian follicles and induces granulosa-cell aromatase (estradiol), whereas hCG provides pure LH-like activity to trigger ovulation in females and stimulate Leydig-cell testosterone for testicular descent in cryptorchidism (~25% descent with 3 injections over 5 days). Step 2. Hypogonadotropic men receive testosterone (adding FSH if spermatogenesis remains insufficient), while IVF uses FSH for follicle growth, hCG for triggering, and progesterone to prime the endometrium.",
       "choice_rationales": [
-        "Neither octreotide nor recombinant GH is used for cryptorchidism or IVF endometrial priming.",
-        "hCG cannot mature follicles without prior FSH, and chronic leuprolide causes chemical castration rather than testicular descent.",
-        "Progesterone does not stimulate spermatogenesis, and cabergoline does not mature IVF follicles.",
-        "FSH followed by an hCG trigger induces ovulation in ~90% of hypogonadotropic women, and short-course hCG achieves testicular descent in ~25% of cryptorchidism cases."
+        "Octreotide suppresses GH/somatotroph signaling and bromocriptine suppresses prolactin; neither replaces FSH/LH to mature ovarian follicles.",
+        "hCG mimics LH rather than FSH, so hCG monotherapy cannot recruit follicles, and continuous leuprolide desensitizes GnRH receptors to suppress gonadotropins.",
+        "Correct. Hypogonadotropic female infertility is treated with an FSH analog (follitropin or menotropin) for 7–12 days to mature follicles, followed by hCG (acting as an LH surrogate) to trigger ovulation. (For cryptorchidism, 3 hCG injections over 5 days are used.)",
+        "Oral progesterone induces secretory endometrial changes rather than follicular maturation, and recombinant GH is not an ovulation trigger."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",

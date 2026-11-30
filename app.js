@@ -81,7 +81,27 @@ function markNav(){
 }
 new MutationObserver(markNav).observe(root,{childList:true});
 const navigation=[...STUDY_SECTIONS,{id:COMBINED.id,label:'Combined',href:COMBINED.homeUrl},{id:NOTEBOOK.id,label:'Notebook',href:NOTEBOOK.homeUrl}];
-$('#bank-switch').innerHTML=navigation.map(option=>`<a href="${option.href}" data-nav-bank="${option.id}" ${option.id===CONFIG.id?'aria-current="page"':''}>${option.label}</a>`).join('');
+const bankSwitch=$('#bank-switch');
+bankSwitch.innerHTML=navigation.map(option=>`<a href="${option.href}" data-nav-bank="${option.id}" ${option.id===CONFIG.id?'aria-current="page"':''}>${option.label}</a>`).join('');
+function revealActiveBankTab(){
+    const active=bankSwitch.querySelector('a[aria-current="page"]');
+    if(!active)return;
+    try{active.scrollIntoView({block:'nearest',inline:'nearest',container:'nearest'});}
+    catch{active.scrollIntoView({block:'nearest',inline:'nearest'});}
+}
+revealActiveBankTab();
+if(typeof IntersectionObserver!=='undefined'&&!(typeof CSS!=='undefined'&&CSS.supports?.('animation-timeline','scroll()'))){
+    const first=bankSwitch.firstElementChild,last=bankSwitch.lastElementChild;
+    if(first&&last){
+        const edgeObserver=new IntersectionObserver(entries=>{
+            for(const {target,intersectionRatio} of entries){
+                bankSwitch.classList.toggle(target===first?'more-start':'more-end',intersectionRatio<1);
+            }
+        },{root:bankSwitch,threshold:1,rootMargin:'1px'});
+        edgeObserver.observe(first);
+        edgeObserver.observe(last);
+    }
+}
 if(caseMode)$('#home').textContent='Cases';
 if(notebookMode){$('#home').textContent='Notebook';const rev=$('#review');if(rev)rev.hidden=true;}
 
@@ -1497,6 +1517,7 @@ try{
         const nbLink=document.querySelector('#bank-switch a[data-nav-bank="notebook"]');
         if(nbLink&&nbCount>0)nbLink.insertAdjacentHTML('beforeend',` <span class="tab-count">${nbCount}</span>`);
     }catch{}
+    requestAnimationFrame(revealActiveBankTab);
  };
  if(combinedMode){
     const localCounts=Object.fromEntries(STUDY_SECTIONS.map(sec=>[sec.id,bank.filter(q=>q.studySection===sec.id).length]));

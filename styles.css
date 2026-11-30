@@ -285,20 +285,32 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
   outline-offset: 3px;
 }
 
+@property --fade-start {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+@property --fade-end {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
 .top {
   max-width: 1440px;
   margin: auto;
-  padding: 14px 3%;
+  padding: 12px clamp(14px, 2.2%, 32px);
   display: flex;
   justify-content: space-between;
-  gap: 14px;
+  gap: 10px;
   align-items: center;
   border-bottom: 1px solid var(--line);
 }
 .brand {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 9px;
   text-decoration: none;
   color: var(--ink-strong);
   flex-shrink: 0;
@@ -309,7 +321,7 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
   border-radius: 11px;
   padding: 6px 11px;
   font-family: Georgia, serif;
-  font-size: 21px;
+  font-size: 20px;
   font-weight: 700;
   line-height: 1.1;
 }
@@ -320,13 +332,13 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
   line-height: 1.1;
 }
 .brand-title {
-  font-size: 20px;
+  font-size: 19px;
   font-weight: 700;
   white-space: nowrap;
 }
 .brand-sub {
   font-size: 9.5px;
-  letter-spacing: 1.5px;
+  letter-spacing: 1.4px;
   color: var(--muted);
   white-space: nowrap;
 }
@@ -334,42 +346,86 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
 .top-actions {
   display: flex;
   align-items: center;
-  gap: 10px;
+  justify-content: flex-end;
+  gap: 8px;
+  flex: 1 1 auto;
   min-width: 0;
 }
-.view-nav, .bank-switch { display: flex; gap: 3px; align-items: center; }
+.view-nav, .bank-switch { display: flex; gap: 2px; align-items: center; }
 .bank-switch {
-  padding: 4px;
+  padding: 3px;
   border: 1px solid var(--line);
   border-radius: 12px;
   background: var(--surface);
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  scroll-snap-type: inline proximity;
+  --fade-size: 2rem;
+  --fade-dir: right;
+  --fade-start-pos: 0;
+  --fade-end-pos: 100%;
+  scroll-padding-inline: var(--fade-size);
+  mask:
+    linear-gradient(black, black) no-clip subtract,
+    linear-gradient(to var(--fade-dir), black, transparent) var(--fade-start-pos) 0 / var(--fade-start) 100% no-repeat no-clip,
+    linear-gradient(to var(--fade-dir), transparent, black) var(--fade-end-pos) 0 / var(--fade-end) 100% no-repeat no-clip;
+}
+.bank-switch:dir(rtl) {
+  --fade-dir: left;
+  --fade-start-pos: 100%;
+  --fade-end-pos: 0;
+}
+.bank-switch::-webkit-scrollbar { display: none; }
+@supports (animation-timeline: scroll()) {
+  .bank-switch {
+    animation: reveal-fade-start linear both, hide-fade-end linear both;
+    animation-timeline: scroll(self inline);
+    animation-range: 0 var(--fade-size), calc(100% - var(--fade-size)) 100%;
+  }
+}
+@supports not (animation-timeline: scroll()) {
+  .bank-switch {
+    transition: --fade-start .2s, --fade-end .2s;
+  }
+  .bank-switch.more-start { --fade-start: var(--fade-size); }
+  .bank-switch.more-end { --fade-end: var(--fade-size); }
+}
+@keyframes reveal-fade-start {
+  to { --fade-start: var(--fade-size); }
+}
+@keyframes hide-fade-end {
+  from { --fade-end: var(--fade-size); }
 }
 .bank-switch:empty { display: none; }
 .bank-switch a {
   display: inline-flex;
   align-items: center;
   min-block-size: 36px;
-  padding: 7px 9px;
+  padding: 7px 8px;
   border-radius: 8px;
   color: var(--muted);
   text-decoration: none;
   font-size: 12px;
   font-weight: 700;
   white-space: nowrap;
-  flex-shrink: 0;
+  flex: none;
+  scroll-snap-align: start;
 }
 .bank-switch a:hover { background: var(--surface-hover); color: var(--ink-strong); }
 .bank-switch a[aria-current=page] { background: var(--nav-active-bg); color: var(--nav-active-ink); }
 #bank-switch a.tab-empty { opacity: 0.65; }
 #bank-switch a .tab-count {
   display: inline-block;
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   font-weight: 600;
-  padding: 1px 6px;
+  padding: 1px 5px;
   border-radius: 999px;
   background: rgba(17, 105, 93, 0.16);
   color: inherit;
-  margin-left: 4px;
+  margin-left: 3px;
   vertical-align: middle;
 }
 #bank-switch a[aria-current="page"] .tab-count { background: rgba(255, 255, 255, 0.22); }
@@ -378,9 +434,10 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
 .quiet { border: 0; background: transparent; font-size: 13px; color: var(--ink); }
 .view-nav .quiet {
   min-block-size: 36px;
-  padding: 7px 9px;
+  padding: 7px 7px;
   border-radius: 6px;
   color: var(--muted);
+  font-size: 12.5px;
   font-weight: 600;
   white-space: nowrap;
 }

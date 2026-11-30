@@ -2816,20 +2816,20 @@
       "study_skill": "mechanism",
       "question_type": "Mechanism",
       "tested_concept": "Permissive role of thyroid hormone in pituitary GH synthesis and long hepatic IGF-1 half-life (~20 h) vs. pulsatile GH",
-      "stem": "A 6-year-old boy with untreated congenital hypothyroidism shows marked linear growth deceleration alongside blunted pituitary growth hormone (GH) output. Which two physiological principles best explain his impaired GH synthesis and why clinicians screen the GH axis with serum IGF-1 rather than a single random GH level?",
+      "stem": "A 6-year-old boy with untreated congenital hypothyroidism has marked linear growth deceleration and a low serum IGF-1 level (preferred over a random GH level because of IGF-1's ~20-hour half-life). Why does untreated hypothyroidism blunt pituitary GH output?",
       "options": [
-        "Thyroid hormone is permissively required for pituitary GH synthesis; hepatic IGF-1 has a long ~20-hour half-life compared with pulsatile GH",
-        "Thyroid hormone directly cleaves circulating GH into active IGF-1; serum GH maintains a steady 20-hour half-life without pulsatility",
-        "Pituitary TSH directly activates skeletal growth-plate IGF-1 receptors; hepatic IGF-1 clears from plasma in under 5 minutes",
-        "Thyroid hormone suppresses hypothalamic somatostatin permanently; random GH reflects 24-hour secretion better than protein-bound IGF-1"
+        "Thyroid hormone is permissively required for pituitary GH synthesis",
+        "Thyroid hormone directly cleaves circulating GH into active IGF-1",
+        "Pituitary TSH directly activates skeletal growth-plate IGF-1 receptors",
+        "Thyroid hormone continuously blocks hypothalamic somatostatin release"
       ],
       "correct_index": 0,
       "explanation": "Step 1. Normal thyroid hormone levels are permissively required for anterior pituitary somatotrophs to synthesize and secrete growth hormone, so untreated hypothyroidism blunts GH-driven linear growth. Step 2. Because pituitary GH is released in brief intermittent pulses with a short circulating half-life whereas hepatic IGF-1 circulates bound to binding proteins with a much longer half-life (~20 hours), serum IGF-1 provides a stable integrated index of overall GH axis activity.",
       "choice_rationales": [
-        "Correct: thyroid hormone acts permissively to enable normal pituitary GH synthesis, and hepatic IGF-1 circulates with a long ~20-hour half-life that integrates intermittent GH pulses.",
-        "Incorrect: thyroid hormone supports pituitary GH gene expression rather than cleaving GH into IGF-1, and pituitary GH is secreted in brief pulses rather than maintaining a steady 20-hour half-life.",
-        "Incorrect: linear bone growth requires GH and IGF-1 rather than direct TSH action on growth plates, and hepatic IGF-1 has a long ~20-hour half-life rather than clearing in under 5 minutes.",
-        "Incorrect: random single GH measurements are unreliable because GH is pulsatile and often undetectable between bursts, making longer-lived IGF-1 the preferred integrated screen."
+        "Correct. Normal thyroid hormone levels are permissively required for anterior pituitary somatotrophs to transcribe and synthesize GH, so untreated hypothyroidism causes secondary GH deficiency and impaired linear growth.",
+        "IGF-1 is synthesized and secreted by the liver in response to GH signaling rather than produced by proteolytic cleavage of circulating GH.",
+        "TSH acts on thyroid follicular cell TSH receptors, not skeletal growth-plate IGF-1 receptors.",
+        "Hypothalamic somatostatin remains active as a physiological brake on GH pulses; thyroid hormone acts primarily by permitting GH gene expression in somatotrophs."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -3946,20 +3946,20 @@
       "study_skill": "interpretation",
       "question_type": "Diagnostic Concentration Curve",
       "tested_concept": "Water deprivation test curves: Normal vs primary polydipsia washout vs DI + aqueous vasopressin",
-      "stem": "During a controlled water deprivation test, urine osmolality is plotted against rising serum osmolality. Curve B (dotted) shows an intermediate blunted concentrating rise, while Curve C (dashed) remains flat below 300 mOsm/kg even at serum osmolality >300 mOsm/kg (yellow arrow = aqueous vasopressin 1 U/m²). What do Curves B and C represent, and what happens after aqueous vasopressin in AVP deficiency?",
+      "stem": "During a water deprivation test, urine osmolality is plotted against rising serum osmolality (yellow arrow = aqueous vasopressin 1 U/m²). Given that vasopressin roughly doubles urine osmolality in AVP deficiency, which conditions correspond to Curve B (dotted) and Curve C (dashed)?",
       "options": [
-        "Curve B: primary polydipsia (medullary washout); Curve C: diabetes insipidus — urine osmolality roughly doubles in AVP deficiency",
-        "Curve B: complete AVP resistance; Curve C: primary polydipsia — urine osmolality stays flat in AVP deficiency",
-        "Curve B: SIADH; Curve C: normal renal response — urine osmolality drops by half after aqueous vasopressin",
-        "Curve B: osmotic diuresis from hyperglycemia; Curve C: normal response — aqueous vasopressin fails to concentrate urine"
+        "Curve B: primary polydipsia (medullary washout); Curve C: diabetes insipidus",
+        "Curve B: complete AVP resistance; Curve C: primary psychogenic polydipsia",
+        "Curve B: SIADH with water excess; Curve C: normal concentrating response",
+        "Curve B: osmotic diuresis (hyperglycemia); Curve C: normal renal response"
       ],
       "correct_index": 0,
       "explanation": "Step 1. Normal kidneys concentrate steeply above 280 mOsm/kg (solid white curve), whereas habitual excessive drinking washes out the renal medullary gradient, producing an intermediate blunted curve in primary polydipsia (Curve B, dotted). Step 2. Diabetes insipidus stays flat below 300 mOsm/kg despite serum osmolality >300 mOsm/kg (Curve C, dashed); administering aqueous vasopressin at the yellow arrow roughly doubles urine osmolality within 1 hour in AVP deficiency (central DI) but produces little/no rise in AVP resistance (nephrogenic DI).",
       "choice_rationales": [
-        "Curve B reflects reversible medullary washout in primary polydipsia (or partial AVP-D), and Curve C represents DI, where aqueous vasopressin ~2× concentrates urine in AVP deficiency.",
-        "Complete AVP resistance stays flat (Curve C) and fails to respond to vasopressin, whereas AVP deficiency does respond (~2× rise).",
-        "SIADH concentrates urine maximally even at low serum osmolality (<270 mOsm/kg), and Curve C is flat/dilute rather than normal.",
-        "Curve C represents severe concentrating failure (DI), not a normal response."
+        "Correct. Habitual excess water intake washes out the renal medullary gradient to produce an intermediate blunted rise in primary polydipsia (Curve B), whereas diabetes insipidus stays flat below 300 mOsm/kg (Curve C) until vasopressin distinguishes central from nephrogenic DI.",
+        "Complete AVP resistance remains flat below 300 mOsm/kg (Curve C), whereas primary polydipsia retains partial concentrating ability (Curve B).",
+        "SIADH produces inappropriately concentrated urine at low serum osmolality, and normal kidneys rise steeply (solid top curve) rather than staying flat.",
+        "Osmotic diuresis is not depicted as Curve B, and normal kidneys concentrate steeply above ~280 mOsm/kg rather than remaining below 300 mOsm/kg."
       ],
       "visual_clues": [
         "Solid steep white Normal curve rising sharply above VP release threshold (280 mOsm/kg)",
@@ -4061,20 +4061,20 @@
       "study_skill": "management",
       "question_type": "Peptide Modification Diagram",
       "tested_concept": "Desmopressin (DDAVP) deamination (half-life 5 min → 12 h), D-Arg8 V2 selectivity, and mandatory fluid restriction",
-      "stem": "Two structural edits convert native vasopressin into desmopressin (DDAVP): removing the N-terminal amino group on Cys¹ (Effect 1) and substituting D-arginine at position 8 (Effect 2). What do Effects 1 and 2 achieve, and what critical patient-safety rule applies once desmopressin is given?",
+      "stem": "Two structural edits convert native vasopressin into desmopressin (DDAVP): removing the N-terminal amino group on Cys¹ (Effect 1) and substituting D-arginine at position 8 (Effect 2). Which pharmacological properties correspond to Effect 1 and Effect 2?",
       "options": [
-        "Effect 1: blocks hepatic clearance of cortisol; Effect 2: activates V₃ ACTH release — avoid all dietary sodium",
-        "Effect 1: selective V₁ pressor agonist; Effect 2: shortens half-life to 2 minutes — encourage unlimited free water intake",
-        "Effect 1: half-life 5 min → 12 h; Effect 2: selective V₂ agonist — must restrict fluid (~1 L/m²/d) with daily urine breakthrough",
-        "Effect 1: enables oral absorption; Effect 2: blocks collecting-duct AQP2 — treat with hypertonic saline"
+        "Effect 1: slows hepatic cortisol clearance; Effect 2: stimulates V₃ ACTH release",
+        "Effect 1: selective V₁ pressor agonism; Effect 2: shortens half-life to 2 minutes",
+        "Effect 1: extends half-life (~5 min → 12 h); Effect 2: selective V₂ agonism",
+        "Effect 1: enables complete oral absorption; Effect 2: blocks renal AQP2 channels"
       ],
       "correct_index": 2,
       "explanation": "Step 1. Deaminating Cys¹ blocks aminopeptidase cleavage, extending half-life from ~5 minutes to ~12 hours (Effect 1), while substituting D-Arg⁸ confers selective V₂ antidiuretic agonism with minimal V₁ vasoconstriction (Effect 2). Step 2. Because desmopressin locks the kidneys into maximal urine concentration, fluid intake MUST be restricted (~1 L/m²/day) and doses timed to allow daily dilute urine breakthrough—otherwise water retention causes severe hyponatremia.",
       "choice_rationales": [
-        "DDAVP does not alter cortisol clearance or target V₃ receptors.",
-        "Desmopressin is a long-acting V₂ (not short-acting V₁) agonist, and unlimited free water intake on DDAVP causes severe dilutional hyponatremia.",
-        "N-terminal deamination extends half-life from 5 min to 12 h, D-Arg⁸ provides V₂ selectivity, and fluid restriction with daily urine breakthrough prevents life-threatening hyponatremia.",
-        "DDAVP activates (not blocks) V₂/AQP2, and can be given orally, intranasally, or subcutaneously."
+        "Cys¹ deamination resists plasma aminopeptidases rather than hepatic cortisol clearance, and D-Arg⁸ confers V₂ selectivity rather than V₃ ACTH stimulation.",
+        "Desmopressin dramatically lengthens half-life and minimizes V₁ vasoconstrictor activity rather than shortening half-life or increasing pressor potency.",
+        "Correct. Deaminating Cys¹ blocks aminopeptidase cleavage to extend half-life from ~5 minutes to ~12 hours (Effect 1), while substituting D-Arg⁸ yields selective V₂ antidiuretic agonism with minimal V₁ pressor effect (Effect 2). Clinically, fluids must be restricted (~1 L/m²/d) with daily dilute urine breakthrough.",
+        "Desmopressin retains low oral bioavailability and activates (rather than blocks) collecting-duct V₂ receptors to insert AQP2 channels."
       ],
       "visual_clues": [
         "Red slash removing N-terminal NH₂ on Cys¹ (des-Amino → Effect 1)",
@@ -4584,20 +4584,20 @@
       "study_skill": "interpretation",
       "question_type": "Postpartum Hormone Graph",
       "tested_concept": "Lactation initiation (high basal + large nursing prolactin surge, sex-steroid withdrawal) vs. maintenance (smaller surges)",
-      "stem": "This graph plots serum prolactin responses to nursing at two postpartum intervals (Curve A vs. Curve B) alongside flat hGH. Which statement correctly identifies Curve A and Curve B and explains the endocrine switch that initiates copious milk secretion?",
+      "stem": "This graph plots serum prolactin responses to nursing at two postpartum intervals (Curve A vs. Curve B) alongside flat hGH after placental delivery withdraws inhibitory sex steroids. Which postpartum intervals correspond to Curve A and Curve B?",
       "options": [
-        "Curve A: 63–194 days postpartum; Curve B: 8–41 days postpartum; rising placental estrogen initiates copious milk secretion",
-        "Curve A: 8–41 days postpartum; Curve B: 63–194 days postpartum; high basal prolactin must remain above 200 ng/mL to maintain lactation at 6 months",
-        "Curve A: third-trimester pregnancy; Curve B: 8–41 days postpartum; rising progesterone activates alveolar prolactin receptors",
-        "Curve A: 8–41 days postpartum; Curve B: 63–194 days postpartum; placental delivery withdraws inhibitory sex steroids while early nursing sustains high prolactin"
+        "Curve A: 63–194 days postpartum; Curve B: 8–41 days postpartum",
+        "Curve A: third-trimester pregnancy; Curve B: 8–41 days postpartum",
+        "Curve A: 8–41 days postpartum; Curve B: 63–194 days postpartum",
+        "Curve A: nonpregnant baseline; Curve B: 63–194 days postpartum"
       ],
-      "correct_index": 3,
+      "correct_index": 2,
       "explanation": "Step 1. Curve A represents early postpartum initiation (8–41 days), characterized by elevated baseline prolactin and a large nursing-induced surge (~250 ng/mL); Curve B represents established maintenance (63–194 days), where milk production persists despite lower basal levels and much smaller pulsatile surges. Step 2. During pregnancy, placental estrogen and progesterone drive ductal/alveolar maturation but block prolactin's metabolic milk-synthesis action; placental delivery rapidly withdraws sex steroids, allowing copious lactation once immediate nursing maintains high prolactin.",
       "choice_rationales": [
-        "Reverses early vs. late postpartum curves, and high estrogen inhibits rather than initiates milk synthesis.",
-        "Curve B shows that established maintenance (63–194 days) requires only modest pulsatile prolactin surges, not persistently high basal levels.",
-        "Both curves are postpartum nursing responses (not pregnancy), and progesterone inhibits rather than activates milk secretion.",
-        "Correctly assigns Curve A to early initiation (8–41 days), Curve B to maintenance (63–194 days), and links lactogenesis to placental sex-steroid withdrawal plus immediate nursing."
+        "This reverses the two postpartum phases: basal prolactin and the nursing-induced peak are highest early postpartum and fall substantially during established lactation.",
+        "During third-trimester pregnancy, high placental estrogen and progesterone inhibit milk secretion and nursing is not yet occurring.",
+        "Correct. Curve A reflects early postpartum initiation (8–41 days), with higher baseline prolactin and a large nursing surge (~250 ng/mL), whereas Curve B reflects established lactation (63–194 days), where milk production continues despite lower baseline and smaller surges.",
+        "Nonpregnant baseline prolactin stays low (<20 ng/mL) without a large ~250 ng/mL suckling surge."
       ],
       "visual_clues": [
         "Higher baseline and tall green surge peaking ~250 ng/mL after nursing (Curve A = 8–41 days postpartum)",
@@ -4712,20 +4712,20 @@
       "study_skill": "mechanism",
       "question_type": "Clinical Disorder Comparison",
       "tested_concept": "Isolated GH deficiency (proportionate short stature) vs. cretinism (thyroid lack) vs. Laron syndrome and nutrition requirement",
-      "stem": "A pediatric endocrine clinic evaluates three children with severe short stature: Child 1 has isolated childhood GH deficiency, Child 2 has untreated congenital hypothyroidism (cretinism), and Child 3 has severe protein-calorie malnutrition despite high-dose GH therapy. Which comparison best distinguishes these presentations?",
+      "stem": "A pediatric clinic evaluates two children with severe short stature: Child 1 has isolated childhood GH deficiency, whereas Child 2 has untreated congenital hypothyroidism (cretinism). Which clinical pattern distinguishes Child 1 from Child 2?",
       "options": [
-        "Child 1 has disproportionate limbs and intellectual disability; Child 2 has normal body proportions and high IGF-1",
-        "Child 1: proportionate stature/typical intellect; Child 2: atypical proportions/ID; Child 3: nutrition required",
-        "Child 1 and Child 2 both present with elevated serum GH and low IGF-1; Child 3 achieves normal height if recombinant GH is doubled",
-        "Child 1 has preserved GH transcription without thyroid hormone; Child 2 has normal linear growth because fetal GH compensates for low T₄"
+        "Child 1: disproportionate limbs and ID; Child 2: typical proportions and high IGF-1",
+        "Child 1: proportionate stature and typical intellect; Child 2: atypical proportions and ID",
+        "Child 1: elevated serum GH and low IGF-1; Child 2: elevated GH and normal bone age",
+        "Child 1: severe intellectual disability; Child 2: typical linear growth until puberty"
       ],
       "correct_index": 1,
       "explanation": "Step 1. Isolated childhood GH deficiency produces proportionate short stature (3–4 ft untreated) with normal body proportions, normal intellect, and intact reproductive potential, whereas congenital hypothyroidism (cretinism) causes short stature (partly via secondary GH deficiency since thyroid hormone drives GH gene transcription) PLUS atypical body proportions and CNS intellectual disability. Step 2. GH and IGF-1 cannot drive normal growth in isolation—adequate nutrition and permissive hormones are required.",
       "choice_rationales": [
-        "Swaps the two phenotypes: congenital hypothyroidism (not isolated GH deficiency) causes atypical proportions and CNS intellectual disability.",
-        "Accurately contrasts proportionate isolated GH deficiency, disproportionate/neurodevelopmental cretinism, and the absolute requirement for adequate nutrition alongside GH/IGF-1.",
-        "High GH with low IGF-1 describes Laron syndrome (GH-receptor defect), and extra GH cannot overcome poor nutrition.",
-        "Thyroid hormone acting through nuclear receptors is required for normal GH transcription, so thyroid deficiency impairs GH synthesis and linear growth."
+        "This reverses the two phenotypes: isolated GH deficiency preserves normal body proportions and intellect, whereas untreated congenital hypothyroidism causes both atypical proportions and intellectual disability.",
+        "Correct. Isolated childhood GH deficiency causes proportionate short stature with typical intellect and reproductive potential, whereas untreated congenital hypothyroidism (cretinism) causes atypical body proportions, secondary GH impairment, and intellectual disability. (Adequate nutrition is also required for GH/IGF-1 growth.)",
+        "Isolated GH deficiency has low (not elevated) GH, and congenital hypothyroidism delays skeletal maturation rather than maintaining normal bone age.",
+        "Isolated GH deficiency does not cause intellectual disability, and congenital hypothyroidism impairs linear growth from infancy rather than sparing growth until puberty."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -4832,20 +4832,20 @@
       "study_skill": "management",
       "question_type": "E9 Case Review · Diagnosis & Management",
       "tested_concept": "Prolactinoma bitemporal hemianopia, first-line cabergoline (no surgery), and 4-week follow-up response",
-      "stem": "What visual field defect is expected on perimetry, what is first-line therapy, and what clinical response is checked at ~4 weeks?",
+      "stem": "Given this 2 cm prolactin-secreting pituitary macroadenoma, what visual field defect is expected on perimetry and what is the first-line treatment?",
       "options": [
-        "Bitemporal hemianopia from chiasmal compression; start cabergoline and verify 4-week recovery",
-        "Right homonymous hemianopia from optic tract compression; schedule urgent transsphenoidal resection and repeat MRI",
-        "Central scotoma from retinal ischemia; begin long-acting octreotide depot injections and monitor serum IGF-1",
-        "Binasal hemianopia from cavernous sinus invasion; initiate oral levothyroxine therapy and recheck total T₄"
+        "Bitemporal hemianopia from chiasmal compression; oral cabergoline",
+        "Right homonymous hemianopia from tract lesion; urgent transsphenoidal surgery",
+        "Central scotoma from retinal ischemia; depot octreotide injections",
+        "Binasal hemianopia from cavernous sinus mass; oral levothyroxine"
       ],
       "correct_index": 0,
       "explanation": "Step 1. A 2 cm pituitary macroadenoma expands out of the sella to compress crossing nasal retinal fibers at the optic chiasm, producing bitemporal visual field loss. Step 2. Prolactinomas are managed medically with a dopamine agonist—typically cabergoline (once or twice weekly) or daily bromocriptine—rather than neurosurgery; follow-up at ~4 weeks tracks falling prolactin along with recovery of visual fields and hypogonadism.",
       "choice_rationales": [
-        "Matches chiasmal compression (bitemporal hemianopia), first-line cabergoline rather than surgery, and 4-week follow-up of prolactin, vision, and gonadal function.",
-        "Optic chiasm compression causes bitemporal rather than homonymous field loss, and prolactinomas are treated medically with dopamine agonists instead of surgery.",
-        "Central scotoma is not the classic sellar mass defect, and octreotide targets GH-secreting adenomas rather than prolactinomas.",
-        "Binasal hemianopia does not arise from central chiasmal compression, and this patient's total T₄ is within normal limits."
+        "Correct. Suprasellar expansion compresses crossing nasal retinal fibers at the optic chiasm (bitemporal hemianopia), and prolactinomas are treated medically first with a dopamine D₂ agonist such as cabergoline (rechecking prolactin and vision at ~4 weeks).",
+        "Optic tract lesions cause contralateral homonymous hemianopia rather than chiasmal bitemporal loss, and dopamine agonists—not surgery—are first-line for prolactinomas.",
+        "Central scotomas reflect optic nerve/macular injury, and octreotide is used for somatotroph/neuroendocrine tumors rather than first-line prolactinoma therapy.",
+        "Binasal hemianopia is not the classic chiasmal defect, and total T₄ is normal here so levothyroxine is not indicated."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -4985,20 +4985,20 @@
       "study_skill": "management",
       "question_type": "E9 Case Review · Perioperative Management",
       "tested_concept": "GH lipolysis & GLUT4 insulin resistance, and replacing glucocorticoids before thyroid hormone in hypopituitarism",
-      "stem": "Which pair of GH metabolic effects and which postoperative replacement rule must be prioritized?",
+      "stem": "After transsphenoidal resection of his GH-secreting macroadenoma, routine pre-discharge labs reveal both central adrenal insufficiency and central hypothyroidism. Which hormone replacement rule must be prioritized?",
       "options": [
-        "GH increases adipose lipogenesis and peripheral insulin sensitivity; replace thyroid hormone before cortisol",
-        "GH blocks brain glucose uptake directly and prevents fatty acid release; replace GH first before cortisol or T₄",
-        "GH stimulates hepatic glycogenesis and lowers fasting glucose; withhold steroids postoperatively to test recovery",
-        "GH drives lipolysis and GLUT4 insulin resistance; replace steroids before thyroid hormone to prevent adrenal crisis"
+        "Start levothyroxine before cortisol to restore hepatic metabolic rate",
+        "Start recombinant GH before cortisol or T₄ to reverse catabolism",
+        "Withhold all glucocorticoid therapy until ACTH surges spontaneously",
+        "Replace glucocorticoids before thyroid hormone to prevent adrenal crisis"
       ],
       "correct_index": 3,
       "explanation": "Step 1. In adults, GH stimulates lipolysis (releasing free fatty acids as alternative fuel) and promotes peripheral insulin resistance in GLUT4-dependent tissues (muscle and fat), potentially causing diabetes-like hyperglycemia while sparing insulin-independent brain glucose uptake. Step 2. After pituitary surgery (check cortisol and thyroid hormone before discharge; monitor for stalk-injury diabetes insipidus), glucocorticoids must be replaced before thyroid hormone because thyroid replacement raises metabolic rate and can precipitate adrenal crisis if cortisol is deficient.",
       "choice_rationales": [
-        "GH promotes lipolysis and insulin resistance rather than lipogenesis/sensitivity, and starting thyroid hormone before steroids risks adrenal crisis.",
-        "Brain glucose uptake is insulin-independent and unaffected by GH, and cortisol—not GH—is the urgent life-saving replacement.",
-        "GH raises glucose via insulin resistance, and withholding stress-dose steroids in suspected hypopituitarism is dangerous.",
-        "Correctly pairs GH's exam-emphasized lipolysis and GLUT4 insulin resistance with replacing steroids before thyroid hormone."
+        "Starting thyroid hormone before cortisol accelerates metabolic clearance of remaining cortisol and can precipitate life-threatening adrenal crisis.",
+        "Recombinant GH is contraindicated in acromegaly and never takes priority over replacing deficient cortisol.",
+        "Withholding glucocorticoid replacement in confirmed postoperative adrenal insufficiency risks hemodynamic collapse and adrenal crisis.",
+        "Correct. Always replace glucocorticoids before initiating thyroid hormone after pituitary surgery so increased thyroid-driven metabolic rate does not precipitate adrenal crisis. (Recall also that excess GH drives lipolysis and GLUT4 peripheral insulin resistance.)"
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -5193,20 +5193,20 @@
       "study_skill": "management",
       "question_type": "E9 Case Review · DKA Electrolytes vs. HHS",
       "tested_concept": "DKA electrolyte triad (ketoacidosis, ↑K⁺ from lost insulin uptake, ↓measured Na⁺ requiring glucose correction) vs. HHS (osmolality >300 with severe hyperglycemia)",
-      "stem": "Which comparison accurately pairs expected DKA electrolyte changes with the defining exam clue for HHS?",
+      "stem": "Before insulin and fluid resuscitation begin in this boy with diabetic ketoacidosis (DKA), which electrolyte and acid-base profile is classically expected?",
       "options": [
-        "DKA: metabolic alkalosis, low K⁺ from insulin excess, high measured Na⁺; HHS: low osmolality (<260) with ketonuria",
-        "DKA: ketoacidosis, high K⁺, glucose-corrected low Na⁺; HHS: osmolality >300 with severe hyperglycemia",
-        "DKA: normal bicarbonate, normal K⁺, true hyponatremia without osmotic shift; HHS: hypoglycemia (<50 mg/dL) with high C-peptide",
-        "DKA: respiratory acidosis, hypokalemia, hypercalcemia; HHS: fasting glucose 105 mg/dL with normal serum osmolality"
+        "Metabolic alkalosis, low serum K⁺, and high measured serum Na⁺",
+        "Ketoacidosis, elevated serum K⁺, and low measured Na⁺ needing glucose correction",
+        "Normal serum bicarbonate, normal K⁺, and true hypo-osmolar hyponatremia",
+        "Respiratory acidosis, hypokalemia, and elevated serum calcium"
       ],
       "correct_index": 1,
       "explanation": "Step 1. On the Case 3 answer key, DKA produces ketoacidosis (falling bicarbonate from keto-acids), elevated serum K⁺ (lost insulin-directed cellular uptake), and reduced measured serum Na⁺ because severe hyperglycemia acts osmotically to draw water out of cells—so measured Na⁺ must be corrected for glucose (e.g., Na⁺ 132 with glucose ~450 mg/dL). Step 2. In contrast, hyperosmolar hyperglycemic state (HHS, typically a type 2 diabetes picture) is recognized on exams by marked hyperosmolality (>300 mOsm/kg) paired with severe hyperglycemia.",
       "choice_rationales": [
-        "DKA causes metabolic acidosis (not alkalosis), raises serum K⁺ from absent insulin uptake, and lowers measured Na⁺ osmotically; HHS has markedly elevated (>300) osmolality.",
-        "Accurately pairs the Case 3 DKA electrolyte triad (ketoacidosis, ↑K⁺, glucose-corrected ↓Na⁺) with HHS's emphasized >300 osmolality clue.",
-        "DKA lowers bicarbonate from keto-acids and causes osmotic dilutional hyponatremia, whereas HHS features severe hyperglycemia rather than hypoglycemia.",
-        "DKA produces metabolic ketoacidosis with elevated initial serum K⁺, and fasting glucose >100 mg/dL defines impaired fasting glucose rather than HHS."
+        "Uncontrolled DKA causes high-anion-gap metabolic acidosis (not alkalosis) and hyperkalemia with osmotically diluted measured Na⁺.",
+        "Correct. DKA produces ketoacidosis (falling bicarbonate), elevated serum K⁺ (lost insulin-driven cellular uptake), and low measured Na⁺ due to osmotic water shift from hyperglycemia—requiring glucose correction. (By contrast, HHS is marked by osmolality >300 mOsm/kg with severe hyperglycemia.)",
+        "Keto-acid accumulation consumes bicarbonate, insulin deficiency elevates serum K⁺, and severe hyperglycemia creates hyperosmolar pseudohyponatremia.",
+        "DKA causes metabolic acidosis with compensatory Kussmaul hyperventilation (not respiratory acidosis) and elevated rather than low initial serum K⁺."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -5337,20 +5337,20 @@
       "study_skill": "mechanism",
       "question_type": "E9 Case Review · Calcium & Phosphate Homeostasis",
       "tested_concept": "Primary HPT (autonomous gland: high PTH despite hypercalcemia) vs. secondary HPT (renal failure, malabsorption), proximal PO₄³⁻ block, distal Ca²⁺ reabsorption, osteoblast RANKL",
-      "stem": "Which comparison correctly distinguishes primary from secondary hyperparathyroidism and summarizes PTH's nephron and bone actions?",
+      "stem": "Which diagnosis explains her Ca²⁺ of 14.2 mg/dL with PTH of 220 pg/mL, and how does PTH produce her low serum phosphorus and skeletal fragility?",
       "options": [
-        "Primary HPT responds normally to low Ca²⁺ in celiac disease; PTH binds osteoclasts directly and blocks distal Ca²⁺",
-        "Secondary HPT shows autonomous Ca²⁺ 14.2 with low PO₄³⁻; PTH activates 24-hydroxylase to raise renal PO₄³⁻ uptake",
-        "Primary HPT (high PTH with hypercalcemia) vs. secondary (renal/malabsorption); blocks PO₄³⁻, boosts Ca²⁺, RANKL",
-        "Primary HPT reflects calcitonin deficiency after fracture; PTH acts directly on loop of Henle to increase urinary Ca²⁺ loss"
+        "Secondary hyperparathyroidism; PTH activates 24-hydroxylase to raise renal PO₄³⁻ uptake",
+        "Primary hyperparathyroidism; PTH inhibits proximal PO₄³⁻ reabsorption and raises osteoblast RANKL",
+        "Primary hyperparathyroidism; PTH binds osteoclasts directly while blocking distal Ca²⁺ uptake",
+        "Calcitonin deficiency; PTH acts on the loop of Henle to increase urinary Ca²⁺ excretion"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "Step 1. Normally, hypercalcemia (14.2 mg/dL) suppresses PTH and increases renal Ca²⁺ excretion; elevated PTH (220 pg/mL) confirms autonomous primary hyperparathyroidism (adenoma or hyperplasia), whereas secondary hyperparathyroidism is a normal gland responding to hypocalcemia from renal failure or vitamin D/Ca²⁺ malabsorption (celiac disease, IBD, gastric surgery). Step 2. PTH blocks proximal tubule PO₄³⁻ reabsorption (~30% of filtered load → hypophosphatemia), increases distal tubule Ca²⁺ reabsorption (~5% fine control), activates 1α-hydroxylase, and drives bone resorption indirectly via osteoblast RANK ligand.",
       "choice_rationales": [
-        "Responding appropriately to low Ca²⁺ in celiac malabsorption is secondary (not primary) HPT, PTH activates osteoclasts indirectly via osteoblasts, and PTH promotes distal Ca²⁺ reabsorption.",
-        "Autonomous hypercalcemia with hypophosphatemia defines primary HPT, and 24-hydroxylase generates an inactive vitamin D metabolite.",
-        "Accurately contrasts primary versus secondary hyperparathyroidism and summarizes PTH's proximal PO₄³⁻, distal Ca²⁺, and osteoblast-RANKL mechanisms.",
-        "Calcitonin is non-essential in humans, and PTH conserves Ca²⁺ at the distal tubule rather than wasting it in the loop of Henle."
+        "Secondary hyperparathyroidism arises as a physiological response to hypocalcemia (e.g., CKD or celiac malabsorption), not hypercalcemia of 14.2 mg/dL, and PTH lowers rather than raises renal PO₄³⁻ reabsorption.",
+        "Correct. Elevated PTH despite marked hypercalcemia confirms autonomous primary hyperparathyroidism; PTH blocks proximal tubule PO₄³⁻ reabsorption (~30% of filtered load → hypophosphatemia), boosts distal Ca²⁺ reabsorption, and drives bone resorption indirectly via osteoblast RANK ligand.",
+        "PTH does not bind osteoclasts directly (it signals via osteoblast RANKL/OPG) and it increases—not blocks—distal tubular Ca²⁺ reabsorption.",
+        "Her elevated PTH and hypercalcemia reflect autonomous parathyroid secretion, not calcitonin deficiency, and PTH conserves rather than wastes distal urinary Ca²⁺."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -5493,20 +5493,20 @@
       "study_skill": "mechanism",
       "question_type": "E9 Case Review · Thyroid Physiology",
       "tested_concept": "Pituitary local T₄→T₃ negative feedback, ~70% BMR energy use, low erythropoietin anemia, and pulse 50/min athlete/stroke-volume caveat",
-      "stem": "Which physiological mechanism best explains how the anterior pituitary senses circulating thyroid hormone for TSH negative feedback, and what clinical caveat must be checked before attributing her pulse of 50/min strictly to hypothyroidism?",
+      "stem": "In this woman with Hashimoto hypothyroidism (TSH 18.8 mIU/mL, T₄ 3.9 μg/dL), how do anterior pituitary thyrotropes primarily sense circulating thyroid hormone for TSH negative feedback?",
       "options": [
-        "Pituitary cells convert T₄ locally into T₃ for feedback; confirm she is not an endurance athlete with high stroke volume",
-        "Pituitary cells respond directly to reverse T₃; confirm she is not taking high-dose oral levothyroxine",
-        "Pituitary cells sense total TBG-bound T₄ directly; confirm she does not have compensatory hypermetabolic anemia",
-        "Hypothalamic TRH ignores circulating T₄ completely; confirm her pulse reflects beta-adrenergic excess"
+        "Thyrotropes take up circulating T₄ and locally convert it into active T₃",
+        "Thyrotropes bind circulating reverse T₃ directly on plasma membrane receptors",
+        "Thyrotropes sense total TBG-bound T₄ directly without free hormone uptake",
+        "Thyrotropes respond to hypothalamic TRH independent of circulating T₄ levels"
       ],
       "correct_index": 0,
       "explanation": "Step 1. Anterior pituitary thyrotropes take up circulating T₄ and locally convert it into active T₃ to mediate TSH negative feedback, while low thyroid hormone reduces basal metabolic rate (~70% of daily energy use) and lowers erythropoietin to cause mild anemia. Step 2. Although hypothyroidism causes bradycardia, a resting heart rate of 50/min can also be normal in conditioned endurance athletes with high stroke volume, so athletic history should be checked.",
       "choice_rationales": [
-        "Correct: pituitary thyrotropes locally convert T₄ to T₃ for negative feedback, and a resting pulse of 50/min requires checking athletic conditioning (high stroke volume).",
-        "Incorrect: reverse T₃ is biologically inactive and does not mediate TSH suppression, and excess levothyroxine causes tachycardia rather than bradycardia.",
-        "Incorrect: pituitary negative feedback senses unbound free hormone converted to T₃ (not TBG-bound total T₄), and hypothyroidism causes hypometabolic reduced-EPO anemia.",
-        "Incorrect: thyroid hormone suppresses both pituitary TSH and hypothalamic TRH, and β-adrenergic excess raises heart rate rather than lowering it to 50/min."
+        "Correct. Anterior pituitary thyrotropes import circulating free T₄ and convert it locally into active T₃ to mediate TSH negative feedback. (Clinically, also recall that low T₄ lowers EPO causing mild anemia, and confirm a pulse of 50/min is not normal athletic bradycardia.)",
+        "Reverse T₃ is biologically inactive and thyroid hormones signal via intracellular nuclear receptors rather than plasma-membrane reverse-T₃ receptors.",
+        "TBG-bound T₄ is biologically inactive; only free hormone enters pituitary cells for intracellular T₄-to-T₃ conversion.",
+        "Circulating free T₄ exerts powerful direct negative feedback on pituitary thyrotropes to suppress TSH secretion."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
