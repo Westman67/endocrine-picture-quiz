@@ -1546,6 +1546,377 @@
       "exam_block": "quiz1"
     },
     {
+      "question_id": "q-xlec-comprehensive-3",
+      "source_group_id": "g-1039c050a860bd74fa31",
+      "collection": "E5",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "stain",
+      "question_type": "Cross-Lecture Synthesis (E1 + E5)",
+      "tested_concept": "PitNET reticulin loss and WHO 2022 transcription-factor IHC",
+      "stem": "A 56-year-old man undergoes resection of a pituitary mass. Routine H&E shows uniform monomorphic sheets of bland round cells, and a reticulin stain shows complete loss of the normal acinar meshwork. Which diagnosis and next diagnostic step are indicated?",
+      "options": [
+        "Pituitary hyperplasia; observe clinically because lost reticulin excludes neoplasia",
+        "Metastatic PitNET; initiate systemic chemotherapy because reticulin loss defines metastasis",
+        "Pituitary neuroendocrine tumor (PitNET); perform lineage transcription-factor IHC",
+        "Rathke cleft cyst; perform simple cyst aspiration because monomorphic sheets represent mucin"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Loss of the type III collagen reticulin acinar network distinguishes a monomorphic PitNET (neoplasia) from pituitary hyperplasia (which preserves an intact expanded reticulin framework). Step 2. Because routine H&E cannot reliably determine PitNET lineage, WHO 2022 classification requires immunohistochemistry for lineage transcription factors (PIT1, TPIT, SF1) and pituitary hormones to guide therapy (such as somatostatin analogs).",
+      "choice_rationales": [
+        "Incorrect: pituitary hyperplasia preserves an intact, expanded reticulin network, whereas loss of reticulin confirms PitNET neoplasia.",
+        "Incorrect: under WHO 2022 criteria, local invasion or reticulin loss does not define metastatic PitNET; metastasis requires documented distant or craniospinal spread.",
+        "Correct: monomorphic sheets with disrupted reticulin establish a PitNET, and immunohistochemistry for PIT1, TPIT, SF1, and hormones is required to assign lineage and guide therapy.",
+        "Incorrect: Rathke cleft cysts are lined by benign simple ciliated cuboidal/columnar epithelium with goblet cells and mucoid fluid, not solid monomorphic sheets with reticulin loss."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+          "page": 10
+        },
+        {
+          "document": "E1 Endocrine Histology RLS.pdf",
+          "page": 15
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "PitNET reticulin loss and WHO 2022 transcription-factor IHC",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-comprehensive-4",
+      "source_group_id": "g-7133ed4ecc7dc7ad2d80",
+      "collection": "E5",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Cross-Lecture Comparison (E1 + E5)",
+      "tested_concept": "Adamantinomatous vs. papillary craniopharyngioma",
+      "stem": "A 9-year-old boy has growth failure, polyuria, and bitemporal hemianopia from a calcified cystic suprasellar mass filled with dark 'machinery-oil' fluid and wet keratin nodules on histology. Which embryonic origin and driver mutation characterize this neoplasm?",
+      "options": [
+        "Olfactory placode ectoderm; arrested GnRH neuron migration causing Kallmann syndrome",
+        "Rathke pouch oral ectoderm; BRAF p.V600E mutation in papillary craniopharyngioma",
+        "Diencephalic neuroectoderm; loss of reticulin framework in a gonadotroph PitNET",
+        "Rathke pouch oral ectoderm; CTNNB1 mutation in adamantinomatous craniopharyngioma"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Pediatric calcified cystic suprasellar masses with 'machinery-oil' cholesterol fluid and wet keratin nodules are classic adamantinomatous craniopharyngiomas arising from Rathke pouch (oral ectoderm) remnants and driven by CTNNB1 (β-catenin) mutations. Step 2. By contrast, papillary craniopharyngiomas occur primarily in adults as solid nonkeratinizing squamous papillary masses driven by BRAF p.V600E mutations.",
+      "choice_rationales": [
+        "Incorrect: Kallmann syndrome is failed GnRH neuron migration from the olfactory placode causing anosmia and hypogonadotropic hypogonadism without a calcified suprasellar mass.",
+        "Incorrect: papillary craniopharyngioma (BRAF p.V600E) typically affects adults and forms solid, nonkeratinizing masses with rare calcification rather than pediatric machinery-oil cysts.",
+        "Incorrect: PitNETs derive from anterior pituitary Rathke pouch cells (not neuroectoderm) and do not produce calcified machinery-oil cysts with wet keratin.",
+        "Correct: adamantinomatous craniopharyngioma arises from Rathke pouch remnants in children, showing calcifications, machinery-oil cyst fluid, wet keratin, and CTNNB1 mutations."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+          "page": 20
+        },
+        {
+          "document": "E1 Endocrine Histology RLS.pdf",
+          "page": 12
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Adamantinomatous vs. papillary craniopharyngioma",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-comprehensive-6",
+      "source_group_id": "g-7d2cd8cf9c80d028aea0",
+      "collection": "E5",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Synthesis (E1 + E4 + E5)",
+      "tested_concept": "Sheehan syndrome portal ischemia vs. posterior arterial sparing",
+      "stem": "A 31-year-old woman who sustained massive postpartum hemorrhage and hypotension cannot initiate breastfeeding and develops secondary amenorrhea and fatigue, while maintaining normal urine concentration without polyuria. Which anatomic distinction explains why her anterior pituitary failed while ADH secretion remained intact?",
+      "options": [
+        "The anterior lobe receives direct neuroectodermal axons from the hypothalamus, while the posterior lobe relies on portal veins",
+        "Anterior lobe relies on vulnerable portal veins while posterior lobe has arterial supply",
+        "Pregnancy shrinks anterior pituitary lactotrophs by 50%, making them intolerant of postpartum estrogen withdrawal",
+        "Autoimmune anti-thyroid antibodies selectively spare posterior magnocellular axons in Sheehan syndrome"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. During pregnancy, estrogen drives marked anterior pituitary lactotroph hypertrophy without a proportional increase in low-pressure hypophyseal portal venous blood supply, making the anterior lobe exquisitely vulnerable to ischemic necrosis during postpartum obstetric hemorrhage (Sheehan syndrome). Step 2. Because the posterior pituitary receives direct arterial perfusion (inferior hypophyseal arteries), ADH release is typically spared—distinguishing Sheehan syndrome from lymphocytic hypophysitis, which often causes diabetes insipidus.",
+      "choice_rationales": [
+        "Incorrect: this reverses pituitary anatomy—the anterior lobe relies on portal veins, whereas the posterior lobe contains direct hypothalamic magnocellular axons.",
+        "Correct: pregnancy enlarges the anterior pituitary without increasing its portal venous blood supply, predisposing it to ischemic necrosis in hemorrhage while direct arterial supply protects the posterior lobe.",
+        "Incorrect: pregnancy causes marked lactotroph hypertrophy (not shrinkage), increasing metabolic demand and ischemic vulnerability during hypotension.",
+        "Incorrect: Sheehan syndrome is ischemic necrosis after obstetric hemorrhage, whereas autoimmune lymphocytic hypophysitis is associated with Hashimoto antibodies and frequently causes DI."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+          "page": 45
+        },
+        {
+          "document": "E4 Physiology of the Hypothalamus and Pituitary RLS.pdf",
+          "page": 12
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Sheehan syndrome portal ischemia vs. posterior arterial sparing",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-clinical-vignettes-1",
+      "source_group_id": "g-ef052ff8f1f9dc4bdaad",
+      "collection": "E5",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Cross-Lecture Synthesis (E1 + E5 + E9)",
+      "tested_concept": "Pituitary apoplexy emergency IV steroids and decompression",
+      "stem": "A 58-year-old man with a known nonfunctioning pituitary macroadenoma develops an abrupt thunderclap headache, right-sided ptosis with impaired eye adduction (CN III palsy), hypotension, and blurred vision. Brain MRI shows acute sellar hemorrhage and infarction. What is the most urgent immediate management?",
+      "options": [
+        "Urgent intravenous glucocorticoids plus emergent transsphenoidal decompression",
+        "Start oral cabergoline and schedule routine outpatient visual field testing in 4 weeks",
+        "Observe conservatively for 72 hours because pituitary apoplexy resolves spontaneously once bleeding stops",
+        "Initiate high-dose oral levothyroxine first to restore basal metabolic rate before addressing steroids"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Sudden thunderclap headache, cavernous sinus cranial neuropathies (ophthalmoplegia/diplopia), visual loss, and hypotension in a PitNET define pituitary apoplexy (acute hemorrhage and/or ischemic infarction). Step 2. Immediate IV glucocorticoids treat life-threatening acute secondary adrenal crisis alongside urgent transsphenoidal decompression to preserve vision and cranial nerve function.",
+      "choice_rationales": [
+        "Correct: pituitary apoplexy with visual deficits, ophthalmoplegia, and hypotension requires urgent IV glucocorticoids and emergent transsphenoidal decompression.",
+        "Incorrect: cabergoline is first-line medical therapy for stable prolactinomas, not an acute neurosurgical emergency with apoplexy and hypotension.",
+        "Incorrect: waiting 72 hours risks permanent blindness and fatal adrenal crisis from acute corticotroph infarction.",
+        "Incorrect: starting thyroid hormone before glucocorticoids accelerates cortisol clearance and precipitates refractory adrenal crisis."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+          "page": 24
+        },
+        {
+          "document": "E9 Physiologist and Clinician Mini-Case Study Review RLS.pdf",
+          "page": 4
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Pituitary apoplexy emergency IV steroids and decompression",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-clinical-vignettes-2",
+      "source_group_id": "g-f0744767a4b903b7fcac",
+      "collection": "E5",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Cross-Lecture Synthesis (E5 + E9)",
+      "tested_concept": "Post-op hypopituitarism: replace glucocorticoids before T₄",
+      "stem": "Three days after transsphenoidal resection of a large somatotroph PitNET, a patient is found to have both low morning cortisol (after perioperative dexamethasone wears off) and low free T₄. Which replacement sequence is mandatory before discharge?",
+      "options": [
+        "Replace thyroid hormone first for 4 weeks, then add hydrocortisone once TSH normalizes",
+        "Replace glucocorticoids before starting thyroid hormone to prevent adrenal crisis",
+        "Start both recombinant GH and fludrocortisone immediately while holding glucocorticoids",
+        "Avoid both hormones until an outpatient oral glucose suppression test confirms remission"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Post-pituitary surgery hypopituitarism can affect both ACTH (cortisol) and TSH (T₄), and perioperative dexamethasone can temporarily mask endogenous cortisol deficiency until cleared. Step 2. Glucocorticoids must always be replaced BEFORE thyroid hormone because levothyroxine increases cortisol metabolism and metabolic demand, precipitating acute adrenal crisis if cortisol is deficient.",
+      "choice_rationales": [
+        "Incorrect: replacing thyroid hormone first for 4 weeks accelerates cortisol clearance and triggers acute adrenal crisis before TSH can safely normalize.",
+        "Correct: always replace glucocorticoids before starting thyroid hormone in hypopituitarism to prevent adrenal crisis.",
+        "Incorrect: post-pituitary hypopituitarism preserves RAAS-driven aldosterone (no routine fludrocortisone needed) and requires immediate glucocorticoid coverage.",
+        "Incorrect: delaying glucocorticoids for an outpatient oral glucose suppression test risks acute adrenal collapse after pituitary surgery."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+          "page": 24
+        },
+        {
+          "document": "E9 Physiologist and Clinician Mini-Case Study Review RLS.pdf",
+          "page": 4
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Post-op hypopituitarism: replace glucocorticoids before T₄",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-clinical-vignettes-4",
+      "source_group_id": "g-fdd2eea69479eae2ad0f",
+      "collection": "E5",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Cross-Lecture Comparison (E5 + E7)",
+      "tested_concept": "Lymphocytic hypophysitis pregnancy/Hashimoto link and DI",
+      "stem": "A 30-year-old woman in her third trimester develops severe headaches, hypocortisolism, and diabetes insipidus; MRI shows a symmetrically thickened pituitary stalk and diffusely enlarged gland mimicking a PitNET, and labs reveal high anti-TPO antibodies. What is the most likely diagnosis?",
+      "options": [
+        "Primary empty sella syndrome, characterized by CSF herniation flattening the pituitary gland",
+        "Sheehan syndrome, which characteristically presents before delivery with diabetes insipidus",
+        "Nonfunctioning gonadotroph microadenoma, which routinely causes third-trimester diabetes insipidus",
+        "Autoimmune lymphocytic hypophysitis managed with steroids and hormone replacement"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Lymphocytic hypophysitis is an autoimmune pituitary infiltration strongly linked to late pregnancy/postpartum, coexisting Hashimoto thyroiditis (~80% anti-thyroid antibodies), and CTLA-4 checkpoint blockade; it mimics a PitNET on MRI with symmetric stalk thickening, hypopituitarism, and often diabetes insipidus. Step 2. Unlike PitNETs requiring surgery, lymphocytic hypophysitis is treated medically with glucocorticoids and targeted hormone replacement.",
+      "choice_rationales": [
+        "Incorrect: empty sella shows CSF filling the sella and flattening the pituitary rim rather than a diffusely enlarged gland and thickened stalk.",
+        "Incorrect: Sheehan syndrome occurs AFTER massive postpartum hemorrhage/shock and typically spares the posterior pituitary (no DI).",
+        "Incorrect: gonadotroph microadenomas (<1 cm) rarely cause mass effects or diabetes insipidus and are not linked to diffuse symmetric stalk thickening in pregnancy.",
+        "Correct: late-pregnancy symmetric stalk thickening, hypopituitarism, DI, and positive anti-thyroid antibodies are classic for autoimmune lymphocytic hypophysitis."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+          "page": 32
+        },
+        {
+          "document": "E7 Posterior Pituitary Hormones RLS.pdf",
+          "page": 14
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Lymphocytic hypophysitis pregnancy/Hashimoto link and DI",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-clinical-vignettes-12",
+      "source_group_id": "g-e18abf36308880dff78e",
+      "collection": "E5",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Comparison (E1 + E5 + E9)",
+      "tested_concept": "Secondary adrenal insufficiency sparing RAAS-driven aldosterone",
+      "stem": "A 52-year-old woman taking chronic oral prednisone for rheumatoid arthritis abruptly stops her medication during a viral gastroenteritis and develops dizziness, nausea, hyponatremia, low morning cortisol, and low plasma ACTH—yet normal serum potassium and no mucosal hyperpigmentation. Why is her serum potassium preserved?",
+      "options": [
+        "Exogenous prednisone selectively destroyed the adrenal medulla while sparing the cortex",
+        "Low POMC levels upregulate cortical aldosterone synthase to prevent hyperkalemia",
+        "Suppressed ACTH stimulates compensatory pancreatic insulin release that blocks renal potassium excretion",
+        "Zona glomerulosa aldosterone is driven mainly by RAAS rather than pituitary ACTH"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Abruptly stopping chronic exogenous glucocorticoids causes secondary (central) adrenal insufficiency due to prolonged HPA suppression (low CRH/ACTH and low cortisol), which lacks POMC/MSH mucosal hyperpigmentation. Step 2. Because zona glomerulosa aldosterone is regulated mainly by angiotensin II and serum K⁺ (RAAS) rather than ACTH, mineralocorticoid function and serum K⁺ remain preserved.",
+      "choice_rationales": [
+        "Incorrect: exogenous glucocorticoids suppress hypothalamic CRH and pituitary ACTH (causing zona fasciculata atrophy) rather than destroying the adrenal medulla.",
+        "Incorrect: aldosterone preservation in central adrenal insufficiency is driven by intact RAAS/angiotensin II signaling, not low POMC.",
+        "Incorrect: insulin shifts K⁺ into cells (lowering serum K⁺) rather than blocking renal excretion, and suppressed ACTH does not stimulate insulin.",
+        "Correct: secondary adrenal insufficiency spares RAAS-regulated zona glomerulosa aldosterone secretion, preserving normal serum potassium without salt craving."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+          "page": 42
+        },
+        {
+          "document": "E9 Physiologist and Clinician Mini-Case Study Review RLS.pdf",
+          "page": 15
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Secondary adrenal insufficiency sparing RAAS-driven aldosterone",
+      "condition_overview": ""
+    },
+    {
       "question_id": "q-ex5-nephron-water-diluting-adh",
       "source_id": "s-d38d8a4daae55946ae80",
       "source_group_id": "g-d38d8a4daae55946ae80",

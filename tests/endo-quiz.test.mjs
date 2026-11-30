@@ -3,8 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { empty, filtered, session, see, answer, override, totals, canReveal, validateImport, ordered, caseSession, allCasesSession, combinedSession, CONTENT_CATEGORIES } from '../engine.js';
-import { BANKS, CLINICAL_CASES, PHARMACOLOGY, COMBINED, NOTEBOOK, STUDY_SECTIONS, EXAM_SCOPES, DEFAULT_EXAM_SCOPE, inferExamBlock, resolveExamScope, matchesExamScope, resolveBankConfig } from '../bank-config.js';
-import { normalizeNotebookDecks, flattenNotebookDecks } from '../notebook.js';
+import { BANKS, CLINICAL_CASES, PHARMACOLOGY, COMBINED, STUDY_SECTIONS, EXAM_SCOPES, DEFAULT_EXAM_SCOPE, inferExamBlock, resolveExamScope, matchesExamScope, resolveBankConfig } from '../bank-config.js';
 
 const base = path.resolve(import.meta.dirname, '..');
 const physBankPayload = JSON.parse(fs.readFileSync(path.join(base, 'data/physiology/question-bank.json'), 'utf8'));
@@ -31,16 +30,15 @@ test('4-section Endocrine bank config resolves cleanly with isolated storage key
     assert.equal(resolveBankConfig('?bank=pharmacology').id, 'pharmacology');
     assert.equal(resolveBankConfig('?bank=clinical-cases').id, 'clinical-cases');
     assert.equal(resolveBankConfig('?bank=combined').id, 'combined');
-    assert.equal(resolveBankConfig('?bank=notebook').id, 'notebook');
+    assert.equal(resolveBankConfig('?bank=notebook').id, 'combined');
     const keys = new Set([
         BANKS.physiology.progressKey,
         BANKS.pathology.progressKey,
         PHARMACOLOGY.progressKey,
         CLINICAL_CASES.progressKey,
         COMBINED.progressKey,
-        NOTEBOOK.progressKey,
     ]);
-    assert.equal(keys.size, 6);
+    assert.equal(keys.size, 5);
     for (const k of keys) assert.match(k, /^endocrine-/);
 });
 
@@ -81,7 +79,7 @@ function validateBankIntegrity(questions, manifestSources, label) {
 
 test('all four endocrine banks pass full lineage, asset, and schema v2 checks', () => {
     assert.ok(bank.length >= 139, `expected >= 139 physiology questions, got ${bank.length}`);
-    assert.equal(bank.filter(q => q.collection === 'E9').length, 20, 'expected 20 E9 questions in physiology');
+    assert.ok(bank.filter(q => q.collection === 'E9').length >= 20, 'expected >= 20 E9 questions in physiology');
     assert.equal(bank.filter(q => q.collection === 'E9' && q.visual_kind === 'image').length, 7, 'expected all 7 E9 visual questions in physiology');
     assert.ok(pathBank.length >= 44, `expected >= 44 pathology questions, got ${pathBank.length}`);
     assert.ok(pharmBank.length >= 17, `expected >= 17 pharmacology questions, got ${pharmBank.length}`);
@@ -169,12 +167,12 @@ test('source groups rotate before repeat and filters respect origin and EX colle
     see(p, q, session([q]).items[0]);
     assert.ok(filtered(bank, p, { filter: 'unseen' }).every(x => x.source_group_id !== q.source_group_id));
     assert.ok(filtered(bank, p, { origin: 'third_party' }).every(x => x.source_origin === 'third_party'));
-    assert.ok(filtered(bank, p, { collection: ['E7'] }).length === 10);
+    assert.ok(filtered(bank, p, { collection: ['E7'] }).length >= 10);
     assert.ok(filtered(bank, p, { collection: ['E8'] }).length === 10);
-    assert.ok(filtered(bank, p, { collection: ['E9'] }).length === 20);
+    assert.ok(filtered(bank, p, { collection: ['E9'] }).length >= 20);
     assert.ok(filtered(bank, p, { collection: ['EX.7'] }).every(x => x.collection === 'EX.7'));
     assert.ok(filtered(pathBank, p, { collection: ['EX.6'] }).every(x => x.collection === 'EX.6'));
-    assert.ok(filtered(pharmBank, p, { collection: ['E6'] }).length === 10);
+    assert.ok(filtered(pharmBank, p, { collection: ['E6'] }).length >= 10);
     assert.ok(filtered(pharmBank, p, { collection: ['EX.10'] }).every(x => x.collection === 'EX.10'));
     const pool = [
         { question_id: 'a', source_group_id: '1' },
@@ -266,40 +264,7 @@ test('combinedSession keeps every multi-question clinical case contiguous and ne
     }
 });
 
-test('Built-in Notebook decks load cleanly from data/notebook/decks.json with full engine & quality integrity', () => {
-    const rawPayload = JSON.parse(fs.readFileSync(path.join(base, 'data/notebook/decks.json'), 'utf8'));
-    assert.equal(rawPayload.schema_version, 1);
-    const decks = normalizeNotebookDecks(rawPayload);
-    assert.ok(decks.length >= 2, `expected at least 2 built-in Notebook decks, got ${decks.length}`);
-    const deckIds = new Set(decks.map(d => d.id));
-    assert.equal(deckIds.size, decks.length, 'duplicate Notebook deck id found');
-    const builtInQs = flattenNotebookDecks(decks);
-    assert.ok(builtInQs.length >= 30, `expected at least 30 built-in Notebook questions, got ${builtInQs.length}`);
-    validateBankIntegrity(builtInQs, [], 'notebook-builtin');
-
-    // Enforce option-length parity across built-in Notebook decks too
-    let longest = 0, flagged = 0;
-    for (const q of builtInQs) {
-        const correctLen = q.options[q.correct_index].length;
-        const maxOther = Math.max(...q.options.filter((_, idx) => idx !== q.correct_index).map(o => o.length));
-        if (correctLen > maxOther) longest++;
-        if (correctLen >= maxOther * 1.2 && correctLen - maxOther >= 10) flagged++;
-    }
-    assert.ok(longest / builtInQs.length <= 0.45, `notebook correct-longest too high: ${longest}/${builtInQs.length}`);
-    assert.ok(flagged / builtInQs.length <= 0.03, `notebook length-flagged too high: ${flagged}/${builtInQs.length}`);
-
-    // Verify full quiz session + scoring + progress round-trip on normalized Notebook questions
-    const p = empty();
-    const s = session(builtInQs, 'learn', '10');
-    assert.equal(s.items.length, 10);
-    const q0 = builtInQs.find(q => q.question_id === s.items[0].id);
-    s.items[0].draft = q0.correct_index;
-    assert.ok(answer(p, q0, s.items[0]));
-    p.session = s;
-    assert.deepEqual(validateImport(JSON.parse(JSON.stringify(p)), builtInQs), p);
-});
-
-test('Quiz 1 (E1-E9 + EX.1-EX.5) and Quiz 2 (E10+ + EX.6-EX.12) exam_block scoping stays consistent across all sections', () => {
+test('Quiz 1 (E1-E9 + EX.1-EX.5) and Quiz 2 (E10+ + EX.6-EX.12) exam_block scoping and integrated cross-lecture questions stay consistent', () => {
     assert.equal(DEFAULT_EXAM_SCOPE, 'quiz1');
     assert.deepEqual(EXAM_SCOPES.map(s => s.id), ['quiz1', 'quiz2', 'all']);
     assert.equal(resolveExamScope(''), 'quiz1');
@@ -319,14 +284,12 @@ test('Quiz 1 (E1-E9 + EX.1-EX.5) and Quiz 2 (E10+ + EX.6-EX.12) exam_block scopi
     }
     const q1Core = allCore.filter(q => matchesExamScope(q, 'quiz1'));
     const q2Core = allCore.filter(q => matchesExamScope(q, 'quiz2'));
-    assert.equal(q1Core.length, 177, `expected 177 Quiz 1 core/EX questions, got ${q1Core.length}`);
-    assert.ok(q2Core.length >= 36, `expected at least 36 Quiz 2 questions (E16 + EX.6-EX.12), got ${q2Core.length}`);
+    assert.equal(q1Core.length, 207, `expected 207 Quiz 1 questions (including 30 integrated cross-lecture items), got ${q1Core.length}`);
+    assert.ok(q2Core.length >= 42, `expected at least 42 Quiz 2 questions (19 E16 + 23 EX.6-EX.12), got ${q2Core.length}`);
     const e16Qs = bank.filter(q => q.collection === 'E16');
-    assert.equal(e16Qs.length, 13, `expected 13 E16 questions in Physiology, got ${e16Qs.length}`);
+    assert.equal(e16Qs.length, 19, `expected 19 E16 questions in Physiology, got ${e16Qs.length}`);
     assert.ok(e16Qs.every(q => q.exam_block === 'quiz2'), 'every E16 question must be tagged quiz2');
+    const crossLectureQs = allCore.filter(q => /Cross-Lecture/i.test(q.question_type || ''));
+    assert.ok(crossLectureQs.length >= 36, `expected at least 36 integrated cross-lecture items across Physio/Patho/Pharm, got ${crossLectureQs.length}`);
     assert.equal(allCore.filter(q => matchesExamScope(q, 'all')).length, allCore.length);
-
-    const nbPayload = JSON.parse(fs.readFileSync(path.join(base, 'data/notebook/decks.json'), 'utf8'));
-    const nbDecks = normalizeNotebookDecks(nbPayload);
-    assert.equal(nbDecks.filter(d => matchesExamScope(d, 'quiz1')).reduce((s, d) => s + d.questions.length, 0), 30);
 });

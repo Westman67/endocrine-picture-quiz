@@ -4241,6 +4241,55 @@
           }
         }
       ]
+    },
+    {
+      "asset_id": "a-5f9c7c6cb1a4d9c68a7c89c4d5b88a80f7b9edaeb11bd6fc6b4be55b47513e18",
+      "source_id": "s-54547ea4207257ab1f46",
+      "source_group_id": "g-8aeb826518117cea98ef",
+      "lecture_id": "E16",
+      "relative_path": "E16/Hypocalcemia ECG - EKG.png",
+      "sha256": "5f9c7c6cb1a4d9c68a7c89c4d5b88a80f7b9edaeb11bd6fc6b4be55b47513e18",
+      "dimensions": [
+        1600,
+        1180
+      ],
+      "status": "USABLE",
+      "review_reason": "Side-by-side Panel A (hypocalcemia long QT) vs Panel B (hypercalcemia short QT/J wave) quiz-safe comparison composite.",
+      "tested_concept": "Hypocalcemia prolonged QT (>440 ms) vs. hypercalcemia shortened QT / ST elevation / J wave and opposite acute therapies",
+      "original_asset": "assets/originals/5f9c7c6cb1a4d9c6.png",
+      "display_asset": "assets/display/e16-hypo-vs-hyper-ecg-pair-5f9c7c6cb1a4d9c6.webp",
+      "source_origin": "lecture",
+      "source_collection": "E16 Lecture RLS",
+      "source_citation": {
+        "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+        "page": 21
+      },
+      "source_document_sha256": "c4fa04b0b72251100dce3175ad62a50573ebd4f6460daa008bc018862103b921",
+      "current_document_sha256": "c4fa04b0b72251100dce3175ad62a50573ebd4f6460daa008bc018862103b921",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E16 RLS slides (pp. 12, 21), spoken transcript, reconciled Obsidian Detailed Notes, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-ff9754d1dfdc29fbe841",
+          "asset": "assets/display/e16-hypo-vs-hyper-ecg-pair-5f9c7c6cb1a4d9c6.webp",
+          "zoom_asset": "assets/zoom/e16-hypo-vs-hyper-ecg-pair-5f9c7c6cb1a4d9c6.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1600,
+              1180
+            ],
+            "output_dimensions": [
+              1400,
+              1033
+            ],
+            "reason": "Panel A/Panel B composite comparing clean hypocalcemia Lead II strip against cropped hypercalcemia ECG waveform."
+          }
+        }
+      ]
     }
   ]
 }

@@ -9,8 +9,8 @@ import {inferExamBlock} from '../bank-config.js';
 
 const root = path.resolve(import.meta.dirname, '..');
 const out = path.resolve(process.env.DIST_DIR || path.join(root, 'dist'));
-const runtime = ['index.html', 'app.js', 'engine.js', 'bank-config.js', 'notebook.js', 'progress-migration.js', 'styles.css', 'sw.js', 'manifest.webmanifest', 'icon.svg'];
-const dataNames = ['question-bank.json', 'source-manifest.json', 'coverage.json', 'flag-remediation.json', 'decks.json'];
+const runtime = ['index.html', 'app.js', 'engine.js', 'bank-config.js', 'progress-migration.js', 'styles.css', 'sw.js', 'manifest.webmanifest', 'icon.svg'];
+const dataNames = ['question-bank.json', 'source-manifest.json', 'coverage.json', 'flag-remediation.json'];
 const sectionIds = ['physiology', 'pathology', 'pharmacology', 'clinical-cases'];
 const assetPath = /^assets\/(?:originals|display|zoom)\/[a-z0-9]+(?:-[a-z0-9-]+)?\.(?:png|webp)$/;
 const maxImageBytes = 1024 * 1024;
@@ -86,17 +86,6 @@ for (const folder of ['data', ...fs.readdirSync(path.join(root, 'data'), {withFi
                 byScope.quiz2.total += q2;
                 byScope.all.total += qs.length;
             }
-        } else if (name === 'decks.json' && folder === 'data/notebook') {
-            const decks = Array.isArray(raw.decks) ? raw.decks : [];
-            let q1 = 0, q2 = 0;
-            for (const d of decks) {
-                const n = Array.isArray(d.questions) ? d.questions.length : 0;
-                if (inferExamBlock(d) === 'quiz1') q1 += n;
-                else q2 += n;
-            }
-            byScope.quiz1.notebook = q1;
-            byScope.quiz2.notebook = q2;
-            byScope.all.notebook = q1 + q2;
         }
         const published = JSON.parse(JSON.stringify(raw, (_key, value) => typeof value === 'string' ? publishPath(value) : value));
         data.set(relative, published);

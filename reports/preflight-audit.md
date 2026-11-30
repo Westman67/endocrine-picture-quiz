@@ -1,24 +1,23 @@
 # Endocrine Picture Quiz — Preflight Audit
 
-## Bank Summary (E1–E9, E16 + EX.1–EX.12)
+## Bank Summary (E1–E9, E16 + EX.1–EX.12, Including 36 Integrated Cross-Lecture Items)
 
-| Section | Lectures & EX RxBricks | Total Items | Core Lectures | EX RxBricks | 3rd Party |
+| Section | Lectures & EX RxBricks | Total Items | Core + Cross-Lecture | EX RxBricks | 3rd Party |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **Physiology** | E1–E4, E7–E9, E16 + EX.1–EX.5, EX.7, EX.11 | 152 | 101 | 49 | 2 |
-| **Pathology** | E5 + EX.4–EX.6, EX.8, EX.9, EX.12 | 44 | 23 | 18 | 3 |
-| **Pharmacology** | E6 + EX.4, EX.5, EX.10 | 17 | 10 | 7 | 0 |
+| **Physiology** | E1–E4, E7–E9, E16 + EX.1–EX.5, EX.7, EX.11 | 174 | 123 | 49 | 2 |
+| **Pathology** | E5 + EX.4–EX.6, EX.8, EX.9, EX.12 | 51 | 30 | 18 | 3 |
+| **Pharmacology** | E6 + EX.4, EX.5, EX.10 | 24 | 17 | 7 | 0 |
 | **Clinical Cases** | Ready stub (E9 moved to Physiology after E8) | 0 | 0 | 0 | 0 |
-| **Combined** | E1–E9, E16 + EX.1–EX.12 | 213 | 134 | 74 | 5 |
-| **Notebook** | 2 built-in `EE1–EE9` decks (`data/notebook/decks.json`) | 30 | — | — | — |
+| **Combined** | E1–E9, E16 + EX.1–EX.12 | 249 | 170 | 74 | 5 |
 
 ## E0 Scholar Rx Bricks Scope Alignment
 - **Brick practice questions (quizzed):** All **43/43** Quiz 1 (`EX.1–EX.5`) Brick practice questions (`EX.1: 8`, `EX.2: 4`, `EX.3: 12`, `EX.4: 10`, `EX.5: 9`) are active and verified, plus **8** core `EX.1–EX.5` Brick visuals and **23** core basics-level `EX.6–EX.12` preview items (verified against `EX.6` practice questions).
 - **Supplementary boxes & advanced details (not quizzed):** Zero items draw from Brick supplementary boxes; cell signaling and thyroid cancer stay strictly at Brick practice-question / basic level; `q-ex2-thyroid-follicle-c-cell` reconciled with E1's endoderm C-cell lineage.
 
 ## Verification Gate Results
-- `npm test`: **12/12 passing** across all 4 sections (`Physiology`, `Pathology`, `Pharmacology`, `Clinical Cases` stub + engine case tests), `data/notebook/decks.json`, and `Quiz 1` / `Quiz 2` / `All` `exam_block` scoping (`Quiz 1`: `177` core/EX + `30` Notebook; `Quiz 2`: `36` = `13` E16 + `23` `EX.6–EX.12`), covering `E1–E9, E16` + `EX.1–EX.12`, all 43 `EX.1–EX.5` Brick practice questions per `E0`, all 20 unique self-contained E9 items positioned in Physiology directly after E8, zero `two_statement` / `incorrect_statement` items, contiguous Combined Practice clinical cases, lineage, assets, schema v2, 3 canonical categories, option-length parity (`0.0%` length-flagged), Keanne Button, and Learn/Exam timing.
-- `scripts/audit_question_quality.py --data data --strict`: **0 hard errors | 0 review leads** across all 4 sections (Physiology 152, Pathology 44, Pharmacology 17, Clinical Cases ready stub).
-- `npm run build`, `scripts/validate_bank.py --all --data dist/data --published`, and skill `lint_questions.py --data dist/data --strict`: all 5 section manifests valid, **376** published WebP images verified (`0` error-level findings; `0` absolute, `0` duplicate, `0` leak, `0` length, `0` url_leak warnings across all 213 core/EX + 30 built-in Notebook items), zero raw originals in `dist/`, zero files > 1 MiB, and `dist/data/section-counts.json` = `{"total":213,"clinical-cases":0,"notebook":30,"pathology":44,"pharmacology":17,"physiology":152,"by_scope":{"quiz1":{"total":177,...},"quiz2":{"total":36,...},"all":{"total":213,...}}}`.
+- `npm test`: **11/11 passing** across all 4 sections (`Physiology`, `Pathology`, `Pharmacology`, `Clinical Cases` stub + engine case tests) and `Quiz 1` / `Quiz 2` / `All` `exam_block` scoping (`Quiz 1`: `207`; `Quiz 2`: `42` = `19` E16 + `23` `EX.6–EX.12`), covering `E1–E9, E16` + `EX.1–EX.12`, all 43 `EX.1–EX.5` Brick practice questions per `E0`, all 36 integrated Notebook-style cross-lecture comparison/synthesis items, zero `two_statement` / `incorrect_statement` items, contiguous Combined Practice clinical cases, lineage, assets, schema v2, 3 canonical categories, option-length parity (`0.0%` length-flagged), Keanne Button, and Learn/Exam timing.
+- `scripts/audit_question_quality.py --data data --strict`: **0 hard errors | 0 review leads** across all 4 sections (Physiology 174, Pathology 51, Pharmacology 24, Clinical Cases ready stub).
+- `npm run build`, `scripts/validate_bank.py --all --data dist/data --published`, and skill `lint_questions.py --data dist/data --strict`: all 5 section manifests valid, **379** published WebP images verified (`0` error-level findings; `0` content/length/absolute/duplicate/leak/url_leak warnings across all 249 items), zero raw originals in `dist/`, zero files > 1 MiB, and `dist/data/section-counts.json` = `{"total":249,"clinical-cases":0,"pathology":51,"pharmacology":24,"physiology":174,"by_scope":{"quiz1":{"total":207,...},"quiz2":{"total":42,...},"all":{"total":249,...}}}`.
 - **Live Browser Verification (`1280×800` & `390×844`, Light & Dark Mode):**
   - `1280×800` desktop header fits all 6 tabs (`Physiology 139`, `Pathology 44`, `Pharmacology 17`, `Clinical Cases`, `Combined 200`, `Notebook 30`) + right nav + `#theme-toggle` inside `x ≤ 1280` with `0px` horizontal overflow.
   - Submit-scroll regression verified (`scrollY === 0` before, immediately after, and 200ms after Submit across consecutive Physiology Learn items; `overflow-anchor: none` + click-time `scrollY` lock).

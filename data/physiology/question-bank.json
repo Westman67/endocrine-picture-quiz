@@ -3774,6 +3774,1216 @@
       "condition_overview": "Tumor lysis syndrome causes hyperkalemia, hyperphosphatemia, hyperuricemia, and secondary hypocalcemia; avoid correcting asymptomatic hypocalcemia to prevent calcium-phosphate precipitation."
     },
     {
+      "question_id": "q-xlec-comprehensive-1",
+      "source_group_id": "g-1470b81906e6033424ca",
+      "collection": "E1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Cross-Lecture Comparison (E1 + E2)",
+      "tested_concept": "Amine secretory granules vs. steroid ultrastructure",
+      "stem": "An endocrine biopsy shows cells packed with electron-dense secretory granules rather than abundant smooth ER or lipid droplets, yet the hormone secreted is a tyrosine-derived amine rather than a peptide. Which hormone and receptor pairing fits these cells?",
+      "options": [
+        "Epinephrine activating rapid cell-surface adrenergic GPCRs",
+        "Thyroxine (T₄) activating intracellular nuclear transcription receptors",
+        "Cortisol diffusing across membranes to dissociate cytoplasmic HSP90",
+        "Aldosterone binding mineralocorticoid receptors inside collecting ducts"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Adrenal medullary chromaffin cells store tyrosine-derived catecholamines (80% epinephrine, 20% norepinephrine) in electron-dense secretory granules and signal rapidly through plasma-membrane GPCRs. Step 2. By contrast, tyrosine-derived thyroid hormones (T₃/T₄) behave like lipophilic steroids via intracellular nuclear receptors, and steroid-producing cells lack secretory granules and show abundant smooth ER and lipid droplets.",
+      "choice_rationales": [
+        "Correct: epinephrine is a tyrosine-derived amine stored in chromaffin secretory granules that acts rapidly on cell-surface GPCRs.",
+        "Incorrect: T₃ and T₄ are tyrosine-derived amino acid hormones, but they are stored extracellularly in follicular colloid rather than intracellular dense secretory granules and act on nuclear receptors.",
+        "Incorrect: cortisol is a cholesterol-derived steroid synthesized on demand in smooth ER/mitochondria without secretory granules.",
+        "Incorrect: aldosterone is a lipid-soluble steroid synthesized in zona glomerulosa cells rich in smooth ER and lipid droplets without dense secretory granules."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E1 Endocrine Histology RLS.pdf",
+          "page": 6
+        },
+        {
+          "document": "E2 Introduction to Endocrine Physiology RLS.pdf",
+          "page": 14
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Amine secretory granules vs. steroid ultrastructure",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-comprehensive-2",
+      "source_group_id": "g-7a04f9e7f6f2839e87e3",
+      "collection": "E2",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Synthesis (E2 + E3)",
+      "tested_concept": "Spare-receptor downregulation: Kd vs. EC₅₀ vs. Eₘₐₓ",
+      "stem": "In a target tissue with spare receptors (such as insulin-responsive muscle needing only ~10% occupancy for maximal effect), chronic hyperinsulinemia downregulates surface receptor number by 50% without altering receptor structure. How do Kd, EC₅₀, and maximal biological response (Eₘₐₓ) change?",
+      "options": [
+        "Kd increases, EC₅₀ stays unchanged, and Eₘₐₓ falls by 50%",
+        "Kd stays unchanged, EC₅₀ increases (lower sensitivity), and Eₘₐₓ stays preserved",
+        "Kd stays unchanged, EC₅₀ stays unchanged, and Eₘₐₓ falls by 50%",
+        "Kd decreases (higher affinity), EC₅₀ decreases, and Eₘₐₓ rises above baseline"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Receptor affinity (Kd) is an intrinsic chemical property of the receptor-ligand interaction and does not change when receptor number falls. Step 2. When spare receptors are present (EC₅₀ ≤ Kd), moderate downregulation preserves maximal biological response (Eₘₐₓ) while shifting the curve rightward (higher EC₅₀, reduced sensitivity)—unlike non-spare steroid receptors where downregulation directly lowers Eₘₐₓ while keeping EC₅₀ = Kd.",
+      "choice_rationales": [
+        "Incorrect: reducing receptor number does not alter intrinsic chemical binding affinity (Kd), and spare receptors protect Eₘₐₓ until the receptor reserve is exhausted.",
+        "Correct: with spare receptors, downregulation leaves intrinsic affinity (Kd) unchanged, raises EC₅₀ (shifting the curve right), and preserves maximal biological response (Eₘₐₓ).",
+        "Incorrect: falling Eₘₐₓ with unchanged Kd and EC₅₀ describes receptor downregulation in a tissue WITHOUT spare receptors (such as classic steroid hormone receptors).",
+        "Incorrect: downregulation reduces receptor density rather than strengthening binding affinity (lowering Kd) or increasing maximal response above baseline."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E2 Introduction to Endocrine Physiology RLS.pdf",
+          "page": 26
+        },
+        {
+          "document": "E3 Hormones, Receptors and Cell Signalling RLS.pdf",
+          "page": 10
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Spare-receptor downregulation: Kd vs. EC₅₀ vs. Eₘₐₓ",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-comprehensive-7",
+      "source_group_id": "g-6df227e63140d2bde8a2",
+      "collection": "E7",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Cross-Lecture Synthesis (E4 + E7)",
+      "tested_concept": "Chronic hypernatremia idiogenic osmoles and ≤0.5 mmol/L/hr cap",
+      "stem": "A 4-year-old child with chronic hypernatremia of unknown duration presents with serum Na⁺ 164 mmol/L and normal blood pressure. Why must serum Na⁺ be lowered no faster than 0.5 mmol/L/hr (10–12 mmol/L/day)?",
+      "options": [
+        "Rapid correction blocks renal V₂ receptors and triggers acute nephrogenic diabetes insipidus",
+        "Rapid water replacement raises serum urea (BUN) enough to shrink hypothalamic osmoreceptors permanently",
+        "Brain idiogenic osmoles exit slowly, so rapid dilution causes cerebral edema",
+        "Fast sodium lowering causes abrupt pituicyte retraction and uncontrolled ADH surge into fenestrated capillaries"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. In chronic hypernatremia (>48 hours or unknown duration), brain cells synthesize intracellular idiogenic osmoles to restore cell volume against extracellular hypertonicity. Step 2. Because these intracellular osmoles dissipate slowly, lowering plasma Na⁺ faster than 0.5 mmol/L/hr creates an osmotic gradient driving water into brain cells and causing life-threatening cerebral edema.",
+      "choice_rationales": [
+        "Incorrect: free-water replacement does not block renal V₂ receptors or induce nephrogenic diabetes insipidus.",
+        "Incorrect: urea is an ineffective osmole that freely equilibrates across cell membranes and does not drive transmembrane water shrinkage.",
+        "Correct: intracellular idiogenic osmoles accumulated during chronic hypernatremia clear slowly, so lowering serum Na⁺ faster than 0.5 mmol/L/hr draws water into brain cells and precipitates cerebral edema.",
+        "Incorrect: cerebral edema from rapid correction is driven by brain-cell idiogenic osmoles, not pituicyte retraction or ADH surges."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E7 Posterior Pituitary Hormones RLS.pdf",
+          "page": 29
+        },
+        {
+          "document": "E4 Physiology of the Hypothalamus and Pituitary RLS.pdf",
+          "page": 8
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Chronic hypernatremia idiogenic osmoles and ≤0.5 mmol/L/hr cap",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-comprehensive-11",
+      "source_group_id": "g-3a6e5e64a4e4e39b4058",
+      "collection": "E1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Cross-Lecture Synthesis (E1 + E9)",
+      "tested_concept": "Ectopic midline thyroid management with levothyroxine",
+      "stem": "A 4-year-old child has a painless midline mass at the base of the tongue; radioisotope imaging confirms it is the child's only functional thyroid tissue, with elevated TSH and borderline low free T₄. What is the preferred initial management?",
+      "options": [
+        "Immediate surgical excision to prevent medullary carcinoma from neural crest arrest",
+        "Radioactive iodine ablation followed by calcitonin replacement to protect serum calcium",
+        "Oral levothyroxine to suppress TSH stimulation and shrink the ectopic mass",
+        "Surgical biopsy of the 3rd pharyngeal pouch to rule out ectopic parathyroid chief cells"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Arrested midline thyroid migration from the foramen cecum produces an ectopic lingual thyroid that is often the patient's sole thyroid tissue; elevated TSH stimulates hypertrophy of the mass. Step 2. Oral levothyroxine treats hypothyroidism and suppresses TSH-driven hypertrophy, avoiding premature surgical excision that would render the child permanently athyreotic.",
+      "choice_rationales": [
+        "Incorrect: premature excision removes the child's only thyroid tissue, and updated embryology assigns thyroid follicular and C cells to endoderm rather than neural crest.",
+        "Incorrect: radioactive iodine destroys the patient's only thyroid tissue, and calcitonin is physiologically non-essential for calcium homeostasis in humans.",
+        "Correct: oral levothyroxine treats hypothyroidism and lowers TSH stimulation to reduce hypertrophy of an ectopic midline thyroid without premature excision.",
+        "Incorrect: lingual midline masses along the foramen cecum tract reflect thyroid descent arrest rather than 3rd-pouch inferior parathyroid tissue."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E1 Endocrine Histology RLS.pdf",
+          "page": 26
+        },
+        {
+          "document": "E9 Physiologist and Clinician Mini-Case Study Review RLS.pdf",
+          "page": 11
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Ectopic midline thyroid management with levothyroxine",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-comprehensive-12",
+      "source_group_id": "g-2dd6bf932a4fa1d96b0c",
+      "collection": "E1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Synthesis (E1 + E9)",
+      "tested_concept": "PTH indirect osteoblast RANKL/OPG activation and anabolic paradox",
+      "stem": "A patient with primary hyperparathyroidism has sustained markedly elevated PTH causing cortical bone loss, whereas a patient with osteoporosis receives once-daily intermittent low-dose PTH analog injections and gains trabecular bone density. How does PTH act on bone cells to drive resorption in sustained excess?",
+      "options": [
+        "PTH binds osteoclast surface receptors directly to increase acid secretion",
+        "PTH stimulates thyroid C cells to release calcitonin, which recruits multinucleated osteoclasts",
+        "PTH inhibits osteoblast RANKL expression while elevating osteoprotegerin (OPG) to trigger osteolysis",
+        "PTH acts on osteoblasts to raise RANKL and lower OPG, activating osteoclasts"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Osteoclasts lack direct PTH receptors; PTH acts on osteoblasts to increase RANKL expression and decrease decoy receptor osteoprotegerin (OPG), enabling RANKL-RANK activation of osteoclast maturation and bone resorption. Step 2. Sustained PTH elevation favors net osteoclastic resorption, whereas brief intermittent PTH dosing produces the anabolic paradox of net osteoblastic bone formation.",
+      "choice_rationales": [
+        "Incorrect: osteoclasts do not express direct PTH receptors; PTH signals indirectly through osteoblasts.",
+        "Incorrect: calcitonin inhibits osteoclasts rather than recruiting them, and PTH acts via osteoblast RANKL/OPG rather than thyroid C cells.",
+        "Incorrect: this reverses the directional changes—PTH raises RANKL and suppresses OPG to promote osteoclast activation.",
+        "Correct: PTH binds osteoblasts to raise RANKL and lower OPG, indirectly activating osteoclasts (producing resorption when sustained vs. anabolic formation when intermittent)."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E1 Endocrine Histology RLS.pdf",
+          "page": 39
+        },
+        {
+          "document": "E9 Physiologist and Clinician Mini-Case Study Review RLS.pdf",
+          "page": 10
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "PTH indirect osteoblast RANKL/OPG activation and anabolic paradox",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-comprehensive-13",
+      "source_group_id": "g-cf3ead3f6090413dbb9a",
+      "collection": "E1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Synthesis (E1 + E9)",
+      "tested_concept": "Adrenal dual blood supply and cortisol induction of PNMT",
+      "stem": "A patient with long-standing ACTH-dependent Cushing disease undergoes bilateral adrenal vascular profiling. How does the adrenal gland's dual blood supply physiologically link the zona fasciculata to catecholamine synthesis in the adrenal medulla?",
+      "options": [
+        "Cortical venous sinusoids carry cortisol to induce medullary PNMT for epinephrine",
+        "Medullary veins carry epinephrine outward to the zona glomerulosa to stimulate aldosterone synthase",
+        "Direct medullary arteries deliver ACTH to chromaffin cells to convert dopamine into cortisol",
+        "Sympathetic preganglionic fibers bypass the medulla and directly stimulate zona fasciculata cortisol granules"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Blood enters the adrenal capsule and perfuses the cortex via fenestrated sinusoids before draining centrally into the adrenal medulla, bathing chromaffin cells in high local cortisol concentrations. Step 2. This cortical cortisol induces phenylethanolamine N-methyltransferase (PNMT), methylating norepinephrine into epinephrine (~80% of medullary catecholamine output).",
+      "choice_rationales": [
+        "Correct: cortical sinusoids deliver cortisol-rich blood into the medulla, inducing PNMT to methylate norepinephrine into epinephrine.",
+        "Incorrect: blood flows centripetally from cortex to medulla (not outward), and zona glomerulosa aldosterone is regulated primarily by angiotensin II and K⁺.",
+        "Incorrect: chromaffin cells synthesize catecholamines (not cortisol) under sympathetic ACh stimulation, while cortisol induces PNMT via cortical sinusoids.",
+        "Incorrect: sympathetic preganglionic ACh fibers innervate adrenal medullary chromaffin cells (not zona fasciculata), and cortical cells do not store cortisol in granules."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E1 Endocrine Histology RLS.pdf",
+          "page": 44
+        },
+        {
+          "document": "E9 Physiologist and Clinician Mini-Case Study Review RLS.pdf",
+          "page": 13
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Adrenal dual blood supply and cortisol induction of PNMT",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-comprehensive-14",
+      "source_group_id": "g-93486aaebba214af2556",
+      "collection": "E9",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Cross-Lecture Synthesis (E8 + E9)",
+      "tested_concept": "Pediatric Cushing growth-chart red flag (↑weight, ↓height)",
+      "stem": "A 10-year-old child has gained 14 kg over the past year while crossing downward from the 60th to the 15th percentile for height. Which endocrine disorder should this growth-chart divergence immediately prompt clinicians to evaluate?",
+      "options": [
+        "Simple exogenous nutritional obesity, which characteristically suppresses linear height velocity",
+        "Pediatric Cushing syndrome causing weight gain paired with linear growth arrest",
+        "Pituitary gigantism, which accelerates weight gain while arresting epiphyseal bone lengthening",
+        "Primary hyperparathyroidism, which drives rapid truncal obesity with preserved linear growth"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Rising weight percentile coupled with a falling height percentile is the classic pediatric red flag distinguishing pathologic hypercortisolism (Cushing syndrome) from simple nutritional obesity (where children are typically tall or normal-tall for age). Step 2. Always exclude exogenous glucocorticoids first before testing late-night salivary cortisol and plasma ACTH to localize pituitary, ectopic, or adrenal sources.",
+      "choice_rationales": [
+        "Incorrect: simple nutritional obesity typically maintains normal or accelerated linear height velocity rather than causing a sharp downward crossing of height percentiles.",
+        "Correct: rising weight percentile combined with falling height percentile is a classic pediatric endocrine clue to Cushing syndrome (glucocorticoid-induced growth arrest).",
+        "Incorrect: pituitary gigantism causes excessive linear height acceleration before epiphyseal closure rather than falling height percentiles.",
+        "Incorrect: primary hyperparathyroidism causes hypercalcemia and bone fragility rather than truncal weight gain with falling height percentiles."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E9 Physiologist and Clinician Mini-Case Study Review RLS.pdf",
+          "page": 13
+        },
+        {
+          "document": "E8 Physiology of Growth Hormone and Prolactin RLS.pdf",
+          "page": 14
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Pediatric Cushing growth-chart red flag (↑weight, ↓height)",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-comprehensive-15",
+      "source_group_id": "g-8be7025489ed43c619fb",
+      "collection": "E9",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Synthesis (E2 + E9)",
+      "tested_concept": "Insulin pump tubing occlusion rapid DKA (no basal depot)",
+      "stem": "A 16-year-old girl with type 1 diabetes uses a continuous subcutaneous insulin pump delivering rapid-acting insulin analog only. If her infusion tubing kinks overnight while sleeping, why can diabetic ketoacidosis develop within hours?",
+      "options": [
+        "Pump insulin is bound to plasma albumin with a 7-day half-life, triggering delayed rebound glucagon surges",
+        "Interrupted insulin shuts down insulin-dependent GLUT1 transporters in the brain, driving cerebral ketogenesis",
+        "Pump delivers short-acting insulin without a basal depot, unleashing glucagon and HSL",
+        "Kinked tubing stimulates pancreatic β-cell K_ATP channels to dump unopposed proinsulin into portal blood"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Continuous insulin pumps infuse small basal pulses of rapid-acting insulin without any long-acting subcutaneous depot (unlike glargine or detemir, which last ~24 hours). Step 2. When tubing kinks or dislodges, circulating insulin disappears rapidly, disinhibiting α-cell glucagon and adipose hormone-sensitive lipase so free fatty acids flood hepatic β-oxidation into ketoacids within hours.",
+      "choice_rationales": [
+        "Incorrect: rapid-acting insulin analogs clear quickly rather than having a 7-day albumin-bound half-life (which describes levothyroxine).",
+        "Incorrect: brain GLUT1 is insulin-independent, and ketone bodies are synthesized by hepatic β-oxidation rather than cerebral ketogenesis.",
+        "Correct: because insulin pumps deliver only short-acting insulin without a 24-hour basal depot, tubing occlusion quickly removes insulin and unleashes glucagon/HSL ketogenesis.",
+        "Incorrect: patients with established type 1 diabetes have autoimmune β-cell destruction and cannot secrete endogenous insulin or proinsulin."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E9 Physiologist and Clinician Mini-Case Study Review RLS.pdf",
+          "page": 6
+        },
+        {
+          "document": "E2 Introduction to Endocrine Physiology RLS.pdf",
+          "page": 12
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Insulin pump tubing occlusion rapid DKA (no basal depot)",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-comprehensive-16",
+      "source_group_id": "g-6247cc5eafdb4af40995",
+      "collection": "E1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Cross-Lecture Synthesis (E1 + E2 + E9)",
+      "tested_concept": "Human islet intermixed composition and paracrine insulin-glucagon control",
+      "stem": "Within normal human pancreatic islets of Langerhans, which cytoarchitecture and local intercellular signaling interaction regulate postprandial glucagon output?",
+      "options": [
+        "Strict rodent-like central β-cell core surrounded by an outer α-cell mantle; glucagon reaches β-cells strictly via systemic arterial blood",
+        "Intermixed β-cells and chromaffin cells; epinephrine suppresses glucagon via gap junctions",
+        "Equal 50% α-cells and 50% δ-cells lacking β-cells; somatostatin stimulates α-cells through exocrine pancreatic ducts",
+        "Intermixed ~60% β, ~30% α, ~10% δ cells with paracrine insulin suppressing glucagon"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Human islets consist of roughly 60% β-cells, 30% α-cells, and 10% δ-cells that are intermixed throughout the islet rather than segregated into the strict core-mantle arrangement seen in rodents. Step 2. Insulin secreted by β-cells acts locally via paracrine interstitial diffusion to inhibit glucagon release from adjacent α-cells—so loss of β-cells in T1DM leaves glucagon unopposed.",
+      "choice_rationales": [
+        "Incorrect: core-mantle segregation is characteristic of rodent islets (not intermixed human islets), and β-cell suppression of α-cell glucagon occurs locally via paracrine signaling.",
+        "Incorrect: chromaffin cells reside in the adrenal medulla (not pancreatic islets), and catecholamines stimulate rather than suppress α-cell glucagon.",
+        "Incorrect: β-cells make up the majority (~60%) of islet cells, and islet hormones signal through interstitial/vascular routes rather than exocrine ducts.",
+        "Correct: human islets have intermixed ~60% β, ~30% α, and ~10% δ cells where β-cell insulin locally inhibits neighboring α-cell glucagon via paracrine signaling."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E1 Endocrine Histology RLS.pdf",
+          "page": 49
+        },
+        {
+          "document": "E2 Introduction to Endocrine Physiology RLS.pdf",
+          "page": 4
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Human islet intermixed composition and paracrine insulin-glucagon control",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-clinical-vignettes-6",
+      "source_group_id": "g-a719e3fbc24d72f1e6a9",
+      "collection": "E7",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Cross-Lecture Synthesis (E6 + E7)",
+      "tested_concept": "Neonatal AVP deficiency liquid-nutrition dilemma and thiazides",
+      "stem": "A 4-month-old exclusively breastfed infant with congenital central AVP deficiency cannot be placed on standard strict fluid restriction because liquid milk provides all calories needed for growth. Which management strategy resolves this neonatal dilemma?",
+      "options": [
+        "Prescribe continuous high-dose oral DDAVP without allowing urine breakthrough so milk intake stays unrestricted",
+        "Low-solute diet plus thiazide diuretic or carefully titrated intermittent low-dose DDAVP",
+        "Switch immediately to concentrated high-protein formula to raise urinary solute excretion and thirst",
+        "Treat with oral tolvaptan to increase free-water clearance and prevent hyponatremia"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. In young infants on exclusively liquid milk feeds, pairing continuous DDAVP with obligate fluid intake for calories creates extreme risk of water intoxication and severe dilutional hyponatremia. Step 2. Neonatal AVP deficiency is managed safely with a low-solute diet plus thiazide diuretics (chlorothiazide ± amiloride, reducing distal free-water delivery) or carefully titrated intermittent low-dose DDAVP allowing daily urine breakthrough.",
+      "choice_rationales": [
+        "Incorrect: continuous maximal DDAVP without daily urine breakthrough during obligate milk feeding causes dangerous water retention and dilutional hyponatremia.",
+        "Correct: low-solute nutrition plus thiazide diuretics (or carefully titrated intermittent low-dose DDAVP with breakthrough) balances caloric growth against hyponatremia risk.",
+        "Incorrect: increasing dietary solute load raises obligatory urine volume and worsens hypernatremic dehydration in DI.",
+        "Incorrect: tolvaptan is a V₂ receptor antagonist used for SIAD/hyponatremia and would worsen polyuria in DI."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E7 Posterior Pituitary Hormones RLS.pdf",
+          "page": 34
+        },
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 26
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Neonatal AVP deficiency liquid-nutrition dilemma and thiazides",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-clinical-vignettes-7",
+      "source_group_id": "g-50e4fb7f9fa11bb8b0e9",
+      "collection": "E4",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Synthesis (E2 + E4 + E8)",
+      "tested_concept": "GH plasma binding proteins and hepatic/renal clearance",
+      "stem": "A 38-year-old man with severe hepatic cirrhosis and stage 4 chronic kidney disease receives an identical standard dose of recombinant growth hormone as a healthy control. How is his circulating GH half-life altered, and how does GH normally travel in plasma?",
+      "options": [
+        "Shortened half-life because GH circulates 100% unbound and clears via skeletal muscle",
+        "Unchanged 20-hour half-life because GH binds thyroxine-binding globulin and avoids hepatic clearance",
+        "Prolonged half-life from impaired hepatic metabolism and renal GH clearance",
+        "Shortened half-life because cirrhosis accelerates hepatic IGF-1 feedback onto hypothalamic somatostatin"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Unlike most free short peptides, roughly 50% of circulating GH travels bound to specific plasma GH-binding proteins and normally has a 20–30 minute half-life maintained by active hepatic metabolism plus glomerular filtration and renal tubular degradation. Step 2. Consequently, combined hepatic and renal failure impairs clearance and prolongs circulating GH half-life.",
+      "choice_rationales": [
+        "Incorrect: GH circulates ~50% protein-bound (not 100% free) and relies on hepatic and renal clearance rather than skeletal muscle degradation.",
+        "Incorrect: ~20 hours is the half-life of IGF-1 (bound to IGFBP-3), not GH (20–30 min), and GH does not bind TBG.",
+        "Correct: hepatic and renal dysfunction impair both active liver metabolism and renal clearance of GH (~50% protein-bound), prolonging its half-life.",
+        "Incorrect: liver dysfunction reduces hepatic clearance (prolonging half-life) and impairs rather than accelerates hepatic IGF-1 production."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E4 Physiology of the Hypothalamus and Pituitary RLS.pdf",
+          "page": 15
+        },
+        {
+          "document": "E8 Physiology of Growth Hormone and Prolactin RLS.pdf",
+          "page": 5
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "GH plasma binding proteins and hepatic/renal clearance",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-clinical-vignettes-9",
+      "source_group_id": "g-4a6f8ece177046b51e70",
+      "collection": "E2",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Cross-Lecture Synthesis (E2 + E9)",
+      "tested_concept": "Pregnancy estrogen raising hepatic CBG/total cortisol with normal free cortisol",
+      "stem": "A 29-year-old woman in her second trimester of pregnancy has routine laboratory testing showing elevated total serum cortisol alongside normal free cortisol, no cushingoid stigmata, and normal overnight dexamethasone suppression. Which physiological mechanism explains these values?",
+      "options": [
+        "Pregnancy estrogen raises hepatic CBG and total cortisol while free cortisol stays normal",
+        "Placental ACTH causes autonomous Cushing disease that masks clinical striae until delivery",
+        "Pregnancy reduces glomerular filtration of free cortisol while suppressing hepatic binding-protein synthesis",
+        "Uterine hypertrophy increases adrenal zona glomerulosa cortisol output independently of negative feedback"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Elevated estrogen during pregnancy (or oral estrogen contraceptive use) stimulates hepatic synthesis of hormone-binding globulins (CBG, TBG, SHBG), raising bound total hormone concentrations. Step 2. Because only unbound free hormone is biologically active and sensed by hypothalamic-pituitary negative feedback, free cortisol stays normal and the patient remains clinically eucortisolemic.",
+      "choice_rationales": [
+        "Correct: pregnancy estrogen raises hepatic CBG synthesis, increasing bound total cortisol while intact negative feedback keeps free cortisol normal.",
+        "Incorrect: normal free cortisol, normal suppression, and absent cushingoid features rule out true pathologic Cushing syndrome.",
+        "Incorrect: pregnancy elevates rather than suppresses hepatic binding-protein synthesis, and free cortisol remains normal.",
+        "Incorrect: cortisol is produced by the zona fasciculata (not zona glomerulosa) under HPA feedback, which remains intact here."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E2 Introduction to Endocrine Physiology RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "E9 Physiologist and Clinician Mini-Case Study Review RLS.pdf",
+          "page": 13
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Pregnancy estrogen raising hepatic CBG/total cortisol with normal free cortisol",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-clinical-vignettes-10",
+      "source_group_id": "g-75d6364463e540c3a06a",
+      "collection": "E9",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Cross-Lecture Synthesis (E1 + E9)",
+      "tested_concept": "Secondary hyperparathyroidism in CKD (low Ca²⁺, high PO₄³⁻, low calcitriol)",
+      "stem": "A 64-year-old woman with stage 5 chronic kidney disease has serum Ca²⁺ 7.8 mg/dL, serum PO₄³⁻ 6.2 mg/dL, low 1,25-(OH)₂ vitamin D, and PTH 310 pg/mL. Which classification and renal mechanism best explain her elevated PTH?",
+      "options": [
+        "Primary hyperparathyroidism from an autonomous adenoma ignoring low serum calcium",
+        "Secondary hyperparathyroidism from hypocalcemia, hyperphosphatemia, and low calcitriol",
+        "Tertiary hypoparathyroidism from excess pituitary TSH suppressing chief cell CaSR signaling",
+        "Humoral hypercalcemia from excess thyroid calcitonin activating osteoblast RANKL"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Appropriate parathyroid hormone elevation in response to hypocalcemia (caused by phosphate retention and failed renal 1α-hydroxylase synthesis of active 1,25-(OH)₂ vitamin D in CKD) defines secondary hyperparathyroidism. Step 2. By contrast, primary hyperparathyroidism presents with hypercalcemia and hypophosphatemia from an autonomous parathyroid lesion ignoring normal CaSR feedback.",
+      "choice_rationales": [
+        "Incorrect: primary hyperparathyroidism causes hypercalcemia and hypophosphatemia from autonomous PTH excess rather than hypocalcemia and hyperphosphatemia.",
+        "Correct: impaired renal 1α-hydroxylase and phosphate retention in CKD lower ionized Ca²⁺, appropriately driving compensatory secondary hyperparathyroidism.",
+        "Incorrect: parathyroid chief cells sense ionized Ca²⁺ directly via CaSR outside the hypothalamic-pituitary-TSH axis, and PTH is elevated rather than deficient.",
+        "Incorrect: her serum Ca²⁺ is low (7.8 mg/dL), and calcitonin lowers rather than raises calcium and does not activate RANKL."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E9 Physiologist and Clinician Mini-Case Study Review RLS.pdf",
+          "page": 10
+        },
+        {
+          "document": "E1 Endocrine Histology RLS.pdf",
+          "page": 39
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Secondary hyperparathyroidism in CKD (low Ca²⁺, high PO₄³⁻, low calcitriol)",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-clinical-vignettes-11",
+      "source_group_id": "g-d94dd96a2c9e7071bae0",
+      "collection": "E9",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Cross-Lecture Synthesis (E5 + E9)",
+      "tested_concept": "APS 2 clue: falling HbA1c/insulin need signaling Addison disease in T1DM",
+      "stem": "A 34-year-old woman with well-controlled type 1 diabetes (stable HbA1c 7.1% for 5 years) presents with unexplained recurrent hypoglycemia, a sudden drop in HbA1c to 5.6% despite lowering her insulin dose, fatigue, and buccal mucosal darkening. Which emerging condition should be evaluated immediately?",
+      "options": [
+        "Somatotroph PitNET causing early acromegaly and enhanced insulin sensitivity",
+        "ACTH-independent adrenal adenoma causing subclinical Cushing syndrome",
+        "Autoimmune primary adrenal insufficiency (Addison disease) as part of APS 2",
+        "Medullary thyroid carcinoma as part of MEN 2B"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Autoimmune Polyglandular Syndrome type 2 (APS 2) classically clusters autoimmune primary adrenal insufficiency (Addison disease) with type 1 diabetes and/or autoimmune thyroid disease. Step 2. Loss of cortisol removes permissive gluconeogenic and counterregulatory support, so an unexplained drop in insulin requirements and HbA1c in a T1DM patient—especially with mucosal hyperpigmentation from high POMC/ACTH/MSH—is a classic clue to emerging Addison disease.",
+      "choice_rationales": [
+        "Incorrect: acromegaly causes GH-mediated insulin resistance and worsening hyperglycemia rather than unexplained hypoglycemia and mucosal darkening.",
+        "Incorrect: Cushing syndrome causes excess cortisol, insulin resistance, and rising (not falling) HbA1c without elevated POMC/MSH hyperpigmentation.",
+        "Correct: APS 2 pairs T1DM with autoimmune Addison disease; falling insulin requirements/HbA1c and mucosal hyperpigmentation signal emerging primary adrenal insufficiency.",
+        "Incorrect: MEN 2B features medullary thyroid carcinoma, pheochromocytoma, and mucosal neuromas rather than falling A1C and autoimmune adrenal insufficiency."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E9 Physiologist and Clinician Mini-Case Study Review RLS.pdf",
+          "page": 15
+        },
+        {
+          "document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+          "page": 42
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "APS 2 clue: falling HbA1c/insulin need signaling Addison disease in T1DM",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-clinical-vignettes-13",
+      "source_group_id": "g-83c65d0cb5a8e0597fea",
+      "collection": "E9",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Cross-Lecture Synthesis (E7 + E9)",
+      "tested_concept": "DKA electrolyte triad: extracellular K⁺ shift and glucose-corrected Na⁺",
+      "stem": "A 14-year-old boy admitted in diabetic ketoacidosis has blood glucose 640 mg/dL, arterial pH 7.18, serum K⁺ 5.6 mEq/L, and measured serum Na⁺ 127 mEq/L. Which mechanism explains both his elevated serum K⁺ and low measured serum Na⁺ prior to insulin therapy?",
+      "options": [
+        "Lost insulin/acidosis shifts K⁺ outward; hyperglycemia dilutes measured Na⁺",
+        "Excess insulin drives K⁺ out of cells while renal aldosterone excess causes hyponatremia",
+        "Hyperglycemia directly blocks renal Na⁺/K⁺-ATPase, causing true total-body potassium excess and sodium retention",
+        "Elevated C-peptide binds plasma sodium ions while ketoacids block cellular potassium uptake"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. In DKA, loss of insulin-stimulated Na⁺/K⁺-ATPase uptake and metabolic acidosis shift intracellular K⁺ into extracellular fluid, raising measured serum K⁺ even though osmotic diuresis causes a total-body K⁺ deficit. Step 2. Simultaneously, severe extracellular hyperglycemia creates an effective osmotic gradient pulling water out of cells, diluting measured serum Na⁺ (requiring glucose-corrected Na⁺ calculation).",
+      "choice_rationales": [
+        "Correct: lost insulin/acidosis shifts K⁺ extracellularly, and effective hyperglycemia pulls intracellular water into plasma to produce dilutional hyponatremia requiring glucose correction.",
+        "Incorrect: DKA reflects absolute insulin deficiency (not excess), and insulin normally drives K⁺ INTO cells while aldosterone raises Na⁺ and lowers K⁺.",
+        "Incorrect: DKA patients have total-body potassium depletion from osmotic diuresis despite high initial serum K⁺, not true total-body K⁺ excess.",
+        "Incorrect: C-peptide is very low in T1DM/DKA and does not chelate plasma sodium ions."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E9 Physiologist and Clinician Mini-Case Study Review RLS.pdf",
+          "page": 6
+        },
+        {
+          "document": "E7 Posterior Pituitary Hormones RLS.pdf",
+          "page": 10
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "DKA electrolyte triad: extracellular K⁺ shift and glucose-corrected Na⁺",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-clinical-vignettes-14",
+      "source_group_id": "g-95e67eea517a2d8f2f75",
+      "collection": "E9",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Comparison (E7 + E9)",
+      "tested_concept": "HHS vs. DKA: residual insulin suppressing ketogenesis despite >300 mOsm/kg",
+      "stem": "A 69-year-old man with type 2 diabetes presents obtunded with severe dehydration, blood glucose 940 mg/dL, effective plasma osmolality 346 mOsm/kg, arterial pH 7.37, and minimal urine ketones. Why does he lack severe ketoacidosis despite extreme hyperglycemia?",
+      "options": [
+        "Complete autoimmune destruction of pancreatic β-cells blocks hepatic ketogenesis",
+        "Residual endogenous insulin restrains HSL ketogenesis despite severe hyperosmolality",
+        "Brain GLUT1 transporters consume all circulating ketone bodies before arterial pH can fall",
+        "High plasma urea (BUN) buffers arterial ketoacids and keeps serum osmolality above 300 mOsm/kg"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Extreme hyperglycemia with effective osmolality >300 mOsm/kg, mental status change, and absent/minimal ketosis defines hyperosmolar hyperglycemic state (HHS). Step 2. Unlike T1DM DKA, patients with T2DM retain enough residual endogenous insulin to restrain adipose hormone-sensitive lipase and hepatic β-oxidation ketogenesis, even though insulin resistance allows massive hyperglycemia and osmotic dehydration.",
+      "choice_rationales": [
+        "Incorrect: complete autoimmune β-cell loss causes DKA (unrestrained lipolysis and ketogenesis), not HHS.",
+        "Correct: residual endogenous insulin in T2DM restrains adipose lipolysis/ketogenesis enough to prevent severe ketoacidosis while severe hyperglycemia drives hyperosmolality >300 mOsm/kg.",
+        "Incorrect: brain ketone utilization does not prevent DKA when hepatic β-oxidation runs unrestrained in absolute insulin deficiency.",
+        "Incorrect: urea is an ineffective osmole that does not buffer arterial ketoacids or drive effective hypertonicity."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E9 Physiologist and Clinician Mini-Case Study Review RLS.pdf",
+          "page": 6
+        },
+        {
+          "document": "E7 Posterior Pituitary Hormones RLS.pdf",
+          "page": 10
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "HHS vs. DKA: residual insulin suppressing ketogenesis despite >300 mOsm/kg",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-e16-xlec-hypo-vs-hyper-ecg-compare",
+      "source_id": "s-54547ea4207257ab1f46",
+      "source_group_id": "g-8aeb826518117cea98ef",
+      "variant_id": "v-ff9754d1dfdc29fbe841",
+      "collection": "E16",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Cross-Lecture Comparison (E16 + EX.7)",
+      "tested_concept": "Side-by-side hypocalcemia prolonged QT vs. hypercalcemia shortened QT/J-wave ECG and acute stabilization",
+      "stem": "Two emergency department patients with severe calcium disorders have the ECG tracings shown in Panel A and Panel B. Which pairing correctly matches each tracing to its calcium disturbance and immediate acute treatment?",
+      "options": [
+        "Panel A: hypercalcemia (saline + calcitonin); Panel B: hypocalcemia (IV calcium)",
+        "Panel A: hypocalcemia (IV calcium); Panel B: hypercalcemia (saline + calcitonin)",
+        "Panel A: hypocalcemia (oral vitamin D₃); Panel B: hypercalcemia (urgent surgery)",
+        "Panel A: hyperkalemia (IV insulin); Panel B: hypomagnesemia (IV MgSO₄ infusion)"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Panel A shows a markedly prolonged flat ST segment and QT interval (>440 ms), the hallmark of acute hypocalcemia calling for immediate IV calcium and checking/correcting serum Mg²⁺. Step 2. Panel B shows a markedly shortened ST segment/QT interval with ST elevation and a J (Osborn) wave—the classic hypercalcemia STEMI mimic treated acutely with IV isotonic saline, subcutaneous calcitonin (24–48 h bridge), and an IV bisphosphonate (e.g., zoledronic acid).",
+      "choice_rationales": [
+        "This reverses the two ECG signatures: hypocalcemia prolongs the QT interval (Panel A), whereas hypercalcemia shortens the QT interval with ST elevation and J waves (Panel B).",
+        "Correct. Panel A is prolonged-QT hypocalcemia (requiring IV calcium and Mg²⁺ evaluation), whereas Panel B is short-QT/J-wave hypercalcemia (requiring IV saline, calcitonin, and IV bisphosphonate).",
+        "Oral vitamin D₃ is far too slow for prolonged-QT hypocalcemia, and severe acute hypercalcemia must be normalized medically before addressing underlying surgical causes.",
+        "Hyperkalemia produces peaked T waves and QRS widening rather than an isolated flat prolonged ST segment, and hypomagnesemia prolongs rather than shortens the QT interval."
+      ],
+      "visual_clues": [
+        "Panel A displays an elongated, flat ST segment stretching the QT interval well above 440 ms",
+        "Panel B displays a compressed ST segment/short QT interval with ST elevation and a positive J-wave notch"
+      ],
+      "visual_target": "Side-by-side comparison of prolonged-QT hypocalcemia (Panel A) vs. short-QT/J-wave hypercalcemia (Panel B)",
+      "joint_panels": [
+        "Panel A",
+        "Panel B"
+      ],
+      "image": "assets/display/e16-hypo-vs-hyper-ecg-pair-5f9c7c6cb1a4d9c6.webp",
+      "zoom_image": "assets/zoom/e16-hypo-vs-hyper-ecg-pair-5f9c7c6cb1a4d9c6.webp",
+      "original_image": "assets/originals/5f9c7c6cb1a4d9c6.png",
+      "original_filename": "Hypocalcemia vs Hypercalcemia ECG - Composite.png",
+      "citations": [
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 12
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 15
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 21
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 25
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E16 RLS slides, spoken transcript, reconciled Obsidian Detailed Notes, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Hypocalcemia vs. Hypercalcemia ECG Comparison",
+      "condition_overview": "Hypocalcemia prolongs the QT interval (>440 ms; IV calcium + Mg²⁺); hypercalcemia shortens QT and mimics STEMI (IV saline + calcitonin + IV bisphosphonate)."
+    },
+    {
+      "question_id": "q-e16-xlec-parathyroid-pouch-postop-calcitriol",
+      "source_group_id": "g-4df1c98917b0d5da4676",
+      "collection": "E16",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Synthesis (E1 + E16)",
+      "tested_concept": "3rd vs. 4th pharyngeal pouch parathyroid migration, iatrogenic post-thyroidectomy hypoparathyroidism, and calcitriol replacement",
+      "stem": "A 38-year-old woman develops permanent hypoparathyroidism after total thyroidectomy because her inferior parathyroid glands lay ectopically near the superior mediastinum. Which embryologic origin explains this variable location, and why must chronic replacement include calcitriol rather than vitamin D₃ alone?",
+      "options": [
+        "4th pharyngeal pouch co-migration; PTH is required for hepatic 25-hydroxylation",
+        "Thyroglossal duct descent from foramen cecum; PTH is required for skin 7-dehydrocholesterol cleavage",
+        "Neural crest migration with C-cells; PTH is required for intestinal bile-salt absorption",
+        "3rd pharyngeal pouch co-migration with thymus; PTH is required for renal 1α-hydroxylase"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Inferior parathyroid glands arise from the 3rd pharyngeal pouch alongside the thymus (explaining variable descent toward the mediastinum and combined thymic/parathyroid loss in DiGeorge syndrome), whereas superior glands arise from the 4th pouch. Step 2. Iatrogenic neck/thyroid surgery is the most common cause of hypoparathyroidism; without PTH to stimulate renal 1α-hydroxylase, conventional vitamin D₃ cannot be activated efficiently, so oral calcitriol (1,25-(OH)₂D) plus oral calcium is required.",
+      "choice_rationales": [
+        "The 4th pharyngeal pouch forms the superior (more anatomically consistent) parathyroids, and hepatic 25-hydroxylation is not the PTH-dependent activation step.",
+        "The thyroglossal duct from the foramen cecum carries the thyroid gland itself, and skin synthesis of cholecalciferol requires UVB light rather than PTH.",
+        "Neither parathyroid glands nor thyroid C-cells derive from neural crest (both are endodermal in this course), and PTH acts on renal 1α-hydroxylase rather than bile-salt absorption.",
+        "Correct. Inferior parathyroids co-migrate with the thymus from the 3rd pharyngeal pouch, and absent PTH impairs renal 1α-hydroxylase so calcitriol is needed to bypass failed renal activation."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E1 Endocrine Histology RLS.pdf",
+          "page": 36
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 15
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 16
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E1 and E16 RLS PDFs, transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Parathyroid Embryology & Post-Surgical Hypoparathyroidism",
+      "condition_overview": "Inferior parathyroids descend with the thymus (3rd pouch); post-thyroidectomy hypoparathyroidism requires oral calcitriol + calcium to bypass impaired renal 1α-hydroxylase."
+    },
+    {
+      "question_id": "q-e16-xlec-vdr-nuclear-vs-casr-gpcr",
+      "source_group_id": "g-1b8aa30fe3c449c7d410",
+      "collection": "E16",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Comparison (E2 + E3 + E16)",
+      "tested_concept": "Vitamin D receptor (nuclear transcription factor, VDDR-II high calcitriol) vs. CaSR (chief-cell/renal surface GPCR, FHH vs. activating mutation)",
+      "stem": "Patient A has rickets with markedly elevated serum calcitriol (1,25-(OH)₂D) and secondary hyperparathyroidism, whereas Patient B has mild autosomal-dominant hypercalcemia with low urinary calcium and nonsuppressed PTH. Which receptor defects distinguish Patient A from Patient B?",
+      "options": [
+        "Patient A: activating CaSR surface mutation; Patient B: hepatic CYP2R1 loss",
+        "Patient A: renal α-Klotho deficiency; Patient B: activating CaSR surface mutation",
+        "Patient A: nuclear VDR resistance (VDDR type II); Patient B: inactivating CaSR mutation (FHH)",
+        "Patient A: inactivating CaSR mutation; Patient B: nuclear VDR gain-of-function"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Calcitriol acts through the vitamin D receptor (VDR), a ligand-activated nuclear transcription factor in the steroid/thyroid superfamily; target-tissue VDR defects (vitamin D-dependent rickets type II) impair intestinal Ca²⁺ absorption despite markedly elevated calcitriol and compensatory secondary HPT. Step 2. By contrast, CaSR sits on parathyroid chief cells and renal TAL/DCT tubules; inactivating CaSR mutations blunt calcium sensing at both sites, causing familial hypocalciuric hypercalcemia (FHH).",
+      "choice_rationales": [
+        "Activating CaSR mutations cause hypocalcemia with suppressed PTH (not high calcitriol with rickets), and CYP2R1 loss lowers 25-OH-D and calcitriol.",
+        "Activating CaSR mutations heighten sensitivity to calcium and cause hypocalcemia with low PTH, not hypercalcemia.",
+        "Correct. VDR defects (VDDR type II) produce tissue resistance with high calcitriol and secondary HPT, whereas inactivating CaSR mutations produce mild hypercalcemia with hypocalciuria (FHH).",
+        "This swaps the two phenotypes: inactivating CaSR causes benign hypercalcemia (FHH), not pediatric rickets with high calcitriol."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E2 Introduction to Endocrine Physiology RLS.pdf",
+          "page": 14
+        },
+        {
+          "document": "E3 Hormones, Receptors and Cell Signalling RLS.pdf",
+          "page": 14
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 4
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 23
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E2, E3, and E16 RLS PDFs, transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Nuclear VDR Resistance vs. Surface CaSR Inactivation",
+      "condition_overview": "VDR is a steroid/thyroid-superfamily nuclear receptor (resistance → high calcitriol rickets); CaSR is a chief-cell/TAL/DCT surface receptor (inactivation → FHH, activation → hypocalcemia)."
+    },
+    {
+      "question_id": "q-e16-xlec-binding-protein-ph-parallel",
+      "source_group_id": "g-d91573c3a0f6d9483e38",
+      "collection": "E16",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Cross-Lecture Comparison (E2 + E16 + EX.7)",
+      "tested_concept": "Carrier-protein total-vs-free dissociation (CBG/TBG vs. hypoalbuminemia/myeloma) contrasted with respiratory alkalemia lowering true ionized Ca²⁺",
+      "stem": "Three patients have abnormal calcium or hormone panels: Patient 1 (pregnancy) has high total cortisol with normal free cortisol; Patient 2 (cirrhosis, albumin 2.1 g/dL) has total Ca²⁺ 7.7 mg/dL with no symptoms; Patient 3 (acute hyperventilation, pH 7.55) has normal total Ca²⁺ with perioral paresthesias and carpal spasm. Which patient has a true drop in biologically active free concentration?",
+      "options": [
+        "Patient 3, because alkalemia removes competing H⁺ from albumin and lowers ionized Ca²⁺",
+        "Patient 2, because cirrhosis lowers albumin and depletes active ionized Ca²⁺ equally",
+        "Patient 1, because estrogen-induced CBG sequesters cortisol and causes adrenal crisis",
+        "Patients 1 and 2, because total concentration governs feedback in both systems"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Just as pregnancy estrogen raises hepatic CBG/TBG and total cortisol/T₄ while leaving feedback-regulated free hormone normal (Patient 1), hypoalbuminemia lowers protein-bound total Ca²⁺ while leaving active ionized Ca²⁺ normal (Patient 2, pseudohypocalcemia). Step 2. By contrast, acute respiratory alkalemia (Patient 3) reduces H⁺ ions competing for negatively charged albumin-binding sites, increasing Ca²⁺ binding and genuinely lowering free ionized Ca²⁺—producing tetany despite normal total Ca²⁺.",
+      "choice_rationales": [
+        "Correct. Alkalemia frees negatively charged albumin sites normally occupied by H⁺, shifting free Ca²⁺ onto albumin and causing true symptomatic ionized hypocalcemia despite normal total Ca²⁺.",
+        "Cirrhosis-associated hypoalbuminemia lowers the ~41% protein-bound fraction (pseudohypocalcemia; corrected Ca = 7.7 + 0.8 × 1.9 = 9.2 mg/dL) without reducing biologically active ionized Ca²⁺.",
+        "Estrogen raises hepatic CBG and total cortisol, but intact HPA negative feedback maintains normal free cortisol without causing adrenal insufficiency.",
+        "Physiological feedback and tissue action depend on the free (ionized/unbound) fraction rather than total carrier-bound concentration in both hormone and calcium homeostasis."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E2 Introduction to Endocrine Physiology RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 7
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 8
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E2 and E16 RLS PDFs, transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Free vs. Bound Dissociation (CBG, Albumin & pH)",
+      "condition_overview": "Carrier-protein shifts (CBG/TBG, hypoalbuminemia, myeloma globulins) alter total levels without changing active free levels; alkalemia directly lowers free ionized Ca²⁺."
+    },
+    {
+      "question_id": "q-e16-xlec-drug-induced-calcium-disorders",
+      "source_group_id": "g-20f008db7c635c849bb8",
+      "collection": "E16",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "matching",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Comparison (E6 + E16 + EX.10)",
+      "tested_concept": "Medication-induced calcium disorders: lithium (CaSR/PTH), thiazides (renal Ca²⁺ reabsorption), calcium carbonate (milk-alkali), and IV MgSO₄ (CaSR suppression)",
+      "stem": "Four patients develop medication-associated calcium abnormalities: hydrochlorothiazide, chronic lithium, high-dose OTC calcium carbonate antacids, and IV magnesium sulfate. Which pairing accurately links the drug to its calcium mechanism?",
+      "options": [
+        "Hydrochlorothiazide: increases renal Ca²⁺ wasting causing hypocalcemia",
+        "Chronic lithium: alters CaSR set-point causing PTH-mediated hypercalcemia",
+        "Calcium carbonate antacids: causes metabolic acidosis with low PTH and hypocalcemia",
+        "IV magnesium sulfate: blocks parathyroid CaSR causing hypercalcemia"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Chronic lithium alters parathyroid calcium sensing, producing PTH-mediated hypercalcemia, whereas thiazide diuretics increase distal renal calcium reabsorption (non-PTH hypercalcemia—both should be avoided in hypercalcemia). Step 2. Excess calcium carbonate antacids cause milk-alkali (calcium-alkali) syndrome (hypercalcemia, metabolic alkalosis, and AKI), while high-dose IV magnesium sulfate activates CaSR to suppress PTH and cause hypocalcemia.",
+      "choice_rationales": [
+        "Thiazide diuretics increase (not waste) renal tubular Ca²⁺ reabsorption, predisposing to hypercalcemia rather than hypocalcemia.",
+        "Correct. Lithium shifts parathyroid CaSR calcium sensing upward, producing PTH-mediated hypercalcemia alongside its well-known thyroid and nephrogenic DI effects.",
+        "Excess calcium carbonate causes milk-alkali syndrome characterized by hypercalcemia, metabolic alkalosis (not acidosis), and acute kidney injury.",
+        "Excess magnesium activates (rather than blocks) parathyroid CaSR, falsely signaling high Ca²⁺ to suppress PTH and induce hypocalcemia."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 9
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 23
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 25
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E16 RLS PDF, spoken transcript, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Drug-Induced Calcium Disorders",
+      "condition_overview": "Lithium (PTH-mediated) and thiazides (↑renal Ca²⁺ uptake) raise Ca²⁺; calcium carbonate causes milk-alkali syndrome (hypercalcemia + metabolic alkalosis + AKI); IV MgSO₄ lowers Ca²⁺ via CaSR."
+    },
+    {
+      "question_id": "q-e16-xlec-non-pth-hypocalcemia-mechanisms",
+      "source_group_id": "g-ea0dba7febb508aacaec",
+      "collection": "E16",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Comparison (E9 + E16)",
+      "tested_concept": "Hungry bone syndrome vs. acute pancreatitis saponification vs. citrate transfusion chelation vs. tumor lysis PO₄³⁻ binding",
+      "stem": "A 57-year-old man develops severe hypocalcemia and hypophosphatemia 48 hours after parathyroidectomy for longstanding severe primary hyperparathyroidism despite an intact remaining parathyroid gland. Which mechanism best distinguishes his presentation from acute pancreatitis and massive blood transfusion?",
+      "options": [
+        "Rapid skeletal uptake of Ca²⁺ and PO₄³⁻ (hungry bone syndrome)",
+        "Intravascular Ca²⁺ chelation by anticoagulant citrate solutions",
+        "Peripancreatic saponification of Ca²⁺ with liberated free fatty acids",
+        "Release of intracellular nucleic acids and PO₄³⁻ from lysing tumor cells"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Following parathyroidectomy for severe longstanding hyperparathyroidism (or repair of severe rickets), sudden cessation of high-turnover resorption triggers avid bone remineralization—hungry bone syndrome—rapidly pulling both Ca²⁺ and PO₄³⁻ out of blood into the skeleton. Step 2. By contrast, massive transfusion lowers ionized Ca²⁺ via citrate chelation, acute pancreatitis via fatty-acid saponification, and tumor lysis syndrome via massive PO₄³⁻ release (where asymptomatic hypocalcemia is not treated with IV Ca²⁺).",
+      "choice_rationales": [
+        "Correct. Hungry bone syndrome causes brisk skeletal influx of both Ca²⁺ and PO₄³⁻ (producing hypocalcemia with hypophosphatemia) after parathyroidectomy for severe hyperparathyroidism.",
+        "Citrate chelation explains hypocalcemia during massive blood product transfusion rather than post-parathyroidectomy hypocalcemia with hypophosphatemia.",
+        "Saponification (insoluble calcium-fatty acid salt formation) explains hypocalcemia in severe acute pancreatitis rather than post-parathyroidectomy bone remineralization.",
+        "Intracellular PO₄³⁻/K⁺/uric acid release defines tumor lysis syndrome after chemotherapy, which features severe hyperphosphatemia rather than hypophosphatemia."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 9
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 16
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 17
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E16 RLS PDF, spoken transcript, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Hungry Bone Syndrome vs. Other Acute Hypocalcemias",
+      "condition_overview": "Non-PTH-deficiency acute hypocalcemias include hungry bone syndrome (↓Ca²⁺, ↓PO₄³⁻), citrate chelation (massive transfusion), fatty-acid saponification (pancreatitis), and tumor lysis (↑PO₄³⁻)."
+    },
+    {
       "question_id": "q-ex1-adrenal-dual-embryology",
       "source_id": "s-3ab627792e48107e2101",
       "source_group_id": "g-3ab627792e48107e2101",

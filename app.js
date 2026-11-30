@@ -1,18 +1,16 @@
 import {LEGACY_KEY,SUPPLEMENTARY_KEY,splitLegacyProgress,mergeSupplementaryProgress} from './progress-migration.js';
 import {empty,filtered,session,item,ordered,see,answer,override,totals,canReveal,validateImport,reconcileFlags,defaultSettings,normalizeSettings,sessionSize,sortLectureIds,caseSession,allCasesSession,combinedSession,CONTENT_CATEGORIES,STUDY_SKILLS,FILTER_KINDS,normalizeFilterList,effectiveFilters,studySkillStats,distinctClues} from './engine.js';
-import {BANKS,PHARMACOLOGY,STUDY_SECTIONS,CLINICAL_CASES,COMBINED,NOTEBOOK,EXAM_SCOPE_KEY,EXAM_SCOPES,inferExamBlock,resolveExamScope,matchesExamScope,resolveBankConfig} from './bank-config.js';
-import {normalizeNotebookDecks,flattenNotebookDecks} from './notebook.js';
+import {BANKS,PHARMACOLOGY,STUDY_SECTIONS,CLINICAL_CASES,COMBINED,EXAM_SCOPE_KEY,EXAM_SCOPES,inferExamBlock,resolveExamScope,matchesExamScope,resolveBankConfig} from './bank-config.js';
 const query=new URLSearchParams(window.location.search);
 const CONFIG=resolveBankConfig(window.location.search);
 const thirdPartyLink=CONFIG.id==='pathology'&&(query.get('bank')==='supplementary'||query.get('origin')==='third_party');
 const sourceTypes=[['all','All sources'],['lecture','Lecture'],['third_party','3rd Party']];
 const caseMode=CONFIG===CLINICAL_CASES;
 const combinedMode=CONFIG===COMBINED;
-const notebookMode=CONFIG===NOTEBOOK;
 const sectionLabels=Object.fromEntries(STUDY_SECTIONS.map(section=>[section.id,section.label]));
 const combinedLengths=['10','20','40','all','endless'];
 const combinedFilters=[['unseen','Unseen sources'],['incorrect','Previously incorrect'],['marked','Marked for review']];
-let allBank=[],allCases=[],allNotebookDecks=[],allCountsPayload=null,cases=[],retired=[];
+let allBank=[],allCases=[],allCountsPayload=null,cases=[],retired=[];
 let examScope=resolveExamScope(window.location.search,(()=>{try{return localStorage.getItem(EXAM_SCOPE_KEY);}catch{return null;}})());
 const KEY=CONFIG.progressKey, PREF_KEY=CONFIG.preferencesKey, $=s=>document.querySelector(s), esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let bank=[],bankVersion,manifest,manifestRequest,coverageRequest,remediation=null,coverage={lectures:{}},p=empty(),screen='home',zoom=1,original=false,imageTone='normal',settings=defaultSettings();
@@ -85,7 +83,7 @@ function withExamParam(href,scope=examScope){
     const sep=href.includes('?')?'&':'?';
     return `${href}${sep}exam=${encodeURIComponent(scope)}`;
 }
-const navigation=[...STUDY_SECTIONS,{id:COMBINED.id,label:'Combined',href:COMBINED.homeUrl},{id:NOTEBOOK.id,label:'Notebook',href:NOTEBOOK.homeUrl}];
+const navigation=[...STUDY_SECTIONS,{id:COMBINED.id,label:'Combined',href:COMBINED.homeUrl}];
 const bankSwitch=$('#bank-switch');
 bankSwitch.innerHTML=navigation.map(option=>`<a href="${withExamParam(option.href)}" data-nav-bank="${option.id}" data-base-href="${option.href}" ${option.id===CONFIG.id?'aria-current="page"':''}>${option.label}</a>`).join('');
 function syncNavExamLinks(){
@@ -131,13 +129,6 @@ function renderNavCounts(){
         if(totalAll>0){combLink.classList.remove('tab-empty');combLink.insertAdjacentHTML('beforeend',` <span class="tab-count">${totalAll}</span>`);}
         else combLink.classList.add('tab-empty');
     }
-    const nbLink=document.querySelector('#bank-switch a[data-nav-bank="notebook"]');
-    if(nbLink){
-        nbLink.querySelector('.tab-count')?.remove();
-        const nbCount=typeof countsMap.notebook==='number'?countsMap.notebook:(notebookMode?bank.length:0);
-        if(nbCount>0){nbLink.classList.remove('tab-empty');nbLink.insertAdjacentHTML('beforeend',` <span class="tab-count">${nbCount}</span>`);}
-        else nbLink.classList.add('tab-empty');
-    }
     requestAnimationFrame(revealActiveBankTab);
 }
 function applyExamScope(nextScope,{reRender=true,updateUrl=true}={}){
@@ -149,11 +140,10 @@ function applyExamScope(nextScope,{reRender=true,updateUrl=true}={}){
         url.searchParams.set('exam',examScope);
         window.history.replaceState(null,'',url);
     }
-    notebookDecks=allNotebookDecks.filter(d=>matchesExamScope(d,examScope));
     bank=allBank.filter(q=>matchesExamScope(q,examScope));
     const scopedIds=new Set(bank.map(q=>q.question_id));
     cases=allCases.filter(c=>c.question_ids.every(id=>scopedIds.has(id)));
-    if(!notebookMode&&Array.isArray(settings.collection)){
+    if(Array.isArray(settings.collection)){
         const kept=settings.collection.filter(id=>bank.some(q=>q.collection===id));
         settings.collection=kept.length?kept:'all';
     }
@@ -186,7 +176,6 @@ if(typeof IntersectionObserver!=='undefined'&&!(typeof CSS!=='undefined'&&CSS.su
     }
 }
 if(caseMode)$('#home').textContent='Cases';
-if(notebookMode){$('#home').textContent='Notebook';const rev=$('#review');if(rev)rev.hidden=true;}
 function toast(t){$('#toast').textContent=t;$('#toast').style.display='block';clearTimeout(timer);timer=setTimeout(()=>$('#toast').style.display='none',4500);}
 function save(){if(storageLocked)return;try{localStorage.setItem(KEY,JSON.stringify(p));}catch{toast('Progress could not be saved. Export it before leaving.');}}
 function saveSettings(){try{localStorage.setItem(PREF_KEY,JSON.stringify({schema_version:1,...settings}));}catch{toast('Menu preferences could not be saved.');}}
@@ -590,75 +579,7 @@ function combinedHome() {
     });
 }
 
-let notebookDecks=[];
-function notebookHome(){
-    screen='home';
-    setPageTitle('');
-    const decks=notebookDecks;
-    const totalQs=bank.length;
-    const answeredTotal=bank.filter(q=>p.questions[q.question_id]?.times_answered>0).length;
-    const missedPool=bank.filter(q=>p.questions[q.question_id]?.last_correct===false);
-    const startNotebookPool=async (pool,mode)=>{
-        if(!pool.length)return;
-        if(p.session&&!p.session.complete&&!(await confirmDialog('Start a new session?','Your scored progress is kept, but the unfinished session will be replaced.','Start session')))return;
-        p.session=session(pool,mode==='exam'?'exam':'learn','all');
-        save();resetZoom();window.scrollTo({top:0,left:0,behavior:'instant'});quiz();window.scrollTo({top:0,left:0,behavior:'instant'});
-    };
-    root.innerHTML=`<section class="summary notebook-hub">
-        <p class="eyebrow">${esc(CONFIG.eyebrow)}</p>
-        <h1>Notebook Review Decks</h1>
-        <p class="muted">${esc(CONFIG.description)}</p>
-        <div class="stats mt">
-            <div class="card stat"><strong>${decks.length}</strong><span>${decks.length===1?'Built-in deck':'Built-in decks'}</span></div>
-            <div class="card stat"><strong>${totalQs}</strong><span>${totalQs===1?'Question':'Questions'}</span></div>
-            <div class="card stat"><strong>${answeredTotal}/${totalQs}</strong><span>Answered</span></div>
-        </div>
-        ${totalQs?`<div class="row mt">
-            ${p.session&&!p.session.complete?'<button type="button" id="nb-resume" class="primary">Resume saved session</button>':''}
-            <button type="button" id="nb-all-learn" class="${p.session&&!p.session.complete?'':'primary'}">Practice All · Learn (${totalQs})</button>
-            <button type="button" id="nb-all-exam">Practice All · Exam (${totalQs})</button>
-            ${missedPool.length?`<button type="button" id="nb-missed-learn" class="pill-btn">Review Missed (${missedPool.length})</button>`:''}
-        </div>`:''}
-
-        <div class="card mt">
-            <div class="row spread">
-                <div><h2 class="no-margin">Built-In Decks</h2><p class="fine no-margin">${decks.length} ${decks.length===1?'deck':'decks'} · ${totalQs} ${totalQs===1?'question':'questions'} ready offline</p></div>
-            </div>
-            ${decks.length?`<div class="nb-deck-list mt">${decks.map(deck=>{
-                const n=deck.questions.length;
-                const answered=deck.questions.filter(q=>p.questions[q.question_id]?.times_answered>0).length;
-                const correct=deck.questions.filter(q=>p.questions[q.question_id]?.last_correct===true).length;
-                const doneTag=answered===n&&n>0?' <span class="tag tag-done">Completed</span>':'';
-                const progressText=answered?`${answered}/${n} answered · ${correct}/${answered} right on last try`:`0/${n} answered`;
-                return `<article class="nb-deck-card">
-                    <div class="nb-card-body">
-                        <span class="tag">${esc(deck.collection||'Notebook')}</span>${doneTag}
-                        <h3 class="nb-card-title">${esc(deck.title)}</h3>
-                        ${deck.description?`<p class="nb-card-desc">${esc(deck.description)}</p>`:''}
-                        <p class="fine no-margin">${n} ${n===1?'question':'questions'} · ${progressText}</p>
-                    </div>
-                    <div class="row">
-                        <button type="button" class="primary" data-nb-start="${esc(deck.id)}" data-nb-mode="learn">Learn</button>
-                        <button type="button" data-nb-start="${esc(deck.id)}" data-nb-mode="exam">Exam</button>
-                    </div>
-                </article>`;
-            }).join('')}</div>`:`<p class="muted mt">No ${esc(EXAM_SCOPES.find(s=>s.id===examScope)?.label||'')} Notebook decks are loaded yet.</p>${allNotebookDecks.length?`<div class="row mt"><button type="button" id="nb-show-q1" class="primary">Switch to Quiz 1 (${allNotebookDecks.filter(d=>matchesExamScope(d,'quiz1')).reduce((s,d)=>s+d.questions.length,0)} Qs)</button><button type="button" id="nb-show-all">Show All</button></div>`:''}`}
-        </div>
-    </section>`;
-
-    bind('nb-resume',()=>{resetZoom();quiz();window.scrollTo({top:0,left:0,behavior:'instant'});});
-    bind('nb-all-learn',()=>startNotebookPool(bank,'learn'));
-    bind('nb-all-exam',()=>startNotebookPool(bank,'exam'));
-    bind('nb-missed-learn',()=>startNotebookPool(missedPool,'learn'));
-    bind('nb-show-q1',()=>applyExamScope('quiz1'));
-    bind('nb-show-all',()=>applyExamScope('all'));
-    root.querySelectorAll('[data-nb-start]').forEach(btn=>btn.onclick=()=>{
-        const deck=decks.find(d=>d.id===btn.dataset.nbStart);
-        if(deck?.questions?.length)startNotebookPool(deck.questions,btn.dataset.nbMode);
-    });
-}
-
-function home(){if(notebookMode)return notebookHome();if(caseMode)return caseHome();if(combinedMode)return combinedHome();screen='home';setPageTitle('');if(!bank.length){root.innerHTML=`<section class="summary"><p class="eyebrow">${esc(CONFIG.eyebrow)}</p><h1>${esc(CONFIG.title)}</h1><div class="card mt"><h2>Coming soon</h2><p class="muted">${esc(CONFIG.description)}</p><p class="mt"><a href="?bank=physiology" class="button primary">Practice Physiology</a> <a href="?bank=pathology" class="button">Practice Pathology</a></p></div></section>`;return;}const gp=withGlobalSeen(p),pool=filtered(bank,gp,settings),scopePool=filtered(bank,gp,{...settings,filter:'all'}),seen=scopePool.filter(q=>gp.groups[q.source_group_id]?.times_seen).length,unseen=filtered(bank,gp,{...settings,filter:'unseen'}).length,missed=filtered(bank,gp,{...settings,filter:'incorrect'}).length,lectures=sortLectureIds(bank.filter(q=>q.source_origin==='lecture').map(q=>q.collection)),chosenLectures=settings.collection==='all'?lectures:settings.collection,categories=CONTENT_CATEGORIES,chosenCategories=settings.category==='all'?categories:(Array.isArray(settings.category)?settings.category:[settings.category]),lectureFiltered=settings.filter!=='all'||settings.origin!=='all'||(settings.category!=='all'&&chosenCategories.length<categories.length)||settings.skill!=='all',count=sessionSize(pool.length,settings.length),weakest=weakestSkillInfo();
+function home(){if(caseMode)return caseHome();if(combinedMode)return combinedHome();screen='home';setPageTitle('');if(!bank.length){root.innerHTML=`<section class="summary"><p class="eyebrow">${esc(CONFIG.eyebrow)}</p><h1>${esc(CONFIG.title)}</h1><div class="card mt"><h2>Coming soon</h2><p class="muted">${esc(CONFIG.description)}</p><p class="mt"><a href="?bank=physiology" class="button primary">Practice Physiology</a> <a href="?bank=pathology" class="button">Practice Pathology</a></p></div></section>`;return;}const gp=withGlobalSeen(p),pool=filtered(bank,gp,settings),scopePool=filtered(bank,gp,{...settings,filter:'all'}),seen=scopePool.filter(q=>gp.groups[q.source_group_id]?.times_seen).length,unseen=filtered(bank,gp,{...settings,filter:'unseen'}).length,missed=filtered(bank,gp,{...settings,filter:'incorrect'}).length,lectures=sortLectureIds(bank.filter(q=>q.source_origin==='lecture').map(q=>q.collection)),chosenLectures=settings.collection==='all'?lectures:settings.collection,categories=CONTENT_CATEGORIES,chosenCategories=settings.category==='all'?categories:(Array.isArray(settings.category)?settings.category:[settings.category]),lectureFiltered=settings.filter!=='all'||settings.origin!=='all'||(settings.category!=='all'&&chosenCategories.length<categories.length)||settings.skill!=='all',count=sessionSize(pool.length,settings.length),weakest=weakestSkillInfo();
  root.innerHTML=`<section class="hero"><div class="intro"><p class="eyebrow">${esc(CONFIG.eyebrow)}</p><h1>Look closely.<br>Learn what matters.</h1><p class="muted">${esc(CONFIG.description)} ${bank.some(q=>q.visual_kind==='text')?'Every visual question starts with the image.':'Every question starts with the image.'}</p><div class="stats"><div class="card stat"><strong>${scopePool.length}</strong><span>${scopePool.length===bank.length?'Verified questions':'Selected questions'}</span></div><div class="card stat"><strong>${new Set(scopePool.map(q=>q.source_group_id)).size}</strong><span>Source groups</span></div><div class="card stat"><strong>${missed}</strong><span>To revisit</span></div></div><span class="tag">${seen} / ${scopePool.length} from seen sources · ${unseen} unseen</span>${weakest?`<p class="mt"><button id="drill-weakest" class="quiet">Drill weakest skill: ${esc(weakest.label)} (${weakest.pct}%)</button></p>`:''}<p class="fine mt">Reviewed images from the selected Endocrine collection. See coverage below for included topics and remaining gaps. Related questions share source history.</p></div><div class="card practice-panel"><p class="eyebrow">Make this session yours</p><h2>Choose your practice</h2><fieldset class="box-group"><legend>Mode</legend><div class="mode-boxes">${[['learn','Learn','Feedback after each answer'],['exam','Exam','Feedback at the end']].map(([value,title,description])=>`<label class="select-box"><input type="radio" name="mode" value="${value}" aria-label="${title}" ${settings.mode===value?'checked':''}><span class="box-face"><strong>${title}</strong><small>${description}</small></span></label>`).join('')}</div></fieldset><fieldset class="box-group"><legend>Session length</legend><div class="length-boxes">${[['10','10','10 questions'],['20','20','20 questions'],['40','40','40 questions'],['all','All available','All available'],['endless','Endless','Endless practice']].map(([value,title,label])=>`<label class="select-box ${value==='all'||value==='endless'?'wide':''}"><input type="radio" name="length" value="${value}" aria-label="${label}" ${settings.length===value?'checked':''}><span class="box-face"><strong>${title}</strong></span></label>`).join('')}</div></fieldset>${(()=>{
     const coreLectures=lectures.filter(id=>!id.startsWith('EX.'));
     const exLectures=lectures.filter(id=>id.startsWith('EX.'));
@@ -1297,35 +1218,22 @@ function combinedSettings(saved){
 }
 
 try{
- let b,rem=null;
- if(notebookMode){
-    const rawDecks=await fetchData(CONFIG,'decks');
-    allNotebookDecks=normalizeNotebookDecks(rawDecks);
-    b={questions:flattenNotebookDecks(allNotebookDecks),cases:[],retired_questions:[],bank_version:'notebook-builtin'};
- }else{
-    [b,rem]=await Promise.all([
-        combinedMode?loadCombined():fetchData(CONFIG,'question-bank'),
-        caseMode||combinedMode?null:fetchData(CONFIG,'flag-remediation').catch(()=>null),
-    ]);
- }
+ const [b,rem]=await Promise.all([
+    combinedMode?loadCombined():fetchData(CONFIG,'question-bank'),
+    caseMode||combinedMode?null:fetchData(CONFIG,'flag-remediation').catch(()=>null),
+ ]);
  document.title=CONFIG.title;document.querySelector('.brand-sub').textContent=CONFIG.brand;document.querySelector('.brand').href=withExamParam(CONFIG.homeUrl,examScope);const footerTitle=document.querySelector('#footer-title');if(footerTitle)footerTitle.textContent=CONFIG.footer;remediation=rem;allBank=b.questions;allCases=b.cases||[];retired=b.retired_questions||[];bankVersion=DATA_VERSION==='dev'?b.bank_version:DATA_VERSION;
  byId=Object.fromEntries(allBank.map(q=>[q.question_id,q]));
  allCases=allCases.filter(c=>Array.isArray(c.question_ids)&&c.question_ids.length&&c.question_ids.every(id=>byId[id]));
  if(combinedMode)settings=combinedSettings();else if(caseMode)settings={...defaultSettings(),mode:'exam'};
- if(!notebookMode){try{const saved=JSON.parse(localStorage.getItem(PREF_KEY)||'null');if(saved?.schema_version===1)settings=combinedMode?combinedSettings(saved):normalizeSettings(saved,allBank);}catch{toast('Saved menu preferences could not be loaded.');}}
+ try{const saved=JSON.parse(localStorage.getItem(PREF_KEY)||'null');if(saved?.schema_version===1)settings=combinedMode?combinedSettings(saved):normalizeSettings(saved,allBank);}catch{toast('Saved menu preferences could not be loaded.');}
  if(thirdPartyLink)settings={...settings,origin:'third_party',collection:'all',category:'all',filter:'all',skill:'all'};
  try{
     const raw=localStorage.getItem(KEY);
     const oldSupplementary=CONFIG.id==='pathology'?localStorage.getItem(SUPPLEMENTARY_KEY):null;
     if(raw){
-        if(notebookMode){
-            const parsed=JSON.parse(raw);
-            p=parsed?.schema_version===1?parsed:empty();
-            if(p.session&&!p.session.items.every(it=>byId[it.id]))p.session=null;
-        }else{
-            p=validateImport(JSON.parse(raw),allBank,caseMode?allCases:[],retired);
-        }
-    }else if(!caseMode&&!combinedMode&&!notebookMode){
+        p=validateImport(JSON.parse(raw),allBank,caseMode?allCases:[],retired);
+    }else if(!caseMode&&!combinedMode){
         const previous=localStorage.getItem(LEGACY_KEY);
         const legacyBank=oldSupplementary?allBank.filter(q=>q.source_origin==='lecture'):allBank;
         if(previous)p=splitLegacyProgress(JSON.parse(previous),legacyBank,(await getManifest()).sources);
@@ -1339,7 +1247,7 @@ try{
     reconcileFlags(p,remediation);save();
  }catch{storageLocked=true;toast('Saved data could not be loaded. Export or reset it before saving new progress.');}
  applyExamScope(examScope,{reRender:false,updateUrl:false});
- const buildCountsFromBanks=(sectionQuestionsMap,nbDecks)=>{
+ const buildCountsFromBanks=sectionQuestionsMap=>{
     const byScope={quiz1:{total:0},quiz2:{total:0},all:{total:0}};
     for(const sec of STUDY_SECTIONS){
         const qs=sectionQuestionsMap[sec.id]||[];
@@ -1348,32 +1256,19 @@ try{
         byScope.quiz1[sec.id]=q1;byScope.quiz2[sec.id]=q2;byScope.all[sec.id]=qs.length;
         byScope.quiz1.total+=q1;byScope.quiz2.total+=q2;byScope.all.total+=qs.length;
     }
-    const nbQ1=nbDecks.filter(d=>inferExamBlock(d)==='quiz1').reduce((s,d)=>s+d.questions.length,0);
-    const nbQ2=nbDecks.filter(d=>inferExamBlock(d)==='quiz2').reduce((s,d)=>s+d.questions.length,0);
-    byScope.quiz1.notebook=nbQ1;byScope.quiz2.notebook=nbQ2;byScope.all.notebook=nbQ1+nbQ2;
     return {...byScope.all,by_scope:byScope};
  };
  if(combinedMode){
     const secMap=Object.fromEntries(STUDY_SECTIONS.map(sec=>[sec.id,allBank.filter(q=>q.studySection===sec.id)]));
-    fetchData(NOTEBOOK,'decks').then(d=>{
-        allCountsPayload=buildCountsFromBanks(secMap,normalizeNotebookDecks(d));
-        renderNavCounts();
-    }).catch(()=>{
-        allCountsPayload=buildCountsFromBanks(secMap,[]);
-        renderNavCounts();
-    });
+    allCountsPayload=buildCountsFromBanks(secMap);
+    renderNavCounts();
  }else{
     fetch(`./data/section-counts.json?v=${DATA_VERSION}`).then(r=>r.ok?r.json():Promise.reject()).then(payload=>{
         allCountsPayload=payload;
         renderNavCounts();
     }).catch(()=>{
-        Promise.all([
-            ...STUDY_SECTIONS.map(sec=>fetchData(sec,'question-bank').then(d=>[sec.id,d?.questions||[]]).catch(()=>[sec.id,[]])),
-            fetchData(NOTEBOOK,'decks').then(d=>['__nb__',normalizeNotebookDecks(d)]).catch(()=>['__nb__',[]]),
-        ]).then(entries=>{
-            const nbDecks=entries.find(([k])=>k==='__nb__')?.[1]||[];
-            const secMap=Object.fromEntries(entries.filter(([k])=>k!=='__nb__'));
-            allCountsPayload=buildCountsFromBanks(secMap,nbDecks);
+        Promise.all(STUDY_SECTIONS.map(sec=>fetchData(sec,'question-bank').then(d=>[sec.id,d?.questions||[]]).catch(()=>[sec.id,[]]))).then(entries=>{
+            allCountsPayload=buildCountsFromBanks(Object.fromEntries(entries));
             renderNavCounts();
         });
     });

@@ -1037,23 +1037,6 @@ dialog img { max-width: 100%; max-height: 75vh; object-fit: contain; }
 .report-list { font-size: 13px; line-height: 1.6; }
 .report-list a { color: var(--green); }
 
-/* Built-in Notebook Review Decks */
-.notebook-hub { max-width: 920px; }
-.nb-deck-list { display: grid; gap: 14px; }
-.nb-deck-card {
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  padding: 18px 20px;
-  background: var(--surface-soft);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 16px;
-  flex-wrap: wrap;
-}
-.nb-card-body { flex: 1 1 320px; min-width: 0; }
-.nb-card-title { margin: 6px 0 6px; font-size: 17px; color: var(--ink-strong); }
-.nb-card-desc { margin: 0 0 8px; font-size: 14px; line-height: 1.5; color: var(--muted); }
 .sr-only:where(:not(:focus-within, :active)) {
   position: absolute !important;
   width: 1px !important;

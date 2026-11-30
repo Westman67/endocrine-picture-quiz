@@ -5,6 +5,377 @@
   "release_status": "ready",
   "questions": [
     {
+      "question_id": "q-xlec-comprehensive-5",
+      "source_group_id": "g-07995c1d6b3f4e33d8b2",
+      "collection": "E6",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Cross-Lecture Comparison (E4 + E6)",
+      "tested_concept": "GnRH antagonist (degarelix) vs. agonist (leuprolide) flare",
+      "stem": "A 68-year-old man with painful vertebral bone metastases from prostate cancer requires immediate chemical castration without risking a transient testosterone surge that could worsen spinal cord compression. Which GnRH analog and mechanism should be chosen?",
+      "options": [
+        "Degarelix: competitive GnRH antagonism drops testosterone ~96% by day 3 without flare",
+        "Depot leuprolide because continuous GnRH superagonism blocks LH/FSH within 24 hours without any surge",
+        "Pulsatile gonadorelin pump because rhythmic hourly GnRH administration desensitizes pituitary gonadotropes",
+        "Oral abiraterone monotherapy because blocking adrenal CYP17A1 eliminates testicular testosterone without GnRH blockade"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Continuous GnRH superagonists (such as leuprolide) initially overstimulate pituitary gonadotropes, causing a ~65% testosterone flare during the first 3 days before receptor downregulation achieves castration by ~4 weeks. Step 2. GnRH antagonists (such as degarelix) competitively block pituitary GnRH receptors immediately, dropping testosterone ~96% by day 3 with zero initial flare—protecting against spinal cord compression.",
+      "choice_rationales": [
+        "Correct: degarelix is a competitive GnRH antagonist that lowers serum testosterone ~96% by day 3 without an initial flare.",
+        "Incorrect: continuous leuprolide causes an initial ~65% testosterone flare over the first 3 days before receptor desensitization occurs, risking cord compression in spinal metastases.",
+        "Incorrect: pulsatile gonadorelin mimics physiologic hypothalamic pulses to stimulate (not suppress) LH/FSH and is used for hypothalamic infertility.",
+        "Incorrect: abiraterone inhibits CYP17A1 (requiring glucocorticoid replacement) to block residual adrenal androgens in castration-resistant prostate cancer alongside GnRH suppression."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 16
+        },
+        {
+          "document": "E4 Physiology of the Hypothalamus and Pituitary RLS.pdf",
+          "page": 13
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "GnRH antagonist (degarelix) vs. agonist (leuprolide) flare",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-comprehensive-8",
+      "source_group_id": "g-65111d5a77f5f84221b7",
+      "collection": "E6",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Cross-Lecture Synthesis (E6 + E7)",
+      "tested_concept": "Postoperative triphasic DI/SIADH response and DDAVP safety",
+      "stem": "Two days after transsphenoidal resection of a craniopharyngioma, a boy develops dilute polyuria and rising serum Na⁺ (150 mmol/L). Why should clinicians avoid giving long-acting desmopressin (DDAVP) during this early postoperative phase?",
+      "options": [
+        "Long-acting DDAVP causes severe V₁a-mediated coronary and cerebral vasospasm",
+        "Intraoperative corticosteroids block renal aquaporin-2 channels so DDAVP has zero antidiuretic effect",
+        "Long-acting DDAVP permanently prevents hypothalamic magnocellular regeneration in Phase 3",
+        "Abrupt Phase 2 SIADH from necrotic neuron AVP leak risks severe hyponatremia"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Pituitary stalk manipulation classically produces a triphasic response: Phase 1 (0.5–2 d DI from edema), Phase 2 (1–10 d SIADH from uncontrolled AVP release by degenerating necrotic neurons), and Phase 3 (permanent DI if >80–90% of neurons are lost). Step 2. Administering long-acting DDAVP during Phase 1 risks overlapping with abrupt endogenous AVP release in Phase 2, causing dangerous dilutional hyponatremia.",
+      "choice_rationales": [
+        "Incorrect: long-acting DDAVP's D-Arg⁸ substitution confers >1000:1 V₂ selectivity with minimal V₁a vasoconstriction or coronary/cerebral vasospasm.",
+        "Incorrect: DDAVP robustly activates V₂/AQP2 channels postoperatively—its hazard in Phase 1 is excessive antidiuresis if Phase 2 SIADH begins abruptly.",
+        "Incorrect: DDAVP acts on renal collecting-duct V₂ receptors and does not prevent hypothalamic neuron survival.",
+        "Correct: early long-acting DDAVP can overlap with Phase 2 SIADH (uncontrolled AVP release from necrotic neurons), precipitating severe hyponatremia."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E7 Posterior Pituitary Hormones RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 25
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Postoperative triphasic DI/SIADH response and DDAVP safety",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-comprehensive-9",
+      "source_group_id": "g-033fdaa2c5c156fe7293",
+      "collection": "E6",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Cross-Lecture Synthesis (E6 + E8)",
+      "tested_concept": "Laron syndrome GH receptor resistance and mecasermin",
+      "stem": "An 8-year-old boy with severe proportionate short stature has markedly elevated serum GH, undetectable serum IGF-1, and zero growth response to recombinant human GH (somatropin) injections. Which diagnosis and targeted therapy best fit his laboratory profile?",
+      "options": [
+        "Laron syndrome (GH receptor defect); treat with recombinant IGF-1 (mecasermin)",
+        "Pituitary dwarfism; increase recombinant somatropin dose while monitoring random GH",
+        "Congenital hypothyroidism; treat with pegvisomant to unblock hepatic IGF-1 synthesis",
+        "Acromegaly; treat with depot octreotide to normalize circulating IGF-1 levels"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. High circulating GH coupled with very low IGF-1 and failure to respond to exogenous GH defines target-tissue GH receptor resistance (Laron dwarfism), where loss of IGF-1 removes negative feedback on hypothalamic somatostatin/GHRH. Step 2. Bypassing the defective GH receptor with recombinant IGF-1 (mecasermin) partially restores linear growth (though incomplete without GH's direct dual-effector recruitment of prechondrocytes).",
+      "choice_rationales": [
+        "Correct: high GH with very low IGF-1 and GH resistance defines Laron syndrome, treated by bypassing the receptor with recombinant IGF-1 (mecasermin).",
+        "Incorrect: pituitary dwarfism presents with LOW GH and low IGF-1 and responds briskly to somatropin, whereas this boy has elevated GH and GH resistance.",
+        "Incorrect: pegvisomant is a GH receptor antagonist used to treat GH excess (acromegaly), which would worsen growth failure in a child.",
+        "Incorrect: acromegaly causes GH and IGF-1 excess after epiphyseal closure rather than childhood short stature with undetectable IGF-1."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 21
+        },
+        {
+          "document": "E8 Physiology of Growth Hormone and Prolactin RLS.pdf",
+          "page": 20
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Laron syndrome GH receptor resistance and mecasermin",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-comprehensive-10",
+      "source_group_id": "g-6c6514ac899bf09247af",
+      "collection": "E6",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Synthesis (E5 + E6 + E8)",
+      "tested_concept": "Pegvisomant GHR antagonist mechanism and tumor surveillance",
+      "stem": "A 55-year-old man with acromegaly who failed surgery and somatostatin analogs is started on pegvisomant, normalizing his serum IGF-1 and improving soft-tissue swelling. Which monitoring caveat reflects pegvisomant's exact mechanism of action?",
+      "options": [
+        "Pegvisomant permanently shrinks somatotroph adenomas by binding pituitary D₂ receptors outside the blood-brain barrier",
+        "Pegvisomant blocks peripheral GH receptors without shrinking tumors; continue MRI monitoring",
+        "Pegvisomant suppresses pancreatic insulin secretion more potently than GH, causing immediate ketoacidosis",
+        "Pegvisomant lowers both circulating GH and IGF-1 to zero by inhibiting hypothalamic GHRH synthesis"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Pegvisomant is a mutated, PEGylated GH receptor antagonist that blocks peripheral GH signaling (lowering hepatic IGF-1) while prolonging its own half-life by reducing renal/hepatic clearance. Step 2. Because it blocks peripheral receptors rather than directly shrinking the pituitary adenoma (and reduced IGF-1 removes negative feedback), clinicians must follow IGF-1 and monitor pituitary tumor size on MRI.",
+      "choice_rationales": [
+        "Incorrect: D₂ receptor agonism outside the blood-brain barrier describes cabergoline/bromocriptine for prolactinomas, not pegvisomant.",
+        "Correct: pegvisomant blocks peripheral GH receptors to normalize IGF-1 without directly suppressing pituitary tumor growth or GH secretion, so MRI surveillance continues.",
+        "Incorrect: somatostatin analogs (octreotide/lanreotide) inhibit GH more potently than insulin; pegvisomant is a selective GH receptor antagonist.",
+        "Incorrect: pegvisomant blocks peripheral GH receptors and actually removes IGF-1 feedback rather than suppressing hypothalamic GHRH or pituitary GH secretion."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 22
+        },
+        {
+          "document": "E8 Physiology of Growth Hormone and Prolactin RLS.pdf",
+          "page": 16
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Pegvisomant GHR antagonist mechanism and tumor surveillance",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-clinical-vignettes-3",
+      "source_group_id": "g-63215f96dd18d9a66559",
+      "collection": "E6",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Synthesis (E4 + E6 + E9)",
+      "tested_concept": "Antipsychotic D₂ blockade hyperprolactinemia and GnRH suppression",
+      "stem": "A 28-year-old woman taking risperidone for schizoaffective disorder develops galactorrhea, 6 months of amenorrhea, serum prolactin of 95 ng/mL, normal TSH, and a normal pituitary MRI. What is the initiating mechanism behind her amenorrhea?",
+      "options": [
+        "Direct risperidone blockade of ovarian FSH receptors halting follicular estradiol synthesis",
+        "Risperidone stimulates hypothalamic TRH excess, enlarging the pituitary stalk and ablating gonadotropes",
+        "Pituitary D₂ blockade elevates prolactin, which suppresses kisspeptin and GnRH",
+        "Risperidone directly destroys hypothalamic magnocellular neurons, eliminating pulsatile oxytocin"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Dopamine-blocking antipsychotics (risperidone, haloperidol) block anterior pituitary D₂ receptors, removing tonic tuberoinfundibular dopamine (PIH) inhibition so lactotrophs hypersecrete prolactin. Step 2. Elevated prolactin is the initiating trigger that inhibits hypothalamic Kiss1/kisspeptin and pulsatile GnRH release, secondarily suppressing LH/FSH and causing amenorrhea.",
+      "choice_rationales": [
+        "Incorrect: antipsychotics act on dopamine D₂ receptors rather than directly antagonizing ovarian FSH receptors.",
+        "Incorrect: her TSH and pituitary MRI are normal, excluding primary hypothyroidism-driven TRH excess or stalk ablation.",
+        "Correct: D₂ blockade disinhibits prolactin secretion, and elevated prolactin suppresses hypothalamic kisspeptin/GnRH to lower LH/FSH and cause amenorrhea.",
+        "Incorrect: oxytocin drives milk ejection rather than regulating ovulatory menstrual cycles, and antipsychotics do not destroy magnocellular neurons."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 12
+        },
+        {
+          "document": "E9 Physiologist and Clinician Mini-Case Study Review RLS.pdf",
+          "page": 17
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Antipsychotic D₂ blockade hyperprolactinemia and GnRH suppression",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-clinical-vignettes-5",
+      "source_group_id": "g-60ef39a5c49f7d21a4e6",
+      "collection": "E6",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Synthesis (E6 + E7)",
+      "tested_concept": "Gestational DI placental vasopressinase and DDAVP resistance",
+      "stem": "A 29-year-old woman in week 34 of pregnancy develops abrupt polyuria (6 L/day) and intense thirst. Simultaneous labs show serum osmolality 304 mOsm/kg and urine osmolality 140 mOsm/kg. Urine concentrates markedly after intranasal desmopressin (DDAVP). Which mechanism explains her condition and why does DDAVP work?",
+      "options": [
+        "Placental vasopressinase degrades AVP; Cys¹-deaminated DDAVP resists cleavage",
+        "Placental estrogen blocks renal aquaporin-2 transcription; DDAVP forces water across impermeable collecting ducts",
+        "Pregnancy-induced lithium toxicity causes nephrogenic DI; DDAVP overcomes V₂ receptor resistance",
+        "Primary polydipsia washes out medullary tonicity; DDAVP immediately restores medullary NaCl"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Gestational diabetes insipidus results from excess placental vasopressinase rapidly degrading circulating endogenous arginine vasopressin during late pregnancy. Step 2. Desmopressin (DDAVP) carries an N-terminal deamination of Cys¹ that resists enzymatic cleavage by vasopressinase (and D-Arg⁸ for V₂ selectivity), restoring renal water reabsorption.",
+      "choice_rationales": [
+        "Correct: placental vasopressinase degrades native AVP in gestational DI, whereas deaminated DDAVP resists enzymatic breakdown and activates intact renal V₂ receptors.",
+        "Incorrect: if renal AQP2 channels were absent or unresponsive, DDAVP would fail to concentrate the urine.",
+        "Incorrect: nephrogenic DI (such as lithium toxicity) shows minimal or no urine concentration after desmopressin.",
+        "Incorrect: serum osmolality >300 with urine osmolality <300 confirms true DI rather than primary polydipsia, and DDAVP acts on AQP2 insertion rather than directly rebuilding medullary NaCl."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E7 Posterior Pituitary Hormones RLS.pdf",
+          "page": 15
+        },
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 25
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Gestational DI placental vasopressinase and DDAVP resistance",
+      "condition_overview": ""
+    },
+    {
+      "question_id": "q-xlec-clinical-vignettes-8",
+      "source_group_id": "g-4448db2a27411346b077",
+      "collection": "E6",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Cross-Lecture Synthesis (E6 + E8)",
+      "tested_concept": "Octreotide palliative mechanism in carcinoid syndrome",
+      "stem": "A 61-year-old man with metastatic midgut carcinoid tumor experiences severe facial flushing, watery diarrhea, and bronchospasm and is started on depot octreotide. Which counseling point accurately reflects octreotide's clinical effect in carcinoid syndrome?",
+      "options": [
+        "Octreotide cures metastatic carcinoid by inducing immediate apoptosis of hepatic tumor deposits",
+        "Octreotide acts as a GH receptor antagonist that eliminates flushing by blocking hepatic IGF-1",
+        "Octreotide blocks peripheral H₁ histamine receptors while raising portal serotonin secretion",
+        "Palliative symptom relief by suppressing serotonin release without curing tumor"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Octreotide is a peptidase-resistant (D-amino acid) somatostatin analog used in acromegaly, carcinoid syndrome, WDHA/VIPoma, and refractory sulfonylurea overdose. Step 2. In carcinoid syndrome, it inhibits tumor release of serotonin, histamine, and vasoactive peptides to relieve flushing, diarrhea, and wheezing palliatively without eradicating the neoplasm.",
+      "choice_rationales": [
+        "Incorrect: octreotide relieves secretory symptoms palliatively rather than curing metastatic carcinoid tumors.",
+        "Incorrect: pegvisomant (not octreotide) is a GH receptor antagonist, and carcinoid flushing is driven by serotonin/vasoactive peptides rather than IGF-1.",
+        "Incorrect: octreotide is a somatostatin analog inhibiting mediator release rather than an H₁ blocker that raises serotonin.",
+        "Correct: octreotide suppresses carcinoid release of serotonin and vasoactive peptides for palliative control of flushing, diarrhea, and bronchospasm."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only cross-lecture synthesis item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 23
+        },
+        {
+          "document": "E8 Physiology of Growth Hormone and Prolactin RLS.pdf",
+          "page": 12
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Octreotide palliative mechanism in carcinoid syndrome",
+      "condition_overview": ""
+    },
+    {
       "question_id": "q-ex10-biotin-immunoassay-interference",
       "source_group_id": "g-b8ae52e5aaf975ec04e7",
       "collection": "EX.10",

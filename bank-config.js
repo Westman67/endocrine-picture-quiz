@@ -64,20 +64,6 @@ export const COMBINED = {
     homeUrl: '?bank=combined',
 };
 
-export const NOTEBOOK = {
-    id: 'notebook',
-    dataRoot: './data/notebook',
-    progressKey: 'endocrine-notebook-quiz-v1',
-    preferencesKey: 'endocrine-notebook-preferences-v1',
-    exportName: 'endocrine-notebook-progress.json',
-    title: 'Endocrine · Notebook',
-    brand: 'NOTEBOOK REVIEW',
-    eyebrow: 'Endocrine · Notebook',
-    description: 'Built-in cross-lecture review decks generated from your Endocrine study prompts. Practice individual decks or combine them in Learn or Exam mode.',
-    footer: 'Endocrine · Notebook · Built-in review decks',
-    homeUrl: '?bank=notebook',
-};
-
 export const EXAM_SCOPE_KEY = 'endocrine-exam-scope-v1';
 export const DEFAULT_EXAM_SCOPE = 'quiz1';
 export const EXAM_SCOPES = [
@@ -114,7 +100,7 @@ export function matchesExamScope(itemOrCollection, scope = DEFAULT_EXAM_SCOPE) {
 export function resolveBankConfig(search = '') {
     const params = new URLSearchParams(search);
     const bank = params.get('bank');
-    if (bank === NOTEBOOK.id) return NOTEBOOK;
+    if (bank === 'notebook') return COMBINED;
     if (bank === CLINICAL_CASES.id || (bank === 'pathology' && params.get('mode') === 'cases')) return CLINICAL_CASES;
     if (bank === COMBINED.id) return COMBINED;
     if (bank === PHARMACOLOGY.id) return PHARMACOLOGY;
