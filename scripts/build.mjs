@@ -5,6 +5,8 @@ import os from 'node:os';
 import path from 'node:path';
 import {promisify} from 'node:util';
 
+import {inferExamBlock} from '../bank-config.js';
+
 const root = path.resolve(import.meta.dirname, '..');
 const out = path.resolve(process.env.DIST_DIR || path.join(root, 'dist'));
 const runtime = ['index.html', 'app.js', 'engine.js', 'bank-config.js', 'notebook.js', 'progress-migration.js', 'styles.css', 'sw.js', 'manifest.webmanifest', 'icon.svg'];
@@ -58,8 +60,11 @@ async function writeImage({input, output, convert}, staging) {
 }
 
 const data = new Map();
-const sectionCounts = {};
-let totalQuestions = 0;
+const byScope = {
+    quiz1: {total: 0},
+    quiz2: {total: 0},
+    all: {total: 0},
+};
 for (const folder of ['data', ...fs.readdirSync(path.join(root, 'data'), {withFileTypes: true})
     .filter(entry => entry.isDirectory()).map(entry => `data/${entry.name}`).sort()]) {
     for (const name of dataNames) {
@@ -71,19 +76,33 @@ for (const folder of ['data', ...fs.readdirSync(path.join(root, 'data'), {withFi
             delete raw.bank_version;
             const sec = folder.startsWith('data/') ? folder.slice(5) : null;
             if (sec && sectionIds.includes(sec)) {
-                const n = Array.isArray(raw.questions) ? raw.questions.length : 0;
-                sectionCounts[sec] = n;
-                totalQuestions += n;
+                const qs = Array.isArray(raw.questions) ? raw.questions : [];
+                const q1 = qs.filter(q => inferExamBlock(q) === 'quiz1').length;
+                const q2 = qs.length - q1;
+                byScope.quiz1[sec] = q1;
+                byScope.quiz2[sec] = q2;
+                byScope.all[sec] = qs.length;
+                byScope.quiz1.total += q1;
+                byScope.quiz2.total += q2;
+                byScope.all.total += qs.length;
             }
         } else if (name === 'decks.json' && folder === 'data/notebook') {
             const decks = Array.isArray(raw.decks) ? raw.decks : [];
-            sectionCounts.notebook = decks.reduce((sum, d) => sum + (Array.isArray(d.questions) ? d.questions.length : 0), 0);
+            let q1 = 0, q2 = 0;
+            for (const d of decks) {
+                const n = Array.isArray(d.questions) ? d.questions.length : 0;
+                if (inferExamBlock(d) === 'quiz1') q1 += n;
+                else q2 += n;
+            }
+            byScope.quiz1.notebook = q1;
+            byScope.quiz2.notebook = q2;
+            byScope.all.notebook = q1 + q2;
         }
         const published = JSON.parse(JSON.stringify(raw, (_key, value) => typeof value === 'string' ? publishPath(value) : value));
         data.set(relative, published);
     }
 }
-data.set('data/section-counts.json', {...sectionCounts, total: totalQuestions});
+data.set('data/section-counts.json', {...byScope.all, by_scope: byScope});
 
 const runtimeText = runtime.map(relative => [relative, fs.readFileSync(path.join(root, relative), 'utf8')]);
 const fingerprint = createHash('sha256').update(JSON.stringify([...runtimeText, ...data]));

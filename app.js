@@ -1,6 +1,6 @@
 import {LEGACY_KEY,SUPPLEMENTARY_KEY,splitLegacyProgress,mergeSupplementaryProgress} from './progress-migration.js';
 import {empty,filtered,session,item,ordered,see,answer,override,totals,canReveal,validateImport,reconcileFlags,defaultSettings,normalizeSettings,sessionSize,sortLectureIds,caseSession,allCasesSession,combinedSession,CONTENT_CATEGORIES,STUDY_SKILLS,FILTER_KINDS,normalizeFilterList,effectiveFilters,studySkillStats,distinctClues} from './engine.js';
-import {BANKS,PHARMACOLOGY,STUDY_SECTIONS,CLINICAL_CASES,COMBINED,NOTEBOOK,resolveBankConfig} from './bank-config.js';
+import {BANKS,PHARMACOLOGY,STUDY_SECTIONS,CLINICAL_CASES,COMBINED,NOTEBOOK,EXAM_SCOPE_KEY,EXAM_SCOPES,inferExamBlock,resolveExamScope,matchesExamScope,resolveBankConfig} from './bank-config.js';
 import {normalizeNotebookDecks,flattenNotebookDecks} from './notebook.js';
 const query=new URLSearchParams(window.location.search);
 const CONFIG=resolveBankConfig(window.location.search);
@@ -12,9 +12,10 @@ const notebookMode=CONFIG===NOTEBOOK;
 const sectionLabels=Object.fromEntries(STUDY_SECTIONS.map(section=>[section.id,section.label]));
 const combinedLengths=['10','20','40','all','endless'];
 const combinedFilters=[['unseen','Unseen sources'],['incorrect','Previously incorrect'],['marked','Marked for review']];
-let cases=[],retired=[];
+let allBank=[],allCases=[],allNotebookDecks=[],allCountsPayload=null,cases=[],retired=[];
+let examScope=resolveExamScope(window.location.search,(()=>{try{return localStorage.getItem(EXAM_SCOPE_KEY);}catch{return null;}})());
 const KEY=CONFIG.progressKey, PREF_KEY=CONFIG.preferencesKey, $=s=>document.querySelector(s), esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let bank,bankVersion,manifest,manifestRequest,coverageRequest,remediation=null,coverage={lectures:{}},p=empty(),screen='home',zoom=1,original=false,imageTone='normal',settings=defaultSettings();
+let bank=[],bankVersion,manifest,manifestRequest,coverageRequest,remediation=null,coverage={lectures:{}},p=empty(),screen='home',zoom=1,original=false,imageTone='normal',settings=defaultSettings();
 let storageLocked=false,lecturesOpen=false,exLecturesOpen=false,sectionFiltersOpen=false,reviewFilter='all',triageMode=false,triageIndex=0;
 const EX_TITLES={'EX.1':'Development','EX.2':'Histology','EX.3':'Receptors','EX.4':'Hypothal-Pit','EX.5':'AVP & SIADH','EX.6':'Thyroid','EX.7':'Ca²⁺ & PO₄³⁻','EX.8':'Adrenal & CAH','EX.9':'MEN & NETs','EX.10':'Meds & Labs','EX.11':'Appetite','EX.12':'Diabetes'};let byId={};const root=$('#app');let timer;
 
@@ -80,9 +81,91 @@ function markNav(){
     });
 }
 new MutationObserver(markNav).observe(root,{childList:true});
+function withExamParam(href,scope=examScope){
+    const sep=href.includes('?')?'&':'?';
+    return `${href}${sep}exam=${encodeURIComponent(scope)}`;
+}
 const navigation=[...STUDY_SECTIONS,{id:COMBINED.id,label:'Combined',href:COMBINED.homeUrl},{id:NOTEBOOK.id,label:'Notebook',href:NOTEBOOK.homeUrl}];
 const bankSwitch=$('#bank-switch');
-bankSwitch.innerHTML=navigation.map(option=>`<a href="${option.href}" data-nav-bank="${option.id}" ${option.id===CONFIG.id?'aria-current="page"':''}>${option.label}</a>`).join('');
+bankSwitch.innerHTML=navigation.map(option=>`<a href="${withExamParam(option.href)}" data-nav-bank="${option.id}" data-base-href="${option.href}" ${option.id===CONFIG.id?'aria-current="page"':''}>${option.label}</a>`).join('');
+function syncNavExamLinks(){
+    bankSwitch.querySelectorAll('a[data-base-href]').forEach(a=>{a.href=withExamParam(a.dataset.baseHref,examScope);});
+    const brand=$('.brand');
+    if(brand)brand.href=withExamParam(CONFIG.homeUrl,examScope);
+}
+function renderExamScopeBar(){
+    const bar=$('#exam-scope-bar');
+    if(!bar)return;
+    const activeMeta=EXAM_SCOPES.find(s=>s.id===examScope)||EXAM_SCOPES[0];
+    bar.innerHTML=`<div class="exam-scope-inner">
+        <span class="exam-scope-label">Exam</span>
+        <div class="exam-scope-pills" role="group" aria-label="Filter by exam">
+            ${EXAM_SCOPES.map(sc=>`<button type="button" data-exam-scope="${sc.id}" aria-pressed="${sc.id===examScope}">${esc(sc.label)}</button>`).join('')}
+        </div>
+        <span class="exam-scope-detail">${esc(activeMeta.detail)}</span>
+    </div>`;
+    bar.querySelectorAll('[data-exam-scope]').forEach(btn=>btn.onclick=()=>applyExamScope(btn.dataset.examScope));
+}
+function renderNavCounts(){
+    if(!allCountsPayload)return;
+    const countsMap=allCountsPayload.by_scope?.[examScope]||allCountsPayload;
+    let totalAll=0;
+    for(const sec of STUDY_SECTIONS){
+        const n=countsMap[sec.id];
+        const link=document.querySelector(`#bank-switch a[data-nav-bank="${sec.id}"]`);
+        if(!link||typeof n!=='number')continue;
+        link.querySelector('.tab-count')?.remove();
+        if(n>0){
+            totalAll+=n;
+            link.classList.remove('tab-empty');
+            link.removeAttribute('title');
+            link.insertAdjacentHTML('beforeend',` <span class="tab-count">${n}</span>`);
+        }else{
+            link.classList.add('tab-empty');
+            link.title=`No ${EXAM_SCOPES.find(s=>s.id===examScope)?.label||'active'} questions loaded yet`;
+        }
+    }
+    const combLink=document.querySelector('#bank-switch a[data-nav-bank="combined"]');
+    if(combLink){
+        combLink.querySelector('.tab-count')?.remove();
+        if(totalAll>0){combLink.classList.remove('tab-empty');combLink.insertAdjacentHTML('beforeend',` <span class="tab-count">${totalAll}</span>`);}
+        else combLink.classList.add('tab-empty');
+    }
+    const nbLink=document.querySelector('#bank-switch a[data-nav-bank="notebook"]');
+    if(nbLink){
+        nbLink.querySelector('.tab-count')?.remove();
+        const nbCount=typeof countsMap.notebook==='number'?countsMap.notebook:(notebookMode?bank.length:0);
+        if(nbCount>0){nbLink.classList.remove('tab-empty');nbLink.insertAdjacentHTML('beforeend',` <span class="tab-count">${nbCount}</span>`);}
+        else nbLink.classList.add('tab-empty');
+    }
+    requestAnimationFrame(revealActiveBankTab);
+}
+function applyExamScope(nextScope,{reRender=true,updateUrl=true}={}){
+    if(!EXAM_SCOPES.some(s=>s.id===nextScope))return;
+    examScope=nextScope;
+    try{localStorage.setItem(EXAM_SCOPE_KEY,examScope);}catch{}
+    if(updateUrl&&window.history?.replaceState){
+        const url=new URL(window.location.href);
+        url.searchParams.set('exam',examScope);
+        window.history.replaceState(null,'',url);
+    }
+    notebookDecks=allNotebookDecks.filter(d=>matchesExamScope(d,examScope));
+    bank=allBank.filter(q=>matchesExamScope(q,examScope));
+    const scopedIds=new Set(bank.map(q=>q.question_id));
+    cases=allCases.filter(c=>c.question_ids.every(id=>scopedIds.has(id)));
+    if(!notebookMode&&Array.isArray(settings.collection)){
+        const kept=settings.collection.filter(id=>bank.some(q=>q.collection===id));
+        settings.collection=kept.length?kept:'all';
+    }
+    syncNavExamLinks();
+    renderExamScopeBar();
+    renderNavCounts();
+    if(!reRender)return;
+    if(screen==='progress')progress();
+    else if(screen==='review')review(0);
+    else home();
+}
+renderExamScopeBar();
 function revealActiveBankTab(){
     const active=bankSwitch.querySelector('a[aria-current="page"]');
     if(!active)return;
@@ -383,8 +466,8 @@ function combinedHome() {
                 <div class="lecture-boxes mt">${lectures.map(id=>{const tot=sectionPool.filter(q=>q.collection===id).length;const n=lectureFiltered?combinedPool({...settings,collection:[id]}).filter(q=>!selected.size||selected.has(q.studySection)).length:tot;const sub=EX_TITLES[id]?`${EX_TITLES[id]} · `:'';return `<label class="select-box"><input type="checkbox" name="lecture" value="${esc(id)}" aria-label="${esc(id)}" ${chosenLectures.includes(id)?'checked':''}><span class="box-face"><strong>${esc(id)}</strong><small>${esc(sub)}${lectureFiltered?`${n}/${tot}`:`${tot} ${tot===1?'Q':'Qs'}`}</small></span></label>`;}).join('')}</div>
                 <div class="row mt">
                     <button id="all-lectures" class="quiet" ${settings.collection==='all'||chosenLectures.length===lectures.length?'disabled':''}>Select all</button>
-                    <button id="core-only-lectures" class="quiet">Core E1–E9 only</button>
-                    <button id="ex-only-lectures" class="quiet">EX RxBricks only</button>
+                    ${(()=>{const core=lectures.filter(id=>!id.startsWith('EX.'));if(!core.length)return '';const label=core.length===1?`Core ${core[0]} only`:`Core ${core[0]}–${core[core.length-1]} only`;return `<button id="core-only-lectures" class="quiet">${esc(label)}</button>`;})()}
+                    ${lectures.some(id=>id.startsWith('EX.'))?'<button id="ex-only-lectures" class="quiet">EX RxBricks only</button>':''}
                     <button id="clear-lectures" class="quiet" ${!chosenLectures.length?'disabled':''}>Clear</button>
                 </div>
             </details>
@@ -559,7 +642,7 @@ function notebookHome(){
                         <button type="button" data-nb-start="${esc(deck.id)}" data-nb-mode="exam">Exam</button>
                     </div>
                 </article>`;
-            }).join('')}</div>`:`<p class="muted mt">No Notebook decks are loaded yet.</p>`}
+            }).join('')}</div>`:`<p class="muted mt">No ${esc(EXAM_SCOPES.find(s=>s.id===examScope)?.label||'')} Notebook decks are loaded yet.</p>${allNotebookDecks.length?`<div class="row mt"><button type="button" id="nb-show-q1" class="primary">Switch to Quiz 1 (${allNotebookDecks.filter(d=>matchesExamScope(d,'quiz1')).reduce((s,d)=>s+d.questions.length,0)} Qs)</button><button type="button" id="nb-show-all">Show All</button></div>`:''}`}
         </div>
     </section>`;
 
@@ -567,6 +650,8 @@ function notebookHome(){
     bind('nb-all-learn',()=>startNotebookPool(bank,'learn'));
     bind('nb-all-exam',()=>startNotebookPool(bank,'exam'));
     bind('nb-missed-learn',()=>startNotebookPool(missedPool,'learn'));
+    bind('nb-show-q1',()=>applyExamScope('quiz1'));
+    bind('nb-show-all',()=>applyExamScope('all'));
     root.querySelectorAll('[data-nb-start]').forEach(btn=>btn.onclick=()=>{
         const deck=decks.find(d=>d.id===btn.dataset.nbStart);
         if(deck?.questions?.length)startNotebookPool(deck.questions,btn.dataset.nbMode);
@@ -943,7 +1028,7 @@ function sessionHistory(){
     return `<section class="mt"><h3>Session history</h3><ol class="history-list">${view([0,10])}</ol>
         ${recent.length>10?`<details><summary>Earlier sessions (${recent.length-10})</summary><ol class="history-list">${view([10,recent.length-10])}</ol></details>`:''}</section>`;
 }
-function progress(){screen='progress';setPageTitle('Your progress');const stats=Object.values(p.questions),n=stats.reduce((a,s)=>a+s.times_answered,0),c=stats.reduce((a,s)=>a+s.correct_count,0);root.innerHTML=`<section class="summary"><p class="eyebrow">Your local record</p><h1>Keep your progress.</h1><p class="muted">${n} answered attempts · ${n?Math.round(100*c/n):0}% correct. Browser data does not automatically sync between devices or site addresses.</p><div class="card"><div class="row"><button id="export">Export progress</button>${localStorage.getItem(LEGACY_KEY)?'<button id="legacy-export">Export previous combined progress</button>':''}<label class="file-label">Import progress<input id="import" type="file" accept=".json,application/json"></label><button id="reset">Reset progress</button></div><p class="fine mt">Export before changing browsers, moving to a hosted URL, or clearing browser storage. Import replaces this browser’s progress only after confirmation.</p>${skillReport(studySkillStats(bank,q=>{
+function progress(){screen='progress';setPageTitle('Your progress');const scopedIds=new Set(bank.map(q=>q.question_id));const stats=Object.entries(p.questions).filter(([qid])=>scopedIds.has(qid)).map(([,s])=>s),n=stats.reduce((a,s)=>a+s.times_answered,0),c=stats.reduce((a,s)=>a+s.correct_count,0),scopeLabel=EXAM_SCOPES.find(s=>s.id===examScope)?.label||'All';root.innerHTML=`<section class="summary"><p class="eyebrow">Your local record · ${esc(scopeLabel)}</p><h1>Keep your progress.</h1><p class="muted">${n} answered attempts in ${esc(scopeLabel)} · ${n?Math.round(100*c/n):0}% correct. Export includes all Quiz 1 &amp; Quiz 2 history; browser data does not sync across devices.</p><div class="card"><div class="row"><button id="export">Export progress</button>${localStorage.getItem(LEGACY_KEY)?'<button id="legacy-export">Export previous combined progress</button>':''}<label class="file-label">Import progress<input id="import" type="file" accept=".json,application/json"></label><button id="reset">Reset progress</button></div><p class="fine mt">Export before changing browsers, moving to a hosted URL, or clearing browser storage. Import replaces this browser’s progress only after confirmation.</p>${skillReport(studySkillStats(bank,q=>{
     const row=p.questions[q.question_id];
     return row?{correct:row.correct_count,answered:row.times_answered}:null;
 }))}${lectureReport()}${sessionHistory()}<h3 class="mt">Concept practice</h3>${Object.entries(p.concepts).map(([k,v])=>`<p class="fine">${esc(k)} · ${v.correct} correct / ${v.correct+v.incorrect} answered</p>`).join('')||'<p class="fine">Your first session will appear here.</p>'}</div></section>`;
@@ -961,7 +1046,7 @@ function progress(){screen='progress';setPageTitle('Your progress');const stats=
     }
     save();resetZoom();quiz();window.scrollTo(0,0);
  });
- bind('legacy-export',()=>{try{download('endocrine-previous-combined-progress.json',JSON.parse(localStorage.getItem(LEGACY_KEY)));}catch{toast('Previous progress could not be read.');}});bind('export',()=>download(CONFIG.exportName,p));bind('reset',async ()=>{if(await confirmDialog('Reset local progress?','Reset all local progress, sessions, flags, and review decisions? Source images and questions will not change.','Reset progress')){storageLocked=false;p=empty();if(CONFIG.id==='pathology')p.supplementaryProgressImported=true;save();progress();}});$('#import').onchange=async e=>{try{let f=e.target.files[0];if(!f)return;if(f.size>5e6)throw Error('File is too large.');let incoming=validateImport(JSON.parse(await f.text()),bank,caseMode?cases:[],retired);if(await confirmDialog('Import progress file?','Replace this browser’s progress with this export?','Import progress')){storageLocked=false;p=incoming;reconcileFlags(p,remediation);save();progress();toast('Progress imported.');}}catch(e){toast(e.message);}finally{e.target.value='';}};
+ bind('legacy-export',()=>{try{download('endocrine-previous-combined-progress.json',JSON.parse(localStorage.getItem(LEGACY_KEY)));}catch{toast('Previous progress could not be read.');}});bind('export',()=>download(CONFIG.exportName,p));bind('reset',async ()=>{if(await confirmDialog('Reset local progress?','Reset all local progress, sessions, flags, and review decisions? Source images and questions will not change.','Reset progress')){storageLocked=false;p=empty();if(CONFIG.id==='pathology')p.supplementaryProgressImported=true;save();progress();}});$('#import').onchange=async e=>{try{let f=e.target.files[0];if(!f)return;if(f.size>5e6)throw Error('File is too large.');let incoming=validateImport(JSON.parse(await f.text()),allBank,caseMode?allCases:[],retired);if(await confirmDialog('Import progress file?','Replace this browser’s progress with this export?','Import progress')){storageLocked=false;p=incoming;reconcileFlags(p,remediation);save();progress();toast('Progress imported.');}}catch(e){toast(e.message);}finally{e.target.value='';}};
 }
 
 const reviewPageSize=48;
@@ -1001,6 +1086,8 @@ async function review(page=0){
  const sourceQuestions=new Map(bank.map(q=>[q.source_id,q]));
 
  const filteredSources=manifest.sources.filter(s=>{
+    const linkedQ=sourceQuestions.get(s.source_id);
+    if(examScope!=='all'&&!matchesExamScope(linkedQ||s,examScope))return false;
     if(reviewFilter==='flagged')return openFlagSourceIds.has(s.source_id);
     if(reviewFilter==='unusable')return s.status!=='USABLE';
     if(reviewFilter==='undecided')return !p.decisions[s.source_id];
@@ -1204,7 +1291,7 @@ function combinedSettings(saved){
         length:combinedLengths.includes(saved?.length)?saved.length:'10',
         filters:normalizeFilterList(saved?.filters??saved?.filter),
         sectionFilters:Object.fromEntries(Object.entries(saved?.sectionFilters&&typeof saved.sectionFilters==='object'?saved.sectionFilters:{}).filter(([id,list])=>ids.includes(id)&&Array.isArray(list)).map(([id,list])=>[id,normalizeFilterList(list)])),
-        collection:Array.isArray(saved?.collection)?[...new Set(saved.collection.filter(id=>bank.some(q=>q.collection===id)))]:'all',
+        collection:Array.isArray(saved?.collection)?[...new Set(saved.collection.filter(id=>allBank.some(q=>q.collection===id)))]:'all',
         resurface:saved?.resurface!==false,
     };
 }
@@ -1213,17 +1300,20 @@ try{
  let b,rem=null;
  if(notebookMode){
     const rawDecks=await fetchData(CONFIG,'decks');
-    notebookDecks=normalizeNotebookDecks(rawDecks);
-    b={questions:flattenNotebookDecks(notebookDecks),cases:[],retired_questions:[],bank_version:'notebook-builtin'};
+    allNotebookDecks=normalizeNotebookDecks(rawDecks);
+    b={questions:flattenNotebookDecks(allNotebookDecks),cases:[],retired_questions:[],bank_version:'notebook-builtin'};
  }else{
     [b,rem]=await Promise.all([
         combinedMode?loadCombined():fetchData(CONFIG,'question-bank'),
         caseMode||combinedMode?null:fetchData(CONFIG,'flag-remediation').catch(()=>null),
     ]);
  }
- document.title=CONFIG.title;document.querySelector('.brand-sub').textContent=CONFIG.brand;document.querySelector('.brand').href=CONFIG.homeUrl;const footerTitle=document.querySelector('#footer-title');if(footerTitle)footerTitle.textContent=CONFIG.footer;remediation=rem;bank=b.questions;cases=b.cases||[];retired=b.retired_questions||[];bankVersion=DATA_VERSION==='dev'?b.bank_version:DATA_VERSION;if(combinedMode)settings=combinedSettings();else if(caseMode)settings={...defaultSettings(),mode:'exam'};if(!notebookMode){try{const saved=JSON.parse(localStorage.getItem(PREF_KEY)||'null');if(saved?.schema_version===1)settings=combinedMode?combinedSettings(saved):normalizeSettings(saved,bank);}catch{toast('Saved menu preferences could not be loaded.');}}if(thirdPartyLink)settings={...settings,origin:'third_party',collection:'all',category:'all',filter:'all',skill:'all'};
- byId=Object.fromEntries(bank.map(q=>[q.question_id,q]));
- cases=cases.filter(c=>Array.isArray(c.question_ids)&&c.question_ids.length&&c.question_ids.every(id=>byId[id]));
+ document.title=CONFIG.title;document.querySelector('.brand-sub').textContent=CONFIG.brand;document.querySelector('.brand').href=withExamParam(CONFIG.homeUrl,examScope);const footerTitle=document.querySelector('#footer-title');if(footerTitle)footerTitle.textContent=CONFIG.footer;remediation=rem;allBank=b.questions;allCases=b.cases||[];retired=b.retired_questions||[];bankVersion=DATA_VERSION==='dev'?b.bank_version:DATA_VERSION;
+ byId=Object.fromEntries(allBank.map(q=>[q.question_id,q]));
+ allCases=allCases.filter(c=>Array.isArray(c.question_ids)&&c.question_ids.length&&c.question_ids.every(id=>byId[id]));
+ if(combinedMode)settings=combinedSettings();else if(caseMode)settings={...defaultSettings(),mode:'exam'};
+ if(!notebookMode){try{const saved=JSON.parse(localStorage.getItem(PREF_KEY)||'null');if(saved?.schema_version===1)settings=combinedMode?combinedSettings(saved):normalizeSettings(saved,allBank);}catch{toast('Saved menu preferences could not be loaded.');}}
+ if(thirdPartyLink)settings={...settings,origin:'third_party',collection:'all',category:'all',filter:'all',skill:'all'};
  try{
     const raw=localStorage.getItem(KEY);
     const oldSupplementary=CONFIG.id==='pathology'?localStorage.getItem(SUPPLEMENTARY_KEY):null;
@@ -1233,49 +1323,59 @@ try{
             p=parsed?.schema_version===1?parsed:empty();
             if(p.session&&!p.session.items.every(it=>byId[it.id]))p.session=null;
         }else{
-            p=validateImport(JSON.parse(raw),bank,caseMode?cases:[],retired);
+            p=validateImport(JSON.parse(raw),allBank,caseMode?allCases:[],retired);
         }
     }else if(!caseMode&&!combinedMode&&!notebookMode){
         const previous=localStorage.getItem(LEGACY_KEY);
-        const legacyBank=oldSupplementary?bank.filter(q=>q.source_origin==='lecture'):bank;
+        const legacyBank=oldSupplementary?allBank.filter(q=>q.source_origin==='lecture'):allBank;
         if(previous)p=splitLegacyProgress(JSON.parse(previous),legacyBank,(await getManifest()).sources);
     }
     if(oldSupplementary&&!p.supplementaryProgressImported){
         try{
             p=mergeSupplementaryProgress(p,JSON.parse(oldSupplementary),
-                bank.filter(q=>q.source_origin==='third_party'),(await getManifest()).sources.filter(s=>s.source_origin==='third_party'));
+                allBank.filter(q=>q.source_origin==='third_party'),(await getManifest()).sources.filter(s=>s.source_origin==='third_party'));
         }catch{toast('Earlier 3rd Party progress could not be loaded.');}
     }
     reconcileFlags(p,remediation);save();
  }catch{storageLocked=true;toast('Saved data could not be loaded. Export or reset it before saving new progress.');}
- const applyNavCounts=countsMap=>{
-    let totalAll=0;
+ applyExamScope(examScope,{reRender:false,updateUrl:false});
+ const buildCountsFromBanks=(sectionQuestionsMap,nbDecks)=>{
+    const byScope={quiz1:{total:0},quiz2:{total:0},all:{total:0}};
     for(const sec of STUDY_SECTIONS){
-        const n=countsMap[sec.id];
-        const link=document.querySelector(`#bank-switch a[data-nav-bank="${sec.id}"]`);
-        if(!link||typeof n!=='number')continue;
-        if(n>0){totalAll+=n;link.insertAdjacentHTML('beforeend',` <span class="tab-count">${n}</span>`);}
-        else{link.classList.add('tab-empty');link.title='Coming soon — no questions loaded yet';}
+        const qs=sectionQuestionsMap[sec.id]||[];
+        const q1=qs.filter(q=>inferExamBlock(q)==='quiz1').length;
+        const q2=qs.length-q1;
+        byScope.quiz1[sec.id]=q1;byScope.quiz2[sec.id]=q2;byScope.all[sec.id]=qs.length;
+        byScope.quiz1.total+=q1;byScope.quiz2.total+=q2;byScope.all.total+=qs.length;
     }
-    const combLink=document.querySelector('#bank-switch a[data-nav-bank="combined"]');
-    if(combLink&&totalAll>0)combLink.insertAdjacentHTML('beforeend',` <span class="tab-count">${totalAll}</span>`);
-    const nbLink=document.querySelector('#bank-switch a[data-nav-bank="notebook"]');
-    const nbCount=typeof countsMap.notebook==='number'?countsMap.notebook:(notebookMode?bank.length:0);
-    if(nbLink&&nbCount>0)nbLink.insertAdjacentHTML('beforeend',` <span class="tab-count">${nbCount}</span>`);
-    requestAnimationFrame(revealActiveBankTab);
+    const nbQ1=nbDecks.filter(d=>inferExamBlock(d)==='quiz1').reduce((s,d)=>s+d.questions.length,0);
+    const nbQ2=nbDecks.filter(d=>inferExamBlock(d)==='quiz2').reduce((s,d)=>s+d.questions.length,0);
+    byScope.quiz1.notebook=nbQ1;byScope.quiz2.notebook=nbQ2;byScope.all.notebook=nbQ1+nbQ2;
+    return {...byScope.all,by_scope:byScope};
  };
  if(combinedMode){
-    const localCounts=Object.fromEntries(STUDY_SECTIONS.map(sec=>[sec.id,bank.filter(q=>q.studySection===sec.id).length]));
+    const secMap=Object.fromEntries(STUDY_SECTIONS.map(sec=>[sec.id,allBank.filter(q=>q.studySection===sec.id)]));
     fetchData(NOTEBOOK,'decks').then(d=>{
-        localCounts.notebook=flattenNotebookDecks(normalizeNotebookDecks(d)).length;
-        applyNavCounts(localCounts);
-    }).catch(()=>applyNavCounts(localCounts));
+        allCountsPayload=buildCountsFromBanks(secMap,normalizeNotebookDecks(d));
+        renderNavCounts();
+    }).catch(()=>{
+        allCountsPayload=buildCountsFromBanks(secMap,[]);
+        renderNavCounts();
+    });
  }else{
-    fetch(`./data/section-counts.json?v=${DATA_VERSION}`).then(r=>r.ok?r.json():Promise.reject()).then(applyNavCounts).catch(()=>{
+    fetch(`./data/section-counts.json?v=${DATA_VERSION}`).then(r=>r.ok?r.json():Promise.reject()).then(payload=>{
+        allCountsPayload=payload;
+        renderNavCounts();
+    }).catch(()=>{
         Promise.all([
-            ...STUDY_SECTIONS.map(sec=>fetchData(sec,'question-bank').then(d=>[sec.id,d?.questions?.length??0]).catch(()=>[sec.id,null])),
-            fetchData(NOTEBOOK,'decks').then(d=>['notebook',flattenNotebookDecks(normalizeNotebookDecks(d)).length]).catch(()=>['notebook',0]),
-        ]).then(entries=>applyNavCounts(Object.fromEntries(entries)));
+            ...STUDY_SECTIONS.map(sec=>fetchData(sec,'question-bank').then(d=>[sec.id,d?.questions||[]]).catch(()=>[sec.id,[]])),
+            fetchData(NOTEBOOK,'decks').then(d=>['__nb__',normalizeNotebookDecks(d)]).catch(()=>['__nb__',[]]),
+        ]).then(entries=>{
+            const nbDecks=entries.find(([k])=>k==='__nb__')?.[1]||[];
+            const secMap=Object.fromEntries(entries.filter(([k])=>k!=='__nb__'));
+            allCountsPayload=buildCountsFromBanks(secMap,nbDecks);
+            renderNavCounts();
+        });
     });
  }
 bind('home',()=>{home();window.scrollTo(0,0);});bind('review',()=>{review();window.scrollTo(0,0);});bind('progress',()=>{progress();window.scrollTo(0,0);});bind('theme-toggle',toggleTheme);home();}catch(e){root.innerHTML=`<div class="notice warning"><h2>The quiz could not load</h2><p>${esc(e.message)}</p><p>Use Start Quiz.command or serve this folder locally. Do not open index.html directly with a file URL.</p></div>`;}

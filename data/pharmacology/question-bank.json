@@ -50,7 +50,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Biotin Immunoassay Interference",
-      "condition_overview": "Always take a complete supplement history before treating unexpected endocrine lab abnormalities; pausing high-dose biotin for 2–3 days and retesting prevents misdiagnosis and unnecessary antithyroid drugs."
+      "condition_overview": "Always take a complete supplement history before treating unexpected endocrine lab abnormalities; pausing high-dose biotin for 2–3 days and retesting prevents misdiagnosis and unnecessary antithyroid drugs.",
+      "exam_block": "quiz2"
     },
     {
       "question_id": "q-ex10-amiodarone-lithium-thyroid",
@@ -98,7 +99,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Lithium & Amiodarone Endocrine Effects",
-      "condition_overview": "Distinguishing drug-induced thyroid disease from primary thyroid disease relies on timing after drug initiation, dose-response relationship, and reversibility on drug modification."
+      "condition_overview": "Distinguishing drug-induced thyroid disease from primary thyroid disease relies on timing after drug initiation, dose-response relationship, and reversibility on drug modification.",
+      "exam_block": "quiz2"
     },
     {
       "question_id": "q-ex10-steroids-hpa-megestrol",
@@ -146,7 +148,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Iatrogenic HPA Axis Suppression",
-      "condition_overview": "Remember that non-oral steroids (inhaled, intra-articular, topical) and megestrol acetate can all suppress the HPA axis; abrupt withdrawal without a taper risks adrenal crisis."
+      "condition_overview": "Remember that non-oral steroids (inhaled, intra-articular, topical) and megestrol acetate can all suppress the HPA axis; abrupt withdrawal without a taper risks adrenal crisis.",
+      "exam_block": "quiz2"
     },
     {
       "question_id": "q-ex10-estrogen-tbg-and-checkpoint",
@@ -194,7 +197,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Transport Protein Interference & Checkpoint Endocrinopathies",
-      "condition_overview": "Because women taking oral estrogens or during pregnancy have higher TBG, patients with preexisting hypothyroidism who cannot up-regulate endogenous T₄ often require an upward adjustment of their levothyroxine dose."
+      "condition_overview": "Because women taking oral estrogens or during pregnancy have higher TBG, patients with preexisting hypothyroidism who cannot up-regulate endogenous T₄ often require an upward adjustment of their levothyroxine dose.",
+      "exam_block": "quiz2"
     },
     {
       "question_id": "q-e6-degarelix-vs-leuprolide",
@@ -251,7 +255,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "GnRH Superagonists vs. GnRH Antagonists",
-      "condition_overview": "GnRH antagonist names end in -relix (degarelix, ganirelix, cetrorelix), whereas superagonists generally end in -relin (nafarelin, goserelin, histrelin, triptorelin—with leuprolide as the notable exception). Short-term androgen receptor blockade can mitigate the leuprolide flare in advanced prostate cancer."
+      "condition_overview": "GnRH antagonist names end in -relix (degarelix, ganirelix, cetrorelix), whereas superagonists generally end in -relin (nafarelin, goserelin, histrelin, triptorelin—with leuprolide as the notable exception). Short-term androgen receptor blockade can mitigate the leuprolide flare in advanced prostate cancer.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e6-cabergoline-prolactinoma-bbb",
@@ -308,7 +313,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Cabergoline for Prolactinomas",
-      "condition_overview": "Cabergoline (14-day duration, twice weekly, less nausea/vomiting) has largely replaced bromocriptine (~8-hour duration, 2–3× daily). In acromegaly, cabergoline only helps tumors that co-secrete prolactin and GH—not GH-only tumors."
+      "condition_overview": "Cabergoline (14-day duration, twice weekly, less nausea/vomiting) has largely replaced bromocriptine (~8-hour duration, 2–3× daily). In acromegaly, cabergoline only helps tumors that co-secrete prolactin and GH—not GH-only tumors.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e6-ivf-follicles-hcg-ohss",
@@ -369,7 +375,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Gonadotropins & Ovarian Hyperstimulation",
-      "condition_overview": "In IVF, a GnRH agonist or antagonist first suppresses endogenous LH/FSH to prevent a premature LH surge, an FSH analog grows multiple follicles, hCG triggers final maturation, and progesterone primes the endometrium for implantation."
+      "condition_overview": "In IVF, a GnRH agonist or antagonist first suppresses endogenous LH/FSH to prevent a premature LH surge, an FSH analog grows multiple follicles, hCG triggers final maturation, and progesterone primes the endometrium for implantation.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e6-gh-direct-vs-igf1-drugs",
@@ -426,7 +433,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "GH, Mecasermin & Pegvisomant Pharmacology",
-      "condition_overview": "Recombinant GH (somatropin/somatrem) works for linear growth only before epiphyseal fusion; its IGF-1-independent lipolytic and gluconeogenic actions raise insulin resistance and can unmask diabetes."
+      "condition_overview": "Recombinant GH (somatropin/somatrem) works for linear growth only before epiphyseal fusion; its IGF-1-independent lipolytic and gluconeogenic actions raise insulin resistance and can unmask diabetes.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e6-haloperidol-prolactin-trigger",
@@ -478,7 +486,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Antipsychotic-Induced Hyperprolactinemia",
-      "condition_overview": "Unlike fluoxetine, alprazolam, or phenytoin, high-affinity D₂-blocking antipsychotics (such as haloperidol) reliably disinhibit pituitary lactotropes."
+      "condition_overview": "Unlike fluoxetine, alprazolam, or phenytoin, high-affinity D₂-blocking antipsychotics (such as haloperidol) reliably disinhibit pituitary lactotropes.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e6-octreotide-clinical-uses",
@@ -526,7 +535,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Somatostatin Analogs (Octreotide & Lanreotide)",
-      "condition_overview": "Octreotide inhibits GH release more potently than insulin release at therapeutic doses, though it still suppresses insulin strongly enough to reverse refractory sulfonylurea-induced hypoglycemia."
+      "condition_overview": "Octreotide inhibits GH release more potently than insulin release at therapeutic doses, though it still suppresses insulin strongly enough to reverse refractory sulfonylurea-induced hypoglycemia.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e6-posterior-pit-drugs-toxicity",
@@ -578,7 +588,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Vasopressin, Desmopressin, Oxytocin & Vaptans",
-      "condition_overview": "For severe hyponatremia or refractory heart-failure water retention, V₂ antagonists reverse excess antidiuresis: conivaptan (IV, nonselective V₁/V₂) and tolvaptan (oral, selective V₂)."
+      "condition_overview": "For severe hyponatremia or refractory heart-failure water retention, V₂ antagonists reverse excess antidiuresis: conivaptan (IV, nonselective V₁/V₂) and tolvaptan (oral, selective V₂).",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e6-gonadotropin-indications-hcg",
@@ -634,7 +645,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Clinical Uses of Gonadotropins (FSH, LH, hCG)",
-      "condition_overview": "Remember the emphasized rule from E6: placental hCG has biological activity identical to pituitary LH and a prolonged ~8-hour half-life due to heavy glycosylation."
+      "condition_overview": "Remember the emphasized rule from E6: placental hCG has biological activity identical to pituitary LH and a prolonged ~8-hour half-life due to heavy glycosylation.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e6-crpc-abiraterone-mechanism",
@@ -682,7 +694,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Castration-Resistant Prostate Cancer (Abiraterone)",
-      "condition_overview": "Combining abiraterone (blocking adrenal androgen synthesis) with potent androgen receptor antagonists (bicalutamide, nilutamide, enzalutamide) provides dual blockade of residual androgen signaling."
+      "condition_overview": "Combining abiraterone (blocking adrenal androgen synthesis) with potent androgen receptor antagonists (bicalutamide, nilutamide, enzalutamide) provides dual blockade of residual androgen signaling.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e6-peptide-chemistry-receptors",
@@ -738,7 +751,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Hormone Chemistry, Stability & Receptor Classes",
-      "condition_overview": "By contrast, the heavily glycosylated heterodimers (LH, FSH, TSH, hCG) act via large-ectodomain GPCRs and have half-lives >1 hour (hCG ~8 hours) because glycosylation slows proteolysis."
+      "condition_overview": "By contrast, the heavily glycosylated heterodimers (LH, FSH, TSH, hCG) act via large-ectodomain GPCRs and have half-lives >1 hour (hCG ~8 hours) because glycosylation slows proteolysis.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-ex4-rq-octreotide-acromegaly-moa",
@@ -776,7 +790,8 @@
         }
       ],
       "ground_truth_confidence": "high",
-      "ground_truth_basis": "Course-adapted EX.4 Scholar Rx Brick practice question and keyed explanation"
+      "ground_truth_basis": "Course-adapted EX.4 Scholar Rx Brick practice question and keyed explanation",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-ex4-rq-leuprolide-precocious-puberty",
@@ -814,7 +829,8 @@
         }
       ],
       "ground_truth_confidence": "high",
-      "ground_truth_basis": "Course-adapted EX.4 Scholar Rx Brick practice question and keyed explanation"
+      "ground_truth_basis": "Course-adapted EX.4 Scholar Rx Brick practice question and keyed explanation",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-ex5-rq-ddavp-indications-v2",
@@ -852,7 +868,8 @@
         }
       ],
       "ground_truth_confidence": "high",
-      "ground_truth_basis": "Course-adapted EX.5 Scholar Rx Brick practice question and keyed explanation"
+      "ground_truth_basis": "Course-adapted EX.5 Scholar Rx Brick practice question and keyed explanation",
+      "exam_block": "quiz1"
     }
   ],
   "cases": [],

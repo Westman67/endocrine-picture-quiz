@@ -467,6 +467,60 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
   color: var(--ink-strong);
 }
 
+.exam-scope-bar {
+  border-bottom: 1px solid var(--line);
+  background: var(--surface-soft);
+}
+.exam-scope-bar:empty { display: none; }
+.exam-scope-inner {
+  max-width: 1440px;
+  margin: auto;
+  padding: 6px clamp(14px, 2.2%, 32px);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.exam-scope-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.exam-scope-pills {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+.exam-scope-pills button {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  min-block-size: 30px;
+  padding: 4px 11px;
+  border-radius: 7px;
+  white-space: nowrap;
+}
+.exam-scope-pills button:hover:not(:disabled) {
+  background: var(--surface-hover);
+  color: var(--ink-strong);
+}
+.exam-scope-pills button[aria-pressed="true"] {
+  background: var(--nav-active-bg);
+  color: var(--nav-active-ink);
+}
+.exam-scope-detail {
+  font-size: 12px;
+  color: var(--muted);
+}
+
 main { max-width: 1360px; margin: 0 auto; padding: 36px 4%; min-height: 76vh; }
 main:focus { outline: none; }
 h1, h2, h3, p { margin-top: 0; }
@@ -1019,6 +1073,7 @@ dialog img { max-width: 100%; max-height: 75vh; object-fit: contain; }
 /* Coarse-pointer touch target minimum (WCAG 2.5.8 & mobile ergonomics) */
 @media (pointer: coarse) {
   .bank-switch a,
+  .exam-scope-pills button,
   .view-nav .quiet,
   .image-toolbar button,
   .quiz-meta button,

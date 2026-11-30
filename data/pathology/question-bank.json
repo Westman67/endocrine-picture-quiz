@@ -68,7 +68,8 @@
         null,
         null,
         null
-      ]
+      ],
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-pit-adenoma-gross",
@@ -126,7 +127,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Pituitary Neuroendocrine Tumor (PitNET / Adenoma)",
-      "condition_overview": "The WHO 2022 classification renamed pituitary adenoma to pituitary neuroendocrine tumor (PitNET) to reflect neuroendocrine lineage and occasional invasive behavior, though most remain benign and slow-growing."
+      "condition_overview": "The WHO 2022 classification renamed pituitary adenoma to pituitary neuroendocrine tumor (PitNET) to reflect neuroendocrine lineage and occasional invasive behavior, though most remain benign and slow-growing.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-pitnet-monomorphic-he",
@@ -184,7 +186,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "PitNET Histology & IHC Subtyping",
-      "condition_overview": "Normal anterior pituitary histology contains a mosaic of acidophils (GH, PRL), basophils (ACTH, TSH, FSH, LH), and chromophobes arranged in tight acini. Cellular uniformity (monomorphism) is a hallmark of neoplastic PitNET proliferation."
+      "condition_overview": "Normal anterior pituitary histology contains a mosaic of acidophils (GH, PRL), basophils (ACTH, TSH, FSH, LH), and chromophobes arranged in tight acini. Cellular uniformity (monomorphism) is a hallmark of neoplastic PitNET proliferation.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-reticulin-hyperplasia-vs-neoplasia",
@@ -241,7 +244,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Reticulin Stain: Hyperplasia vs. PitNET",
-      "condition_overview": "Reticulin staining is one of the highest-yield ancillary stains in pituitary pathology because small biopsies of physiologic hyperplasia (such as lactotroph hyperplasia in pregnancy) can otherwise mimic a PitNET on H&E."
+      "condition_overview": "Reticulin staining is one of the highest-yield ancillary stains in pituitary pathology because small biopsies of physiologic hyperplasia (such as lactotroph hyperplasia in pregnancy) can otherwise mimic a PitNET on H&E.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-pitnet-micro-vs-macro-mri",
@@ -298,7 +302,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "PitNET Radiologic Size Classification",
-      "condition_overview": "Microadenomas most often come to attention because of hormone hypersecretion (e.g., hyperprolactinemia or Cushing disease), whereas nonfunctioning PitNETs typically grow silently until they become macroadenomas causing visual field loss or hypopituitarism."
+      "condition_overview": "Microadenomas most often come to attention because of hormone hypersecretion (e.g., hyperprolactinemia or Cushing disease), whereas nonfunctioning PitNETs typically grow silently until they become macroadenomas causing visual field loss or hypopituitarism.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-craniopharyngioma-ab-histology",
@@ -359,7 +364,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Adamantinomatous vs. Papillary Craniopharyngioma",
-      "condition_overview": "Adamantinomatous craniopharyngiomas characteristically form 'machinery-oil' cysts rich in cholesterol crystals with prominent dystrophic calcifications and infiltrative brain margins, causing high recurrence rates. Papillary craniopharyngiomas are typically solid, non-calcified, well-circumscribed, and amenable to BRAF-targeted therapy."
+      "condition_overview": "Adamantinomatous craniopharyngiomas characteristically form 'machinery-oil' cysts rich in cholesterol crystals with prominent dystrophic calcifications and infiltrative brain margins, causing high recurrence rates. Papillary craniopharyngiomas are typically solid, non-calcified, well-circumscribed, and amenable to BRAF-targeted therapy.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-pituitary-apoplexy",
@@ -413,7 +419,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Pituitary Apoplexy",
-      "condition_overview": "Pituitary apoplexy most often occurs inside a previously undiagnosed or known macroadenoma. Acute ACTH deficiency can rapidly cause life-threatening hypotension and shock, making immediate empiric IV corticosteroids mandatory alongside neurosurgical evaluation."
+      "condition_overview": "Pituitary apoplexy most often occurs inside a previously undiagnosed or known macroadenoma. Acute ACTH deficiency can rapidly cause life-threatening hypotension and shock, making immediate empiric IV corticosteroids mandatory alongside neurosurgical evaluation.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-rathke-cleft-cyst",
@@ -467,7 +474,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Rathke Cleft Cyst",
-      "condition_overview": "Most Rathke cleft cysts are small (<1 cm) and asymptomatic incidentalomas; larger cysts can compress the pituitary or optic chiasm and are treated by simple surgical fenestration/drainage rather than aggressive resection."
+      "condition_overview": "Most Rathke cleft cysts are small (<1 cm) and asymptomatic incidentalomas; larger cysts can compress the pituitary or optic chiasm and are treated by simple surgical fenestration/drainage rather than aggressive resection.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-septo-optic-dysplasia",
@@ -521,7 +529,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Septo-Optic Dysplasia (de Morsier Syndrome)",
-      "condition_overview": "Visual impairment (nystagmus or poor fixation) is typically the earliest presenting feature, followed by growth failure from GH deficiency; additional anterior pituitary axes (TSH, ACTH, gonadotropins) may fail progressively over childhood."
+      "condition_overview": "Visual impairment (nystagmus or poor fixation) is typically the earliest presenting feature, followed by growth failure from GH deficiency; additional anterior pituitary axes (TSH, ACTH, gonadotropins) may fail progressively over childhood.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-alobar-holoprosencephaly",
@@ -579,7 +588,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Alobar Holoprosencephaly",
-      "condition_overview": "Holoprosencephaly spans a severity spectrum from alobar (single ventricle, no cleavage) → semilobar → lobar → middle interhemispheric fusion variant, and frequently causes hypothalamic-pituitary dysfunction including central diabetes insipidus."
+      "condition_overview": "Holoprosencephaly spans a severity spectrum from alobar (single ventricle, no cleavage) → semilobar → lobar → middle interhemispheric fusion variant, and frequently causes hypothalamic-pituitary dysfunction including central diabetes insipidus.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-ectopic-posterior-pituitary",
@@ -637,7 +647,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Pituitary Stalk Interruption Syndrome (Ectopic Posterior Pituitary)",
-      "condition_overview": "Congenital hypopituitarism from stalk interruption typically presents first with growth failure (proportionate short stature from GH deficiency) before delayed puberty or other anterior pituitary hormone deficits emerge."
+      "condition_overview": "Congenital hypopituitarism from stalk interruption typically presents first with growth failure (proportionate short stature from GH deficiency) before delayed puberty or other anterior pituitary hormone deficits emerge.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-lymphocytic-hypophysitis",
@@ -703,7 +714,8 @@
             "source": "E5/Lymphocytic Hypophysitis MRI - Radiograph.png"
           }
         ]
-      ]
+      ],
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-empty-sella-mri",
@@ -769,7 +781,8 @@
         null,
         null,
         null
-      ]
+      ],
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-acromegaly-portraits-workup",
@@ -843,7 +856,8 @@
         ],
         null,
         null
-      ]
+      ],
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-gigantism-photo",
@@ -913,7 +927,8 @@
           }
         ],
         null
-      ]
+      ],
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-central-vs-nephrogenic-di",
@@ -971,7 +986,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Central vs. Nephrogenic Diabetes Insipidus",
-      "condition_overview": "In gestational diabetes insipidus, placental vasopressinase rapidly degrades endogenous AVP; because desmopressin (DDAVP) resists vasopressinase cleavage, it effectively treats gestational DI as well as central DI."
+      "condition_overview": "In gestational diabetes insipidus, placental vasopressinase rapidly degrades endogenous AVP; because desmopressin (DDAVP) resists vasopressinase cleavage, it effectively treats gestational DI as well as central DI.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-vaptan-siad-mechanism",
@@ -1025,7 +1041,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "SIAD & Vaptan Mechanism of Action",
-      "condition_overview": "First-line management of chronic mild-to-moderate SIAD is fluid restriction; vaptans (V₂ antagonists) induce selective water diuresis, while severe symptomatic hyponatremia (seizures, coma) requires careful hypertonic saline without over-rapid correction."
+      "condition_overview": "First-line management of chronic mild-to-moderate SIAD is fluid restriction; vaptans (V₂ antagonists) induce selective water diuresis, while severe symptomatic hyponatremia (seizures, coma) requires careful hypertonic saline without over-rapid correction.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-sheehan-syndrome",
@@ -1079,7 +1096,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Sheehan Syndrome (Postpartum Pituitary Necrosis)",
-      "condition_overview": "Failure to lactate postpartum (absent prolactin surge) and failure to resume menses (gonadotropin deficiency) are classic early clues to Sheehan syndrome, though insidious TSH and ACTH deficiencies can surface months to years later."
+      "condition_overview": "Failure to lactate postpartum (absent prolactin surge) and failure to resume menses (gonadotropin deficiency) are classic early clues to Sheehan syndrome, though insidious TSH and ACTH deficiencies can surface months to years later.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-kallmann-syndrome",
@@ -1133,7 +1151,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Kallmann Syndrome",
-      "condition_overview": "Because the pituitary gonadotropes themselves remain intact in Kallmann syndrome, pulsatile GnRH or exogenous gonadotropin therapy can restore gonadal steroid production and fertility."
+      "condition_overview": "Because the pituitary gonadotropes themselves remain intact in Kallmann syndrome, pulsatile GnRH or exogenous gonadotropin therapy can restore gonadal steroid production and fertility.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-hypothalamic-nuclei",
@@ -1191,7 +1210,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Hypothalamic Nucleus Lesion Syndromes",
-      "condition_overview": "Additional high-yield hypothalamic localizations from E5: anterior hypothalamus lesion → hyperthermia (loss of heat dissipation); posterior hypothalamus lesion → poikilothermia (loss of heat conservation); suprachiasmatic nucleus → circadian rhythm disruption; Fröhlich syndrome (adiposogenital dystrophy) → hypothalamic obesity plus hypogonadism."
+      "condition_overview": "Additional high-yield hypothalamic localizations from E5: anterior hypothalamus lesion → hyperthermia (loss of heat dissipation); posterior hypothalamus lesion → poikilothermia (loss of heat conservation); suprachiasmatic nucleus → circadian rhythm disruption; Fröhlich syndrome (adiposogenital dystrophy) → hypothalamic obesity plus hypogonadism.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-tp-craniopharyngioma-mri",
@@ -1249,7 +1269,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Craniopharyngioma (Sagittal MRI)",
-      "condition_overview": "Because adamantinomatous craniopharyngiomas adhere tightly to the hypothalamus and optic chiasm with infiltrative margins, complete surgical resection is difficult and recurrence is common, often leaving permanent panhypopituitarism or diabetes insipidus."
+      "condition_overview": "Because adamantinomatous craniopharyngiomas adhere tightly to the hypothalamus and optic chiasm with infiltrative margins, complete surgical resection is difficult and recurrence is common, often leaving permanent panhypopituitarism or diabetes insipidus.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-tp-prolactinoma-mri-treatment",
@@ -1307,7 +1328,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Macroprolactinoma Management",
-      "condition_overview": "During pregnancy, dopamine agonists are typically discontinued in women with microprolactinomas (and carefully monitored in macroprolactinomas unless invasive or causing visual-field compression) because physiologic lactotroph expansion is expected."
+      "condition_overview": "During pregnancy, dopamine agonists are typically discontinued in women with microprolactinomas (and carefully monitored in macroprolactinomas unless invasive or causing visual-field compression) because physiologic lactotroph expansion is expected.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-tp-acromegaly-frontal-rx",
@@ -1365,7 +1387,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Somatotroph PitNET (Acromegaly) Management",
-      "condition_overview": "Somatotroph PitNETs belong to the PIT1 transcription-factor lineage. Medical options for persistent postoperative disease include octreotide/lanreotide (somatostatin receptor ligands), pegvisomant (GH receptor antagonist), and cabergoline."
+      "condition_overview": "Somatotroph PitNETs belong to the PIT1 transcription-factor lineage. Medical options for persistent postoperative disease include octreotide/lanreotide (somatostatin receptor ligands), pegvisomant (GH receptor antagonist), and cabergoline.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-pitnet-transcription-factors",
@@ -1413,7 +1436,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "PitNET Lineage Transcription Factors (WHO 2022)",
-      "condition_overview": "Recognizing that PIT1 covers GH, PRL, and TSH explains why plurihormonal tumors co-secreting GH and PRL (mammosomatotroph tumors) arise cleanly within a single transcription-factor lineage."
+      "condition_overview": "Recognizing that PIT1 covers GH, PRL, and TSH explains why plurihormonal tumors co-secreting GH and PRL (mammosomatotroph tumors) arise cleanly within a single transcription-factor lineage.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-hypopituitarism-order-two-stmt",
@@ -1465,7 +1489,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Hypopituitarism Reserve & Sequence of Loss",
-      "condition_overview": "Because GH is lost first, congenital hypopituitarism typically presents with growth failure before delayed puberty (FSH/LH). Prolactin is usually lost last (except in Sheehan syndrome, where failure to lactate is an early presenting sign)."
+      "condition_overview": "Because GH is lost first, congenital hypopituitarism typically presents with growth failure before delayed puberty (FSH/LH). Prolactin is usually lost last (except in Sheehan syndrome, where failure to lactate is an early presenting sign).",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-e5-water-deprivation-incorrect",
@@ -1517,7 +1542,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Water Deprivation & Desmopressin Test",
-      "condition_overview": "Diabetes insipidus is characterized by polyuria (>3 L/day), dilute urine (<200 mOsm/kg), and hypernatremia (>145 mEq/L) if thirst or water access is impaired. In pregnancy, placental vasopressinase causes gestational DI that responds to vasopressinase-resistant desmopressin."
+      "condition_overview": "Diabetes insipidus is characterized by polyuria (>3 L/day), dilute urine (<200 mOsm/kg), and hypernatremia (>145 mEq/L) if thirst or water access is impaired. In pregnancy, placental vasopressinase causes gestational DI that responds to vasopressinase-resistant desmopressin.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-ex5-nephron-water-diluting-adh",
@@ -1571,7 +1597,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Renal Water Handling, AVP Deficiency & SIADH",
-      "condition_overview": "Conversely, in SIADH, inappropriate continuous ADH secretion makes Segment X maximally permeable to water, concentrating the urine (>300 mOsm/kg) while retaining free water and producing euvolemic hyponatremia."
+      "condition_overview": "Conversely, in SIADH, inappropriate continuous ADH secretion makes Segment X maximally permeable to water, concentrating the urine (>300 mOsm/kg) while retaining free water and producing euvolemic hyponatremia.",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-ex6-raiu-scan-patterns",
@@ -1625,7 +1652,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Radioactive Iodine Uptake (RAIU) Interpretation",
-      "condition_overview": "RAIU separates hyperthyroidism caused by active de novo hormone synthesis (high uptake: Graves, TMNG, toxic adenoma) from thyrotoxicosis caused by follicular destruction (subacute/painless thyroiditis) or factitious hormone intake (low uptake)."
+      "condition_overview": "RAIU separates hyperthyroidism caused by active de novo hormone synthesis (high uptake: Graves, TMNG, toxic adenoma) from thyrotoxicosis caused by follicular destruction (subacute/painless thyroiditis) or factitious hormone intake (low uptake).",
+      "exam_block": "quiz2"
     },
     {
       "question_id": "q-ex6-autonomous-hot-nodule",
@@ -1678,7 +1706,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Toxic Thyroid Adenoma",
-      "condition_overview": "Because hyperfunctioning ('hot') nodules carry an extremely low risk of malignancy, they generally do not require fine-needle aspiration biopsy; cold nodules with suspicious ultrasound features undergo FNA."
+      "condition_overview": "Because hyperfunctioning ('hot') nodules carry an extremely low risk of malignancy, they generally do not require fine-needle aspiration biopsy; cold nodules with suspicious ultrasound features undergo FNA.",
+      "exam_block": "quiz2"
     },
     {
       "question_id": "q-ex6-papillary-thyroid-carcinoma",
@@ -1743,7 +1772,8 @@
         ],
         null,
         null
-      ]
+      ],
+      "exam_block": "quiz2"
     },
     {
       "question_id": "q-ex6-thyroid-synthesis-wolff-chaikoff",
@@ -1797,7 +1827,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Thyroid Hormone Synthesis & Iodine Autoregulation",
-      "condition_overview": "Thionamides (methimazole and propylthiouracil) inhibit TPO (steps 3–4); propylthiouracil (PTU) additionally inhibits peripheral 5'-deiodinase conversion of T₄ to active T₃ (alongside glucocorticoids and propranolol)."
+      "condition_overview": "Thionamides (methimazole and propylthiouracil) inhibit TPO (steps 3–4); propylthiouracil (PTU) additionally inhibits peripheral 5'-deiodinase conversion of T₄ to active T₃ (alongside glucocorticoids and propranolol).",
+      "exam_block": "quiz2"
     },
     {
       "question_id": "q-ex6-thyroiditis-antibodies-except",
@@ -1845,7 +1876,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Thyroiditis & Autoimmune Thyroid Disease",
-      "condition_overview": "Subacute de Quervain thyroiditis is typically self-limited and biphasic (transient destructive hyperthyroidism with low RAIU → transient hypothyroidism → euthyroidism)."
+      "condition_overview": "Subacute de Quervain thyroiditis is typically self-limited and biphasic (transient destructive hyperthyroidism with low RAIU → transient hypothyroidism → euthyroidism).",
+      "exam_block": "quiz2"
     },
     {
       "question_id": "q-ex8-cah-enzyme-deficiencies",
@@ -1899,7 +1931,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Congenital Adrenal Hyperplasia (CAH)",
-      "condition_overview": "Quick board rule for CAH: 21-OH = hypotension + hyperkalemia + ↑17-OHP + virilization; 11β-OH = hypertension + hypokalemia + virilization (↑DOC); 17α-OH = hypertension + hypokalemia + NO virilization (undervirilized XY, primary amenorrhea XX)."
+      "condition_overview": "Quick board rule for CAH: 21-OH = hypotension + hyperkalemia + ↑17-OHP + virilization; 11β-OH = hypertension + hypokalemia + virilization (↑DOC); 17α-OH = hypertension + hypokalemia + NO virilization (undervirilized XY, primary amenorrhea XX).",
+      "exam_block": "quiz2"
     },
     {
       "question_id": "q-ex8-addison-vs-secondary-ai",
@@ -1947,7 +1980,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Primary vs. Secondary Adrenal Insufficiency",
-      "condition_overview": "Autoimmune adrenalitis is the most common cause of primary adrenal insufficiency in developed countries (tuberculosis worldwide); treatment requires both glucocorticoid (hydrocortisone) and mineralocorticoid (fludrocortisone) replacement."
+      "condition_overview": "Autoimmune adrenalitis is the most common cause of primary adrenal insufficiency in developed countries (tuberculosis worldwide); treatment requires both glucocorticoid (hydrocortisone) and mineralocorticoid (fludrocortisone) replacement.",
+      "exam_block": "quiz2"
     },
     {
       "question_id": "q-ex8-pheochromocytoma-alpha-first",
@@ -1995,7 +2029,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Pheochromocytoma Preoperative Blockade",
-      "condition_overview": "Classic screening uses plasma free metanephrines or 24-hour urinary fractionated metanephrines. Remember to evaluate for familial syndromes (MEN 2A/2B, VHL, NF1) in young or bilateral cases."
+      "condition_overview": "Classic screening uses plasma free metanephrines or 24-hour urinary fractionated metanephrines. Remember to evaluate for familial syndromes (MEN 2A/2B, VHL, NF1) in young or bilateral cases.",
+      "exam_block": "quiz2"
     },
     {
       "question_id": "q-ex9-men-syndromes-comparison",
@@ -2043,7 +2078,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "MEN 1, MEN 2A, and MEN 2B Syndromes",
-      "condition_overview": "Because RET mutation carriers face an extremely high lifetime risk of aggressive medullary thyroid carcinoma (especially in MEN 2B), genetic testing of family members and prophylactic thyroidectomy in childhood are standard of care."
+      "condition_overview": "Because RET mutation carriers face an extremely high lifetime risk of aggressive medullary thyroid carcinoma (especially in MEN 2B), genetic testing of family members and prophylactic thyroidectomy in childhood are standard of care.",
+      "exam_block": "quiz2"
     },
     {
       "question_id": "q-ex9-mtc-pheo-surgical-order",
@@ -2091,7 +2127,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "MEN 2 Preoperative Pheochromocytoma Rule",
-      "condition_overview": "Always check plasma/urine metanephrines in any patient with medullary thyroid carcinoma before taking them to the operating room."
+      "condition_overview": "Always check plasma/urine metanephrines in any patient with medullary thyroid carcinoma before taking them to the operating room.",
+      "exam_block": "quiz2"
     },
     {
       "question_id": "q-ex9-carcinoid-insulinoma-markers",
@@ -2139,7 +2176,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Carcinoid Syndrome & Insulinoma Diagnostics",
-      "condition_overview": "Additional EX.9 neuroendocrine markers: gastrinoma (Zollinger-Ellison recurrent peptic ulcers), VIPoma (WDHA: watery diarrhea, hypokalemia, achlorhydria), glucagonoma (necrolytic migratory erythema + diabetes), and neuroblastoma (urinary VMA/HVA)."
+      "condition_overview": "Additional EX.9 neuroendocrine markers: gastrinoma (Zollinger-Ellison recurrent peptic ulcers), VIPoma (WDHA: watery diarrhea, hypokalemia, achlorhydria), glucagonoma (necrolytic migratory erythema + diabetes), and neuroblastoma (urinary VMA/HVA).",
+      "exam_block": "quiz2"
     },
     {
       "question_id": "q-ex12-insulin-resistance-progression",
@@ -2193,7 +2231,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Type 2 Diabetes Mellitus Pathogenesis",
-      "condition_overview": "Because Type 2 DM retains enough residual insulin early on to suppress ketogenesis, acute decompensation in older patients classically produces hyperosmolar hyperglycemic state (HHS) rather than DKA."
+      "condition_overview": "Because Type 2 DM retains enough residual insulin early on to suppress ketogenesis, acute decompensation in older patients classically produces hyperosmolar hyperglycemic state (HHS) rather than DKA.",
+      "exam_block": "quiz2"
     },
     {
       "question_id": "q-ex12-dka-hhs-and-cutoffs",
@@ -2241,7 +2280,8 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "DKA vs. HHS & Diabetes Diagnostic Cutoffs",
-      "condition_overview": "Both DKA and HHS require aggressive isotonic IV fluid resuscitation, IV insulin, and close potassium monitoring (as insulin drives K⁺ intracellularly even when initial serum K⁺ looks normal or elevated)."
+      "condition_overview": "Both DKA and HHS require aggressive isotonic IV fluid resuscitation, IV insulin, and close potassium monitoring (as insulin drives K⁺ intracellularly even when initial serum K⁺ looks normal or elevated).",
+      "exam_block": "quiz2"
     },
     {
       "question_id": "q-ex4-rq-sheehan-anterior-pituitary-gh",
@@ -2279,7 +2319,8 @@
         }
       ],
       "ground_truth_confidence": "high",
-      "ground_truth_basis": "Course-adapted EX.4 Scholar Rx Brick practice question and keyed explanation"
+      "ground_truth_basis": "Course-adapted EX.4 Scholar Rx Brick practice question and keyed explanation",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-ex4-rq-tshoma-axis-profile",
@@ -2317,7 +2358,8 @@
         }
       ],
       "ground_truth_confidence": "high",
-      "ground_truth_basis": "Course-adapted EX.4 Scholar Rx Brick practice question and keyed explanation"
+      "ground_truth_basis": "Course-adapted EX.4 Scholar Rx Brick practice question and keyed explanation",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-ex5-rq-siadh-seizures-mechanism",
@@ -2355,7 +2397,8 @@
         }
       ],
       "ground_truth_confidence": "high",
-      "ground_truth_basis": "Course-adapted EX.5 Scholar Rx Brick practice question and keyed explanation"
+      "ground_truth_basis": "Course-adapted EX.5 Scholar Rx Brick practice question and keyed explanation",
+      "exam_block": "quiz1"
     },
     {
       "question_id": "q-ex5-rq-sclc-siadh-v2-reabsorption",
@@ -2393,7 +2436,8 @@
         }
       ],
       "ground_truth_confidence": "high",
-      "ground_truth_basis": "Course-adapted EX.5 Scholar Rx Brick practice question and keyed explanation"
+      "ground_truth_basis": "Course-adapted EX.5 Scholar Rx Brick practice question and keyed explanation",
+      "exam_block": "quiz1"
     }
   ],
   "cases": [],

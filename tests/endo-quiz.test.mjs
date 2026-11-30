@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { empty, filtered, session, see, answer, override, totals, canReveal, validateImport, ordered, caseSession, allCasesSession, combinedSession, CONTENT_CATEGORIES } from '../engine.js';
-import { BANKS, CLINICAL_CASES, PHARMACOLOGY, COMBINED, NOTEBOOK, STUDY_SECTIONS, resolveBankConfig } from '../bank-config.js';
+import { BANKS, CLINICAL_CASES, PHARMACOLOGY, COMBINED, NOTEBOOK, STUDY_SECTIONS, EXAM_SCOPES, DEFAULT_EXAM_SCOPE, inferExamBlock, resolveExamScope, matchesExamScope, resolveBankConfig } from '../bank-config.js';
 import { normalizeNotebookDecks, flattenNotebookDecks } from '../notebook.js';
 
 const base = path.resolve(import.meta.dirname, '..');
@@ -297,4 +297,33 @@ test('Built-in Notebook decks load cleanly from data/notebook/decks.json with fu
     assert.ok(answer(p, q0, s.items[0]));
     p.session = s;
     assert.deepEqual(validateImport(JSON.parse(JSON.stringify(p)), builtInQs), p);
+});
+
+test('Quiz 1 (E1-E9 + EX.1-EX.5) and Quiz 2 (E10+ + EX.6-EX.12) exam_block scoping stays consistent across all sections', () => {
+    assert.equal(DEFAULT_EXAM_SCOPE, 'quiz1');
+    assert.deepEqual(EXAM_SCOPES.map(s => s.id), ['quiz1', 'quiz2', 'all']);
+    assert.equal(resolveExamScope(''), 'quiz1');
+    assert.equal(resolveExamScope('', 'quiz2'), 'quiz2');
+    assert.equal(resolveExamScope('?bank=pathology&exam=all', 'quiz1'), 'all');
+    assert.equal(resolveExamScope('?exam=invalid', 'quiz2'), 'quiz2');
+    assert.equal(inferExamBlock('E1'), 'quiz1');
+    assert.equal(inferExamBlock('E9'), 'quiz1');
+    assert.equal(inferExamBlock('E10'), 'quiz2');
+    assert.equal(inferExamBlock('EX.5'), 'quiz1');
+    assert.equal(inferExamBlock('EX.6'), 'quiz2');
+
+    const allCore = [...bank, ...pathBank, ...pharmBank, ...casesBank];
+    for (const q of allCore) {
+        assert.ok(q.exam_block === 'quiz1' || q.exam_block === 'quiz2', `missing valid exam_block on ${q.question_id}`);
+        assert.equal(q.exam_block, inferExamBlock(q.collection), `exam_block mismatch on ${q.question_id} (${q.collection})`);
+    }
+    const q1Core = allCore.filter(q => matchesExamScope(q, 'quiz1'));
+    const q2Core = allCore.filter(q => matchesExamScope(q, 'quiz2'));
+    assert.equal(q1Core.length, 177, `expected 177 Quiz 1 core/EX questions, got ${q1Core.length}`);
+    assert.ok(q2Core.length >= 23, `expected at least 23 Quiz 2 questions, got ${q2Core.length}`);
+    assert.equal(allCore.filter(q => matchesExamScope(q, 'all')).length, allCore.length);
+
+    const nbPayload = JSON.parse(fs.readFileSync(path.join(base, 'data/notebook/decks.json'), 'utf8'));
+    const nbDecks = normalizeNotebookDecks(nbPayload);
+    assert.equal(nbDecks.filter(d => matchesExamScope(d, 'quiz1')).reduce((s, d) => s + d.questions.length, 0), 30);
 });

@@ -1,7 +1,9 @@
+import {inferExamBlock} from './bank-config.js';
+
 export const VALID_SKILLS = new Set(['morphology', 'interpretation', 'stain', 'mechanism', 'management']);
 export const VALID_FORMATS = new Set(['vignette', 'except', 'two_statement', 'incorrect_statement', 'matching', 'comparison']);
 
-export function normalizeNotebookQuestion(raw, {deckId, collection = 'Notebook', index = 0} = {}) {
+export function normalizeNotebookQuestion(raw, {deckId, collection = 'Notebook', examBlock = null, index = 0} = {}) {
     const qid = String(raw.question_id || `nb-${deckId || 'deck'}-${index + 1}`).trim();
     const options = Array.isArray(raw.options) ? raw.options.map(o => String(o).trim()) : [];
     const correctIndex = Number.isInteger(raw.correct_index) ? raw.correct_index : 0;
@@ -21,6 +23,7 @@ export function normalizeNotebookQuestion(raw, {deckId, collection = 'Notebook',
         source_group_id: raw.source_group_id || `nb-grp-${qid}`,
         variant_id: raw.variant_id || 'text',
         collection: col,
+        exam_block: inferExamBlock(raw.exam_block ? raw : (examBlock ? {exam_block: examBlock} : col)),
         source_origin: 'lecture',
         category: raw.category || 'Questions',
         visual_kind: raw.visual_kind || 'text',
@@ -59,13 +62,15 @@ export function normalizeNotebookDecks(payload) {
         .map((deck, dIdx) => {
             const id = String(deck.id || `deck-${dIdx + 1}`).trim();
             const collection = String(deck.collection || 'Notebook').trim() || 'Notebook';
+            const examBlock = inferExamBlock(deck);
             return {
                 id,
                 title: String(deck.title || `Notebook Deck ${dIdx + 1}`).trim(),
                 collection,
+                exam_block: examBlock,
                 description: String(deck.description || '').trim(),
                 created_at: deck.created_at || null,
-                questions: deck.questions.map((q, qIdx) => normalizeNotebookQuestion(q, {deckId: id, collection, index: qIdx})),
+                questions: deck.questions.map((q, qIdx) => normalizeNotebookQuestion(q, {deckId: id, collection, examBlock, index: qIdx})),
             };
         });
 }
