@@ -381,20 +381,20 @@
       "study_skill": "management",
       "question_type": "Pathophysiology Diagram",
       "tested_concept": "Pituitary apoplexy acute hemorrhage, cavernous sinus ophthalmoplegia, and urgent management",
-      "stem": "A 54-year-old man with a known pituitary macroadenoma develops a sudden thunderclap 'worst headache of his life,' bilateral diplopia (label 3), and acute visual loss (label 2). What acute mechanism is illustrated, and what is the most urgent initial medical and surgical management?",
+      "stem": "A 54-year-old man with a known pituitary macroadenoma develops a sudden thunderclap 'worst headache of his life,' bilateral diplopia, and hypotension, with the MRI shown. Which immediate intervention is most critical?",
       "options": [
-        "Slow CSF herniation through the diaphragma sellae; elective observation with repeat MRI in 1 year",
-        "Autoimmune lymphocytic infiltration of the stalk; outpatient oral levothyroxine monotherapy",
-        "Acute PitNET hemorrhage/infarction; urgent IV glucocorticoids and surgical decompression",
-        "Postpartum ischemic infarction of the anterior lobe; high-dose oral cabergoline therapy"
+        "Oral cabergoline and repeat MRI in 6 months",
+        "IV glucocorticoids and urgent surgical decompression",
+        "Oral levothyroxine prior to cortisol testing",
+        "Outpatient observation with serial visual fields"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "Step 1. The diagram depicts acute hemorrhage/infarction within a sellar tumor expanding superiorly into the optic chiasm (2) and third ventricle (1, obstructive hydrocephalus) and laterally into both cavernous sinuses (3, CN III/IV/VI ophthalmoplegia). Step 2. Pituitary apoplexy is a neuroendocrine emergency requiring immediate IV glucocorticoid replacement (to prevent fatal adrenal crisis) and urgent transsphenoidal surgical decompression for neuro-ophthalmic deficits.",
       "choice_rationales": [
-        "Empty sella is a chronic CSF herniation that rarely causes sudden thunderclap headache or acute bilateral cavernous sinus ophthalmoplegia.",
-        "Lymphocytic hypophysitis presents subacutely (often peripartum or with CTLA-4 inhibitors) and giving levothyroxine alone without cortisol risks precipitating adrenal crisis.",
-        "Sudden thunderclap headache (89%) with ophthalmoplegia (78%) and visual loss (52%) defines pituitary apoplexy, which requires emergent IV hydrocortisone and urgent transsphenoidal decompression.",
-        "Sheehan syndrome occurs after severe postpartum hemorrhage rather than hemorrhage into a preexisting macroadenoma, and cabergoline does not relieve acute apoplexy compression."
+        "Cabergoline is first-line for stable prolactinomas, not an acute neurosurgical and adrenal emergency like pituitary apoplexy.",
+        "Correct. Pituitary apoplexy (acute PitNET hemorrhage or ischemic infarction) requires immediate stress-dose IV glucocorticoids and urgent transsphenoidal decompression to protect vision and cranial nerves.",
+        "Starting thyroid hormone before replacing deficient cortisol can precipitate fatal adrenal crisis.",
+        "Outpatient observation with serial visual fields is dangerous because pituitary apoplexy risks permanent blindness, cranial nerve palsy, and cardiovascular collapse."
       ],
       "visual_clues": [
         "Central hemorrhagic crimson sellar mass expanding acutely in all four directions",
@@ -491,20 +491,20 @@
       "study_skill": "interpretation",
       "question_type": "Pediatric Brain MRI",
       "tested_concept": "Septo-optic dysplasia diagnostic triad and most common hormone deficiency",
-      "stem": "An infant evaluated for nystagmus and poor visual tracking undergoes brain MRI (coronal left, sagittal right), demonstrating fused squared-off frontal horns without a midline septum pellucidum, a hypoplastic optic chiasm (OC), and a small anterior pituitary (AP). What is the diagnosis, and which pituitary hormone is most commonly deficient?",
+      "stem": "An infant evaluated for nystagmus and poor visual tracking undergoes brain MRI (coronal left, sagittal right), demonstrating an absent septum pellucidum and optic nerve hypoplasia (septo-optic dysplasia). Which anterior pituitary hormone deficiency is most commonly associated?",
       "options": [
-        "Septo-optic dysplasia; growth hormone (GH) deficiency",
-        "Alobar holoprosencephaly; isolated prolactin excess",
-        "Kallmann syndrome; isolated vasopressin (ADH) deficiency",
-        "Empty sella syndrome; isolated ACTH excess"
+        "Growth hormone (GH) deficiency",
+        "Isolated prolactin deficiency",
+        "Autonomous ACTH hypersecretion",
+        "Excess oxytocin release"
       ],
       "correct_index": 0,
       "explanation": "Step 1. The MRI demonstrates classic features of septo-optic dysplasia (de Morsier syndrome): absent septum pellucidum (box-like fused lateral ventricles), optic nerve/chiasm hypoplasia, and pituitary hypoplasia. Step 2. Diagnosis requires ≥2 of these three triad features; visual impairment is usually the first sign, and GH deficiency is the most common endocrine deficit.",
       "choice_rationales": [
-        "Absent septum pellucidum, optic chiasm hypoplasia, and pituitary hypoplasia fulfill the diagnostic triad of septo-optic dysplasia, in which GH is the most frequent hormonal deficiency.",
-        "Alobar holoprosencephaly produces a single monoventricle with complete failure of forebrain cleavage and severe midline facial defects (cyclopia/proboscis), not isolated absence of the septum pellucidum.",
-        "Kallmann syndrome presents with anosmia and hypogonadotropic hypogonadism from failed GnRH neuron migration, without absent septum pellucidum or optic nerve hypoplasia.",
-        "Empty sella syndrome shows CSF filling the sella in adults (commonly obese females) and does not cause congenital absent septum pellucidum or optic chiasm hypoplasia."
+        "Correct. Septo-optic dysplasia (de Morsier syndrome) commonly causes hypothalamic-pituitary dysfunction, with growth hormone (GH) deficiency being the most frequent endocrine deficit.",
+        "Isolated prolactin deficiency is rare and is not the classic endocrine manifestation of septo-optic dysplasia.",
+        "Septo-optic dysplasia causes hypopituitarism rather than autonomous ACTH excess.",
+        "Posterior pituitary involvement presents as AVP deficiency (DI) rather than oxytocin excess."
       ],
       "visual_clues": [
         "Coronal MRI (left): absent midline septum pellucidum producing a squared-off single anterior ventricular roof",
@@ -731,20 +731,20 @@
       "study_skill": "interpretation",
       "question_type": "Sagittal T1 Brain MRI",
       "tested_concept": "Primary empty sella syndrome CSF herniation and clinical profile",
-      "stem": "A 44-year-old woman with obesity, hypertension, and chronic headaches undergoes sagittal T1-weighted MRI. The sella turcica is filled with dark CSF signal, flattening the pituitary gland into a thin rim along the sellar floor (arrow). Which statement best describes this entity?",
+      "stem": "A 44-year-old woman with obesity, hypertension, and chronic headaches undergoes the sagittal T1-weighted MRI shown, revealing CSF herniation filling the sella turcica and flattening the pituitary gland against the floor. Which diagnosis best explains this finding?",
       "options": [
-        "Primary empty sella; female-predominant (4:1), linked to obesity and intracranial hypertension",
-        "Pituitary apoplexy; acute intratumoral hemorrhage requiring emergent transsphenoidal decompression",
-        "Pituitary macroadenoma; solid enhancing mass elevating the optic chiasm",
-        "Ectopic posterior pituitary; congenital stalk interruption with a median eminence bright spot"
+        "Primary empty sella",
+        "Pituitary macroadenoma",
+        "Adamantinomatous craniopharyngioma",
+        "Lymphocytic hypophysitis"
       ],
       "correct_index": 0,
       "explanation": "Step 1. Sagittal T1 MRI shows the sella turcica expanded and filled with CSF-intensity fluid, compressing the pituitary into a thin crescent along the bony floor (arrow). Step 2. Primary empty sella syndrome results from herniation of the arachnoid membrane and CSF through an incompetent diaphragma sellae, has a 4:1 female predominance, and is associated with obesity, hypertension, and idiopathic intracranial hypertension.",
       "choice_rationales": [
-        "CSF herniation flattening the gland against the sellar floor is classic empty sella syndrome, which classically occurs in middle-aged women with obesity, hypertension, or IIH and often leaves pituitary function intact.",
-        "Pituitary apoplexy shows an expanded hemorrhagic mass rather than a CSF-filled sella with a flattened gland.",
-        "A macroadenoma fills and enlarges the sella with solid tissue rather than dark CSF.",
-        "Ectopic posterior pituitary shows a small sella and a bright T1 dot at the median eminence rather than CSF herniation flattening the gland."
+        "Correct. Primary empty sella (4:1 female-predominant, linked to obesity and intracranial hypertension) results from arachnoid/CSF herniation through an incompetent diaphragma sellae.",
+        "A macroadenoma fills the sella with a solid soft-tissue mass >1 cm rather than CSF signal.",
+        "Craniopharyngiomas appear as calcified cystic suprasellar masses rather than an empty CSF-filled sella.",
+        "Lymphocytic hypophysitis produces symmetric enlargement of the pituitary gland and thickened stalk."
       ],
       "visual_clues": [
         "Dark CSF-intensity space occupying almost the entire sella turcica",
@@ -798,20 +798,20 @@
       "study_skill": "interpretation",
       "question_type": "Clinical Photographs (Longitudinal)",
       "tested_concept": "Acromegaly clinical progression, IGF-1 screening, and OGTT confirmation",
-      "stem": "Comparing an earlier portrait (right) with a later portrait (left) of the same adult woman reveals progressive coarsening of facial features, broadened nose, thickened lips, and prominent brow/jaw. Why is a single random GH level unreliable for diagnosis, and what is the correct screening and confirmatory sequence?",
+      "stem": "Comparing an earlier portrait (right) with a later portrait (left) of the same adult woman reveals progressive coarsening of facial features, jaw prognathism, and soft-tissue thickening. Which diagnostic workup best confirms the diagnosis?",
       "options": [
-        "GH has a 20-hour half-life; screen with random GH, then confirm with an insulin-induced hypoglycemia test",
-        "GH is pulsatile; screen with IGF-1, then confirm with failed GH suppression on OGTT",
-        "GH is tonically inhibited by dopamine; screen with serum prolactin, then confirm with a water deprivation test",
-        "GH rises primarily during pregnancy; screen with urine free cortisol, then confirm with low-dose dexamethasone"
+        "Single random serum GH level",
+        "Serum IGF-1 followed by oral glucose tolerance test",
+        "Morning serum cortisol followed by dexamethasone",
+        "Serum prolactin followed by TRH stimulation"
       ],
       "correct_index": 1,
       "explanation": "Step 1. The longitudinal portraits show classic adult-onset acromegaly (post-epiphyseal fusion), with progressive soft-tissue and craniofacial bone enlargement from chronic GH/IGF-1 excess. Step 2. Because pituitary GH secretion is pulsatile, a single random GH level is uninformative; diagnosis starts with measuring stable serum IGF-1 and is confirmed by failure of GH to suppress during an oral glucose tolerance test (OGTT).",
       "choice_rationales": [
-        "IGF-1—not GH—has the ~20-hour half-life; insulin-induced hypoglycemia tests for GH or ACTH deficiency rather than GH excess.",
-        "Pulsatile GH fluctuates widely throughout the day, so elevated serum IGF-1 is the best initial screen and non-suppressible GH during an OGTT confirms autonomous somatotroph excess.",
-        "Water deprivation tests evaluate diabetes insipidus, and prolactin screening evaluates lactotroph excess rather than acromegaly.",
-        "Urine free cortisol and dexamethasone suppression evaluate Cushing syndrome (hypercortisolism), not somatotroph GH excess."
+        "Because pituitary GH is secreted in intermittent pulses, a single random GH level is unreliable for diagnosing acromegaly.",
+        "Correct. Screen with stable serum IGF-1 (~20-hour half-life) and confirm autonomous GH excess with failure of GH to suppress during an oral glucose tolerance test (OGTT).",
+        "Cortisol and dexamethasone suppression evaluate Cushing syndrome rather than GH excess.",
+        "Prolactin and TRH evaluate hyperprolactinemia rather than somatotroph excess."
       ],
       "visual_clues": [
         "Progressive broadening of the nasal bridge and thickening of the lips in the left (later) portrait",
@@ -1451,20 +1451,20 @@
       "study_skill": "mechanism",
       "question_type": "Pathophysiology",
       "tested_concept": "Hypopituitarism >75% threshold, classic sequence of anterior hormone loss, and proportionate short stature",
-      "stem": "A child with a slowly expanding suprasellar mass develops proportionate linear growth deceleration as anterior pituitary destruction progresses. At what approximate threshold of gland loss does clinical hypopituitarism emerge, and what hormone-loss sequence is classic?",
+      "stem": "A child with a slowly expanding suprasellar mass develops proportionate linear growth deceleration as anterior pituitary destruction progresses. Approximately what proportion of anterior pituitary parenchyma must be lost before clinical hypopituitarism typically emerges?",
       "options": [
-        ">25% gland loss; ACTH → TSH → PRL → FSH/LH → GH",
-        ">50% gland loss; PRL → ACTH → TSH → GH → FSH/LH",
-        ">75% gland loss; GH → FSH/LH → TSH → ACTH → PRL",
-        ">90% gland loss; TSH → GH → ACTH → FSH/LH → PRL"
+        ">25%",
+        ">50%",
+        ">75%",
+        ">95%"
       ],
       "correct_index": 2,
       "explanation": "Step 1. Because the anterior pituitary has large functional reserve, clinical hypopituitarism typically requires destruction of >75% of the parenchyma, with anterior hormones characteristically lost in the sequence GH → FSH/LH → TSH → ACTH → PRL. Step 2. Because GH/IGF-1 drives balanced axial and appendicular linear growth, childhood GH deficiency produces proportionate short stature—unlike disproportionate skeletal dysplasias such as achondroplasia.",
       "choice_rationales": [
-        "The anterior pituitary has substantial functional reserve, so >25% destruction does not yet cause clinical failure, and ACTH is typically spared until late rather than lost first.",
-        "Loss of >50% of the anterior pituitary still leaves adequate reserve, and prolactin is characteristically lost last rather than first.",
-        "Correct. Clinical hypopituitarism typically appears once >75% of anterior pituitary parenchyma is destroyed, following the classic loss sequence GH → FSH/LH → TSH → ACTH → PRL with proportionate short stature in children.",
-        "Hypopituitarism emerges earlier than >90% loss (typically >75%), and GH and gonadotropins are lost before TSH rather than after it."
+        "The anterior pituitary has wide functional reserve, so losing >25% of parenchyma does not yet cause clinical failure.",
+        "Even >50% parenchymal loss typically leaves sufficient reserve to maintain basal hormone secretion.",
+        "Correct. Clinical hypopituitarism typically requires destruction of >75% of the anterior pituitary, following the classic loss sequence GH → FSH/LH → TSH → ACTH → PRL.",
+        "Clinical hypopituitarism emerges earlier than >95% destruction (typically once loss exceeds 75%)."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -1558,20 +1558,20 @@
       "study_skill": "stain",
       "question_type": "Cross-Lecture Synthesis (E1 + E5)",
       "tested_concept": "PitNET reticulin loss and WHO 2022 transcription-factor IHC",
-      "stem": "A 56-year-old man undergoes resection of a pituitary mass. Routine H&E shows uniform monomorphic sheets of bland round cells, and a reticulin stain shows complete loss of the normal acinar meshwork. Which diagnosis and next diagnostic step are indicated?",
+      "stem": "A 56-year-old man undergoes resection of a pituitary mass. Routine H&E shows monomorphic sheets of cells, and a reticulin stain reveals complete loss of the normal acinar reticulin network. Under WHO 2022 criteria, which next pathology step best classifies this PitNET?",
       "options": [
-        "Pituitary hyperplasia; observe clinically because lost reticulin excludes neoplasia",
-        "Metastatic PitNET; initiate systemic chemotherapy because reticulin loss defines metastasis",
-        "Pituitary neuroendocrine tumor (PitNET); perform lineage transcription-factor IHC",
-        "Rathke cleft cyst; perform simple cyst aspiration because monomorphic sheets represent mucin"
+        "Lineage transcription-factor IHC (PIT1, TPIT, SF1)",
+        "Routine H&E acidophil and basophil color grading",
+        "Electron microscopy for rough ER spacing",
+        "Congo red staining for calcitonin amyloid"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "Step 1. Loss of the type III collagen reticulin acinar network distinguishes a monomorphic PitNET (neoplasia) from pituitary hyperplasia (which preserves an intact expanded reticulin framework). Step 2. Because routine H&E cannot reliably determine PitNET lineage, WHO 2022 classification requires immunohistochemistry for lineage transcription factors (PIT1, TPIT, SF1) and pituitary hormones to guide therapy (such as somatostatin analogs).",
       "choice_rationales": [
-        "Incorrect: pituitary hyperplasia preserves an intact, expanded reticulin network, whereas loss of reticulin confirms PitNET neoplasia.",
-        "Incorrect: under WHO 2022 criteria, local invasion or reticulin loss does not define metastatic PitNET; metastasis requires documented distant or craniospinal spread.",
-        "Correct: monomorphic sheets with disrupted reticulin establish a PitNET, and immunohistochemistry for PIT1, TPIT, SF1, and hormones is required to assign lineage and guide therapy.",
-        "Incorrect: Rathke cleft cysts are lined by benign simple ciliated cuboidal/columnar epithelium with goblet cells and mucoid fluid, not solid monomorphic sheets with reticulin loss."
+        "Correct. Once monomorphic sheets with disrupted reticulin establish a PitNET, WHO 2022 classification requires immunohistochemistry for lineage transcription factors (PIT1, TPIT, SF1) and pituitary hormones.",
+        "Routine H&E acidophil, basophil, and chromophobe staining is an obsolete descriptive scheme that cannot assign WHO 2022 PitNET cell lineage.",
+        "Electron microscopy for rough ER spacing is not the standard WHO 2022 diagnostic classifier for routine PitNET subtyping.",
+        "Congo red staining identifies calcitonin amyloid in medullary thyroid carcinoma rather than classifying anterior pituitary PitNETs."
       ],
       "visual_clues": [],
       "visual_target": "Text-only cross-lecture synthesis item",
@@ -1611,20 +1611,20 @@
       "study_skill": "morphology",
       "question_type": "Cross-Lecture Comparison (E1 + E5)",
       "tested_concept": "Adamantinomatous vs. papillary craniopharyngioma",
-      "stem": "A 9-year-old boy has growth failure, polyuria, and bitemporal hemianopia from a calcified cystic suprasellar mass filled with dark 'machinery-oil' fluid and wet keratin nodules on histology. Which embryonic origin and driver mutation characterize this neoplasm?",
+      "stem": "A 9-year-old boy has growth failure, polyuria, and bitemporal hemianopia from a calcified suprasellar mass. Biopsy shows peripheral palisading epithelium, stellate reticulum, and nodules of 'wet keratin.' Which somatic mutation characterizes this tumor?",
       "options": [
-        "Olfactory placode ectoderm; arrested GnRH neuron migration causing Kallmann syndrome",
-        "Rathke pouch oral ectoderm; BRAF p.V600E mutation in papillary craniopharyngioma",
-        "Diencephalic neuroectoderm; loss of reticulin framework in a gonadotroph PitNET",
-        "Rathke pouch oral ectoderm; CTNNB1 mutation in adamantinomatous craniopharyngioma"
+        "CTNNB1 (β-catenin) mutation",
+        "BRAF V600E mutation",
+        "RET proto-oncogene mutation",
+        "AIRE gene mutation"
       ],
-      "correct_index": 3,
+      "correct_index": 0,
       "explanation": "Step 1. Pediatric calcified cystic suprasellar masses with 'machinery-oil' cholesterol fluid and wet keratin nodules are classic adamantinomatous craniopharyngiomas arising from Rathke pouch (oral ectoderm) remnants and driven by CTNNB1 (β-catenin) mutations. Step 2. By contrast, papillary craniopharyngiomas occur primarily in adults as solid nonkeratinizing squamous papillary masses driven by BRAF p.V600E mutations.",
       "choice_rationales": [
-        "Incorrect: Kallmann syndrome is failed GnRH neuron migration from the olfactory placode causing anosmia and hypogonadotropic hypogonadism without a calcified suprasellar mass.",
-        "Incorrect: papillary craniopharyngioma (BRAF p.V600E) typically affects adults and forms solid, nonkeratinizing masses with rare calcification rather than pediatric machinery-oil cysts.",
-        "Incorrect: PitNETs derive from anterior pituitary Rathke pouch cells (not neuroectoderm) and do not produce calcified machinery-oil cysts with wet keratin.",
-        "Correct: adamantinomatous craniopharyngioma arises from Rathke pouch remnants in children, showing calcifications, machinery-oil cyst fluid, wet keratin, and CTNNB1 mutations."
+        "Correct. Pediatric adamantinomatous craniopharyngioma arises from Rathke pouch remnants, displays calcifications, machinery-oil cyst fluid, peripheral palisading, stellate reticulum, and wet keratin, and is driven by CTNNB1 (β-catenin) mutations.",
+        "BRAF V600E mutations characterize adult papillary craniopharyngioma, which forms solid, nonkeratinizing masses with rare calcification rather than wet keratin and machinery-oil cysts.",
+        "RET proto-oncogene mutations cause MEN 2A/2B and familial medullary thyroid carcinoma rather than pediatric suprasellar craniopharyngiomas.",
+        "AIRE gene mutations cause autoimmune polyendocrine syndrome type 1 (APS-1), not a calcified suprasellar Rathke pouch neoplasm."
       ],
       "visual_clues": [],
       "visual_target": "Text-only cross-lecture synthesis item",
@@ -2094,12 +2094,12 @@
       "study_skill": "morphology",
       "question_type": "Histopathology (H&E)",
       "tested_concept": "Papillary thyroid carcinoma Orphan Annie eye nuclei, nuclear grooves, and genetics",
-      "stem": "Fine-needle biopsy of a solitary cold thyroid nodule reveals overlapping enlarged nuclei with ground-glass central clearing ('Orphan Annie eyes') and longitudinal nuclear grooves (shown). Which tumor, spread pattern, and genetic drivers match this histology?",
+      "stem": "Fine-needle biopsy of a solitary cold thyroid nodule reveals overlapping enlarged nuclei with ground-glass central clearing ('Orphan Annie eyes') and longitudinal nuclear grooves (shown). Which tumor and primary route of spread match this histology?",
       "options": [
-        "Follicular thyroid carcinoma; hematogenous spread; RAS mutations and PAX8-PPARγ translocations",
-        "Papillary thyroid carcinoma; lymphatic spread; RET/PTC rearrangements and BRAF mutations",
-        "Medullary thyroid carcinoma; calcitonin-amyloid stroma; germline RET proto-oncogene mutation",
-        "Anaplastic thyroid carcinoma; pleomorphic giant cells; elderly rapid local airway invasion"
+        "Follicular carcinoma via bloodstream",
+        "Papillary carcinoma via lymphatics",
+        "Medullary carcinoma via lymphatics",
+        "Anaplastic carcinoma via direct invasion"
       ],
       "correct_index": 1,
       "explanation": "Step 1. Optically clear ('Orphan Annie eye') nuclei, nuclear grooves, and intranuclear pseudoinclusions are pathognomonic cytologic hallmarks of papillary thyroid carcinoma (often accompanied by concentric calcified psammoma bodies). Step 2. Papillary carcinoma is the most common thyroid malignancy, has an excellent prognosis, spreads primarily via lymphatics, and is linked to childhood radiation exposure, RET/PTC rearrangements, and BRAF mutations.",
@@ -2617,20 +2617,20 @@
       "study_skill": "interpretation",
       "question_type": "Diagnostic Criteria & Acute Complications",
       "tested_concept": "Diabetes diagnostic thresholds and DKA vs HHS differentiation",
-      "stem": "A 67-year-old man with Type 2 diabetes presents obtunded with blood glucose 890 mg/dL, serum osmolality 348 mOsm/kg, arterial pH 7.36, bicarbonate 21 mEq/L, and trace urine ketones. Which acute hyperglycemic emergency is present, and what HbA1c or fasting plasma glucose cutoff establishes a diabetes mellitus diagnosis?",
+      "stem": "A 67-year-old man with type 2 diabetes presents obtunded with blood glucose 890 mg/dL, serum osmolality 348 mOsm/kg, arterial pH 7.36, bicarbonate 22 mEq/L, and minimal urine ketones. Which acute diagnosis best explains this presentation?",
       "options": [
-        "Hyperosmolar hyperglycemic state (HHS); diagnosis requires HbA1c ≥7.5% or fasting plasma glucose ≥150 mg/dL",
-        "Diabetic ketoacidosis (DKA); diagnosis requires HbA1c ≥5.7% or fasting plasma glucose ≥100 mg/dL",
-        "Hyperosmolar hyperglycemic state (HHS); diagnosis requires HbA1c ≥6.5% or fasting plasma glucose ≥126 mg/dL",
-        "Diabetic ketoacidosis (DKA); diagnosis requires HbA1c ≥6.5% or 2-hour OGTT ≥140 mg/dL"
+        "Diabetic ketoacidosis (DKA)",
+        "Hyperosmolar hyperglycemic state (HHS)",
+        "Lactic acidosis from metformin",
+        "Insulinoma-induced neuroglycopenia"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "Step 1. Extreme hyperglycemia (>600 mg/dL) and severe hyperosmolarity (>320 mOsm/kg) with near-normal pH (>7.30), preserved bicarbonate, and minimal ketosis define hyperosmolar hyperglycemic state (HHS), because residual insulin prevents uncontrolled lipolysis/ketogenesis. Step 2. Standard diagnostic thresholds for diabetes mellitus are HbA1c ≥6.5%, fasting plasma glucose ≥126 mg/dL, 2-hour 75 g OGTT ≥200 mg/dL, or random glucose ≥200 mg/dL with classic symptoms.",
       "choice_rationales": [
-        "The diabetes diagnostic cutoffs are HbA1c ≥6.5% and FPG ≥126 mg/dL, not 7.5% or 150 mg/dL.",
-        "DKA requires high-anion-gap metabolic acidosis (pH <7.30, low HCO₃⁻, strong ketonemia), and HbA1c 5.7–6.4% or FPG 100–125 mg/dL represents prediabetes.",
-        "Extreme hyperosmolarity (348 mOsm/kg) without ketoacidosis defines HHS, and standard diabetes diagnostic cutoffs are HbA1c ≥6.5% or FPG ≥126 mg/dL.",
-        "A 2-hour OGTT of 140–199 mg/dL indicates impaired glucose tolerance (prediabetes); diabetes requires ≥200 mg/dL, and this patient lacks DKA acidosis."
+        "DKA presents with high-anion-gap metabolic acidosis (low pH/bicarbonate) and prominent ketonuria rather than pH 7.36 with minimal ketones.",
+        "Correct. Severe hyperglycemia, marked hyperosmolality (>300 mOsm/kg), and absent ketoacidosis (residual insulin suppresses ketogenesis) define HHS (diabetes diagnostic thresholds: HbA1c ≥6.5% or fasting glucose ≥126 mg/dL).",
+        "Metformin lactic acidosis causes severe metabolic acidosis (low pH and bicarbonate), not a near-normal pH of 7.36 with osmolality 348.",
+        "Insulinoma causes hypoglycemia (<55 mg/dL), not severe hyperglycemia of 890 mg/dL."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",

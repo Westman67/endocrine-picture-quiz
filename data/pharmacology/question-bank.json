@@ -123,20 +123,20 @@
       "study_skill": "management",
       "question_type": "Cross-Lecture Synthesis (E6 + E8)",
       "tested_concept": "Laron syndrome GH receptor resistance and mecasermin",
-      "stem": "An 8-year-old boy with severe proportionate short stature has markedly elevated serum GH, undetectable serum IGF-1, and zero growth response to recombinant human GH (somatropin) injections. Which diagnosis and targeted therapy best fit his laboratory profile?",
+      "stem": "An 8-year-old boy with severe proportionate short stature and open epiphyses has markedly elevated serum GH levels alongside very low serum IGF-1 that fails to rise after exogenous GH administration (Laron syndrome). Which targeted therapy is indicated?",
       "options": [
-        "Laron syndrome (GH receptor defect); treat with recombinant IGF-1 (mecasermin)",
-        "Pituitary dwarfism; increase recombinant somatropin dose while monitoring random GH",
-        "Congenital hypothyroidism; treat with pegvisomant to unblock hepatic IGF-1 synthesis",
-        "Acromegaly; treat with depot octreotide to normalize circulating IGF-1 levels"
+        "Somatropin (recombinant GH)",
+        "Mecasermin (recombinant IGF-1)",
+        "Pegvisomant (GH receptor antagonist)",
+        "Octreotide (somatostatin analog)"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Step 1. High circulating GH coupled with very low IGF-1 and failure to respond to exogenous GH defines target-tissue GH receptor resistance (Laron dwarfism), where loss of IGF-1 removes negative feedback on hypothalamic somatostatin/GHRH. Step 2. Bypassing the defective GH receptor with recombinant IGF-1 (mecasermin) partially restores linear growth (though incomplete without GH's direct dual-effector recruitment of prechondrocytes).",
       "choice_rationales": [
-        "Correct: high GH with very low IGF-1 and GH resistance defines Laron syndrome, treated by bypassing the receptor with recombinant IGF-1 (mecasermin).",
-        "Incorrect: pituitary dwarfism presents with LOW GH and low IGF-1 and responds briskly to somatropin, whereas this boy has elevated GH and GH resistance.",
-        "Incorrect: pegvisomant is a GH receptor antagonist used to treat GH excess (acromegaly), which would worsen growth failure in a child.",
-        "Incorrect: acromegaly causes GH and IGF-1 excess after epiphyseal closure rather than childhood short stature with undetectable IGF-1."
+        "Somatropin (recombinant GH) works in GH-deficient pituitary dwarfism, whereas this child has GH-receptor resistance (Laron syndrome) and fails to generate IGF-1 after GH dosing.",
+        "Correct. High GH with very low IGF-1 that does not respond to exogenous GH defines Laron syndrome, which is treated by bypassing the defective GH receptor with mecasermin (recombinant IGF-1).",
+        "Pegvisomant is a GH receptor antagonist used to treat GH excess (acromegaly) and would worsen growth failure in a child.",
+        "Octreotide suppresses pituitary GH secretion (used in acromegaly or neuroendocrine tumors) rather than replacing deficient IGF-1."
       ],
       "visual_clues": [],
       "visual_target": "Text-only cross-lecture synthesis item",
@@ -176,20 +176,20 @@
       "study_skill": "mechanism",
       "question_type": "Cross-Lecture Synthesis (E5 + E6 + E8)",
       "tested_concept": "Pegvisomant GHR antagonist mechanism and tumor surveillance",
-      "stem": "A 55-year-old man with acromegaly who failed surgery and somatostatin analogs is started on pegvisomant, normalizing his serum IGF-1 and improving soft-tissue swelling. Which monitoring caveat reflects pegvisomant's exact mechanism of action?",
+      "stem": "A 55-year-old man with acromegaly who failed surgery and somatostatin analogs achieves normal serum IGF-1 on daily pegvisomant. Why must periodic pituitary MRI surveillance continue during therapy?",
       "options": [
-        "Pegvisomant permanently shrinks somatotroph adenomas by binding pituitary D₂ receptors outside the blood-brain barrier",
-        "Pegvisomant blocks peripheral GH receptors without shrinking tumors; continue MRI monitoring",
-        "Pegvisomant suppresses pancreatic insulin secretion more potently than GH, causing immediate ketoacidosis",
-        "Pegvisomant lowers both circulating GH and IGF-1 to zero by inhibiting hypothalamic GHRH synthesis"
+        "It blocks peripheral GH receptors without shrinking the tumor",
+        "It crosses the blood-brain barrier to trigger pituitary apoplexy",
+        "It stimulates hepatic IGF-1 production during long-term dosing",
+        "It acts as a D₂ receptor antagonist that enlarges lactotrophs"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Step 1. Pegvisomant is a mutated, PEGylated GH receptor antagonist that blocks peripheral GH signaling (lowering hepatic IGF-1) while prolonging its own half-life by reducing renal/hepatic clearance. Step 2. Because it blocks peripheral receptors rather than directly shrinking the pituitary adenoma (and reduced IGF-1 removes negative feedback), clinicians must follow IGF-1 and monitor pituitary tumor size on MRI.",
       "choice_rationales": [
-        "Incorrect: D₂ receptor agonism outside the blood-brain barrier describes cabergoline/bromocriptine for prolactinomas, not pegvisomant.",
-        "Correct: pegvisomant blocks peripheral GH receptors to normalize IGF-1 without directly suppressing pituitary tumor growth or GH secretion, so MRI surveillance continues.",
-        "Incorrect: somatostatin analogs (octreotide/lanreotide) inhibit GH more potently than insulin; pegvisomant is a selective GH receptor antagonist.",
-        "Incorrect: pegvisomant blocks peripheral GH receptors and actually removes IGF-1 feedback rather than suppressing hypothalamic GHRH or pituitary GH secretion."
+        "Correct. Pegvisomant blocks peripheral GH receptors to normalize IGF-1 without shrinking the pituitary somatotroph adenoma or directly suppressing GH secretion, so periodic MRI surveillance continues.",
+        "Pegvisomant does not cross the blood-brain barrier to trigger pituitary apoplexy; MRI monitoring watches for continued adenoma enlargement after IGF-1 feedback is reduced.",
+        "Pegvisomant inhibits rather than stimulates hepatic IGF-1 production by blocking hepatic GH receptor signaling.",
+        "Pegvisomant is a selective GH receptor antagonist, not a D₂ receptor antagonist acting on lactotrophs."
       ],
       "visual_clues": [],
       "visual_target": "Text-only cross-lecture synthesis item",
@@ -282,20 +282,20 @@
       "study_skill": "mechanism",
       "question_type": "Cross-Lecture Synthesis (E6 + E7)",
       "tested_concept": "Gestational DI placental vasopressinase and DDAVP resistance",
-      "stem": "A 29-year-old woman in week 34 of pregnancy develops abrupt polyuria (6 L/day) and intense thirst. Simultaneous labs show serum osmolality 304 mOsm/kg and urine osmolality 140 mOsm/kg. Urine concentrates markedly after intranasal desmopressin (DDAVP). Which mechanism explains her condition and why does DDAVP work?",
+      "stem": "A 29-year-old woman in week 34 of pregnancy develops abrupt polyuria (6 L/day) and hypernatremia caused by excessive placental vasopressinase degrading endogenous vasopressin. Which agent effectively treats this condition?",
       "options": [
-        "Placental vasopressinase degrades AVP; Cys¹-deaminated DDAVP resists cleavage",
-        "Placental estrogen blocks renal aquaporin-2 transcription; DDAVP forces water across impermeable collecting ducts",
-        "Pregnancy-induced lithium toxicity causes nephrogenic DI; DDAVP overcomes V₂ receptor resistance",
-        "Primary polydipsia washes out medullary tonicity; DDAVP immediately restores medullary NaCl"
+        "Native arginine vasopressin",
+        "Desmopressin (DDAVP)",
+        "Tolvaptan (V₂ antagonist)",
+        "Conivaptan (V₁a/V₂ antagonist)"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Step 1. Gestational diabetes insipidus results from excess placental vasopressinase rapidly degrading circulating endogenous arginine vasopressin during late pregnancy. Step 2. Desmopressin (DDAVP) carries an N-terminal deamination of Cys¹ that resists enzymatic cleavage by vasopressinase (and D-Arg⁸ for V₂ selectivity), restoring renal water reabsorption.",
       "choice_rationales": [
-        "Correct: placental vasopressinase degrades native AVP in gestational DI, whereas deaminated DDAVP resists enzymatic breakdown and activates intact renal V₂ receptors.",
-        "Incorrect: if renal AQP2 channels were absent or unresponsive, DDAVP would fail to concentrate the urine.",
-        "Incorrect: nephrogenic DI (such as lithium toxicity) shows minimal or no urine concentration after desmopressin.",
-        "Incorrect: serum osmolality >300 with urine osmolality <300 confirms true DI rather than primary polydipsia, and DDAVP acts on AQP2 insertion rather than directly rebuilding medullary NaCl."
+        "Native arginine vasopressin is rapidly degraded by placental vasopressinase in gestational diabetes insipidus, making it ineffective.",
+        "Correct. Deaminated desmopressin (DDAVP) resists enzymatic breakdown by placental vasopressinase and selectively activates intact renal collecting-duct V₂ receptors.",
+        "Tolvaptan is a selective V₂ receptor antagonist used for SIADH and hyponatremia; it would worsen polyuria and hypernatremia in DI.",
+        "Conivaptan is a V₁a/V₂ receptor antagonist used for hypervolemic or euvolemic hyponatremia, not for treating diabetes insipidus."
       ],
       "visual_clues": [],
       "visual_target": "Text-only cross-lecture synthesis item",
@@ -701,20 +701,20 @@
       "study_skill": "management",
       "question_type": "Transvaginal Pelvic Ultrasound",
       "tested_concept": "FSH follicular stimulation, hCG (LH-like) trigger shot, and ovarian hyperstimulation syndrome",
-      "stem": "Transvaginal ultrasound during controlled ovarian stimulation shows multiple large dark fluid-filled ovarian follicles (dominant follicle 18.7 mm). Which agent is injected to trigger final oocyte ripening (mimicking the LH surge), and what serious complication can arise from capillary leak out of these hyperstimulated follicles?",
+      "stem": "Transvaginal ultrasound during controlled ovarian stimulation shows multiple large dark fluid-filled ovarian follicles (dominant follicles). Which hormone is administered to mimic the LH surge, trigger final oocyte maturation, and carries the principal risk of ovarian hyperstimulation syndrome (OHSS)?",
       "options": [
-        "Octreotide; severe dilutional hyponatremia from free-water retention",
-        "Progesterone; acute pituitary apoplexy with bitemporal hemianopia",
-        "hCG (LH mimic); ovarian hyperstimulation syndrome with ascites",
-        "Leuprolide; uterine rupture and cervical laceration during labor"
+        "Continuous leuprolide acetate",
+        "Human chorionic gonadotropin (hCG)",
+        "Oral cabergoline",
+        "Recombinant growth hormone"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "Step 1. Ultrasound demonstrates multiple mature fluid-filled follicles (16–18+ mm) produced by exogenous FSH stimulation. Step 2. A single injection of hCG (whose biological activity is identical to LH) serves as the trigger shot to complete oocyte maturation ~36 hours before retrieval; major risks of hyperstimulating many follicles include multiple births (~20%) and ovarian hyperstimulation syndrome (0.5–4%, ovarian enlargement and ascites from capillary leak).",
       "choice_rationales": [
-        "Octreotide treats acromegaly/carcinoid/sulfonylurea overdose, and dilutional hyponatremia is the toxicity of vasopressin/desmopressin.",
-        "Progesterone is given after oocyte retrieval to prime the secretory endometrium for embryo transfer, not to trigger ovulation.",
-        "hCG mimics the midcycle LH surge to ripen mature follicles, and excessive follicular stimulation can trigger ovarian hyperstimulation syndrome (capillary leak, ascites, hemoconcentration).",
-        "Uterine rupture and cervical laceration are toxicities of oxytocin during labor, not hCG during IVF."
+        "Continuous leuprolide desensitizes GnRH receptors to suppress endogenous gonadotropins rather than triggering ovulation.",
+        "Correct. hCG acts as a long-acting LH surrogate to trigger ovulation after 7–12 days of FSH follicular maturation, and excess stimulation can precipitate OHSS with third-spacing and ascites.",
+        "Cabergoline is a dopamine D₂ agonist used for prolactinomas rather than triggering ovulation.",
+        "Recombinant GH is used for GH deficiency and does not trigger follicular ovulation."
       ],
       "visual_clues": [
         "Multiple large anechoic (dark) fluid-filled ovarian follicles expanding the ovary",
@@ -763,20 +763,20 @@
       "study_skill": "mechanism",
       "question_type": "Hormone Action Diagram",
       "tested_concept": "GH direct diabetogenic vs IGF-1 anabolic effects, mecasermin, and pegvisomant",
-      "stem": "In this growth hormone action diagram, GH acts directly on adipose tissue (lipolysis) and liver (gluconeogenesis), while longitudinal bone growth requires hepatic Mediator X. Which drug replaces Mediator X in Laron syndrome, and which drug blocks the GH receptor in somatostatin-resistant acromegaly?",
+      "stem": "In this growth hormone action diagram, GH stimulates hepatic IGF-1 production via peripheral GH receptors. Which drug lowers serum IGF-1 in acromegaly by directly antagonizing peripheral GH receptors?",
       "options": [
-        "Cabergoline for Laron syndrome; desmopressin for acromegaly",
-        "Pegvisomant for Laron syndrome; somatropin (recombinant GH) for acromegaly",
-        "Octreotide for Laron syndrome; cosyntropin (ACTH 1–24) for acromegaly",
-        "Mecasermin (IGF-1) for Laron syndrome; pegvisomant for acromegaly"
+        "Mecasermin",
+        "Pegvisomant",
+        "Somatropin",
+        "Cabergoline"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "Step 1. Mediator X is hepatic IGF-1 (somatomedin), which mediates GH's anabolic/somatotropic bone-growth effects (only while epiphyseal growth plates remain open), whereas GH's lipolytic and diabetogenic effects are IGF-1 independent. Step 2. Mecasermin provides recombinant IGF-1 for Laron syndrome (GH receptor defect unresponsive to GH), while pegvisomant is a pegylated GH receptor antagonist that lowers IGF-1 in acromegaly resistant to somatostatin analogs.",
       "choice_rationales": [
-        "Cabergoline inhibits prolactin (and GH/PRL co-secreting tumors), and desmopressin treats central DI.",
-        "This reverses the two drugs: pegvisomant blocks GH receptors (for acromegaly) and somatropin is recombinant GH (ineffective in Laron GH-receptor resistance).",
-        "Octreotide inhibits GH release (useful in acromegaly, not Laron syndrome), and cosyntropin tests adrenal cortisol reserve.",
-        "Mecasermin bypasses the defective GH receptor in Laron syndrome by supplying IGF-1 (Mediator X), and pegvisomant blocks peripheral GH receptors to lower IGF-1 in refractory acromegaly."
+        "Mecasermin is recombinant IGF-1 used to bypass defective GH receptors in Laron syndrome (not to treat acromegaly).",
+        "Correct. Pegvisomant is a GH receptor antagonist that blocks peripheral GH signaling and lowers hepatic IGF-1 in acromegaly.",
+        "Somatropin is recombinant human GH used for childhood GH deficiency with open epiphyses.",
+        "Cabergoline is a dopamine D₂ agonist first-line for prolactinomas."
       ],
       "visual_clues": [
         "Direct green arrow from Growth Hormone to Fat (lipolysis) and Liver (gluconeogenesis)",
@@ -921,20 +921,20 @@
       "study_skill": "management",
       "question_type": "Drug Comparison & Toxicity",
       "tested_concept": "Vasopressin, desmopressin, oxytocin, and vaptan clinical uses and toxicities",
-      "stem": "A child with central diabetes insipidus is prescribed intranasal desmopressin (DDAVP) rather than native vasopressin, while a postpartum patient receives IV oxytocin for uterine atony. What shared life-threatening electrolyte toxicity can occur with vasopressin or desmopressin, and what major obstetric toxicity limits oxytocin?",
+      "stem": "A child with central diabetes insipidus is prescribed intranasal desmopressin (DDAVP) without fluid restriction or a daily dilute-urine breakthrough window. What is the most dangerous acute complication of this regimen?",
       "options": [
-        "Refractory hypernatremia from osmotic diuresis; severe osteoporosis and hot flashes",
-        "Severe hyperkalemia from aldosterone blockade; ovarian hyperstimulation syndrome",
-        "Fatal dilutional hyponatremia from free-water retention; uterine rupture or cervical laceration",
-        "Lactic acidosis from hepatic glycogenolysis; persistent hyperprolactinemia"
+        "Refractory hypernatremia",
+        "Severe dilutional hyponatremia",
+        "Hyperkalemic cardiac arrest",
+        "Severe hypocalcemic tetany"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "Step 1. Desmopressin selectively activates V₂ receptors (>10× antidiuretic potency of vasopressin with minimal V₁ vasoconstriction), making it ideal for central DI and enuresis, but excess free-water retention dilutes serum Na⁺ and can cause fatal hyponatremia. Step 2. Oxytocin induces uterine contractions for labor and postpartum hemorrhage, carrying a risk of uterine rupture, cervical laceration, or fetal distress if overstimulated.",
       "choice_rationales": [
-        "Vasopressin/desmopressin lower (not raise) serum Na⁺, and osteoporosis is a chronic adverse effect of GnRH analogs.",
-        "Neither drug blocks aldosterone, and ovarian hyperstimulation syndrome is a complication of gonadotropins (FSH/hCG).",
-        "Both vasopressin and desmopressin can cause fatal dilutional hyponatremia via excessive free-water retention, whereas oxytocin toxicity includes uterine rupture, cervical laceration, and neonatal trauma.",
-        "Lactic acidosis and hyperprolactinemia are not the primary toxicities of desmopressin or oxytocin."
+        "Hypernatremia results from untreated AVP deficiency, whereas excessive DDAVP locks kidneys into free-water retention.",
+        "Correct. Continuous V₂-mediated water reabsorption without fluid restriction (~1 L/m²/d) and daily urine breakthrough causes free-water overload and potentially fatal dilutional hyponatremia.",
+        "Hyperkalemic cardiac arrest is not caused by desmopressin, which regulates free-water reabsorption via collecting-duct AQP2 channels.",
+        "Severe hypocalcemic tetany is unrelated to DDAVP, which alters plasma osmolality and serum Na⁺ rather than ionized calcium."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",

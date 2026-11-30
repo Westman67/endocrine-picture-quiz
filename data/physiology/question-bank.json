@@ -2578,20 +2578,20 @@
       "study_skill": "mechanism",
       "question_type": "Molecular Pathway Diagram",
       "tested_concept": "Glycoprotein hormone shared α-subunit, unique β-subunit, and hCG binding LH receptor",
-      "stem": "In this glycoprotein hormone assembly diagram, what shared component occupies the central box, and which target receptor is activated by hCG in the bottom-right box?",
+      "stem": "In this glycoprotein hormone assembly diagram, FSH, LH, TSH, and hCG share an identical central component while each carries a unique second chain that determines receptor specificity. Which component occupies the central shared box?",
       "options": [
-        "Shared β-glycoprotein subunit; hCG binds the FSH receptor",
-        "Shared α-glycoprotein subunit; hCG binds the LH receptor",
-        "Shared POMC prohormone core; hCG binds the TSH receptor",
-        "Shared neurophysin II carrier; hCG binds the GnRH receptor"
+        "Shared glycoprotein α-subunit",
+        "Unique rate-limiting β-subunit",
+        "Neurophysin II carrier peptide",
+        "POMC prohormone core peptide"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Step 1. TSH, FSH, LH, and placental hCG are heterodimeric glycoproteins assembled from a unique β-subunit (left column) paired with an identical α-glycoprotein subunit (central box). Step 2. Because the β-subunit of hCG closely resembles β-LH, intact hCG binds and activates the LH receptor (bottom-right box) to maintain the corpus luteum.",
       "choice_rationales": [
-        "The β-subunits are distinct rather than shared, and hCG mimics LH rather than FSH at gonadal receptors.",
-        "All four glycoprotein hormones share an identical α-subunit synthesized in excess, while the unique β-subunit determines receptor specificity and hCG signals through the LH receptor.",
-        "POMC is the precursor for ACTH, β-lipotropin, and MSH (adrenocorticotropin family), not the glycoprotein heterodimers.",
-        "Neurophysin II is the intragranular carrier protein for ADH in the posterior pituitary, unrelated to anterior pituitary glycoproteins."
+        "Correct. FSH, LH, TSH, and placental hCG share an identical α-subunit synthesized in excess, while their unique rate-limiting β-subunits confer receptor specificity (with hCG binding LH receptors).",
+        "The β-subunit is unique to each hormone (rate-limiting and receptor-specific) rather than shared across all four glycoproteins.",
+        "Neurophysin II is the axonal carrier co-secreted with posterior pituitary vasopressin (ADH), not an anterior pituitary glycoprotein subunit.",
+        "POMC is the precursor for ACTH and MSH-related peptides rather than a subunit of FSH, LH, TSH, or hCG."
       ],
       "visual_clues": [
         "Four distinct β-subunits (β-TSH, β-FSH, β-LH, β-hCG) converging on one common central subunit",
@@ -2969,20 +2969,20 @@
       "study_skill": "mechanism",
       "question_type": "Conceptual Physiology",
       "tested_concept": "Hormone metabolic clearance in hepatic/renal dysfunction and feed-forward regulation",
-      "stem": "A patient with decompensated cirrhosis and stage 4 chronic kidney disease receives a standard dose of a peptide hormone. Compared with a healthy adult, how is the hormone's circulating half-life altered, and which physiological mechanism is exemplified when heart rate rises at the starting line before a sprint begins?",
+      "stem": "A patient with decompensated hepatic cirrhosis and stage 4 chronic kidney disease receives a standard dose of a peptide hormone. Compared with a healthy adult, how is the circulating pharmacokinetic profile of this peptide hormone most directly altered?",
       "options": [
-        "Shortened circulating half-life; long-loop negative feedback regulation",
-        "Prolonged circulating half-life; anticipatory feed-forward regulation",
-        "Unchanged circulating half-life; short-loop pituitary feedback regulation",
-        "Prolonged circulating half-life; open-loop positive feedback regulation"
+        "Rapid conversion into lipid-soluble steroid metabolites",
+        "Prolonged circulating half-life from impaired clearance",
+        "Immediate clearance via pulmonary capillary degradation",
+        "Complete loss of pituitary cell-surface receptor affinity"
       ],
       "correct_index": 1,
       "explanation": "Step 1. Most circulating hormones are inactivated and cleared by the liver and kidneys, so hepatic and renal dysfunction slows metabolic clearance and prolongs hormone half-life. Step 2. An anticipatory physiological adjustment occurring before a homeostatic disturbance actually begins (such as heart rate rising at the starting line) is feed-forward regulation.",
       "choice_rationales": [
-        "Liver and kidney failure decreases rather than accelerates hormone elimination, and negative feedback reacts after a variable has already deviated.",
-        "Impaired hepatic and renal clearance prolongs circulating hormone half-life, and anticipatory heart-rate elevation before exercise starts is the classic example of feed-forward control.",
-        "Severe hepatic and renal disease materially alters hormone clearance, and short-loop feedback refers to pituitary hormones inhibiting the hypothalamus.",
-        "While half-life is indeed prolonged, anticipatory pre-exercise activation is feed-forward regulation rather than open-loop positive feedback (such as the LH surge or oxytocin in labor)."
+        "Peptide hormones are proteolytically degraded rather than converted into steroid metabolites.",
+        "Correct. Because peptide hormones depend heavily on hepatic degradation and renal filtration for clearance, combined liver and kidney failure substantially prolongs their circulating half-life.",
+        "Endocrine peptide hormones are cleared predominantly by the liver and kidneys rather than rapid pulmonary capillary breakdown.",
+        "Organ failure impairs systemic hormone clearance rather than altering target-cell receptor binding affinity."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -3025,20 +3025,20 @@
       "study_skill": "mechanism",
       "question_type": "Pathway & Receptor Mechanism",
       "tested_concept": "FGF23 phosphatonin action with α-Klotho coreceptor inhibiting renal NaPi-2a/2c and 1α-hydroxylase/calcitriol vs. PTH",
-      "stem": "In this bone-kidney-intestine pathway, osteocyte-derived Hormone X requires renal α-Klotho as a coreceptor to lower NaPi-2a and NaPi-2c transporters and promote phosphaturia. What are Hormone X and Effect B, and how does Effect B contrast with PTH?",
+      "stem": "In this bone-kidney-intestine pathway, osteocyte-derived Hormone X (FGF23) requires renal α-Klotho as a coreceptor to lower proximal tubular NaPi-2a and NaPi-2c transporters. Which action occurs at Effect B and distinguishes FGF23 from PTH?",
       "options": [
-        "Calcitonin; raises 1α-hydroxylase and calcitriol just like PTH",
-        "FGF23; suppresses 1α-hydroxylase and calcitriol, opposing PTH",
-        "PTHrP; stimulates 1α-hydroxylase to increase gut PO₄³⁻ uptake",
-        "Aldosterone; inhibits renal Na⁺/K⁺-ATPase to raise calcitriol"
+        "Stimulation of renal 1α-hydroxylase and calcitriol synthesis",
+        "Inhibition of renal 1α-hydroxylase and calcitriol synthesis",
+        "Activation of distal tubular calcium reabsorption",
+        "Suppression of osteoclastic bone resorption directly"
       ],
       "correct_index": 1,
       "explanation": "Step 1. Hormone X secreted from bone osteocytes/osteoblasts in response to high phosphate or calcitriol is FGF23 (a phosphatonin requiring the transmembrane coreceptor α-Klotho in the kidney and parathyroid glands). Step 2. While both FGF23 and PTH increase urinary phosphate excretion by downregulating proximal tubular NaPi-2a/NaPi-2c cotransporters, FGF23 inhibits renal 1α-hydroxylase to lower calcitriol (Effect B) and reduce gut phosphate absorption—directly opposing PTH's stimulation of 1α-hydroxylase.",
       "choice_rationales": [
-        "Calcitonin is secreted by thyroid parafollicular C-cells (not osteocytes) and does not act through α-Klotho or stimulate calcitriol to reduce intestinal phosphate absorption.",
-        "Correct. FGF23 binds its receptor via α-Klotho to suppress NaPi-2a/2c and inhibit 1α-hydroxylase/calcitriol (Effect B), explaining why gain-of-function FGF23 mutations cause hereditary hypophosphatemic rickets.",
-        "PTHrP is a tumor-derived mediator of hypercalcemia of malignancy rather than the bone-derived phosphatonin lowering gut phosphate absorption.",
-        "Aldosterone regulates distal nephron Na⁺ reabsorption and K⁺ excretion rather than proximal tubular NaPi-2a/2c or vitamin D activation."
+        "PTH (not FGF23) stimulates renal 1α-hydroxylase to raise calcitriol and enhance gut absorption.",
+        "Correct. While both FGF23 and PTH promote renal phosphaturia via NaPi-2a/2c suppression, FGF23 inhibits 1α-hydroxylase and lowers calcitriol (Effect B) to reduce gut phosphate absorption.",
+        "Distal tubular calcium reabsorption is driven by PTH rather than the bone-derived phosphatonin FGF23.",
+        "Calcitonin (not FGF23) directly inhibits osteoclastic bone resorption."
       ],
       "visual_clues": [
         "Hormone X originates directly from bone osteocytes/osteoblasts",
@@ -3149,20 +3149,20 @@
       "study_skill": "management",
       "question_type": "ECG Interpretation & Urgent Management",
       "tested_concept": "Prolonged QT interval (>440 ms from ST-segment lengthening) in hypocalcemia requiring urgent IV calcium and Mg²⁺ check",
-      "stem": "A 52-year-old man with severe malabsorption and chronic alcohol use presents with hand cramps and an albumin-corrected serum Ca²⁺ of 7.1 mg/dL. His Lead II rhythm strip is shown. Which ECG abnormality is present, and what immediate management is indicated?",
+      "stem": "A 52-year-old man with severe malabsorption and chronic alcohol use presents with hand cramps and an albumin-corrected serum Ca²⁺ of 7.1 mg/dL. His Lead II rhythm strip is shown. Which of the following is the most appropriate immediate management?",
       "options": [
-        "Shortened QT interval; give IV isotonic saline and calcitonin",
-        "ST-segment elevation with J waves; give IV zoledronic acid",
-        "Peaked T waves with wide QRS; give oral vitamin D₃ monotherapy",
-        "Prolonged QT interval; give IV calcium and check serum Mg²⁺"
+        "IV isotonic saline and subcutaneous calcitonin",
+        "IV calcium and serum magnesium evaluation",
+        "Oral cholecalciferol (vitamin D₃) monotherapy",
+        "IV zoledronic acid bisphosphonate infusion"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "Step 1. The rhythm strip demonstrates marked QT prolongation (>440 ms) driven by lengthening of the flat ST segment (ventricular action potential plateau), the hallmark cardiac finding of severe hypocalcemia. Step 2. Because acute symptomatic hypocalcemia, corrected Ca²⁺ ≤7.5 mg/dL, or QT prolongation carries arrhythmia risk, treat immediately with IV calcium and check/replace Mg²⁺ (severe hypomagnesemia makes hypocalcemia refractory).",
       "choice_rationales": [
-        "A shortened QT interval treated with IV saline and calcitonin characterizes hypercalcemia rather than hypocalcemia.",
-        "ST elevation with J (Osborn) waves treated with IV zoledronic acid fits severe hypercalcemia rather than prolonged-QT hypocalcemia.",
-        "Peaked T waves with QRS widening reflect severe hyperkalemia, and oral vitamin D₃ alone is far too slow for symptomatic hypocalcemia with QT prolongation.",
-        "Correct. Hypocalcemia prolongs the ST segment and QT interval (>440 ms), calling for immediate IV calcium plus checking and correcting concurrent hypomagnesemia."
+        "IV isotonic saline and calcitonin treat severe hypercalcemia (short QT), not prolonged-QT hypocalcemia.",
+        "Correct. This Lead II strip shows marked QT prolongation (>440 ms from ST-segment lengthening); acute symptomatic hypocalcemia with prolonged QT requires immediate IV calcium plus checking/replacing Mg²⁺.",
+        "Oral vitamin D₃ works far too slowly for symptomatic hypocalcemia with QT prolongation and arrhythmia risk.",
+        "IV zoledronic acid lowers serum calcium in severe hypercalcemia and would dangerously worsen hypocalcemia."
       ],
       "visual_clues": [
         "Long, flat isoelectric ST segment stretching the QT interval well beyond 440 ms in Lead II",
@@ -3211,20 +3211,20 @@
       "study_skill": "morphology",
       "question_type": "Radiograph & Bone Pathophysiology",
       "tested_concept": "Looser zone (Milkman pseudofracture) on shoulder radiograph in adult osteomalacia with secondary hyperparathyroidism",
-      "stem": "A 61-year-old woman with diffuse bone pain, proximal muscle weakness, low serum PO₄³⁻, high PTH, and high alkaline phosphatase undergoes the shoulder radiograph shown. What does the arrow indicate, and what process distinguishes this disorder from osteoporosis?",
+      "stem": "A 61-year-old woman with diffuse bone pain, proximal muscle weakness, low serum PO₄³⁻, high PTH, and elevated alkaline phosphatase undergoes the shoulder radiograph shown. What underlying bone defect produces the arrowed finding?",
       "options": [
-        "Osteolytic myeloma lesion; focal clonal plasma-cell bone destruction",
-        "Looser zone pseudofracture; defective mineralization of bone osteoid",
-        "Subperiosteal brown tumor; autonomous parathyroid adenoma resorption",
-        "Osteophyte bone spur; preserved mineralization with reduced bone mass"
+        "Focal clonal plasma-cell osteolysis",
+        "Defective mineralization of bone osteoid",
+        "Autonomous parathyroid brown-tumor resorption",
+        "Reduced bone mass with preserved mineralization"
       ],
       "correct_index": 1,
       "explanation": "Step 1. The arrow highlights a transverse radiolucent band of incomplete mineralization along the lateral scapular border—a Looser zone (Milkman line / pseudofracture), classic for adult osteomalacia from vitamin D deficiency. Step 2. Osteomalacia reflects defective mineralization of existing organic osteoid (often with low/low-normal Ca²⁺, low PO₄³⁻, high PTH, and high ALP), whereas osteoporosis features reduced bone mass with relatively preserved mineralization.",
       "choice_rationales": [
-        "Myeloma produces punched-out lytic lesions with hypercalcemia and suppressed PTH rather than a transverse pseudofracture with hypophosphatemia and secondary hyperparathyroidism.",
-        "Correct. The arrow marks a Looser zone (Milkman pseudofracture) caused by unmineralized osteoid at a mechanical stress site in adult osteomalacia.",
-        "Brown tumors occur in severe primary hyperparathyroidism with hypercalcemia rather than a transverse cortical pseudofracture in vitamin D deficiency.",
-        "Preserved mineralization with reduced bone mass defines osteoporosis, not osteomalacia with a radiolucent Looser zone."
+        "Focal clonal plasma-cell osteolysis (multiple myeloma) produces punched-out lytic lesions with hypercalcemia and suppressed PTH rather than a transverse scapular pseudofracture.",
+        "Correct. The arrow marks a Looser zone (Milkman pseudofracture), a radiolucent band of unmineralized osteoid at a stress site characteristic of adult osteomalacia.",
+        "Brown tumors occur in severe primary hyperparathyroidism with hypercalcemia rather than vitamin D–deficiency osteomalacia.",
+        "Reduced bone mass with relatively preserved mineralization defines osteoporosis, not osteomalacia."
       ],
       "visual_clues": [
         "Black arrow pointing to a transverse radiolucent cortical band along the lateral border of the scapula",
@@ -3265,20 +3265,20 @@
       "study_skill": "morphology",
       "question_type": "Pediatric Radiograph Interpretation",
       "tested_concept": "Pediatric rickets wrist radiograph showing widened growth plate, metaphyseal fraying, cupping, and splaying",
-      "stem": "A 2-year-old boy with bowed legs and costochondral beading ('rachitic rosary') undergoes the wrist radiograph shown. Which set of labels accurately identifies Findings A, B, and C, and what underlying defect produces them?",
+      "stem": "A 2-year-old boy with bowed legs and costochondral beading ('rachitic rosary') undergoes the wrist radiograph shown. Which set of labels accurately identifies Findings A, B, and C?",
       "options": [
-        "A: growth plate widening; B: fraying; C: cupping — unmineralized osteoid",
-        "A: cortical sclerosis; B: periosteal elevation; C: osteophyte — excess vitamin D",
-        "A: premature physeal fusion; B: brown tumor; C: lytic cyst — high calcitriol",
-        "A: Looser zone; B: osteonecrosis; C: fracture callus — primary hypoparathyroidism"
+        "A: growth plate widening; B: fraying; C: cupping",
+        "A: cortical sclerosis; B: periosteal reaction; C: osteophyte",
+        "A: premature physeal fusion; B: brown tumor; C: lytic cyst",
+        "A: Looser zone; B: osteonecrosis; C: fracture callus"
       ],
       "correct_index": 0,
       "explanation": "Step 1. On this pediatric wrist radiograph, Finding A brackets the widened radiolucent growth plate (unmineralized cartilage/osteoid), Finding B points to the irregular frayed metaphyseal margin, Finding C traces concave metaphyseal cupping, and Finding D indicates outward splaying. Step 2. Because open growth plates fail to mineralize properly in vitamin D/calcium deficiency (or phosphate-wasting rickets), weak bone bows under weight-bearing and forms a rachitic rosary at costochondral junctions.",
       "choice_rationales": [
         "Correct. Rickets classically demonstrates growth plate widening (A), irregular metaphyseal fraying (B), cupping (C), and splaying (D) from defective mineralization of osteoid and growth-plate cartilage.",
-        "Vitamin D toxicity causes hypercalcemia and suppressed PTH rather than widened, frayed, cupped rachitic physes.",
-        "Premature physeal fusion narrows rather than widens the growth plate, and excess calcitriol does not cause rachitic metaphyseal fraying.",
-        "Primary hypoparathyroidism causes hypocalcemia with hyperphosphatemia and chronic ectopic calcifications rather than classic pediatric rachitic cupping and fraying."
+        "Cortical sclerosis, periosteal reaction, and osteophytes reflect reactive bone remodeling or degenerative joint disease rather than unmineralized rachitic physes.",
+        "Premature physeal fusion narrows rather than widens the growth plate, and brown tumors or lytic cysts point toward severe hyperparathyroidism rather than pediatric rickets.",
+        "Looser zones are transverse insufficiency pseudofractures typical of adult osteomalacia, and osteonecrosis or fracture callus does not explain symmetric rachitic metaphyseal fraying and cupping."
       ],
       "visual_clues": [
         "Finding A brackets the abnormally broad radiolucent gap between epiphysis and metaphysis",
@@ -3324,20 +3324,20 @@
       "study_skill": "interpretation",
       "question_type": "Diagnostic Quadrant Localization",
       "tested_concept": "PTH vs. ionized calcium quadrant localization (inappropriately normal/high PTH in hypercalcemia vs. suppressed PTH)",
-      "stem": "A 58-year-old woman with recurrent kidney stones has a corrected serum Ca²⁺ of 11.4 mg/dL and an intact PTH at the upper end of the lab reference range (still within 'normal' limits). Based on this PTH-versus-ionized-calcium diagram, which quadrant does she occupy, and why?",
+      "stem": "A 58-year-old woman with recurrent kidney stones has a corrected serum Ca²⁺ of 11.4 mg/dL and an intact PTH at the upper end of the laboratory reference range. Which quadrant on this diagram best matches her pathophysiology?",
       "options": [
-        "Quadrant A; compensatory PTH surge driven by vitamin D deficiency",
-        "Quadrant C; parathyroid gland failure prevents PTH from rising normally",
-        "Quadrant B; normal PTH is inappropriately unsuppressed in hypercalcemia",
-        "Quadrant D; normal PTH confirms non-parathyroid hypercalcemia of malignancy"
+        "Quadrant A (secondary hyperparathyroidism)",
+        "Quadrant B (parathyroid-mediated hypercalcemia)",
+        "Quadrant C (primary hypoparathyroidism)",
+        "Quadrant D (PTH-independent hypercalcemia)"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "Step 1. Always interpret PTH relative to concurrent serum calcium rather than against the reference range alone: hypercalcemia should physiologically suppress PTH, so an elevated OR 'inappropriately normal' PTH with high Ca²⁺ localizes to Quadrant B (parathyroid-mediated hypercalcemia: primary HPT, FHH, or tertiary HPT). Step 2. By contrast, Quadrant A is secondary hyperparathyroidism (low/low-normal Ca²⁺, high PTH), Quadrant C is primary hypoparathyroidism (low Ca²⁺, low PTH), and Quadrant D is PTH-independent hypercalcemia (high Ca²⁺, suppressed PTH).",
       "choice_rationales": [
         "Quadrant A represents secondary hyperparathyroidism (high PTH responding appropriately to low or low-normal serum calcium, as in CKD or vitamin D deficiency).",
-        "Quadrant C represents primary hypoparathyroidism, where both serum calcium and PTH are low.",
         "Correct. Because hypercalcemia should suppress PTH, even a mid-to-upper 'normal' PTH with elevated calcium is inappropriately normal and falls in Quadrant B (parathyroid-mediated hypercalcemia).",
-        "Quadrant D represents PTH-independent hypercalcemia (such as malignancy or vitamin D toxicity), which requires a genuinely suppressed/very low PTH—not a normal PTH."
+        "Quadrant C represents primary hypoparathyroidism, where both serum calcium and PTH are low.",
+        "Quadrant D represents PTH-independent hypercalcemia (such as malignancy or vitamin D toxicity), which requires a genuinely suppressed/very low PTH—not an upper-normal PTH."
       ],
       "visual_clues": [
         "X-axis plots serum ionized calcium increasing left to right; Y-axis plots plasma PTH increasing bottom to top",
@@ -3387,20 +3387,20 @@
       "study_skill": "interpretation",
       "question_type": "ECG Recognition & Acute Hypercalcemia",
       "tested_concept": "Shortened QT interval, ST elevation mimicking MI, and J (Osborn) waves in severe hypercalcemia",
-      "stem": "A 66-year-old man hospitalized with metastatic lung cancer becomes confused and dehydrated with a corrected serum Ca²⁺ of 14.8 mg/dL. His ECG complex is shown. Which ECG pattern is depicted, and what critical clinical pitfall must the team recognize?",
+      "stem": "A 66-year-old man hospitalized with metastatic lung cancer becomes confused and dehydrated with a corrected serum Ca²⁺ of 14.8 mg/dL. His ECG complex is shown. Which acute cardiac condition can this shortened-QT, ST-elevated waveform closely mimic?",
       "options": [
-        "Shortened QT with ST elevation and J wave; can mimic acute myocardial infarction",
-        "Prolonged QT with flat ST segment; requires immediate IV calcium gluconate",
-        "Delta wave with short PR interval; indicates hypomagnesemic tetany",
-        "Global low voltage with electrical alternans; confirms mild FHH"
+        "Acute myocardial infarction (STEMI)",
+        "Torsades de pointes from long QT",
+        "Ventricular pre-excitation syndrome",
+        "Pericardial tamponade with alternans"
       ],
       "correct_index": 0,
       "explanation": "Step 1. The waveform shows classic severe hypercalcemia findings: a markedly shortened QT interval (from ST-segment shortening), ST-segment elevation, widened/biphasic T wave, and a J (Osborn) deflection at the QRS–ST junction. Step 2. Because ST-T abnormalities in hypercalcemia can closely mimic acute myocardial infarction (STEMI), clinicians must evaluate the shortened QT interval, lead distribution, and cardiac biomarkers while treating severe hypercalcemia with IV isotonic saline, calcitonin (24–48 h bridge), and an IV bisphosphonate (e.g., zoledronic acid).",
       "choice_rationales": [
-        "Correct. Hypercalcemia shortens the ST segment/QT interval and can produce ST elevation and J (Osborn) waves that mimic myocardial infarction on ECG.",
-        "Prolonged QT with a flat ST segment is the hallmark of hypocalcemia (treated with IV calcium), not hypercalcemia.",
-        "A delta wave with short PR reflects ventricular pre-excitation rather than hypercalcemia, and hypomagnesemia prolongs QT.",
-        "Low voltage with electrical alternans suggests pericardial effusion/tamponade, and FHH causes mild asymptomatic hypercalcemia (<11 mg/dL) rather than 14.8 mg/dL."
+        "Correct. Severe hypercalcemia shortens the ST segment/QT interval and produces ST elevation and J (Osborn) waves that can closely mimic acute myocardial infarction (STEMI), requiring evaluation of QT length and cardiac biomarkers.",
+        "Torsades de pointes is associated with QT prolongation (such as severe hypocalcemia), whereas hypercalcemia shortens the QT interval.",
+        "Ventricular pre-excitation produces a short PR interval and slurred delta wave rather than ST elevation with a J wave and short QT.",
+        "Pericardial tamponade causes low QRS voltage and electrical alternans rather than hypercalcemic ST-segment shortening and elevation."
       ],
       "visual_clues": [
         "Very short ST segment pulling the T wave right up against the QRS (shortened QT interval)",
@@ -3448,20 +3448,20 @@
       "study_skill": "interpretation",
       "question_type": "Quantitative Lab Interpretation",
       "tested_concept": "Albumin correction formula (Measured Ca + 0.8 × (4.0 − Albumin)), pseudohypocalcemia, and direct ionized Ca²⁺ in myeloma/protein disorders",
-      "stem": "A 68-year-old man with chronic cirrhosis and malnutrition has a routine total serum calcium of 7.6 mg/dL and a serum albumin of 2.0 g/dL. He is completely asymptomatic with a normal ECG. Using the standard albumin correction formula, what is his corrected calcium and best interpretation?",
+      "stem": "A 68-year-old man with chronic cirrhosis and malnutrition has a routine total serum calcium of 7.6 mg/dL and a serum albumin of 2.0 g/dL. He is asymptomatic with a normal ECG. What is his albumin-corrected serum calcium concentration?",
       "options": [
-        "6.0 mg/dL; severe hypocalcemia requiring immediate IV calcium infusion",
-        "8.4 mg/dL; mild true hypocalcemia from acute vitamin D toxicity",
-        "9.2 mg/dL; pseudohypocalcemia from reduced albumin-bound fraction",
-        "10.8 mg/dL; pseudohypercalcemia from abnormal myeloma globulin binding"
+        "6.0 mg/dL",
+        "8.4 mg/dL",
+        "9.2 mg/dL",
+        "10.8 mg/dL"
       ],
       "correct_index": 2,
       "explanation": "Step 1. Always order albumin with serum calcium and calculate Corrected Ca = Measured Ca + 0.8 × (4.0 − Albumin) = 7.6 + 0.8 × (4.0 − 2.0) = 7.6 + 1.6 = 9.2 mg/dL. Step 2. Because roughly 41% of total calcium is protein-bound (chiefly albumin) and only the ~50% ionized fraction is biologically active, hypoalbuminemia lowers total calcium without reducing active ionized calcium (pseudohypocalcemia). When protein levels or blood pH are markedly abnormal—or in multiple myeloma with globulin binding—direct ionized calcium is preferred.",
       "choice_rationales": [
         "6.0 mg/dL comes from subtracting 1.6 mg/dL instead of adding 0.8 × (4.0 − 2.0); low albumin lowers measured total calcium, so the correction adds upward.",
-        "8.4 mg/dL adds only 0.8 mg/dL (as if albumin were 3.0 g/dL rather than 2.0 g/dL), and vitamin D toxicity causes hypercalcemia rather than hypocalcemia.",
+        "8.4 mg/dL adds only 0.8 mg/dL (as if albumin were 3.0 g/dL rather than 2.0 g/dL), under-correcting for this patient's 2.0 g/dL albumin deficit.",
         "Correct. 7.6 + 0.8 × (4.0 − 2.0) = 9.2 mg/dL (normal), confirming pseudohypocalcemia due to hypoalbuminemia with preserved biologically active ionized Ca²⁺.",
-        "10.8 mg/dL over-corrects by doubling the factor, and myeloma globulin binding raises measured total calcium rather than lowering it."
+        "10.8 mg/dL over-corrects by doubling the 0.8 factor (adding 3.2 mg/dL instead of 1.6 mg/dL)."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -3501,20 +3501,20 @@
       "study_skill": "mechanism",
       "question_type": "Electrolyte & Receptor Mechanism",
       "tested_concept": "Both severe hypomagnesemia (impairing PTH secretion & peripheral action) and hypermagnesemia (activating CaSR) cause hypocalcemia",
-      "stem": "Patient 1 has chronic alcohol use with refractory hypocalcemia and severe hypomagnesemia, whereas Patient 2 is receiving high-dose IV magnesium sulfate for preeclampsia and develops acute hypocalcemia. How do both magnesium extremes lower serum calcium?",
+      "stem": "A 31-year-old pregnant woman receiving high-dose IV magnesium sulfate for severe preeclampsia develops acute symptomatic hypocalcemia. Which mechanism best explains how hypermagnesemia lowers her serum calcium?",
       "options": [
-        "Low Mg²⁺ blocks PTH release/action; high Mg²⁺ activates CaSR to suppress PTH",
-        "Low Mg²⁺ activates CaSR directly; high Mg²⁺ destroys renal 1α-hydroxylase",
-        "Low Mg²⁺ chelates ionized Ca²⁺ in plasma; high Mg²⁺ causes hungry bones",
-        "Low Mg²⁺ stimulates excess calcitonin; high Mg²⁺ blocks gut VDR binding"
+        "Activation of parathyroid CaSR suppressing PTH release",
+        "Direct destruction of renal 1α-hydroxylase",
+        "Intravascular chelation of ionized calcium",
+        "Direct blockade of intestinal vitamin D receptors"
       ],
       "correct_index": 0,
       "explanation": "Step 1. Severe hypomagnesemia (e.g., chronic alcohol use, malabsorption, diuretics, aminoglycosides) impairs both parathyroid PTH secretion and peripheral tissue responsiveness to PTH, keeping hypocalcemia refractory until Mg²⁺ is repleted. Step 2. Conversely, marked hypermagnesemia (such as IV MgSO₄ for preeclampsia) activates parathyroid CaSR, falsely signaling elevated Ca²⁺ and suppressing PTH release—which is why serum Mg²⁺ must be checked in hypocalcemia.",
       "choice_rationales": [
-        "Correct. Both magnesium extremes lower PTH-mediated calcium maintenance: hypomagnesemia impairs PTH secretion and end-organ responsiveness, while hypermagnesemia activates CaSR to inhibit PTH release.",
-        "This reverses CaSR pharmacology: excess Mg²⁺ (not low Mg²⁺) activates the calcium-sensing receptor to suppress PTH.",
-        "Plasma calcium chelation occurs with citrate during massive blood transfusion (not hypomagnesemia), and hungry bone syndrome follows parathyroidectomy or rickets repair.",
-        "Neither hypomagnesemia nor hypermagnesemia acts primarily through calcitonin excess or VDR blockade; both disrupt the parathyroid PTH axis."
+        "Correct. Excess magnesium activates parathyroid CaSR, falsely signaling high Ca²⁺ and suppressing PTH release (whereas severe hypomagnesemia also causes refractory hypocalcemia by impairing PTH secretion and responsiveness).",
+        "Hypermagnesemia acts reversibly on parathyroid CaSR rather than destroying renal 1α-hydroxylase.",
+        "Intravascular calcium chelation occurs with citrate during massive blood transfusions rather than magnesium sulfate therapy.",
+        "Magnesium sulfate suppresses PTH via CaSR rather than blocking intestinal nuclear vitamin D receptors."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -3554,20 +3554,20 @@
       "study_skill": "management",
       "question_type": "Syndromic Diagnosis & Therapy",
       "tested_concept": "APS-1 (AIRE mutation, HAM triad: hypoparathyroidism, adrenal insufficiency, mucocutaneous candidiasis) and calcitriol replacement",
-      "stem": "A 14-year-old girl with recurrent oral thrush and nail candidiasis is evaluated for fatigue, hyperpigmentation, chronic hypocalcemia (7.8 mg/dL), hyperphosphatemia, and low intact PTH. Which genetic syndrome explains her presentation, and why is oral calcitriol preferred over cholecalciferol alone?",
+      "stem": "A 14-year-old girl with autoimmune polyendocrine syndrome type 1 (chronic mucocutaneous candidiasis, adrenal insufficiency, and hypoparathyroidism) requires long-term calcium replacement. Why is oral calcitriol preferred over cholecalciferol alone?",
       "options": [
-        "DiGeorge syndrome; oral cholecalciferol cannot be absorbed without thymus",
-        "HDR (GATA3) syndrome; high serum PO₄³⁻ directly chelates oral vitamin D₃",
-        "Albright osteodystrophy; excess PTH rapidly degrades hepatic 25-OH-D",
-        "APS-1 (AIRE mutation); deficient PTH impairs renal 1α-hydroxylase activation"
+        "Mucocutaneous candidiasis blocks hepatic 25-hydroxylation",
+        "Deficient PTH impairs renal 1α-hydroxylase activation",
+        "Adrenal insufficiency accelerates intestinal vitamin D loss",
+        "Hyperphosphatemia directly degrades oral vitamin D₃"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "Step 1. The classic HAM triad—Hypoparathyroidism, Adrenal insufficiency (fatigue/hyperpigmentation), and Mucocutaneous candidiasis—identifies autoimmune polyendocrine syndrome type 1 (APS-1), caused by AIRE gene mutations impairing immune tolerance. Step 2. Because PTH is required to stimulate renal 1α-hydroxylase (converting 25-OH-D to active calcitriol), chronic hypoparathyroidism (and severe CKD) requires active calcitriol (1,25-(OH)₂D) plus oral calcium to bypass impaired renal activation.",
       "choice_rationales": [
-        "DiGeorge syndrome causes congenital hypoparathyroidism with thymic aplasia/cardiac defects rather than the autoimmune HAM triad with adrenal insufficiency.",
-        "HDR (Barakat) syndrome from GATA3 mutations causes hypoparathyroidism, deafness, and renal anomalies rather than adrenal insufficiency and candidiasis.",
-        "Albright hereditary osteodystrophy causes PTH resistance (high PTH, not low PTH) rather than autoimmune mucocutaneous candidiasis and adrenal insufficiency.",
-        "Correct. APS-1 (AIRE mutation) presents with the HAM triad, and oral calcitriol bypasses the PTH-dependent renal 1α-hydroxylase activation block to restore gut Ca²⁺ absorption."
+        "Candida infection does not inhibit hepatic 25-hydroxylation; the activation block occurs in the kidney due to absent PTH.",
+        "Correct. APS-1 (AIRE gene, HAM triad) causes hypoparathyroidism; without PTH to stimulate renal 1α-hydroxylase, conventional vitamin D₃ cannot be activated efficiently, so active calcitriol (1,25-(OH)₂D) is required.",
+        "Adrenal insufficiency does not cause selective intestinal malabsorption of cholecalciferol.",
+        "Elevated phosphate inhibits 1α-hydroxylase physiologically alongside absent PTH rather than chemically degrading oral vitamin D₃."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -3607,20 +3607,20 @@
       "study_skill": "management",
       "question_type": "Differential Diagnosis & Surgical Contraindication",
       "tested_concept": "Familial hypocalciuric hypercalcemia (inactivating CaSR mutation, low 24-h urine Ca²⁺ / clearance ratio, no surgery) vs. PHPT",
-      "stem": "An asymptomatic 27-year-old man has mild hypercalcemia (10.9 mg/dL) on two occasions 3 weeks apart and a mildly elevated PTH. His father and sister also have mild longstanding hypercalcemia without kidney stones. A 24-hour urine collection shows markedly low urinary calcium excretion and a low calcium-to-creatinine clearance ratio. What is the mechanism and recommended management?",
+      "stem": "An asymptomatic 27-year-old man has mild hypercalcemia (10.9 mg/dL) on two occasions 3 weeks apart and a mildly elevated PTH. His father and sister also have mild longstanding hypercalcemia without kidney stones. A 24-hour urine collection shows markedly low urinary calcium and a low calcium-to-creatinine clearance ratio. Which of the following is the most appropriate management?",
       "options": [
-        "Parathyroid adenoma (PHPT); proceed with urgent parathyroidectomy",
-        "Extrarenal macrophage 1α-hydroxylase; start prednisone 20–40 mg/day",
-        "Activating CaSR mutation (FHH); start lifelong calcitriol and calcium",
-        "Inactivating CaSR mutation (FHH); reassure and avoid parathyroid surgery"
+        "Urgent subtotal parathyroidectomy",
+        "Reassurance without parathyroid surgery",
+        "Oral prednisone 20–40 mg/day",
+        "Lifelong calcitriol and oral calcium"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "Step 1. Young onset (<30), family history, mild asymptomatic hypercalcemia (<11 mg/dL), normal/mildly elevated PTH, and LOW 24-hour urine calcium / low calcium-to-creatinine clearance ratio establish familial hypocalciuric hypercalcemia (FHH), most often from autosomal-dominant inactivating CaSR variants (FHH1). Step 2. Because the defective CaSR causes both parathyroid chief cells and renal TAL/DCT tubules to sense serum calcium as too low, parathyroidectomy fails to cure it and is contraindicated—rule out FHH before surgery and manage with reassurance alone.",
       "choice_rationales": [
-        "Primary hyperparathyroidism typically causes normal-to-high urinary calcium excretion (predisposing to nephrolithiasis); sending an FHH patient to parathyroidectomy is a major clinical error.",
-        "Extrarenal macrophage 1α-hydroxylase (granulomatous disease/lymphoma) produces suppressed PTH and responds to prednisone, not nonsuppressed PTH with familial hypocalciuria.",
-        "Activating CaSR mutations make parathyroid cells overly sensitive to Ca²⁺ and cause hypocalcemia with suppressed PTH—the exact opposite of FHH.",
-        "Correct. Inactivating CaSR variants reset both parathyroid PTH secretion and renal calcium conservation upward; FHH is benign, typically untreated, and must be excluded before parathyroid surgery."
+        "Parathyroidectomy is definitive for primary hyperparathyroidism but fails to cure familial hypocalciuric hypercalcemia (FHH) and must be avoided.",
+        "Correct. Mild asymptomatic familial hypercalcemia (<11 mg/dL) with nonsuppressed PTH and low 24-hour urine Ca²⁺ diagnoses FHH (inactivating CaSR variant), which is benign and managed with reassurance alone.",
+        "Prednisone treats extrarenal macrophage calcitriol excess in granulomatous disease (where PTH is suppressed), not FHH.",
+        "Calcitriol and oral calcium treat hypoparathyroidism and would worsen hypercalcemia."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -3672,20 +3672,20 @@
       "study_skill": "management",
       "question_type": "Workup Sequence & Disease-Specific Therapy",
       "tested_concept": "Hypercalcemia of malignancy (PTH first before PTHrP; 80% PTHrP, 20% osteolysis) vs. granulomatous extrarenal calcitriol (prednisone) and acute saline/calcitonin/bisphosphonate therapy",
-      "stem": "A 54-year-old woman with pulmonary sarcoidosis develops hypercalcemia (12.6 mg/dL) with a suppressed intact PTH and elevated serum 1,25-(OH)₂D (calcitriol). Which mechanism explains her hypercalcemia, and which disease-specific therapy directly targets it?",
+      "stem": "A 54-year-old woman with pulmonary sarcoidosis develops hypercalcemia (12.6 mg/dL), a suppressed intact PTH, and markedly elevated serum 1,25-(OH)₂D (calcitriol). Which disease-specific therapy directly targets the mechanism of her hypercalcemia?",
       "options": [
-        "Tumor PTHrP secretion; order PTHrP first and start thiazide diuretics",
-        "Activated macrophage 1α-hydroxylase; low-calcium diet and prednisone",
-        "Autonomous parathyroid chief cells; eliminate dietary calcium completely",
-        "Excess calcium carbonate intake; IV calcitonin then parathyroidectomy"
+        "Oral hydrochlorothiazide diuretic",
+        "Prednisone and a low-calcium diet",
+        "Complete elimination of dietary calcium",
+        "Transcervical parathyroidectomy"
       ],
       "correct_index": 1,
       "explanation": "Step 1. Once suppressed PTH confirms non-parathyroid-mediated hypercalcemia (always check PTH before ordering PTHrP), elevated calcitriol in sarcoidosis or lymphoma reflects extrarenal 1α-hydroxylase activity in activated macrophages escaping normal PTH control. Step 2. Glucocorticoids (prednisone 20–40 mg/day) plus a low-calcium diet directly suppress macrophage calcitriol synthesis—distinct from severe malignancy hypercalcemia (80% PTHrP, 20% osteolysis, treated acutely with IV saline, calcitonin bridge for 24–48 h, and IV bisphosphonate).",
       "choice_rationales": [
-        "PTHrP accounts for ~80% of hypercalcemia of malignancy (not sarcoidosis with high calcitriol), PTH must be measured before PTHrP, and thiazides worsen hypercalcemia by increasing renal Ca²⁺ reabsorption.",
-        "Correct. Activated macrophages in granulomatous disease (and some lymphomas) autonomously convert 25-OH-D to calcitriol; prednisone (20–40 mg/day) and a low-calcium diet suppress this extrarenal activation.",
-        "Suppressed PTH excludes autonomous parathyroid disease, and completely eliminating dietary calcium can paradoxically stimulate PTH.",
-        "Excess calcium carbonate causes milk-alkali syndrome (hypercalcemia, metabolic alkalosis, AKI) rather than elevated macrophage calcitriol, and parathyroidectomy has no role in suppressed-PTH hypercalcemia."
+        "Thiazide diuretics increase renal tubular Ca²⁺ reabsorption and worsen hypercalcemia.",
+        "Correct. Activated macrophages in sarcoidosis (and some lymphomas) autonomously produce calcitriol via extrarenal 1α-hydroxylase; prednisone (20–40 mg/day) plus a low-calcium diet suppresses this production.",
+        "Completely eliminating dietary calcium can paradoxically stimulate PTH; granulomatous hypercalcemia requires glucocorticoids to suppress macrophage 1α-hydroxylase.",
+        "Suppressed intact PTH excludes autonomous parathyroid disease, so parathyroidectomy has no role."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -4703,20 +4703,20 @@
       "study_skill": "mechanism",
       "question_type": "Cross-Lecture Synthesis (E1 + E16)",
       "tested_concept": "3rd vs. 4th pharyngeal pouch parathyroid migration, iatrogenic post-thyroidectomy hypoparathyroidism, and calcitriol replacement",
-      "stem": "A 38-year-old woman develops permanent hypoparathyroidism after total thyroidectomy because her inferior parathyroid glands lay ectopically near the superior mediastinum. Which embryologic origin explains this variable location, and why must chronic replacement include calcitriol rather than vitamin D₃ alone?",
+      "stem": "A 38-year-old woman develops permanent hypoparathyroidism after total thyroidectomy because her inferior parathyroid glands lay ectopically near the superior mediastinum. Which embryologic structure gives rise to the inferior parathyroid glands and explains this variable descent?",
       "options": [
-        "4th pharyngeal pouch co-migration; PTH is required for hepatic 25-hydroxylation",
-        "Thyroglossal duct descent from foramen cecum; PTH is required for skin 7-dehydrocholesterol cleavage",
-        "Neural crest migration with C-cells; PTH is required for intestinal bile-salt absorption",
-        "3rd pharyngeal pouch co-migration with thymus; PTH is required for renal 1α-hydroxylase"
+        "Fourth pharyngeal pouch",
+        "Neural crest ectoderm",
+        "Thyroglossal duct",
+        "Third pharyngeal pouch"
       ],
       "correct_index": 3,
       "explanation": "Step 1. Inferior parathyroid glands arise from the 3rd pharyngeal pouch alongside the thymus (explaining variable descent toward the mediastinum and combined thymic/parathyroid loss in DiGeorge syndrome), whereas superior glands arise from the 4th pouch. Step 2. Iatrogenic neck/thyroid surgery is the most common cause of hypoparathyroidism; without PTH to stimulate renal 1α-hydroxylase, conventional vitamin D₃ cannot be activated efficiently, so oral calcitriol (1,25-(OH)₂D) plus oral calcium is required.",
       "choice_rationales": [
-        "The 4th pharyngeal pouch forms the superior (more anatomically consistent) parathyroids, and hepatic 25-hydroxylation is not the PTH-dependent activation step.",
-        "The thyroglossal duct from the foramen cecum carries the thyroid gland itself, and skin synthesis of cholecalciferol requires UVB light rather than PTH.",
-        "Neither parathyroid glands nor thyroid C-cells derive from neural crest (both are endodermal in this course), and PTH acts on renal 1α-hydroxylase rather than bile-salt absorption.",
-        "Correct. Inferior parathyroids co-migrate with the thymus from the 3rd pharyngeal pouch, and absent PTH impairs renal 1α-hydroxylase so calcitriol is needed to bypass failed renal activation."
+        "The fourth pharyngeal pouch gives rise to the superior parathyroid glands, which migrate a shorter, more predictable distance.",
+        "Parathyroid glands are endodermal rather than neural crest derivatives.",
+        "The thyroglossal duct guides descent of the thyroid gland from the foramen cecum, not the inferior parathyroids.",
+        "Correct. Inferior parathyroid glands co-migrate with the thymus from the third pharyngeal pouch (explaining ectopic mediastinal locations and DiGeorge syndrome); post-surgical hypoparathyroidism requires calcitriol plus oral calcium."
       ],
       "visual_clues": [],
       "visual_target": "Text-only cross-lecture synthesis item",
@@ -4760,20 +4760,20 @@
       "study_skill": "mechanism",
       "question_type": "Cross-Lecture Comparison (E2 + E3 + E16)",
       "tested_concept": "Vitamin D receptor (nuclear transcription factor, VDDR-II high calcitriol) vs. CaSR (chief-cell/renal surface GPCR, FHH vs. activating mutation)",
-      "stem": "Patient A has rickets with markedly elevated serum calcitriol (1,25-(OH)₂D) and secondary hyperparathyroidism, whereas Patient B has mild autosomal-dominant hypercalcemia with low urinary calcium and nonsuppressed PTH. Which receptor defects distinguish Patient A from Patient B?",
+      "stem": "A 3-year-old child presents with severe rickets, hypocalcemia, secondary hyperparathyroidism, and markedly elevated serum calcitriol (1,25-(OH)₂D) levels despite adequate sunlight exposure. Which molecular defect best explains this laboratory profile?",
       "options": [
-        "Patient A: activating CaSR surface mutation; Patient B: hepatic CYP2R1 loss",
-        "Patient A: renal α-Klotho deficiency; Patient B: activating CaSR surface mutation",
-        "Patient A: nuclear VDR resistance (VDDR type II); Patient B: inactivating CaSR mutation (FHH)",
-        "Patient A: inactivating CaSR mutation; Patient B: nuclear VDR gain-of-function"
+        "Inactivating calcium-sensing receptor (CaSR) mutation",
+        "Activating calcium-sensing receptor (CaSR) mutation",
+        "Nuclear vitamin D receptor (VDR) resistance",
+        "Renal 1α-hydroxylase (CYP27B1) deficiency"
       ],
       "correct_index": 2,
       "explanation": "Step 1. Calcitriol acts through the vitamin D receptor (VDR), a ligand-activated nuclear transcription factor in the steroid/thyroid superfamily; target-tissue VDR defects (vitamin D-dependent rickets type II) impair intestinal Ca²⁺ absorption despite markedly elevated calcitriol and compensatory secondary HPT. Step 2. By contrast, CaSR sits on parathyroid chief cells and renal TAL/DCT tubules; inactivating CaSR mutations blunt calcium sensing at both sites, causing familial hypocalciuric hypercalcemia (FHH).",
       "choice_rationales": [
-        "Activating CaSR mutations cause hypocalcemia with suppressed PTH (not high calcitriol with rickets), and CYP2R1 loss lowers 25-OH-D and calcitriol.",
-        "Activating CaSR mutations heighten sensitivity to calcium and cause hypocalcemia with low PTH, not hypercalcemia.",
-        "Correct. VDR defects (VDDR type II) produce tissue resistance with high calcitriol and secondary HPT, whereas inactivating CaSR mutations produce mild hypercalcemia with hypocalciuria (FHH).",
-        "This swaps the two phenotypes: inactivating CaSR causes benign hypercalcemia (FHH), not pediatric rickets with high calcitriol."
+        "Inactivating CaSR mutations cause autosomal-dominant familial hypocalciuric hypercalcemia (FHH), not hypocalcemic rickets.",
+        "Activating CaSR mutations cause hypocalcemia with suppressed (not elevated) PTH.",
+        "Correct. Vitamin D–dependent rickets type II arises from target-tissue defects in the nuclear vitamin D receptor (VDR), causing impaired gut Ca²⁺ absorption and secondary HPT despite elevated calcitriol.",
+        "Renal 1α-hydroxylase deficiency prevents activation of 25-OH-D, resulting in low (not elevated) serum calcitriol."
       ],
       "visual_clues": [],
       "visual_target": "Text-only cross-lecture synthesis item",
@@ -5216,20 +5216,20 @@
       "study_skill": "morphology",
       "question_type": "High-Power Histopathology (H&E)",
       "tested_concept": "Thyroid follicular epithelial cells vs. calcitonin-secreting parafollicular C cells (E1 endoderm lineage reconciled)",
-      "stem": "In this high-power thyroid follicle micrograph, cells at A line the pink colloid lumen (C), whereas the circled cell at B sits outside the luminal border in the parafollicular space. What hormone is secreted by cell B, and what primary physiologic signal triggers its release?",
+      "stem": "In this high-power thyroid follicle micrograph, cells at A line the pink colloid lumen (C), whereas the circled endodermal parafollicular cell at B sits outside the follicular lumen. Which hormone is secreted by cell B?",
       "options": [
-        "Parathyroid hormone (PTH); triggered by low ionized serum Ca²⁺ via CaSR",
-        "Thyroxine (T₄); triggered by anterior pituitary TSH acting on follicular colloid",
-        "Calcitonin; triggered by elevated serum Ca²⁺ outside the HPT feedback axis",
-        "Thyroglobulin; triggered by low serum PO₄³⁻ via hypothalamic TRH pulses"
+        "Thyroxine (T₄)",
+        "Calcitonin",
+        "Parathyroid hormone",
+        "Thyroid-stimulating hormone"
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "Step 1. Simple cuboidal follicular epithelial cells (A) surround central thyroglobulin-rich colloid (C) to synthesize T₄ and T₃ under TSH control, whereas the paler parafollicular C cell (B, black circle) sits basally adjacent to the follicle without contacting the lumen. Step 2. Parafollicular C cells secrete calcitonin directly in response to elevated serum Ca²⁺ independent of the hypothalamic-pituitary-thyroid axis (and updated developmental evidence emphasized in lecture assigns C cells to endoderm rather than the older neural crest model).",
       "choice_rationales": [
-        "Incorrect: PTH is secreted by anatomically separate parathyroid chief cells in response to low ionized Ca²⁺, not by parafollicular cells inside the thyroid gland.",
-        "Incorrect: T₄ is synthesized by TSH-responsive follicular epithelial cells (A) lining the colloid lumen rather than the extraluminal parafollicular cell at B.",
-        "Correct: cell B is a parafollicular (C) cell that secretes calcitonin directly in response to hypercalcemia independent of pituitary TSH (and derives from endoderm per updated lecture embryology).",
-        "Incorrect: thyroglobulin is the colloid precursor protein synthesized by follicular cells (A) under TSH control, not a hormone released by cell B in response to low PO₄³⁻."
+        "Thyroxine (T₄) is synthesized by follicular epithelial cells (A) lining the colloid lumen under TSH control.",
+        "Correct. Parafollicular C-cells (B, endodermal in origin) secrete calcitonin in response to elevated serum Ca²⁺, operating independently of the HPT/TSH axis.",
+        "Parathyroid hormone is secreted by chief cells of the parathyroid glands, not thyroid C-cells.",
+        "Thyroid-stimulating hormone (TSH) is secreted by anterior pituitary thyrotropes."
       ],
       "visual_clues": [
         "A: simple cuboidal follicular epithelium bordering the lumen",
@@ -5929,20 +5929,20 @@
       "study_skill": "management",
       "question_type": "Postoperative Pathophysiology Diagram",
       "tested_concept": "Postoperative triphasic response (DI → SIADH → permanent DI) and avoiding early long-acting DDAVP",
-      "stem": "Two days after craniopharyngioma resection injuring the pituitary stalk, a child who initially had polyuria and hypernatremia (Phase 1, 0.5–2 d) suddenly develops low urine output and falling serum Na⁺ (Phase 2, 1–10 d), before progressing to permanent polyuria (Phase 3). What sequence of conditions and causes occurs across Phases 1 → 2 → 3, and why must long-acting desmopressin be avoided early?",
+      "stem": "Two days after craniopharyngioma resection injuring the pituitary stalk, a child develops abrupt polyuria and hypernatremia (Phase 1 of the triphasic response shown). Why should long-acting desmopressin (DDAVP) be avoided during Phase 1?",
       "options": [
-        "Hyperaldosteronism → DI (edema) → adrenal crisis; early DDAVP triggers thyroid storm",
-        "SIADH (edema) → DI (necrosis) → permanent SIADH (neuron regeneration); early DDAVP causes hyperkalemia",
-        "DI (permanent neuron loss) → normal balance → SIADH (edema); early DDAVP blocks wound healing",
-        "DI (edema) → SIADH (necrosis/AVP leak) → permanent DI (neuron loss); early DDAVP worsens hyponatremia"
+        "Phase 1 polyuria is nephrogenic and unresponsive to V₂ agonists",
+        "Sudden Phase 2 AVP leak risks severe dilutional hyponatremia",
+        "DDAVP permanently destroys surviving hypothalamic magnocellular neurons",
+        "Long-acting DDAVP precipitates acute pituitary apoplexy postoperatively"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "Step 1. Surgical trauma to the pituitary stalk (where AVP axons converge) produces a classic triphasic response: Phase 1 DI (0.5–2 d, axonal shock/edema impairing release), Phase 2 SIADH (1–10 d, degenerating/necrotic neurons dumping stored AVP uncontrollably → dilutional hyponatremia), and Phase 3 permanent DI (loss of ~80–90% of AVP neurons). Step 2. Long-acting desmopressin is avoided in the first 48–72 hours because an unpredictable shift into Phase 2 SIADH combined with lingering DDAVP can cause severe, dangerous hyponatremia.",
       "choice_rationales": [
-        "The triphasic response reflects sequential posterior pituitary AVP arrest, release, and depletion—not aldosterone or thyroid storm.",
-        "This reverses Phases 1 and 2: polyuric DI comes first and hyponatremic SIADH comes second.",
-        "Phase 3 is permanent DI (not SIADH), and permanent cell loss occurs in Phase 3 rather than Phase 1.",
-        "Phase 1 DI (edema) transitions to Phase 2 SIADH (uncontrolled AVP release from dying axons) and then Phase 3 permanent DI; avoiding long-acting DDAVP early prevents severe hyponatremia during Phase 2."
+        "Post-stalk-injury Phase 1 DI is central (transient axonal shock/edema), so renal V₂ receptors remain responsive.",
+        "Correct. Days 4–10 bring Phase 2 SIADH as degenerating neurohypophyseal axons abruptly leak stored AVP; lingering long-acting DDAVP from Phase 1 compounds water retention and risks severe hyponatremia.",
+        "DDAVP acts selectively on renal collecting-duct V₂ receptors and does not destroy surviving hypothalamic magnocellular neurons.",
+        "Pituitary apoplexy is acute sellar hemorrhage or infarction and is not triggered by desmopressin."
       ],
       "visual_clues": [
         "Dashed transection lines crossing the narrowed pituitary stalk where AVP axons converge",
@@ -6046,20 +6046,20 @@
       "study_skill": "management",
       "question_type": "Cellular Osmolality Diagram",
       "tested_concept": "Chronic hypernatremia idiogenic osmoles, cerebral edema risk, and <0.5 mEq/L/h correction cap",
-      "stem": "In chronic hypernatremia (bottom row), brain cells generate green intracellular solutes to restore normal cell volume, so rapid water therapy causes severe cellular swelling (bottom right). What are these intracellular solutes called, and what is the maximum safe rate for lowering serum Na⁺ in chronic hypernatremia?",
+      "stem": "In chronic hypernatremia (bottom row), brain cells generate intracellular idiogenic osmoles to restore cell volume. To prevent cerebral edema and herniation, what is the maximum safe rate for lowering serum Na⁺?",
       "options": [
-        "Copeptin granules; lower serum Na⁺ by 2–3 mEq/L per hour to prevent osmotic demyelination",
-        "Idiogenic osmoles; lower Na⁺ ≤ 0.5 mEq/L/hr (≤ 10–12 mEq/L/day) to prevent cerebral edema",
-        "Aquaporin-2 tetramers; normalize serum Na⁺ within 4 hours using rapid hypotonic D5W boluses",
-        "Urea crystals; lower serum Na⁺ by 20 mEq/L per day to prevent acute tubular necrosis"
+        "≤ 0.5 mmol/L per hour",
+        "≤ 2.0 mmol/L per hour",
+        "≤ 4.0 mmol/L per hour",
+        "Normalize completely within 4 hours"
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Step 1. In acute hypernatremia (middle row), cells shrink and water therapy restores normal volume; in chronic hypernatremia (bottom row), brain cells accumulate intracellular idiogenic osmoles (green dots) to defend cell volume. Step 2. Because idiogenic osmoles cannot be cleared rapidly, lowering extracellular Na⁺ faster than 0.5 mmol/L per hour (10–12 mmol/L per day) drives water osmotically into brain cells, causing potentially fatal cerebral edema.",
       "choice_rationales": [
-        "Copeptin is a circulating AVP precursor tail, and osmotic demyelination results from overly rapid correction of chronic hyponatremia (not hypernatremia).",
-        "Brain cells generate idiogenic osmoles in chronic hypernatremia; correcting Na⁺ faster than 0.5 mEq/L per hour pulls water into brain cells and causes cerebral edema.",
-        "Rapidly normalizing chronic hypernatremia within 4 hours precipitates severe cerebral edema and herniation.",
-        "The safe cap is ≤0.5 mEq/L per hour (≤10–12 mEq/L per day), not 20 mEq/L per day."
+        "Correct. Because idiogenic osmoles dissipate slowly, chronic hypernatremia must be corrected no faster than 0.5 mmol/L/hr (≤10–12 mmol/L/day) to prevent osmotic water shift into brain cells and cerebral edema.",
+        "Lowering serum Na⁺ at 2.0 mmol/L/hr (48 mmol/L/day) far exceeds the safe ceiling and risks fatal cerebral edema.",
+        "Lowering serum Na⁺ at 4.0 mmol/L/hr rapidly pulls water into hyperosmolar neurons and causes acute herniation.",
+        "Attempting to normalize serum Na⁺ completely within 4 hours is unsafe in chronic hypernatremia because accumulated idiogenic osmoles pull water into brain cells."
       ],
       "visual_clues": [
         "Middle row (Acute): shrunken cell returning cleanly to normal rectangular volume after Water Rx",
@@ -6164,20 +6164,20 @@
       "study_skill": "interpretation",
       "question_type": "Quantitative Reasoning",
       "tested_concept": "Free-water deficit calculation: 0.6 × lean body weight × (Na − 140) / 140",
-      "stem": "A 50-kg adolescent (lean body weight 50 kg) with chronic hypernatremia has a measured serum Na⁺ of 154 mmol/L. Using the free-water deficit formula [0.6 × lean body weight × (Na_measured − 140) / 140], what is the estimated free-water deficit, and over what minimum time should Na⁺ be lowered from 154 to 140 mmol/L?",
+      "stem": "A 50-kg adolescent (lean body weight 50 kg, total body water 0.6 × weight) with chronic hypernatremia has a measured serum Na⁺ of 154 mmol/L (target 140 mmol/L). Using Free Water Deficit = 0.6 × weight × [(Na⁺ / 140) − 1], what is the estimated free-water deficit?",
       "options": [
-        "3.0 L free-water deficit; lower over 4 hours using rapid D5W boluses",
-        "1.5 L free-water deficit; lower over 6 hours (2.3 mmol/L per hour)",
-        "6.0 L free-water deficit; lower over 14 hours (1.0 mmol/L per hour)",
-        "3.0 L free-water deficit; lower over at least 28 hours (≤0.5 mmol/L per hour)"
+        "1.5 L",
+        "3.0 L",
+        "4.5 L",
+        "6.0 L"
       ],
-      "correct_index": 3,
+      "correct_index": 1,
       "explanation": "Step 1. Free-water deficit = 0.6 × 50 kg × (154 − 140) / 140 = 30 × (14 / 140) = 30 × 0.10 = 3.0 L (using 0.6 × weight for total body water). Step 2. Because the hypernatremia is chronic, lowering Na⁺ by 14 mmol/L at a maximum safe rate of 0.5 mmol/L per hour requires at least 28 hours to avoid cerebral edema.",
       "choice_rationales": [
-        "Although 3.0 L is right, correcting chronic hypernatremia in 4 hours risks fatal cerebral edema from retained idiogenic osmoles.",
-        "This underestimates total body water by half and corrects Na⁺ nearly 5× faster than the 0.5 mmol/L/h safety ceiling.",
-        "This doubles the water deficit (6.0 L) and still exceeds the 0.5 mmol/L/h chronic correction limit.",
-        "0.6 × 50 × (14/140) yields a 3.0 L free-water deficit, and a 14 mmol/L reduction at ≤0.5 mmol/L/h requires at least 28 hours."
+        "1.5 L underestimates the deficit by half (as if serum Na⁺ were 147 mmol/L rather than 154 mmol/L).",
+        "Correct. 0.6 × 50 × [(154 / 140) − 1] = 30 × 0.10 = 3.0 L (replaced slowly over at least 28 hours at ≤0.5 mmol/L/hr).",
+        "4.5 L overestimates the deficit (corresponding to a serum Na⁺ of ~161 mmol/L).",
+        "6.0 L doubles the true deficit and would lead to overly aggressive fluid administration."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -6342,20 +6342,20 @@
       "study_skill": "interpretation",
       "question_type": "Secretory Profile Graph",
       "tested_concept": "Nocturnal deep-sleep GH pulsatility, receptor desensitization prevention, and arginine stimulation testing",
-      "stem": "These 24-hour serum GH profiles in males (top) and females (bottom) show intermittent secretory bursts peaking after midnight. Why is pulsatile GH secretion physiologically important, and how does it affect clinical testing for GH deficiency?",
+      "stem": "These 24-hour serum GH profiles in males (top) and females (bottom) show intermittent secretory bursts peaking after midnight separated by near-zero troughs. Why is a single random serum GH level unreliable for diagnosing GH deficiency or acromegaly?",
       "options": [
-        "Pulsatility speeds renal clearance; a single noon random GH level reliably excludes deficiency",
-        "Prevents receptor desensitization and optimizes IGF-1; arginine stimulation replaces random GH",
-        "Pulsatility eliminates hepatic IGF-1 production; an oral glucose load is used to diagnose GH deficiency",
-        "Pulsatility occurs during waking daytime meals; fasting blood draws suppress GH to undetectable troughs"
+        "Circulating GH is rapidly destroyed by plasma insulinases",
+        "Intermittent secretory bursts create wide hour-to-hour fluctuations",
+        "GH remains tightly bound to hepatic albumin",
+        "Pituitary GH secretion ceases completely after puberty"
       ],
       "correct_index": 1,
       "explanation": "Step 1. The largest GH surge occurs during early deep sleep (with higher nocturnal peaks in males and higher basal levels in females), and intermittent bursts prevent peptide-receptor downregulation/desensitization while optimizing IGF-1 output and allowing rapid metabolic responses. Step 2. Because random blood GH fluctuates widely between troughs and stress-induced spikes, clinical evaluation uses a standardized stimulation test (such as IV arginine) rather than a single random GH measurement.",
       "choice_rationales": [
-        "Pulsatility preserves receptor responsiveness rather than accelerating renal clearance, and a single random GH sample is uninterpretable due to deep troughs between pulses.",
-        "Intermittent bursts prevent receptor desensitization and optimize IGF-1 synthesis, making standardized stimulation testing (e.g., arginine) necessary to assess secretory reserve.",
-        "Pulsatile GH optimizes (not eliminates) IGF-1 production, and oral glucose suppresses GH (used for acromegaly) rather than testing for deficiency.",
-        "The 24-hour curves show the dominant peak after 2400 h during early deep sleep, and fasting hypoglycemia actually stimulates rather than suppresses GH."
+        "GH has a short half-life (cleared by liver/kidneys), not destruction by plasma insulinases.",
+        "Correct. Because pituitary GH is released in brief intermittent bursts with near-zero troughs, clinicians screen with stable serum IGF-1 (~12–20 h half-life) and confirm with dynamic stimulation (arginine) or suppression (OGTT).",
+        "Circulating GH binds specific high-affinity GH binding proteins (GHBP) rather than remaining tightly bound to hepatic albumin.",
+        "Adult GH secretion persists at lower amplitude throughout life for metabolic homeostasis."
       ],
       "visual_clues": [
         "Pronounced nocturnal GH surge between 2400 and 0400 h (larger peak in males, higher baseline in females)",
@@ -6888,20 +6888,20 @@
       "study_skill": "management",
       "question_type": "E9 Case Review · Diagnosis & Management",
       "tested_concept": "Prolactinoma bitemporal hemianopia, first-line cabergoline (no surgery), and 4-week follow-up response",
-      "stem": "Given this 2 cm prolactin-secreting pituitary macroadenoma, what visual field defect is expected on perimetry and what is the first-line treatment?",
+      "stem": "Given this man's 2 cm prolactin-secreting pituitary macroadenoma (prolactin 300 ng/mL) with bitemporal visual field loss, which of the following is the first-line treatment?",
       "options": [
-        "Bitemporal hemianopia from chiasmal compression; oral cabergoline",
-        "Right homonymous hemianopia from tract lesion; urgent transsphenoidal surgery",
-        "Central scotoma from retinal ischemia; depot octreotide injections",
-        "Binasal hemianopia from cavernous sinus mass; oral levothyroxine"
+        "Oral cabergoline",
+        "Urgent transsphenoidal resection",
+        "Depot octreotide injections",
+        "Oral levothyroxine"
       ],
       "correct_index": 0,
       "explanation": "Step 1. A 2 cm pituitary macroadenoma expands out of the sella to compress crossing nasal retinal fibers at the optic chiasm, producing bitemporal visual field loss. Step 2. Prolactinomas are managed medically with a dopamine agonist—typically cabergoline (once or twice weekly) or daily bromocriptine—rather than neurosurgery; follow-up at ~4 weeks tracks falling prolactin along with recovery of visual fields and hypogonadism.",
       "choice_rationales": [
-        "Correct. Suprasellar expansion compresses crossing nasal retinal fibers at the optic chiasm (bitemporal hemianopia), and prolactinomas are treated medically first with a dopamine D₂ agonist such as cabergoline (rechecking prolactin and vision at ~4 weeks).",
-        "Optic tract lesions cause contralateral homonymous hemianopia rather than chiasmal bitemporal loss, and dopamine agonists—not surgery—are first-line for prolactinomas.",
-        "Central scotomas reflect optic nerve/macular injury, and octreotide is used for somatotroph/neuroendocrine tumors rather than first-line prolactinoma therapy.",
-        "Binasal hemianopia is not the classic chiasmal defect, and total T₄ is normal here so levothyroxine is not indicated."
+        "Correct. Dopamine D₂ agonists (first-line cabergoline, acting outside the BBB) rapidly lower prolactin, shrink macroadenomas, and restore visual fields and gonadal function (rechecked around 4 weeks).",
+        "Unlike most other macroadenomas, prolactinomas are treated medically first rather than with urgent transsphenoidal resection.",
+        "Somatostatin analogs (octreotide) are used for GH-secreting or neuroendocrine tumors, not first-line prolactinoma management.",
+        "Oral levothyroxine is unnecessary because his total T₄ is normal (8 μg/dL), ruling out primary hypothyroidism as the cause of hyperprolactinemia."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -7146,20 +7146,20 @@
       "study_skill": "mechanism",
       "question_type": "E9 Case Review · Pathophysiology",
       "tested_concept": "Type 1 diabetes low C-peptide, lost insulin anabolism, unopposed glucagon, disinhibited hormone-sensitive lipase, and hepatic β-oxidation ketogenesis",
-      "stem": "How do C-peptide, insulin's anabolic actions, α-cell glucagon, and adipose lipases explain his severe hyperglycemia, weight loss, and ketogenesis?",
+      "stem": "In this boy with newly diagnosed type 1 diabetes and undetectable C-peptide, loss of insulin disinhibits which adipose enzyme to flood the liver with free fatty acids for ketogenesis?",
       "options": [
-        "High C-peptide; insulin suppresses glucagon strongly; capillary lipoprotein lipase mobilizes stored adipose triglycerides",
-        "Low C-peptide; lost insulin disinhibits glucagon and hormone-sensitive lipase while halting anabolic fat storage",
-        "Normal C-peptide; excess insulin overactivates hormone-sensitive lipase; hepatic mitochondria stop fatty acid oxidation",
-        "Low C-peptide; glucagon falls to zero; skeletal muscle rapidly clears plasma glucose causing severe catabolic weight loss"
+        "Capillary lipoprotein lipase (LPL)",
+        "Hormone-sensitive lipase (HSL)",
+        "Pancreatic colipase",
+        "Hepatic HMG-CoA reductase"
       ],
       "correct_index": 1,
       "explanation": "Step 1. Autoimmune β-cell loss leaves endogenous insulin and equimolar C-peptide very low. Without insulin's anabolic actions (protein, fat, and glycogen synthesis), α-cells lose glucose sensing/paracrine inhibition and secrete unopposed glucagon, driving hepatic glucose output while GLUT4 tissues cannot take up glucose. Step 2. Simultaneously, insulin deficiency lowers capillary lipoprotein lipase (halting triglyceride storage) and disinhibits hormone-sensitive lipase, flooding hepatic mitochondria with free fatty acids for β-oxidation into ketone bodies.",
       "choice_rationales": [
-        "C-peptide is very low in T1DM, glucagon is elevated rather than suppressed, and hormone-sensitive lipase—not lipoprotein lipase—mobilizes stored fat.",
-        "Integrates very low C-peptide, lost anabolic storage, unopposed glucagon, and disinhibited hormone-sensitive lipase driving weight loss and ketogenesis.",
-        "C-peptide and insulin are deficient in T1DM, and insulin normally inhibits hormone-sensitive lipase rather than activating it.",
-        "Glucagon rises without insulin inhibition, and skeletal muscle requires insulin for GLUT4 glucose uptake."
+        "Lipoprotein lipase (LPL) promotes triglyceride storage into adipocytes (activated by insulin), rather than mobilizing stored fatty acids.",
+        "Correct. Absent insulin disinhibits adipose hormone-sensitive lipase (HSL) alongside unopposed α-cell glucagon, flooding hepatic mitochondria with fatty acids for ketogenesis.",
+        "Pancreatic colipase digests dietary triglycerides in the gut lumen rather than mobilizing adipose fat stores.",
+        "HMG-CoA reductase is the rate-limiting enzyme of cholesterol biosynthesis, not adipose lipolysis."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -7199,20 +7199,20 @@
       "study_skill": "management",
       "question_type": "E9 Case Review · Mechanism",
       "tested_concept": "GLUT1 (brain/RBC/placenta) & GLUT2 (pancreas/liver/kidney) vs. insulin-dependent GLUT4 (muscle/fat); why sulfonylureas/GLP-1 fail in T1DM; 24-hour glargine/detemir",
-      "stem": "Which glucose transporters allow the brain, RBCs, liver, and pancreas to take up glucose independently of insulin, and why do oral sulfonylureas fail as monotherapy in type 1 diabetes?",
+      "stem": "Why are oral sulfonylureas ineffective as monotherapy in this boy with established type 1 diabetes mellitus?",
       "options": [
-        "GLUT1 and GLUT2 are insulin-independent; sulfonylureas require functioning β-cells to release insulin",
-        "GLUT4 is insulin-independent in brain and RBCs; sulfonylureas act directly on skeletal muscle GLUT4",
-        "GLUT2 is insulin-dependent in liver and fat; sulfonylureas block hepatic gluconeogenesis without β-cells",
-        "GLUT1 is restricted to skeletal muscle; sulfonylureas replace basal 24-hour glargine/detemir insulin"
+        "Brain GLUT1 transporters block sulfonylurea entry",
+        "Beta-cell depletion leaves no endogenous insulin to release",
+        "Sulfonylureas directly activate α-cell glucagon secretion",
+        "Ketoacidosis destroys skeletal muscle GLUT4 receptors"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Step 1. GLUT1 (brain, RBCs, placenta) and GLUT2 (pancreas, liver, kidney) transport glucose independently of insulin, whereas GLUT4 (skeletal muscle and adipose tissue) requires insulin for membrane translocation. Step 2. Sulfonylureas (binding K_ATP SUR subunits) and GLP-1 agonists stimulate endogenous β-cell insulin release and therefore fail in β-cell-depleted type 1 diabetes, which requires exogenous insulin (such as 24-hour basal glargine/detemir plus mealtime boluses).",
       "choice_rationales": [
-        "Correct: GLUT1 (brain/RBC/placenta) and GLUT2 (pancreas/liver/kidney) are insulin-independent, and sulfonylureas cannot work once autoimmune destruction eliminates pancreatic β-cells.",
-        "Incorrect: GLUT4 is the insulin-dependent transporter in skeletal muscle and adipose tissue (not brain/RBCs), and sulfonylureas act on pancreatic β-cell K_ATP channels rather than muscle GLUT4.",
-        "Incorrect: GLUT2 is insulin-independent in pancreas, liver, and kidney, and sulfonylureas require intact β-cells to trigger insulin secretion rather than directly blocking gluconeogenesis.",
-        "Incorrect: GLUT1 supplies brain, RBCs, and placenta rather than skeletal muscle, and sulfonylureas cannot substitute for 24-hour basal insulin (glargine/detemir) in type 1 diabetes."
+        "Sulfonylureas act on pancreatic β-cell SUR/K_ATP channels rather than crossing brain GLUT1 transporters.",
+        "Correct. Sulfonylureas close β-cell K_ATP channels to stimulate endogenous insulin secretion, so they fail once autoimmune destruction depletes pancreatic β-cells (while GLUT1/GLUT2 remain insulin-independent).",
+        "Sulfonylureas stimulate β-cell insulin release rather than directly stimulating glucagon secretion.",
+        "T1DM hyperglycemia reflects absent insulin signaling to translocate GLUT4, not chemical destruction of GLUT4 by ketoacids."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -7305,20 +7305,20 @@
       "study_skill": "management",
       "question_type": "E9 Case Review · Differential Diagnosis",
       "tested_concept": "Insulinoma (high insulin + high C-peptide) vs. exogenous insulin (low C-peptide), neuroglycopenia vs. catecholamines",
-      "stem": "What is the most likely diagnosis in this patient, and how would laboratory results differ in surreptitious exogenous insulin overdose?",
+      "stem": "A patient with recurrent fasting hypoglycemia has markedly elevated serum insulin alongside an undetectable C-peptide level during a hypoglycemic episode. Which diagnosis best explains this laboratory pattern?",
       "options": [
-        "Insulinoma; exogenous insulin overdose shows high insulin with suppressed C-peptide",
-        "Exogenous insulin overdose; insulinoma shows low insulin with suppressed C-peptide",
-        "Sulfonylurea overdose; exogenous insulin overdose shows markedly elevated C-peptide",
-        "Glucagonoma; exogenous insulin overdose shows normal glucose with elevated C-peptide"
+        "Pancreatic β-cell insulinoma",
+        "Exogenous insulin overdose",
+        "Oral sulfonylurea toxicity",
+        "Primary adrenal insufficiency"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Step 1. Fasting hypoglycemia (<50 mg/dL) with both elevated insulin and elevated C-peptide (negative drug screen) confirms endogenous hyperinsulinemia from an insulinoma, whereas exogenous commercial insulin lacks C-peptide and suppresses endogenous β-cell secretion (high insulin, low C-peptide). Step 2. His confusion/headache/visual symptoms reflect CNS neuroglycopenia, while palpitations, sweating, and tremor reflect rapid sympathetic catecholamine release.",
       "choice_rationales": [
-        "Correct: co-elevated insulin and C-peptide confirm endogenous insulinoma, whereas exogenous insulin overdose suppresses endogenous β-cells to produce high insulin with low C-peptide.",
-        "Incorrect: exogenous insulin produces low rather than elevated C-peptide, and an insulinoma secretes high (not low) insulin and C-peptide.",
-        "Incorrect: his drug screen is negative for sulfonylureas, and exogenous insulin suppresses rather than elevates endogenous C-peptide.",
-        "Incorrect: glucagonoma causes hyperglycemia rather than fasting hypoglycemia (<50 mg/dL), and exogenous insulin lowers rather than raises C-peptide."
+        "An insulinoma secretes endogenous proinsulin, producing BOTH elevated insulin and equimolar elevated C-peptide.",
+        "Correct. Exogenous pharmaceutical insulin contains no C-peptide and suppresses endogenous β-cell output, yielding high serum insulin with suppressed C-peptide.",
+        "Sulfonylureas stimulate endogenous β-cell release, raising both insulin and C-peptide together.",
+        "Primary adrenal insufficiency causes fasting hypoglycemia with appropriately suppressed (low) insulin levels."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -7403,20 +7403,20 @@
       "study_skill": "mechanism",
       "question_type": "E9 Case Review · Calcium & Phosphate Homeostasis",
       "tested_concept": "Primary HPT (autonomous gland: high PTH despite hypercalcemia) vs. secondary HPT (renal failure, malabsorption), proximal PO₄³⁻ block, distal Ca²⁺ reabsorption, osteoblast RANKL",
-      "stem": "Which diagnosis explains her Ca²⁺ of 14.2 mg/dL with PTH of 220 pg/mL, and how does PTH produce her low serum phosphorus and skeletal fragility?",
+      "stem": "Which renal mechanism best explains this patient's low serum phosphorus (2.1 mg/dL) in the setting of Ca²⁺ 14.2 mg/dL and PTH 220 pg/mL?",
       "options": [
-        "Secondary hyperparathyroidism; PTH activates 24-hydroxylase to raise renal PO₄³⁻ uptake",
-        "Primary hyperparathyroidism; PTH inhibits proximal PO₄³⁻ reabsorption and raises osteoblast RANKL",
-        "Primary hyperparathyroidism; PTH binds osteoclasts directly while blocking distal Ca²⁺ uptake",
-        "Calcitonin deficiency; PTH acts on the loop of Henle to increase urinary Ca²⁺ excretion"
+        "Activation of renal 24-hydroxylase",
+        "Inhibition of proximal tubular phosphate reabsorption",
+        "Direct PTH binding to renal loop Na⁺-K⁺-2Cl⁻ channels",
+        "Increased distal tubular phosphate excretion via calcitonin"
       ],
       "correct_index": 1,
       "explanation": "Step 1. Normally, hypercalcemia (14.2 mg/dL) suppresses PTH and increases renal Ca²⁺ excretion; elevated PTH (220 pg/mL) confirms autonomous primary hyperparathyroidism (adenoma or hyperplasia), whereas secondary hyperparathyroidism is a normal gland responding to hypocalcemia from renal failure or vitamin D/Ca²⁺ malabsorption (celiac disease, IBD, gastric surgery). Step 2. PTH blocks proximal tubule PO₄³⁻ reabsorption (~30% of filtered load → hypophosphatemia), increases distal tubule Ca²⁺ reabsorption (~5% fine control), activates 1α-hydroxylase, and drives bone resorption indirectly via osteoblast RANK ligand.",
       "choice_rationales": [
-        "Secondary hyperparathyroidism arises as a physiological response to hypocalcemia (e.g., CKD or celiac malabsorption), not hypercalcemia of 14.2 mg/dL, and PTH lowers rather than raises renal PO₄³⁻ reabsorption.",
-        "Correct. Elevated PTH despite marked hypercalcemia confirms autonomous primary hyperparathyroidism; PTH blocks proximal tubule PO₄³⁻ reabsorption (~30% of filtered load → hypophosphatemia), boosts distal Ca²⁺ reabsorption, and drives bone resorption indirectly via osteoblast RANK ligand.",
-        "PTH does not bind osteoclasts directly (it signals via osteoblast RANKL/OPG) and it increases—not blocks—distal tubular Ca²⁺ reabsorption.",
-        "Her elevated PTH and hypercalcemia reflect autonomous parathyroid secretion, not calcitonin deficiency, and PTH conserves rather than wastes distal urinary Ca²⁺."
+        "PTH activates 1α-hydroxylase (not 24-hydroxylase) to raise calcitriol, and hypophosphatemia is driven by proximal tubular phosphaturia.",
+        "Correct. Autonomous primary hyperparathyroidism raises PTH, which inhibits proximal tubular phosphate reabsorption (~30% of filtered load → hypophosphatemia) while increasing distal Ca²⁺ reabsorption and osteoblast RANKL.",
+        "PTH inhibits proximal tubule Na⁺-PO₄³⁻ cotransporters rather than loop NKCC2 channels.",
+        "Calcitonin is not responsible for the marked phosphaturia of primary hyperparathyroidism."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -7460,20 +7460,20 @@
       "study_skill": "mechanism",
       "question_type": "E9 Case Review · Vitamin D, FGF23 & Calcitonin",
       "tested_concept": "Three 1α-hydroxylase activators (↑PTH, ↓Ca²⁺, ↓PO₄³⁻/↓FGF23), measuring 25-OH vitamin D, and non-essential calcitonin (post-thyroidectomy Ca²⁺ issue is parathyroid injury)",
-      "stem": "Which triad of physiological signals activates renal 1α-hydroxylase to form active 1,25-(OH)₂ vitamin D, and which vitamin D metabolite is measured to assess body stores?",
+      "stem": "When evaluating suspected vitamin D deficiency in a patient with hypocalcemia and secondary hyperparathyroidism, which serum analyte best reflects total body vitamin D stores?",
       "options": [
-        "Elevated PTH, low Ca²⁺, and low PO₄³⁻ (low FGF23); measure serum 25-OH vitamin D",
-        "Elevated calcitonin, high Ca²⁺, and high FGF23; measure serum 1,25-(OH)₂ vitamin D",
-        "Low PTH, high PO₄³⁻, and high Ca²⁺; measure serum 25-OH vitamin D",
-        "Elevated FGF23, low PTH, and high calcitonin; measure serum 1,25-(OH)₂ vitamin D"
+        "Calcidiol (25-OH vitamin D)",
+        "Calcitriol (1,25-[OH]₂ vitamin D)",
+        "Thyroid calcitonin",
+        "Bone-derived FGF23"
       ],
       "correct_index": 0,
       "explanation": "Step 1. Renal 1α-hydroxylase is stimulated by three drivers: elevated PTH, low serum Ca²⁺, and low serum PO₄³⁻ (which lowers bone-derived FGF23, removing FGF23's inhibition of 1α-hydroxylase independently of PTH). Step 2. Serum 25-OH vitamin D is measured to assess vitamin D stores (not 1,25-(OH)₂D), and calcitonin is physiologically non-essential in humans (post-thyroidectomy hypocalcemia reflects parathyroid injury rather than calcitonin loss).",
       "choice_rationales": [
-        "Correct: elevated PTH, hypocalcemia, and hypophosphatemia (via lower FGF23) all activate renal 1α-hydroxylase, and serum 25-OH vitamin D reflects body stores.",
-        "Incorrect: hypercalcemia and high FGF23 suppress rather than activate 1α-hydroxylase, and 25-OH vitamin D (not 1,25-(OH)₂D) is the standard store assay.",
-        "Incorrect: low PTH, hyperphosphatemia, and hypercalcemia all inhibit rather than stimulate renal 1α-hydroxylase.",
-        "Incorrect: FGF23 directly inhibits renal 1α-hydroxylase, calcitonin is non-essential, and 25-OH vitamin D is measured to assess stores."
+        "Correct. Calcidiol (25-OH vitamin D) has a long half-life and accurately reflects total body vitamin D stores.",
+        "Calcitriol (1,25-[OH]₂ vitamin D) can look deceptively normal or high in vitamin D deficiency because compensatory PTH stimulates renal 1α-hydroxylase.",
+        "Thyroid calcitonin is secreted by parafollicular C-cells in response to hypercalcemia and does not measure vitamin D stores.",
+        "Bone-derived FGF23 is a phosphatonin regulated by serum phosphate and calcitriol rather than an assay of vitamin D stores."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -7721,20 +7721,20 @@
       "study_skill": "management",
       "question_type": "E9 Case Review · Visual Adrenal Insufficiency",
       "tested_concept": "Primary (Type A: ↓cortisol + ↓aldosterone, salt craving, high POMC/ACTH/MSH mucosal hyperpigmentation, hydrocortisone + fludrocortisone) vs. secondary (Type B: ↓ACTH/cortisol)",
-      "stem": "Which endocrine pattern in this diagram matches his presentation of salt craving, hypotension, and oral mucosal hyperpigmentation, and what daily hormone replacement is required?",
+      "stem": "In this adrenal-axis diagram, Type A matches this patient's presentation of salt craving, hypotension, and oral mucosal hyperpigmentation (primary adrenal insufficiency). Which lifelong hormone replacement regimen is required?",
       "options": [
-        "Type A (primary: low cortisol and low aldosterone, high ACTH); replace hydrocortisone plus fludrocortisone",
-        "Type B (secondary: low ACTH and low cortisol, normal aldosterone); replace hydrocortisone plus fludrocortisone",
-        "Type A (primary: low cortisol and normal aldosterone, low ACTH); replace hydrocortisone monotherapy",
-        "Type B (secondary: high ACTH and low aldosterone, normal cortisol); replace fludrocortisone monotherapy"
+        "Hydrocortisone monotherapy",
+        "Hydrocortisone plus fludrocortisone",
+        "Fludrocortisone monotherapy",
+        "Oral levothyroxine monotherapy"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Step 1. Salt craving (mineralocorticoid loss) combined with oral mucosal hyperpigmentation (loss of cortisol feedback elevating POMC → ACTH + MSH) localizes to primary adrenal insufficiency (Type A: low cortisol, low aldosterone, high ACTH), whereas secondary pituitary disease (Type B) preserves RAAS-driven aldosterone and lacks hyperpigmentation. Step 2. Primary adrenal insufficiency requires replacing both glucocorticoid (hydrocortisone) and mineralocorticoid (fludrocortisone).",
       "choice_rationales": [
-        "Correct: Type A (primary adrenal insufficiency) loses both cortisol and aldosterone with high POMC/ACTH/MSH hyperpigmentation, requiring hydrocortisone plus fludrocortisone.",
-        "Incorrect: Type B (secondary/pituitary) preserves RAAS-regulated aldosterone (no salt craving/fludrocortisone need) and has low ACTH without mucosal hyperpigmentation.",
-        "Incorrect: primary adrenal insufficiency destroys all cortical zones (losing aldosterone too) and causes markedly elevated—not low—ACTH.",
-        "Incorrect: secondary insufficiency has low ACTH and low cortisol with preserved aldosterone, never high ACTH with isolated aldosterone loss."
+        "Glucocorticoid monotherapy suffices in central (secondary) adrenal insufficiency where RAAS-driven aldosterone is preserved, but fails to replace lost aldosterone in primary Addison disease.",
+        "Correct. Primary adrenal destruction eliminates both cortisol and aldosterone (raising ACTH/POMC → mucosal hyperpigmentation), requiring both glucocorticoid (hydrocortisone) and mineralocorticoid (fludrocortisone) replacement.",
+        "Fludrocortisone alone replaces mineralocorticoid activity without preventing life-threatening cortisol deficiency and adrenal crisis.",
+        "Giving levothyroxine without cortisol replacement accelerates cortisol metabolism and can precipitate acute adrenal crisis."
       ],
       "visual_clues": [
         "Left branch (Type A): damaged adrenal gland on top of kidney causing Pattern A hormone deficits",
@@ -7829,20 +7829,20 @@
       "study_skill": "management",
       "question_type": "E9 Case Review · Visual Workup Algorithm",
       "tested_concept": "Hyperprolactinemia algorithm: repeat prolactin, check TSH (high TRH raises prolactin), treat hypothyroidism vs. MRI/CT, and non-surgical pituitary enlargement in pregnancy/hypothyroidism",
-      "stem": "In this hyperprolactinemia workup flowchart, if Lab Test A returns elevated in a woman with galactorrhea and amenorrhea, what is Lab Test A and what is the appropriate management at Action B?",
+      "stem": "In this hyperprolactinemia workup flowchart, a woman with galactorrhea, elevated prolactin, and symmetric pituitary enlargement on MRI has an elevated Lab Test A (serum TSH). Which of the following is the most appropriate initial treatment?",
       "options": [
-        "Serum IGF-1; start long-acting octreotide and repeat levels in 6–12 weeks",
-        "Serum TSH; treat primary hypothyroidism with levothyroxine rather than surgery",
-        "Serum free cortisol; taper glucocorticoids and obtain a thyroid ultrasound",
-        "Serum LH and FSH; perform urgent transsphenoidal resection of the pituitary"
+        "Transsphenoidal pituitary resection",
+        "Oral levothyroxine",
+        "Long-acting octreotide",
+        "High-dose oral prednisone"
       ],
       "correct_index": 1,
       "explanation": "Step 1. After repeating prolactin and excluding pregnancy and dopamine-blocking drugs, the flowchart tests serum TSH (Lab Test A) because primary hypothyroidism elevates hypothalamic TRH, which stimulates both thyrotropes and lactotropes. Step 2. If TSH is elevated, Action B is treating hypothyroidism (then rechecking PRL and TSH in 6–12 weeks); pituitary enlargement from pregnancy or severe primary hypothyroidism is non-surgical, whereas a normal TSH leads to pituitary MRI/CT (Study C).",
       "choice_rationales": [
-        "Incorrect: serum IGF-1 and octreotide apply to suspected acromegaly (GH excess), not the initial hyperprolactinemia flowchart after excluding medications and pregnancy.",
-        "Correct: Lab Test A is serum TSH and Action B is treating primary hypothyroidism—resolving TRH-driven hyperprolactinemia and reversible pituitary enlargement without surgery.",
-        "Incorrect: free cortisol evaluates Cushing syndrome rather than hyperprolactinemia, and a thyroid ultrasound does not evaluate pituitary adenomas at Study C.",
-        "Incorrect: low LH/FSH is a downstream consequence of hyperprolactinemia rather than Lab Test A, and pituitary enlargement from hypothyroidism or pregnancy is managed medically, not surgically."
+        "Pituitary hyperplasia secondary to untreated primary hypothyroidism reverses with thyroid replacement and does not require neurosurgery.",
+        "Correct. Elevated TRH in primary hypothyroidism stimulates both thyrotropes and lactotrophs; initiating oral levothyroxine normalizes TSH, lowers prolactin, and shrinks pituitary enlargement.",
+        "Octreotide targets somatotroph/neuroendocrine tumors rather than TRH-driven hypothyroid hyperprolactinemia.",
+        "Prednisone treats lymphocytic hypophysitis or granulomatous disease rather than primary hypothyroidism."
       ],
       "visual_clues": [
         "After Repeat Prolactin confirms an Elevated level, the pathway checks Lab Test A",
@@ -8852,20 +8852,20 @@
       "reasoning_order": 2,
       "study_skill": "mechanism",
       "tested_concept": "X-linked inheritance and euthyroid lab profile of TBG deficiency",
-      "stem": "A healthy 19-year-old man with no hypothyroid symptoms has low total serum T₄ alongside normal free T₄ and normal TSH; family pedigree testing confirms congenital thyroxine-binding globulin (TBG) deficiency. Which inheritance pattern and plasma-binding principle best fit this condition?",
+      "stem": "A healthy 24-year-old man has X-linked thyroxine-binding globulin (TBG) deficiency with markedly low total T₄ but a normal TSH. Why does he remain clinically euthyroid?",
       "options": [
-        "X-linked inheritance; protein-bound T₄ is biologically inactive, so normal free T₄ preserves euthyroidism",
-        "Autosomal dominant inheritance; protein-bound T₄ is the active fraction, so low TBG causes hypothyroidism",
-        "Autosomal recessive inheritance; pregnancy estrogen suppresses hepatic CBG and TBG synthesis together",
-        "Mitochondrial inheritance; lipophilic hormones circulate freely in plasma without needing carrier proteins"
+        "Free biologically active T₄ remains normal",
+        "Albumin converts bound T₄ into active T₃",
+        "Reverse T₃ substitutes at nuclear receptors",
+        "Hypothalamic TRH acts directly on target tissues"
       ],
       "correct_index": 0,
       "explanation": "Step 1. Congenital TBG deficiency is inherited in an X-linked pattern (presenting predominantly in males) and is clinically benign because over 99% of circulating T₄ is protein-bound and biologically inactive, so normal unbound free T₄ and TSH maintain euthyroidism. Step 2. Plasma binding proteins (TBG, CBG, SHBG) solubilize hydrophobic hormones and act as an inactive reservoir, and elevated estrogen in pregnancy increases hepatic synthesis of binding globulins alongside total hormone levels.",
       "choice_rationales": [
-        "Correct: congenital TBG deficiency is X-linked, and because protein-bound T₄ is biologically inactive, intact free T₄ and TSH keep affected men clinically euthyroid despite low total T₄.",
-        "Incorrect: TBG deficiency is X-linked (not autosomal dominant), and unbound free hormone—not protein-bound T₄—is the biologically active fraction that regulates TSH and target tissues.",
-        "Incorrect: TBG deficiency follows X-linked inheritance rather than autosomal recessive inheritance, and pregnancy estrogen stimulates (rather than suppresses) hepatic CBG and TBG synthesis.",
-        "Incorrect: TBG deficiency is X-linked rather than mitochondrial, and lipophilic thyroid and sex-steroid hormones require carrier proteins (TBG, SHBG, albumin) to dissolve and circulate stably in aqueous plasma."
+        "Correct. Because protein-bound T₄ is biologically inactive and intact HPT feedback regulates the free fraction, normal free T₄ preserves euthyroidism despite low total T₄.",
+        "Albumin is a passive low-affinity carrier protein and does not enzymatically deiodinate T₄ into T₃.",
+        "Reverse T₃ is biologically inactive and cannot substitute for T₃ at nuclear thyroid hormone receptors.",
+        "TRH acts on anterior pituitary thyrotropes (and lactotrophs), not peripheral metabolic target tissues."
       ],
       "condition_name": "X-Linked TBG Deficiency",
       "condition_overview": "X-linked TBG deficiency lowers total T₄ without causing clinical hypothyroidism because free T₄ and TSH remain normal—a classic newborn-screening lab pitfall.",

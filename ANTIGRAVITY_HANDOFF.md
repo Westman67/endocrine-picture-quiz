@@ -136,6 +136,18 @@ Enforced in `tests/endo-quiz.test.mjs` and `scripts/audit_question_quality.py --
 - **Zero absolute giveaway words** in options (`always`, `never`, `exclusively`, `all of the above`, `none of the above`).
 - **Scientific Unicode:** Use `Ca²⁺`, `PO₄³⁻`, `T₃`, `T₄`, `V₁`, `V₂`, `V₃`, `D₂`, `H⁺`, `Na⁺`, `K⁺`, `≥`, `≤`, `×`, `→`, `μg/dL` (avoid plain ASCII `Ca2+`, `T4`, `PO4`).
 
+### 4.5 Examplify Single-Lead-In Writer Style Profile (Codified Globally in `build-medical-picture-quiz` + Endocrine Calibration)
+
+Codified in the global `build-medical-picture-quiz` skill (`SKILL.md` + `references/question-authoring-protocol.md`, mirrored across `~/.agents/skills`, `~/.codex/skills`, and `~/.claude/skills`) and calibrated from the user's real **26-27 Endocrine Quiz 1 (Examplify)** recording (same faculty writers as the block exam; aim for **higher 2nd/3rd-order exam difficulty** while matching their exact phrasing and structure):
+
+- **Single-lead-in, single-clause questions (avoid double-barreled `"X and Y?"` stems):** Rather than asking *"What is the diagnosis AND what is the treatment?"* with semicolon-paired options (`Diagnosis; treatment`), put the reasoning steps in the clinical/mechanistic chain and ask **one razor-sharp lead-in** (e.g., `"Which of the following is the first-line treatment for this patient?"`, `"Which of the following best describes the synthesis and storage of the hormone responsible?"`, `"Which of the following factors is primarily responsible for decreasing GH release?"`).
+- **Ultra-scannable options (target 1–12 words or 1 short clause; no semicolon stacking):** Match their Examplify option rhythm — concise drug names (`Cabergoline`, `Octreotide`, `Desmopressin`), single hormones/mediators (`IGF-1`, `Oxytocin`, `Heat shock proteins (HSPs)`), single pathways (`Negative feedback from T₃/T₄ to pituitary`), or 1 clean comparative sentence (`Hormone D is the least potent because it requires the highest concentration to achieve 50% of maximal response`). Reserve paired labels strictly for `Panel A / Panel B` visual comparisons.
+- **Three core stem archetypes:**
+  1. **Concise clinical vignette** (age/sex + 2–4 classic clues + 1–2 focal labs/imaging measurements, e.g., `Prolactin 220 ng/mL`, `TSH normal`, `0.5 cm sellar mass`) → asks for one target (first-line drug, mechanism, hormone, or next management step).
+  2. **Research / pharmacology framing** (`"A researcher is studying..."`, `"A pharmaceutical company is developing a new drug targeting..."`) → tests exact molecular steps, chaperones, receptor kinetics, or synthesis/storage rules.
+  3. **Clean graph/visual attachment** (neutral `A, B, C, D` curves or clinical images) → asks which single-clause statement is most accurate.
+- **Exam-difficulty calibration:** Keep the Examplify stem/option cleanliness while pitching reasoning at **exam-grade 2nd/3rd-order** (requiring a 2-step deduction — e.g., recognize FHH from vignette + low urine Ca²⁺ → pick `"Reassurance without surgery"` rather than naming FHH in the options). Note also that Endocrine writers still occasionally test classic staining (`acidophil` GH/PRL vs. `basophil` ACTH/LH) and embryologic exclusions (`"Which is NOT derived from endoderm?"` → anterior pituitary) alongside functional names.
+
 ---
 
 ## 5. Image Processing & Quiz-Safe Masking Pipeline
