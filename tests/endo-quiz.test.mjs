@@ -273,6 +273,7 @@ test('Quiz 1 (E1-E9 + EX.1-EX.5) and Quiz 2 (E10+ + EX.6-EX.12) exam_block scopi
     assert.equal(resolveExamScope('?exam=invalid', 'quiz2'), 'quiz2');
     assert.equal(inferExamBlock('E1'), 'quiz1');
     assert.equal(inferExamBlock('E9'), 'quiz1');
+    assert.equal(inferExamBlock('Q1'), 'quiz1');
     assert.equal(inferExamBlock('E10'), 'quiz2');
     assert.equal(inferExamBlock('EX.5'), 'quiz1');
     assert.equal(inferExamBlock('EX.6'), 'quiz2');
@@ -284,7 +285,10 @@ test('Quiz 1 (E1-E9 + EX.1-EX.5) and Quiz 2 (E10+ + EX.6-EX.12) exam_block scopi
     }
     const q1Core = allCore.filter(q => matchesExamScope(q, 'quiz1'));
     const q2Core = allCore.filter(q => matchesExamScope(q, 'quiz2'));
-    assert.equal(q1Core.length, 207, `expected 207 Quiz 1 questions (including 30 integrated cross-lecture items), got ${q1Core.length}`);
+    assert.equal(q1Core.length, 237, `expected 237 Quiz 1 questions (including 30 integrated cross-lecture + 30 Q1 Group Quiz 1 items), got ${q1Core.length}`);
+    const groupQ1 = allCore.filter(q => q.collection === 'Q1');
+    assert.equal(groupQ1.length, 30, `expected all 30 Q1 Group Quiz 1 items, got ${groupQ1.length}`);
+    assert.ok(groupQ1.every(q => q.exam_block === 'quiz1'), 'every Q1 item must be tagged quiz1');
     assert.ok(q2Core.length >= 42, `expected at least 42 Quiz 2 questions (19 E16 + 23 EX.6-EX.12), got ${q2Core.length}`);
     const e16Qs = bank.filter(q => q.collection === 'E16');
     assert.equal(e16Qs.length, 19, `expected 19 E16 questions in Physiology, got ${e16Qs.length}`);

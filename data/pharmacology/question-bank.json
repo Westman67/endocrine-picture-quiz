@@ -1241,6 +1241,153 @@
       "ground_truth_confidence": "high",
       "ground_truth_basis": "Course-adapted EX.5 Scholar Rx Brick practice question and keyed explanation",
       "exam_block": "quiz1"
+    },
+    {
+      "question_id": "q-q1-15-prolactinoma-cabergoline",
+      "source_group_id": "g-cea89976c40b08acf018",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Group Quiz 1 (Q15) · E6 Pituitary Pharmacology",
+      "tested_concept": "Cabergoline (D₂ dopamine agonist) inhibits prolactin secretion and shrinks prolactinomas",
+      "stem": "A 35-year-old woman presents with galactorrhea and oligomenorrhea. Laboratory evaluation reveals elevated serum prolactin, and MRI of the pituitary shows a 6 mm pituitary adenoma. Which of the following drugs is most likely effective to inhibit prolactin secretion and shrink the tumor in this patient?",
+      "options": [
+        "Desmopressin",
+        "Leuprolide",
+        "Cabergoline",
+        "Octreotide"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Galactorrhea, oligomenorrhea, hyperprolactinemia, and a 6 mm pituitary microadenoma establish a prolactinoma. Step 2. Lactotrophs are tonically inhibited by dopamine via D₂ receptors, so the long-acting D₂ agonist cabergoline suppresses prolactin secretion, restores menses, and shrinks the adenoma.",
+      "choice_rationales": [
+        "Desmopressin is a selective V₂ receptor agonist used for central diabetes insipidus, not prolactinomas.",
+        "Leuprolide is a GnRH analog that downregulates gonadotrophs rather than inhibiting lactotroph prolactin secretion.",
+        "Correct. Cabergoline is a first-line dopamine D₂ receptor agonist that lowers serum prolactin and shrinks prolactin-secreting pituitary adenomas.",
+        "Octreotide is a somatostatin analog primarily used for GH-secreting acromegaly and neuroendocrine tumors rather than prolactinomas."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 15 (E6 Pituitary Pharmacology).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 15
+        },
+        {
+          "document": "E6 Pituitary Pharmacology RLS.pdf",
+          "page": 12
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 15 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Cabergoline for Prolactinoma",
+      "condition_overview": "Dopamine D₂ agonists (first-line cabergoline) act outside the BBB to suppress prolactin secretion and shrink prolactinomas."
+    },
+    {
+      "question_id": "q-q1-16-desmopressin-hyponatremia",
+      "source_group_id": "g-0889d641928f719678fb",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Group Quiz 1 (Q16) · E6 Posterior Pituitary Pharmacology",
+      "tested_concept": "Excess intranasal desmopressin (DDAVP) in central DI causes severe dilutional hyponatremia",
+      "stem": "A 28-year-old man with central diabetes insipidus treated with a nasal spray accidentally takes several extra doses and presents with confusion, headache, and nausea. Labs show serum Na⁺ 118 mEq/L, serum osmolality 260 mOsm/kg (low), and urine osmolality 600 mOsm/kg (high). Which agent is most likely responsible for these findings?",
+      "options": [
+        "Cabergoline",
+        "Leuprolide",
+        "Desmopressin",
+        "Octreotide"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Intranasal desmopressin (DDAVP) is the standard selective V₂ agonist therapy for central diabetes insipidus. Step 2. Taking extra doses locks collecting-duct AQP2 channels open, causing inappropriate urine concentration (600 mOsm/kg), free-water retention, hypo-osmolar dilutional hyponatremia (Na⁺ 118 mEq/L), and acute cerebral edema symptoms.",
+      "choice_rationales": [
+        "Cabergoline is an oral dopamine D₂ agonist for prolactinomas and does not treat central DI or cause V₂-mediated water intoxication.",
+        "Leuprolide is a GnRH analog affecting LH/FSH and sex steroids rather than renal free-water excretion.",
+        "Correct. Overdosing intranasal desmopressin (V₂ agonist) drives excessive collecting-duct water reabsorption and severe dilutional hyponatremia.",
+        "Octreotide is a somatostatin analog used for GH excess or neuroendocrine tumors, not nasal-spray central DI therapy."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 16 (E6 Posterior Pituitary Pharmacology).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 16
+        },
+        {
+          "document": "E6 Pituitary Pharmacology RLS.pdf",
+          "page": 26
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 16 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Desmopressin Overdose & Dilutional Hyponatremia",
+      "condition_overview": "Excess V₂ agonism from desmopressin (DDAVP) mimics SIADH: low serum Na⁺, low serum osmolality, and inappropriately concentrated urine."
+    },
+    {
+      "question_id": "q-q1-17-prolactinoma-first-line-dopamine-agonist",
+      "source_group_id": "g-8b4767233036fe576b6e",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Group Quiz 1 (Q17) · E6 Prolactinoma Therapy",
+      "tested_concept": "Dopamine agonist therapy is first-line for prolactin-secreting microadenoma with normal TSH",
+      "stem": "A 23-year-old woman presents with a 5-month history of irregular menstrual cycles and spontaneous galactorrhea without headaches or visual changes. Laboratory studies reveal serum prolactin 220 ng/mL (normal <20 ng/mL) and normal TSH. Pituitary MRI shows a 0.5 cm sellar mass confined to the pituitary. Which of the following is the first-line treatment for this patient?",
+      "options": [
+        "Somatostatin analog",
+        "Dopamine agonist",
+        "Levothyroxine",
+        "Transsphenoidal surgery"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Prolactin >200 ng/mL with normal TSH (excluding primary hypothyroidism/TRH-driven hyperprolactinemia) and a 0.5 cm sellar mass confirm a prolactinoma. Step 2. Unlike most other pituitary adenomas, prolactinomas are treated medically first with a dopamine D₂ agonist (such as cabergoline or bromocriptine) rather than upfront surgery.",
+      "choice_rationales": [
+        "Somatostatin analogs (octreotide/lanreotide) are medical therapy for somatotroph or TSH-secreting adenomas, not first-line prolactinoma treatment.",
+        "Correct. Dopamine agonists (e.g., cabergoline) are first-line medical therapy for prolactinomas, normalizing prolactin and shrinking the adenoma.",
+        "Levothyroxine treats hyperprolactinemia secondary to primary hypothyroidism, which is excluded here by her normal TSH.",
+        "Transsphenoidal surgery is reserved for dopamine-agonist-resistant or intolerant prolactinomas rather than first-line management."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 17 (E6 Prolactinoma Therapy).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 17
+        },
+        {
+          "document": "E6 Pituitary Pharmacology RLS.pdf",
+          "page": 12
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 17 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "First-Line Prolactinoma Management",
+      "condition_overview": "Confirm normal TSH to exclude hypothyroidism, then initiate first-line dopamine D₂ agonist therapy (cabergoline) for prolactinomas."
     }
   ],
   "cases": [],

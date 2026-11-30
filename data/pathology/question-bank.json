@@ -2809,6 +2809,55 @@
       "ground_truth_confidence": "high",
       "ground_truth_basis": "Course-adapted EX.5 Scholar Rx Brick practice question and keyed explanation",
       "exam_block": "quiz1"
+    },
+    {
+      "question_id": "q-q1-03-carney-complex-gh-prl-adenoma",
+      "source_group_id": "g-ec994f2248bfaea34dc9",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "stain",
+      "question_type": "Group Quiz 1 (Q3) · E5 Pituitary Pathology",
+      "tested_concept": "Carney complex mammosomatotroph acidophil PitNET co-secreting growth hormone and prolactin",
+      "stem": "A 17-year-old male with Carney complex and galactorrhea is found to have elevated serum IGF-1 levels. MRI reveals a pituitary mass, and histological examination shows cells that stain pink with hematoxylin and eosin. Which of the following pairs of hormones are most likely secreted by this tumor?",
+      "options": [
+        "Growth hormone and prolactin",
+        "Growth hormone and adrenocorticotropic hormone",
+        "Growth hormone and thyroid-stimulating hormone",
+        "Prolactin and thyroid-stimulating hormone"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Carney complex (PRKAR1A mutation) predisposes to PIT1-lineage pituitary tumors—especially mammosomatotroph adenomas—presenting here with elevated IGF-1 (GH excess) plus galactorrhea (prolactin excess). Step 2. Both somatotrophs (GH) and lactotrophs (prolactin) are classic eosinophilic/pink-staining acidophils on H&E.",
+      "choice_rationales": [
+        "Correct. Pink-staining acidophils with elevated IGF-1 and galactorrhea in Carney complex indicate a mammosomatotroph PitNET co-secreting GH and prolactin.",
+        "Adrenocorticotropic hormone (ACTH) arises from TPIT-lineage basophils rather than pink-staining PIT1 acidophils and does not explain galactorrhea.",
+        "Thyroid-stimulating hormone (TSH) is secreted by basophils and causes central hyperthyroidism rather than isolated galactorrhea with eosinophilic histology.",
+        "Prolactin and TSH would not explain markedly elevated serum IGF-1, and thyrotrophs stain basophilic rather than pink acidophilic."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 3 (E5 Pituitary Pathology).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 3
+        },
+        {
+          "document": "E5 Pituitary Pathology RLS.pdf",
+          "page": 16
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 3 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Carney Complex & Acidophil Mammosomatotroph PitNET",
+      "condition_overview": "PIT1-lineage acidophil (pink H&E) adenomas frequently co-secrete GH and prolactin, especially in Carney complex (PRKAR1A)."
     }
   ],
   "cases": [],

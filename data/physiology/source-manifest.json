@@ -4290,6 +4290,52 @@
           }
         }
       ]
+    },
+    {
+      "asset_id": "a-ad962e0fae8c3488d84dec8170bf72a6b3733987e8b0d3d40a2a7bb57a425499",
+      "source_id": "s-fff4913f0c84a67528da",
+      "source_group_id": "g-2f8591cb1efc0c252da1",
+      "lecture_id": "Q1",
+      "relative_path": "Q1/Dose-Response Curves A-D - Graph.png",
+      "sha256": "ad962e0fae8c3488d84dec8170bf72a6b3733987e8b0d3d40a2a7bb57a425499",
+      "dimensions": [
+        1400,
+        840
+      ],
+      "status": "USABLE",
+      "review_reason": "Clean vector-rendered reproduction of 26-27 Endocrine Quiz 1 Question 10 dose-response curves (A–D, identical Emax = 1.00, log EC₅₀ 1e-7 to 1e-4 M).",
+      "tested_concept": "Comparing hormone potency (EC₅₀) and maximal efficacy (Emax) across log dose-response curves",
+      "original_asset": "assets/originals/ad962e0fae8c3488.png",
+      "display_asset": "assets/display/q1-q10-dose-response-ad962e0fae8c3488.webp",
+      "source_origin": "lecture",
+      "source_collection": "26-27 Endocrine Quiz 1 (Examplify)",
+      "source_citation": {
+        "document": "26-27 Endocrine Quiz 1 (Examplify)",
+        "page": 10
+      },
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against 26-27 Endocrine Quiz 1 Question 10 attachment and E2/E3 receptor pharmacodynamics.",
+      "rights_status": "Clean study diagram reconstructed for local Endocrine quiz review.",
+      "variants": [
+        {
+          "variant_id": "v-9b0292ffbdee15f8e0fa",
+          "asset": "assets/display/q1-q10-dose-response-ad962e0fae8c3488.webp",
+          "zoom_asset": "assets/zoom/q1-q10-dose-response-ad962e0fae8c3488.webp",
+          "transform": {
+            "type": "clean_render",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1400,
+              840
+            ],
+            "output_dimensions": [
+              1400,
+              840
+            ],
+            "reason": "Clean glare-free dose-response graph reproducing Quiz 1 Question 10 attachment with neutral A–D curves."
+          }
+        }
+      ]
     }
   ]
 }

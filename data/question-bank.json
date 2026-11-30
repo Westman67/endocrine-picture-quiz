@@ -9346,6 +9346,1290 @@
       "ground_truth_confidence": "high",
       "ground_truth_basis": "Course-adapted EX.5 Scholar Rx Brick practice question and keyed explanation",
       "exam_block": "quiz1"
+    },
+    {
+      "question_id": "q-q1-01-steroid-synthesis-storage",
+      "source_group_id": "g-85475b32377a647c07fb",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Group Quiz 1 (Q1) · E2 Hormone Synthesis",
+      "tested_concept": "Steroid hormone on-demand synthesis in mitochondria/SER without vesicular storage",
+      "stem": "A 55-year-old woman presents with signs of hypercortisolism. Imaging reveals an adrenal adenoma. Which of the following best describes the synthesis and storage of the hormone responsible for her symptoms?",
+      "options": [
+        "Synthesized in the cytosol and stored in secretory vesicles",
+        "Synthesized on demand in mitochondria and not stored",
+        "Synthesized in the rough ER and stored in secretory vesicles",
+        "Synthesized in the Golgi apparatus and stored in granules"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Adrenal adenoma causing hypercortisolism secretes cortisol, a cholesterol-derived steroid hormone. Step 2. Because steroids are lipophilic and freely diffuse across membranes, they cannot be retained in secretory vesicles; instead, they are synthesized on demand across the mitochondria and smooth ER and released immediately upon stimulation.",
+      "choice_rationales": [
+        "Steroid hormones are not synthesized in the cytosol or stored in secretory vesicles; lipophilic cortisol diffuses out as soon as it is made.",
+        "Correct. Cortisol is a lipophilic steroid hormone synthesized on demand from cholesterol in mitochondria and smooth ER without vesicular storage.",
+        "Synthesis in the rough ER followed by storage in secretory vesicles describes water-soluble peptide hormones, not cortisol.",
+        "Processing in the Golgi apparatus and storage in granules applies to peptide hormones rather than lipophilic adrenal steroids."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 1 (E2 Hormone Synthesis).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 1
+        },
+        {
+          "document": "E2 Introduction to Endocrine Physiology RLS.pdf",
+          "page": 6
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 1 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Steroid Hormone Synthesis & Release",
+      "condition_overview": "Lipophilic steroid hormones (cortisol, aldosterone, sex steroids) are synthesized on demand from cholesterol in mitochondria and SER and diffuse directly into blood without storage granules."
+    },
+    {
+      "question_id": "q-q1-02-peptide-prohormone-golgi",
+      "source_group_id": "g-482acf81cb8b04f3dbcc",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Group Quiz 1 (Q2) · E2 Peptide Biosynthesis",
+      "tested_concept": "Golgi processing and proteolytic cleavage of peptide prohormones into secretory vesicles",
+      "stem": "A second-year medical student is reviewing hormone synthesis pathways. In peptide hormone biosynthesis, which of the following best describes a step that occurs after the hormone is synthesized as a pre-prohormone in the endoplasmic reticulum?",
+      "options": [
+        "The hormone is packaged in secretory vesicles in its active form directly in the ER",
+        "The hormone is stored inside mitochondria until calcium-triggered release occurs",
+        "The hormone is folded into its final active form freely inside the cytosol",
+        "The hormone is processed in the Golgi apparatus where prohormone cleavage can occur"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Peptide hormones are translated on rough ER ribosomes as pre-prohormones, where signal peptidase removes the signal sequence to yield a prohormone. Step 2. The prohormone traffics to the Golgi apparatus, where packaging into secretory granules and proteolytic cleavage into the mature active hormone occur prior to regulated exocytosis.",
+      "choice_rationales": [
+        "Secretory vesicle packaging happens in the trans-Golgi network rather than directly in the rough ER.",
+        "Peptide hormones are stored in cytoplasmic secretory granules, not inside mitochondria.",
+        "Peptide hormones enter the rough ER lumen rather than folding into active hormone freely in the cytosol.",
+        "Correct. After ER signal-peptide cleavage yields a prohormone, the Golgi apparatus packages and cleaves it into mature hormone within secretory vesicles."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 2 (E2 Peptide Biosynthesis).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 2
+        },
+        {
+          "document": "E2 Introduction to Endocrine Physiology RLS.pdf",
+          "page": 7
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 2 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Peptide Hormone Biosynthesis",
+      "condition_overview": "Peptide hormones follow the secretory pathway: pre-prohormone (rough ER) → prohormone (ER lumen) → Golgi sorting and cleavage → secretory granules → Ca²⁺-triggered exocytosis."
+    },
+    {
+      "question_id": "q-q1-04-half-life-dose-doubling",
+      "source_group_id": "g-da07394a252e6ec23b57",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Group Quiz 1 (Q4) · E2 Hormone Kinetics",
+      "tested_concept": "First-order elimination kinetics: constant half-life with proportional plasma concentration",
+      "stem": "A 35-year-old woman presents with fatigue and mild weight gain. She is taking a corticosteroid medication and learns that this drug's half-life is approximately 90 minutes. What effect will doubling the drug's dose have on its half-life and plasma levels?",
+      "options": [
+        "Half-life prolongs; plasma levels more than double",
+        "No change in half-life; plasma levels double",
+        "Half-life remains constant; plasma levels remain constant",
+        "Half-life shortens; plasma levels less than double"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Most hormones and corticosteroids follow first-order elimination kinetics, meaning a constant fraction is cleared per unit time. Step 2. Consequently, elimination half-life (t₁/₂ = 0.693 × Vd / CL) stays unchanged regardless of dose, while steady-state and peak plasma concentrations double linearly when the dose doubles.",
+      "choice_rationales": [
+        "Prolonging half-life with supra-proportional plasma levels occurs in saturated zero-order kinetics, not standard first-order corticosteroid clearance.",
+        "Correct. Under first-order kinetics, elimination half-life stays constant at 90 minutes while plasma levels double proportionally with a doubled dose.",
+        "Doubling the administered dose increases steady-state plasma levels proportionally rather than leaving plasma levels constant.",
+        "Doubling the dose does not shorten half-life or yield a sub-proportional rise in plasma levels under linear first-order clearance."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 4 (E2 Hormone Kinetics).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 4
+        },
+        {
+          "document": "E2 Introduction to Endocrine Physiology RLS.pdf",
+          "page": 20
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 4 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "First-Order Hormone & Drug Kinetics",
+      "condition_overview": "In first-order elimination, clearance and half-life remain independent of dose, whereas plasma concentration scales linearly with dose."
+    },
+    {
+      "question_id": "q-q1-05-camp-second-messenger",
+      "source_group_id": "g-a68bc06b32c1d87aaf28",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 1,
+      "study_skill": "mechanism",
+      "question_type": "Group Quiz 1 (Q5) · E3 Second Messengers",
+      "tested_concept": "Role of intracellular second messengers such as cAMP in enzymatic signal amplification",
+      "stem": "Which of the following best describes the role of a second messenger like cAMP in hormone action?",
+      "options": [
+        "It degrades the hormone immediately after receptor binding",
+        "It binds directly to the extracellular hormone receptor",
+        "It transports the hormone through the systemic bloodstream",
+        "It amplifies the signal from hormone-receptor interaction"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Binding of a single peptide hormone molecule to a Gs-coupled GPCR activates multiple Gs proteins and adenylyl cyclase enzymes. Step 2. Each activated enzyme generates many cAMP molecules that activate protein kinase A (PKA) phosphorylation cascades, producing massive intracellular signal amplification.",
+      "choice_rationales": [
+        "Hormone degradation occurs via enzymatic clearance or lysosomal endocytosis, not by the second messenger cAMP.",
+        "cAMP is generated intracellularly by adenylyl cyclase and activates PKA rather than binding the extracellular hormone receptor.",
+        "Carrier proteins (such as TBG or CBG) transport lipophilic hormones in the bloodstream, not intracellular cAMP.",
+        "Correct. Second messengers like cAMP relay and dramatically amplify the extracellular hormone-receptor binding signal via kinase cascades."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 5 (E3 Second Messengers).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 5
+        },
+        {
+          "document": "E3 Hormone Receptors and Signaling RLS.pdf",
+          "page": 11
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 5 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "cAMP Signal Amplification",
+      "condition_overview": "GPCR activation of adenylyl cyclase produces cAMP, amplifying a tiny picomolar extracellular hormone signal into a large intracellular PKA response."
+    },
+    {
+      "question_id": "q-q1-06-tsh-endocrine-signaling",
+      "source_group_id": "g-e85d97068ea6a2ba7d5b",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Group Quiz 1 (Q6) · E2 Signaling Modes",
+      "tested_concept": "Endocrine signaling via bloodstream transport from anterior pituitary TSH to thyroid gland",
+      "stem": "A 45-year-old woman presents with fatigue, weight gain, constipation, cold intolerance, dry skin, and thinning hair. Examination shows BP 110/70 mmHg and a slightly enlarged, non-tender thyroid gland. Laboratory tests reveal elevated serum TSH and low free T₄. Which signaling mechanism is primarily responsible for the action of TSH on thyroid follicular cells?",
+      "options": [
+        "Endocrine signaling",
+        "Autocrine signaling",
+        "Paracrine signaling",
+        "Synaptic signaling"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. TSH is synthesized and secreted by thyrotrophs in the anterior pituitary gland into the systemic bloodstream. Step 2. Traveling via blood to act on distant thyroid follicular cell receptors is the classic definition of endocrine signaling.",
+      "choice_rationales": [
+        "Correct. Pituitary-derived TSH travels through the systemic circulation to regulate distant thyroid follicular cells via endocrine signaling.",
+        "Autocrine signaling acts on the same cell that secreted the ligand, whereas pituitary TSH targets the distant thyroid gland.",
+        "Paracrine signaling diffuses locally through interstitial fluid to adjacent cells rather than traveling from pituitary to thyroid via blood.",
+        "Synaptic signaling releases neurotransmitters across a microscopic synaptic cleft rather than secreting hormones into the bloodstream."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 6 (E2 Signaling Modes).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 6
+        },
+        {
+          "document": "E2 Introduction to Endocrine Physiology RLS.pdf",
+          "page": 3
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 6 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Endocrine vs. Local Signaling",
+      "condition_overview": "Endocrine hormones enter the bloodstream to reach distant target organs (e.g., pituitary TSH acting on the thyroid gland)."
+    },
+    {
+      "question_id": "q-q1-07-dorsal-pancreatic-bud-agenesis",
+      "source_group_id": "g-e2b65f871ae86488e18f",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Group Quiz 1 (Q7) · EX.1 Pancreas Embryology",
+      "tested_concept": "Dorsal pancreatic bud forms body, tail, neck, and most insulin-producing islets",
+      "stem": "A 10-year-old boy is referred for evaluation of poorly controlled blood glucose levels. He has no family history of diabetes mellitus, and his BMI is normal. Imaging for recurrent abdominal pain reveals absence of the body and tail of the pancreas, and further testing confirms reduced insulin production. Which embryological abnormality most likely explains these findings?",
+      "options": [
+        "Agenesis of the ventral pancreatic bud",
+        "Failure of fusion of the pancreatic buds",
+        "Duplication of the dorsal pancreatic bud",
+        "Agenesis of the dorsal pancreatic bud"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. The dorsal pancreatic bud forms the superior head, neck, body, and tail of the pancreas—housing the majority of β-cell-rich islets of Langerhans—while the ventral bud forms the uncinate process and inferior head. Step 2. Congenital absence of the pancreatic body and tail with insulin deficiency therefore indicates agenesis of the dorsal pancreatic bud.",
+      "choice_rationales": [
+        "Agenesis of the ventral pancreatic bud would eliminate the uncinate process and lower head rather than the pancreatic body and tail.",
+        "Failure of fusion of the ventral and dorsal pancreatic buds causes pancreas divisum (separate duct drainage) while preserving the body and tail.",
+        "Duplication of the dorsal pancreatic bud would produce excess pancreatic tissue rather than absence of the body and tail.",
+        "Correct. The dorsal pancreatic bud gives rise to the body, tail, neck, and most islet mass, so its agenesis causes absent body/tail and diabetes."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 7 (EX.1 Pancreas Embryology).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 7
+        },
+        {
+          "document": "EX.1 Endocrine Development (ScholarRx Brick)",
+          "page": 1
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 7 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Dorsal Pancreatic Bud Agenesis",
+      "condition_overview": "Dorsal pancreatic bud forms the body, tail, neck, and upper head (rich in islets); ventral bud rotates posteriorly to form the uncinate process and lower head."
+    },
+    {
+      "question_id": "q-q1-08-adrenal-medulla-chromaffin",
+      "source_group_id": "g-880be4fc47f82ecab163",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 1,
+      "study_skill": "morphology",
+      "question_type": "Group Quiz 1 (Q8) · EX.2 Adrenal Histology",
+      "tested_concept": "Adrenal medulla chromaffin cells are neural-crest modified sympathetic neurons lacking axons",
+      "stem": "Which of the following statements about the adrenal medulla is true?",
+      "options": [
+        "The adrenal medulla secretes a peptide called amylin",
+        "The adrenal medulla contains axons that project to peripheral targets",
+        "The adrenal medulla has clusters of cells that are modified neurons",
+        "The adrenal medulla secretes steroid hormones called epinephrine"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Adrenal medullary chromaffin cells derive from neural crest ectoderm and function as modified postganglionic sympathetic neurons that lack axons. Step 2. Innervated directly by preganglionic sympathetic cholinergic fibers, these clustered neuroendocrine cells release amine catecholamines (epinephrine and norepinephrine) directly into the blood.",
+      "choice_rationales": [
+        "Amylin is co-secreted with insulin by pancreatic islet β-cells, not by the adrenal medulla.",
+        "Chromaffin cells are modified postganglionic sympathetic neurons that lack axons and secrete directly into fenestrated capillaries.",
+        "Correct. The adrenal medulla consists of clusters of neural-crest-derived chromaffin cells that are modified postganglionic sympathetic neurons.",
+        "Epinephrine is a tyrosine-derived catecholamine (amine hormone), not a cholesterol-derived steroid hormone (steroids come from the adrenal cortex)."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 8 (EX.2 Adrenal Histology).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 8
+        },
+        {
+          "document": "EX.2 Endocrine Histology (ScholarRx Brick)",
+          "page": 1
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 8 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Adrenal Medulla Chromaffin Cells",
+      "condition_overview": "Neural-crest chromaffin cells are axonless modified postganglionic sympathetic neurons releasing epinephrine and norepinephrine into blood."
+    },
+    {
+      "question_id": "q-q1-09-insulin-tyrosine-kinase-receptor",
+      "source_group_id": "g-e7092384d74a546ce640",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Group Quiz 1 (Q9) · E3 Receptor Classes",
+      "tested_concept": "Insulin receptor as an intrinsic receptor tyrosine kinase activating PI3K/Akt and MAPK",
+      "stem": "A researcher studies the effects of insulin on hepatocytes and notes that insulin binding leads to activation of receptor autophosphorylation and downstream signaling via the PI3K/Akt and MAP kinase pathways. Which of the following best describes the type of receptor activated by insulin?",
+      "options": [
+        "Intracellular nuclear receptor",
+        "G-protein coupled receptor",
+        "Gated calcium channel receptor",
+        "Tyrosine kinase receptor"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. The insulin receptor is a preformed α₂β₂ heterotetramer whose intracellular β-subunits possess intrinsic tyrosine kinase domains. Step 2. Ligand binding triggers trans-autophosphorylation on tyrosine residues, recruiting IRS-1 to activate PI3K/Akt (metabolic/GLUT4) and Ras/MAPK (mitogenic) signaling.",
+      "choice_rationales": [
+        "Intracellular nuclear receptors mediate lipophilic steroid and thyroid hormone transcription rather than membrane tyrosine autophosphorylation.",
+        "G-protein coupled receptors signal through heterotrimeric G proteins (cAMP or IP₃/DAG) rather than intrinsic tyrosine kinase autophosphorylation.",
+        "Gated calcium channel receptors regulate rapid ion influx rather than PI3K/Akt and MAPK tyrosine phosphorylation cascades.",
+        "Correct. Insulin activates a receptor tyrosine kinase (RTK) that autophosphorylates its β-subunits to trigger PI3K/Akt and MAP kinase pathways."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 9 (E3 Receptor Classes).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 9
+        },
+        {
+          "document": "E3 Hormone Receptors and Signaling RLS.pdf",
+          "page": 22
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 9 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Insulin Receptor Tyrosine Kinase",
+      "condition_overview": "Insulin and IGF-1 bind cell-surface receptor tyrosine kinases (RTKs) that autophosphorylate and signal via IRS → PI3K/Akt and Ras/MAPK."
+    },
+    {
+      "question_id": "q-q1-10-dose-response-potency-efficacy",
+      "source_id": "s-fff4913f0c84a67528da",
+      "source_group_id": "g-2f8591cb1efc0c252da1",
+      "variant_id": "v-9b0292ffbdee15f8e0fa",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Group Quiz 1 (Q10) · E3 Dose-Response Curves",
+      "tested_concept": "Interpreting potency (EC₅₀ position along x-axis) vs. efficacy (maximal plateau height) across dose-response curves",
+      "stem": "The graph shows dose-response curves for four hormones (A, B, C, D) acting on the same receptor type. All curves reach the same maximal response. Which of the following statements is most accurate regarding these hormones?",
+      "options": [
+        "Hormone A has the highest efficacy because it reaches maximal response at the lowest concentration",
+        "Hormone C has greater efficacy than Hormone A because its EC₅₀ lies further to the right",
+        "Hormone D is more potent than Hormone A because its dose-response curve is furthest to the right",
+        "Hormone D is the least potent because it requires the highest concentration for 50% maximal response"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Maximal efficacy (Emax) is read from the y-axis plateau: because curves A, B, C, and D all plateau at Response = 1.00, all four hormones are full agonists with equal efficacy. Step 2. Potency is inversely related to EC₅₀ (the concentration on the x-axis needed for 50% maximal response): Hormone A (EC₅₀ ≈ 10⁻⁷ M) is most potent, while rightward-shifted Hormone D (EC₅₀ ≈ 10⁻⁴ M) is the least potent.",
+      "choice_rationales": [
+        "Reaching maximal response at the lowest concentration indicates highest potency (lowest EC₅₀), not higher efficacy—all four curves share the same Emax of 1.00.",
+        "A higher EC₅₀ (rightward shift) reflects lower potency, whereas Hormone C and Hormone A have identical maximal efficacy at 1.00.",
+        "Rightward shift means a higher concentration is needed to achieve 50% response, making Hormone D less potent (not more potent) than Hormone A.",
+        "Correct. Because all curves reach Emax = 1.00, they have equal efficacy; Hormone D has the highest EC₅₀ (rightmost curve), making it the least potent."
+      ],
+      "visual_clues": [
+        "All four sigmoidal curves plateau at Response = 1.00 (equal maximal efficacy)",
+        "EC₅₀ drop-lines at Response = 0.50 progress rightward from A (1e-07) to B (1e-06), C (1e-05), and D (1e-04)",
+        "Rightward shift along the log [Hormone] axis represents higher EC₅₀ and lower potency"
+      ],
+      "visual_target": "EC₅₀ positions and Emax plateaus of dose-response curves A, B, C, and D",
+      "joint_panels": [],
+      "image": "assets/display/q1-q10-dose-response-ad962e0fae8c3488.webp",
+      "zoom_image": "assets/zoom/q1-q10-dose-response-ad962e0fae8c3488.webp",
+      "original_image": "assets/originals/ad962e0fae8c3488.png",
+      "original_filename": "Dose-Response Curves A-D - Graph.png",
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 10
+        },
+        {
+          "document": "E3 Hormone Receptors and Signaling RLS.pdf",
+          "page": 8
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against 26-27 Endocrine Quiz 1 Question 10 attachment and E2/E3 pharmacodynamic principles.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Hormone Potency vs. Efficacy",
+      "condition_overview": "Potency is determined by EC₅₀ (left-shifted curve = lower EC₅₀ = more potent), whereas efficacy is determined by the maximal response plateau (Emax)."
+    },
+    {
+      "question_id": "q-q1-11-acromegaly-screen-igf1",
+      "source_group_id": "g-93bc53e421e31696cb0d",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Group Quiz 1 (Q11) · E8/E9 Growth Hormone",
+      "tested_concept": "Serum IGF-1 as initial screening test for acromegaly due to pulsatile GH secretion",
+      "stem": "A 54-year-old woman presents with a 2-year history of progressive enlargement of her hands and feet, tight rings, larger shoe size, joint pain, excessive sweating, frequent headaches, weight gain, hypertension, type 2 diabetes, and coarsening facial features. Given the most likely underlying condition, which of the following is the most appropriate initial screening test?",
+      "options": [
+        "Growth hormone binding protein",
+        "IGF-1",
+        "Prolactin",
+        "TSH"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Acral enlargement, coarsening facial features, diaphoresis, arthropathy, hypertension, and insulin resistance after epiphyseal closure indicate acromegaly (GH excess). Step 2. Because random serum GH fluctuates widely in secretory bursts, serum IGF-1 (long ~12–20 h half-life reflecting integrated GH activity) is the best initial screening test, followed by an oral glucose tolerance test (OGTT) for confirmation.",
+      "choice_rationales": [
+        "Growth hormone binding protein (GHBP) reflects cleaved extracellular GH receptor rather than serving as the diagnostic screen for acromegaly.",
+        "Correct. Serum IGF-1 provides a stable integrated reflection of 24-hour GH secretion and is the initial screening test of choice for acromegaly.",
+        "Prolactin is measured for suspected prolactinoma or stalk compression, not as the primary screen for GH-driven acromegaly.",
+        "TSH evaluates thyroid axis dysfunction rather than confirming suspected growth hormone excess."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 11 (E8/E9 Growth Hormone).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 11
+        },
+        {
+          "document": "E8 Growth Hormone and Prolactin RLS.pdf",
+          "page": 5
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 11 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Acromegaly Initial Screening",
+      "condition_overview": "Screen suspected acromegaly with serum IGF-1 (stable proxy for pulsatile GH), then confirm failure of GH suppression on an oral glucose tolerance test."
+    },
+    {
+      "question_id": "q-q1-12-pituitary-staining-basophils",
+      "source_group_id": "g-45bdcbb8ac56345209d8",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "matching",
+      "reasoning_order": 1,
+      "study_skill": "stain",
+      "question_type": "Group Quiz 1 (Q12) · EX.2 Pituitary Histology",
+      "tested_concept": "Anterior pituitary H&E staining: basophils (FSH, LH, ACTH, TSH) vs. acidophils (GH, PRL)",
+      "stem": "Which of the following correctly matches pituitary cell staining and hormone secretion?",
+      "options": [
+        "Basophils — ACTH and luteinizing hormone",
+        "Chromophobes — FSH and LH",
+        "Acidophils — ACTH and TSH",
+        "Acidophils — growth hormone (GH) and adrenocorticotropic hormone (ACTH)"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Anterior pituitary basophils (mnemonic B-FLAT) stain darkly purple-blue and secrete FSH, LH, ACTH, and TSH. Step 2. Acidophils (GPA) stain pink and secrete GH and prolactin, whereas chromophobes stain poorly (degranulated or reserve cells), and ADH/oxytocin come from the posterior pituitary.",
+      "choice_rationales": [
+        "Correct. Basophils (B-FLAT) secrete FSH, LH (luteinizing hormone), ACTH, and TSH.",
+        "Chromophobes are poorly staining degranulated or reserve cells rather than the primary basophilic source of FSH and LH.",
+        "Acidophils secrete GH and prolactin; ACTH and TSH are secreted by basophils.",
+        "While GH is secreted by acidophils, adrenocorticotropic hormone (ACTH) is secreted by basophils, not acidophils."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 12 (EX.2 Pituitary Histology).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 12
+        },
+        {
+          "document": "EX.2 Endocrine Histology (ScholarRx Brick)",
+          "page": 1
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 12 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Anterior Pituitary Cell Staining",
+      "condition_overview": "Classic H&E mnemonic: Acidophils = GH, Prolactin (GPA); Basophils = FSH, LH, ACTH, TSH (B-FLAT)."
+    },
+    {
+      "question_id": "q-q1-13-endoderm-vs-anterior-pituitary",
+      "source_group_id": "g-344f5b3329b346ac32c5",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "except",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Group Quiz 1 (Q13) · EX.1 Endocrine Embryology",
+      "tested_concept": "Anterior pituitary derives from oral ectoderm (Rathke pouch), not embryonic endoderm",
+      "stem": "A 3-day-old newborn is evaluated for feeding difficulties and respiratory distress, and imaging reveals a tracheoesophageal fistula arising from abnormal embryonic endoderm development. While endoderm forms the epithelial lining of the gastrointestinal and respiratory tracts, some structures originate from other germ layers. Which of the following structures is NOT derived from the endoderm?",
+      "options": [
+        "Pancreatic acinar cells",
+        "Anterior pituitary",
+        "Hepatocytes",
+        "Epithelial lining of the bronchi"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Foregut endoderm gives rise to the parenchymal/epithelial cells of the pancreas (acinar and islet cells), liver (hepatocytes), thyroid follicles, parathyroids, and respiratory tract lining (bronchi). Step 2. In contrast, the anterior pituitary develops from Rathke pouch, an upward evagination of oral (surface) ectoderm, while the posterior pituitary arises from neuroectoderm.",
+      "choice_rationales": [
+        "Pancreatic acinar cells (along with islets and ducts) derive from foregut endoderm.",
+        "Correct. The anterior pituitary derives from oral (surface) ectoderm via Rathke pouch rather than embryonic endoderm.",
+        "Hepatocytes derive from the ventral foregut endoderm hepatic diverticulum.",
+        "The epithelial lining of the bronchi arises from the endodermal laryngotracheal diverticulum."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 13 (EX.1 Endocrine Embryology).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 13
+        },
+        {
+          "document": "EX.1 Endocrine Development (ScholarRx Brick)",
+          "page": 1
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 13 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Germ Layer Derivatives (Rathke Pouch)",
+      "condition_overview": "Anterior pituitary = oral (surface) ectoderm (Rathke pouch); posterior pituitary = neuroectoderm; pancreas, liver, bronchi, thyroid, and parathyroid epithelium = endoderm."
+    },
+    {
+      "question_id": "q-q1-14-vasopressin-v1-vasoconstriction",
+      "source_group_id": "g-0e1d412ad15afb37ce7a",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Group Quiz 1 (Q14) · E7 Posterior Pituitary",
+      "tested_concept": "Vasopressin V₁ receptor Gq-mediated vascular smooth muscle vasoconstriction vs. V₂ antidiuresis",
+      "stem": "A 55-year-old man presents with hypotension following an episode of septic shock. He is administered vasopressin as part of his management. Which of the following actions of vasopressin is primarily mediated by V₁ receptors?",
+      "options": [
+        "Vasoconstrictor actions",
+        "Antidiuretic actions",
+        "Aquaporin-2 (AQP2) recruitment",
+        "Collecting-duct urea reabsorption"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Arginine vasopressin (AVP) binds distinct GPCR subtypes: V₁a receptors on vascular smooth muscle couple to Gq/IP₃/Ca²⁺ to drive potent systemic arteriolar vasoconstriction (raising blood pressure in vasodilatory shock). Step 2. Renal collecting-duct V₂ receptors couple to Gs/cAMP/PKA to insert AQP2 water channels and enhance urea permeability for antidiuresis.",
+      "choice_rationales": [
+        "Correct. V₁ (V₁a) receptors on vascular smooth muscle couple to Gq to mediate arteriolar vasoconstriction during septic shock.",
+        "Antidiuretic free-water conservation in the renal collecting duct is mediated by Gs-coupled V₂ receptors, not V₁ receptors.",
+        "Aquaporin-2 (AQP2) insertion into the collecting-duct apical membrane is triggered by V₂ receptor–cAMP–PKA signaling.",
+        "Collecting-duct urea transporter activation is mediated by V₂ receptors rather than vascular V₁ receptors."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 14 (E7 Posterior Pituitary).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 14
+        },
+        {
+          "document": "E7 Posterior Pituitary RLS.pdf",
+          "page": 12
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 14 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Vasopressin V₁ vs. V₂ Receptors",
+      "condition_overview": "V₁a receptors mediate Gq-driven vascular smooth muscle vasoconstriction; V₂ receptors mediate Gs/cAMP-driven AQP2 insertion and antidiuresis."
+    },
+    {
+      "question_id": "q-q1-18-gh-closed-loop-negative-feedback",
+      "source_group_id": "g-954df95e3e654dbca158",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Group Quiz 1 (Q18) · E4/E8 GH Axis Feedback",
+      "tested_concept": "Closed-loop negative feedback via IGF-1 and somatostatin regulating anterior pituitary GH",
+      "stem": "Plasma growth hormone (GH) levels are tightly regulated by multiple hormonal and metabolic signals. Which of the following mechanisms is primarily responsible for decreasing GH secretion from the anterior pituitary?",
+      "options": [
+        "Feedforward regulation",
+        "Closed-loop positive feedback",
+        "Open-loop negative feedback",
+        "Closed-loop negative feedback"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Anterior pituitary GH stimulates hepatic IGF-1 production, and circulating IGF-1 closes the regulatory loop by inhibiting pituitary somatotrophs directly and stimulating hypothalamic somatostatin while suppressing GHRH. Step 2. GH also exerts short-loop negative feedback on the hypothalamus—making closed-loop negative feedback the primary mechanism restraining GH release.",
+      "choice_rationales": [
+        "Feedforward regulation anticipates a disturbance before output changes rather than using GH/IGF-1 levels to suppress GH release.",
+        "Closed-loop positive feedback amplifies hormone surges (such as pre-ovulatory estrogen–LH) rather than decreasing GH secretion.",
+        "Open-loop control lacks feedback from the regulated output, whereas GH and IGF-1 directly feed back on the hypothalamus and pituitary.",
+        "Correct. IGF-1 and GH restrain pituitary GH release via closed-loop negative feedback (direct somatotroph inhibition plus increased somatostatin)."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 18 (E4/E8 GH Axis Feedback).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 18
+        },
+        {
+          "document": "E8 Growth Hormone and Prolactin RLS.pdf",
+          "page": 4
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 18 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "GH Axis Closed-Loop Negative Feedback",
+      "condition_overview": "IGF-1 inhibits pituitary GH directly and stimulates hypothalamic somatostatin, closing the negative feedback loop."
+    },
+    {
+      "question_id": "q-q1-19-igf1-inhibits-gh",
+      "source_group_id": "g-393753ccc84706bfea4b",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Group Quiz 1 (Q19) · E8 GH Regulation",
+      "tested_concept": "IGF-1 inhibits pituitary GH release, whereas arginine, ghrelin, and hypoglycemia stimulate GH",
+      "stem": "Plasma growth hormone (GH) secretion is regulated by multiple hormonal and metabolic signals. Which of the following factors is primarily responsible for decreasing GH release from the anterior pituitary?",
+      "options": [
+        "IGF-1",
+        "Arginine",
+        "Ghrelin",
+        "Hypoglycemia"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Metabolic and neuroendocrine stimulators of GH secretion include GHRH, ghrelin, hypoglycemia, fasting, exercise, deep sleep, and amino acids such as arginine. Step 2. Inhibitors of GH secretion include somatostatin, hyperglycemia, free fatty acids, and circulating IGF-1 via negative feedback.",
+      "choice_rationales": [
+        "Correct. IGF-1 directly suppresses anterior pituitary somatotrophs and stimulates hypothalamic somatostatin to decrease GH release.",
+        "Arginine stimulates GH secretion (by suppressing somatostatin) and is used clinically in GH stimulation testing.",
+        "Ghrelin (secreted by gastric fundus cells during fasting) acts on GH secretagogue receptors to stimulate GH release.",
+        "Hypoglycemia is a potent counterregulatory stimulus that increases GH release to mobilize fatty acids and preserve glucose."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 19 (E8 GH Regulation).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 19
+        },
+        {
+          "document": "E8 Growth Hormone and Prolactin RLS.pdf",
+          "page": 4
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 19 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Regulators of Growth Hormone Secretion",
+      "condition_overview": "GH stimulators: GHRH, ghrelin, deep sleep, exercise, hypoglycemia, arginine; GH inhibitors: somatostatin, IGF-1, hyperglycemia, free fatty acids."
+    },
+    {
+      "question_id": "q-q1-20-oxytocin-milk-letdown",
+      "source_group_id": "g-7a593769df54b4394a23",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Group Quiz 1 (Q20) · E8 Lactation Physiology",
+      "tested_concept": "Oxytocin contracts mammary myoepithelial cells for milk ejection (let-down), inhibited by alcohol",
+      "stem": "A 29-year-old woman presents with difficulty breastfeeding her newborn. She reports that she has tried drinking wine, believing it would help her milk 'let down,' but this has not improved her ability to breastfeed. Which of the following hormones is primarily responsible for the ejection (let-down) of milk from the lactating mammary gland?",
+      "options": [
+        "LH",
+        "Prolactin",
+        "Oxytocin",
+        "Growth hormone"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Infant suckling triggers an afferent neuroendocrine reflex to the hypothalamic paraventricular and supraoptic nuclei, releasing posterior pituitary oxytocin. Step 2. Oxytocin binds mammary myoepithelial cells to contract alveoli and eject milk (let-down)—whereas ethanol inhibits posterior pituitary oxytocin release, explaining why drinking wine worsens rather than helps let-down.",
+      "choice_rationales": [
+        "LH stimulates ovarian steroidogenesis and ovulation rather than mammary milk ejection.",
+        "Prolactin drives alveolar epithelial milk synthesis and secretion, whereas oxytocin drives myoepithelial milk ejection (let-down).",
+        "Correct. Posterior pituitary oxytocin contracts mammary myoepithelial cells to mediate the milk ejection (let-down) reflex.",
+        "Growth hormone supports metabolic substrate mobilization and somatic growth rather than triggering acute milk let-down."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 20 (E8 Lactation Physiology).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 20
+        },
+        {
+          "document": "E8 Growth Hormone and Prolactin RLS.pdf",
+          "page": 22
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 20 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Oxytocin & Milk Ejection Reflex",
+      "condition_overview": "Prolactin produces milk (secretory epithelial cells); oxytocin ejects milk (myoepithelial cells) and is inhibited by alcohol and stress."
+    },
+    {
+      "question_id": "q-q1-21-prolactin-inhibits-gnrh",
+      "source_group_id": "g-ccc5f8587b90f5f2e085",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Group Quiz 1 (Q21) · E8 Lactational Amenorrhea",
+      "tested_concept": "Elevated prolactin suppresses hypothalamic kisspeptin/GnRH pulsatility, causing lactational amenorrhea",
+      "stem": "A postpartum woman is exclusively breastfeeding her infant and reports that she has not had a menstrual period since delivery. Which of the following actions of prolactin (PRL) is primarily responsible for reducing fertility during lactation?",
+      "options": [
+        "Inhibit milk synthesis and secretion into the alveolar lumen",
+        "Inhibit the release of GnRH",
+        "Inhibit the release of oxytocin",
+        "Inhibit myoepithelial cell contraction in the mammary gland"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Frequent suckling sustains high prolactin levels during exclusive breastfeeding. Step 2. Prolactin suppresses hypothalamic kisspeptin neurons and inhibits pulsatile GnRH secretion, lowering LH and FSH release to prevent ovulation (lactational amenorrhea).",
+      "choice_rationales": [
+        "Prolactin stimulates rather than inhibits milk synthesis and secretion by mammary secretory epithelial cells.",
+        "Correct. High prolactin suppresses hypothalamic kisspeptin and GnRH release, lowering LH/FSH and causing lactational amenorrhea.",
+        "Suckling stimulates both prolactin and oxytocin release; prolactin does not reduce fertility by blocking oxytocin.",
+        "Myoepithelial cell contraction is driven by oxytocin for milk ejection and does not control ovulatory cycling."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 21 (E8 Lactational Amenorrhea).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 21
+        },
+        {
+          "document": "E8 Growth Hormone and Prolactin RLS.pdf",
+          "page": 24
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 21 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Prolactin Suppression of GnRH",
+      "condition_overview": "High prolactin (lactation or prolactinoma) inhibits hypothalamic kisspeptin → ↓ GnRH → ↓ LH/FSH → anovulation and amenorrhea."
+    },
+    {
+      "question_id": "q-q1-22-glucocorticoid-receptor-hsps",
+      "source_group_id": "g-3cc3fe76960d34f7c993",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Group Quiz 1 (Q22) · E3 Nuclear Receptors",
+      "tested_concept": "Unbound cytosolic glucocorticoid receptors dissociate from heat shock proteins (HSPs) upon ligand binding",
+      "stem": "A pharmaceutical company is developing a new drug targeting the glucocorticoid receptor (GR), a classic example of an intracellular receptor. For the GR to become active and move into the nucleus to affect gene transcription, it must first bind its hormone ligand, which causes the release of which associated protein?",
+      "options": [
+        "Heat shock proteins (HSPs)",
+        "DNA polymerase",
+        "Co-repressors",
+        "G protein Gαq subunit"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. In the unliganded state, Class I cytosolic steroid receptors such as the glucocorticoid receptor are stabilized in an inactive complex bound to chaperone heat shock proteins (e.g., HSP90/HSP70). Step 2. Cortisol binding induces a conformational change that dissociates the HSP complex, exposing nuclear localization signals so GR homodimers translocate into the nucleus and bind glucocorticoid response elements (GREs).",
+      "choice_rationales": [
+        "Correct. Ligand binding causes the cytosolic glucocorticoid receptor to shed inhibitory heat shock proteins (HSPs), unmasking its nuclear localization signal.",
+        "DNA polymerase catalyzes DNA replication rather than holding unliganded glucocorticoid receptors inactive in the cytoplasm.",
+        "Co-repressors primarily sit on DNA-bound Class II nuclear receptors (like thyroid hormone receptors) inside the nucleus rather than anchoring cytosolic GR.",
+        "G protein Gαq subunits associate with plasma-membrane GPCRs to activate phospholipase C, not intracellular glucocorticoid receptors."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 22 (E3 Nuclear Receptors).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 22
+        },
+        {
+          "document": "E3 Hormone Receptors and Signaling RLS.pdf",
+          "page": 28
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 22 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Glucocorticoid Receptor & HSP Chaperones",
+      "condition_overview": "Class I cytosolic steroid receptors (GR, MR, AR, PR) shed HSP chaperones upon ligand binding, homodimerize, and enter the nucleus to bind HREs."
+    },
+    {
+      "question_id": "q-q1-23-steroid-nuclear-transcription",
+      "source_group_id": "g-32cc33c5a5f66e9478dd",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Group Quiz 1 (Q23) · E3 Steroid Action",
+      "tested_concept": "Lipophilic androgens (testosterone, DHEA) diffuse across membranes and alter gene transcription via nuclear receptors",
+      "stem": "A 25-year-old woman presents with irregular menstrual cycles and signs of virilization. Laboratory tests reveal elevated levels of testosterone and DHEA. Which of the following best describes the mechanism of steroid hormone action responsible for these findings?",
+      "options": [
+        "Binding to nuclear receptors altering gene transcription",
+        "Direct enzymatic activity on target proteins",
+        "Activation of membrane-bound receptors leading to second messenger cascades",
+        "Activation of G-protein coupled receptors leading to cAMP production"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Testosterone and DHEA are lipophilic steroid androgens that diffuse passively across target-cell plasma membranes. Step 2. Inside target tissues, they bind intracellular androgen/nuclear receptors that dimerize, bind hormone response elements on DNA, and alter mRNA gene transcription and new protein synthesis.",
+      "choice_rationales": [
+        "Correct. Lipophilic steroid hormones like testosterone bind intracellular nuclear receptors to regulate target-gene transcription and protein synthesis.",
+        "Steroid hormones act as transcriptional ligands for nuclear receptors rather than catalyzing reactions via direct enzymatic activity.",
+        "Membrane-bound receptors triggering rapid second messenger cascades are characteristic of water-soluble peptide and catecholamine hormones.",
+        "GPCR activation producing cAMP describes water-soluble Gs-coupled hormones (such as TSH, PTH, or glucagon), not classical androgen steroids."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 23 (E3 Steroid Action).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 23
+        },
+        {
+          "document": "E3 Hormone Receptors and Signaling RLS.pdf",
+          "page": 27
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 23 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Steroid Hormone Nuclear Receptor Mechanism",
+      "condition_overview": "Steroids cross the plasma membrane, bind intracellular nuclear receptors, and modulate target-gene transcription."
+    },
+    {
+      "question_id": "q-q1-24-primary-hypothyroidism-feedback",
+      "source_group_id": "g-1957b21cb11fd3e7660a",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Group Quiz 1 (Q24) · E4 HPT Axis Feedback",
+      "tested_concept": "Primary thyroid failure lowers T₃/T₄, removing negative feedback on anterior pituitary TSH secretion",
+      "stem": "A 60-year-old man is diagnosed with primary hypothyroidism. His TSH levels are elevated while T₃ and T₄ levels are low. Which of the following feedback mechanisms is most likely impaired in this patient?",
+      "options": [
+        "Paracrine signaling between thyroid follicular cells",
+        "Positive feedback from TSH to hypothalamus",
+        "Feedforward control from hypothalamus to thyroid",
+        "Negative feedback from T₃/T₄ to pituitary"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. In primary hypothyroidism, intrinsic thyroid gland failure decreases circulating T₃ and T₄. Step 2. Without adequate circulating T₃/T₄ to suppress pituitary thyrotrophs (and hypothalamic TRH), loss of negative feedback drives markedly elevated serum TSH.",
+      "choice_rationales": [
+        "Local paracrine signaling within thyroid follicles does not explain the systemic rise in anterior pituitary TSH.",
+        "TSH does not exert positive feedback on the hypothalamus; the HPT axis is governed by negative feedback from thyroid hormones.",
+        "The hypothalamus stimulates the pituitary via TRH rather than directly regulating the thyroid via feedforward control.",
+        "Correct. Low T₃ and T₄ fail to exert normal negative feedback on anterior pituitary thyrotrophs, leading to compensatory TSH elevation."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 24 (E4 HPT Axis Feedback).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 24
+        },
+        {
+          "document": "E4 Hypothalamus and Pituitary Physiology RLS.pdf",
+          "page": 18
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 24 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "HPT Axis Negative Feedback",
+      "condition_overview": "Primary hypothyroidism: low T₃/T₄ → loss of negative feedback on pituitary/hypothalamus → elevated TSH."
+    },
+    {
+      "question_id": "q-q1-25-peptide-hormone-water-soluble",
+      "source_group_id": "g-bc58df03d31c6ff87915",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Group Quiz 1 (Q25) · E2 Hormone Classes",
+      "tested_concept": "Peptide hormones are water-soluble, circulate unbound, bind cell-surface receptors, and act rapidly",
+      "stem": "A researcher is studying the effects of a new peptide hormone. Which of the following characteristics is most likely associated with this hormone?",
+      "options": [
+        "Lipid solubility and slow onset of action",
+        "Transport via carrier proteins and nuclear receptor activation",
+        "Storage in lipid droplets and long duration of action",
+        "Water solubility and rapid onset of action"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Peptide hormones are hydrophilic (water-soluble), circulate mostly free in plasma with a short half-life, and bind cell-surface receptors (GPCRs or RTKs). Step 2. Because they modify existing proteins via rapid second-messenger phosphorylation cascades rather than waiting for new gene transcription, they exhibit a rapid onset and relatively short duration of action.",
+      "choice_rationales": [
+        "Lipid solubility and slow genomic onset characterize steroid and thyroid hormones rather than hydrophilic peptide hormones.",
+        "Binding plasma carrier proteins and activating nuclear receptors are hallmarks of lipophilic steroids and thyroid hormones.",
+        "Lipid droplet cholesterol ester storage and prolonged duration of action describe steroidogenic cells rather than peptide secretory granules.",
+        "Correct. Peptide hormones are water-soluble, act on cell-surface receptors via second messengers, and produce a rapid onset of action."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 25 (E2 Hormone Classes).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 25
+        },
+        {
+          "document": "E2 Introduction to Endocrine Physiology RLS.pdf",
+          "page": 10
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 25 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Peptide vs. Steroid Hormone Properties",
+      "condition_overview": "Peptides: water-soluble, stored in vesicles, free in plasma, short half-life, cell-surface receptors, rapid onset."
+    },
+    {
+      "question_id": "q-q1-26-aldosterone-not-peptide",
+      "source_group_id": "g-8b9256b247176bbffa77",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "except",
+      "reasoning_order": 1,
+      "study_skill": "mechanism",
+      "question_type": "Group Quiz 1 (Q26) · E2 Hormone Classification",
+      "tested_concept": "Aldosterone is a cholesterol-derived steroid hormone, whereas GH, PTH, and ADH are peptides",
+      "stem": "Which of the following hormones is NOT classified as a peptide hormone?",
+      "options": [
+        "Aldosterone",
+        "Growth hormone (GH)",
+        "Parathyroid hormone (PTH)",
+        "Antidiuretic hormone (ADH)"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Peptide/protein hormones consist of amino acid chains—including anterior pituitary GH (191 aa), parathyroid PTH (84 aa), insulin (51 aa), and posterior pituitary ADH (9 aa). Step 2. Aldosterone is a cholesterol-derived mineralocorticoid steroid hormone synthesized in the adrenal zona glomerulosa.",
+      "choice_rationales": [
+        "Correct. Aldosterone is a cholesterol-derived mineralocorticoid steroid hormone, not a peptide hormone.",
+        "Growth hormone (GH) is a 191-amino-acid polypeptide hormone secreted by anterior pituitary somatotrophs.",
+        "Parathyroid hormone (PTH) is an 84-amino-acid peptide hormone secreted by parathyroid chief cells.",
+        "Antidiuretic hormone (ADH / arginine vasopressin) is a 9-amino-acid nonapeptide hormone."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 26 (E2 Hormone Classification).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 26
+        },
+        {
+          "document": "E2 Introduction to Endocrine Physiology RLS.pdf",
+          "page": 5
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 26 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Hormone Chemical Classes",
+      "condition_overview": "Three major chemical classes: peptides/proteins (GH, PTH, insulin, ADH), steroids (cortisol, aldosterone, sex steroids), and amines (thyroid hormones, catecholamines)."
+    },
+    {
+      "question_id": "q-q1-27-peptide-stored-secretory-granules",
+      "source_group_id": "g-fbe3997333dfe4efcd16",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 1,
+      "study_skill": "mechanism",
+      "question_type": "Group Quiz 1 (Q27) · E2 Peptide Storage",
+      "tested_concept": "Peptide hormones are pre-synthesized and stored in secretory granules for regulated exocytosis",
+      "stem": "Which of the following is a characteristic of peptide hormones?",
+      "options": [
+        "Long plasma half-life",
+        "Gene transcription as primary mechanism",
+        "Stored in secretory granules",
+        "Intracellular nuclear receptors"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Because hydrophilic peptide hormones cannot diffuse across lipid bilayers, endocrine cells synthesize them in advance and store them inside membrane-bound secretory granules. Step 2. Upon stimulation (usually a Ca²⁺ or cAMP trigger), granules fuse with the plasma membrane to release preformed hormone rapidly by exocytosis.",
+      "choice_rationales": [
+        "Unbound water-soluble peptide hormones typically have short plasma half-lives (minutes), unlike carrier-bound steroids or T₄.",
+        "Altering gene transcription as the primary mechanism is classic for steroid and thyroid hormones rather than rapid-acting peptides.",
+        "Correct. Peptide hormones are synthesized in the rough ER/Golgi and stored in secretory granules until exocytosis is triggered.",
+        "Peptide hormones cannot cross the plasma membrane easily and therefore bind cell-surface rather than intracellular nuclear receptors."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 27 (E2 Peptide Storage).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 27
+        },
+        {
+          "document": "E2 Introduction to Endocrine Physiology RLS.pdf",
+          "page": 7
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 27 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Peptide Hormone Vesicular Storage",
+      "condition_overview": "Unlike steroids (synthesized on demand), peptide hormones are pre-packaged in secretory granules for rapid regulated exocytosis."
+    },
+    {
+      "question_id": "q-q1-28-receptor-upregulation-sensitivity",
+      "source_group_id": "g-94f470fe8e4cd315e73c",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Group Quiz 1 (Q28) · E3 Receptor Regulation",
+      "tested_concept": "Receptor up-regulation increases target-cell sensitivity (left-shifts dose-response curve, lowers EC₅₀)",
+      "stem": "What is the effect of up-regulation of hormone receptors on hormone action?",
+      "options": [
+        "No change in biological response",
+        "Increased EC₅₀",
+        "Decreased sensitivity",
+        "Increased sensitivity"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Receptor up-regulation increases the total number of functional receptors on the target cell surface (often in response to chronically low hormone levels or permissive hormones). Step 2. By mass action ([H] = Kd × Bound/Free), a larger pool of free receptors lets the cell achieve the same number of bound complexes at a lower hormone concentration—lowering EC₅₀ and increasing target-tissue sensitivity.",
+      "choice_rationales": [
+        "Expanding receptor density shifts the dose-response curve leftward and amplifies response at submaximal hormone concentrations rather than causing no change.",
+        "Up-regulation decreases (not increases) the EC₅₀ because less hormone is required to reach 50% maximal response.",
+        "Decreased sensitivity (rightward shift, higher EC₅₀) is the result of receptor down-regulation, not up-regulation.",
+        "Correct. Up-regulating hormone receptors lowers EC₅₀ and increases target-cell sensitivity to circulating hormone."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 28 (E3 Receptor Regulation).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 28
+        },
+        {
+          "document": "E2 Introduction to Endocrine Physiology RLS.pdf",
+          "page": 32
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 28 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Receptor Up-Regulation & Sensitivity",
+      "condition_overview": "Up-regulation increases receptor number → lower [H] needed for a given [RH] → lower EC₅₀ → increased sensitivity (left-shift)."
+    },
+    {
+      "question_id": "q-q1-29-negative-feedback-endocrine",
+      "source_group_id": "g-7c920a66baa39acb4075",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 1,
+      "study_skill": "mechanism",
+      "question_type": "Group Quiz 1 (Q29) · E4 Endocrine Control",
+      "tested_concept": "Negative feedback is the dominant homeostatic control loop in endocrine systems",
+      "stem": "What type of feedback loop is most commonly associated with endocrine control systems?",
+      "options": [
+        "Feed-forward control",
+        "Open loop",
+        "Positive feedback",
+        "Negative feedback"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Endocrine systems primarily maintain tight physiological homeostasis (e.g., serum Ca²⁺, glucose, T₃/T₄, cortisol, osmolality). Step 2. Negative feedback—where the downstream hormone or regulated metabolite suppresses upstream trophic hormone release—is by far the most common endocrine control loop.",
+      "choice_rationales": [
+        "Feed-forward control (such as incretin-stimulated insulin before glucose peaks) plays an auxiliary role rather than being the most common loop.",
+        "Open-loop systems lack feedback sensing and cannot maintain tight endocrine set-point homeostasis.",
+        "Positive feedback occurs only in specialized surge events (such as the pre-ovulatory estrogen–LH surge or oxytocin in labor).",
+        "Correct. Negative feedback maintains homeostatic set points across the vast majority of hypothalamic-pituitary and metabolic endocrine axes."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 29 (E4 Endocrine Control).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 29
+        },
+        {
+          "document": "E2 Introduction to Endocrine Physiology RLS.pdf",
+          "page": 25
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 29 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Endocrine Negative Feedback Loops",
+      "condition_overview": "Negative feedback stabilizes hormone and metabolite levels around a physiological set point; positive feedback is reserved for discrete surges."
+    },
+    {
+      "question_id": "q-q1-30-circadian-sleep-wake-rhythm",
+      "source_group_id": "g-92f16d5cbacb2f1988b7",
+      "collection": "Q1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 1,
+      "study_skill": "mechanism",
+      "question_type": "Group Quiz 1 (Q30) · E2/E4 Endocrine Rhythms",
+      "tested_concept": "Circadian (~24-hour) secretion rhythms synchronize hormone levels with the sleep-wake cycle",
+      "stem": "Which of the following hormone secretion patterns is associated with sleep-wake cycles?",
+      "options": [
+        "Ultradian",
+        "Infradian",
+        "Pulsatile",
+        "Circadian"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Biological clocks in the hypothalamic suprachiasmatic nucleus (SCN) entrain ~24-hour hormone rhythms to the light-dark and sleep-wake cycle (e.g., early-morning cortisol peak, nocturnal melatonin and deep-sleep GH surges). Step 2. A ~24-hour rhythm linked to the sleep-wake cycle is defined as circadian.",
+      "choice_rationales": [
+        "Ultradian rhythms cycle more frequently than once per 24 hours (periods of minutes to hours, such as GnRH pulses).",
+        "Infradian rhythms cycle less frequently than once per 24 hours (periods longer than a day, such as the ~28-day menstrual cycle).",
+        "Pulsatile secretion refers to episodic secretory bursts (often every 1–3 hours) rather than specifically defining the 24-hour sleep-wake rhythm.",
+        "Correct. Circadian rhythms (~24-hour period, driven by the SCN) coordinate hormone secretion such as cortisol and melatonin with sleep-wake cycles."
+      ],
+      "visual_clues": [],
+      "visual_target": "26-27 Endocrine Quiz 1 Question 30 (E2/E4 Endocrine Rhythms).",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "26-27 Endocrine Quiz 1 (Examplify)",
+          "page": 30
+        },
+        {
+          "document": "E2 Introduction to Endocrine Physiology RLS.pdf",
+          "page": 17
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified from 26-27 Endocrine Quiz 1 (Examplify) Question 30 and corresponding Endocrine course lecture notes.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "condition_name": "Circadian Endocrine Rhythms",
+      "condition_overview": "Circadian = ~24 h (sleep-wake: cortisol, melatonin); ultradian = <24 h (GnRH/LH pulses); infradian = >24 h (menstrual cycle)."
     }
   ],
   "cases": [],

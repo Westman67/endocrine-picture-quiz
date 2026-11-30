@@ -11,21 +11,21 @@
 
 The **Endocrine Picture Quiz** is a local-first, zero-dependency vanilla JS/HTML/CSS browser application with a GitHub Pages production build (`dist/`). It uses a **single shared application engine** (`app.js`, `engine.js`, `bank-config.js`) serving **four isolated study sections** plus **Combined Practice** with a top-level **`Quiz 1` | `Quiz 2` | `All`** exam scope switcher and isolated `localStorage` progress and preference keys.
 
-All lectures through **E9** plus **E16 (Calcium, CaSR, Albumin Correction & FHH)**, all **12 Scholar Rx Bricks (`EX.1–EX.12`)**, and **36 integrated Notebook-style cross-lecture comparison & synthesis questions** (bridging `E1–E9` and `E16`, marked with their primary lecture + bridged lectures in `question_type` and RLS PDF citations) live directly inside Physiology, Pathology, and Pharmacology (the standalone `Notebook` tab has been removed and `?bank=notebook` redirects cleanly to `Combined`). All 249 items are visually verified, quality-audited (`0 hard errors | 0 review leads`, `0` content lint warnings), tested (`11/11` passing), built (`dist/`), and pushed to `main`. `Clinical Cases` is kept as a clean ready stub for upcoming dedicated case sessions.
+All lectures through **E9**, all **30** `26-27 Endocrine Quiz 1 (Examplify)` questions (`collection: "Q1"`, including a clean vector-rendered Q10 dose-response graph), **E16 (Calcium, CaSR, Albumin Correction & FHH)**, all **12 Scholar Rx Bricks (`EX.1–EX.12`)**, and **36 integrated Notebook-style cross-lecture comparison & synthesis questions** (bridging `E1–E9` and `E16`) live directly inside Physiology, Pathology, and Pharmacology (the standalone `Notebook` tab has been removed and `?bank=notebook` redirects cleanly to `Combined`). All 279 items are visually verified, quality-audited (`0 hard errors | 0 review leads`, `0` content lint warnings), tested (`11/11` passing), built (`dist/`), and pushed to `main`. `Clinical Cases` is kept as a clean ready stub for upcoming dedicated case sessions.
 
-| Section | URL Param | Data Directory | Lectures & EX RxBricks | Total | Core | EX | 3rd Party | Visual / Table / Text |
+| Section | URL Param | Data Directory | Lectures & EX RxBricks | Total | Core + Q1 | EX | 3rd Party | Visual / Table / Text |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Physiology** | `?bank=physiology` (default) | `data/physiology/` *(mirrored in root `data/`)* | E1–E4, E7–E9, E16 + EX.1–5, EX.7, EX.11 | **174** | 123 | 49 | 2 | 85 img / 2 table / 87 text |
-| **Pathology** | `?bank=pathology` | `data/pathology/` | E5 + EX.4–6, EX.8–9, EX.12 | **51** | 30 | 18 | 3 | 30 img / 0 table / 21 text |
-| **Pharmacology** | `?bank=pharmacology` | `data/pharmacology/` | E6 + EX.4, EX.5, EX.10 | **24** | 17 | 7 | 0 | 4 img / 0 table / 20 text |
+| **Physiology** | `?bank=physiology` (default) | `data/physiology/` *(mirrored in root `data/`)* | E1–E4, E7–E9, Q1, E16 + EX.1–5, EX.7, EX.11 | **200** | 149 | 49 | 2 | 86 img / 2 table / 112 text |
+| **Pathology** | `?bank=pathology` | `data/pathology/` | E5, Q1 + EX.4–6, EX.8–9, EX.12 | **52** | 31 | 18 | 3 | 30 img / 0 table / 22 text |
+| **Pharmacology** | `?bank=pharmacology` | `data/pharmacology/` | E6, Q1 + EX.4, EX.5, EX.10 | **27** | 20 | 7 | 0 | 4 img / 0 table / 23 text |
 | **Clinical Cases** | `?bank=clinical-cases` | `data/clinical-cases/` | Ready stub (E9 moved to Physiology) | **0** | 0 | 0 | 0 | 0 img / 0 table / 0 text |
-| **Combined** | `?bank=combined` | Loads all 4 sections | **E1–E9, E16 + EX.1–EX.12** | **249** | 170 | 74 | 5 | 119 img / 2 table / 128 text |
+| **Combined** | `?bank=combined` | Loads all 4 sections | **E1–E9, Q1, E16 + EX.1–EX.12** | **279** | 200 | 74 | 5 | 120 img / 2 table / 157 text |
 
 - **Retired questions:** `1` in `data/physiology/` (duplicate E1 item) and `22` in `data/clinical-cases/` (moved/deduplicated E9 IDs preserved in `retired_questions` so existing learner `localStorage` imports never break).
 - **Exam Scope Switcher (Endocrine module only):** Top-level **`Quiz 1` | `Quiz 2` | `All`** bar (`#exam-scope-bar`, persisted in `endocrine-exam-scope-v1` and `?exam=quiz1|quiz2|all`, defaulting to `quiz1`). Every question carries an explicit `exam_block: "quiz1" | "quiz2"` tag:
-  - **Quiz 1 (`quiz1`):** `E1–E9` + `EX.1–EX.5` (`207` items: Physiology `149`, Pathology `38`, Pharmacology `20`, Clinical Cases `0` — includes `30` integrated `E1–E9` cross-lecture synthesis items).
+  - **Quiz 1 (`quiz1`):** `E1–E9` + `EX.1–EX.5` + `Q1` (`237` items: Physiology `175`, Pathology `39`, Pharmacology `23`, Clinical Cases `0` — includes `30` integrated `E1–E9` cross-lecture synthesis items and all `30` `26-27 Endocrine Quiz 1` questions selectable via the `Q1` / `Group Quiz 1 only` filter).
   - **Quiz 2 (`quiz2`):** `E10+` + `EX.6–EX.12` (`42` items: `19` E16 [including 6 cross-lecture items + side-by-side ECG comparison] + `6` EX.7/11 = Physiology `25`, Pathology `13`, Pharmacology `4`; all newly added `E10+` lectures and Clinical Cases MUST carry `"exam_block": "quiz2"` until the user says otherwise).
-  - **All (`all`):** Cumulative `Quiz 1 + Quiz 2` (`249` total).
+  - **All (`all`):** Cumulative `Quiz 1 + Quiz 2` (`279` total).
 - **E0 Scholar Rx Bricks Scope Policy:** Per `E0 - Scholar Rx Bricks Scope`, **all Brick practice questions are quizzed** (all `43/43` `EX.1–EX.5` Brick practice questions for Quiz 1 are retained active), **supplementary boxes inside Bricks are NOT quizzed**, and **cell signaling & thyroid cancer details are NOT quizzed beyond their Brick practice-question basics**. When ingesting `E10+`, extract all Brick practice questions for `EX.6–EX.11` (tagged `exam_block: "quiz2"`) while strictly excluding Brick supplementary boxes.
 - **Content categories (strictly 3 canonical buckets across all sections):**
   - `Physiology`: `Imaging` (15), `Diagrams/Graphs/Tables` (64), `Questions` (60)
