@@ -320,7 +320,10 @@ test('Quiz 1 (E1-E9 + EX.1-EX.5) and Quiz 2 (E10+ + EX.6-EX.12) exam_block scopi
     const q1Core = allCore.filter(q => matchesExamScope(q, 'quiz1'));
     const q2Core = allCore.filter(q => matchesExamScope(q, 'quiz2'));
     assert.equal(q1Core.length, 177, `expected 177 Quiz 1 core/EX questions, got ${q1Core.length}`);
-    assert.ok(q2Core.length >= 23, `expected at least 23 Quiz 2 questions, got ${q2Core.length}`);
+    assert.ok(q2Core.length >= 36, `expected at least 36 Quiz 2 questions (E16 + EX.6-EX.12), got ${q2Core.length}`);
+    const e16Qs = bank.filter(q => q.collection === 'E16');
+    assert.equal(e16Qs.length, 13, `expected 13 E16 questions in Physiology, got ${e16Qs.length}`);
+    assert.ok(e16Qs.every(q => q.exam_block === 'quiz2'), 'every E16 question must be tagged quiz2');
     assert.equal(allCore.filter(q => matchesExamScope(q, 'all')).length, allCore.length);
 
     const nbPayload = JSON.parse(fs.readFileSync(path.join(base, 'data/notebook/decks.json'), 'utf8'));

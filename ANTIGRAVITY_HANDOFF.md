@@ -15,18 +15,18 @@ All lectures through **E9** (with E9's 20 unique, self-contained mini-case revie
 
 | Section | URL Param | Data Directory | Lectures & EX RxBricks | Total | Core | EX | 3rd Party | Visual / Table / Text |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Physiology** | `?bank=physiology` (default) | `data/physiology/` *(mirrored in root `data/`)* | E1–E4, E7–E9 + EX.1–5, EX.7, EX.11 | **139** | 88 | 49 | 2 | 77 img / 2 table / 60 text |
+| **Physiology** | `?bank=physiology` (default) | `data/physiology/` *(mirrored in root `data/`)* | E1–E4, E7–E9, E16 + EX.1–5, EX.7, EX.11 | **152** | 101 | 49 | 2 | 84 img / 2 table / 66 text |
 | **Pathology** | `?bank=pathology` | `data/pathology/` | E5 + EX.4–6, EX.8–9, EX.12 | **44** | 23 | 18 | 3 | 30 img / 0 table / 14 text |
 | **Pharmacology** | `?bank=pharmacology` | `data/pharmacology/` | E6 + EX.4, EX.5, EX.10 | **17** | 10 | 7 | 0 | 4 img / 0 table / 13 text |
 | **Clinical Cases** | `?bank=clinical-cases` | `data/clinical-cases/` | Ready stub (E9 moved to Physiology) | **0** | 0 | 0 | 0 | 0 img / 0 table / 0 text |
-| **Combined** | `?bank=combined` | Loads all 4 sections | **E1–E9 + EX.1–EX.12** | **200** | 121 | 74 | 5 | 111 img / 2 table / 87 text |
+| **Combined** | `?bank=combined` | Loads all 4 sections | **E1–E9, E16 + EX.1–EX.12** | **213** | 134 | 74 | 5 | 118 img / 2 table / 93 text |
 | **Notebook** | `?bank=notebook` | `data/notebook/decks.json` | 2 built-in `EE1–EE9` cross-lecture review decks | **30** | — | — | — | 30 text (agent-extensible JSON decks) |
 
 - **Retired questions:** `1` in `data/physiology/` (duplicate E1 item) and `22` in `data/clinical-cases/` (moved/deduplicated E9 IDs preserved in `retired_questions` so existing learner `localStorage` imports never break).
 - **Exam Scope Switcher (Endocrine module only):** Top-level **`Quiz 1` | `Quiz 2` | `All`** bar (`#exam-scope-bar`, persisted in `endocrine-exam-scope-v1` and `?exam=quiz1|quiz2|all`, defaulting to `quiz1`). Every question and Notebook deck carries an explicit `exam_block: "quiz1" | "quiz2"` tag:
   - **Quiz 1 (`quiz1`):** `E1–E9` + `EX.1–EX.5` (`177` core/EX: Physiology `133`, Pathology `31`, Pharmacology `13`, Clinical Cases `0`) + `30` built-in `EE1–EE9` Notebook questions.
-  - **Quiz 2 (`quiz2`):** `E10+` + `EX.6–EX.12` (currently `23` existing `EX.6–EX.12` questions: Physiology `6`, Pathology `13`, Pharmacology `4`; all newly added `E10+` lectures, Clinical Cases, and Quiz 2 Notebook decks MUST carry `"exam_block": "quiz2"` until the user says otherwise).
-  - **All (`all`):** Cumulative `Quiz 1 + Quiz 2` (`200` core/EX + `30` Notebook).
+  - **Quiz 2 (`quiz2`):** `E10+` + `EX.6–EX.12` (currently `36` questions: `E16` `13` + `EX.7`/`EX.11` `6` = Physiology `19`, Pathology `13`, Pharmacology `4`; all newly added `E10+` lectures, Clinical Cases, and Quiz 2 Notebook decks MUST carry `"exam_block": "quiz2"` until the user says otherwise).
+  - **All (`all`):** Cumulative `Quiz 1 + Quiz 2` (`213` core/EX + `30` Notebook).
 - **E0 Scholar Rx Bricks Scope Policy:** Per `E0 - Scholar Rx Bricks Scope`, **all Brick practice questions are quizzed** (all `43/43` `EX.1–EX.5` Brick practice questions for Quiz 1 are retained active), **supplementary boxes inside Bricks are NOT quizzed**, and **cell signaling & thyroid cancer details are NOT quizzed beyond their Brick practice-question basics**. When ingesting `E10+`, extract all Brick practice questions for `EX.6–EX.11` (tagged `exam_block: "quiz2"`) while strictly excluding Brick supplementary boxes.
 - **Content categories (strictly 3 canonical buckets across all sections):**
   - `Physiology`: `Imaging` (15), `Diagrams/Graphs/Tables` (64), `Questions` (60)

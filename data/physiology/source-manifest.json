@@ -3898,6 +3898,349 @@
           }
         }
       ]
+    },
+    {
+      "asset_id": "a-9a8d370885a3791195356c93bb34c4b162d070966def1020e4913ec20e209628",
+      "source_id": "s-fec758390c2a2493bd32",
+      "source_group_id": "g-c45a813738393a919e77",
+      "lecture_id": "E16",
+      "relative_path": "E16/FGF23 Effects on Kidney and Intestine - Diagram.png",
+      "sha256": "9a8d370885a3791195356c93bb34c4b162d070966def1020e4913ec20e209628",
+      "dimensions": [
+        1639,
+        1818
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E16 lecture original and quiz-safe derivative.",
+      "tested_concept": "FGF23 phosphatonin action with α-Klotho coreceptor inhibiting renal NaPi-2a/2c and 1α-hydroxylase/calcitriol vs. PTH",
+      "original_asset": "assets/originals/9a8d370885a37911.png",
+      "display_asset": "assets/display/e16-fgf23-kidney-gut-9a8d370885a37911.webp",
+      "source_origin": "lecture",
+      "source_collection": "E16 Lecture RLS",
+      "source_citation": {
+        "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+        "page": 5
+      },
+      "source_document_sha256": "c4fa04b0b72251100dce3175ad62a50573ebd4f6460daa008bc018862103b921",
+      "current_document_sha256": "c4fa04b0b72251100dce3175ad62a50573ebd4f6460daa008bc018862103b921",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E16 RLS slides, spoken transcript, reconciled Obsidian Detailed Notes, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-5074979986a466b3065d",
+          "asset": "assets/display/e16-fgf23-kidney-gut-9a8d370885a37911.webp",
+          "zoom_asset": "assets/zoom/e16-fgf23-kidney-gut-9a8d370885a37911.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1639,
+              1818
+            ],
+            "output_dimensions": [
+              1263,
+              1400
+            ],
+            "reason": "Quiz-safe derivative replacing FGF23 and 1α-hydroxylase/calcitriol boxes with neutral Hormone X and Effect B ? callouts."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-c1f7ffffa5961c60bf9a18bd91267c11d622a79d73d2c9bc544c91c130dd501f",
+      "source_id": "s-d385282363bd944220db",
+      "source_group_id": "g-5b611f948d70e368a4ce",
+      "lecture_id": "E16",
+      "relative_path": "E16/Hypocalcemia Arm with Blood Pressure Cuff - Diagram.png",
+      "sha256": "c1f7ffffa5961c60bf9a18bd91267c11d622a79d73d2c9bc544c91c130dd501f",
+      "dimensions": [
+        1960,
+        1120
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E16 lecture original and quiz-safe derivative.",
+      "tested_concept": "Trousseau and Chvostek signs of acute hypocalcemic neuromuscular irritability and IV calcium indications",
+      "original_asset": "assets/originals/c1f7ffffa5961c60.png",
+      "display_asset": "assets/display/e16-trousseau-chvostek-pair-c1f7ffffa5961c60.webp",
+      "source_origin": "lecture",
+      "source_collection": "E16 Lecture RLS",
+      "source_citation": {
+        "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+        "page": 12
+      },
+      "source_document_sha256": "c4fa04b0b72251100dce3175ad62a50573ebd4f6460daa008bc018862103b921",
+      "current_document_sha256": "c4fa04b0b72251100dce3175ad62a50573ebd4f6460daa008bc018862103b921",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E16 RLS slides, spoken transcript, reconciled Obsidian Detailed Notes, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-2d04fac6de256ef560d6",
+          "asset": "assets/display/e16-trousseau-chvostek-pair-c1f7ffffa5961c60.webp",
+          "zoom_asset": "assets/zoom/e16-trousseau-chvostek-pair-c1f7ffffa5961c60.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1960,
+              1120
+            ],
+            "output_dimensions": [
+              1400,
+              800
+            ],
+            "reason": "Side-by-side Panel A and Panel B composite of clean hypocalcemia bedside illustrations with zero text leakage."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-ce7544a4f03a44004883d42012507bc8748fb2820170b2140ce451da937b847b",
+      "source_id": "s-43349db3b34160de8b70",
+      "source_group_id": "g-df265a69a32c22889aa8",
+      "lecture_id": "E16",
+      "relative_path": "E16/Hypocalcemia ECG - EKG.png",
+      "sha256": "ce7544a4f03a44004883d42012507bc8748fb2820170b2140ce451da937b847b",
+      "dimensions": [
+        2071,
+        558
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E16 lecture original and quiz-safe derivative.",
+      "tested_concept": "Prolonged QT interval (>440 ms from ST-segment lengthening) in hypocalcemia requiring urgent IV calcium and Mg²⁺ check",
+      "original_asset": "assets/originals/ce7544a4f03a4400.png",
+      "display_asset": "assets/display/e16-hypocalcemia-ecg-ce7544a4f03a4400.webp",
+      "source_origin": "lecture",
+      "source_collection": "E16 Lecture RLS",
+      "source_citation": {
+        "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+        "page": 12
+      },
+      "source_document_sha256": "c4fa04b0b72251100dce3175ad62a50573ebd4f6460daa008bc018862103b921",
+      "current_document_sha256": "c4fa04b0b72251100dce3175ad62a50573ebd4f6460daa008bc018862103b921",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E16 RLS slides, spoken transcript, reconciled Obsidian Detailed Notes, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-69e1adaa8c52dc9b42e8",
+          "asset": "assets/display/e16-hypocalcemia-ecg-ce7544a4f03a4400.webp",
+          "zoom_asset": "assets/zoom/e16-hypocalcemia-ecg-ce7544a4f03a4400.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              2071,
+              558
+            ],
+            "output_dimensions": [
+              1400,
+              378
+            ],
+            "reason": "Unmodified clean Lead II rhythm strip showing prolonged ST segment and QT interval."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-3fbb5b1c08720e13673eeb3d744b379fb1d3fdc0d0b32ebaa398052cd6eb0d08",
+      "source_id": "s-f8aca4bf3a575fe5f50e",
+      "source_group_id": "g-71c00c896d9b77c3cdbe",
+      "lecture_id": "E16",
+      "relative_path": "E16/Vit D Deficiency Shoulder Radiograph - Radiograph.png",
+      "sha256": "3fbb5b1c08720e13673eeb3d744b379fb1d3fdc0d0b32ebaa398052cd6eb0d08",
+      "dimensions": [
+        1094,
+        1096
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E16 lecture original and quiz-safe derivative.",
+      "tested_concept": "Looser zone (Milkman pseudofracture) on shoulder radiograph in adult osteomalacia with secondary hyperparathyroidism",
+      "original_asset": "assets/originals/3fbb5b1c08720e13.png",
+      "display_asset": "assets/display/e16-looser-zone-shoulder-3fbb5b1c08720e13.webp",
+      "source_origin": "lecture",
+      "source_collection": "E16 Lecture RLS",
+      "source_citation": {
+        "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+        "page": 13
+      },
+      "source_document_sha256": "c4fa04b0b72251100dce3175ad62a50573ebd4f6460daa008bc018862103b921",
+      "current_document_sha256": "c4fa04b0b72251100dce3175ad62a50573ebd4f6460daa008bc018862103b921",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E16 RLS slides, spoken transcript, reconciled Obsidian Detailed Notes, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-072e3c464cc5b3e3ce91",
+          "asset": "assets/display/e16-looser-zone-shoulder-3fbb5b1c08720e13.webp",
+          "zoom_asset": "assets/zoom/e16-looser-zone-shoulder-3fbb5b1c08720e13.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1094,
+              1096
+            ],
+            "output_dimensions": [
+              1094,
+              1087
+            ],
+            "reason": "Clean radiograph crop removing 8px top border sliver while preserving arrow on the scapular radiolucent band."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-e3965c522c6a52e6152a77afb23cb76503326ab42ec0fe0a1777e5e073fbbc19",
+      "source_id": "s-b3a156781ed4142bfdff",
+      "source_group_id": "g-1da0a78b3a00fa2ac8d1",
+      "lecture_id": "E16",
+      "relative_path": "E16/Rickets Wrist Radiograph - Radiograph.png",
+      "sha256": "e3965c522c6a52e6152a77afb23cb76503326ab42ec0fe0a1777e5e073fbbc19",
+      "dimensions": [
+        2114,
+        1137
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E16 lecture original and quiz-safe derivative.",
+      "tested_concept": "Pediatric rickets wrist radiograph showing widened growth plate, metaphyseal fraying, cupping, and splaying",
+      "original_asset": "assets/originals/e3965c522c6a52e6.png",
+      "display_asset": "assets/display/e16-rickets-wrist-xray-e3965c522c6a52e6.webp",
+      "source_origin": "lecture",
+      "source_collection": "E16 Lecture RLS",
+      "source_citation": {
+        "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+        "page": 14
+      },
+      "source_document_sha256": "c4fa04b0b72251100dce3175ad62a50573ebd4f6460daa008bc018862103b921",
+      "current_document_sha256": "c4fa04b0b72251100dce3175ad62a50573ebd4f6460daa008bc018862103b921",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E16 RLS slides, spoken transcript, reconciled Obsidian Detailed Notes, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-33a6a70ec85c231f428e",
+          "asset": "assets/display/e16-rickets-wrist-xray-e3965c522c6a52e6.webp",
+          "zoom_asset": "assets/zoom/e16-rickets-wrist-xray-e3965c522c6a52e6.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              2114,
+              1137
+            ],
+            "output_dimensions": [
+              1400,
+              744
+            ],
+            "reason": "Quiz-safe derivative replacing printed radiographic finding labels with neutral Finding A-D callout boxes."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-ad829aabab71c08ecc5acdfa3d178f69e36709afd3b5706efe164bf5abd97ceb",
+      "source_id": "s-ecc22f57371167fc386d",
+      "source_group_id": "g-45ce50751c17562c870d",
+      "lecture_id": "E16",
+      "relative_path": "E16/PTH versus Serum Calcium Quadrants - Diagram.png",
+      "sha256": "ad829aabab71c08ecc5acdfa3d178f69e36709afd3b5706efe164bf5abd97ceb",
+      "dimensions": [
+        1685,
+        1269
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E16 lecture original and quiz-safe derivative.",
+      "tested_concept": "PTH vs. ionized calcium quadrant localization (inappropriately normal/high PTH in hypercalcemia vs. suppressed PTH)",
+      "original_asset": "assets/originals/ad829aabab71c08e.png",
+      "display_asset": "assets/display/e16-pth-calcium-quadrants-ad829aabab71c08e.webp",
+      "source_origin": "lecture",
+      "source_collection": "E16 Lecture RLS",
+      "source_citation": {
+        "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+        "page": 18
+      },
+      "source_document_sha256": "c4fa04b0b72251100dce3175ad62a50573ebd4f6460daa008bc018862103b921",
+      "current_document_sha256": "c4fa04b0b72251100dce3175ad62a50573ebd4f6460daa008bc018862103b921",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E16 RLS slides, spoken transcript, reconciled Obsidian Detailed Notes, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-c241d28b8a1a48d18382",
+          "asset": "assets/display/e16-pth-calcium-quadrants-ad829aabab71c08e.webp",
+          "zoom_asset": "assets/zoom/e16-pth-calcium-quadrants-ad829aabab71c08e.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1685,
+              1269
+            ],
+            "output_dimensions": [
+              1400,
+              1055
+            ],
+            "reason": "Quiz-safe derivative replacing the four diagnostic quadrant labels with Quadrant A-D while keeping axes and NORMAL center."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-a42ab0baf099822746383aefee27319880e9a5c61c2605fa1be40ce4115b7acf",
+      "source_id": "s-ec020cc837e4df0a1483",
+      "source_group_id": "g-c5aa91fd004f11cb09fa",
+      "lecture_id": "E16",
+      "relative_path": "E16/Hypercalcemia ECG Changes - EKG.png",
+      "sha256": "a42ab0baf099822746383aefee27319880e9a5c61c2605fa1be40ce4115b7acf",
+      "dimensions": [
+        1271,
+        1542
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E16 lecture original and quiz-safe derivative.",
+      "tested_concept": "Shortened QT interval, ST elevation mimicking MI, and J (Osborn) waves in severe hypercalcemia",
+      "original_asset": "assets/originals/a42ab0baf0998227.png",
+      "display_asset": "assets/display/e16-hypercalcemia-ecg-a42ab0baf0998227.webp",
+      "source_origin": "lecture",
+      "source_collection": "E16 Lecture RLS",
+      "source_citation": {
+        "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+        "page": 21
+      },
+      "source_document_sha256": "c4fa04b0b72251100dce3175ad62a50573ebd4f6460daa008bc018862103b921",
+      "current_document_sha256": "c4fa04b0b72251100dce3175ad62a50573ebd4f6460daa008bc018862103b921",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E16 RLS slides, spoken transcript, reconciled Obsidian Detailed Notes, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-1bca22c6d75247c000ce",
+          "asset": "assets/display/e16-hypercalcemia-ecg-a42ab0baf0998227.webp",
+          "zoom_asset": "assets/zoom/e16-hypercalcemia-ecg-a42ab0baf0998227.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1271,
+              1542
+            ],
+            "output_dimensions": [
+              985,
+              953
+            ],
+            "reason": "Quiz-safe crop isolating the ECG grid and waveform without baked-in diagnosis header or bullet list; full annotated slide kept as teaching original."
+          }
+        }
+      ]
     }
   ]
 }

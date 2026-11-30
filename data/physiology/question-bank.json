@@ -3011,6 +3011,769 @@
       "exam_block": "quiz1"
     },
     {
+      "question_id": "q-e16-fgf23-klotho-phosphate",
+      "source_id": "s-fec758390c2a2493bd32",
+      "source_group_id": "g-c45a813738393a919e77",
+      "variant_id": "v-5074979986a466b3065d",
+      "collection": "E16",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Pathway & Receptor Mechanism",
+      "tested_concept": "FGF23 phosphatonin action with α-Klotho coreceptor inhibiting renal NaPi-2a/2c and 1α-hydroxylase/calcitriol vs. PTH",
+      "stem": "In this bone-kidney-intestine pathway, osteocyte-derived Hormone X requires renal α-Klotho as a coreceptor to lower NaPi-2a and NaPi-2c transporters and promote phosphaturia. What are Hormone X and Effect B, and how does Effect B contrast with PTH?",
+      "options": [
+        "Calcitonin; raises 1α-hydroxylase and calcitriol just like PTH",
+        "FGF23; suppresses 1α-hydroxylase and calcitriol, opposing PTH",
+        "PTHrP; stimulates 1α-hydroxylase to increase gut PO₄³⁻ uptake",
+        "Aldosterone; inhibits renal Na⁺/K⁺-ATPase to raise calcitriol"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Hormone X secreted from bone osteocytes/osteoblasts in response to high phosphate or calcitriol is FGF23 (a phosphatonin requiring the transmembrane coreceptor α-Klotho in the kidney and parathyroid glands). Step 2. While both FGF23 and PTH increase urinary phosphate excretion by downregulating proximal tubular NaPi-2a/NaPi-2c cotransporters, FGF23 inhibits renal 1α-hydroxylase to lower calcitriol (Effect B) and reduce gut phosphate absorption—directly opposing PTH's stimulation of 1α-hydroxylase.",
+      "choice_rationales": [
+        "Calcitonin is secreted by thyroid parafollicular C-cells (not osteocytes) and does not act through α-Klotho or stimulate calcitriol to reduce intestinal phosphate absorption.",
+        "Correct. FGF23 binds its receptor via α-Klotho to suppress NaPi-2a/2c and inhibit 1α-hydroxylase/calcitriol (Effect B), explaining why gain-of-function FGF23 mutations cause hereditary hypophosphatemic rickets.",
+        "PTHrP is a tumor-derived mediator of hypercalcemia of malignancy rather than the bone-derived phosphatonin lowering gut phosphate absorption.",
+        "Aldosterone regulates distal nephron Na⁺ reabsorption and K⁺ excretion rather than proximal tubular NaPi-2a/2c or vitamin D activation."
+      ],
+      "visual_clues": [
+        "Hormone X originates directly from bone osteocytes/osteoblasts",
+        "Left branch suppresses proximal tubular NaPi-2a and NaPi-2c to increase phosphate excretion",
+        "Right branch (Effect B) lowers intestinal phosphate absorption to reduce serum phosphate"
+      ],
+      "visual_target": "Bone-derived phosphatonin (Hormone X = FGF23) and its inhibitory effect on 1α-hydroxylase/calcitriol (Effect B)",
+      "joint_panels": [],
+      "image": "assets/display/e16-fgf23-kidney-gut-9a8d370885a37911.webp",
+      "zoom_image": "assets/zoom/e16-fgf23-kidney-gut-9a8d370885a37911.webp",
+      "original_image": "assets/originals/9a8d370885a37911.png",
+      "original_filename": "FGF23 Effects on Kidney and Intestine - Diagram.png",
+      "citations": [
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 5
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E16 RLS slides, spoken transcript, reconciled Obsidian Detailed Notes, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "FGF23 & α-Klotho Phosphate Regulation",
+      "condition_overview": "FGF23 is a bone-derived phosphatonin that lowers serum phosphate via renal phosphaturia and reduced calcitriol; gain-of-function mutations cause hereditary hypophosphatemic rickets."
+    },
+    {
+      "question_id": "q-e16-trousseau-chvostek-iv-calcium",
+      "source_id": "s-d385282363bd944220db",
+      "source_group_id": "g-5b611f948d70e368a4ce",
+      "variant_id": "v-2d04fac6de256ef560d6",
+      "collection": "E16",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Bedside Sign & Mechanism",
+      "tested_concept": "Trousseau and Chvostek signs of acute hypocalcemic neuromuscular irritability and IV calcium indications",
+      "stem": "Twenty-four hours after total thyroidectomy, a 46-year-old woman reports perioral numbness and exhibits both bedside findings shown in Panel A (cuff inflated above systolic pressure) and Panel B (tapping anterior to the ear). Which pairing identifies these signs and explains the cellular mechanism?",
+      "options": [
+        "Panel A: Chvostek; Panel B: Trousseau; raised Na⁺-channel threshold",
+        "Panel A: Trousseau; Panel B: Chvostek; raised K⁺-channel conductance",
+        "Panel A: Trousseau; Panel B: Chvostek; lowered Na⁺-channel threshold",
+        "Panel A: Chvostek; Panel B: Trousseau; blocked neuromuscular ACh release"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Panel A depicts carpal spasm provoked by inflating a blood pressure cuff above systolic pressure (Trousseau sign), whereas Panel B depicts ipsilateral facial muscle twitching upon tapping the facial nerve (Chvostek sign). Step 2. Low extracellular ionized Ca²⁺ lowers the activation threshold of voltage-gated Na⁺ channels, heightening neuronal and muscular excitability (tetany, laryngospasm, seizures) and calling for urgent IV calcium.",
+      "choice_rationales": [
+        "This reverses Panel A and Panel B and states the wrong membrane effect: hypocalcemia lowers (rather than raises) the voltage-gated Na⁺-channel activation threshold.",
+        "The sign pairing is accurate, but tetany stems from a lowered voltage-gated Na⁺-channel activation threshold rather than increased K⁺-channel conductance (which would hyperpolarize cells).",
+        "Correct. Panel A is Trousseau sign (cuff-induced carpal spasm) and Panel B is Chvostek sign (facial nerve tap twitching), driven by low ionized Ca²⁺ lowering the activation threshold of voltage-gated Na⁺ channels.",
+        "This swaps the two signs and describes neuromuscular blockade (weakness/flaccidity) rather than hyperexcitable tetanic contraction."
+      ],
+      "visual_clues": [
+        "Panel A shows involuntary wrist flexion and metacarpophalangeal flexion with an inflated upper-arm blood pressure cuff",
+        "Panel B shows a finger tapping the facial nerve anterior to the ear with ipsilateral lip/facial twitching"
+      ],
+      "visual_target": "Trousseau sign (Panel A) and Chvostek sign (Panel B) of acute hypocalcemic neuromuscular irritability",
+      "joint_panels": [
+        "Panel A",
+        "Panel B"
+      ],
+      "image": "assets/display/e16-trousseau-chvostek-pair-c1f7ffffa5961c60.webp",
+      "zoom_image": "assets/zoom/e16-trousseau-chvostek-pair-c1f7ffffa5961c60.webp",
+      "original_image": "assets/originals/c1f7ffffa5961c60.png",
+      "original_filename": "Hypocalcemia Arm with Blood Pressure Cuff and Facial Tap - Composite.png",
+      "citations": [
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 10
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 11
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 12
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 15
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E16 RLS slides, spoken transcript, reconciled Obsidian Detailed Notes, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Acute Hypocalcemia — Trousseau & Chvostek Signs",
+      "condition_overview": "Acute symptomatic hypocalcemia (carpopedal spasm, laryngospasm, seizures, prolonged QT, or acute corrected Ca²⁺ ≤7.5 mg/dL) requires urgent IV calcium and magnesium evaluation."
+    },
+    {
+      "question_id": "q-e16-hypocalcemia-ecg-qt",
+      "source_id": "s-43349db3b34160de8b70",
+      "source_group_id": "g-df265a69a32c22889aa8",
+      "variant_id": "v-69e1adaa8c52dc9b42e8",
+      "collection": "E16",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "ECG Interpretation & Urgent Management",
+      "tested_concept": "Prolonged QT interval (>440 ms from ST-segment lengthening) in hypocalcemia requiring urgent IV calcium and Mg²⁺ check",
+      "stem": "A 52-year-old man with severe malabsorption and chronic alcohol use presents with hand cramps and an albumin-corrected serum Ca²⁺ of 7.1 mg/dL. His Lead II rhythm strip is shown. Which ECG abnormality is present, and what immediate management is indicated?",
+      "options": [
+        "Shortened QT interval; give IV isotonic saline and calcitonin",
+        "ST-segment elevation with J waves; give IV zoledronic acid",
+        "Peaked T waves with wide QRS; give oral vitamin D₃ monotherapy",
+        "Prolonged QT interval; give IV calcium and check serum Mg²⁺"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. The rhythm strip demonstrates marked QT prolongation (>440 ms) driven by lengthening of the flat ST segment (ventricular action potential plateau), the hallmark cardiac finding of severe hypocalcemia. Step 2. Because acute symptomatic hypocalcemia, corrected Ca²⁺ ≤7.5 mg/dL, or QT prolongation carries arrhythmia risk, treat immediately with IV calcium and check/replace Mg²⁺ (severe hypomagnesemia makes hypocalcemia refractory).",
+      "choice_rationales": [
+        "A shortened QT interval treated with IV saline and calcitonin characterizes hypercalcemia rather than hypocalcemia.",
+        "ST elevation with J (Osborn) waves treated with IV zoledronic acid fits severe hypercalcemia rather than prolonged-QT hypocalcemia.",
+        "Peaked T waves with QRS widening reflect severe hyperkalemia, and oral vitamin D₃ alone is far too slow for symptomatic hypocalcemia with QT prolongation.",
+        "Correct. Hypocalcemia prolongs the ST segment and QT interval (>440 ms), calling for immediate IV calcium plus checking and correcting concurrent hypomagnesemia."
+      ],
+      "visual_clues": [
+        "Long, flat isoelectric ST segment stretching the QT interval well beyond 440 ms in Lead II",
+        "Narrow QRS complexes with normal-morphology upright T waves delayed late after the QRS"
+      ],
+      "visual_target": "Prolonged ST segment and QT interval (>440 ms) on Lead II ECG in hypocalcemia",
+      "joint_panels": [],
+      "image": "assets/display/e16-hypocalcemia-ecg-ce7544a4f03a4400.webp",
+      "zoom_image": "assets/zoom/e16-hypocalcemia-ecg-ce7544a4f03a4400.webp",
+      "original_image": "assets/originals/ce7544a4f03a4400.png",
+      "original_filename": "Hypocalcemia ECG - EKG.png",
+      "citations": [
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 11
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 12
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 15
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E16 RLS slides, spoken transcript, reconciled Obsidian Detailed Notes, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Hypocalcemia ECG — Prolonged QT Interval",
+      "condition_overview": "Hypocalcemia prolongs the QT interval (upper reference ~440 ms) via ST-segment lengthening; hypercalcemia shortens it."
+    },
+    {
+      "question_id": "q-e16-looser-zone-osteomalacia",
+      "source_id": "s-f8aca4bf3a575fe5f50e",
+      "source_group_id": "g-71c00c896d9b77c3cdbe",
+      "variant_id": "v-072e3c464cc5b3e3ce91",
+      "collection": "E16",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Radiograph & Bone Pathophysiology",
+      "tested_concept": "Looser zone (Milkman pseudofracture) on shoulder radiograph in adult osteomalacia with secondary hyperparathyroidism",
+      "stem": "A 61-year-old woman with diffuse bone pain, proximal muscle weakness, low serum PO₄³⁻, high PTH, and high alkaline phosphatase undergoes the shoulder radiograph shown. What does the arrow indicate, and what process distinguishes this disorder from osteoporosis?",
+      "options": [
+        "Osteolytic myeloma lesion; focal clonal plasma-cell bone destruction",
+        "Looser zone pseudofracture; defective mineralization of bone osteoid",
+        "Subperiosteal brown tumor; autonomous parathyroid adenoma resorption",
+        "Osteophyte bone spur; preserved mineralization with reduced bone mass"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. The arrow highlights a transverse radiolucent band of incomplete mineralization along the lateral scapular border—a Looser zone (Milkman line / pseudofracture), classic for adult osteomalacia from vitamin D deficiency. Step 2. Osteomalacia reflects defective mineralization of existing organic osteoid (often with low/low-normal Ca²⁺, low PO₄³⁻, high PTH, and high ALP), whereas osteoporosis features reduced bone mass with relatively preserved mineralization.",
+      "choice_rationales": [
+        "Myeloma produces punched-out lytic lesions with hypercalcemia and suppressed PTH rather than a transverse pseudofracture with hypophosphatemia and secondary hyperparathyroidism.",
+        "Correct. The arrow marks a Looser zone (Milkman pseudofracture) caused by unmineralized osteoid at a mechanical stress site in adult osteomalacia.",
+        "Brown tumors occur in severe primary hyperparathyroidism with hypercalcemia rather than a transverse cortical pseudofracture in vitamin D deficiency.",
+        "Preserved mineralization with reduced bone mass defines osteoporosis, not osteomalacia with a radiolucent Looser zone."
+      ],
+      "visual_clues": [
+        "Black arrow pointing to a transverse radiolucent cortical band along the lateral border of the scapula",
+        "Represents unmineralized osteoid deposited at a site of mechanical stress"
+      ],
+      "visual_target": "Transverse radiolucent Looser zone (Milkman pseudofracture) on the lateral scapular border",
+      "joint_panels": [],
+      "image": "assets/display/e16-looser-zone-shoulder-3fbb5b1c08720e13.webp",
+      "zoom_image": "assets/zoom/e16-looser-zone-shoulder-3fbb5b1c08720e13.webp",
+      "original_image": "assets/originals/3fbb5b1c08720e13.png",
+      "original_filename": "Vit D Deficiency Shoulder Radiograph - Radiograph.png",
+      "citations": [
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 13
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E16 RLS slides, spoken transcript, reconciled Obsidian Detailed Notes, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Osteomalacia — Looser Zone (Milkman Line)",
+      "condition_overview": "Adult vitamin D deficiency causes defective osteoid mineralization (osteomalacia) with bone pain, proximal weakness, Looser zones, and secondary hyperparathyroidism."
+    },
+    {
+      "question_id": "q-e16-rickets-wrist-radiograph",
+      "source_id": "s-b3a156781ed4142bfdff",
+      "source_group_id": "g-1da0a78b3a00fa2ac8d1",
+      "variant_id": "v-33a6a70ec85c231f428e",
+      "collection": "E16",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "matching",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Pediatric Radiograph Interpretation",
+      "tested_concept": "Pediatric rickets wrist radiograph showing widened growth plate, metaphyseal fraying, cupping, and splaying",
+      "stem": "A 2-year-old boy with bowed legs and costochondral beading ('rachitic rosary') undergoes the wrist radiograph shown. Which set of labels accurately identifies Findings A, B, and C, and what underlying defect produces them?",
+      "options": [
+        "A: growth plate widening; B: fraying; C: cupping — unmineralized osteoid",
+        "A: cortical sclerosis; B: periosteal elevation; C: osteophyte — excess vitamin D",
+        "A: premature physeal fusion; B: brown tumor; C: lytic cyst — high calcitriol",
+        "A: Looser zone; B: osteonecrosis; C: fracture callus — primary hypoparathyroidism"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. On this pediatric wrist radiograph, Finding A brackets the widened radiolucent growth plate (unmineralized cartilage/osteoid), Finding B points to the irregular frayed metaphyseal margin, Finding C traces concave metaphyseal cupping, and Finding D indicates outward splaying. Step 2. Because open growth plates fail to mineralize properly in vitamin D/calcium deficiency (or phosphate-wasting rickets), weak bone bows under weight-bearing and forms a rachitic rosary at costochondral junctions.",
+      "choice_rationales": [
+        "Correct. Rickets classically demonstrates growth plate widening (A), irregular metaphyseal fraying (B), cupping (C), and splaying (D) from defective mineralization of osteoid and growth-plate cartilage.",
+        "Vitamin D toxicity causes hypercalcemia and suppressed PTH rather than widened, frayed, cupped rachitic physes.",
+        "Premature physeal fusion narrows rather than widens the growth plate, and excess calcitriol does not cause rachitic metaphyseal fraying.",
+        "Primary hypoparathyroidism causes hypocalcemia with hyperphosphatemia and chronic ectopic calcifications rather than classic pediatric rachitic cupping and fraying."
+      ],
+      "visual_clues": [
+        "Finding A brackets the abnormally broad radiolucent gap between epiphysis and metaphysis",
+        "Finding B points to the fuzzy, irregular distal radial metaphyseal edge (fraying)",
+        "Finding C outlines the concave saucer-like distal ulnar metaphysis (cupping)"
+      ],
+      "visual_target": "Classic radiographic triad of rickets: growth plate widening (A), fraying (B), cupping (C), and splaying (D)",
+      "joint_panels": [],
+      "image": "assets/display/e16-rickets-wrist-xray-e3965c522c6a52e6.webp",
+      "zoom_image": "assets/zoom/e16-rickets-wrist-xray-e3965c522c6a52e6.webp",
+      "original_image": "assets/originals/e3965c522c6a52e6.png",
+      "original_filename": "Rickets Wrist Radiograph - Radiograph.png",
+      "citations": [
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 13
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 14
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E16 RLS slides, spoken transcript, reconciled Obsidian Detailed Notes, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Rickets — Pediatric Wrist Radiograph",
+      "condition_overview": "Defective mineralization in children with open physes produces widened growth plates, metaphyseal fraying/cupping/splaying, bowed long bones, and a rachitic rosary."
+    },
+    {
+      "question_id": "q-e16-pth-calcium-quadrants",
+      "source_id": "s-ecc22f57371167fc386d",
+      "source_group_id": "g-45ce50751c17562c870d",
+      "variant_id": "v-c241d28b8a1a48d18382",
+      "collection": "E16",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Diagnostic Quadrant Localization",
+      "tested_concept": "PTH vs. ionized calcium quadrant localization (inappropriately normal/high PTH in hypercalcemia vs. suppressed PTH)",
+      "stem": "A 58-year-old woman with recurrent kidney stones has a corrected serum Ca²⁺ of 11.4 mg/dL and an intact PTH at the upper end of the lab reference range (still within 'normal' limits). Based on this PTH-versus-ionized-calcium diagram, which quadrant does she occupy, and why?",
+      "options": [
+        "Quadrant A; compensatory PTH surge driven by vitamin D deficiency",
+        "Quadrant C; parathyroid gland failure prevents PTH from rising normally",
+        "Quadrant B; normal PTH is inappropriately unsuppressed in hypercalcemia",
+        "Quadrant D; normal PTH confirms non-parathyroid hypercalcemia of malignancy"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Always interpret PTH relative to concurrent serum calcium rather than against the reference range alone: hypercalcemia should physiologically suppress PTH, so an elevated OR 'inappropriately normal' PTH with high Ca²⁺ localizes to Quadrant B (parathyroid-mediated hypercalcemia: primary HPT, FHH, or tertiary HPT). Step 2. By contrast, Quadrant A is secondary hyperparathyroidism (low/low-normal Ca²⁺, high PTH), Quadrant C is primary hypoparathyroidism (low Ca²⁺, low PTH), and Quadrant D is PTH-independent hypercalcemia (high Ca²⁺, suppressed PTH).",
+      "choice_rationales": [
+        "Quadrant A represents secondary hyperparathyroidism (high PTH responding appropriately to low or low-normal serum calcium, as in CKD or vitamin D deficiency).",
+        "Quadrant C represents primary hypoparathyroidism, where both serum calcium and PTH are low.",
+        "Correct. Because hypercalcemia should suppress PTH, even a mid-to-upper 'normal' PTH with elevated calcium is inappropriately normal and falls in Quadrant B (parathyroid-mediated hypercalcemia).",
+        "Quadrant D represents PTH-independent hypercalcemia (such as malignancy or vitamin D toxicity), which requires a genuinely suppressed/very low PTH—not a normal PTH."
+      ],
+      "visual_clues": [
+        "X-axis plots serum ionized calcium increasing left to right; Y-axis plots plasma PTH increasing bottom to top",
+        "Quadrant B sits at high calcium extending from high PTH down into the normal-PTH band (inappropriately normal)",
+        "Quadrant D sits at high calcium strictly below the normal-PTH band (suppressed PTH)"
+      ],
+      "visual_target": "Quadrant B (primary/parathyroid-mediated hypercalcemia extending into the normal-PTH range)",
+      "joint_panels": [],
+      "image": "assets/display/e16-pth-calcium-quadrants-ad829aabab71c08e.webp",
+      "zoom_image": "assets/zoom/e16-pth-calcium-quadrants-ad829aabab71c08e.webp",
+      "original_image": "assets/originals/ad829aabab71c08e.png",
+      "original_filename": "PTH versus Serum Calcium Quadrants - Diagram.png",
+      "citations": [
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 19
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 22
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E16 RLS slides, spoken transcript, reconciled Obsidian Detailed Notes, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "PTH vs. Serum Calcium Diagnostic Quadrants",
+      "condition_overview": "Order PTH first for any abnormal calcium and interpret it relative to concurrent Ca²⁺: a normal PTH in hypercalcemia is inappropriately normal (parathyroid-mediated)."
+    },
+    {
+      "question_id": "q-e16-hypercalcemia-ecg-mimic",
+      "source_id": "s-ec020cc837e4df0a1483",
+      "source_group_id": "g-c5aa91fd004f11cb09fa",
+      "variant_id": "v-1bca22c6d75247c000ce",
+      "collection": "E16",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "ECG Recognition & Acute Hypercalcemia",
+      "tested_concept": "Shortened QT interval, ST elevation mimicking MI, and J (Osborn) waves in severe hypercalcemia",
+      "stem": "A 66-year-old man hospitalized with metastatic lung cancer becomes confused and dehydrated with a corrected serum Ca²⁺ of 14.8 mg/dL. His ECG complex is shown. Which ECG pattern is depicted, and what critical clinical pitfall must the team recognize?",
+      "options": [
+        "Shortened QT with ST elevation and J wave; can mimic acute myocardial infarction",
+        "Prolonged QT with flat ST segment; requires immediate IV calcium gluconate",
+        "Delta wave with short PR interval; indicates hypomagnesemic tetany",
+        "Global low voltage with electrical alternans; confirms mild FHH"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The waveform shows classic severe hypercalcemia findings: a markedly shortened QT interval (from ST-segment shortening), ST-segment elevation, widened/biphasic T wave, and a J (Osborn) deflection at the QRS–ST junction. Step 2. Because ST-T abnormalities in hypercalcemia can closely mimic acute myocardial infarction (STEMI), clinicians must evaluate the shortened QT interval, lead distribution, and cardiac biomarkers while treating severe hypercalcemia with IV isotonic saline, calcitonin (24–48 h bridge), and an IV bisphosphonate (e.g., zoledronic acid).",
+      "choice_rationales": [
+        "Correct. Hypercalcemia shortens the ST segment/QT interval and can produce ST elevation and J (Osborn) waves that mimic myocardial infarction on ECG.",
+        "Prolonged QT with a flat ST segment is the hallmark of hypocalcemia (treated with IV calcium), not hypercalcemia.",
+        "A delta wave with short PR reflects ventricular pre-excitation rather than hypercalcemia, and hypomagnesemia prolongs QT.",
+        "Low voltage with electrical alternans suggests pericardial effusion/tamponade, and FHH causes mild asymptomatic hypercalcemia (<11 mg/dL) rather than 14.8 mg/dL."
+      ],
+      "visual_clues": [
+        "Very short ST segment pulling the T wave right up against the QRS (shortened QT interval)",
+        "Positive notch (J / Osborn wave) at the junction of the QRS complex and elevated ST segment",
+        "Widened, biphasic T-wave morphology"
+      ],
+      "visual_target": "Shortened QT interval, ST elevation, and J (Osborn) wave mimicking myocardial infarction in severe hypercalcemia",
+      "joint_panels": [],
+      "image": "assets/display/e16-hypercalcemia-ecg-a42ab0baf0998227.webp",
+      "zoom_image": "assets/zoom/e16-hypercalcemia-ecg-a42ab0baf0998227.webp",
+      "original_image": "assets/originals/a42ab0baf0998227.png",
+      "original_filename": "Hypercalcemia ECG Changes - EKG.png",
+      "citations": [
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 20
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 21
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 25
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E16 RLS slides, spoken transcript, reconciled Obsidian Detailed Notes, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Hypercalcemia ECG — Short QT & MI Mimic",
+      "condition_overview": "Severe hypercalcemia (>14 mg/dL) shortens the QT interval, can mimic STEMI via ST-T/J-wave changes, and is treated with IV saline, calcitonin, and IV bisphosphonate."
+    },
+    {
+      "question_id": "q-e16-albumin-corrected-calcium-calc",
+      "source_group_id": "g-586242cbcad363965195",
+      "collection": "E16",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Quantitative Lab Interpretation",
+      "tested_concept": "Albumin correction formula (Measured Ca + 0.8 × (4.0 − Albumin)), pseudohypocalcemia, and direct ionized Ca²⁺ in myeloma/protein disorders",
+      "stem": "A 68-year-old man with chronic cirrhosis and malnutrition has a routine total serum calcium of 7.6 mg/dL and a serum albumin of 2.0 g/dL. He is completely asymptomatic with a normal ECG. Using the standard albumin correction formula, what is his corrected calcium and best interpretation?",
+      "options": [
+        "6.0 mg/dL; severe hypocalcemia requiring immediate IV calcium infusion",
+        "8.4 mg/dL; mild true hypocalcemia from acute vitamin D toxicity",
+        "9.2 mg/dL; pseudohypocalcemia from reduced albumin-bound fraction",
+        "10.8 mg/dL; pseudohypercalcemia from abnormal myeloma globulin binding"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Always order albumin with serum calcium and calculate Corrected Ca = Measured Ca + 0.8 × (4.0 − Albumin) = 7.6 + 0.8 × (4.0 − 2.0) = 7.6 + 1.6 = 9.2 mg/dL. Step 2. Because roughly 41% of total calcium is protein-bound (chiefly albumin) and only the ~50% ionized fraction is biologically active, hypoalbuminemia lowers total calcium without reducing active ionized calcium (pseudohypocalcemia). When protein levels or blood pH are markedly abnormal—or in multiple myeloma with globulin binding—direct ionized calcium is preferred.",
+      "choice_rationales": [
+        "6.0 mg/dL comes from subtracting 1.6 mg/dL instead of adding 0.8 × (4.0 − 2.0); low albumin lowers measured total calcium, so the correction adds upward.",
+        "8.4 mg/dL adds only 0.8 mg/dL (as if albumin were 3.0 g/dL rather than 2.0 g/dL), and vitamin D toxicity causes hypercalcemia rather than hypocalcemia.",
+        "Correct. 7.6 + 0.8 × (4.0 − 2.0) = 9.2 mg/dL (normal), confirming pseudohypocalcemia due to hypoalbuminemia with preserved biologically active ionized Ca²⁺.",
+        "10.8 mg/dL over-corrects by doubling the factor, and myeloma globulin binding raises measured total calcium rather than lowering it."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 6
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 8
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E16 RLS slides, spoken transcript, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Albumin-Corrected Calcium & Pseudohypocalcemia",
+      "condition_overview": "Always report corrected calcium = Measured Ca + 0.8 × (4.0 − Albumin); hypoalbuminemia causes pseudohypocalcemia, while direct ionized Ca²⁺ is preferred with severe protein or pH derangements."
+    },
+    {
+      "question_id": "q-e16-magnesium-dual-effect-hypocalcemia",
+      "source_group_id": "g-32d6e6bad2f3d610c30b",
+      "collection": "E16",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Electrolyte & Receptor Mechanism",
+      "tested_concept": "Both severe hypomagnesemia (impairing PTH secretion & peripheral action) and hypermagnesemia (activating CaSR) cause hypocalcemia",
+      "stem": "Patient 1 has chronic alcohol use with refractory hypocalcemia and severe hypomagnesemia, whereas Patient 2 is receiving high-dose IV magnesium sulfate for preeclampsia and develops acute hypocalcemia. How do both magnesium extremes lower serum calcium?",
+      "options": [
+        "Low Mg²⁺ blocks PTH release/action; high Mg²⁺ activates CaSR to suppress PTH",
+        "Low Mg²⁺ activates CaSR directly; high Mg²⁺ destroys renal 1α-hydroxylase",
+        "Low Mg²⁺ chelates ionized Ca²⁺ in plasma; high Mg²⁺ causes hungry bones",
+        "Low Mg²⁺ stimulates excess calcitonin; high Mg²⁺ blocks gut VDR binding"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Severe hypomagnesemia (e.g., chronic alcohol use, malabsorption, diuretics, aminoglycosides) impairs both parathyroid PTH secretion and peripheral tissue responsiveness to PTH, keeping hypocalcemia refractory until Mg²⁺ is repleted. Step 2. Conversely, marked hypermagnesemia (such as IV MgSO₄ for preeclampsia) activates parathyroid CaSR, falsely signaling elevated Ca²⁺ and suppressing PTH release—which is why serum Mg²⁺ must be checked in hypocalcemia.",
+      "choice_rationales": [
+        "Correct. Both magnesium extremes lower PTH-mediated calcium maintenance: hypomagnesemia impairs PTH secretion and end-organ responsiveness, while hypermagnesemia activates CaSR to inhibit PTH release.",
+        "This reverses CaSR pharmacology: excess Mg²⁺ (not low Mg²⁺) activates the calcium-sensing receptor to suppress PTH.",
+        "Plasma calcium chelation occurs with citrate during massive blood transfusion (not hypomagnesemia), and hungry bone syndrome follows parathyroidectomy or rickets repair.",
+        "Neither hypomagnesemia nor hypermagnesemia acts primarily through calcitonin excess or VDR blockade; both disrupt the parathyroid PTH axis."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 9
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 15
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E16 RLS slides, spoken transcript, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Hypomagnesemia vs. Hypermagnesemia in Hypocalcemia",
+      "condition_overview": "Always check serum Mg²⁺ in hypocalcemia: severe hypomagnesemia causes refractory hypocalcemia until replaced, while hypermagnesemia suppresses PTH via CaSR."
+    },
+    {
+      "question_id": "q-e16-aps1-ham-calcitriol-rx",
+      "source_group_id": "g-ace36ac2c9f72476bc57",
+      "collection": "E16",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Syndromic Diagnosis & Therapy",
+      "tested_concept": "APS-1 (AIRE mutation, HAM triad: hypoparathyroidism, adrenal insufficiency, mucocutaneous candidiasis) and calcitriol replacement",
+      "stem": "A 14-year-old girl with recurrent oral thrush and nail candidiasis is evaluated for fatigue, hyperpigmentation, chronic hypocalcemia (7.8 mg/dL), hyperphosphatemia, and low intact PTH. Which genetic syndrome explains her presentation, and why is oral calcitriol preferred over cholecalciferol alone?",
+      "options": [
+        "DiGeorge syndrome; oral cholecalciferol cannot be absorbed without thymus",
+        "HDR (GATA3) syndrome; high serum PO₄³⁻ directly chelates oral vitamin D₃",
+        "Albright osteodystrophy; excess PTH rapidly degrades hepatic 25-OH-D",
+        "APS-1 (AIRE mutation); deficient PTH impairs renal 1α-hydroxylase activation"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. The classic HAM triad—Hypoparathyroidism, Adrenal insufficiency (fatigue/hyperpigmentation), and Mucocutaneous candidiasis—identifies autoimmune polyendocrine syndrome type 1 (APS-1), caused by AIRE gene mutations impairing immune tolerance. Step 2. Because PTH is required to stimulate renal 1α-hydroxylase (converting 25-OH-D to active calcitriol), chronic hypoparathyroidism (and severe CKD) requires active calcitriol (1,25-(OH)₂D) plus oral calcium to bypass impaired renal activation.",
+      "choice_rationales": [
+        "DiGeorge syndrome causes congenital hypoparathyroidism with thymic aplasia/cardiac defects rather than the autoimmune HAM triad with adrenal insufficiency.",
+        "HDR (Barakat) syndrome from GATA3 mutations causes hypoparathyroidism, deafness, and renal anomalies rather than adrenal insufficiency and candidiasis.",
+        "Albright hereditary osteodystrophy causes PTH resistance (high PTH, not low PTH) rather than autoimmune mucocutaneous candidiasis and adrenal insufficiency.",
+        "Correct. APS-1 (AIRE mutation) presents with the HAM triad, and oral calcitriol bypasses the PTH-dependent renal 1α-hydroxylase activation block to restore gut Ca²⁺ absorption."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 15
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 16
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E16 RLS slides, spoken transcript, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "APS-1 (HAM Triad) & Calcitriol Therapy",
+      "condition_overview": "APS-1 (AIRE gene) causes Hypoparathyroidism, Adrenal insufficiency, and Mucocutaneous candidiasis; hypoparathyroidism and CKD require calcitriol to bypass impaired 1α-hydroxylase."
+    },
+    {
+      "question_id": "q-e16-fhh-vs-phpt-casr-surgery",
+      "source_group_id": "g-fc08039d7303ab676ee8",
+      "collection": "E16",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Differential Diagnosis & Surgical Contraindication",
+      "tested_concept": "Familial hypocalciuric hypercalcemia (inactivating CaSR mutation, low 24-h urine Ca²⁺ / clearance ratio, no surgery) vs. PHPT",
+      "stem": "An asymptomatic 27-year-old man has mild hypercalcemia (10.9 mg/dL) on two occasions 3 weeks apart and a mildly elevated PTH. His father and sister also have mild longstanding hypercalcemia without kidney stones. A 24-hour urine collection shows markedly low urinary calcium excretion and a low calcium-to-creatinine clearance ratio. What is the mechanism and recommended management?",
+      "options": [
+        "Parathyroid adenoma (PHPT); proceed with urgent parathyroidectomy",
+        "Extrarenal macrophage 1α-hydroxylase; start prednisone 20–40 mg/day",
+        "Activating CaSR mutation (FHH); start lifelong calcitriol and calcium",
+        "Inactivating CaSR mutation (FHH); reassure and avoid parathyroid surgery"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Young onset (<30), family history, mild asymptomatic hypercalcemia (<11 mg/dL), normal/mildly elevated PTH, and LOW 24-hour urine calcium / low calcium-to-creatinine clearance ratio establish familial hypocalciuric hypercalcemia (FHH), most often from autosomal-dominant inactivating CaSR variants (FHH1). Step 2. Because the defective CaSR causes both parathyroid chief cells and renal TAL/DCT tubules to sense serum calcium as too low, parathyroidectomy fails to cure it and is contraindicated—rule out FHH before surgery and manage with reassurance alone.",
+      "choice_rationales": [
+        "Primary hyperparathyroidism typically causes normal-to-high urinary calcium excretion (predisposing to nephrolithiasis); sending an FHH patient to parathyroidectomy is a major clinical error.",
+        "Extrarenal macrophage 1α-hydroxylase (granulomatous disease/lymphoma) produces suppressed PTH and responds to prednisone, not nonsuppressed PTH with familial hypocalciuria.",
+        "Activating CaSR mutations make parathyroid cells overly sensitive to Ca²⁺ and cause hypocalcemia with suppressed PTH—the exact opposite of FHH.",
+        "Correct. Inactivating CaSR variants reset both parathyroid PTH secretion and renal calcium conservation upward; FHH is benign, typically untreated, and must be excluded before parathyroid surgery."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 22
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 23
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 25
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 26
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E16 RLS slides, spoken transcript, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Familial Hypocalciuric Hypercalcemia (FHH) vs. PHPT",
+      "condition_overview": "Always check 24-hour urine Ca²⁺ and Ca/Cr clearance ratio to rule out autosomal-dominant FHH (inactivating CaSR) before referring mild PTH-mediated hypercalcemia for surgery."
+    },
+    {
+      "question_id": "q-e16-malignancy-pthrp-vs-granulomatous",
+      "source_group_id": "g-e6c24c573bded36a8041",
+      "collection": "E16",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Workup Sequence & Disease-Specific Therapy",
+      "tested_concept": "Hypercalcemia of malignancy (PTH first before PTHrP; 80% PTHrP, 20% osteolysis) vs. granulomatous extrarenal calcitriol (prednisone) and acute saline/calcitonin/bisphosphonate therapy",
+      "stem": "A 54-year-old woman with pulmonary sarcoidosis develops hypercalcemia (12.6 mg/dL) with a suppressed intact PTH and elevated serum 1,25-(OH)₂D (calcitriol). Which mechanism explains her hypercalcemia, and which disease-specific therapy directly targets it?",
+      "options": [
+        "Tumor PTHrP secretion; order PTHrP first and start thiazide diuretics",
+        "Activated macrophage 1α-hydroxylase; low-calcium diet and prednisone",
+        "Autonomous parathyroid chief cells; eliminate dietary calcium completely",
+        "Excess calcium carbonate intake; IV calcitonin then parathyroidectomy"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Once suppressed PTH confirms non-parathyroid-mediated hypercalcemia (always check PTH before ordering PTHrP), elevated calcitriol in sarcoidosis or lymphoma reflects extrarenal 1α-hydroxylase activity in activated macrophages escaping normal PTH control. Step 2. Glucocorticoids (prednisone 20–40 mg/day) plus a low-calcium diet directly suppress macrophage calcitriol synthesis—distinct from severe malignancy hypercalcemia (80% PTHrP, 20% osteolysis, treated acutely with IV saline, calcitonin bridge for 24–48 h, and IV bisphosphonate).",
+      "choice_rationales": [
+        "PTHrP accounts for ~80% of hypercalcemia of malignancy (not sarcoidosis with high calcitriol), PTH must be measured before PTHrP, and thiazides worsen hypercalcemia by increasing renal Ca²⁺ reabsorption.",
+        "Correct. Activated macrophages in granulomatous disease (and some lymphomas) autonomously convert 25-OH-D to calcitriol; prednisone (20–40 mg/day) and a low-calcium diet suppress this extrarenal activation.",
+        "Suppressed PTH excludes autonomous parathyroid disease, and completely eliminating dietary calcium can paradoxically stimulate PTH.",
+        "Excess calcium carbonate causes milk-alkali syndrome (hypercalcemia, metabolic alkalosis, AKI) rather than elevated macrophage calcitriol, and parathyroidectomy has no role in suppressed-PTH hypercalcemia."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 23
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 24
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 25
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 26
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E16 RLS slides, spoken transcript, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Granulomatous vs. Malignancy Hypercalcemia",
+      "condition_overview": "Suppressed PTH distinguishes non-parathyroid hypercalcemia: measure PTH before PTHrP (~80% of malignancy), treat macrophage calcitriol with prednisone, and treat severe hypercalcemia with saline, calcitonin, and IV bisphosphonate."
+    },
+    {
+      "question_id": "q-e16-tumor-lysis-hypocalcemia-caution",
+      "source_group_id": "g-a34b759e60e1c6b9b74a",
+      "collection": "E16",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Oncologic Emergency & Electrolyte Safety",
+      "tested_concept": "Tumor lysis syndrome (hyperkalemia, hyperphosphatemia, hypocalcemia, hyperuricemia) and avoiding calcium infusion for asymptomatic hypocalcemia",
+      "stem": "Two days after initiating chemotherapy for high-grade lymphoma, a 49-year-old man develops acute kidney injury, K⁺ 6.3 mEq/L, PO₄³⁻ 8.9 mg/dL, uric acid 13.4 mg/dL, and corrected Ca²⁺ 7.9 mg/dL with no tetany and a normal QT interval. Why should exogenous calcium generally be withheld here?",
+      "options": [
+        "Exogenous calcium activates CaSR and causes severe rebound hypercalcemia",
+        "Chemotherapy permanently blocks intestinal VDR and intravenous Ca²⁺ uptake",
+        "Extra calcium binds excess phosphate and worsens tissue Ca-PO₄ precipitation",
+        "Hyperkalemia protects against arrhythmias by shortening the QT interval"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Rapid lysis of malignant cells releases intracellular K⁺, PO₄³⁻, and nucleic acids (uric acid), producing tumor lysis syndrome—where excess serum phosphate binds circulating Ca²⁺ to cause secondary hypocalcemia alongside AKI and arrhythmia risk. Step 2. When hypocalcemia in tumor lysis syndrome is asymptomatic (no tetany or QT prolongation), exogenous calcium is generally avoided because raising Ca²⁺ in the setting of severe hyperphosphatemia accelerates calcium-phosphate precipitation in kidneys and tissues.",
+      "choice_rationales": [
+        "Activating CaSR suppresses PTH rather than causing rebound hypercalcemia, and the acute hazard in tumor lysis syndrome is calcium-phosphate crystal precipitation.",
+        "Intravenous calcium enters the bloodstream directly (bypassing intestinal VDR), so absorption blockade is not the reason to withhold it.",
+        "Correct. In tumor lysis syndrome with marked hyperphosphatemia, administering calcium for asymptomatic hypocalcemia promotes calcium-phosphate deposition and worsens acute kidney injury.",
+        "Hyperkalemia combined with hypocalcemia increases (rather than protects against) the risk of fatal cardiac arrhythmias."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 17
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E16 RLS slides, spoken transcript, and reconciled Obsidian Detailed Notes.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Tumor Lysis Syndrome — Secondary Hypocalcemia",
+      "condition_overview": "Tumor lysis syndrome causes hyperkalemia, hyperphosphatemia, hyperuricemia, and secondary hypocalcemia; avoid correcting asymptomatic hypocalcemia to prevent calcium-phosphate precipitation."
+    },
+    {
       "question_id": "q-ex1-adrenal-dual-embryology",
       "source_id": "s-3ab627792e48107e2101",
       "source_group_id": "g-3ab627792e48107e2101",
