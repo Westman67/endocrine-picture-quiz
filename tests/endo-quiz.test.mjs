@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { empty, filtered, session, see, answer, override, totals, canReveal, validateImport, ordered, caseSession, allCasesSession, combinedSession, CONTENT_CATEGORIES } from '../engine.js';
 import { BANKS, CLINICAL_CASES, PHARMACOLOGY, COMBINED, NOTEBOOK, STUDY_SECTIONS, resolveBankConfig } from '../bank-config.js';
-import { DEFAULT_NOTEBOOK_URL, DEFAULT_PROMPTS, DEFAULT_DECKS, buildJsonImportPrompt, parseNotebookQuizInput, toAppQuestions } from '../notebook.js';
+import { normalizeNotebookDecks, flattenNotebookDecks } from '../notebook.js';
 
 const base = path.resolve(import.meta.dirname, '..');
 const physBankPayload = JSON.parse(fs.readFileSync(path.join(base, 'data/physiology/question-bank.json'), 'utf8'));
@@ -266,103 +266,35 @@ test('combinedSession keeps every multi-question clinical case contiguous and ne
     }
 });
 
-test('NotebookLM Hub parses fenced JSON and plain-text MCQs into engine-compatible questions', () => {
-    assert.equal(DEFAULT_NOTEBOOK_URL, 'https://notebooklm.link.google/xMisacWgpUIP');
-    assert.equal(DEFAULT_PROMPTS.length, 12, `expected 12 pre-loaded NotebookLM prompts, got ${DEFAULT_PROMPTS.length}`);
-    for (const code of ['EE1', 'EE2', 'EE3', 'EE4', 'EE5', 'EE6', 'EE7', 'EE8', 'EE9']) {
-        assert.ok(DEFAULT_PROMPTS.some(pr => pr.lecture === code && pr.prompt.length > 5000), `missing full Studio prompt for ${code}`);
+test('Built-in Notebook decks load cleanly from data/notebook/decks.json with full engine & quality integrity', () => {
+    const rawPayload = JSON.parse(fs.readFileSync(path.join(base, 'data/notebook/decks.json'), 'utf8'));
+    assert.equal(rawPayload.schema_version, 1);
+    const decks = normalizeNotebookDecks(rawPayload);
+    assert.ok(decks.length >= 2, `expected at least 2 built-in Notebook decks, got ${decks.length}`);
+    const deckIds = new Set(decks.map(d => d.id));
+    assert.equal(deckIds.size, decks.length, 'duplicate Notebook deck id found');
+    const builtInQs = flattenNotebookDecks(decks);
+    assert.ok(builtInQs.length >= 30, `expected at least 30 built-in Notebook questions, got ${builtInQs.length}`);
+    validateBankIntegrity(builtInQs, [], 'notebook-builtin');
+
+    // Enforce option-length parity across built-in Notebook decks too
+    let longest = 0, flagged = 0;
+    for (const q of builtInQs) {
+        const correctLen = q.options[q.correct_index].length;
+        const maxOther = Math.max(...q.options.filter((_, idx) => idx !== q.correct_index).map(o => o.length));
+        if (correctLen > maxOther) longest++;
+        if (correctLen >= maxOther * 1.2 && correctLen - maxOther >= 10) flagged++;
     }
-    assert.equal(DEFAULT_PROMPTS.filter(pr => pr.group === 'cumulative').length, 3);
-    const wrapped = buildJsonImportPrompt(DEFAULT_PROMPTS[0].prompt, 12);
-    assert.match(wrapped, /generate 12 nonoverlapping/i);
-    assert.match(wrapped, /choice_rationales/);
+    assert.ok(longest / builtInQs.length <= 0.45, `notebook correct-longest too high: ${longest}/${builtInQs.length}`);
+    assert.ok(flagged / builtInQs.length <= 0.03, `notebook length-flagged too high: ${flagged}/${builtInQs.length}`);
 
-    const fencedJson = 'Here are your questions:\n```json\n' + JSON.stringify([
-        {
-            stem: 'A 3-year-old child with familial AVP deficiency undergoes hypertonic saline copeptin testing. Which result confirms central AVP deficiency?',
-            options: ['Baseline copeptin >21.4 pmol/L', 'Stimulated copeptin <4.9 pmol/L', 'Stimulated copeptin >4.9 pmol/L', 'Unchanged serum osmolality <270 mOsm/kg'],
-            correct_index: 1,
-            explanation: 'Step 1. Hypertonic saline raises serum Na+ >150 mmol/L to maximally stimulate AVP/copeptin. Step 2. Stimulated copeptin <4.9 pmol/L confirms AVP deficiency.',
-            choice_rationales: [
-                'Baseline copeptin >21.4 pmol/L diagnoses nephrogenic AVP resistance without stimulation.',
-                'Correct: stimulated copeptin below 4.9 pmol/L confirms central AVP deficiency.',
-                'Stimulated copeptin >4.9 pmol/L indicates primary polydipsia with intact neurohypophysis.',
-                'Hypertonic saline raises serum osmolality above 300 mOsm/kg rather than keeping it <270.',
-            ],
-            tested_concept: 'Copeptin diagnostic thresholds',
-            study_skill: 'interpretation',
-        },
-    ]) + '\n```';
-    const jsonRes = parseNotebookQuizInput(fencedJson);
-    assert.equal(jsonRes.format, 'json');
-    assert.equal(jsonRes.questions.length, 1);
-
-    const plainText = `
-1. Which modification converts native vasopressin into desmopressin (DDAVP) with selective V2 agonism?
-A) Replacing L-Arg8 with D-Arg8
-B) Adding a C-terminal disulfide bridge
-C) Removing the proline at position 7
-D) Substituting phenylalanine at position 1
-Answer: A
-Explanation: Substituting D-Arg8 confers selective V2 agonism while Cys1 deamination extends half-life to ~12 hours.
-`;
-    const textRes = parseNotebookQuizInput(plainText);
-    assert.equal(textRes.format, 'text');
-    assert.equal(textRes.questions.length, 1);
-    assert.equal(textRes.questions[0].correct_index, 0);
-
-    const appQs = toAppQuestions([...jsonRes.questions, ...textRes.questions], { deckId: 'test1', title: 'E7 Notebook Set', collection: 'E7' });
-    assert.equal(appQs.length, 2);
+    // Verify full quiz session + scoring + progress round-trip on normalized Notebook questions
     const p = empty();
-    const s = session(appQs, 'learn', 'all');
-    const q0 = appQs.find(q => q.question_id === s.items[0].id);
+    const s = session(builtInQs, 'learn', '10');
+    assert.equal(s.items.length, 10);
+    const q0 = builtInQs.find(q => q.question_id === s.items[0].id);
     s.items[0].draft = q0.correct_index;
     assert.ok(answer(p, q0, s.items[0]));
     p.session = s;
-    assert.deepEqual(validateImport(JSON.parse(JSON.stringify(p)), appQs), p);
-    assert.throws(() => parseNotebookQuizInput('   '), /Paste NotebookLM/);
-
-    // NotebookLM real-world quirks: leading "json\n", inline [1]/[1, 2] citation markers, trailing commas, truncated tail, and answerOptions/isCorrect objects
-    const noisyNotebookJson = `json
-[
-  {
-    "stem": "Which receptor mediates apical AQP2 insertion in collecting duct principal cells?",
-    "options": ["V1a receptor", "V2 receptor", "V3 receptor", "Oxytocin receptor",],
-    "correct_index": "1",
-    "explanation": "Step 1. Basolateral V2 receptors activate Gs/cAMP/PKA.
-Step 2. AQP2 channels insert into the apical membrane."[1, 2],
-    "choice_rationales": [
-      "V1a drives vascular smooth muscle constriction via Gq."[1],
-      "Correct: V2 activates Gs/cAMP/PKA to insert apical AQP2 channels."[2],
-      "V3 stimulates anterior pituitary ACTH release via Gq.",
-      "Oxytocin triggers myoepithelial contraction rather than AQP2 insertion.",
-    ],
-  },
-  {
-    "question": "Truncated second item that never finished`;
-    const repaired = parseNotebookQuizInput(noisyNotebookJson);
-    assert.equal(repaired.format, 'json');
-    assert.equal(repaired.questions.length, 1);
-    assert.equal(repaired.questions[0].correct_index, 1);
-
-    const nativeObjJson = JSON.stringify({
-        questions: [{
-            question: 'Which enzyme converts T4 to T3 in peripheral tissues?',
-            answerOptions: [
-                { text: 'Thyroid peroxidase', isCorrect: false, rationale: 'TPO iodinates thyroglobulin inside follicular colloid.' },
-                { text: 'Type II deiodinase', isCorrect: true, rationale: 'Type II deiodinase removes outer-ring iodine from T4 to form active T3.' },
-                { text: 'Aromatase', isCorrect: false, rationale: 'Aromatase converts androgens into estrogens in adipose and gonads.' },
-                { text: 'PNMT', isCorrect: false, rationale: 'PNMT methylates norepinephrine into epinephrine in the adrenal medulla.' },
-            ],
-        }],
-    });
-    const nativeParsed = parseNotebookQuizInput(nativeObjJson);
-    assert.equal(nativeParsed.questions.length, 1);
-    assert.equal(nativeParsed.questions[0].correct_index, 1);
-    assert.throws(() => parseNotebookQuizInput(wrapped), /looks like a NotebookLM prompt/i);
-
-    assert.equal(DEFAULT_DECKS.length, 2, 'expected 2 built-in EE1-EE9 NotebookLM decks');
-    const builtInQs = DEFAULT_DECKS.flatMap(d => d.questions);
-    assert.equal(builtInQs.length, 30, `expected 30 built-in cross-lecture questions, got ${builtInQs.length}`);
-    validateBankIntegrity(builtInQs, [], 'notebook-builtin');
+    assert.deepEqual(validateImport(JSON.parse(JSON.stringify(p)), builtInQs), p);
 });

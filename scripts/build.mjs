@@ -8,7 +8,7 @@ import {promisify} from 'node:util';
 const root = path.resolve(import.meta.dirname, '..');
 const out = path.resolve(process.env.DIST_DIR || path.join(root, 'dist'));
 const runtime = ['index.html', 'app.js', 'engine.js', 'bank-config.js', 'notebook.js', 'progress-migration.js', 'styles.css', 'sw.js', 'manifest.webmanifest', 'icon.svg'];
-const dataNames = ['question-bank.json', 'source-manifest.json', 'coverage.json', 'flag-remediation.json'];
+const dataNames = ['question-bank.json', 'source-manifest.json', 'coverage.json', 'flag-remediation.json', 'decks.json'];
 const sectionIds = ['physiology', 'pathology', 'pharmacology', 'clinical-cases'];
 const assetPath = /^assets\/(?:originals|display|zoom)\/[a-z0-9]+(?:-[a-z0-9-]+)?\.(?:png|webp)$/;
 const maxImageBytes = 1024 * 1024;
@@ -75,6 +75,9 @@ for (const folder of ['data', ...fs.readdirSync(path.join(root, 'data'), {withFi
                 sectionCounts[sec] = n;
                 totalQuestions += n;
             }
+        } else if (name === 'decks.json' && folder === 'data/notebook') {
+            const decks = Array.isArray(raw.decks) ? raw.decks : [];
+            sectionCounts.notebook = decks.reduce((sum, d) => sum + (Array.isArray(d.questions) ? d.questions.length : 0), 0);
         }
         const published = JSON.parse(JSON.stringify(raw, (_key, value) => typeof value === 'string' ? publishPath(value) : value));
         data.set(relative, published);

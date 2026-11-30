@@ -1,7 +1,7 @@
 import {LEGACY_KEY,SUPPLEMENTARY_KEY,splitLegacyProgress,mergeSupplementaryProgress} from './progress-migration.js';
 import {empty,filtered,session,item,ordered,see,answer,override,totals,canReveal,validateImport,reconcileFlags,defaultSettings,normalizeSettings,sessionSize,sortLectureIds,caseSession,allCasesSession,combinedSession,CONTENT_CATEGORIES,STUDY_SKILLS,FILTER_KINDS,normalizeFilterList,effectiveFilters,studySkillStats,distinctClues} from './engine.js';
 import {BANKS,PHARMACOLOGY,STUDY_SECTIONS,CLINICAL_CASES,COMBINED,NOTEBOOK,resolveBankConfig} from './bank-config.js';
-import {DEFAULT_NOTEBOOK_URL,DEFAULT_PROTOCOL_DOC_URL,NOTEBOOK_STORAGE,DEFAULT_PROMPTS,DEFAULT_DECKS,PROMPT_ARCHITECT_TEMPLATE,buildJsonImportPrompt,parseNotebookQuizInput,toAppQuestions} from './notebook.js';
+import {normalizeNotebookDecks,flattenNotebookDecks} from './notebook.js';
 const query=new URLSearchParams(window.location.search);
 const CONFIG=resolveBankConfig(window.location.search);
 const thirdPartyLink=CONFIG.id==='pathology'&&(query.get('bank')==='supplementary'||query.get('origin')==='third_party');
@@ -104,68 +104,6 @@ if(typeof IntersectionObserver!=='undefined'&&!(typeof CSS!=='undefined'&&CSS.su
 }
 if(caseMode)$('#home').textContent='Cases';
 if(notebookMode){$('#home').textContent='Notebook';const rev=$('#review');if(rev)rev.hidden=true;}
-
-// Modern copy-button handler using Invoker Commands with progressive click fallback
-const copyTimers=new WeakMap();
-let lastCopyAnnouncement='';
-function legacyCopy(text){
-    const previousFocus=document.activeElement;
-    const field=Object.assign(document.createElement('textarea'),{value:text});
-    field.setAttribute('readonly','');
-    field.style.cssText='position:fixed;inset-block-start:0;opacity:0';
-    document.body.append(field);
-    field.select();
-    try{return document.execCommand('copy');}
-    finally{field.remove();previousFocus?.focus({preventScroll:true});}
-}
-function reportCopy(button,ok){
-    const tip=button.nextElementSibling;
-    clearTimeout(copyTimers.get(button));
-    button.removeAttribute('data-copied');
-    button.removeAttribute('data-failed');
-    let message=ok?'Copied':'Copy failed';
-    if(message===lastCopyAnnouncement)message+='\u00A0';
-    lastCopyAnnouncement=message;
-    if(tip)tip.textContent='';
-    void button.offsetWidth;
-    button.setAttribute(ok?'data-copied':'data-failed','');
-    requestAnimationFrame(()=>{if(tip)tip.textContent=message;});
-    copyTimers.set(button,setTimeout(()=>{
-        button.removeAttribute('data-copied');
-        button.removeAttribute('data-failed');
-        if(tip)tip.textContent='';
-    },2200));
-}
-async function copyFromTarget(button,target){
-    const text=(target.matches('input, textarea')?target.value:(target.textContent||'')).trim();
-    if(!text)return;
-    try{
-        if(navigator.clipboard?.writeText){
-            await navigator.clipboard.writeText(text);
-        }else if(!legacyCopy(text)){
-            throw Error('Copy failed');
-        }
-        reportCopy(button,true);
-    }catch{
-        try{
-            if(legacyCopy(text))reportCopy(button,true);
-            else reportCopy(button,false);
-        }catch{reportCopy(button,false);}
-    }
-}
-if('CommandEvent' in window){
-    document.addEventListener('command',event=>{
-        if(event.command==='--copy'&&event.source&&event.target)copyFromTarget(event.source,event.target);
-    },true);
-}else{
-    document.addEventListener('click',event=>{
-        if(event.defaultPrevented)return;
-        const button=event.target.closest('button[command="--copy"]');
-        if(!button)return;
-        const target=document.getElementById(button.getAttribute('commandfor'));
-        if(target)copyFromTarget(button,target);
-    });
-}
 function toast(t){$('#toast').textContent=t;$('#toast').style.display='block';clearTimeout(timer);timer=setTimeout(()=>$('#toast').style.display='none',4500);}
 function save(){if(storageLocked)return;try{localStorage.setItem(KEY,JSON.stringify(p));}catch{toast('Progress could not be saved. Export it before leaving.');}}
 function saveSettings(){try{localStorage.setItem(PREF_KEY,JSON.stringify({schema_version:1,...settings}));}catch{toast('Menu preferences could not be saved.');}}
@@ -569,259 +507,69 @@ function combinedHome() {
     });
 }
 
-let notebookDecks=[],notebookCustomPrompts=[],notebookUrl=DEFAULT_NOTEBOOK_URL,notebookUrlEditing=false,notebookPromptCount=10,notebookPromptFilter='all';
-function loadNotebookState(){
-    try{const d=JSON.parse(localStorage.getItem(NOTEBOOK_STORAGE.decks)||'[]');notebookDecks=Array.isArray(d)?d:[];}catch{notebookDecks=[];}
-    try{const cp=JSON.parse(localStorage.getItem(NOTEBOOK_STORAGE.prompts)||'[]');notebookCustomPrompts=Array.isArray(cp)?cp:[];}catch{notebookCustomPrompts=[];}
-    try{const u=localStorage.getItem(NOTEBOOK_STORAGE.url);if(u&&/^https?:\/\//i.test(u.trim()))notebookUrl=u.trim();}catch{}
-}
-function saveNotebookDecks(){try{localStorage.setItem(NOTEBOOK_STORAGE.decks,JSON.stringify(notebookDecks));}catch{toast('Notebook decks could not be saved locally.');}}
-function saveNotebookPrompts(){try{localStorage.setItem(NOTEBOOK_STORAGE.prompts,JSON.stringify(notebookCustomPrompts));}catch{toast('Custom prompts could not be saved locally.');}}
-function allNotebookDecks(){return [...notebookDecks,...DEFAULT_DECKS];}
-function syncNotebookBank(){
-    bank=allNotebookDecks().flatMap(deck=>Array.isArray(deck.questions)?deck.questions:[]);
-    byId=Object.fromEntries(bank.map(q=>[q.question_id,q]));
-}
+let notebookDecks=[];
 function notebookHome(){
     screen='home';
     setPageTitle('');
-    const allPrompts=[...DEFAULT_PROMPTS,...notebookCustomPrompts];
-    const shownPrompts=allPrompts.filter(pr=>{
-        if(notebookPromptFilter==='cumulative')return pr.group==='cumulative';
-        if(notebookPromptFilter==='lecture')return pr.group==='lecture';
-        if(notebookPromptFilter==='custom')return !pr.builtin;
-        return true;
-    });
-    const decks=allNotebookDecks();
+    const decks=notebookDecks;
     const totalQs=bank.length;
+    const answeredTotal=bank.filter(q=>p.questions[q.question_id]?.times_answered>0).length;
+    const missedPool=bank.filter(q=>p.questions[q.question_id]?.last_correct===false);
+    const startNotebookPool=async (pool,mode)=>{
+        if(!pool.length)return;
+        if(p.session&&!p.session.complete&&!(await confirmDialog('Start a new session?','Your scored progress is kept, but the unfinished session will be replaced.','Start session')))return;
+        p.session=session(pool,mode==='exam'?'exam':'learn','all');
+        save();resetZoom();window.scrollTo({top:0,left:0,behavior:'instant'});quiz();window.scrollTo({top:0,left:0,behavior:'instant'});
+    };
     root.innerHTML=`<section class="summary notebook-hub">
         <p class="eyebrow">${esc(CONFIG.eyebrow)}</p>
-        <h1>NotebookLM Quiz Hub</h1>
-        <p class="muted">Practice ready-to-study <strong>EE1–EE9 cross-lecture integration decks</strong> generated directly from your NotebookLM Studio prompts below, or copy any prompt into NotebookLM and import additional JSON/text quizzes offline.</p>
-        <div class="row mt">
-            <a class="button primary" href="${esc(notebookUrl)}" target="_blank" rel="noopener noreferrer">Open NotebookLM ↗</a>
-            <button type="button" id="nb-toggle-url" class="pill-btn">${notebookUrlEditing?'Close URL editor':'Change Notebook URL'}</button>
-            <a class="button" href="${esc(DEFAULT_PROTOCOL_DOC_URL)}" target="_blank" rel="noopener noreferrer">Prompt Generator Doc ↗</a>
+        <h1>Notebook Review Decks</h1>
+        <p class="muted">${esc(CONFIG.description)}</p>
+        <div class="stats mt">
+            <div class="card stat"><strong>${decks.length}</strong><span>${decks.length===1?'Built-in deck':'Built-in decks'}</span></div>
+            <div class="card stat"><strong>${totalQs}</strong><span>${totalQs===1?'Question':'Questions'}</span></div>
+            <div class="card stat"><strong>${answeredTotal}/${totalQs}</strong><span>Answered</span></div>
         </div>
-        ${notebookUrlEditing?`<div class="card mt"><label for="nb-url-input">NotebookLM share URL</label><div class="row"><input id="nb-url-input" type="url" value="${esc(notebookUrl)}" placeholder="https://notebooklm.link.google/..." style="flex:1 1 280px"><button type="button" id="nb-save-url" class="primary">Save URL</button><button type="button" id="nb-reset-url">Reset default</button></div></div>`:''}
+        ${totalQs?`<div class="row mt">
+            ${p.session&&!p.session.complete?'<button type="button" id="nb-resume" class="primary">Resume saved session</button>':''}
+            <button type="button" id="nb-all-learn" class="${p.session&&!p.session.complete?'':'primary'}">Practice All · Learn (${totalQs})</button>
+            <button type="button" id="nb-all-exam">Practice All · Exam (${totalQs})</button>
+            ${missedPool.length?`<button type="button" id="nb-missed-learn" class="pill-btn">Review Missed (${missedPool.length})</button>`:''}
+        </div>`:''}
 
         <div class="card mt">
             <div class="row spread">
-                <div><h2 class="no-margin">Ready-to-Study &amp; Imported Decks</h2><p class="fine no-margin">${decks.length} ${decks.length===1?'deck':'decks'} · ${totalQs} ${totalQs===1?'question':'questions'} ready offline (${DEFAULT_DECKS.length} built-in from your EE1–EE9 prompts + ${notebookDecks.length} imported)</p></div>
-                ${p.session&&!p.session.complete?'<button type="button" id="nb-resume" class="primary">Resume saved session</button>':''}
+                <div><h2 class="no-margin">Built-In Decks</h2><p class="fine no-margin">${decks.length} ${decks.length===1?'deck':'decks'} · ${totalQs} ${totalQs===1?'question':'questions'} ready offline</p></div>
             </div>
-            <div class="nb-deck-list mt">${decks.map(deck=>{
+            ${decks.length?`<div class="nb-deck-list mt">${decks.map(deck=>{
                 const n=deck.questions.length;
                 const answered=deck.questions.filter(q=>p.questions[q.question_id]?.times_answered>0).length;
-                return `<div class="nb-deck-card">
-                    <div>
-                        <span class="tag">${esc(deck.collection||'Notebook')}</span>${deck.builtin?' <span class="tag tag-done">Built-in</span>':''}
+                const correct=deck.questions.filter(q=>p.questions[q.question_id]?.last_correct===true).length;
+                const doneTag=answered===n&&n>0?' <span class="tag tag-done">Completed</span>':'';
+                const progressText=answered?`${answered}/${n} answered · ${correct}/${answered} right on last try`:`0/${n} answered`;
+                return `<article class="nb-deck-card">
+                    <div class="nb-card-body">
+                        <span class="tag">${esc(deck.collection||'Notebook')}</span>${doneTag}
                         <h3 class="nb-card-title">${esc(deck.title)}</h3>
-                        <p class="fine no-margin">${n} ${n===1?'question':'questions'} · ${answered}/${n} answered</p>
+                        ${deck.description?`<p class="nb-card-desc">${esc(deck.description)}</p>`:''}
+                        <p class="fine no-margin">${n} ${n===1?'question':'questions'} · ${progressText}</p>
                     </div>
                     <div class="row">
                         <button type="button" class="primary" data-nb-start="${esc(deck.id)}" data-nb-mode="learn">Learn</button>
                         <button type="button" data-nb-start="${esc(deck.id)}" data-nb-mode="exam">Exam</button>
-                        <button type="button" class="pill-btn" data-nb-export="${esc(deck.id)}">Export JSON</button>
-                        ${deck.builtin?'':`<button type="button" class="pill-btn" data-nb-delete="${esc(deck.id)}">Delete</button>`}
                     </div>
-                </div>`;
-            }).join('')}</div>
-        </div>
-
-        <div class="card mt">
-            <h2 class="no-margin">Import Quiz from NotebookLM</h2>
-            <p class="fine">Accepts either <strong>JSON</strong> (from the <em>Copy JSON Import Prompt</em> button below) or <strong>plain-text numbered MCQs</strong> (<code>1. Question... A) ... Answer: B Explanation: ...</code>).</p>
-            <div class="form-grid mt">
-                <div><label for="nb-deck-title">Deck title</label><input id="nb-deck-title" type="text" placeholder="e.g., E7 Posterior Pituitary — Notebook Set 1"></div>
-                <div><label for="nb-deck-lecture">Lecture / tag</label><input id="nb-deck-lecture" type="text" value="E7" placeholder="e.g., E7, E8, Quiz 1"></div>
-            </div>
-            <label for="nb-import-raw" class="mt">Paste NotebookLM JSON or multiple-choice questions</label>
-            <textarea id="nb-import-raw" rows="8" placeholder='Paste NotebookLM JSON array or numbered A–D questions here...'></textarea>
-            <p id="nb-parse-status" class="fine mt" role="status">Paste a quiz above to validate before importing.</p>
-            <div class="row mt">
-                <button type="button" id="nb-import-learn" class="primary">Import &amp; Start Learn</button>
-                <button type="button" id="nb-import-exam">Import &amp; Start Exam</button>
-                <button type="button" id="nb-import-save" class="pill-btn">Save Deck Only</button>
-            </div>
-        </div>
-
-        <div class="card mt">
-            <div class="row spread">
-                <div><h2 class="no-margin">NotebookLM Studio Prompt Library</h2><p class="fine no-margin">All 11 Studio prompts from your Endocrine notebook (<code>EE1–EE9</code> + both 20-Q cumulative reviews) plus your reusable template. Use <strong>Copy Studio Prompt</strong> for NotebookLM Studio, or <strong>Copy JSON Import Prompt</strong> in NotebookLM Chat to paste questions straight back here.</p></div>
-                <div class="row"><label for="nb-json-count" class="no-margin">JSON Qs</label><select id="nb-json-count" style="width:auto">${[5,10,15,20].map(n=>`<option value="${n}" ${n===notebookPromptCount?'selected':''}>${n}</option>`).join('')}</select></div>
-            </div>
-            <div class="filter-pills" role="group" aria-label="Filter NotebookLM prompts">
-                ${[
-                    ['all',`All (${allPrompts.length})`],
-                    ['cumulative',`Cumulative & Template (${allPrompts.filter(x=>x.group==='cumulative').length})`],
-                    ['lecture',`EE1–EE9 Lectures (${allPrompts.filter(x=>x.group==='lecture').length})`],
-                    ...(notebookCustomPrompts.length?[['custom',`Custom (${notebookCustomPrompts.length})`]]:[]),
-                ].map(([val,label])=>`<button type="button" data-nb-pfilter="${val}" aria-pressed="${notebookPromptFilter===val}">${label}</button>`).join('')}
-            </div>
-            <div class="nb-prompt-list mt">
-                ${shownPrompts.map((pr,idx)=>{
-                    const studioId=`nb-studio-${idx}`;
-                    const jsonId=`nb-json-${idx}`;
-                    return `<article class="nb-prompt-card">
-                        <div class="row spread">
-                            <div>
-                                <span class="tag">${esc(pr.lecture||'Custom')}</span>
-                                <h3 class="nb-card-title">${esc(pr.title)}</h3>
-                                <p class="fine no-margin">${pr.source?`Source: ${esc(pr.source)}`:''}${pr.settings?` · ${esc(pr.settings)}`:''}</p>
-                            </div>
-                            <div class="row">
-                                <span class="copy-wrap">
-                                    <button type="button" class="copy-button primary" command="--copy" commandfor="${studioId}">Copy Studio Prompt</button>
-                                    <span class="copy-tip" role="status"></span>
-                                </span>
-                                <span class="copy-wrap">
-                                    <button type="button" class="copy-button" command="--copy" commandfor="${jsonId}">Copy JSON Import Prompt</button>
-                                    <span class="copy-tip" role="status"></span>
-                                </span>
-                                ${pr.builtin?'':`<button type="button" class="pill-btn" data-nb-del-prompt="${esc(pr.id)}">Remove</button>`}
-                            </div>
-                        </div>
-                        <details class="mt">
-                            <summary>View full prompt text</summary>
-                            <pre class="prompt-preview" id="${studioId}">${esc(pr.prompt)}</pre>
-                        </details>
-                        <textarea class="sr-only" tabindex="-1" readonly id="${jsonId}">${esc(buildJsonImportPrompt(pr.prompt,notebookPromptCount))}</textarea>
-                    </article>`;
-                }).join('')}
-            </div>
-
-            <details class="mt" id="nb-add-prompt-details">
-                <summary>+ Add custom lecture prompt</summary>
-                <div class="form-grid mt">
-                    <div><label for="nb-new-title">Prompt title</label><input id="nb-new-title" type="text" placeholder="e.g., E8 — Growth Hormone & Prolactin"></div>
-                    <div><label for="nb-new-lecture">Lecture code</label><input id="nb-new-lecture" type="text" placeholder="e.g., E8"></div>
-                </div>
-                <label for="nb-new-source" class="mt">Selected NotebookLM source filename (optional)</label>
-                <input id="nb-new-source" type="text" placeholder="e.g., E8 Growth Hormone and Prolactin.pdf">
-                <label for="nb-new-text" class="mt">Copy-ready Studio prompt</label>
-                <textarea id="nb-new-text" rows="6" placeholder="Paste your Objective 1..N Studio prompt here..."></textarea>
-                <div class="row mt"><button type="button" id="nb-save-prompt" class="primary">Save Prompt to Library</button></div>
-            </details>
-
-            <details class="mt">
-                <summary>Prompt-architect protocol (generate new lecture prompts in NotebookLM Chat)</summary>
-                <p class="fine">Paste this into NotebookLM Chat with a single lecture PDF selected to generate a new Objective-cluster Studio prompt following your Refined Notebook Quiz Prompt Generator protocol.</p>
-                <div class="row mt">
-                    <span class="copy-wrap">
-                        <button type="button" class="copy-button" command="--copy" commandfor="nb-architect-text">Copy Architect Protocol</button>
-                        <span class="copy-tip" role="status"></span>
-                    </span>
-                </div>
-                <pre class="prompt-preview mt" id="nb-architect-text">${esc(PROMPT_ARCHITECT_TEMPLATE)}</pre>
-            </details>
+                </article>`;
+            }).join('')}</div>`:`<p class="muted mt">No Notebook decks are loaded yet.</p>`}
         </div>
     </section>`;
 
-    bind('nb-toggle-url',()=>{notebookUrlEditing=!notebookUrlEditing;notebookHome();});
-    bind('nb-save-url',()=>{
-        const v=($('#nb-url-input')?.value||'').trim();
-        if(!/^https?:\/\//i.test(v)){toast('Enter a valid https:// NotebookLM link.');return;}
-        notebookUrl=v;
-        try{localStorage.setItem(NOTEBOOK_STORAGE.url,v);}catch{}
-        notebookUrlEditing=false;
-        notebookHome();
-        toast('NotebookLM URL saved.');
-    });
-    bind('nb-reset-url',()=>{
-        notebookUrl=DEFAULT_NOTEBOOK_URL;
-        try{localStorage.removeItem(NOTEBOOK_STORAGE.url);}catch{}
-        notebookUrlEditing=false;
-        notebookHome();
-        toast('NotebookLM URL reset to default.');
-    });
     bind('nb-resume',()=>{resetZoom();quiz();window.scrollTo({top:0,left:0,behavior:'instant'});});
-    const countSel=$('#nb-json-count');
-    if(countSel)countSel.onchange=()=>{notebookPromptCount=Number(countSel.value)||10;notebookHome();};
-    root.querySelectorAll('[data-nb-pfilter]').forEach(btn=>btn.onclick=()=>{notebookPromptFilter=btn.dataset.nbPfilter;notebookHome();});
-
-    const rawBox=$('#nb-import-raw'), statusEl=$('#nb-parse-status');
-    const previewParse=()=>{
-        const raw=rawBox?.value||'';
-        if(!raw.trim()){statusEl.textContent='Paste a quiz above to validate before importing.';return null;}
-        try{
-            const res=parseNotebookQuizInput(raw);
-            const warnNote=res.warnings.length?` (${res.warnings.length} skipped)`:'';
-            statusEl.textContent=`Ready: parsed ${res.questions.length} valid ${res.questions.length===1?'question':'questions'} (${res.format.toUpperCase()})${warnNote}.`;
-            return res;
-        }catch(err){
-            statusEl.textContent=err.message;
-            return null;
-        }
-    };
-    if(rawBox)rawBox.oninput=previewParse;
-
-    const doImport=mode=>{
-        const res=previewParse();
-        if(!res){toast(statusEl?.textContent||'Paste valid NotebookLM JSON or numbered A–D questions first.');return;}
-        const lecture=($('#nb-deck-lecture')?.value||'Notebook').trim()||'Notebook';
-        const title=($('#nb-deck-title')?.value||'').trim()||`${lecture} NotebookLM Set (${res.questions.length} Qs)`;
-        const deckId=`${Date.now().toString(36)}-${Math.random().toString(36).slice(2,6)}`;
-        const questions=toAppQuestions(res.questions,{deckId,title,collection:lecture});
-        notebookDecks.unshift({id:deckId,title,collection:lecture,created_at:new Date().toISOString(),questions});
-        saveNotebookDecks();
-        syncNotebookBank();
-        if(mode){
-            p.session=session(questions,mode,'all');
-            save();resetZoom();window.scrollTo({top:0,left:0,behavior:'instant'});quiz();window.scrollTo({top:0,left:0,behavior:'instant'});
-        }else{
-            notebookHome();
-            toast(`Saved "${title}" (${questions.length} questions).`);
-        }
-    };
-    bind('nb-import-learn',()=>doImport('learn'));
-    bind('nb-import-exam',()=>doImport('exam'));
-    bind('nb-import-save',()=>doImport(null));
-
-    root.querySelectorAll('[data-nb-start]').forEach(btn=>btn.onclick=async ()=>{
-        const deck=allNotebookDecks().find(d=>d.id===btn.dataset.nbStart);
-        if(!deck?.questions?.length)return;
-        if(p.session&&!p.session.complete&&!(await confirmDialog('Start a new session?','Your scored progress is kept, but the unfinished session will be replaced.','Start session')))return;
-        p.session=session(deck.questions,btn.dataset.nbMode==='exam'?'exam':'learn','all');
-        save();resetZoom();window.scrollTo({top:0,left:0,behavior:'instant'});quiz();window.scrollTo({top:0,left:0,behavior:'instant'});
-    });
-    root.querySelectorAll('[data-nb-export]').forEach(btn=>btn.onclick=()=>{
-        const deck=allNotebookDecks().find(d=>d.id===btn.dataset.nbExport);
-        if(!deck)return;
-        download(`${deck.title.toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,48)||'notebook-deck'}.json`,deck.questions);
-    });
-    root.querySelectorAll('[data-nb-delete]').forEach(btn=>btn.onclick=async ()=>{
-        const deck=notebookDecks.find(d=>d.id===btn.dataset.nbDelete);
-        if(!deck)return;
-        if(!(await confirmDialog('Delete saved deck?',`Remove "${deck.title}" (${deck.questions.length} questions) from this browser?`,'Delete deck')))return;
-        const removedIds=new Set(deck.questions.map(q=>q.question_id));
-        notebookDecks=notebookDecks.filter(d=>d.id!==deck.id);
-        if(p.session&&p.session.items.some(it=>removedIds.has(it.id)))p.session=null;
-        saveNotebookDecks();
-        syncNotebookBank();
-        save();
-        notebookHome();
-        toast('Deck deleted.');
-    });
-    bind('nb-save-prompt',()=>{
-        const title=($('#nb-new-title')?.value||'').trim();
-        const lecture=($('#nb-new-lecture')?.value||'Custom').trim()||'Custom';
-        const source=($('#nb-new-source')?.value||'').trim();
-        const prompt=($('#nb-new-text')?.value||'').trim();
-        if(!title||!prompt){toast('Enter both a prompt title and prompt text.');return;}
-        notebookCustomPrompts.unshift({id:`custom-${Date.now().toString(36)}`,builtin:false,lecture,title,source,settings:'Custom Studio prompt',prompt});
-        saveNotebookPrompts();
-        notebookHome();
-        toast('Prompt saved to library.');
-    });
-    root.querySelectorAll('[data-nb-del-prompt]').forEach(btn=>btn.onclick=async ()=>{
-        const pr=notebookCustomPrompts.find(x=>x.id===btn.dataset.nbDelPrompt);
-        if(!pr)return;
-        if(!(await confirmDialog('Remove custom prompt?',`Remove "${pr.title}" from your local prompt library?`,'Remove')))return;
-        notebookCustomPrompts=notebookCustomPrompts.filter(x=>x.id!==pr.id);
-        saveNotebookPrompts();
-        notebookHome();
-        toast('Prompt removed.');
+    bind('nb-all-learn',()=>startNotebookPool(bank,'learn'));
+    bind('nb-all-exam',()=>startNotebookPool(bank,'exam'));
+    bind('nb-missed-learn',()=>startNotebookPool(missedPool,'learn'));
+    root.querySelectorAll('[data-nb-start]').forEach(btn=>btn.onclick=()=>{
+        const deck=decks.find(d=>d.id===btn.dataset.nbStart);
+        if(deck?.questions?.length)startNotebookPool(deck.questions,btn.dataset.nbMode);
     });
 }
 
@@ -1464,8 +1212,9 @@ function combinedSettings(saved){
 try{
  let b,rem=null;
  if(notebookMode){
-    loadNotebookState();
-    b={questions:allNotebookDecks().flatMap(d=>Array.isArray(d.questions)?d.questions:[]),cases:[],retired_questions:[],bank_version:'notebook-local'};
+    const rawDecks=await fetchData(CONFIG,'decks');
+    notebookDecks=normalizeNotebookDecks(rawDecks);
+    b={questions:flattenNotebookDecks(notebookDecks),cases:[],retired_questions:[],bank_version:'notebook-builtin'};
  }else{
     [b,rem]=await Promise.all([
         combinedMode?loadCombined():fetchData(CONFIG,'question-bank'),
@@ -1510,22 +1259,23 @@ try{
     }
     const combLink=document.querySelector('#bank-switch a[data-nav-bank="combined"]');
     if(combLink&&totalAll>0)combLink.insertAdjacentHTML('beforeend',` <span class="tab-count">${totalAll}</span>`);
-    try{
-        const localDecks=JSON.parse(localStorage.getItem(NOTEBOOK_STORAGE.decks)||'[]');
-        const builtInCount=DEFAULT_DECKS.reduce((sum,d)=>sum+d.questions.length,0);
-        const nbCount=builtInCount+(Array.isArray(localDecks)?localDecks.reduce((sum,d)=>sum+(Array.isArray(d.questions)?d.questions.length:0),0):0);
-        const nbLink=document.querySelector('#bank-switch a[data-nav-bank="notebook"]');
-        if(nbLink&&nbCount>0)nbLink.insertAdjacentHTML('beforeend',` <span class="tab-count">${nbCount}</span>`);
-    }catch{}
+    const nbLink=document.querySelector('#bank-switch a[data-nav-bank="notebook"]');
+    const nbCount=typeof countsMap.notebook==='number'?countsMap.notebook:(notebookMode?bank.length:0);
+    if(nbLink&&nbCount>0)nbLink.insertAdjacentHTML('beforeend',` <span class="tab-count">${nbCount}</span>`);
     requestAnimationFrame(revealActiveBankTab);
  };
  if(combinedMode){
     const localCounts=Object.fromEntries(STUDY_SECTIONS.map(sec=>[sec.id,bank.filter(q=>q.studySection===sec.id).length]));
-    applyNavCounts(localCounts);
+    fetchData(NOTEBOOK,'decks').then(d=>{
+        localCounts.notebook=flattenNotebookDecks(normalizeNotebookDecks(d)).length;
+        applyNavCounts(localCounts);
+    }).catch(()=>applyNavCounts(localCounts));
  }else{
     fetch(`./data/section-counts.json?v=${DATA_VERSION}`).then(r=>r.ok?r.json():Promise.reject()).then(applyNavCounts).catch(()=>{
-        Promise.all(STUDY_SECTIONS.map(sec=>fetchData(sec,'question-bank').then(d=>[sec.id,d?.questions?.length??0]).catch(()=>[sec.id,null])))
-            .then(entries=>applyNavCounts(Object.fromEntries(entries)));
+        Promise.all([
+            ...STUDY_SECTIONS.map(sec=>fetchData(sec,'question-bank').then(d=>[sec.id,d?.questions?.length??0]).catch(()=>[sec.id,null])),
+            fetchData(NOTEBOOK,'decks').then(d=>['notebook',flattenNotebookDecks(normalizeNotebookDecks(d)).length]).catch(()=>['notebook',0]),
+        ]).then(entries=>applyNavCounts(Object.fromEntries(entries)));
     });
  }
 bind('home',()=>{home();window.scrollTo(0,0);});bind('review',()=>{review();window.scrollTo(0,0);});bind('progress',()=>{progress();window.scrollTo(0,0);});bind('theme-toggle',toggleTheme);home();}catch(e){root.innerHTML=`<div class="notice warning"><h2>The quiz could not load</h2><p>${esc(e.message)}</p><p>Use Start Quiz.command or serve this folder locally. Do not open index.html directly with a file URL.</p></div>`;}

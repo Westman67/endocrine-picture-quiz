@@ -20,7 +20,7 @@ All lectures through **E9** (with E9's 20 unique, self-contained mini-case revie
 | **Pharmacology** | `?bank=pharmacology` | `data/pharmacology/` | E6 + EX.4, EX.5, EX.10 | **17** | 10 | 7 | 0 | 4 img / 0 table / 13 text |
 | **Clinical Cases** | `?bank=clinical-cases` | `data/clinical-cases/` | Ready stub (E9 moved to Physiology) | **0** | 0 | 0 | 0 | 0 img / 0 table / 0 text |
 | **Combined** | `?bank=combined` | Loads all 4 sections | **E1–E9 + EX.1–EX.12** | **200** | 121 | 74 | 5 | 111 img / 2 table / 87 text |
-| **Notebook** | `?bank=notebook` | `notebook.js` + `localStorage` | 2 built-in `EE1–EE9` decks + 12 Studio prompts + importer | **30** | — | — | — | 30 text (+ user-imported decks) |
+| **Notebook** | `?bank=notebook` | `data/notebook/decks.json` | 2 built-in `EE1–EE9` cross-lecture review decks | **30** | — | — | — | 30 text (agent-extensible JSON decks) |
 
 - **Retired questions:** `1` in `data/physiology/` (duplicate E1 item) and `22` in `data/clinical-cases/` (moved/deduplicated E9 IDs preserved in `retired_questions` so existing learner `localStorage` imports never break).
 - **E0 Scholar Rx Bricks Scope Policy:** Per `E0 - Scholar Rx Bricks Scope`, **all Brick practice questions are quizzed** (all `43/43` `EX.1–EX.5` Brick practice questions for Quiz 1 are retained active), **supplementary boxes inside Bricks are NOT quizzed**, and **cell signaling & thyroid cancer details are NOT quizzed beyond their Brick practice-question basics**. When ingesting `E10+`, extract all Brick practice questions for `EX.6–EX.11` while strictly excluding Brick supplementary boxes.
@@ -57,7 +57,7 @@ Endo Quiz App/
 ├── app.js                      # UI views: home(), combinedHome(), caseHome(), notebookHome(), quiz(), results(), progress(), review()
 ├── engine.js                   # Pure quiz logic: filtering, source-group rotation, contiguous case sessions, scoring, Keanne Button, import/export
 ├── bank-config.js              # Section definitions (Physiology, Pathology, Pharmacology, Clinical Cases, Combined, Notebook) & isolated storage keys
-├── notebook.js                 # NotebookLM Quiz Hub: 2 built-in EE1–EE9 decks (30 Qs), 12 verbatim Studio prompts, hardened JSON/plain-text parser
+├── notebook.js                 # Built-in Notebook deck normalizer/flattener (loads data/notebook/decks.json)
 ├── progress-migration.js       # Legacy single-bank & supplementary localStorage progress migration
 ├── sw.js / manifest.webmanifest# PWA offline caching
 ├── Start Quiz.command          # Double-click macOS launcher (serves locally via scripts/serve.py)
@@ -73,7 +73,8 @@ Endo Quiz App/
 │   ├── physiology/             # E1–E4, E7–E9 + EX.1–5, EX.7, EX.11 (139 Qs)
 │   ├── pathology/              # E5 + EX.4–6, EX.8–9, EX.12 (44 Qs)
 │   ├── pharmacology/           # E6 + EX.4, EX.5, EX.10 (17 Qs)
-│   └── clinical-cases/         # Ready stub (0 Qs; E9 moved into Physiology)
+│   ├── clinical-cases/         # Ready stub (0 Qs; E9 moved into Physiology)
+│   └── notebook/               # Built-in agent-generated cross-lecture decks (decks.json, 30 Qs)
 ├── scripts/
 │   ├── build.mjs               # Builds dist/ with content-hashed cache-busting, verifies asset paths ([a-z0-9]+)
 │   ├── validate_bank.py        # Fail-closed schema, lineage, manifest, asset, and published dist/ validator
@@ -207,7 +208,8 @@ git push origin main
 - **Single-section home (`app.js`):** Separate Lectures grid (`E1–E4, E7–E9` in Physiology) and collapsible EX RxBricks dropdown (`<details id="ex-lectures">`) with short topic labels and `Select all EX` / `Clear EX` buttons; 3-box multi-select Content type filter (`Imaging`, `Diagrams/Graphs/Tables`, `Questions`).
 - **Combined Practice (`combinedHome`):** Multi-section checkboxes, per-section filter overrides, 3-box Content type filter, `Select all` / `Core E1–E9 only` / `EX RxBricks only` / `Clear` lecture buttons, and guaranteed contiguous multi-question clinical case blocks (never split across filters, mixed pools, or session caps).
 - **Clinical Cases (`caseHome`):** Clean ready stub with Learn/Exam mode toggle and **"Practice all cases"** support ready for upcoming case sets (`HT-Pituitary_Cases_for_Small_groups_2026.docx`, etc.).
-- **NotebookLM Quiz Hub (`?bank=notebook`, `notebook.js`):** Isolated tab (excluded from `STUDY_SECTIONS` and Combined Practice) with **2 built-in ready-to-study `EE1–EE9` cross-lecture decks (`30` questions)**, direct links to the user's NotebookLM notebook and Prompt Generator Google Doc, all **11 verbatim Studio prompts + cumulative template** with filter pills and accessible Invoker Command copy buttons, plus a hardened JSON/plain-text quiz importer (strips NotebookLM `[1]`/`[1, 2]` citation pills, repairs trailing commas/newlines/truncated arrays, supports `answerOptions`/`isCorrect`, detects pasted prompts, and runs imported decks in full Learn/Exam mode offline).
+- **Notebook Review Decks (`?bank=notebook`, `data/notebook/decks.json`):** Streamlined built-in deck tab (isolated from `STUDY_SECTIONS` and Combined Practice) loading directly from `data/notebook/decks.json` (2 built-in `EE1–EE9` cross-lecture decks = `30` questions) with summary stats, **Practice All (Learn / Exam)**, **Review Missed**, **Resume saved session**, per-deck **Learn / Exam** controls, and automatic `section-counts.json` badge updates.
+- **Adding a New Notebook Deck (Agent Playbook):** To add any new synthesis or lecture deck without touching app code, append a deck entry `{ id, title, collection, description, created_at, questions: [...] }` to `data/notebook/decks.json` (each question follows schema v2 with 4 balanced options, `correct_index`, stepwise `explanation`, 4 `choice_rationales`, `study_skill`, `format_type`), run `npm run build` (which automatically tests integrity + option-length parity via `tests/endo-quiz.test.mjs`, copies `decks.json` into `dist/data/notebook/`, and refreshes `section-counts.json`), then commit & push.
 - **Quiz view:** Zero scroll jump on Submit/Keanne (click-time `scrollY` lock + `overflow-anchor: none`), fit-to-frame zoom default, opt-in zoom/pan/tone/fullscreen, dynamic "Compare with teaching visual" toggle, `1–4` / `Enter` / `←→` / `M` / `F` / `Z` shortcuts, right-click or `Shift+1–4` choice strikeout, locked scoring + Keanne Button override, and guarded `coverageMarkup()`.
 
 ### High-Value Next Tasks Well-Suited to Antigravity

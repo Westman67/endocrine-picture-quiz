@@ -66,14 +66,15 @@ export const COMBINED = {
 
 export const NOTEBOOK = {
     id: 'notebook',
+    dataRoot: './data/notebook',
     progressKey: 'endocrine-notebook-quiz-v1',
     preferencesKey: 'endocrine-notebook-preferences-v1',
     exportName: 'endocrine-notebook-progress.json',
-    title: 'Endocrine · NotebookLM Hub',
-    brand: 'NOTEBOOKLM HUB',
-    eyebrow: 'Endocrine · NotebookLM Hub',
-    description: 'Copy tailored NotebookLM Studio Quiz prompts, launch your Endocrine notebook, and import NotebookLM quizzes to study offline in Learn or Exam mode.',
-    footer: 'Endocrine · NotebookLM Hub · Local quiz importer',
+    title: 'Endocrine · Notebook',
+    brand: 'NOTEBOOK REVIEW',
+    eyebrow: 'Endocrine · Notebook',
+    description: 'Built-in cross-lecture review decks generated from your Endocrine study prompts. Practice individual decks or combine them in Learn or Exam mode.',
+    footer: 'Endocrine · Notebook · Built-in review decks',
     homeUrl: '?bank=notebook',
 };
 
