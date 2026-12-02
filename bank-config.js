@@ -13,8 +13,8 @@ export const BANKS = Object.fromEntries(BANK_OPTIONS.map(({ id, label, href }) =
     brand: `${label.toUpperCase()} PICTURE QUIZ`,
     eyebrow: `Endocrine · ${label}`,
     description: id === 'physiology'
-        ? 'Practice E1–E4, E7–E9, and E16 lectures plus EX RxBricks (EX.1–EX.5, EX.7, EX.11) covering embryology, histology, hormone physiology, receptor signaling, hypothalamic-pituitary axes, posterior pituitary water balance, calcium/CaSR/FHH, vitamin D, appetite control, GH/prolactin, and E9 integrated endocrine case review.'
-        : 'Practice E5 pituitary pathology plus EX RxBricks (EX.4–EX.6, EX.8, EX.9, EX.12) covering pituitary syndromes, water balance/SIADH, thyroid, adrenal/CAH, MEN syndromes, and diabetes.',
+        ? 'Practice E1–E4, E7–E10, E13, and E16 lectures plus EX RxBricks (EX.1–EX.5, EX.7, EX.11) covering embryology, histology, hormone physiology, receptor signaling, hypothalamic-pituitary axes, posterior pituitary water balance, thyroid physiology, calcium/CaSR/FHH, vitamin D, appetite control, GH/prolactin, E9 mini-case review, and E13 Quiz 1 review.'
+        : 'Practice E5 pituitary pathology, E12 thyroid pathology (Graves, Hashimoto, thyroiditis, goiter), and E17 parathyroid pathology & MEN syndromes plus EX RxBricks (EX.4–EX.6, EX.8, EX.9, EX.12).',
     footer: `Endocrine · ${label} · Local picture quiz`,
     homeUrl: href,
 }]));
@@ -28,7 +28,7 @@ export const CLINICAL_CASES = {
     title: 'Endocrine · Clinical Cases',
     brand: 'CLINICAL CASES',
     eyebrow: 'Endocrine · Clinical Cases',
-    description: 'Dedicated multi-question endocrine clinical case sets will appear here as small-group case sessions are added. E9 integrated mini-case review now lives in Physiology (after E8).',
+    description: 'Practice E11 Pituitary Diseases linked multi-question clinical cases covering Sheehan syndrome/hypopituitarism, nonfunctioning pituitary macroadenoma & post-op AVP-D, prolactinoma, and acromegaly.',
     footer: 'Endocrine · Clinical Cases',
     homeUrl: '?bank=clinical-cases',
 };
@@ -76,7 +76,7 @@ export function inferExamBlock(itemOrCollection) {
     const explicit = typeof itemOrCollection === 'object' ? itemOrCollection?.exam_block : null;
     if (explicit === 'quiz1' || explicit === 'quiz2') return explicit;
     const col = String(typeof itemOrCollection === 'object' ? (itemOrCollection?.collection ?? '') : (itemOrCollection ?? '')).trim().toUpperCase();
-    if (col === 'Q1') return 'quiz1';
+    if (col === 'Q1' || col === 'E13') return 'quiz1';
     if (col === 'Q2') return 'quiz2';
     const ex = col.match(/^EX\.(\d+)$/);
     if (ex) return Number(ex[1]) <= 5 ? 'quiz1' : 'quiz2';

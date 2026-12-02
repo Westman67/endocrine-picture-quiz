@@ -4336,6 +4336,300 @@
           }
         }
       ]
+    },
+    {
+      "asset_id": "a-3dd5ef6e9b397653d485353f0d3d2a1dc16f0bc65d12ddb340e4e5787eb0a60b",
+      "source_id": "s-6037d8bab5e69d24a5f7",
+      "source_group_id": "g-8c12cca499781933a38a",
+      "lecture_id": "E10",
+      "relative_path": "E10/Thyroid Hormone Synthesis in the Follicular Cell - Diagram.png",
+      "sha256": "3dd5ef6e9b397653d485353f0d3d2a1dc16f0bc65d12ddb340e4e5787eb0a60b",
+      "dimensions": [
+        2912,
+        2619
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E10 lecture original and quiz-safe derivative.",
+      "tested_concept": "Thyroid follicular cell hormone synthesis: pendrin apical efflux and thyroid peroxidase (TPO) organification/coupling",
+      "original_asset": "assets/originals/3dd5ef6e9b397653.png",
+      "display_asset": "assets/display/e10-thyroid-synthesis-3dd5ef6e9b397653.webp",
+      "source_origin": "lecture",
+      "source_collection": "E10 Lecture RLS",
+      "source_citation": {
+        "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+        "page": 12
+      },
+      "source_document_sha256": "d06ebf4d9224bec7b4b219c0d9d3aa82cd28a1c2e4080661447a060e8e1933ea",
+      "current_document_sha256": "d06ebf4d9224bec7b4b219c0d9d3aa82cd28a1c2e4080661447a060e8e1933ea",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E10 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-06005d1dfa35ebc0125c",
+          "asset": "assets/display/e10-thyroid-synthesis-3dd5ef6e9b397653.webp",
+          "zoom_asset": "assets/zoom/e10-thyroid-synthesis-3dd5ef6e9b397653.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              2912,
+              2619
+            ],
+            "output_dimensions": [
+              1400,
+              1260
+            ],
+            "reason": "Quiz-safe derivative replacing apical pendrin and thyroid peroxidase labels with neutral Transporter A and Enzyme B callouts."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-4c8693fb38bb992a354f0ce61bb1864f0d788cbc555be21037085f4ccd649da2",
+      "source_id": "s-e64aa064c79a14e2a155",
+      "source_group_id": "g-f7fce3c516ba0dd59eaa",
+      "lecture_id": "E10",
+      "relative_path": "E10/Structures of T4 T3 and Reverse T3 - Diagram.png",
+      "sha256": "4c8693fb38bb992a354f0ce61bb1864f0d788cbc555be21037085f4ccd649da2",
+      "dimensions": [
+        3175,
+        1861
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E10 lecture original and quiz-safe derivative.",
+      "tested_concept": "Outer-ring (D1/D2 → active T₃) vs. inner-ring (D3 → inactive reverse T₃) deiodination of T₄",
+      "original_asset": "assets/originals/4c8693fb38bb992a.png",
+      "display_asset": "assets/display/e10-t4-t3-rt3-4c8693fb38bb992a.webp",
+      "source_origin": "lecture",
+      "source_collection": "E10 Lecture RLS",
+      "source_citation": {
+        "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+        "page": 8
+      },
+      "source_document_sha256": "d06ebf4d9224bec7b4b219c0d9d3aa82cd28a1c2e4080661447a060e8e1933ea",
+      "current_document_sha256": "d06ebf4d9224bec7b4b219c0d9d3aa82cd28a1c2e4080661447a060e8e1933ea",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E10 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-09d2a44f9a778bda7dd2",
+          "asset": "assets/display/e10-t4-t3-rt3-4c8693fb38bb992a.webp",
+          "zoom_asset": "assets/zoom/e10-t4-t3-rt3-4c8693fb38bb992a.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              3175,
+              1861
+            ],
+            "output_dimensions": [
+              1400,
+              821
+            ],
+            "reason": "Quiz-safe derivative replacing inner-ring Deiodinases type 3 and reverse T3/Inactive labels with neutral Enzyme B and Product B callouts."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-a022e1b75d15f41b3ab86fa5d284c5a963c7e1e9aff45c89fafa11d7cbb866bd",
+      "source_id": "s-6f5b81076f0df93936ec",
+      "source_group_id": "g-59897abdc7906d0a0ef1",
+      "lecture_id": "E10",
+      "relative_path": "E10/Thyroid Hormone Action Within the Cell - Diagram.png",
+      "sha256": "a022e1b75d15f41b3ab86fa5d284c5a963c7e1e9aff45c89fafa11d7cbb866bd",
+      "dimensions": [
+        2799,
+        2559
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E10 lecture original and quiz-safe derivative.",
+      "tested_concept": "Intracellular T₃ binding to nuclear TR–RXR heterodimer on TRE to regulate gene transcription",
+      "original_asset": "assets/originals/a022e1b75d15f41b.png",
+      "display_asset": "assets/display/e10-thyroid-cell-action-a022e1b75d15f41b.webp",
+      "source_origin": "lecture",
+      "source_collection": "E10 Lecture RLS",
+      "source_citation": {
+        "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+        "page": 18
+      },
+      "source_document_sha256": "d06ebf4d9224bec7b4b219c0d9d3aa82cd28a1c2e4080661447a060e8e1933ea",
+      "current_document_sha256": "d06ebf4d9224bec7b4b219c0d9d3aa82cd28a1c2e4080661447a060e8e1933ea",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E10 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-ab1b9fdbb0f91bc6456d",
+          "asset": "assets/display/e10-thyroid-cell-action-a022e1b75d15f41b.webp",
+          "zoom_asset": "assets/zoom/e10-thyroid-cell-action-a022e1b75d15f41b.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              2799,
+              2559
+            ],
+            "output_dimensions": [
+              1400,
+              1280
+            ],
+            "reason": "Quiz-safe derivative replacing nuclear RXR heterodimer partner with neutral callout X."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-334b6b8f1a92e0703ae284765bb9e5baa774368ef651a30ad3d13acd9879b95a",
+      "source_id": "s-98d836b58526ec1400a4",
+      "source_group_id": "g-8391c8d6c15d5c263dbd",
+      "lecture_id": "E10",
+      "relative_path": "E10/Hand Radiographs A and B - Radiograph.png",
+      "sha256": "334b6b8f1a92e0703ae284765bb9e5baa774368ef651a30ad3d13acd9879b95a",
+      "dimensions": [
+        3462,
+        2785
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E10 lecture original and quiz-safe derivative.",
+      "tested_concept": "Delayed epiphyseal and carpal bone maturation in juvenile hypothyroidism (hand radiographs A vs. B)",
+      "original_asset": "assets/originals/334b6b8f1a92e070.png",
+      "display_asset": "assets/display/e10-hand-radiographs-334b6b8f1a92e070.webp",
+      "source_origin": "lecture",
+      "source_collection": "E10 Lecture RLS",
+      "source_citation": {
+        "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+        "page": 27
+      },
+      "source_document_sha256": "d06ebf4d9224bec7b4b219c0d9d3aa82cd28a1c2e4080661447a060e8e1933ea",
+      "current_document_sha256": "d06ebf4d9224bec7b4b219c0d9d3aa82cd28a1c2e4080661447a060e8e1933ea",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E10 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-84095199b1a1a9063aa2",
+          "asset": "assets/display/e10-hand-radiographs-334b6b8f1a92e070.webp",
+          "zoom_asset": "assets/zoom/e10-hand-radiographs-334b6b8f1a92e070.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              3462,
+              2785
+            ],
+            "output_dimensions": [
+              1400,
+              1127
+            ],
+            "reason": "Unmasked quiz-safe display and zoom derivatives of hand radiographs A and B (zero answer text present)."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-232958badf4e5a482705ae2a9bb28d6a013bea42d5603fef90e9eb87f8e1b4ab",
+      "source_id": "s-0377b7a4f1c5257a6d00",
+      "source_group_id": "g-c6d03132c981657155a7",
+      "lecture_id": "E10",
+      "relative_path": "E10/Thyroid Hormone Deiodination in the Elderly - Diagram.png",
+      "sha256": "232958badf4e5a482705ae2a9bb28d6a013bea42d5603fef90e9eb87f8e1b4ab",
+      "dimensions": [
+        1401,
+        1739
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E10 lecture original and quiz-safe derivative.",
+      "tested_concept": "Age-related thyroid profile: decreased TSH and fT₃, preserved fT₄ via reduced D1/D2 degradation, and elevated rT₃ via D3",
+      "original_asset": "assets/originals/232958badf4e5a48.png",
+      "display_asset": "assets/display/e10-elderly-deiodination-232958badf4e5a48.webp",
+      "source_origin": "lecture",
+      "source_collection": "E10 Lecture RLS",
+      "source_citation": {
+        "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+        "page": 40
+      },
+      "source_document_sha256": "d06ebf4d9224bec7b4b219c0d9d3aa82cd28a1c2e4080661447a060e8e1933ea",
+      "current_document_sha256": "d06ebf4d9224bec7b4b219c0d9d3aa82cd28a1c2e4080661447a060e8e1933ea",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E10 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-0a2fa5981b0a6e44fe91",
+          "asset": "assets/display/e10-elderly-deiodination-232958badf4e5a48.webp",
+          "zoom_asset": "assets/zoom/e10-elderly-deiodination-232958badf4e5a48.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1401,
+              1739
+            ],
+            "output_dimensions": [
+              1128,
+              1400
+            ],
+            "reason": "Quiz-safe derivative replacing rT3 label with neutral Metabolite X callout while preserving the upward trend arrow."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-546de7fac4060a8110a32aa7c4d2478efb3fe96dcfad5944334767048db153c6",
+      "source_id": "s-b35ccb6b11e43d5cb388",
+      "source_group_id": "g-dea5450f650276d29781",
+      "lecture_id": "E13",
+      "relative_path": "E13/Dorsal and Ventral Pancreatic Bud Development - Diagram.png",
+      "sha256": "546de7fac4060a8110a32aa7c4d2478efb3fe96dcfad5944334767048db153c6",
+      "dimensions": [
+        1130,
+        620
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E13 lecture original and quiz-safe derivative.",
+      "tested_concept": "Embryologic dorsal vs. ventral pancreatic bud derivatives and dorsal bud agenesis causing early-onset diabetes mellitus",
+      "original_asset": "assets/originals/546de7fac4060a81.png",
+      "display_asset": "assets/display/e13-pancreatic-buds-546de7fac4060a81.webp",
+      "source_origin": "lecture",
+      "source_collection": "E13 Quiz 1 Review RLS",
+      "source_citation": {
+        "document": "E13 Quiz 1 Review RLS.pdf",
+        "page": 3
+      },
+      "source_document_sha256": "74f84ed52884bfdd2706fe7ac76f20223445410bd32a6ded2807e875f9faf841",
+      "current_document_sha256": "74f84ed52884bfdd2706fe7ac76f20223445410bd32a6ded2807e875f9faf841",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E13 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-3dcd489cfd7d5ae33dc0",
+          "asset": "assets/display/e13-pancreatic-buds-546de7fac4060a81.webp",
+          "zoom_asset": "assets/zoom/e13-pancreatic-buds-546de7fac4060a81.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1130,
+              620
+            ],
+            "output_dimensions": [
+              1130,
+              620
+            ],
+            "reason": "Quiz-safe derivative replacing Dorsal and Ventral pancreatic bud labels with neutral Bud A and Bud B callouts."
+          }
+        }
+      ]
     }
   ]
 }

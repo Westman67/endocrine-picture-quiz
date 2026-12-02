@@ -2,8 +2,791 @@
   "schema_version": 2,
   "title": "Endocrine · Clinical Cases",
   "section": "clinical-cases",
-  "questions": [],
-  "cases": [],
+  "questions": [
+    {
+      "question_id": "q-e11-c1-sheehan-prl-sequence",
+      "case_id": "case-e11-1",
+      "collection": "E11",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Diagnosis & Pathophysiology",
+      "tested_concept": "Sheehan syndrome causes low prolactin (unlike stalk compression) and typical anterior hormone loss order GH/FSH-LH before ACTH/TSH",
+      "scenario": "A 28-year-old woman who had severe postpartum uterine hemorrhage requiring multiple blood transfusions during an emergency cesarean delivery presents 4 months postpartum with fatigue, intermittent nausea, inability to breastfeed, and persistent amenorrhea.",
+      "lead_in": "Which anterior pituitary hormone profile is most characteristic of this patient's underlying pituitary infarction?",
+      "stem": "Which anterior pituitary hormone profile is most characteristic of this patient's underlying pituitary infarction?",
+      "options": [
+        "Elevated prolactin due to interrupted stalk dopamine delivery",
+        "Low prolactin alongside early loss of GH and gonadotropins",
+        "Isolated ACTH loss with preserved GH, LH, and prolactin",
+        "Elevated TSH and ACTH driven by end-organ failure"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Severe postpartum hemorrhage with hypotension causes ischemic pituitary infarction (Sheehan syndrome), presenting with failure to lactate (low prolactin), amenorrhea, and fatigue. Step 2. In hypopituitarism, GH and gonadotropins (FSH/LH) are typically lost first while ACTH and TSH decline later; unlike pituitary stalk compression (which raises prolactin), pituitary infarction lowers prolactin.",
+      "choice_rationales": [
+        "Elevated prolactin occurs when a sellar mass compresses the pituitary stalk and blocks dopamine inhibition, not in diffuse pituitary infarction.",
+        "Correct. Sheehan syndrome (pituitary infarction) causes low prolactin (agalactia) and typically impairs GH and FSH/LH before ACTH and TSH.",
+        "ACTH and TSH are generally lost later than GH and gonadotropins in progressive anterior hypopituitarism, and prolactin is low in Sheehan syndrome.",
+        "Elevated TSH and ACTH reflect primary thyroid or adrenal failure rather than anterior pituitary infarction."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only clinical case reasoning item",
+      "joint_panels": [],
+      "citations": [
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 9
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E11 Pituitary Diseases RLS slides and case discussion.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Sheehan Syndrome & Hypopituitarism Sequence",
+      "condition_overview": "Postpartum pituitary infarction causes hypopituitarism with low prolactin (inability to breastfeed); GH and FSH/LH are usually affected before ACTH and TSH.",
+      "source_group_id": "g-25db3cb7ac475187ab35",
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null
+    },
+    {
+      "question_id": "q-e11-c1-central-ai-labs",
+      "case_id": "case-e11-1",
+      "collection": "E11",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Diagnostic Lab Interpretation",
+      "tested_concept": "Central adrenal insufficiency lab thresholds (cortisol ≤3 μg/dL, low/normal ACTH) and absence of hyperkalemia/salt wasting/hyperpigmentation",
+      "scenario": "A 28-year-old woman who had severe postpartum uterine hemorrhage requiring multiple blood transfusions during an emergency cesarean delivery presents 4 months postpartum with fatigue, intermittent nausea, inability to breastfeed, and persistent amenorrhea.",
+      "lead_in": "Which laboratory and clinical pattern confirms central adrenal insufficiency rather than primary adrenal insufficiency in this patient?",
+      "stem": "Which laboratory and clinical pattern confirms central adrenal insufficiency rather than primary adrenal insufficiency in this patient?",
+      "options": [
+        "Morning cortisol ≤ 3 μg/dL with low ACTH and no hyperkalemia",
+        "Morning cortisol ≤ 3 μg/dL with high ACTH and hyperpigmentation",
+        "Elevated free T₄ with suppressed TSH and severe salt wasting",
+        "Normal morning cortisol with markedly elevated plasma renin"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Evaluating suspected hypopituitarism requires measuring both pituitary hormones and their target-organ hormones. Central adrenal insufficiency shows morning cortisol ≤ 3 μg/dL (or < 18 μg/dL after cosyntropin) paired with low or inappropriately normal morning ACTH. Step 2. Because aldosterone secretion is preserved via the renin-angiotensin system and POMC/ACTH is not elevated, central adrenal insufficiency lacks the hyperkalemia, salt wasting, and hyperpigmentation of primary adrenal insufficiency.",
+      "choice_rationales": [
+        "Correct. Central adrenal insufficiency presents with low cortisol (≤ 3 μg/dL), low or inappropriately normal ACTH, and absence of hyperkalemia, salt wasting, or hyperpigmentation.",
+        "High ACTH and mucosal/skin hyperpigmentation are hallmarks of primary adrenal insufficiency (Addison disease), not pituitary failure.",
+        "Central hypothyroidism produces low (not elevated) free T₄ with low/inappropriately normal TSH, and salt wasting reflects aldosterone loss in primary adrenal failure.",
+        "Normal morning cortisol excludes overt adrenal insufficiency, and marked renin elevation reflects mineralocorticoid deficiency."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only clinical case reasoning item",
+      "joint_panels": [],
+      "citations": [
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 10
+        },
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 11
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E11 Pituitary Diseases RLS slides and case discussion.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Central Adrenal Insufficiency Workup",
+      "condition_overview": "Central adrenal insufficiency shows morning cortisol ≤ 3 μg/dL (or < 18 after cosyntropin) with low/inappropriately normal ACTH and no hyperkalemia, salt wasting, or hyperpigmentation.",
+      "source_group_id": "g-25f4de950a8802397e2d",
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null
+    },
+    {
+      "question_id": "q-e11-c1-steroid-before-t4",
+      "case_id": "case-e11-1",
+      "collection": "E11",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Clinical Management",
+      "tested_concept": "Initiate glucocorticoid replacement before levothyroxine in hypopituitarism and monitor free T₄ (upper normal range)",
+      "scenario": "A 28-year-old woman who had severe postpartum uterine hemorrhage requiring multiple blood transfusions during an emergency cesarean delivery presents 4 months postpartum with fatigue, intermittent nausea, inability to breastfeed, and persistent amenorrhea.",
+      "lead_in": "Testing confirms both central adrenal insufficiency and central hypothyroidism. Which treatment rule is essential when initiating hormone replacement?",
+      "stem": "Testing confirms both central adrenal insufficiency and central hypothyroidism. Which treatment rule is essential when initiating hormone replacement?",
+      "options": [
+        "Start levothyroxine first and titrate to a normal serum TSH",
+        "Initiate glucocorticoid replacement before starting levothyroxine",
+        "Begin estrogen replacement alone and defer cortisol therapy",
+        "Start fludrocortisone prior to hydrocortisone for salt wasting"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. In suspected or confirmed hypopituitarism, glucocorticoid replacement (e.g., hydrocortisone or prednisone) must be started before thyroid hormone replacement to avoid precipitating adrenal crisis. Step 2. Once levothyroxine is added for central hypothyroidism, dosing is adjusted to keep free T₄ in the upper normal range rather than following TSH.",
+      "choice_rationales": [
+        "Starting levothyroxine before glucocorticoids can precipitate acute adrenal crisis, and TSH is unreliable for monitoring central hypothyroidism (monitor free T₄ instead).",
+        "Correct. Glucocorticoid replacement must always precede levothyroxine in hypopituitarism, and levothyroxine is then titrated to maintain free T₄ in the upper normal range.",
+        "Deferring cortisol replacement leaves the patient vulnerable to life-threatening adrenal crisis.",
+        "Mineralocorticoid (fludrocortisone) replacement is unnecessary in central adrenal insufficiency because renin-angiotensin–driven aldosterone secretion remains intact."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only clinical case reasoning item",
+      "joint_panels": [],
+      "citations": [
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 12
+        },
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 36
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E11 Pituitary Diseases RLS slides and case discussion.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Hypopituitarism Replacement Sequence",
+      "condition_overview": "Always initiate glucocorticoid replacement before levothyroxine in hypopituitarism, and titrate levothyroxine to keep free T₄ in the upper normal range.",
+      "source_group_id": "g-d635828a8551c1cc5878",
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null
+    },
+    {
+      "question_id": "q-e11-c2-sellar-mri-chiasm",
+      "case_id": "case-e11-2",
+      "collection": "E11",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Neuroimaging & Neuro-Ophthalmology",
+      "tested_concept": "Pituitary macroadenoma suprasellar extension compressing the optic chiasm causes bitemporal hemianopsia",
+      "scenario": "A 62-year-old woman presents with several months of progressive peripheral vision loss and worsening headaches. Visual field testing demonstrates bitemporal hemianopsia, and pituitary MRI reveals a 1.7 cm sellar mass compressing the optic chiasm. Baseline ACTH, cortisol, TSH, free T₄, prolactin, IGF-1, and postmenopausal FSH are normal.",
+      "lead_in": "Based on the coronal (A) and sagittal (B) pituitary MRI shown, compression of the structure marked by the yellow arrowhead explains which visual finding?",
+      "stem": "Based on the coronal (A) and sagittal (B) pituitary MRI shown, compression of the structure marked by the yellow arrowhead explains which visual finding?",
+      "options": [
+        "Unilateral central scotoma in the left eye",
+        "Bitemporal hemianopsia from nasal retinal fiber compression",
+        "Contralateral homonymous hemianopsia with macular sparing",
+        "Monocular blindness from ipsilateral optic nerve transection"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. The coronal (A) and sagittal (B) MRIs show a large (> 1 cm) sellar macroadenoma extending superiorly out of the sella turcica to compress the optic chiasm (yellow arrowhead). Step 2. Compressing the decussating nasal retinal fibers within the optic chiasm causes loss of both temporal visual fields (bitemporal hemianopsia).",
+      "choice_rationales": [
+        "A unilateral central scotoma localizes to a focal retinal or prechiasmal lesion rather than compression of the optic chiasm.",
+        "Correct. Superior extension of the pituitary macroadenoma compresses decussating nasal retinal fibers in the optic chiasm (yellow arrowhead), causing bitemporal hemianopsia.",
+        "Contralateral homonymous hemianopsia with macular sparing localizes to the occipital cortex (posterior cerebral artery occlusion), not the optic chiasm.",
+        "Monocular vision loss occurs with a complete lesion of one optic nerve anterior to the chiasm."
+      ],
+      "visual_clues": [
+        "Yellow arrows indicate a large enhancing sellar mass (> 1 cm macroadenoma) on coronal (A) and sagittal (B) MRI",
+        "Yellow arrowhead highlights upward displacement and compression of the optic chiasm",
+        "Suprasellar chiasmal compression produces bilateral temporal visual field defects"
+      ],
+      "visual_target": "Pituitary macroadenoma (arrows) compressing the optic chiasm (arrowhead) on coronal/sagittal MRI",
+      "joint_panels": [],
+      "citations": [
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 16
+        },
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 17
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E11 Pituitary Diseases RLS slides and case discussion.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Pituitary Macroadenoma & Optic Chiasm Compression",
+      "condition_overview": "Sellar macroadenomas (> 1 cm) extending suprasellarly compress the optic chiasm, producing classic bitemporal hemianopsia.",
+      "source_id": "s-68e8c91269d25f1a3046",
+      "source_group_id": "g-cb562a9cca04adb73a23",
+      "variant_id": "v-f1f3760584e4d80881b0",
+      "image": "assets/display/e11-sellar-mass-mri-5129bac02bd3891e.webp",
+      "zoom_image": "assets/zoom/e11-sellar-mass-mri-5129bac02bd3891e.webp",
+      "original_image": "assets/originals/5129bac02bd3891e.png",
+      "original_filename": "Large Sellar Mass Gadolinium MRI - MRI.png"
+    },
+    {
+      "question_id": "q-e11-c2-transsphenoidal-rx",
+      "case_id": "case-e11-2",
+      "collection": "E11",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Clinical Management",
+      "tested_concept": "Transsphenoidal resection is first-line treatment for nonfunctioning pituitary macroadenoma with visual field deficits",
+      "scenario": "A 62-year-old woman presents with several months of progressive peripheral vision loss and worsening headaches. Visual field testing demonstrates bitemporal hemianopsia, and pituitary MRI reveals a 1.7 cm sellar mass compressing the optic chiasm. Baseline ACTH, cortisol, TSH, free T₄, prolactin, IGF-1, and postmenopausal FSH are normal.",
+      "lead_in": "What is the standard first-line treatment for this patient's nonfunctioning pituitary macroadenoma with visual field deficits?",
+      "stem": "What is the standard first-line treatment for this patient's nonfunctioning pituitary macroadenoma with visual field deficits?",
+      "options": [
+        "Oral cabergoline monotherapy",
+        "Long-acting octreotide injections",
+        "Transsphenoidal surgical resection",
+        "Observation with annual MRI scans"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Nonfunctioning pituitary adenomas typically arise from gonadotroph cells without clinically relevant FSH/LH hypersecretion and present with mass effects such as bitemporal hemianopsia and headaches. Step 2. Because the mass is compressing the optic chiasm and causing visual field deficits, transsphenoidal resection is the standard first-line treatment.",
+      "choice_rationales": [
+        "Dopamine agonists such as cabergoline are first-line therapy for prolactinomas rather than nonfunctioning adenomas compressing the optic chiasm.",
+        "Somatostatin analogs such as octreotide are used as adjuvant medical therapy for acromegaly or TSH-secreting adenomas.",
+        "Correct. Transsphenoidal surgical resection is the standard first-line treatment for a nonfunctioning pituitary macroadenoma causing visual field deficits.",
+        "Observation alone risks permanent vision loss when a macroadenoma is already compressing the optic chiasm."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only clinical case reasoning item",
+      "joint_panels": [],
+      "citations": [
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 19
+        },
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 21
+        },
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 36
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E11 Pituitary Diseases RLS slides and case discussion.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Nonfunctioning Pituitary Macroadenoma Management",
+      "condition_overview": "Nonfunctioning pituitary adenomas causing optic chiasm compression and visual field loss require transsphenoidal surgical resection.",
+      "source_group_id": "g-08defdd1c7e8333e0e08",
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null
+    },
+    {
+      "question_id": "q-e11-c2-postop-avpd-dx",
+      "case_id": "case-e11-2",
+      "collection": "E11",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Diagnostic Interpretation",
+      "tested_concept": "Post-pituitary surgery AVP-D (central DI) diagnosis via water deprivation test: dilute urine with high plasma osmolality and low copeptin",
+      "scenario": "A 62-year-old woman presents with several months of progressive peripheral vision loss and worsening headaches. Visual field testing demonstrates bitemporal hemianopsia, and pituitary MRI reveals a 1.7 cm sellar mass compressing the optic chiasm. Baseline ACTH, cortisol, TSH, free T₄, prolactin, IGF-1, and postmenopausal FSH are normal. On postoperative day 2 after transsphenoidal surgery, she develops marked polyuria of 500 mL/hr with intense thirst.",
+      "lead_in": "Which diagnostic test result confirms the most likely postoperative complication?",
+      "stem": "Which diagnostic test result confirms the most likely postoperative complication?",
+      "options": [
+        "Dilute urine despite elevated plasma osmolality and low copeptin",
+        "Concentrated urine with low plasma osmolality and hyponatremia",
+        "Markedly elevated urine glucose with normal plasma osmolality",
+        "Concentrated urine with elevated plasma copeptin after fluid restriction"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Acute dilute polyuria (up to 500 mL/hr) and polydipsia after pituitary surgery signify arginine vasopressin deficiency (AVP-D, formerly central diabetes insipidus), risking hypernatremia if free water intake lags behind losses. Step 2. On a water deprivation test, urine remains inappropriately dilute despite rising plasma osmolality and plasma copeptin is low.",
+      "choice_rationales": [
+        "Correct. In AVP-D (central DI), lack of AVP prevents urine concentration during water deprivation, leaving urine dilute despite high plasma osmolality and low plasma copeptin.",
+        "Concentrated urine with low plasma osmolality and hyponatremia characterizes SIADH (excess AVP), the opposite of AVP-D.",
+        "Markedly elevated urine glucose causes osmotic diuresis in uncontrolled diabetes mellitus rather than dilute hypotonic polyuria from post-pituitary surgery AVP deficiency.",
+        "Concentrated urine with elevated copeptin represents the normal physiologic response to water deprivation."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only clinical case reasoning item",
+      "joint_panels": [],
+      "citations": [
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 22
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E11 Pituitary Diseases RLS slides and case discussion.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Arginine Vasopressin Deficiency (AVP-D / Central DI)",
+      "condition_overview": "Post-pituitary surgery AVP-D presents with dilute polyuria, polydipsia, and risk of hypernatremia; water deprivation shows persistently dilute urine with high plasma osmolality and low copeptin.",
+      "source_group_id": "g-fcace5892d49da8afd34",
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null
+    },
+    {
+      "question_id": "q-e11-c2-avpd-desmopressin",
+      "case_id": "case-e11-2",
+      "collection": "E11",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Pharmacology & Management",
+      "tested_concept": "Desmopressin (synthetic AVP analog) is the treatment of choice for AVP-D",
+      "scenario": "A 62-year-old woman presents with several months of progressive peripheral vision loss and worsening headaches. Visual field testing demonstrates bitemporal hemianopsia, and pituitary MRI reveals a 1.7 cm sellar mass compressing the optic chiasm. Baseline ACTH, cortisol, TSH, free T₄, prolactin, IGF-1, and postmenopausal FSH are normal. Postoperative evaluation confirms arginine vasopressin deficiency (central diabetes insipidus).",
+      "lead_in": "Which pharmacologic agent is the treatment of choice for this postoperative complication?",
+      "stem": "Which pharmacologic agent is the treatment of choice for this postoperative complication?",
+      "options": [
+        "Oral tolvaptan",
+        "Desmopressin (DDAVP)",
+        "Intravenous hydrocortisone",
+        "Subcutaneous octreotide"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Arginine vasopressin deficiency (AVP-D) results from inadequate endogenous AVP secretion from the posterior pituitary/hypothalamus, causing excessive renal free water loss. Step 2. Treatment is replacement with desmopressin (DDAVP), a synthetic analog of AVP that restores renal collecting duct water reabsorption.",
+      "choice_rationales": [
+        "Tolvaptan is a V₂ receptor antagonist used for hyponatremia/SIADH and would worsen free water loss in AVP-D.",
+        "Correct. Desmopressin is a synthetic AVP analog and the treatment of choice for arginine vasopressin deficiency (central diabetes insipidus).",
+        "Hydrocortisone treats adrenal insufficiency rather than posterior pituitary AVP deficiency.",
+        "Octreotide is a somatostatin analog used in acromegaly and neuroendocrine tumors, not AVP-D."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only clinical case reasoning item",
+      "joint_panels": [],
+      "citations": [
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 22
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E11 Pituitary Diseases RLS slides and case discussion.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "AVP-D Treatment with Desmopressin",
+      "condition_overview": "Desmopressin (synthetic AVP analog) restores urine-concentrating ability in arginine vasopressin deficiency (central DI).",
+      "source_group_id": "g-5aa060b44d484a70337f",
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null
+    },
+    {
+      "question_id": "q-e11-c3-gnrh-inhibition",
+      "case_id": "case-e11-3",
+      "collection": "E11",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Pathophysiology & Complications",
+      "tested_concept": "Hyperprolactinemia inhibits GnRH causing central hypogonadism, galactorrhea, and low bone mineral density",
+      "scenario": "A 32-year-old woman presents with irregular menstrual cycles without hirsutism or acne. Pregnancy testing is negative, and serum prolactin is 262 ng/mL (reference 2–30 ng/mL). Pituitary MRI reveals a 1.5 cm adenoma without pituitary stalk deviation.",
+      "lead_in": "By which mechanism does this patient's elevated prolactin cause irregular menstrual cycles, and what additional long-term complication is associated with this state?",
+      "stem": "By which mechanism does this patient's elevated prolactin cause irregular menstrual cycles, and what additional long-term complication is associated with this state?",
+      "options": [
+        "Direct ovarian follicle destruction; secondary erythrocytosis",
+        "Inhibition of hypothalamic GnRH; low bone mineral density",
+        "Stimulation of adrenal androgens; premature epiphyseal fusion",
+        "Suppression of pituitary TSH; severe hypercalcemia"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Elevated prolactin suppresses pulsatile hypothalamic GnRH release, lowering pituitary LH/FSH and causing central hypogonadism (oligomenorrhea/amenorrhea and infertility in premenopausal women; decreased libido and erectile dysfunction in men). Step 2. Chronic hypoestrogenism/hypogonadism from hyperprolactinemia also leads to low bone mineral density in both women and men, alongside galactorrhea primarily in premenopausal women.",
+      "choice_rationales": [
+        "Prolactin does not destroy ovarian follicles directly; it causes reversible central hypogonadism via GnRH suppression.",
+        "Correct. Hyperprolactinemia inhibits hypothalamic GnRH release (causing central hypogonadism and menstrual irregularity) and reduces bone mineral density.",
+        "The patient has no hirsutism or acne, and hyperprolactinemia causes hypogonadism rather than adrenal androgen excess.",
+        "Prolactin does not suppress TSH to cause hypercalcemia; primary hypothyroidism can instead raise TRH and elevate prolactin."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only clinical case reasoning item",
+      "joint_panels": [],
+      "citations": [
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 24
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E11 Pituitary Diseases RLS slides and case discussion.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Hyperprolactinemia — Mechanism & Complications",
+      "condition_overview": "Hyperprolactinemia inhibits hypothalamic GnRH to cause central hypogonadism (oligomenorrhea/amenorrhea, infertility, ED), galactorrhea, and low bone mineral density.",
+      "source_group_id": "g-3e127ab82ec6ee2122ea",
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null
+    },
+    {
+      "question_id": "q-e11-c3-prolactin-ranges",
+      "case_id": "case-e11-3",
+      "collection": "E11",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Diagnostic Graph Interpretation",
+      "tested_concept": "Serum prolactin > 200 ng/mL distinguishes lactotroph macroadenoma (Cause A) from microadenoma, stalk effect, drugs, and stress",
+      "scenario": "A 32-year-old woman presents with irregular menstrual cycles without hirsutism or acne. Pregnancy testing is negative, and serum prolactin is 262 ng/mL (reference 2–30 ng/mL). Pituitary MRI reveals a 1.5 cm adenoma without pituitary stalk deviation.",
+      "lead_in": "In this chart of serum prolactin ranges across etiologies, which condition corresponds to Cause A and best explains this patient's prolactin of 262 ng/mL with a 1.5 cm sellar mass?",
+      "stem": "In this chart of serum prolactin ranges across etiologies, which condition corresponds to Cause A and best explains this patient's prolactin of 262 ng/mL with a 1.5 cm sellar mass?",
+      "options": [
+        "Dopamine-antagonist medication effect",
+        "Pituitary stalk compression by a nonfunctioning adenoma",
+        "Lactotroph macroadenoma",
+        "Physiologic stress response"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. The chart demonstrates that stress typically stays near mild elevations (< 50 ng/mL), whereas drugs, lactotroph microadenomas, and other pituitary/hypothalamic stalk-compressing lesions generally remain below ~200 ng/mL. Step 2. Serum prolactin levels above 200 ng/mL—especially extending into the thousands—characterize a lactotroph macroadenoma (Cause A), matching this patient's 262 ng/mL level and 1.5 cm mass.",
+      "choice_rationales": [
+        "Medications (rightmost bar) typically cause prolactin elevations below ~200 ng/mL rather than spanning 200 to > 10,000 ng/mL.",
+        "Other pituitary/hypothalamic lesions causing stalk compression (third bar) generally stay below ~200 ng/mL, and MRI shows no stalk deviation.",
+        "Correct. Cause A represents lactotroph macroadenoma, which characteristically produces serum prolactin levels > 200 ng/mL and up to > 10,000 ng/mL.",
+        "Stress produces only mild prolactin elevations (fifth bar), far lower than 262 ng/mL."
+      ],
+      "visual_clues": [
+        "Cause A is the leftmost bar starting at ~200 ng/mL and extending above 10,000 ng/mL",
+        "Microadenoma, other pituitary/hypothalamic disease, and drugs cap near ~200 ng/mL",
+        "Stress produces the lowest bar, well below 100 ng/mL"
+      ],
+      "visual_target": "Leftmost high-range bar (Cause A = lactotroph macroadenoma, > 200 to > 10,000 ng/mL)",
+      "joint_panels": [],
+      "citations": [
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 27
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E11 Pituitary Diseases RLS slides and case discussion.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Serum Prolactin Ranges by Etiology",
+      "condition_overview": "Serum prolactin > 200 ng/mL strongly points to a lactotroph macroadenoma, whereas microadenomas, stalk compression, drugs, and stress typically remain below 200 ng/mL.",
+      "source_id": "s-c539e0576c8f0209f0cb",
+      "source_group_id": "g-cd2a5a0da312da0f8fd6",
+      "variant_id": "v-5fa4c72be79bdcb4d4fb",
+      "image": "assets/display/e11-prolactin-ranges-e6fab5338fc5cd63.webp",
+      "zoom_image": "assets/zoom/e11-prolactin-ranges-e6fab5338fc5cd63.webp",
+      "original_image": "assets/originals/e6fab5338fc5cd63.png",
+      "original_filename": "Serum Prolactin Ranges by Cause of Hyperprolactinemia - Diagram.png"
+    },
+    {
+      "question_id": "q-e11-c3-cabergoline-shrinkage",
+      "case_id": "case-e11-3",
+      "collection": "E11",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Neuroimaging & Clinical Management",
+      "tested_concept": "Dopamine agonist medical therapy (not surgery) is first-line for prolactinomas and causes marked tumor shrinkage on MRI",
+      "scenario": "A 32-year-old woman presents with irregular menstrual cycles without hirsutism or acne. Pregnancy testing is negative, and serum prolactin is 262 ng/mL (reference 2–30 ng/mL). Pituitary MRI reveals a 1.5 cm adenoma without pituitary stalk deviation.",
+      "lead_in": "These serial coronal MRIs (A → B → C) illustrate the expected tumor response to first-line therapy for this patient's 1.5 cm prolactinoma. Which treatment achieves this result?",
+      "stem": "These serial coronal MRIs (A → B → C) illustrate the expected tumor response to first-line therapy for this patient's 1.5 cm prolactinoma. Which treatment achieves this result?",
+      "options": [
+        "Medical therapy with a dopamine agonist",
+        "Immediate transsphenoidal surgical resection",
+        "Fractionated stereotactic pituitary radiation",
+        "Monthly depot somatostatin analog injections"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Unlike nonfunctioning macroadenomas or GH-secreting adenomas, prolactinomas—including macroadenomas—respond dramatically to medical therapy. Step 2. Dopamine agonists (such as cabergoline) bind lactotroph D₂ receptors to normalize prolactin and shrink the tumor markedly over serial MRIs (A → B → C), making medical therapy rather than surgery first-line.",
+      "choice_rationales": [
+        "Correct. Dopamine agonist therapy (e.g., cabergoline) is first-line treatment for prolactinomas and shrinks even large macroadenomas dramatically on serial MRI.",
+        "Transsphenoidal surgery is first-line for nonfunctioning macroadenomas with visual loss and for acromegaly, not prolactinomas.",
+        "Pituitary radiation is reserved for refractory tumors rather than first-line management of prolactinoma.",
+        "Somatostatin analogs are used as adjuvant therapy in acromegaly rather than first-line prolactinoma treatment."
+      ],
+      "visual_clues": [
+        "Panel A shows a large enhancing suprasellar lactotroph macroadenoma (yellow arrow)",
+        "Panels B and C demonstrate progressive, near-complete tumor regression",
+        "Demonstrates why medical dopamine agonist therapy replaces surgery as first-line care"
+      ],
+      "visual_target": "Serial coronal MRIs (A → B → C) showing dramatic shrinkage of a lactotroph macroadenoma with cabergoline",
+      "joint_panels": [],
+      "citations": [
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 28
+        },
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 36
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E11 Pituitary Diseases RLS slides and case discussion.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Prolactinoma First-Line Dopamine Agonist Therapy",
+      "condition_overview": "First-line treatment of prolactinomas (micro- or macroadenomas) is medical therapy with a dopamine agonist (e.g., cabergoline), which both normalizes prolactin and shrinks the tumor.",
+      "source_id": "s-386b3a6cdbd987913740",
+      "source_group_id": "g-0a2da01a319a11549932",
+      "variant_id": "v-b568ec24d76489c2a35b",
+      "image": "assets/display/e11-cabergoline-shrinkage-mri-15e02aedacb5db41.webp",
+      "zoom_image": "assets/zoom/e11-cabergoline-shrinkage-mri-15e02aedacb5db41.webp",
+      "original_image": "assets/originals/15e02aedacb5db41.png",
+      "original_filename": "Lactotroph Macroadenoma Shrinkage with Cabergoline - MRI.png"
+    },
+    {
+      "question_id": "q-e11-c4-acromegaly-facies",
+      "case_id": "case-e11-4",
+      "collection": "E11",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Clinical Recognition",
+      "tested_concept": "Craniofacial features of acromegaly (macrognathia, prognathism, frontal bossing, coarsened features)",
+      "scenario": "A 58-year-old man with hypertension and obstructive sleep apnea presents with new-onset diabetes mellitus, headaches, increased sweating, arthralgias, finger paresthesias, an increase in shoe size from 10 to 12, and a wedding ring that no longer fits. Pituitary MRI reveals a 2.0 cm adenoma compressing the optic chiasm.",
+      "lead_in": "Which combination of physical examination findings shown in these clinical photographs is most characteristic of this patient's pituitary disorder?",
+      "stem": "Which combination of physical examination findings shown in these clinical photographs is most characteristic of this patient's pituitary disorder?",
+      "options": [
+        "Moon facies, supraclavicular fat pads, and violaceous striae",
+        "Macrognathia, prognathism, frontal bossing, and coarse features",
+        "Periorbital myxedema, lateral eyebrow loss, and dry skin",
+        "Exophthalmos, lid retraction, and pretibial dermopathy"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Chronic growth hormone excess in adults after epiphyseal closure causes acromegaly, manifesting with acral enlargement (increasing shoe/ring size), diabetes mellitus, hypertension, and obstructive sleep apnea. Step 2. Typical craniofacial signs shown in the clinical photos include enlargement and projection of the jaw (macrognathia and prognathism), frontal bone/nasal enlargement, coarsened facial features, tooth separation, macroglossia, and thickened skin.",
+      "choice_rationales": [
+        "Moon facies, supraclavicular fat pads, and purple striae characterize Cushing syndrome (cortisol excess) rather than acromegaly.",
+        "Correct. Acromegaly classically produces macrognathia, prognathism, frontal bossing, nasal enlargement, jaw malocclusion, and coarse facial features.",
+        "Periorbital non-pitting puffiness and dry skin are findings of hypothyroidism (myxedema), not GH excess.",
+        "Exophthalmos, lid retraction, and pretibial myxedema are hallmarks of Graves disease."
+      ],
+      "visual_clues": [
+        "Prominent supraorbital ridges/frontal bossing and broadened nose",
+        "Mandibular enlargement (macrognathia) and forward jaw projection (prognathism) on lateral views (B, D)",
+        "Coarsened facial soft tissues and thickened skin with skin tags"
+      ],
+      "visual_target": "Classic craniofacial features of acromegaly on frontal and lateral clinical views",
+      "joint_panels": [],
+      "citations": [
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 30
+        },
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 31
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E11 Pituitary Diseases RLS slides and case discussion.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Acromegaly — Clinical & Craniofacial Features",
+      "condition_overview": "Adult GH excess causes acral growth, diabetes, HTN, OSA, macrognathia, prognathism, frontal bossing, coarse facial features, macroglossia, and thickened skin.",
+      "source_id": "s-353c6190a5e263cba201",
+      "source_group_id": "g-5c5014a833c8d09a168d",
+      "variant_id": "v-4289e1b09f733233b339",
+      "image": "assets/display/e11-acromegaly-facies-44596e3faa54d4db.webp",
+      "zoom_image": "assets/zoom/e11-acromegaly-facies-44596e3faa54d4db.webp",
+      "original_image": "assets/originals/44596e3faa54d4db.png",
+      "original_filename": "Facial Features of Acromegaly - Clinical Photo.png"
+    },
+    {
+      "question_id": "q-e11-c4-igf1-ogtt-workup",
+      "case_id": "case-e11-4",
+      "collection": "E11",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Diagnostic Testing Strategy",
+      "tested_concept": "Initial IGF-1 screen (age/sex-specific) followed by gold-standard 75 g OGTT failure to suppress GH (<1.0 ng/mL) in acromegaly",
+      "scenario": "A 58-year-old man with hypertension and obstructive sleep apnea presents with new-onset diabetes mellitus, headaches, increased sweating, arthralgias, finger paresthesias, an increase in shoe size from 10 to 12, and a wedding ring that no longer fits. Pituitary MRI reveals a 2.0 cm adenoma compressing the optic chiasm.",
+      "lead_in": "Which two-step laboratory strategy is recommended to screen for and then confirm this diagnosis?",
+      "stem": "Which two-step laboratory strategy is recommended to screen for and then confirm this diagnosis?",
+      "options": [
+        "Random serum GH screen, followed by insulin-induced hypoglycemia test",
+        "Age- and sex-specific IGF-1 screen, followed by 75 g oral glucose tolerance test",
+        "24-hour urinary free cortisol screen, followed by low-dose dexamethasone test",
+        "Fasting serum prolactin screen, followed by TRH stimulation test"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Because GH is secreted in pulses, an elevated random GH is not diagnostic; serum IGF-1 (interpreted against an age- and sex-specific reference range) is the recommended initial screen reflecting integrated daily GH secretion. Step 2. When IGF-1 is elevated, the gold-standard confirmatory test is a 75 g oral glucose tolerance test (OGTT): hyperglycemia normally suppresses GH nadir to < 1.0 ng/mL, whereas acromegaly fails to suppress GH (nadir > 2.0 ng/mL in 85%).",
+      "choice_rationales": [
+        "Random GH fluctuates too widely to serve as the diagnostic screen, and insulin-induced hypoglycemia is a stimulation test for GH deficiency, not GH excess.",
+        "Correct. Screen with age- and sex-adjusted serum IGF-1, then confirm autonomous GH secretion by failure to suppress GH (< 1.0 ng/mL) during a 75 g OGTT.",
+        "Urinary free cortisol and dexamethasone suppression evaluate Cushing syndrome rather than acromegaly.",
+        "Prolactin screening evaluates hyperprolactinemia rather than GH-secreting somatotroph adenomas."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only clinical case reasoning item",
+      "joint_panels": [],
+      "citations": [
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 33
+        },
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 34
+        },
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 36
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E11 Pituitary Diseases RLS slides and case discussion.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Acromegaly Diagnostic Testing (IGF-1 & OGTT)",
+      "condition_overview": "Screen acromegaly with age- and sex-specific IGF-1, then confirm with a 75 g OGTT showing failure to suppress GH nadir below 1.0 ng/mL.",
+      "source_group_id": "g-7e818760d13680f59c67",
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null
+    },
+    {
+      "question_id": "q-e11-c4-acromegaly-treatment",
+      "case_id": "case-e11-4",
+      "collection": "E11",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Clinical Management",
+      "tested_concept": "Transsphenoidal resection is first-line for acromegaly; adjuvant somatostatin analogs, dopamine agonists, and GH receptor antagonists",
+      "scenario": "A 58-year-old man with hypertension and obstructive sleep apnea presents with new-onset diabetes mellitus, headaches, increased sweating, arthralgias, finger paresthesias, an increase in shoe size from 10 to 12, and a wedding ring that no longer fits. Pituitary MRI reveals a 2.0 cm adenoma compressing the optic chiasm.",
+      "lead_in": "What is the first-line treatment for this patient's 2.0 cm GH-secreting macroadenoma?",
+      "stem": "What is the first-line treatment for this patient's 2.0 cm GH-secreting macroadenoma?",
+      "options": [
+        "Transsphenoidal surgical resection",
+        "Oral cabergoline monotherapy",
+        "Primary external pituitary radiation",
+        "Bilateral adrenalectomy"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Transsphenoidal surgical resection is the treatment of choice for acromegaly, especially with optic chiasm compression; surgical cure rates are inversely related to tumor size and preoperative GH levels (~40–50% for macroadenomas vs. > 85% for microadenomas). Step 2. When biochemical excess persists after surgery, adjuvant medical options include somatostatin analogs, dopamine agonists, and GH receptor antagonists (plus radiation therapy if needed).",
+      "choice_rationales": [
+        "Correct. Transsphenoidal resection is first-line treatment for acromegaly; persistent postoperative disease is treated with adjuvant somatostatin analogs, dopamine agonists, or GH receptor antagonists.",
+        "Cabergoline monotherapy is first-line for prolactinomas rather than GH-secreting macroadenomas compressing the optic chiasm.",
+        "Radiation therapy is not first-line due to delayed effect and hypopituitarism risk, and desmopressin/ketoconazole do not treat GH excess.",
+        "Adrenalectomy and radioactive iodine target adrenal and thyroid disease rather than somatotroph pituitary adenomas."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only clinical case reasoning item",
+      "joint_panels": [],
+      "citations": [
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 35
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E11 Pituitary Diseases RLS slides and case discussion.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Acromegaly Treatment & Adjuvant Therapy",
+      "condition_overview": "Transsphenoidal surgery is first-line for acromegaly; persistent disease is treated with adjuvant somatostatin analogs, dopamine agonists, GH receptor antagonists, or radiation.",
+      "source_group_id": "g-c02a03088910b1033c04",
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "case-e11-1",
+      "lecture": "E11",
+      "title": "Case 1: Postpartum Hypopituitarism (Sheehan Syndrome)",
+      "question_ids": [
+        "q-e11-c1-sheehan-prl-sequence",
+        "q-e11-c1-central-ai-labs",
+        "q-e11-c1-steroid-before-t4"
+      ]
+    },
+    {
+      "case_id": "case-e11-2",
+      "lecture": "E11",
+      "title": "Case 2: Nonfunctioning Macroadenoma & Post-Op AVP-D",
+      "question_ids": [
+        "q-e11-c2-sellar-mri-chiasm",
+        "q-e11-c2-transsphenoidal-rx",
+        "q-e11-c2-postop-avpd-dx",
+        "q-e11-c2-avpd-desmopressin"
+      ]
+    },
+    {
+      "case_id": "case-e11-3",
+      "lecture": "E11",
+      "title": "Case 3: Prolactinoma & Hyperprolactinemia",
+      "question_ids": [
+        "q-e11-c3-gnrh-inhibition",
+        "q-e11-c3-prolactin-ranges",
+        "q-e11-c3-cabergoline-shrinkage"
+      ]
+    },
+    {
+      "case_id": "case-e11-4",
+      "lecture": "E11",
+      "title": "Case 4: Acromegaly",
+      "question_ids": [
+        "q-e11-c4-acromegaly-facies",
+        "q-e11-c4-igf1-ogtt-workup",
+        "q-e11-c4-acromegaly-treatment"
+      ]
+    }
+  ],
   "retired_questions": [
     {
       "question_id": "q-e9-c1-prolactinoma-dx-tx",

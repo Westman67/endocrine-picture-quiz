@@ -1471,6 +1471,839 @@
           }
         }
       ]
+    },
+    {
+      "asset_id": "a-544cd5f76c2225d293603a6f04a72d4e48d3941c9812c584af2641bc7266961e",
+      "source_id": "s-17465b5b5fa655859aef",
+      "source_group_id": "g-634577794fc4bf469dd6",
+      "lecture_id": "E12",
+      "relative_path": "E12/Graves Disease Ophthalmopathy Patient 1 - Clinical Photo.png",
+      "sha256": "544cd5f76c2225d293603a6f04a72d4e48d3941c9812c584af2641bc7266961e",
+      "dimensions": [
+        1704,
+        1246
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E12 lecture original and quiz-safe derivative.",
+      "tested_concept": "Graves disease infiltrative ophthalmopathy (exophthalmos) specific to Graves disease",
+      "original_asset": "assets/originals/544cd5f76c2225d2.png",
+      "display_asset": "assets/display/e12-graves-ophthalmopathy-544cd5f76c2225d2.webp",
+      "source_origin": "lecture",
+      "source_collection": "E12 Lecture RLS",
+      "source_citation": {
+        "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+        "page": 16
+      },
+      "source_document_sha256": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3",
+      "current_document_sha256": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E12 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-48c9c4e4978f9b2064cd",
+          "asset": "assets/display/e12-graves-ophthalmopathy-544cd5f76c2225d2.webp",
+          "zoom_asset": "assets/zoom/e12-graves-ophthalmopathy-544cd5f76c2225d2.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1704,
+              1246
+            ],
+            "output_dimensions": [
+              1400,
+              1024
+            ],
+            "reason": "Unmasked quiz-safe clinical photo of bilateral infiltrative ophthalmopathy."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-ed6354b8f9c76eb8dce2629ff8f8ba70b0d520c1a3fb8e0410c0b3790dad7bfd",
+      "source_id": "s-9857a5a01a43d3a01a8a",
+      "source_group_id": "g-8b98678a5aa890979541",
+      "lecture_id": "E12",
+      "relative_path": "E12/Graves Disease Microscopic Panel 1 - Histology.png",
+      "sha256": "ed6354b8f9c76eb8dce2629ff8f8ba70b0d520c1a3fb8e0410c0b3790dad7bfd",
+      "dimensions": [
+        1763,
+        1504
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E12 lecture original and quiz-safe derivative.",
+      "tested_concept": "Graves disease histology: hyperplastic follicles, tall columnar epithelium, papillary infoldings, pale scalloped colloid",
+      "original_asset": "assets/originals/ed6354b8f9c76eb8.png",
+      "display_asset": "assets/display/e12-graves-histology-ed6354b8f9c76eb8.webp",
+      "source_origin": "lecture",
+      "source_collection": "E12 Lecture RLS",
+      "source_citation": {
+        "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+        "page": 33
+      },
+      "source_document_sha256": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3",
+      "current_document_sha256": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E12 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-bd6689b53dc9f4109803",
+          "asset": "assets/display/e12-graves-histology-ed6354b8f9c76eb8.webp",
+          "zoom_asset": "assets/zoom/e12-graves-histology-ed6354b8f9c76eb8.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1763,
+              1504
+            ],
+            "output_dimensions": [
+              1200,
+              1024
+            ],
+            "reason": "Unmasked quiz-safe thyroid histology showing hyperplastic follicles and scalloped colloid."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-d5a8ac5b6d2705e76559b352745f3db00735d2d4831d8446ac230970f0a18236",
+      "source_id": "s-ec17d622c89bd1e470cd",
+      "source_group_id": "g-538262c4d75fc7ffb305",
+      "lecture_id": "E12",
+      "relative_path": "E12/Hashimoto Thyroiditis Gross - Gross.png",
+      "sha256": "d5a8ac5b6d2705e76559b352745f3db00735d2d4831d8446ac230970f0a18236",
+      "dimensions": [
+        2243,
+        1710
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E12 lecture original and quiz-safe derivative.",
+      "tested_concept": "Hashimoto thyroiditis gross: diffusely enlarged, firm, pale tan-gray 'fish flesh' cut surface with intact capsule",
+      "original_asset": "assets/originals/d5a8ac5b6d2705e7.png",
+      "display_asset": "assets/display/e12-hashimoto-gross-d5a8ac5b6d2705e7.webp",
+      "source_origin": "lecture",
+      "source_collection": "E12 Lecture RLS",
+      "source_citation": {
+        "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+        "page": 35
+      },
+      "source_document_sha256": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3",
+      "current_document_sha256": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E12 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-e3c1d6146f64e59e6926",
+          "asset": "assets/display/e12-hashimoto-gross-d5a8ac5b6d2705e7.webp",
+          "zoom_asset": "assets/zoom/e12-hashimoto-gross-d5a8ac5b6d2705e7.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              2243,
+              1710
+            ],
+            "output_dimensions": [
+              1400,
+              1068
+            ],
+            "reason": "Unmasked quiz-safe gross thyroid specimen showing pale tan-gray cut surface."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-333d171981504e33bc98f84c9642deca4f090096b6966d2b8da27dafbe689940",
+      "source_id": "s-f45249a49b88ade14ca2",
+      "source_group_id": "g-3813fdd362522a39a659",
+      "lecture_id": "E12",
+      "relative_path": "E12/Hashimoto Thyroiditis Microscopic 2 - Histology.png",
+      "sha256": "333d171981504e33bc98f84c9642deca4f090096b6966d2b8da27dafbe689940",
+      "dimensions": [
+        2490,
+        1728
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E12 lecture original and quiz-safe derivative.",
+      "tested_concept": "Hashimoto thyroiditis histology: dense lymphoplasmacytic infiltrate with well-formed germinal centers and atrophic follicles",
+      "original_asset": "assets/originals/333d171981504e33.png",
+      "display_asset": "assets/display/e12-hashimoto-germinal-centers-333d171981504e33.webp",
+      "source_origin": "lecture",
+      "source_collection": "E12 Lecture RLS",
+      "source_citation": {
+        "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+        "page": 37
+      },
+      "source_document_sha256": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3",
+      "current_document_sha256": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E12 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-4cb75cf1e62a85714c25",
+          "asset": "assets/display/e12-hashimoto-germinal-centers-333d171981504e33.webp",
+          "zoom_asset": "assets/zoom/e12-hashimoto-germinal-centers-333d171981504e33.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              2490,
+              1728
+            ],
+            "output_dimensions": [
+              1200,
+              833
+            ],
+            "reason": "Unmasked quiz-safe thyroid histology showing dense lymphoplasmacytic infiltrate and germinal centers."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-234e236493a236b31cafd507343269bafd7c7d006440cce95efcc0ae79b4f817",
+      "source_id": "s-d02829b516ca4feb2cc1",
+      "source_group_id": "g-83b90e1157603728b8a8",
+      "lecture_id": "E12",
+      "relative_path": "E12/Hashimoto Thyroiditis Microscopic 3 - Histology.png",
+      "sha256": "234e236493a236b31cafd507343269bafd7c7d006440cce95efcc0ae79b4f817",
+      "dimensions": [
+        2584,
+        1728
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E12 lecture original and quiz-safe derivative.",
+      "tested_concept": "Hashimoto thyroiditis high-power histology: Hürthle (oncocytic) cells with abundant eosinophilic mitochondria-rich cytoplasm",
+      "original_asset": "assets/originals/234e236493a236b3.png",
+      "display_asset": "assets/display/e12-hashimoto-hurthle-cells-234e236493a236b3.webp",
+      "source_origin": "lecture",
+      "source_collection": "E12 Lecture RLS",
+      "source_citation": {
+        "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+        "page": 38
+      },
+      "source_document_sha256": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3",
+      "current_document_sha256": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E12 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-18c5c103947f5877f033",
+          "asset": "assets/display/e12-hashimoto-hurthle-cells-234e236493a236b3.webp",
+          "zoom_asset": "assets/zoom/e12-hashimoto-hurthle-cells-234e236493a236b3.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              2584,
+              1728
+            ],
+            "output_dimensions": [
+              1400,
+              937
+            ],
+            "reason": "Unmasked quiz-safe high-power histology with arrow indicating Hürthle (oncocytic) cells."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-f616bd49f8023994bfed0dc155f10780a601036035f4ac3f21982dcae12f080b",
+      "source_id": "s-dde2d92de5f097e0214c",
+      "source_group_id": "g-6588eaeb92dadcaa195a",
+      "lecture_id": "E12",
+      "relative_path": "E12/De Quervain Thyroiditis Microscopic - Histology.png",
+      "sha256": "f616bd49f8023994bfed0dc155f10780a601036035f4ac3f21982dcae12f080b",
+      "dimensions": [
+        2582,
+        1728
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E12 lecture original and quiz-safe derivative.",
+      "tested_concept": "De Quervain (subacute granulomatous) thyroiditis histology: granulomatous inflammation with multinucleated giant cells engulfing colloid",
+      "original_asset": "assets/originals/f616bd49f8023994.png",
+      "display_asset": "assets/display/e12-dequervain-histology-f616bd49f8023994.webp",
+      "source_origin": "lecture",
+      "source_collection": "E12 Lecture RLS",
+      "source_citation": {
+        "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+        "page": 44
+      },
+      "source_document_sha256": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3",
+      "current_document_sha256": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E12 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-88a661b98c2586e7c7ef",
+          "asset": "assets/display/e12-dequervain-histology-f616bd49f8023994.webp",
+          "zoom_asset": "assets/zoom/e12-dequervain-histology-f616bd49f8023994.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              2582,
+              1728
+            ],
+            "output_dimensions": [
+              1400,
+              937
+            ],
+            "reason": "Unmasked quiz-safe histology showing granulomatous inflammation and multinucleated giant cells."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-af73df78ae686bdff318d8542b5633175ee720c663dc03d20be5f6de1509fc0d",
+      "source_id": "s-9b734fa5540844c7d629",
+      "source_group_id": "g-8004165e74950d547c0b",
+      "lecture_id": "E12",
+      "relative_path": "E12/Riedel Thyroiditis Microscopic Panel A - Histology.png",
+      "sha256": "af73df78ae686bdff318d8542b5633175ee720c663dc03d20be5f6de1509fc0d",
+      "dimensions": [
+        1194,
+        762
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E12 lecture original and quiz-safe derivative.",
+      "tested_concept": "Riedel thyroiditis histology: dense hyalinized fibrosis replacing parenchyma and extending beyond the capsule",
+      "original_asset": "assets/originals/af73df78ae686bdf.png",
+      "display_asset": "assets/display/e12-riedel-histology-af73df78ae686bdf.webp",
+      "source_origin": "lecture",
+      "source_collection": "E12 Lecture RLS",
+      "source_citation": {
+        "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+        "page": 46
+      },
+      "source_document_sha256": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3",
+      "current_document_sha256": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E12 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-b8cf19876845ea5dcc55",
+          "asset": "assets/display/e12-riedel-histology-af73df78ae686bdf.webp",
+          "zoom_asset": "assets/zoom/e12-riedel-histology-af73df78ae686bdf.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1194,
+              762
+            ],
+            "output_dimensions": [
+              1194,
+              762
+            ],
+            "reason": "Unmasked quiz-safe histology showing dense hyalinized fibrosis replacing thyroid parenchyma."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-9c5e5672ed41014926e71a2923e2d6f359f5ac37c401a8433472b7ef89f0fcac",
+      "source_id": "s-505b83d1fe88068f43a4",
+      "source_group_id": "g-48c19e6ab42069ae83ba",
+      "lecture_id": "E12",
+      "relative_path": "E12/Diffuse Colloid Goiter - Histology.png",
+      "sha256": "9c5e5672ed41014926e71a2923e2d6f359f5ac37c401a8433472b7ef89f0fcac",
+      "dimensions": [
+        2594,
+        1728
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E12 lecture original and quiz-safe derivative.",
+      "tested_concept": "Diffuse colloid goiter histology: distended colloid-filled follicles lined by flattened inactive epithelium",
+      "original_asset": "assets/originals/9c5e5672ed410149.png",
+      "display_asset": "assets/display/e12-colloid-goiter-histology-9c5e5672ed410149.webp",
+      "source_origin": "lecture",
+      "source_collection": "E12 Lecture RLS",
+      "source_citation": {
+        "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+        "page": 51
+      },
+      "source_document_sha256": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3",
+      "current_document_sha256": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E12 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-7ceb4521fd2ccbfd89c4",
+          "asset": "assets/display/e12-colloid-goiter-histology-9c5e5672ed410149.webp",
+          "zoom_asset": "assets/zoom/e12-colloid-goiter-histology-9c5e5672ed410149.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              2594,
+              1728
+            ],
+            "output_dimensions": [
+              1400,
+              933
+            ],
+            "reason": "Unmasked quiz-safe histology showing distended colloid-filled follicles lined by flattened epithelium."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-0117771b34617369f92feb2e36415d1e1af9b7a7d4871648be8ee3772fc07cf8",
+      "source_id": "s-8269bd016b04415aec5e",
+      "source_group_id": "g-18c86b6a44a3308af33e",
+      "lecture_id": "E12",
+      "relative_path": "E12/Multinodular Goiter Gross Specimen - Gross.png",
+      "sha256": "0117771b34617369f92feb2e36415d1e1af9b7a7d4871648be8ee3772fc07cf8",
+      "dimensions": [
+        2116,
+        1728
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E12 lecture original and quiz-safe derivative.",
+      "tested_concept": "Multinodular goiter gross specimen: variably sized nodules with colloid, hemorrhage, cystic change, fibrosis, and calcification",
+      "original_asset": "assets/originals/0117771b34617369.png",
+      "display_asset": "assets/display/e12-mng-gross-0117771b34617369.webp",
+      "source_origin": "lecture",
+      "source_collection": "E12 Lecture RLS",
+      "source_citation": {
+        "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+        "page": 56
+      },
+      "source_document_sha256": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3",
+      "current_document_sha256": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E12 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-474df7ef761ad870d0ee",
+          "asset": "assets/display/e12-mng-gross-0117771b34617369.webp",
+          "zoom_asset": "assets/zoom/e12-mng-gross-0117771b34617369.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              2116,
+              1728
+            ],
+            "output_dimensions": [
+              1400,
+              1144
+            ],
+            "reason": "Unmasked quiz-safe gross specimen showing variably sized nodules with colloid, hemorrhage, and cystic change."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-1df60aeff4de31b7aa4dd9152e6e32c9607e96a806c0cc7cfa050a94b24e9222",
+      "source_id": "s-6eb5c4ab3a4aa1cb5e5f",
+      "source_group_id": "g-53ada524c8e7c5ca2b93",
+      "lecture_id": "E12",
+      "relative_path": "E12/Toxic Multinodular Goiter RAIU Hot Nodules - Radiograph.png",
+      "sha256": "1df60aeff4de31b7aa4dd9152e6e32c9607e96a806c0cc7cfa050a94b24e9222",
+      "dimensions": [
+        863,
+        870
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E12 lecture original and quiz-safe derivative.",
+      "tested_concept": "Toxic multinodular goiter (Plummer disease) RAIU scan: multiple autonomous hot nodules suppressing background thyroid tissue",
+      "original_asset": "assets/originals/1df60aeff4de31b7.png",
+      "display_asset": "assets/display/e12-tmng-raiu-1df60aeff4de31b7.webp",
+      "source_origin": "lecture",
+      "source_collection": "E12 Lecture RLS",
+      "source_citation": {
+        "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+        "page": 58
+      },
+      "source_document_sha256": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3",
+      "current_document_sha256": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E12 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-c7da59b7d83008c111c4",
+          "asset": "assets/display/e12-tmng-raiu-1df60aeff4de31b7.webp",
+          "zoom_asset": "assets/zoom/e12-tmng-raiu-1df60aeff4de31b7.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              863,
+              870
+            ],
+            "output_dimensions": [
+              863,
+              870
+            ],
+            "reason": "Unmasked quiz-safe RAIU scan showing multiple autonomous hot nodules with suppressed background tissue."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-32eb4b82693e167a9ed0fa90675342809292bbd58fbd5ab287d81b75a16a214f",
+      "source_id": "s-863a828988fed65ad694",
+      "source_group_id": "g-a1cd1b69754d6fd56411",
+      "lecture_id": "E17",
+      "relative_path": "E17/Parathyroid Hyperplasia - Histology.png",
+      "sha256": "32eb4b82693e167a9ed0fa90675342809292bbd58fbd5ab287d81b75a16a214f",
+      "dimensions": [
+        1408,
+        1627
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E17 lecture original and quiz-safe derivative.",
+      "tested_concept": "Parathyroid hyperplasia histology: hypercellular chief/oxyphil cells with decreased stromal fat and altered cellular cords",
+      "original_asset": "assets/originals/32eb4b82693e167a.png",
+      "display_asset": "assets/display/e17-parathyroid-hyperplasia-32eb4b82693e167a.webp",
+      "source_origin": "lecture",
+      "source_collection": "E17 Lecture RLS",
+      "source_citation": {
+        "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+        "page": 8
+      },
+      "source_document_sha256": "f1ffff830ccfab4af711bc1896658f41a53233e3c107c4b0fb940869bfdb2954",
+      "current_document_sha256": "f1ffff830ccfab4af711bc1896658f41a53233e3c107c4b0fb940869bfdb2954",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E17 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-613647007a8023e18151",
+          "asset": "assets/display/e17-parathyroid-hyperplasia-32eb4b82693e167a.webp",
+          "zoom_asset": "assets/zoom/e17-parathyroid-hyperplasia-32eb4b82693e167a.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1408,
+              1627
+            ],
+            "output_dimensions": [
+              1212,
+              1400
+            ],
+            "reason": "Unmasked quiz-safe histology showing hypercellular chief/oxyphil cells with markedly decreased stromal fat."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-34536ac6570d159d07e50ee5a3ed4e5b46da3e715398936264dcbd4bbbcd210e",
+      "source_id": "s-0441b2b0a3464e1e2a80",
+      "source_group_id": "g-82a91cc743bcf00a3f54",
+      "lecture_id": "E17",
+      "relative_path": "E17/Parathyroid Adenoma Pathology 1 - Histology.png",
+      "sha256": "34536ac6570d159d07e50ee5a3ed4e5b46da3e715398936264dcbd4bbbcd210e",
+      "dimensions": [
+        1358,
+        936
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E17 lecture original and quiz-safe derivative.",
+      "tested_concept": "Sporadic parathyroid adenoma histology: encapsulated hypercellular neoplasm with compressed rim of normal fat-rich parathyroid",
+      "original_asset": "assets/originals/34536ac6570d159d.png",
+      "display_asset": "assets/display/e17-parathyroid-adenoma-rim-34536ac6570d159d.webp",
+      "source_origin": "lecture",
+      "source_collection": "E17 Lecture RLS",
+      "source_citation": {
+        "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+        "page": 13
+      },
+      "source_document_sha256": "f1ffff830ccfab4af711bc1896658f41a53233e3c107c4b0fb940869bfdb2954",
+      "current_document_sha256": "f1ffff830ccfab4af711bc1896658f41a53233e3c107c4b0fb940869bfdb2954",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E17 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-c078ee6ddb91d290e51a",
+          "asset": "assets/display/e17-parathyroid-adenoma-rim-34536ac6570d159d.webp",
+          "zoom_asset": "assets/zoom/e17-parathyroid-adenoma-rim-34536ac6570d159d.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1358,
+              936
+            ],
+            "output_dimensions": [
+              1358,
+              936
+            ],
+            "reason": "Unmasked quiz-safe histology showing encapsulated parathyroid adenoma with compressed rim of normal adipose-rich parathyroid."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-afeb531ac7921993f8c9b16286b4db10d1ce0fa3b8d47cba6bac955a2fe4af3c",
+      "source_id": "s-3e7210939cd514ca2b4c",
+      "source_group_id": "g-284f546f4df38dbf8fb9",
+      "lecture_id": "E17",
+      "relative_path": "E17/Parathyroid Enlarged Pleomorphic Nuclei - Histology.png",
+      "sha256": "afeb531ac7921993f8c9b16286b4db10d1ce0fa3b8d47cba6bac955a2fe4af3c",
+      "dimensions": [
+        1285,
+        1729
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E17 lecture original and quiz-safe derivative.",
+      "tested_concept": "Sporadic parathyroid adenoma high-power histology: enlarged pleomorphic nuclei (not diagnostic of carcinoma alone)",
+      "original_asset": "assets/originals/afeb531ac7921993.png",
+      "display_asset": "assets/display/e17-parathyroid-pleomorphic-afeb531ac7921993.webp",
+      "source_origin": "lecture",
+      "source_collection": "E17 Lecture RLS",
+      "source_citation": {
+        "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+        "page": 14
+      },
+      "source_document_sha256": "f1ffff830ccfab4af711bc1896658f41a53233e3c107c4b0fb940869bfdb2954",
+      "current_document_sha256": "f1ffff830ccfab4af711bc1896658f41a53233e3c107c4b0fb940869bfdb2954",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E17 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-1a4023b20685cd4aa442",
+          "asset": "assets/display/e17-parathyroid-pleomorphic-afeb531ac7921993.webp",
+          "zoom_asset": "assets/zoom/e17-parathyroid-pleomorphic-afeb531ac7921993.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1285,
+              1729
+            ],
+            "output_dimensions": [
+              1041,
+              1400
+            ],
+            "reason": "Unmasked quiz-safe high-power histology showing enlarged pleomorphic nuclei within a benign parathyroid adenoma."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-506eaaeceb94c858a81dd6f8112d37940e1bf9d51a12bb413775106896e3b863",
+      "source_id": "s-a71d5b7e9c03388a787f",
+      "source_group_id": "g-825024fc7fd23ddc1237",
+      "lecture_id": "E17",
+      "relative_path": "E17/Parathyroid Carcinoma Invasion into Thyroid Gland - Histology.png",
+      "sha256": "506eaaeceb94c858a81dd6f8112d37940e1bf9d51a12bb413775106896e3b863",
+      "dimensions": [
+        2066,
+        1272
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E17 lecture original and quiz-safe derivative.",
+      "tested_concept": "Parathyroid carcinoma histology: unequivocal invasion of parathyroid tumor into adjacent thyroid gland",
+      "original_asset": "assets/originals/506eaaeceb94c858.png",
+      "display_asset": "assets/display/e17-parathyroid-carcinoma-thyroid-506eaaeceb94c858.webp",
+      "source_origin": "lecture",
+      "source_collection": "E17 Lecture RLS",
+      "source_citation": {
+        "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+        "page": 18
+      },
+      "source_document_sha256": "f1ffff830ccfab4af711bc1896658f41a53233e3c107c4b0fb940869bfdb2954",
+      "current_document_sha256": "f1ffff830ccfab4af711bc1896658f41a53233e3c107c4b0fb940869bfdb2954",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E17 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-1f25bd20da28e74a5dcc",
+          "asset": "assets/display/e17-parathyroid-carcinoma-thyroid-506eaaeceb94c858.webp",
+          "zoom_asset": "assets/zoom/e17-parathyroid-carcinoma-thyroid-506eaaeceb94c858.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              2066,
+              1272
+            ],
+            "output_dimensions": [
+              1400,
+              862
+            ],
+            "reason": "Unmasked quiz-safe histology showing parathyroid carcinoma invading directly into adjacent thyroid parenchyma."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-93e8fa9c9189d3a58276dfeb511ad296a9d93a080f898f44571ebb2bacdfbb47",
+      "source_id": "s-c2c0af1b68427bef0118",
+      "source_group_id": "g-bceefb049de8d52c2f1c",
+      "lecture_id": "E17",
+      "relative_path": "E17/Parathyroid Carcinoma Vessel Invasion - Histology.png",
+      "sha256": "93e8fa9c9189d3a58276dfeb511ad296a9d93a080f898f44571ebb2bacdfbb47",
+      "dimensions": [
+        1180,
+        1538
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E17 lecture original and quiz-safe derivative.",
+      "tested_concept": "Parathyroid carcinoma histology: definitive vascular invasion associated with CDC73/parafibromin mutation",
+      "original_asset": "assets/originals/93e8fa9c9189d3a5.png",
+      "display_asset": "assets/display/e17-parathyroid-carcinoma-vessel-93e8fa9c9189d3a5.webp",
+      "source_origin": "lecture",
+      "source_collection": "E17 Lecture RLS",
+      "source_citation": {
+        "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+        "page": 19
+      },
+      "source_document_sha256": "f1ffff830ccfab4af711bc1896658f41a53233e3c107c4b0fb940869bfdb2954",
+      "current_document_sha256": "f1ffff830ccfab4af711bc1896658f41a53233e3c107c4b0fb940869bfdb2954",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E17 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-0e3aa2f94834fef643d9",
+          "asset": "assets/display/e17-parathyroid-carcinoma-vessel-93e8fa9c9189d3a5.webp",
+          "zoom_asset": "assets/zoom/e17-parathyroid-carcinoma-vessel-93e8fa9c9189d3a5.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1180,
+              1538
+            ],
+            "output_dimensions": [
+              1075,
+              1400
+            ],
+            "reason": "Unmasked quiz-safe histology showing definitive vascular invasion by parathyroid carcinoma."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-47e687501a5b3d7c450a5642a1ba761fcc05ee71df4e4c51d5f80869da9e0a4f",
+      "source_id": "s-2db9d6ea87a702489e68",
+      "source_group_id": "g-559b88970935b44b22d7",
+      "lecture_id": "E17",
+      "relative_path": "E17/HPT-JT Skull Reconstruction - CT.png",
+      "sha256": "47e687501a5b3d7c450a5642a1ba761fcc05ee71df4e4c51d5f80869da9e0a4f",
+      "dimensions": [
+        1222,
+        1752
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E17 lecture original and quiz-safe derivative.",
+      "tested_concept": "Hyperparathyroidism-Jaw Tumor (HPT-JT) syndrome 3D skull CT showing mandibular/maxillary fibro-osseous lesions",
+      "original_asset": "assets/originals/47e687501a5b3d7c.png",
+      "display_asset": "assets/display/e17-hptjt-skull-ct-47e687501a5b3d7c.webp",
+      "source_origin": "lecture",
+      "source_collection": "E17 Lecture RLS",
+      "source_citation": {
+        "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+        "page": 35
+      },
+      "source_document_sha256": "f1ffff830ccfab4af711bc1896658f41a53233e3c107c4b0fb940869bfdb2954",
+      "current_document_sha256": "f1ffff830ccfab4af711bc1896658f41a53233e3c107c4b0fb940869bfdb2954",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E17 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-bef339a8e123222bde95",
+          "asset": "assets/display/e17-hptjt-skull-ct-47e687501a5b3d7c.webp",
+          "zoom_asset": "assets/zoom/e17-hptjt-skull-ct-47e687501a5b3d7c.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1222,
+              1752
+            ],
+            "output_dimensions": [
+              977,
+              1400
+            ],
+            "reason": "Unmasked quiz-safe 3D skull CT showing fibro-osseous lesions of the mandible and maxilla."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-3d87170da027ae8e9f19b5632207566ed5a32bdad20558b2e1eb31729f7c56dd",
+      "source_id": "s-c674ed064be1e21ef190",
+      "source_group_id": "g-dc64abfb9ae9d62a9e88",
+      "lecture_id": "E17",
+      "relative_path": "E17/MEN1 Parathyroid Lesions - Histology.png",
+      "sha256": "3d87170da027ae8e9f19b5632207566ed5a32bdad20558b2e1eb31729f7c56dd",
+      "dimensions": [
+        1310,
+        1381
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E17 lecture original and quiz-safe derivative.",
+      "tested_concept": "MEN1 syndrome parathyroid histology showing multinodular multiglandular parathyroid lesions",
+      "original_asset": "assets/originals/3d87170da027ae8e.png",
+      "display_asset": "assets/display/e17-men1-parathyroid-3d87170da027ae8e.webp",
+      "source_origin": "lecture",
+      "source_collection": "E17 Lecture RLS",
+      "source_citation": {
+        "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+        "page": 28
+      },
+      "source_document_sha256": "f1ffff830ccfab4af711bc1896658f41a53233e3c107c4b0fb940869bfdb2954",
+      "current_document_sha256": "f1ffff830ccfab4af711bc1896658f41a53233e3c107c4b0fb940869bfdb2954",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E17 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-31f99df8140d7b7fcabc",
+          "asset": "assets/display/e17-men1-parathyroid-3d87170da027ae8e.webp",
+          "zoom_asset": "assets/zoom/e17-men1-parathyroid-3d87170da027ae8e.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1310,
+              1381
+            ],
+            "output_dimensions": [
+              1310,
+              1381
+            ],
+            "reason": "Unmasked quiz-safe histology showing multinodular parathyroid lesions."
+          }
+        }
+      ]
     }
   ]
 }

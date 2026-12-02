@@ -10630,6 +10630,984 @@
       "case_context": null,
       "condition_name": "Circadian Endocrine Rhythms",
       "condition_overview": "Circadian = ~24 h (sleep-wake: cortisol, melatonin); ultradian = <24 h (GnRH/LH pulses); infradian = >24 h (menstrual cycle)."
+    },
+    {
+      "question_id": "q-e10-follicular-synthesis-tpo",
+      "source_id": "s-6037d8bab5e69d24a5f7",
+      "source_group_id": "g-8c12cca499781933a38a",
+      "variant_id": "v-06005d1dfa35ebc0125c",
+      "collection": "E10",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Pathway & Enzyme Mechanism",
+      "tested_concept": "Thyroid peroxidase (TPO) uses DUOX-generated H₂O₂ at the apical membrane for iodide oxidation, tyrosine organification, and MIT/DIT coupling",
+      "stem": "In this thyroid follicular cell pathway, congenital loss-of-function of Enzyme B prevents H₂O₂-dependent iodination of thyroglobulin tyrosine residues and coupling of MIT and DIT. Which enzyme is Enzyme B?",
+      "options": [
+        "Sodium–iodide symporter",
+        "Thyroid peroxidase",
+        "Iodotyrosine deiodinase",
+        "Type 2 deiodinase"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Enzyme B sits at the apical follicular membrane adjacent to dual oxidase (which supplies H₂O₂) and catalyzes both iodination (organification) of thyroglobulin tyrosines into MIT/DIT and coupling into T₃ and T₄. Step 2. That dual apical enzyme is thyroid peroxidase (TPO), whereas Transporter A (pendrin) mediates apical iodide efflux and NIS traps iodide across the basolateral membrane.",
+      "choice_rationales": [
+        "The sodium–iodide symporter (NIS) is located on the basolateral membrane and cotransports Na⁺ and I⁻ from blood into the follicular cell.",
+        "Correct. Thyroid peroxidase (TPO) uses dual oxidase–generated H₂O₂ at the apical border to oxidize iodide, organify thyroglobulin tyrosines, and couple MIT/DIT.",
+        "Iodotyrosine deiodinase acts intracellularly after colloid proteolysis to recycle iodide from uncoupled MIT and DIT residues.",
+        "Type 2 deiodinase converts T₄ to active T₃ in peripheral target tissues (heart, skeletal muscle, fat, pituitary, CNS) rather than synthesizing hormone in colloid."
+      ],
+      "visual_clues": [
+        "Enzyme B is positioned at the apical membrane facing the follicle lumen",
+        "Dual oxidase supplies H₂O₂ directly to Enzyme B for both iodination and coupling steps",
+        "Transporter A sits just above Dual oxidase mediating apical I⁻ exit into colloid"
+      ],
+      "visual_target": "Apical thyroid peroxidase (Enzyme B) catalyzing H₂O₂-dependent iodination and coupling",
+      "joint_panels": [],
+      "image": "assets/display/e10-thyroid-synthesis-3dd5ef6e9b397653.webp",
+      "zoom_image": "assets/zoom/e10-thyroid-synthesis-3dd5ef6e9b397653.webp",
+      "original_image": "assets/originals/3dd5ef6e9b397653.png",
+      "original_filename": "Thyroid Hormone Synthesis in the Follicular Cell - Diagram.png",
+      "citations": [
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 11
+        },
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 12
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E10 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Thyroid Hormone Synthesis (Follicular Cell)",
+      "condition_overview": "Follicular cells trap I⁻ via basolateral NIS, export it via apical pendrin, and use DUOX-derived H₂O₂ with thyroid peroxidase (TPO) for organification and MIT/DIT coupling."
+    },
+    {
+      "question_id": "q-e10-t4-inner-ring-d3-rt3",
+      "source_id": "s-e64aa064c79a14e2a155",
+      "source_group_id": "g-f7fce3c516ba0dd59eaa",
+      "variant_id": "v-09d2a44f9a778bda7dd2",
+      "collection": "E10",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Hormone Metabolism & Structure",
+      "tested_concept": "Inner-ring deiodination of T₄ by type 3 deiodinase (D3) produces biologically inactive reverse T₃ (rT₃)",
+      "stem": "In this thyroid hormone deiodination pathway, which enzyme acts at Enzyme B to generate Product B via inner-ring iodine removal?",
+      "options": [
+        "Type 3 deiodinase forming inactive reverse T₃",
+        "Type 1 deiodinase forming active reverse T₃",
+        "Type 2 deiodinase forming inactive reverse T₃",
+        "Thyroid peroxidase forming active triiodothyronine"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The left pathway removes an outer-ring iodine from T₄ via type 1 and type 2 deiodinases (D₁/D₂) to generate biologically active T₃. Step 2. The right pathway removes an inner-ring iodine via type 3 deiodinase (D₃, Enzyme B) to form reverse T₃ (rT₃, Product B), which has no known biological activity.",
+      "choice_rationales": [
+        "Correct. Type 3 deiodinase (D₃) catalyzes inner-ring deiodination of T₄ to produce reverse T₃ (rT₃), an inactive metabolite.",
+        "Type 1 deiodinase (D₁) in liver and kidney performs activating outer-ring deiodination to T₃, and reverse T₃ is biologically inactive.",
+        "Type 2 deiodinase (D₂) in heart, skeletal muscle, fat, pituitary, and CNS converts T₄ to active T₃ rather than forming rT₃.",
+        "Thyroid peroxidase catalyzes follicular iodide oxidation, organification, and MIT/DIT coupling inside the thyroid gland rather than peripheral T₄ deiodination."
+      ],
+      "visual_clues": [
+        "Left arrow shows outer-ring deiodination by D₁ and D₂ yielding active 3,5,3'-T₃",
+        "Right arrow removes an inner-ring iodine atom from T₄ to produce Product B",
+        "Product B retains two outer-ring iodines and one inner-ring iodine (3,3',5'-rT₃)"
+      ],
+      "visual_target": "Inner-ring deiodination by type 3 deiodinase (Enzyme B) yielding inactive reverse T₃ (Product B)",
+      "joint_panels": [],
+      "image": "assets/display/e10-t4-t3-rt3-4c8693fb38bb992a.webp",
+      "zoom_image": "assets/zoom/e10-t4-t3-rt3-4c8693fb38bb992a.webp",
+      "original_image": "assets/originals/4c8693fb38bb992a.png",
+      "original_filename": "Structures of T4 T3 and Reverse T3 - Diagram.png",
+      "citations": [
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 9
+        },
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 10
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E10 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "T₄, T₃, and Reverse T₃ Deiodination",
+      "condition_overview": "The thyroid secretes ~90% T₄ and ~10% T₃; peripheral D₁/D₂ activate T₄ to T₃ by outer-ring deiodination, whereas D₃ inactivates T₄ to reverse T₃ by inner-ring deiodination."
+    },
+    {
+      "question_id": "q-e10-nuclear-tr-rxr-heterodimer",
+      "source_id": "s-6f5b81076f0df93936ec",
+      "source_group_id": "g-59897abdc7906d0a0ef1",
+      "variant_id": "v-ab1b9fdbb0f91bc6456d",
+      "collection": "E10",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Receptor & Gene Transcription",
+      "tested_concept": "T₃ binds nuclear thyroid hormone receptor (TR), which binds DNA thyroid response elements (TRE) as a TR–RXR heterodimer",
+      "stem": "In this target cell, cytosolic D₂ deiodinase converts T₄ into T₃, which enters the nucleus and binds TR at the thyroid response element (TRE). Which nuclear receptor is heterodimer partner X?",
+      "options": [
+        "Glucocorticoid receptor (GR)",
+        "Androgen receptor (AR)",
+        "Retinoid X receptor (RXR)",
+        "Estrogen receptor (ER)"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. T₃ and T₄ enter target cells via carrier-mediated transporters (MCT 8/10), and T₃ binds with high affinity to the nuclear thyroid hormone receptor (TR). Step 2. TR binds DNA thyroid response elements (TREs) as a heterodimer with the retinoid X receptor (RXR, partner X), switching from transcriptional repression (absent T₃) to activation when T₃ binds.",
+      "choice_rationales": [
+        "Glucocorticoid receptors act as ligand-activated homodimers in the cytosol/nucleus rather than heterodimerizing with TR on TREs.",
+        "Androgen receptors form homodimers upon dihydrotestosterone or testosterone binding rather than partnering with TR.",
+        "Correct. Nuclear TR typically binds DNA at thyroid response elements as a heterodimer with the retinoid X receptor (RXR).",
+        "Estrogen receptors bind estrogen response elements as homodimers rather than serving as the obligate TR heterodimer partner."
+      ],
+      "visual_clues": [
+        "TR and partner X sit side by side as a heterodimer directly on the DNA TRE",
+        "Without T₃, the TR–X complex recruits corepressors and represses transcription",
+        "With T₃ generated by D₂ deiodinase, the TR–X complex activates gene transcription"
+      ],
+      "visual_target": "Retinoid X receptor (RXR, partner X) forming a nuclear heterodimer with TR on DNA",
+      "joint_panels": [],
+      "image": "assets/display/e10-thyroid-cell-action-a022e1b75d15f41b.webp",
+      "zoom_image": "assets/zoom/e10-thyroid-cell-action-a022e1b75d15f41b.webp",
+      "original_image": "assets/originals/a022e1b75d15f41b.png",
+      "original_filename": "Thyroid Hormone Action Within the Cell - Diagram.png",
+      "citations": [
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 17
+        },
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 18
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E10 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Nuclear Thyroid Hormone Receptor Signaling",
+      "condition_overview": "T₃ enters cells via MCT8/10, binds nuclear TR–RXR heterodimers on DNA thyroid response elements (TREs), and switches target genes from repression to active transcription."
+    },
+    {
+      "question_id": "q-e10-hand-radiograph-bone-age",
+      "source_id": "s-98d836b58526ec1400a4",
+      "source_group_id": "g-8391c8d6c15d5c263dbd",
+      "variant_id": "v-84095199b1a1a9063aa2",
+      "collection": "E10",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Radiographic & Developmental Interpretation",
+      "tested_concept": "Thyroid hormone deficiency before epiphyseal fusion delays skeletal/carpal ossification and causes short stature, which improves with hormone replacement",
+      "stem": "These two hand radiographs compare skeletal development in pediatric thyroid physiology. What best explains the radiographic difference between Panel A and Panel B?",
+      "options": [
+        "Panel A reflects untreated childhood hypothyroidism with delayed carpal ossification",
+        "Panel A reflects juvenile hyperthyroidism with premature epiphyseal fusion",
+        "Panel B reflects congenital iodine deficiency with arrested bone maturation",
+        "Panel B reflects excess calcitonin suppressing osteoclastic bone remodeling"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Panel A shows markedly delayed skeletal maturation with absent carpal ossification centers and immature epiphyses compared with Panel B, which displays well-developed carpal bones and epiphyseal centers. Step 2. Thyroid hormones are essential for normal bone formation and linear growth prior to epiphyseal fusion; deficiency causes delayed bone age and short stature, whereas timely replacement restores skeletal maturation.",
+      "choice_rationales": [
+        "Correct. Untreated childhood hypothyroidism delays ossification of carpal bones and epiphyses (Panel A), whereas normal thyroid status or replacement yields mature carpal ossification (Panel B).",
+        "Panel A shows absent carpal ossification and wide open growth plates (delayed maturation), the opposite of premature epiphyseal fusion.",
+        "Panel B displays multiple well-formed carpal bones and advanced epiphyseal development rather than arrested maturation.",
+        "Calcitonin inhibits osteoclasts to regulate serum calcium rather than driving pediatric carpal ossification and linear bone maturation."
+      ],
+      "visual_clues": [
+        "Panel A lacks visible carpal ossification centers at the wrist and has smaller, less mature epiphyses",
+        "Panel B demonstrates multiple ossified carpal bones and mature radial/phalangeal epiphyses",
+        "Side-by-side comparison illustrates reversible skeletal maturation lag in thyroid deficiency"
+      ],
+      "visual_target": "Delayed carpal and epiphyseal ossification in Panel A (hypothyroidism) vs. normal/restored bone age in Panel B",
+      "joint_panels": [],
+      "image": "assets/display/e10-hand-radiographs-334b6b8f1a92e070.webp",
+      "zoom_image": "assets/zoom/e10-hand-radiographs-334b6b8f1a92e070.webp",
+      "original_image": "assets/originals/334b6b8f1a92e070.png",
+      "original_filename": "Hand Radiographs A and B - Radiograph.png",
+      "citations": [
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 23
+        },
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 27
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E10 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Thyroid Hormone & Pediatric Bone Maturation",
+      "condition_overview": "Thyroid hormone deficiency before epiphyseal fusion delays bone age and impairs linear growth; early diagnosis and replacement prevent permanent developmental deficits."
+    },
+    {
+      "question_id": "q-e10-elderly-deiodination-rt3",
+      "source_id": "s-0377b7a4f1c5257a6d00",
+      "source_group_id": "g-c6d03132c981657155a7",
+      "variant_id": "v-0a2fa5981b0a6e44fe91",
+      "collection": "E10",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Age-Related Hormone Physiology",
+      "tested_concept": "In healthy elderly adults, TSH and free T₃ decline, free T₄ stays unchanged (reduced D1/D2 clearance), and inactive reverse T₃ (rT₃) rises",
+      "stem": "In this diagram of age-related changes in the thyroid axis, serum TSH and free T₃ fall while free T₄ remains unchanged due to reduced D₁ and D₂ degradation. Which molecule accumulates at Metabolite X?",
+      "options": [
+        "Diiodotyrosine (DIT)",
+        "Thyroxine-binding globulin",
+        "Monoiodotyrosine (MIT)",
+        "Reverse T₃ (rT₃)"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. In the elderly, reduced hypothalamic TRH or heightened thyrotroph negative-feedback sensitivity lowers TSH and thyroidal T₄ secretion, while reduced D₁/D₂ activity keeps serum T₄ unchanged and lowers T₃. Step 2. Because D₃ continues converting T₄ into the inactive inner-ring product while its further degradation declines, reverse T₃ (rT₃, Metabolite X) increases with age.",
+      "choice_rationales": [
+        "DIT is an iodinated tyrosine intermediate within follicular thyroglobulin rather than a circulating peripheral deiodination product of T₄.",
+        "Thyroxine-binding globulin is a hepatic carrier protein in plasma, not a peripheral deiodination metabolite derived from T₄.",
+        "MIT is formed during follicular organification on thyroglobulin and recycled intracellularly by iodotyrosine deiodinase.",
+        "Correct. Inactive reverse T₃ (rT₃), formed by type 3 deiodinase, increases in elderly individuals while TSH and free T₃ decline and free T₄ stays unchanged."
+      ],
+      "visual_clues": [
+        "TRH and TSH arrows point downward while serum T₄ displays an equals (=) sign",
+        "T₃ decreases alongside reduced DIO activity on the left branch",
+        "Metabolite X on the right branch shows an upward red arrow before conversion to T₂"
+      ],
+      "visual_target": "Increased inactive reverse T₃ (Metabolite X) in age-related thyroid hormone metabolism",
+      "joint_panels": [],
+      "image": "assets/display/e10-elderly-deiodination-232958badf4e5a48.webp",
+      "zoom_image": "assets/zoom/e10-elderly-deiodination-232958badf4e5a48.webp",
+      "original_image": "assets/originals/232958badf4e5a48.png",
+      "original_filename": "Thyroid Hormone Deiodination in the Elderly - Diagram.png",
+      "citations": [
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 40
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E10 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Thyroid Function in the Elderly",
+      "condition_overview": "Healthy aging features decreased TSH and free T₃, unchanged free T₄ due to lower D₁/D₂ degradation, and increased inactive reverse T₃."
+    },
+    {
+      "question_id": "q-e10-calcitonin-c-cells-mtc",
+      "source_group_id": "g-23a3195373579535312b",
+      "collection": "E10",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Histology & Hormone Function",
+      "tested_concept": "Parafollicular (C) cells in interfollicular spaces secrete calcitonin, which mainly inhibits osteoclast activity and serves as a marker for medullary thyroid cancer",
+      "stem": "A 54-year-old man is evaluated for a firm thyroid nodule and markedly elevated serum calcitonin. Which cell population and primary physiologic mechanism correspond to this hormone?",
+      "options": [
+        "Parafollicular C cells; inhibits osteoclast activity in bone",
+        "Follicular epithelial cells; stimulates osteoclast activity in bone",
+        "Parafollicular C cells; increases renal tubular calcium reabsorption",
+        "Follicular epithelial cells; enhances intestinal calcium absorption"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Calcitonin is a peptide hormone produced by parafollicular (C) cells situated in the interfollicular spaces of the thyroid gland, and elevated serum calcitonin is used to diagnose medullary thyroid cancer. Step 2. Its major physiologic action is inhibiting osteoclastic bone resorption (with a minor role decreasing renal calcium reabsorption) to lower blood calcium.",
+      "choice_rationales": [
+        "Correct. Parafollicular (C) cells secrete calcitonin, whose major physiologic role is inhibiting osteoclast activity in bone; elevated levels mark medullary thyroid cancer.",
+        "Follicular cells synthesize T₄ and T₃ rather than calcitonin, and calcitonin inhibits rather than stimulates osteoclasts.",
+        "Calcitonin has a minor renal effect of decreasing (not increasing) calcium reabsorption in the kidneys.",
+        "Intestinal calcium absorption is stimulated by calcitriol (1,25-dihydroxyvitamin D), whereas thyroid follicular cells produce T₄ and T₃."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 3
+        },
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 4
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E10 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Calcitonin & Parafollicular C Cells",
+      "condition_overview": "Parafollicular (C) cells secrete calcitonin, which inhibits osteoclasts, slightly decreases renal Ca²⁺ reabsorption, and diagnoses medullary thyroid cancer."
+    },
+    {
+      "question_id": "q-e10-tbg-pregnancy-free-t4",
+      "source_group_id": "g-817d059f7d1153b1d515",
+      "collection": "E10",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Binding Proteins & Lab Interpretation",
+      "tested_concept": "Estrogen/pregnancy/OCPs elevate hepatic TBG, increasing total T₄ and T₃ while free T₄, free T₃, and clinical thyroid status remain normal",
+      "stem": "A 27-year-old woman taking an estrogen-containing oral contraceptive pill has routine labs showing elevated total T₄ and elevated total T₃. She has no heat intolerance, weight loss, or tremor. Which additional finding is expected?",
+      "options": [
+        "Elevated free T₄ and suppressed TSH",
+        "Normal free T₄ and normal free T₃",
+        "Reduced free T₄ and elevated TSH",
+        "Low thyroxine-binding globulin level"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Over 99% of circulating T₄ and T₃ is bound to plasma proteins, primarily thyroxine-binding globulin (TBG). Estrogen therapy, oral contraceptives, and pregnancy stimulate hepatic TBG synthesis. Step 2. Higher TBG expands the protein-bound buffering pool and raises total T₄ and total T₃, while free T₄, free T₃, and clinical thyroid function remain normal.",
+      "choice_rationales": [
+        "Elevated free T₄ and suppressed TSH indicate true hyperthyroidism (e.g., Graves disease), whereas estrogen-induced TBG elevation leaves free hormone levels normal.",
+        "Correct. Estrogen increases hepatic TBG production, raising total T₄ and total T₃ while leaving biologically active free T₄ and free T₃ normal.",
+        "Reduced free T₄ and elevated TSH reflect primary hypothyroidism rather than a binding-protein elevation.",
+        "Thyroxine-binding globulin decreases in nephrotic syndrome, chronic hepatitis, or high-dose glucocorticoid/testosterone therapy, whereas estrogen increases TBG."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 15
+        },
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 16
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E10 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Thyroxine-Binding Globulin (TBG) Alterations",
+      "condition_overview": "Estrogen/pregnancy raise TBG (high total T₄/T₃, normal fT₄/fT₃); nephrotic syndrome, chronic hepatitis, and steroids lower TBG while generally preserving normal free hormone levels."
+    },
+    {
+      "question_id": "q-e10-pregnancy-hcg-fetal-thyroid",
+      "source_group_id": "g-ecb3526ce55c2379d23a",
+      "collection": "E10",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Pregnancy & Developmental Physiology",
+      "tested_concept": "First-trimester hCG shares an α-subunit with TSH and exerts thyrotropic effects (raising fT₃/fT₄ and suppressing TSH); fetal brain relies on maternal thyroid hormone before 16–20 weeks",
+      "stem": "During the first trimester of a normal pregnancy, a 30-year-old euthyroid woman has mildly elevated free T₄ and a mildly suppressed TSH. Which mechanism best accounts for this transient physiologic shift?",
+      "options": [
+        "Early autonomous secretion of T₄ by the 8-week fetal thyroid gland",
+        "Direct thyrotropic stimulation of maternal TSH receptors by hCG",
+        "Increased placental type 3 deiodinase converting reverse T₃ into T₃",
+        "Reduced maternal hypothalamic TRH sensitivity from high progesterone"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Human chorionic gonadotropin (hCG) shares an identical α-subunit with TSH (as well as LH and FSH) and exerts direct thyrotropic activity during the first trimester. Step 2. This hCG surge raises maternal fT₃ and fT₄ and suppresses TSH without causing clinical hyperthyroidism, while maternal thyroid hormone supplies essential neurodevelopment until the fetal thyroid begins functioning around 16–20 weeks gestation.",
+      "choice_rationales": [
+        "The fetal thyroid gland does not begin functioning until roughly 16–20 weeks gestation, so the fetus depends on maternal thyroid hormone in the first trimester.",
+        "Correct. Structurally similar to TSH (sharing the α-subunit), first-trimester hCG stimulates maternal TSH receptors to raise fT₃/fT₄ and mildly suppress TSH.",
+        "Type 3 deiodinase inactivates T₄ into reverse T₃ rather than converting reverse T₃ into active T₃.",
+        "Progesterone does not drive the first-trimester fT₄ surge; hCG cross-reactivity at the TSH receptor is responsible."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 25
+        },
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 28
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E10 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Thyroid Physiology in Pregnancy",
+      "condition_overview": "Thyroid hormone production rises ~50% in pregnancy; first-trimester hCG stimulates TSH receptors, and maternal hormone supports fetal neurodevelopment until fetal thyroid onset at 16–20 weeks."
+    },
+    {
+      "question_id": "q-e10-hpt-axis-ts-ratio",
+      "source_group_id": "g-8a2a730cd23b400bb41a",
+      "collection": "E10",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "HPT Axis & Iodide Trapping",
+      "tested_concept": "TSH drives follicular iodide trapping (normal T/S ratio 30:1), which decreases after hypophysectomy and increases with a TSH-secreting pituitary adenoma",
+      "stem": "A researcher measures the thyroid-to-serum iodide concentration ratio (T/S ratio, normally 30:1) in an experimental animal. Which intervention would most directly decrease this ratio?",
+      "options": [
+        "Hypophysectomy eliminating pituitary TSH secretion",
+        "Development of a TSH-secreting anterior pituitary adenoma",
+        "Circulating autoantibodies stimulating the TSH receptor",
+        "Dietary iodine restriction causing compensatory TSH elevation"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. TSH binds its receptor on thyroid follicular cells to stimulate basolateral iodide trapping, maintaining a normal intracellular-to-serum iodide ratio (T/S ratio) of roughly 30:1. Step 2. Removing pituitary TSH via hypophysectomy reduces iodide trapping and lowers the T/S ratio, whereas excess TSH or TSH-receptor stimulation increases it.",
+      "choice_rationales": [
+        "Correct. Without pituitary TSH stimulation after hypophysectomy, follicular iodide trapping falls and the T/S ratio decreases below 30:1.",
+        "A TSH-secreting pituitary adenoma drives excessive TSH receptor activation, increasing follicular iodide trapping and raising the T/S ratio.",
+        "TSH-receptor–stimulating immunoglobulins (as in Graves disease) mimic TSH and increase iodide trapping.",
+        "Iodine deficiency lowers T₃/T₄ feedback and raises pituitary TSH, which upregulates follicular iodide trapping."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 28
+        },
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 34
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E10 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "HPT Axis & Follicular Iodide Trapping",
+      "condition_overview": "Pituitary TSH stimulates follicular iodide trapping to maintain a 30:1 thyroid-to-serum iodide ratio; hypophysectomy lowers it while TSH excess increases it."
+    },
+    {
+      "question_id": "q-e10-metabolic-lipids-muscle",
+      "source_group_id": "g-6744b8a67d29db75105d",
+      "collection": "E10",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Metabolic Effects of Thyroid Hormone",
+      "tested_concept": "Excess T₃ accelerates BMR/O₂ consumption, shifts lipid turnover toward net lipolysis (lowering serum cholesterol and triglycerides), and causes net skeletal muscle catabolism",
+      "stem": "A 38-year-old woman with untreated Graves disease loses 7 kg despite an increased appetite. Which metabolic profile is directly driven by her markedly elevated T₃ levels?",
+      "options": [
+        "Increased serum cholesterol with decreased O₂ consumption",
+        "Decreased serum cholesterol with net muscle proteolysis",
+        "Increased serum triglycerides with reduced mitochondrial activity",
+        "Decreased hepatic gluconeogenesis with net muscle anabolism"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Thyroid hormone raises basal metabolic rate, heat production, mitochondrial number/activity, and O₂ consumption while accelerating both synthesis and degradation of lipids and proteins. Step 2. In states of T₃ excess, turnover shifts toward net lipolysis (lowering blood cholesterol and triglycerides) and net skeletal muscle proteolysis (causing weakness and wasting).",
+      "choice_rationales": [
+        "Elevated cholesterol and reduced O₂ consumption are characteristic of hypothyroidism rather than T₃ excess.",
+        "Correct. Excess T₃ shifts lipid metabolism toward net lipolysis (lowering serum cholesterol and triglycerides) and exaggerates skeletal muscle proteolysis.",
+        "Excess T₃ lowers blood triglycerides and increases both mitochondrial number and metabolic activity.",
+        "High T₃ accelerates amino acid delivery for gluconeogenesis and causes net muscle catabolism rather than anabolism."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 19
+        },
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 21
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E10 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Metabolic Actions of Thyroid Hormone",
+      "condition_overview": "Thyroid hormone increases BMR, O₂ consumption, and mitochondrial activity; T₃ excess lowers serum cholesterol/triglycerides and drives net skeletal muscle catabolism."
+    },
+    {
+      "question_id": "q-e10-euthyroid-sick-syndrome",
+      "source_group_id": "g-75df5913e366b9d821bf",
+      "collection": "E10",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Non-Disease Thyroid Lab Patterns",
+      "tested_concept": "Euthyroid sick syndrome occurs in severe critical illness, sepsis, or major surgery with low total/free T₃ and normal-to-low T₄ and TSH",
+      "stem": "A 66-year-old man in the intensive care unit with severe sepsis and no prior thyroid disease has thyroid function tests showing low total T₃, low free T₃, and normal T₄ and TSH. What is the most likely explanation?",
+      "options": [
+        "Subclinical Hashimoto thyroiditis",
+        "TSH-secreting pituitary adenoma",
+        "Euthyroid sick syndrome",
+        "Graves disease in remission"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Severe acute illness, sepsis, major surgery, burns, or malnutrition frequently causes transient non-thyroidal alterations in circulating thyroid hormone levels. Step 2. Euthyroid sick syndrome characteristically presents with low total and free T₃ alongside low-to-normal T₄ and TSH without intrinsic thyroid pathology.",
+      "choice_rationales": [
+        "Hashimoto thyroiditis is a primary thyroid disorder that produces an elevated TSH rather than isolated low T₃ with normal TSH.",
+        "A TSH-secreting pituitary adenoma elevates TSH along with T₃ and T₄ rather than lowering T₃.",
+        "Correct. Euthyroid sick syndrome is a transient state seen in severe critical illness (e.g., sepsis, major surgery, malnutrition) with low total/free T₃ and low-to-normal T₄ and TSH.",
+        "Graves disease causes suppressed TSH with elevated T₃ and T₄ during active hyperthyroidism, not isolated low T₃ during sepsis."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 36
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E10 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Euthyroid Sick Syndrome",
+      "condition_overview": "Severe critical illness, sepsis, trauma, or malnutrition transiently lowers total and free T₃ with normal-to-low T₄ and TSH in the absence of intrinsic thyroid disease."
+    },
+    {
+      "question_id": "q-e10-secondary-hypothyroidism-tft",
+      "source_group_id": "g-8dac55dc71d149cf000b",
+      "collection": "E10",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Diagnostic Testing & Axis Localization",
+      "tested_concept": "Primary hypothyroidism yields high TSH with low fT₄, whereas secondary (pituitary/hypothalamic) hypothyroidism yields low TSH with low fT₄",
+      "stem": "A 49-year-old man presents with fatigue, cold intolerance, and constipation. Screening thyroid tests show low free T₄ and a low TSH. Where is the primary defect located?",
+      "options": [
+        "Thyroid follicular iodine trapping",
+        "Anterior pituitary or hypothalamus",
+        "Peripheral hepatic type 1 deiodinase",
+        "Circulating thyroxine-binding globulin"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Screening with TSH and free T₄ distinguishes primary thyroid failure from central axis disease. In primary hypothyroidism, loss of T₄ feedback causes pituitary TSH to rise markedly. Step 2. Low free T₄ paired with a low TSH indicates secondary (central) hypothyroidism caused by pituitary or hypothalamic dysfunction.",
+      "choice_rationales": [
+        "A defect in thyroid follicular iodide trapping causes primary hypothyroidism, which would elevate TSH via loss of negative feedback.",
+        "Correct. Low free T₄ accompanied by a low TSH localizes the defect to the anterior pituitary or hypothalamus (secondary hypothyroidism).",
+        "Reduced peripheral D₁ deiodinase lowers T₃ conversion while preserving normal or slightly elevated T₄ rather than producing low free T₄ with low TSH.",
+        "Low thyroxine-binding globulin lowers total T₄ while leaving free T₄ and TSH normal."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 37
+        },
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 38
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E10 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Primary vs. Secondary Hypothyroidism Labs",
+      "condition_overview": "TSH and free T₄ are the standard screening panel: primary hypothyroidism shows high TSH and low fT₄, whereas secondary hypothyroidism shows low TSH and low fT₄."
+    },
+    {
+      "question_id": "q-e13-dorsal-pancreatic-bud-agenesis",
+      "source_id": "s-b35ccb6b11e43d5cb388",
+      "source_group_id": "g-dea5450f650276d29781",
+      "variant_id": "v-3dcd489cfd7d5ae33dc0",
+      "collection": "E13",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Endocrine Embryology",
+      "tested_concept": "The dorsal pancreatic bud (Bud A) forms the body, tail, part of the head, and insulin-producing islets; its agenesis causes early-onset diabetes mellitus",
+      "stem": "An adolescent presents with early-onset insulin-dependent diabetes mellitus and CT imaging shows absence of the pancreatic body and tail. Failure of which embryologic structure in the diagram accounts for this condition?",
+      "options": [
+        "Bud A (dorsal pancreatic bud)",
+        "Bud B (ventral pancreatic bud)",
+        "Hepatic duct diverticulum",
+        "Septum transversum mesenchyme"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The pancreas develops from two endodermal foregut outgrowths: the dorsal pancreatic bud (Bud A) and the ventral pancreatic bud (Bud B). Step 2. Bud A forms the pancreatic body, tail, part of the head, and the insulin-producing islets of Langerhans; agenesis of the dorsal bud therefore causes early-onset diabetes mellitus, whereas Bud B forms the uncinate process and mainly contributes exocrine tissue.",
+      "choice_rationales": [
+        "Correct. The dorsal pancreatic bud (Bud A) gives rise to the body, tail, and insulin-producing islets; its agenesis produces early-onset diabetes mellitus.",
+        "The ventral pancreatic bud (Bud B) forms the uncinate process and part of the head and contributes primarily to exocrine pancreatic function.",
+        "The hepatic duct diverticulum gives rise to the biliary tree and liver parenchyma rather than pancreatic endocrine islets.",
+        "The septum transversum provides mesodermal stroma for the liver and diaphragm rather than endodermal pancreatic islets."
+      ],
+      "visual_clues": [
+        "Bud A arises dorsally from the foregut and forms the larger elongated body and tail",
+        "Bud B arises ventrally near the hepatic/gallbladder bud and rotates posteriorly to join Bud A",
+        "Fusion of Bud A and Bud B creates the definitive pancreas shown on the right"
+      ],
+      "visual_target": "Dorsal pancreatic bud (Bud A) giving rise to the pancreatic body, tail, and insulin-producing islets",
+      "joint_panels": [],
+      "image": "assets/display/e13-pancreatic-buds-546de7fac4060a81.webp",
+      "zoom_image": "assets/zoom/e13-pancreatic-buds-546de7fac4060a81.webp",
+      "original_image": "assets/originals/546de7fac4060a81.png",
+      "original_filename": "Dorsal and Ventral Pancreatic Bud Development - Diagram.png",
+      "citations": [
+        {
+          "document": "E13 Quiz 1 Review RLS.pdf",
+          "page": 3
+        },
+        {
+          "document": "E13 Quiz 1 Review Tran.pdf",
+          "page": 1
+        },
+        {
+          "document": "E13 Quiz 1 Review Tran.pdf",
+          "page": 2
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E13 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Pancreatic Bud Embryology & Dorsal Agenesis",
+      "condition_overview": "The dorsal endodermal pancreatic bud forms the body, tail, and insulin-producing islets (agenesis causes early-onset diabetes), while the ventral bud forms the uncinate process and mostly exocrine tissue."
+    },
+    {
+      "question_id": "q-e13-desmopressin-v2-clotting",
+      "source_group_id": "g-b04171e49794a5ae37a7",
+      "collection": "E13",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Receptor Subtypes & Pharmacology",
+      "tested_concept": "Selective V₂ agonist desmopressin (DDAVP) stimulates endothelial release of vWF and Factor VIII in vWD type 1 and hemophilia A, whereas V₁a mediates vasoconstriction and platelet aggregation",
+      "stem": "A patient with mild von Willebrand disease type 1 receives intranasal desmopressin (DDAVP) prior to a dental procedure. Which receptor and downstream effect account for its hemostatic benefit?",
+      "options": [
+        "V₁a receptor–mediated vascular smooth muscle constriction",
+        "V₂ receptor–mediated endothelial vWF and Factor VIII release",
+        "V₁a receptor–mediated direct platelet aggregation in arterioles",
+        "V₂ receptor–mediated aquaporin-2 insertion in collecting ducts"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Desmopressin (DDAVP) is a selective V₂ receptor agonist used in central diabetes insipidus as well as von Willebrand disease type 1 and mild hemophilia A. Step 2. Activation of endothelial V₂ receptors triggers release of von Willebrand factor and Factor VIII, whereas smooth muscle vasoconstriction and platelet aggregation are mediated by V₁a receptors.",
+      "choice_rationales": [
+        "Vasoconstriction is mediated by V₁a receptors, which desmopressin selectively spares.",
+        "Correct. Desmopressin selectively activates endothelial V₂ receptors to release von Willebrand factor and Factor VIII.",
+        "Platelet aggregation is mediated by V₁a receptors rather than the V₂-selective agonist desmopressin.",
+        "Collecting duct aquaporin-2 insertion is a renal V₂ effect that concentrates urine rather than correcting bleeding in von Willebrand disease."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E13 Quiz 1 Review Tran.pdf",
+          "page": 3
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E13 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Vasopressin V₁a vs. V₂ Receptor Actions",
+      "condition_overview": "V₂ receptors mediate collecting duct aquaporin-2 insertion and endothelial vWF/Factor VIII release (targeted by DDAVP), while V₁a receptors mediate vasoconstriction and platelet aggregation."
+    },
+    {
+      "question_id": "q-e13-open-vs-closed-loop-feedback",
+      "source_group_id": "g-69d0c80e9a5e068b832e",
+      "collection": "E13",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Endocrine Feedback Architecture",
+      "tested_concept": "Pubertal growth spurt (estrogen-driven GH surge with no feedback from linear growth onto sex steroids) illustrates open-loop control, whereas GH–IGF-1 is a closed-loop system",
+      "stem": "During the pubertal growth spurt, rising estrogen (including aromatized testosterone in males) drives increased GH secretion and linear bone growth, yet linear growth does not feed back to suppress sex steroid production. Which regulatory pattern does this illustrate?",
+      "options": [
+        "Closed-loop negative feedback",
+        "Ultra-short autocrine feedback",
+        "Open-loop endocrine control",
+        "Paracrine receptor downregulation"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. In a closed-loop endocrine system (such as baseline GH → hepatic IGF-1 inhibiting pituitary GH and hypothalamic GHRH while stimulating somatostatin), the final hormone or physiologic effect feeds back to regulate upstream secretion. Step 2. In an open-loop system, hormone secretion is driven by an external or developmental signal (pubertal sex steroids) without feedback from the final biological outcome (linear growth).",
+      "choice_rationales": [
+        "Closed-loop negative feedback occurs when the end product (like IGF-1) directly inhibits upstream hypothalamic/pituitary secretion.",
+        "Autocrine feedback acts on the same secreting cell rather than describing an uncoupled developmental drive across organs.",
+        "Correct. Pubertal estrogen-stimulated GH secretion and linear growth exemplifies open-loop control because the biological effect does not feed back on sex steroid drive.",
+        "Paracrine signaling acts locally on neighboring cells via interstitial fluid rather than systemic sex-steroid stimulation of pituitary GH."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E13 Quiz 1 Review Tran.pdf",
+          "page": 5
+        },
+        {
+          "document": "E13 Quiz 1 Review Tran.pdf",
+          "page": 6
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E13 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Open-Loop vs. Closed-Loop Endocrine Feedback",
+      "condition_overview": "Most endocrine axes use closed-loop negative feedback (e.g., IGF-1 suppressing GH/GHRH); open-loop control occurs when an external signal drives secretion without end-effect feedback (e.g., pubertal growth spurt)."
+    },
+    {
+      "question_id": "q-e13-levothyroxine-steady-state",
+      "source_group_id": "g-b139f12f3af2d174ad7b",
+      "collection": "E13",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Hormone Pharmacokinetics",
+      "tested_concept": "Reaching steady state requires ~5–6 half-lives; levothyroxine has a ~1-week half-life so repeat labs wait 4–5 weeks, and doubling the dose doubles plasma level without changing half-life",
+      "stem": "A patient newly diagnosed with primary hypothyroidism starts daily oral levothyroxine (half-life approximately 1 week). Why should repeat thyroid function tests wait 4–5 weeks?",
+      "options": [
+        "Reaching steady state requires approximately 5 to 6 half-lives",
+        "Doubling the oral dose progressively shortens the hormone half-life",
+        "Levothyroxine requires 4 weeks to bind plasma albumin proteins",
+        "Hepatic deiodinases remain inactive for the first month of therapy"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. In hormone replacement therapy, doubling a dose doubles the resulting plasma concentration without changing the drug's intrinsic half-life. Step 2. Because roughly 5–6 half-lives are required to achieve steady-state levels and levothyroxine has a half-life of ~1 week, clinicians wait 4–5 weeks before repeating labs.",
+      "choice_rationales": [
+        "Correct. Steady-state plasma levels require ~5–6 half-lives; with levothyroxine's ~1-week half-life, steady state is reached in roughly 4–5 weeks.",
+        "Doubling the dose doubles the plasma concentration while leaving the hormone's half-life unchanged.",
+        "Levothyroxine binds plasma transport proteins (primarily TBG) immediately upon entering the circulation rather than taking 4 weeks.",
+        "Peripheral D₁ and D₂ deiodinases actively convert T₄ to T₃ continuously and do not require a 1-month activation delay."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E13 Quiz 1 Review Tran.pdf",
+          "page": 7
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E13 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Hormone Half-Life & Steady-State Monitoring",
+      "condition_overview": "Changing hormone dose alters plasma level without changing half-life; steady state takes ~5–6 half-lives (4–5 weeks for levothyroxine before rechecking labs)."
+    },
+    {
+      "question_id": "q-e13-tki-endocrine-side-effects",
+      "source_group_id": "g-542fe4b17bc0542a86c1",
+      "collection": "E13",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Receptor Pharmacology & Adverse Effects",
+      "tested_concept": "Because tyrosine kinase receptors are distributed throughout endocrine glands, cancer therapies using tyrosine kinase inhibitors (TKIs) frequently cause thyroid and other endocrine dysfunction",
+      "stem": "A 61-year-old man receiving an oral tyrosine kinase inhibitor (TKI) for metastatic cancer develops new-onset hypothyroidism. What best explains this adverse effect?",
+      "options": [
+        "TKIs selectively destroy anterior pituitary lactotrophs",
+        "Tyrosine kinase receptors are widely distributed across endocrine glands",
+        "TKIs competitively displace T₄ from plasma thyroxine-binding globulin",
+        "TKIs irreversibly cross-link nuclear retinoid X receptors"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Receptor tyrosine kinases (such as the insulin receptor signaling via autophosphorylation, PI3K, and MAPK) are major therapeutic targets in oncology. Step 2. Because tyrosine kinase receptors exist throughout the body—including endocrine organs—systemic TKI therapy can cause off-target thyroid and multi-endocrine gland dysfunction.",
+      "choice_rationales": [
+        "TKIs do not selectively ablate anterior pituitary lactotrophs; they inhibit widely expressed tyrosine kinase receptors.",
+        "Correct. Because tyrosine kinase receptors are distributed across multiple endocrine glands, cancer therapy with TKIs can cause thyroid and other endocrine dysfunction.",
+        "Displacing T₄ from TBG would not account for the receptor-mediated endocrine toxicity of TKIs.",
+        "TKIs target kinase catalytic domains on signaling receptors rather than cross-linking nuclear retinoid X receptors."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E13 Quiz 1 Review Tran.pdf",
+          "page": 6
+        },
+        {
+          "document": "E13 Quiz 1 Review Tran.pdf",
+          "page": 7
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E13 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Tyrosine Kinase Inhibitors & Endocrine Toxicity",
+      "condition_overview": "Tyrosine kinase receptors are expressed across many endocrine organs, so oncology TKIs commonly produce off-target thyroid and endocrine dysfunction."
+    },
+    {
+      "question_id": "q-e13-paracrine-insulin-glucagon",
+      "source_group_id": "g-96360a2eb13878b866f2",
+      "collection": "E13",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Hormone Signaling Modes",
+      "tested_concept": "Pulsatile insulin released by pancreatic β cells diffuses locally to suppress neighboring α-cell glucagon secretion, exemplifying paracrine signaling",
+      "stem": "After a carbohydrate-rich meal, pulsatile insulin released from pancreatic β cells diffuses through local extracellular fluid to suppress glucagon release from adjacent α cells. Which signaling mode is demonstrated?",
+      "options": [
+        "Classic systemic endocrine signaling",
+        "Intracellular nuclear autocrine signaling",
+        "Local islet paracrine signaling",
+        "Neuroendocrine portal signaling"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Endocrine signaling travels through the systemic bloodstream to distant receptor-bearing organs, whereas autocrine signaling acts on the same cell that secreted the hormone. Step 2. Paracrine signaling diffuses locally through extracellular fluid to act on neighboring cells—classically demonstrated by β-cell insulin suppressing adjacent α-cell glucagon secretion to maintain an anabolic state.",
+      "choice_rationales": [
+        "Systemic endocrine signaling requires entry into the bloodstream to reach distant targets such as skeletal muscle or adipose tissue.",
+        "Autocrine signaling acts back on the secreting β cell itself rather than on neighboring α cells.",
+        "Correct. Local diffusion of β-cell insulin to inhibit neighboring α-cell glucagon release is a classic example of paracrine signaling.",
+        "Neuroendocrine portal signaling refers to hypothalamic releasing hormones traveling via the hypophyseal portal vessels to the anterior pituitary."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E13 Quiz 1 Review Tran.pdf",
+          "page": 9
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E13 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Endocrine, Paracrine & Autocrine Signaling",
+      "condition_overview": "Endocrine hormones travel via blood to distant organs, paracrine signals diffuse locally to neighboring cells (e.g., β-cell insulin inhibiting α-cell glucagon), and autocrine signals act on the secreting cell."
     }
   ],
   "cases": [],

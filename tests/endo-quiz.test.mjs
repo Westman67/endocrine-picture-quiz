@@ -285,14 +285,24 @@ test('Quiz 1 (E1-E9 + EX.1-EX.5) and Quiz 2 (E10+ + EX.6-EX.12) exam_block scopi
     }
     const q1Core = allCore.filter(q => matchesExamScope(q, 'quiz1'));
     const q2Core = allCore.filter(q => matchesExamScope(q, 'quiz2'));
-    assert.equal(q1Core.length, 237, `expected 237 Quiz 1 questions (including 30 integrated cross-lecture + 30 Q1 Group Quiz 1 items), got ${q1Core.length}`);
+    assert.equal(q1Core.length, 243, `expected 243 Quiz 1 questions (including 30 integrated cross-lecture + 30 Q1 + 6 E13 Quiz 1 Review items), got ${q1Core.length}`);
     const groupQ1 = allCore.filter(q => q.collection === 'Q1');
     assert.equal(groupQ1.length, 30, `expected all 30 Q1 Group Quiz 1 items, got ${groupQ1.length}`);
     assert.ok(groupQ1.every(q => q.exam_block === 'quiz1'), 'every Q1 item must be tagged quiz1');
-    assert.ok(q2Core.length >= 42, `expected at least 42 Quiz 2 questions (19 E16 + 23 EX.6-EX.12), got ${q2Core.length}`);
-    const e16Qs = bank.filter(q => q.collection === 'E16');
-    assert.equal(e16Qs.length, 19, `expected 19 E16 questions in Physiology, got ${e16Qs.length}`);
-    assert.ok(e16Qs.every(q => q.exam_block === 'quiz2'), 'every E16 question must be tagged quiz2');
+    assert.ok(q2Core.length >= 95, `expected at least 95 Quiz 2 questions (E10, E11, E12, E16, E17 + EX.6-EX.12), got ${q2Core.length}`);
+    for (const [lec, expectedCount, expectedBlock] of [
+        ['E10', 12, 'quiz2'],
+        ['E11', 13, 'quiz2'],
+        ['E12', 14, 'quiz2'],
+        ['E13', 6, 'quiz1'],
+        ['E16', 19, 'quiz2'],
+        ['E17', 14, 'quiz2'],
+    ]) {
+        const qs = allCore.filter(q => q.collection === lec);
+        assert.equal(qs.length, expectedCount, `expected ${expectedCount} ${lec} questions, got ${qs.length}`);
+        assert.ok(qs.every(q => q.exam_block === expectedBlock), `every ${lec} question must be tagged ${expectedBlock}`);
+    }
+    assert.equal(casesList.length, 4, `expected 4 E11 clinical cases, got ${casesList.length}`);
     const crossLectureQs = allCore.filter(q => /Cross-Lecture/i.test(q.question_type || ''));
     assert.ok(crossLectureQs.length >= 36, `expected at least 36 integrated cross-lecture items across Physio/Patho/Pharm, got ${crossLectureQs.length}`);
     assert.equal(allCore.filter(q => matchesExamScope(q, 'all')).length, allCore.length);

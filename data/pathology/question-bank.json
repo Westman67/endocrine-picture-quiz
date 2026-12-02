@@ -2858,6 +2858,1620 @@
       "case_context": null,
       "condition_name": "Carney Complex & Acidophil Mammosomatotroph PitNET",
       "condition_overview": "PIT1-lineage acidophil (pink H&E) adenomas frequently co-secrete GH and prolactin, especially in Carney complex (PRKAR1A)."
+    },
+    {
+      "question_id": "q-e12-graves-ophthalmopathy",
+      "source_id": "s-17465b5b5fa655859aef",
+      "source_group_id": "g-634577794fc4bf469dd6",
+      "variant_id": "v-48c9c4e4978f9b2064cd",
+      "collection": "E12",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Clinical Pathology & Autoantibodies",
+      "tested_concept": "Infiltrative ophthalmopathy (exophthalmos) and pretibial myxedema are specific to Graves disease (stimulating TRAb/TSI) rather than general thyrotoxicosis",
+      "stem": "A 31-year-old woman presents with weight loss, palpitations, heat intolerance, and the ocular finding shown. Which autoantibody and radioactive iodine uptake pattern confirm the most likely diagnosis?",
+      "options": [
+        "Anti-TSH receptor antibodies with diffuse high RAIU",
+        "Anti-thyroglobulin antibodies with absent RAIU",
+        "Anti-TPO antibodies with patchy focal hot nodules",
+        "Blocking TSH-receptor antibodies with suppressed RAIU"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. While sympathetic lid retraction and lid lag occur in any cause of thyrotoxicosis, bilateral infiltrative ophthalmopathy (exophthalmos) and pretibial myxedema are specific to Graves disease. Step 2. Graves disease is driven by stimulating TSH-receptor antibodies (TRAb/TSI, present in ~90% of cases) that mimic TSH, causing diffuse high radioactive iodine uptake.",
+      "choice_rationales": [
+        "Correct. Infiltrative ophthalmopathy is specific to Graves disease, which is mediated by stimulating TSH-receptor antibodies (TRAb) and produces diffuse high RAIU.",
+        "Absent or low RAIU occurs in destructive thyroiditis or exogenous T₄ intake, neither of which causes infiltrative ophthalmopathy.",
+        "Patchy focal hot nodules on RAIU characterize toxic multinodular goiter (Plummer disease), which lacks Graves orbitopathy.",
+        "Blocking TSH-receptor antibodies cause hypothyroidism rather than hyperthyroidism with exophthalmos."
+      ],
+      "visual_clues": [
+        "Bilateral anterior globe protrusion (exophthalmos) with scleral show and conjunctival injection",
+        "Periorbital soft-tissue fullness characteristic of infiltrative orbitopathy",
+        "Specific to Graves disease rather than non-autoimmune thyrotoxicosis"
+      ],
+      "visual_target": "Bilateral infiltrative ophthalmopathy (exophthalmos) specific to Graves disease",
+      "joint_panels": [],
+      "image": "assets/display/e12-graves-ophthalmopathy-544cd5f76c2225d2.webp",
+      "zoom_image": "assets/zoom/e12-graves-ophthalmopathy-544cd5f76c2225d2.webp",
+      "original_image": "assets/originals/544cd5f76c2225d2.png",
+      "original_filename": "Graves Disease Ophthalmopathy Patient 1 - Clinical Photo.png",
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 15
+        },
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 16
+        },
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 30
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E12 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Graves Disease — Infiltrative Ophthalmopathy",
+      "condition_overview": "Graves disease is caused by stimulating TSH-receptor antibodies (TRAb), producing diffuse high RAIU and specific findings of infiltrative ophthalmopathy and pretibial myxedema."
+    },
+    {
+      "question_id": "q-e12-graves-histology-scalloped",
+      "source_id": "s-9857a5a01a43d3a01a8a",
+      "source_group_id": "g-8b98678a5aa890979541",
+      "variant_id": "v-bd6689b53dc9f4109803",
+      "collection": "E12",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Histopathology Recognition",
+      "tested_concept": "Graves disease shows hyperplastic follicles lined by tall columnar epithelium with papillary infoldings and pale scalloped colloid due to active resorption",
+      "stem": "A 35-year-old woman undergoes thyroidectomy for refractory hyperthyroidism. Which gross appearance of the resected gland correlates with the histologic pattern shown?",
+      "options": [
+        "Rock-hard asymmetric mass invading surrounding strap muscles",
+        "Diffusely enlarged, smooth, soft, beefy-red vascular gland",
+        "Pale tan-gray firm cut surface resembling fish flesh",
+        "Irregularly multinodular gland with cysts and calcifications"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. The biopsy shows crowded hyperplastic follicles lined by tall columnar epithelium forming papillary infoldings, pale colloid with peripheral scalloping (active resorption), and a lymphoid aggregate—classic Graves disease. Step 2. Grossly, Graves disease produces a diffusely and symmetrically enlarged, smooth, soft, beefy-red gland owing to markedly increased vascularity (often producing a clinical bruit).",
+      "choice_rationales": [
+        "A rock-hard fixed mass extending beyond the capsule describes Riedel thyroiditis or anaplastic carcinoma, not Graves disease.",
+        "Correct. Graves disease shows hyperplastic follicles with scalloped colloid microscopically and a diffusely enlarged, smooth, soft, beefy-red vascular gland grossly.",
+        "A pale tan-gray 'fish flesh' cut surface reflects dense lymphoid replacement in Hashimoto thyroiditis rather than hypervascular Graves disease.",
+        "Variably sized nodules with hemorrhage, cysts, and calcifications characterize multinodular goiter."
+      ],
+      "visual_clues": [
+        "Crowded hyperplastic follicles lined by tall columnar epithelial cells with papillary infoldings",
+        "Pale pink colloid showing characteristic peripheral scalloping from active resorption",
+        "Interstitial lymphoid infiltrate with a lymphoid follicle in the right lower field"
+      ],
+      "visual_target": "Hyperplastic thyroid follicles with tall columnar cells and scalloped colloid (Graves disease)",
+      "joint_panels": [],
+      "image": "assets/display/e12-graves-histology-ed6354b8f9c76eb8.webp",
+      "zoom_image": "assets/zoom/e12-graves-histology-ed6354b8f9c76eb8.webp",
+      "original_image": "assets/originals/ed6354b8f9c76eb8.png",
+      "original_filename": "Graves Disease Microscopic Panel 1 - Histology.png",
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 32
+        },
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 33
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E12 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Graves Disease — Microscopic & Gross Pathology",
+      "condition_overview": "Graves disease features a diffusely enlarged beefy-red gross gland and hyperplastic tall columnar follicles with papillary infoldings and scalloped colloid."
+    },
+    {
+      "question_id": "q-e12-hashimoto-gross-fishflesh",
+      "source_id": "s-ec17d622c89bd1e470cd",
+      "source_group_id": "g-538262c4d75fc7ffb305",
+      "variant_id": "v-e3c1d6146f64e59e6926",
+      "collection": "E12",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Gross Pathology & Pathogenesis",
+      "tested_concept": "Hashimoto thyroiditis produces a diffusely enlarged, firm, pale tan-gray 'fish flesh' cut surface reflecting dense lymphoid replacement of colloid-rich parenchyma",
+      "stem": "A 52-year-old woman with longstanding hypothyroidism and a painless diffuse goiter has the resected thyroid specimen shown. What accounts for its pale tan-gray cut surface?",
+      "options": [
+        "Markedly increased vascularity from TSH-receptor stimulation",
+        "Dense lymphoid tissue replacing normal brown colloid-rich parenchyma",
+        "Extensive extrathyroidal hyalinized collagen invading the capsule",
+        "Multiple hemorrhagic and calcified colloid-filled nodules"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. The specimen shows a diffusely enlarged, firm thyroid with an intact capsule and a pale tan-gray 'fish flesh' cut surface typical of Hashimoto thyroiditis. Step 2. That pale appearance reflects dense lymphoplasmacytic infiltration replacing the normal mahogany-brown, colloid-rich thyroid parenchyma.",
+      "choice_rationales": [
+        "Increased vascularity from TRAb stimulation produces a soft, beefy-red cut surface in Graves disease rather than a pale tan-gray surface.",
+        "Correct. In Hashimoto thyroiditis, dense lymphoid tissue replaces normal brown colloid-rich thyroid parenchyma, creating a firm pale tan-gray ('fish flesh') appearance.",
+        "Extrathyroidal hyalinized fibrosis crossing the capsule describes Riedel thyroiditis rather than an intact-capsule Hashimoto gland.",
+        "Hemorrhage, cystic change, and calcified nodules characterize multinodular goiter."
+      ],
+      "visual_clues": [
+        "Diffusely enlarged, firm, lobulated thyroid lobes with intact capsule",
+        "Pale tan-gray ('fish flesh') cut surface replacing normal brown colloid parenchyma",
+        "Lacks the beefy-red vascularity of Graves disease or hemorrhagic cysts of multinodular goiter"
+      ],
+      "visual_target": "Firm pale tan-gray 'fish flesh' cut surface of Hashimoto thyroiditis",
+      "joint_panels": [],
+      "image": "assets/display/e12-hashimoto-gross-d5a8ac5b6d2705e7.webp",
+      "zoom_image": "assets/zoom/e12-hashimoto-gross-d5a8ac5b6d2705e7.webp",
+      "original_image": "assets/originals/d5a8ac5b6d2705e7.png",
+      "original_filename": "Hashimoto Thyroiditis Gross - Gross.png",
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 35
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E12 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Hashimoto Thyroiditis — Gross Pathology",
+      "condition_overview": "Hashimoto thyroiditis grossly shows a diffusely enlarged, firm, pale tan-gray ('fish flesh') gland with an intact capsule due to dense lymphoid replacement."
+    },
+    {
+      "question_id": "q-e12-hashimoto-germinal-centers-malt",
+      "source_id": "s-f45249a49b88ade14ca2",
+      "source_group_id": "g-3813fdd362522a39a659",
+      "variant_id": "v-4cb75cf1e62a85714c25",
+      "collection": "E12",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "morphology",
+      "question_type": "Histopathology & Long-Term Complications",
+      "tested_concept": "Hashimoto thyroiditis shows dense lymphoplasmacytic infiltrate with well-formed germinal centers, atrophic follicles, and increased risk of primary thyroid MALT B-cell lymphoma",
+      "stem": "A 55-year-old woman with high-titer anti-TPO antibodies undergoes thyroid biopsy showing the findings pictured. She is at increased long-term risk for which hematologic malignancy?",
+      "options": [
+        "Primary thyroid marginal zone (MALT) B-cell lymphoma",
+        "Anaplastic spindle-cell sarcoma of the anterior neck",
+        "Hodgkin lymphoma of cervical lymph nodes",
+        "Systemic IgG4-related plasma cell leukemia"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The section displays dense lymphoplasmacytic infiltration with prominent well-formed germinal centers, variable lobulating fibrosis, and atrophic residual follicles—diagnostic of Hashimoto thyroiditis (germinal centers help separate Hashimoto from postpartum/silent lymphocytic thyroiditis). Step 2. Chronic autoimmune B-cell stimulation in Hashimoto thyroiditis predisposes patients to primary thyroid marginal zone (MALT) B-cell lymphoma.",
+      "choice_rationales": [
+        "Correct. Chronic lymphoid hyperplasia with germinal centers in Hashimoto thyroiditis carries an increased risk of primary thyroid marginal zone (MALT) B-cell lymphoma.",
+        "Anaplastic thyroid tumors are epithelial carcinomas rather than hematologic malignancies linked to germinal-center lymphoid hyperplasia.",
+        "Hodgkin lymphoma is not the classic thyroid malignancy complication of Hashimoto thyroiditis.",
+        "IgG4-related disease is linked to Riedel thyroiditis rather than Hashimoto-associated MALT B-cell lymphoma."
+      ],
+      "visual_clues": [
+        "Dense sheets of lymphocytes and plasma cells replacing thyroid parenchyma",
+        "Prominent well-formed lymphoid germinal centers (top right and bottom center)",
+        "Fibrous septa dividing residual atrophic follicles into lobules"
+      ],
+      "visual_target": "Dense lymphoplasmacytic infiltrate with well-formed germinal centers in Hashimoto thyroiditis",
+      "joint_panels": [],
+      "image": "assets/display/e12-hashimoto-germinal-centers-333d171981504e33.webp",
+      "zoom_image": "assets/zoom/e12-hashimoto-germinal-centers-333d171981504e33.webp",
+      "original_image": "assets/originals/333d171981504e33.png",
+      "original_filename": "Hashimoto Thyroiditis Microscopic 2 - Histology.png",
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 37
+        },
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 40
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E12 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Hashimoto Thyroiditis — Germinal Centers & MALT Lymphoma",
+      "condition_overview": "Hashimoto thyroiditis features dense lymphoplasmacytic infiltrates with germinal centers and atrophic follicles, carrying an increased risk of primary thyroid MALT B-cell lymphoma."
+    },
+    {
+      "question_id": "q-e12-hashimoto-hurthle-cells",
+      "source_id": "s-d02829b516ca4feb2cc1",
+      "source_group_id": "g-83b90e1157603728b8a8",
+      "variant_id": "v-18c5c103947f5877f033",
+      "collection": "E12",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "High-Power Cytology",
+      "tested_concept": "Hürthle (oncocytic) cells in Hashimoto thyroiditis are metaplastic follicular cells with abundant granular eosinophilic cytoplasm packed with mitochondria",
+      "stem": "In this high-power thyroid section from a hypothyroid patient, what accounts for the abundant granular eosinophilic cytoplasm of the cells indicated by the yellow arrow?",
+      "options": [
+        "Accumulation of intracellular colloid droplets",
+        "Dense packing of cytoplasmic mitochondria",
+        "Deposition of extracellular amyloid fibrils",
+        "Phagocytosis of extruded follicular thyroglobulin"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. The yellow arrow highlights Hürthle (oncocytic) cells adjacent to a dense lymphocytic infiltrate and small atrophic follicles—a microscopic hallmark of Hashimoto thyroiditis. Step 2. Hürthle cells are reactive follicular epithelial cells whose abundant granular pink (eosinophilic) cytoplasm is densely packed with mitochondria; mild nuclear enlargement here is reactive rather than malignant.",
+      "choice_rationales": [
+        "Hürthle cell change is driven by mitochondrial accumulation rather than intracellular colloid storage.",
+        "Correct. Hürthle (oncocytic) cells are follicular cells with abundant granular eosinophilic cytoplasm packed with mitochondria.",
+        "Extracellular amyloid deposition is characteristic of medullary thyroid carcinoma rather than Hürthle cell cytoplasm.",
+        "Phagocytosis of extruded colloid is performed by multinucleated giant cells in De Quervain granulomatous thyroiditis."
+      ],
+      "visual_clues": [
+        "Yellow arrow points to enlarged follicular cells with abundant granular pink (eosinophilic) cytoplasm",
+        "Surrounding small atrophic follicles with scant colloid and dense dark lymphocytes",
+        "Classic Hürthle (oncocytic) cell metaplasia of Hashimoto thyroiditis"
+      ],
+      "visual_target": "Hürthle (oncocytic) cells (yellow arrow) with granular eosinophilic mitochondria-rich cytoplasm",
+      "joint_panels": [],
+      "image": "assets/display/e12-hashimoto-hurthle-cells-234e236493a236b3.webp",
+      "zoom_image": "assets/zoom/e12-hashimoto-hurthle-cells-234e236493a236b3.webp",
+      "original_image": "assets/originals/234e236493a236b3.png",
+      "original_filename": "Hashimoto Thyroiditis Microscopic 3 - Histology.png",
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 38
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E12 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Hashimoto Thyroiditis — Hürthle (Oncocytic) Cells",
+      "condition_overview": "Hürthle (oncocytic) cells in Hashimoto thyroiditis are reactive follicular cells packed with mitochondria, producing abundant granular eosinophilic cytoplasm."
+    },
+    {
+      "question_id": "q-e12-dequervain-granulomatous",
+      "source_id": "s-dde2d92de5f097e0214c",
+      "source_group_id": "g-6588eaeb92dadcaa195a",
+      "variant_id": "v-88a661b98c2586e7c7ef",
+      "collection": "E12",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "morphology",
+      "question_type": "Histopathology & Clinical Correlation",
+      "tested_concept": "De Quervain (subacute granulomatous) thyroiditis follows a viral URI with painful goiter, high ESR/CRP, low RAIU, and multinucleated giant cells engulfing colloid",
+      "stem": "A 41-year-old woman develops a painful, tender enlarged thyroid, fever, and malaise 3 weeks after a viral upper respiratory infection. Biopsy reveals the histology shown. Which laboratory and treatment profile matches this disorder?",
+      "options": [
+        "Elevated ESR, low early RAIU, and NSAIDs or corticosteroids",
+        "Normal ESR, high diffuse RAIU, and methimazole therapy",
+        "Elevated anti-TRAb, high RAIU, and radioactive iodine ablation",
+        "Normal ESR, normal RAIU, and surgical decompression"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The biopsy demonstrates granulomatous inflammation surrounding disrupted follicles with prominent multinucleated giant cells engulfing colloid—diagnostic of De Quervain (subacute granulomatous) thyroiditis. Step 2. Typically triggered by a viral URI, it causes a painful thyroid, elevated ESR/CRP, a self-limited triphasic course (hyper → hypo → recovery) with low early RAIU, and is treated symptomatically with NSAIDs or corticosteroids.",
+      "choice_rationales": [
+        "Correct. De Quervain thyroiditis presents after a viral illness with a tender thyroid, elevated ESR/CRP, low early RAIU (destructive hormone release), and responds to NSAIDs/steroids.",
+        "Normal ESR occurs in painless postpartum/silent lymphocytic thyroiditis, and high diffuse RAIU indicates Graves disease.",
+        "TRAb and high RAIU define Graves disease rather than destructive viral granulomatous thyroiditis.",
+        "Surgery for decompression is used in obstructive goiters or Riedel thyroiditis, not self-limited De Quervain thyroiditis."
+      ],
+      "visual_clues": [
+        "Disrupted thyroid follicles surrounded by granulomatous inflammation",
+        "Prominent multinucleated giant cells engulfing pale pink colloid",
+        "Mixed inflammatory infiltrate of lymphocytes and macrophages"
+      ],
+      "visual_target": "Granulomatous inflammation with multinucleated giant cells engulfing colloid (De Quervain thyroiditis)",
+      "joint_panels": [],
+      "image": "assets/display/e12-dequervain-histology-f616bd49f8023994.webp",
+      "zoom_image": "assets/zoom/e12-dequervain-histology-f616bd49f8023994.webp",
+      "original_image": "assets/originals/f616bd49f8023994.png",
+      "original_filename": "De Quervain Thyroiditis Microscopic - Histology.png",
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 43
+        },
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 44
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E12 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "De Quervain (Subacute Granulomatous) Thyroiditis",
+      "condition_overview": "Post-viral painful thyroiditis with ↑ESR/CRP, low early RAIU, triphasic course, and multinucleated giant cells engulfing colloid; self-limited and treated with NSAIDs/steroids."
+    },
+    {
+      "question_id": "q-e12-riedel-fibrosis-capsule",
+      "source_id": "s-9b734fa5540844c7d629",
+      "source_group_id": "g-8004165e74950d547c0b",
+      "variant_id": "v-b8cf19876845ea5dcc55",
+      "collection": "E12",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "morphology",
+      "question_type": "Differential Histopathology",
+      "tested_concept": "Riedel thyroiditis mimics anaplastic carcinoma clinically and is distinguished from fibrosing Hashimoto by dense hyalinized fibrosis extending beyond the capsule, IgG4+ plasma cells, and absent Hürthle cells",
+      "stem": "A 58-year-old man presents with a rock-hard, fixed anterior neck mass and hoarseness clinically mimicking anaplastic carcinoma. Biopsy shows the dense hyalinized fibrosis pictured. Which feature best distinguishes this entity from the fibrosing variant of Hashimoto thyroiditis?",
+      "options": [
+        "Presence of abundant Hürthle cells and prominent germinal centers",
+        "Fibrosis extending beyond the thyroid capsule into surrounding neck tissues",
+        "Diffuse papillary infoldings with peripheral colloid scalloping",
+        "Multinucleated giant cells surrounding ruptured colloid droplets"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Riedel thyroiditis (Riedel struma) is a rare IgG4-related fibrosing disorder producing a rock-hard, fixed gland that compresses the trachea, esophagus, or recurrent laryngeal nerve and mimics malignancy. Step 2. Unlike the fibrosing variant of Hashimoto thyroiditis (which stays confined within an intact capsule and contains Hürthle cells), Riedel thyroiditis shows dense hyalinized fibrosis crossing the capsule into surrounding soft tissue, IgG4-positive plasma cells, obliterative phlebitis, and no Hürthle cells.",
+      "choice_rationales": [
+        "Hürthle cells and germinal centers are hallmarks of Hashimoto thyroiditis and are characteristically absent in Riedel thyroiditis.",
+        "Correct. Extracapsular extension of dense hyalinized fibrosis into adjacent neck soft tissues (plus IgG4+ plasma cells and absent Hürthle cells) distinguishes Riedel from fibrosing Hashimoto.",
+        "Papillary infoldings with scalloped colloid characterize hyperplastic Graves disease rather than Riedel fibrosis.",
+        "Multinucleated giant cells engulfing colloid define De Quervain granulomatous thyroiditis."
+      ],
+      "visual_clues": [
+        "Dense pink hyalinized collagenous fibrosis replacing normal thyroid parenchyma",
+        "Atrophy and loss of thyroid follicles with a sparse lymphoplasmacytic infiltrate",
+        "Absence of Hürthle cells and lymphoid germinal centers"
+      ],
+      "visual_target": "Dense hyalinized fibrosis replacing thyroid parenchyma (Riedel thyroiditis)",
+      "joint_panels": [],
+      "image": "assets/display/e12-riedel-histology-af73df78ae686bdf.webp",
+      "zoom_image": "assets/zoom/e12-riedel-histology-af73df78ae686bdf.webp",
+      "original_image": "assets/originals/af73df78ae686bdf.png",
+      "original_filename": "Riedel Thyroiditis Microscopic Panel A - Histology.png",
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 45
+        },
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 46
+        },
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 47
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E12 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Riedel Thyroiditis (IgG4-Related Fibrosis)",
+      "condition_overview": "Riedel thyroiditis produces a rock-hard fixed neck mass mimicking malignancy; dense hyalinized fibrosis crosses the thyroid capsule, with IgG4+ plasma cells, obliterative phlebitis, and no Hürthle cells."
+    },
+    {
+      "question_id": "q-e12-colloid-goiter-histology",
+      "source_id": "s-505b83d1fe88068f43a4",
+      "source_group_id": "g-48c19e6ab42069ae83ba",
+      "variant_id": "v-7ceb4521fd2ccbfd89c4",
+      "collection": "E12",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Histopathology & Functional Status",
+      "tested_concept": "Simple (non-toxic) diffuse colloid goiter shows distended follicles filled with abundant dense colloid lined by flattened inactive epithelium in mostly euthyroid patients",
+      "stem": "A 34-year-old woman from a mountainous iodine-deficient region presents with a large, painless diffuse neck enlargement. Biopsy shows the histology pictured. What is her most likely baseline functional thyroid status?",
+      "options": [
+        "Euthyroid due to compensatory follicular involution",
+        "Thyroid storm with markedly suppressed TSH",
+        "Severe myxedema coma with absent follicular colloid",
+        "Transient hashitoxicosis with dense germinal centers"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The section shows markedly distended follicles packed with abundant dense, fractured colloid and lined by flattened, inactive cuboidal-to-squamous epithelium—the involution phase of diffuse colloid goiter. Step 2. Impaired hormone synthesis (e.g., iodine deficiency) raises TSH to trigger hyperplasia and gland enlargement, followed by colloid-rich involution; most patients remain clinically euthyroid because compensation succeeds.",
+      "choice_rationales": [
+        "Correct. Diffuse colloid goiter in the involution phase (distended colloid-filled follicles with flattened epithelium) is typically clinically euthyroid.",
+        "Thyroid storm is life-threatening hyperthyroidism with hyperplastic scalloped follicles rather than flattened inactive colloid-distended follicles.",
+        "The biopsy shows abundant colloid storage rather than follicular destruction and absent colloid.",
+        "Hashitoxicosis features dense lymphoplasmacytic infiltrates, germinal centers, and Hürthle cells, none of which appear here."
+      ],
+      "visual_clues": [
+        "Markedly enlarged, distended thyroid follicles filled with abundant pink fractured colloid",
+        "Flattened, inactive follicular lining epithelium indicating the involution phase",
+        "Absence of papillary infoldings, scalloped colloid, or dense lymphoid infiltrates"
+      ],
+      "visual_target": "Distended colloid-filled follicles lined by flattened inactive epithelium (diffuse colloid goiter)",
+      "joint_panels": [],
+      "image": "assets/display/e12-colloid-goiter-histology-9c5e5672ed410149.webp",
+      "zoom_image": "assets/zoom/e12-colloid-goiter-histology-9c5e5672ed410149.webp",
+      "original_image": "assets/originals/9c5e5672ed410149.png",
+      "original_filename": "Diffuse Colloid Goiter - Histology.png",
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 49
+        },
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 51
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E12 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Simple (Non-Toxic) Diffuse Colloid Goiter",
+      "condition_overview": "Iodine deficiency or impaired synthesis elevates TSH causing hyperplasia then colloid-rich involution (distended follicles, flattened epithelium); patients are usually euthyroid."
+    },
+    {
+      "question_id": "q-e12-mng-gross-pathogenesis",
+      "source_id": "s-8269bd016b04415aec5e",
+      "source_group_id": "g-18c86b6a44a3308af33e",
+      "variant_id": "v-474df7ef761ad870d0ee",
+      "collection": "E12",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Gross Pathology & Pathogenesis",
+      "tested_concept": "Multinodular goiter results from repeated cycles of hyperplasia and involution under chronic TSH stimulation, producing variably sized nodules with colloid, hemorrhage, cysts, fibrosis, and calcification",
+      "stem": "A 64-year-old woman undergoes thyroidectomy for dysphagia and tracheal compression. Which process best explains the gross specimen shown?",
+      "options": [
+        "Repeated cycles of hyperplasia and involution from chronic TSH stimulation",
+        "Acute bacterial suppuration with necrotic abscess cavities",
+        "Uniform diffuse stimulation by circulating anti-TSH receptor antibodies",
+        "Autoimmune T-cell destruction with replacement by lymphoid follicles"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The gross specimen shows an asymmetrically enlarged, multinodular thyroid containing variably sized glistening colloid-rich nodules alongside areas of hemorrhage, cystic degeneration, fibrosis, and calcification—classic multinodular goiter (the most common thyroid disease overall). Step 2. Over years, repeated cycles of follicular hyperplasia and involution driven by chronic TSH stimulation convert a diffuse goiter into an irregular multinodular goiter.",
+      "choice_rationales": [
+        "Correct. Chronic TSH stimulation driving repeated cycles of hyperplasia and involution produces multinodular goiter with variably sized colloid, hemorrhagic, cystic, and calcified nodules.",
+        "Suppurative thyroiditis is a rare acute painful bacterial infection rather than a chronic multinodular compressive goiter.",
+        "Circulating TRAb in Graves disease causes smooth, symmetrical, beefy-red diffuse enlargement rather than hemorrhagic/cystic nodularity.",
+        "Autoimmune T-cell destruction with lymphoid follicles in Hashimoto thyroiditis yields a firm, pale tan-gray ('fish flesh') diffusely enlarged gland without large hemorrhagic colloid cysts."
+      ],
+      "visual_clues": [
+        "Asymmetrically enlarged gland composed of variably sized coalescing nodules",
+        "Glistening colloid-rich nodules mixed with dark hemorrhagic and cystic areas",
+        "Fibrous septation separating irregular parenchymal nodules"
+      ],
+      "visual_target": "Multinodular goiter gross specimen with colloid, hemorrhage, and cystic degeneration",
+      "joint_panels": [],
+      "image": "assets/display/e12-mng-gross-0117771b34617369.webp",
+      "zoom_image": "assets/zoom/e12-mng-gross-0117771b34617369.webp",
+      "original_image": "assets/originals/0117771b34617369.png",
+      "original_filename": "Multinodular Goiter Gross Specimen - Gross.png",
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 53
+        },
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 56
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E12 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Multinodular Goiter — Gross & Pathogenesis",
+      "condition_overview": "Multinodular goiter is the most common thyroid disease; chronic TSH cycles of hyperplasia and involution create variably sized nodules with hemorrhage, cysts, fibrosis, and calcification."
+    },
+    {
+      "question_id": "q-e12-tmng-raiu-plummer",
+      "source_id": "s-6eb5c4ab3a4aa1cb5e5f",
+      "source_group_id": "g-53ada524c8e7c5ca2b93",
+      "variant_id": "v-c7da59b7d83008c111c4",
+      "collection": "E12",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Nuclear Medicine & Thyroid Imaging",
+      "tested_concept": "Toxic multinodular goiter (Plummer disease) shows multiple autonomous hot nodules with suppression of surrounding thyroid tissue on RAIU scan",
+      "stem": "A 71-year-old woman with atrial fibrillation, weight loss, and a suppressed TSH undergoes the radioactive iodine uptake scan shown. What is the most likely diagnosis?",
+      "options": [
+        "Graves disease",
+        "Subacute granulomatous thyroiditis",
+        "Toxic multinodular goiter (Plummer disease)",
+        "Factitious exogenous levothyroxine intake"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. The RAIU scan reveals multiple discrete hyperfunctioning ('hot') nodules actively trapping radioiodine while the surrounding background thyroid parenchyma is suppressed (due to low TSH). Step 2. This pattern is diagnostic of toxic multinodular goiter (Plummer disease), typically occurring in older patients when nodules within a longstanding MNG become autonomous; hyperthyroidism in the elderly may present apathetically with atrial fibrillation and weight loss.",
+      "choice_rationales": [
+        "Graves disease produces uniform, diffuse high radioiodine uptake throughout the entire symmetrically enlarged gland.",
+        "Subacute granulomatous (De Quervain) thyroiditis shows globally low or absent RAIU during its hyperthyroid phase.",
+        "Correct. Multiple autonomous 'hot' nodules with suppressed surrounding thyroid parenchyma on RAIU confirm toxic multinodular goiter (Plummer disease).",
+        "Exogenous levothyroxine suppresses TSH and results in globally low RAIU across the entire gland."
+      ],
+      "visual_clues": [
+        "Multiple focal dark ('hot') areas of intense radioiodine uptake",
+        "Markedly suppressed, pale uptake in the intervening non-autonomous thyroid parenchyma",
+        "Contrasts with uniform diffuse uptake in Graves disease or globally absent uptake in thyroiditis"
+      ],
+      "visual_target": "Multiple autonomous hot nodules with suppressed background tissue (toxic MNG / Plummer disease)",
+      "joint_panels": [],
+      "image": "assets/display/e12-tmng-raiu-1df60aeff4de31b7.webp",
+      "zoom_image": "assets/zoom/e12-tmng-raiu-1df60aeff4de31b7.webp",
+      "original_image": "assets/originals/1df60aeff4de31b7.png",
+      "original_filename": "Toxic Multinodular Goiter RAIU Hot Nodules - Radiograph.png",
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 15
+        },
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 53
+        },
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 58
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E12 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Toxic Multinodular Goiter (Plummer Disease)",
+      "condition_overview": "Autonomous nodules within a multinodular goiter cause hyperthyroidism in older adults, displaying multiple hot nodules with suppressed surrounding tissue on RAIU."
+    },
+    {
+      "question_id": "q-e12-wolff-chaikoff-vs-jod-basedow",
+      "source_group_id": "g-18ed9bf7b7d2f3b346ad",
+      "collection": "E12",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Iodine Autoregulation",
+      "tested_concept": "Wolff-Chaikoff effect is a temporary block in thyroid hormone synthesis/release upon acute iodine overload (Lugol's iodine in thyroid storm/pre-op; KI in nuclear emergencies); Jod-Basedow is iodine-induced hyperthyroidism",
+      "stem": "A patient with Graves disease is given Lugol's iodine prior to thyroidectomy to reduce hormone release and gland vascularity. Which physiologic phenomenon explains this acute inhibitory effect of high-dose iodine?",
+      "options": [
+        "Jod-Basedow effect",
+        "Wolff–Chaikoff effect",
+        "Hashitoxicosis phenomenon",
+        "Euthyroid sick adaptation"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Acute exposure to an iodine overload (e.g., Lugol's iodine, CT contrast, amiodarone, or kelp) triggers an autoregulatory temporary block in thyroid hormone synthesis and release known as the Wolff–Chaikoff effect. Step 2. Clinically, Lugol's iodine exploits this effect in thyroid storm and preoperatively to decrease gland vascularity, and KI tablets flood the gland in nuclear emergencies; the opposite phenomenon—iodine-induced hyperthyroidism in autonomous nodules—is Jod-Basedow.",
+      "choice_rationales": [
+        "The Jod-Basedow effect is the opposite phenomenon: iodine-induced hyperthyroidism occurring in a gland with autonomous nodules or prior iodine deficiency.",
+        "Correct. The Wolff–Chaikoff effect is the protective autoregulatory inhibition of thyroid hormone synthesis and release in response to acute iodine overload.",
+        "Hashitoxicosis refers to transient hyperthyroidism from follicular rupture and stored hormone leakage in early Hashimoto thyroiditis.",
+        "Euthyroid sick syndrome describes non-thyroidal low T₃ during severe systemic illness rather than acute iodine-mediated blockade."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 22
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E12 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Wolff–Chaikoff vs. Jod-Basedow Effects",
+      "condition_overview": "Acute iodine overload transiently inhibits hormone synthesis/release (Wolff–Chaikoff; used with Lugol's iodine and KI tablets), whereas iodine-induced hyperthyroidism in autonomous nodules is Jod-Basedow."
+    },
+    {
+      "question_id": "q-e12-autoantibodies-tgab-surveillance",
+      "source_group_id": "g-015ae915ae97442bae4d",
+      "collection": "E12",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Autoantibody Diagnostics",
+      "tested_concept": "TPOAb is the primary marker of Hashimoto (>90%, also 60-80% Graves), TRAb defines Graves (~90%), and TgAb is less specific for Hashimoto with its main secondary role in post-thyroid cancer surveillance",
+      "stem": "Which thyroid autoantibody is less specific than anti-TPO for diagnosing Hashimoto thyroiditis and has its main secondary clinical role in post-treatment surveillance of thyroid cancer?",
+      "options": [
+        "Thyroglobulin antibody (TgAb)",
+        "Thyroid peroxidase antibody (TPOAb)",
+        "Stimulating TSH-receptor antibody (TSI)",
+        "Blocking TSH-receptor antibody (TRAb)"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Three main thyroid autoantibodies are tested clinically: TPOAb (present in > 90% of Hashimoto and 60–80% of Graves; most commonly ordered primary Hashimoto marker), TRAb (defining marker of Graves in ~90%), and TgAb (present in 60–80% of Hashimoto). Step 2. TgAb targets colloid thyroglobulin, is less specific for Hashimoto than TPOAb, and is primarily important in monitoring patients after thyroid cancer treatment.",
+      "choice_rationales": [
+        "Correct. Thyroglobulin antibody (TgAb) is less specific than TPOAb for Hashimoto diagnosis and is mainly used alongside thyroglobulin in post-thyroid cancer surveillance.",
+        "TPOAb is the primary, most commonly ordered biomarker for Hashimoto thyroiditis (> 90% positive).",
+        "Stimulating TSH-receptor antibody (TSI/TRAb) is the defining diagnostic marker of Graves disease (~90% of cases).",
+        "Blocking TSH-receptor antibodies cause autoimmune hypothyroidism rather than serving as the post-thyroid cancer surveillance marker."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 26
+        },
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 27
+        },
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 28
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E12 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Thyroid Autoantibodies (TPOAb, TRAb, TgAb)",
+      "condition_overview": "TPOAb is the primary Hashimoto marker (>90%); TRAb defines Graves (~90%); TgAb is less specific for Hashimoto and is key in post-thyroid cancer surveillance."
+    },
+    {
+      "question_id": "q-e12-postpartum-lymphocytic-thyroiditis",
+      "source_group_id": "g-5b6a702f2902d4c1c39a",
+      "collection": "E12",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Differential Diagnosis of Thyroiditis",
+      "tested_concept": "Postpartum/subacute lymphocytic thyroiditis is painless, TPOAb-positive, triphasic (hyper→hypo→recovery), normal ESR, low RAIU in hyper phase, and lacks germinal centers/Hürthle cells/fibrosis",
+      "stem": "A 29-year-old woman 4 months postpartum presents with palpitations, a painless non-tender thyroid, positive anti-TPO antibodies, normal ESR, and low RAIU. Which histologic profile distinguishes this condition from Hashimoto thyroiditis?",
+      "options": [
+        "Lymphocytic infiltrate lacking prominent germinal centers, Hürthle cells, and fibrosis",
+        "Granulomatous inflammation with multinucleated giant cells engulfing colloid",
+        "Dense hyalinized extracapsular fibrosis with obliterative phlebitis",
+        "Tall columnar hyperplastic epithelium with peripheral scalloped colloid"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Painless hyperthyroidism within 1 year postpartum with positive TPOAb, normal ESR, and low RAIU is classic for postpartum (subacute lymphocytic) thyroiditis, which follows a triphasic hyper → hypo → recovery course. Step 2. Histologically, it shows a lymphocytic infiltrate without the prominent germinal centers, Hürthle cells, and variable fibrosis characteristic of Hashimoto thyroiditis.",
+      "choice_rationales": [
+        "Correct. Postpartum/silent lymphocytic thyroiditis demonstrates lymphocytic infiltration without significant germinal centers, Hürthle cells, or fibrosis.",
+        "Granulomatous inflammation with multinucleated giant cells defines painful De Quervain thyroiditis (which also has elevated ESR).",
+        "Extracapsular hyalinized fibrosis and obliterative phlebitis characterize Riedel thyroiditis.",
+        "Tall columnar cells and scalloped colloid characterize Graves disease (which shows high diffuse RAIU)."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 37
+        },
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 42
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E12 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Postpartum / Subacute Lymphocytic Thyroiditis",
+      "condition_overview": "Painless TPOAb-positive thyroiditis within 1 year postpartum with normal ESR, low RAIU, triphasic course, and lymphocytic infiltrate lacking germinal centers, Hürthle cells, and fibrosis."
+    },
+    {
+      "question_id": "q-e12-raiu-low-uptake-thyrotoxicosis",
+      "source_group_id": "g-05fbbcde1c5bf420b9a1",
+      "collection": "E12",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Diagnostic Algorithm (RAIU & TSH)",
+      "tested_concept": "Low RAIU with suppressed TSH separates destructive thyroiditis, exogenous/factitious T₄, and struma ovarii from thyroid overproduction (Graves, TMNG, toxic adenoma)",
+      "stem": "A 36-year-old woman presents with tachycardia, weight loss, elevated free T₄, and a suppressed TSH. A radioactive iodine uptake (RAIU) scan demonstrates markedly low thyroid uptake. Which etiology is compatible with this pattern?",
+      "options": [
+        "Graves disease",
+        "Toxic multinodular goiter",
+        "Factitious exogenous T₄ ingestion",
+        "TSH-secreting pituitary adenoma"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. In thyrotoxicosis, RAIU separates endogenous thyroid overproduction (high uptake: Graves, toxic MNG, toxic adenoma, TSHoma) from hormone leakage or extrathyroidal sources (low uptake). Step 2. Suppressed TSH paired with low RAIU points to destructive thyroiditis (De Quervain or postpartum), factitious exogenous T₄ ingestion, or ectopic thyroid tissue such as struma ovarii.",
+      "choice_rationales": [
+        "Graves disease causes overproduction of hormone by the gland itself, yielding high diffuse RAIU.",
+        "Toxic multinodular goiter demonstrates high focal uptake within autonomous hot nodules.",
+        "Correct. Exogenous (factitious) T₄ suppresses pituitary TSH and thyroidal iodine trapping, resulting in low TSH and low RAIU.",
+        "A TSH-secreting pituitary adenoma drives high RAIU alongside an inappropriately normal or elevated TSH."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 59
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E12 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "RAIU & TSH Patterns in Thyrotoxicosis",
+      "condition_overview": "High RAIU indicates glandular overproduction (Graves, TMNG, toxic adenoma, TSHoma); low RAIU indicates destructive thyroiditis, exogenous T₄, or ectopic struma ovarii."
+    },
+    {
+      "question_id": "q-e17-parathyroid-hyperplasia-histo",
+      "source_id": "s-863a828988fed65ad694",
+      "source_group_id": "g-a1cd1b69754d6fd56411",
+      "variant_id": "v-613647007a8023e18151",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Histopathology Recognition",
+      "tested_concept": "Parathyroid hyperplasia (10–15% of PHPT) involves multiple glands with increased chief-cell cellularity, decreased stromal fat, altered cellular cords, and negligible compression",
+      "stem": "A 51-year-old man with primary hyperparathyroidism has enlargement of three parathyroid glands at surgery. Biopsy of one enlarged gland is shown. Which histologic feature characterizes this process?",
+      "options": [
+        "Increased cellularity, decreased stromal fat, and altered cellular cords",
+        "Expanded stromal adipose tissue exceeding 50% of gland volume",
+        "Well-encapsulated mass compressing a rim of normal atrophic tissue",
+        "Thick fibrous bands with tumor thrombus invading a blood vessel"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Multiglandular enlargement in primary hyperparathyroidism points to parathyroid hyperplasia (accounting for 10–15% of PHPT; 75% sporadic, 25% familial). Step 2. Microscopically, hyperplasia demonstrates increased parenchymal cellularity (predominantly chief cells with oxyphil clusters), markedly decreased stromal fat, structural alteration of normal cell cords, and negligible compression of surrounding parenchyma.",
+      "choice_rationales": [
+        "Correct. Parathyroid hyperplasia exhibits increased cellularity, reduced stromal fat, altered architecture of normal cellular cords, and minimal surrounding compression.",
+        "Normal adult parathyroid glands contain ~30–50% stromal fibroadipose tissue, whereas hyperplasia markedly reduces stromal fat.",
+        "A well-circumscribed capsule with a compressed rim of normal/atrophic parathyroid tissue is the classic hallmark of a sporadic parathyroid adenoma.",
+        "Thick fibrous bands with unequivocal vascular invasion define parathyroid carcinoma rather than benign hyperplasia."
+      ],
+      "visual_clues": [
+        "Markedly hypercellular sheets of chief cells and pink oxyphil clusters",
+        "Near-complete loss of normal adult stromal adipocytes",
+        "Altered cord architecture without a capsule or compressed rim of normal tissue"
+      ],
+      "visual_target": "Hypercellular parathyroid hyperplasia with decreased stromal fat and altered cellular cords",
+      "joint_panels": [],
+      "image": "assets/display/e17-parathyroid-hyperplasia-32eb4b82693e167a.webp",
+      "zoom_image": "assets/zoom/e17-parathyroid-hyperplasia-32eb4b82693e167a.webp",
+      "original_image": "assets/originals/32eb4b82693e167a.png",
+      "original_filename": "Parathyroid Hyperplasia - Histology.png",
+      "citations": [
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 9
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E17 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Parathyroid Hyperplasia",
+      "condition_overview": "Causes 10–15% of primary hyperparathyroidism with asymmetric multiglandular enlargement, increased chief-cell cellularity, decreased stromal fat, and altered cell cords."
+    },
+    {
+      "question_id": "q-e17-parathyroid-adenoma-rim",
+      "source_id": "s-0441b2b0a3464e1e2a80",
+      "source_group_id": "g-82a91cc743bcf00a3f54",
+      "variant_id": "v-c078ee6ddb91d290e51a",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Histopathology Recognition",
+      "tested_concept": "Sporadic parathyroid adenoma (~80–85% of PHPT) is a single well-circumscribed encapsulated chief-cell–predominant tumor with a compressed rim of normal/atrophic adipose-rich parathyroid",
+      "stem": "A 58-year-old woman is found to have mild asymptomatic hypercalcemia and elevated PTH. Excision of a single enlarged parathyroid gland shows the histology pictured. What is the most likely diagnosis?",
+      "options": [
+        "Diffuse parathyroid hyperplasia",
+        "Sporadic parathyroid adenoma",
+        "Parathyroid carcinoma",
+        "Normal adult parathyroid gland"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. The low-power section shows a well-circumscribed, encapsulated, densely cellular chief-cell proliferation on the lower left compressing a distinct rim of normal, adipose-rich parathyroid tissue at the upper right. Step 2. This compressed rim of normal/atrophic tissue is the classic diagnostic feature of a sporadic parathyroid adenoma, which causes ~80–85% of primary hyperparathyroidism (3–4:1 female predominance, peak 6th decade).",
+      "choice_rationales": [
+        "Parathyroid hyperplasia involves multiple glands diffusely or nodularly with negligible compression of surrounding normal parenchyma.",
+        "Correct. A well-circumscribed encapsulated hypercellular mass with a compressed rim of normal fat-containing parathyroid tissue is diagnostic of a sporadic parathyroid adenoma.",
+        "Parathyroid carcinoma requires unequivocal invasion (vascular, lymphatic, perineural, or adjacent structures) or metastasis, none of which is present here.",
+        "A normal adult parathyroid gland has evenly distributed ~30–50% stromal fat throughout rather than a hypercellular encapsulated nodule."
+      ],
+      "visual_clues": [
+        "Densely cellular, fat-depleted chief-cell neoplasm occupying the lower left",
+        "Well-demarcated border separating tumor from a compressed rim of normal adipose-rich parathyroid (upper right)",
+        "Intact fibrous capsule without invasive tongues into adjacent structures"
+      ],
+      "visual_target": "Encapsulated parathyroid adenoma with compressed rim of normal adipose-rich parathyroid tissue",
+      "joint_panels": [],
+      "image": "assets/display/e17-parathyroid-adenoma-rim-34536ac6570d159d.webp",
+      "zoom_image": "assets/zoom/e17-parathyroid-adenoma-rim-34536ac6570d159d.webp",
+      "original_image": "assets/originals/34536ac6570d159d.png",
+      "original_filename": "Parathyroid Adenoma Pathology 1 - Histology.png",
+      "citations": [
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 12
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 13
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E17 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Sporadic Parathyroid Adenoma",
+      "condition_overview": "Causes ~80–85% of PHPT (single gland, 3–4:1 women:men); well-circumscribed encapsulated chief-cell tumor with a compressed rim of normal/atrophic parathyroid."
+    },
+    {
+      "question_id": "q-e17-pleomorphic-nuclei-benign",
+      "source_id": "s-3e7210939cd514ca2b4c",
+      "source_group_id": "g-284f546f4df38dbf8fb9",
+      "variant_id": "v-1a4023b20685cd4aa442",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "morphology",
+      "question_type": "Diagnostic Criteria (Adenoma vs. Carcinoma)",
+      "tested_concept": "Enlarged pleomorphic nuclei and mitoses can occur in benign sporadic parathyroid adenomas and do NOT by themselves diagnose parathyroid carcinoma",
+      "stem": "High-power inspection of an otherwise well-circumscribed, encapsulated single parathyroid lesion shows the enlarged, hyperchromatic, pleomorphic nuclei pictured, with no capsular, vascular, or perineural invasion. What is the correct pathologic interpretation?",
+      "options": [
+        "Definitive parathyroid carcinoma based on nuclear pleomorphism",
+        "Benign parathyroid adenoma compatible with endocrine nuclear atypia",
+        "Metastatic medullary thyroid carcinoma invading the parathyroid",
+        "Secondary parathyroid hyperplasia from chronic renal failure"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Benign sporadic parathyroid adenomas frequently exhibit focal enlarged, hyperchromatic, pleomorphic nuclei (and occasional mitoses), so nuclear pleomorphism alone cannot distinguish carcinoma from adenoma. Step 2. A definitive diagnosis of parathyroid carcinoma strictly requires unequivocal vascular, lymphatic, perineural, or adjacent-organ invasion and/or metastasis.",
+      "choice_rationales": [
+        "Nuclear pleomorphism, fibrous bands, and mitoses may raise suspicion, but none establishes carcinoma without unequivocal invasion or metastasis.",
+        "Correct. Enlarged pleomorphic nuclei can be seen in benign sporadic parathyroid adenomas and do not diagnose malignancy in the absence of invasion or metastasis.",
+        "Medullary thyroid carcinoma arises from thyroid C cells with amyloid stroma rather than benign parathyroid chief cells with endocrine atypia.",
+        "Secondary hyperplasia involves diffuse multiglandular enlargement rather than a single encapsulated lesion."
+      ],
+      "visual_clues": [
+        "Scattered markedly enlarged, dark hyperchromatic pleomorphic nuclei in the center",
+        "Surrounding uniform small polygonal chief cells without invasive margins",
+        "Classic teaching pitfall: nuclear pleomorphism alone does not diagnose parathyroid carcinoma"
+      ],
+      "visual_target": "Enlarged pleomorphic nuclei within a benign sporadic parathyroid adenoma",
+      "joint_panels": [],
+      "image": "assets/display/e17-parathyroid-pleomorphic-afeb531ac7921993.webp",
+      "zoom_image": "assets/zoom/e17-parathyroid-pleomorphic-afeb531ac7921993.webp",
+      "original_image": "assets/originals/afeb531ac7921993.png",
+      "original_filename": "Parathyroid Enlarged Pleomorphic Nuclei - Histology.png",
+      "citations": [
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 11
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 13
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 14
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E17 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Parathyroid Adenoma — Endocrine Nuclear Pleomorphism",
+      "condition_overview": "Enlarged pleomorphic nuclei and mitoses can occur in benign parathyroid adenomas; definitive carcinoma diagnosis requires unequivocal invasion or metastasis."
+    },
+    {
+      "question_id": "q-e17-carcinoma-thyroid-invasion",
+      "source_id": "s-a71d5b7e9c03388a787f",
+      "source_group_id": "g-825024fc7fd23ddc1237",
+      "variant_id": "v-1f25bd20da28e74a5dcc",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Definitive Carcinoma Diagnosis",
+      "tested_concept": "Unequivocal invasion into adjacent anatomic structures (thyroid, skeletal muscle), vessels, lymphatics, or nerves—or metastasis—establishes parathyroid carcinoma",
+      "stem": "A 47-year-old man presents with severe hypercalcemia, markedly elevated PTH, and a palpable firm neck mass. Excision demonstrates the low-power histology shown. Which finding establishes the definitive diagnosis?",
+      "options": [
+        "Direct invasion of tumor into the adjacent thyroid gland",
+        "Presence of chief-cell predominance over oxyphil cells",
+        "Decreased stromal adipose tissue within the central mass",
+        "Coexistence of mild nuclear enlargement in adjacent follicles"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The section demonstrates dark basophilic lobules of parathyroid tumor (left) directly infiltrating into adjacent pink colloid-filled thyroid parenchyma (right). Step 2. Definitive diagnosis of sporadic parathyroid carcinoma (< 1% of PHPT) requires at least one of five features: vascular invasion, lymphatic invasion, perineural invasion (e.g., hoarseness from recurrent laryngeal nerve palsy), invasion into adjacent anatomic structures (thyroid or skeletal muscle), or metastasis.",
+      "choice_rationales": [
+        "Correct. Direct invasion into adjacent anatomic structures such as the thyroid gland or skeletal muscle is one of the definitive diagnostic criteria for parathyroid carcinoma.",
+        "Chief-cell predominance is shared across normal glands, hyperplasia, adenomas, and carcinomas.",
+        "Decreased stromal fat occurs in hyperplasia, adenomas, and carcinomas alike and is non-specific for malignancy.",
+        "Mild nuclear enlargement alone is non-diagnostic without unequivocal invasion or metastasis."
+      ],
+      "visual_clues": [
+        "Dark basophilic solid lobules of parathyroid neoplasm on the left",
+        "Direct infiltrative interface extending into adjacent pink thyroid tissue on the right",
+        "Satisfies the definitive criterion of invasion into an adjacent anatomic structure"
+      ],
+      "visual_target": "Parathyroid carcinoma directly invading adjacent thyroid gland parenchyma",
+      "joint_panels": [],
+      "image": "assets/display/e17-parathyroid-carcinoma-thyroid-506eaaeceb94c858.webp",
+      "zoom_image": "assets/zoom/e17-parathyroid-carcinoma-thyroid-506eaaeceb94c858.webp",
+      "original_image": "assets/originals/506eaaeceb94c858.png",
+      "original_filename": "Parathyroid Carcinoma Invasion into Thyroid Gland - Histology.png",
+      "citations": [
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 16
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 18
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E17 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Parathyroid Carcinoma — Adjacent Organ Invasion",
+      "condition_overview": "Parathyroid carcinoma (<1% of PHPT) presents with severe hypercalcemia/palpable neck mass and requires unequivocal vascular, lymphatic, perineural, or adjacent-organ invasion or metastasis."
+    },
+    {
+      "question_id": "q-e17-carcinoma-vessel-cdc73",
+      "source_id": "s-c2c0af1b68427bef0118",
+      "source_group_id": "g-bceefb049de8d52c2f1c",
+      "variant_id": "v-0e3aa2f94834fef643d9",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "morphology",
+      "question_type": "Histopathology & Molecular Genetics",
+      "tested_concept": "Vascular invasion confirms parathyroid carcinoma, and inactivating CDC73 mutations (loss of parafibromin) occur in 70–100% of sporadic parathyroid carcinomas",
+      "stem": "A 48-year-old man with severe hypercalcemia and a palpable neck mass undergoes en bloc resection, revealing the histologic finding shown. Which gene is most commonly inactivated in this tumor?",
+      "options": [
+        "RET proto-oncogene",
+        "CDC73 tumor suppressor gene",
+        "CDKN1B tumor suppressor gene",
+        "MEN1 tumor suppressor gene"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. The high-power view shows a nest of parathyroid carcinoma cells invading directly inside an endothelium-lined blood vessel lumen surrounded by red blood cells—unequivocal vascular invasion confirming parathyroid carcinoma. Step 2. Inactivating mutations in CDC73 (encoding the tumor suppressor parafibromin) occur in 70–100% of sporadic parathyroid carcinomas (alongside CCND1/Cyclin D1 alterations in ~90%) and are also the hallmark of hereditary HPT-JT syndrome.",
+      "choice_rationales": [
+        "RET is an activating proto-oncogene mutated in MEN2A, where parathyroid carcinomas are not a feature.",
+        "Correct. Inactivating CDC73 mutations causing loss of parafibromin expression occur in 70–100% of sporadic parathyroid carcinomas.",
+        "CDKN1B (p27) mutations cause MEN4 syndrome, which presents primarily with benign single adenomas rather than carcinoma.",
+        "MEN1 mutations occur in 30–40% of sporadic benign adenomas and MEN1 syndrome, whereas carcinomas are not a feature of MEN1."
+      ],
+      "visual_clues": [
+        "Basophilic parathyroid tumor thrombus protruding directly into a vascular lumen",
+        "Surrounding bright red erythrocytes within the invaded vessel space",
+        "Unequivocal vascular invasion establishing parathyroid carcinoma"
+      ],
+      "visual_target": "Vascular invasion by parathyroid carcinoma (associated with CDC73 / parafibromin loss)",
+      "joint_panels": [],
+      "image": "assets/display/e17-parathyroid-carcinoma-vessel-93e8fa9c9189d3a5.webp",
+      "zoom_image": "assets/zoom/e17-parathyroid-carcinoma-vessel-93e8fa9c9189d3a5.webp",
+      "original_image": "assets/originals/93e8fa9c9189d3a5.png",
+      "original_filename": "Parathyroid Carcinoma Vessel Invasion - Histology.png",
+      "citations": [
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 19
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 21
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E17 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Parathyroid Carcinoma — Vascular Invasion & CDC73",
+      "condition_overview": "Unequivocal vascular invasion diagnoses parathyroid carcinoma; 70–100% harbor inactivating CDC73 mutations (loss of parafibromin) and ~90% show CCND1/Cyclin D1 alterations."
+    },
+    {
+      "question_id": "q-e17-hptjt-skull-ct",
+      "source_id": "s-2db9d6ea87a702489e68",
+      "source_group_id": "g-559b88970935b44b22d7",
+      "variant_id": "v-bef339a8e123222bde95",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Hereditary Syndromes & Imaging",
+      "tested_concept": "Hyperparathyroidism–Jaw Tumor (HPT-JT) syndrome (CDC73/parafibromin on chr 1) features parathyroid neoplasia (10–15% carcinoma), mandibular/maxillary fibro-osseous lesions, and renal/uterine tumors",
+      "stem": "A 31-year-old woman with primary hyperparathyroidism and renal cysts undergoes the 3D cranial CT reconstruction shown. Germline testing is most likely to identify a mutation in which gene?",
+      "options": [
+        "MEN1 (menin)",
+        "RET (c-Ret)",
+        "CDKN1B (p27)",
+        "CDC73 (parafibromin)"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. The 3D skull CT reveals expansile fibro-osseous lesions of the maxilla and mandible—pathognomonic of Hyperparathyroidism–Jaw Tumor (HPT-JT) syndrome alongside parathyroid tumors (~80% penetrance) and renal/uterine lesions. Step 2. HPT-JT is an autosomal dominant syndrome caused by inactivating mutations (or promoter methylation) of the CDC73 tumor suppressor gene on chromosome 1 encoding parafibromin, and uniquely carries a 10–15% risk of parathyroid carcinoma.",
+      "choice_rationales": [
+        "MEN1 (menin) causes parathyroid, pancreatic, and pituitary tumors without jaw fibro-osseous lesions or parathyroid carcinoma.",
+        "RET causes MEN2A (medullary thyroid carcinoma, pheochromocytoma, and parathyroid hyperplasia/adenoma) without jaw tumors.",
+        "CDKN1B (p27) causes MEN4 (clinically resembling MEN1) without mandibular/maxillary fibro-osseous lesions.",
+        "Correct. HPT-JT syndrome is caused by germline CDC73 (parafibromin) inactivation and features fibro-osseous jaw lesions, renal/uterine tumors, and a 10–15% risk of parathyroid carcinoma."
+      ],
+      "visual_clues": [
+        "Prominent expansile fibro-osseous lesions involving the right maxilla and anterior mandible",
+        "3D skull CT appearance classic for Hyperparathyroidism–Jaw Tumor (HPT-JT) syndrome",
+        "Uniquely associated with CDC73 (parafibromin) mutations and 10–15% parathyroid carcinoma risk"
+      ],
+      "visual_target": "Mandibular and maxillary fibro-osseous lesions on 3D skull CT (HPT-JT syndrome)",
+      "joint_panels": [],
+      "image": "assets/display/e17-hptjt-skull-ct-47e687501a5b3d7c.webp",
+      "zoom_image": "assets/zoom/e17-hptjt-skull-ct-47e687501a5b3d7c.webp",
+      "original_image": "assets/originals/47e687501a5b3d7c.png",
+      "original_filename": "HPT-JT Skull Reconstruction - CT.png",
+      "citations": [
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 35
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 36
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 37
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E17 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Hyperparathyroidism–Jaw Tumor (HPT-JT) Syndrome",
+      "condition_overview": "Autosomal dominant CDC73 (parafibromin) syndrome featuring parathyroid adenomas/carcinomas (10–15%), fibro-osseous mandible/maxilla lesions, and kidney/uterine tumors."
+    },
+    {
+      "question_id": "q-e17-men1-multinodular-parathyroid",
+      "source_id": "s-c674ed064be1e21ef190",
+      "source_group_id": "g-dc64abfb9ae9d62a9e88",
+      "variant_id": "v-31f99df8140d7b7fcabc",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Hereditary Parathyroid Pathology",
+      "tested_concept": "MEN1 (Wermer syndrome) is the #1 familial cause of PHPT (~90% penetrance, multiglandular multinodular adenomas/hyperplasia, NO carcinoma), caused by MEN1/menin loss on chr 11 with no genotype-phenotype correlation",
+      "stem": "A 29-year-old man with recurrent peptic ulcer disease and a pituitary prolactinoma undergoes parathyroidectomy revealing the multinodular gland pictured. Which statement accurately describes the genetics of his syndrome?",
+      "options": [
+        "Autosomal dominant MEN1 loss on chromosome 11 with no genotype–phenotype correlation",
+        "Activating RET missense mutation on chromosome 10 with strong genotype–phenotype correlation",
+        "Inactivating CDC73 mutation on chromosome 1 with 15% parathyroid carcinoma risk",
+        "Autosomal recessive CDKN1B deletion on chromosome 12 limited to a single gland"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The triad of multiglandular/multinodular parathyroid disease (~90% penetrance, most penetrant feature), endocrine pancreatic tumor (e.g., gastrinoma causing ulcers), and anterior pituitary adenoma defines MEN1 (Wermer syndrome)—the #1 familial cause of primary hyperparathyroidism. Step 2. MEN1 is autosomal dominant with high penetrance, caused by inactivating mutations in the MEN1 tumor suppressor gene (menin) on chromosome 11, exhibits no genotype–phenotype correlation, and does NOT feature parathyroid carcinoma.",
+      "choice_rationales": [
+        "Correct. MEN1 (Wermer syndrome) is caused by autosomal dominant loss of MEN1 (menin) on chromosome 11, causes multiglandular parathyroid lesions without carcinoma, and lacks genotype–phenotype correlation.",
+        "Activating RET mutations on chromosome 10 cause MEN2A (MTC, pheochromocytoma, and 20–30% parathyroid disease), not pancreatic/pituitary tumors.",
+        "CDC73 mutations cause HPT-JT syndrome (jaw/renal/uterine tumors and 10–15% parathyroid carcinoma).",
+        "CDKN1B (MEN4) is autosomal dominant (not recessive) and typically causes a milder, later-onset single adenoma."
+      ],
+      "visual_clues": [
+        "Multiple coalescing cellular nodules within an enlarged parathyroid gland",
+        "Multiglandular/multinodular architecture typical of hereditary MEN1 parathyroid disease",
+        "Well-demarcated benign nodules lacking invasive carcinoma features"
+      ],
+      "visual_target": "Multinodular parathyroid lesions characteristic of MEN1 (Wermer syndrome)",
+      "joint_panels": [],
+      "image": "assets/display/e17-men1-parathyroid-3d87170da027ae8e.webp",
+      "zoom_image": "assets/zoom/e17-men1-parathyroid-3d87170da027ae8e.webp",
+      "original_image": "assets/originals/3d87170da027ae8e.png",
+      "original_filename": "MEN1 Parathyroid Lesions - Histology.png",
+      "citations": [
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 26
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 27
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 28
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E17 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "MEN1 (Wermer Syndrome) — Parathyroid Pathology",
+      "condition_overview": "#1 familial cause of PHPT (parathyroid, pancreas, pituitary); autosomal dominant MEN1/menin loss (chr 11), ~90% multiglandular parathyroid penetrance, no carcinoma, no genotype–phenotype correlation."
+    },
+    {
+      "question_id": "q-e17-normal-parathyroid-histology",
+      "source_group_id": "g-9ca004c42bf6f2dd76d5",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Normal Parathyroid Histology",
+      "tested_concept": "Normal adult parathyroid has 30–50% stromal fibroadipose tissue, predominant small polygonal chief cells (PTH granules), and minor larger oxyphil cells (mitochondria-rich eosinophilic cytoplasm, unknown function)",
+      "stem": "Which histologic finding distinguishes parathyroid oxyphil cells from chief (principal) cells in a normal middle-aged adult parathyroid gland?",
+      "options": [
+        "Larger size with abundant eosinophilic mitochondria-rich cytoplasm",
+        "Predominant cell type containing abundant PTH secretory granules",
+        "Formation of colloid-filled spherical follicles lined by cuboidal cells",
+        "Secretion of calcitonin from interfollicular clusters"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Normal adult parathyroid glands contain ~30–50% stromal fibroadipose tissue and parenchymal cords composed of two cell types. Step 2. Chief (principal) cells are predominant, small, polygonal cells storing PTH granules, whereas oxyphil cells are a minor population that are larger with small dark nuclei, abundant eosinophilic cytoplasm packed with mitochondria, and unknown physiologic function.",
+      "choice_rationales": [
+        "Correct. Oxyphil cells are larger than chief cells, have small dark nuclei and extensive eosinophilic cytoplasm rich in mitochondria, and have an unknown function.",
+        "Small polygonal cells containing PTH secretory granules are chief (principal) cells, the predominant parathyroid cell type.",
+        "Colloid-filled spherical follicles are the functional unit of the thyroid gland, not the parathyroid gland.",
+        "Calcitonin is secreted by thyroid parafollicular (C) cells rather than parathyroid oxyphil cells."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 4
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 5
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E17 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Normal Parathyroid Histology (Chief vs. Oxyphil Cells)",
+      "condition_overview": "Adult parathyroid contains 30–50% stromal fat, predominant PTH-secreting chief cells, and minor larger mitochondria-rich eosinophilic oxyphil cells of unknown function."
+    },
+    {
+      "question_id": "q-e17-sporadic-adenoma-genetics",
+      "source_group_id": "g-80bb3bf2854b3feaff33",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Molecular Pathogenesis",
+      "tested_concept": "Two major established molecular defects in sporadic parathyroid adenoma are MEN1 tumor suppressor loss (~30–40%) and Cyclin D1 (CCND1) overexpression (~40%, positive G1/S cell cycle regulator)",
+      "stem": "In addition to somatic MEN1 loss (~30–40% of cases), which molecular alteration plays a major established role in roughly 40% of sporadic parathyroid adenomas?",
+      "options": [
+        "Cyclin D1 (CCND1) overexpression accelerating G1/S progression",
+        "Activating RET codon 634 receptor tyrosine kinase mutation",
+        "Complete promoter methylation of CDC73 parafibromin",
+        "Germline CDKN1B mutation causing loss of p27"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Two molecular defects have major established roles in sporadic parathyroid adenomas: inactivating MEN1 mutations (~30–40%, loss of menin tumor suppressor) and Cyclin D1 overexpression/upregulation (~40%). Step 2. Cyclin D1 (CCND1) is a positive regulator of the G1/S cell cycle transition, so its overexpression drives enhanced, uncontrolled parathyroid cell proliferation.",
+      "choice_rationales": [
+        "Correct. Cyclin D1 (CCND1) overexpression occurs in ~40% of sporadic parathyroid adenomas and drives uncontrolled cell cycle progression across the G1/S checkpoint.",
+        "RET codon 634 missense mutations drive hereditary MEN2A syndrome rather than sporadic parathyroid adenomas.",
+        "CDC73/parafibromin inactivation is the hallmark of sporadic parathyroid carcinoma (70–100%) and hereditary HPT-JT syndrome.",
+        "CDKN1B (p27) mutations underlie rare hereditary MEN4 syndrome rather than ~40% of sporadic adenomas."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 15
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E17 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Sporadic Parathyroid Adenoma — Genetics",
+      "condition_overview": "Sporadic parathyroid adenomas are most frequently driven by MEN1 loss (~30–40%) or Cyclin D1 (CCND1) overexpression (~40%, promoting G1/S transition)."
+    },
+    {
+      "question_id": "q-e17-carcinoma-cause-of-death",
+      "source_group_id": "g-20e1b925af13baaae7d6",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Prognosis & Long-Term Management",
+      "tested_concept": "Parathyroid carcinoma has an indolent multiply recurrent course (~25% distant mets to lung/liver/bone); death is most often secondary to metabolic abnormalities (uncontrolled hypercalcemia)",
+      "stem": "A 52-year-old woman undergoes en bloc resection for parathyroid carcinoma and develops local recurrence 3 years later. What is the most common cause of mortality in patients with this malignancy?",
+      "options": [
+        "Acute airway obstruction from rapid local tracheal necrosis",
+        "Metabolic complications of uncontrolled severe hypercalcemia",
+        "Fulminant hepatic failure from early diffuse liver replacement",
+        "Intracranial hemorrhage from pituitary macroadenoma apoplexy"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Parathyroid carcinoma follows an indolent, multiply recurrent course (average recurrence 2–4 years post-resection, with ~25% developing distant metastases to lung, liver, or bone), necessitating lifelong follow-up. Step 2. Unlike many solid tumors, death is most often secondary to metabolic abnormalities from uncontrolled hypercalcemia, making control of serum calcium (including aggressive, often repeated resection of functional recurrences) the main long-term goal.",
+      "choice_rationales": [
+        "Parathyroid carcinoma typically follows an indolent recurrent course rather than causing acute necrotic tracheal rupture.",
+        "Correct. Death in parathyroid carcinoma is most commonly caused by metabolic complications of uncontrolled hypercalcemia rather than sheer tumor bulk.",
+        "While ~25% eventually metastasize to lungs, liver, or bone, fulminant hepatic replacement is not the leading cause of death.",
+        "Pituitary apoplexy is unrelated to sporadic parathyroid carcinoma."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 20
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E17 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Parathyroid Carcinoma — Prognosis & Follow-Up",
+      "condition_overview": "Treated with en bloc resection; indolent multiply recurrent course (~25% lung/liver/bone mets) where death is most often due to metabolic hypercalcemia."
+    },
+    {
+      "question_id": "q-e17-genetic-testing-indicators",
+      "source_group_id": "g-64eebcf28889e2765c42",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "except",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Clinical Genetic Counseling",
+      "tested_concept": "Hereditary PHPT (~10% of cases) is suggested by age < 45 yr, multiglandular disease, parathyroid carcinoma, failed parathyroidectomy, other syndrome tumors, or family history",
+      "stem": "Roughly 10% of primary hyperparathyroidism cases are hereditary. All of the following clinicopathologic features are indications to offer germline genetic testing EXCEPT:",
+      "options": [
+        "Diagnosis of primary hyperparathyroidism before age 45",
+        "Multiglandular parathyroid involvement or failed parathyroidectomy",
+        "Histopathologic diagnosis of parathyroid carcinoma",
+        "Cured single adenoma in a 68-year-old without family history"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Key clinicopathologic red flags for hereditary primary hyperparathyroidism include young age (< 45 years), multiglandular involvement, parathyroid carcinoma, failed parathyroidectomy, presence of other syndrome-associated tumors, family history of hypercalcemia, or being a first-degree relative of a known carrier. Step 2. An isolated single adenoma cured surgically in an older adult (68 years) with no family history or syndromic features represents typical sporadic disease.",
+      "choice_rationales": [
+        "Onset of primary hyperparathyroidism under age 45 is a classic clinical indicator for hereditary disease and germline testing.",
+        "Multiglandular disease and failed/recurrent parathyroidectomy strongly raise suspicion for familial syndromes such as MEN1.",
+        "Parathyroid carcinoma is a major indicator for germline genetic testing (specifically CDC73 / HPT-JT syndrome).",
+        "Correct. A single cured adenoma in a 68-year-old without family history or other tumors is classic sporadic PHPT and does not indicate hereditary testing."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 10
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 23
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 24
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E17 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Indications for Genetic Testing in PHPT",
+      "condition_overview": "Offer genetic counseling and germline testing in PHPT for age < 45, multiglandular disease, parathyroid carcinoma, failed parathyroidectomy, associated tumors, or family history."
+    },
+    {
+      "question_id": "q-e17-men2a-ret-codon634",
+      "source_group_id": "g-0efbac58315c331a9a58",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Hereditary Syndromes & Molecular Genetics",
+      "tested_concept": "MEN2A (Sipple syndrome) is caused by gain-of-function RET proto-oncogene mutations (chr 10, codon 634 cysteine in 85%) with strong genotype–phenotype correlation, MTC, pheochromocytoma, and 20–30% parathyroid disease",
+      "stem": "A 36-year-old woman with medullary thyroid carcinoma, bilateral pheochromocytomas, and mild hyperparathyroidism undergoes germline sequencing. Which genetic mechanism and clinical property characterize her syndrome?",
+      "options": [
+        "Gain-of-function RET proto-oncogene mutation with strong genotype–phenotype correlation",
+        "Loss-of-function MEN1 tumor suppressor mutation with no genotype–phenotype correlation",
+        "Inactivating CDKN1B mutation causing loss of p27 G1/S inhibition",
+        "Frameshift CDC73 mutation causing loss of parafibromin and parathyroid carcinoma"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The combination of medullary thyroid carcinoma (C-cell hyperplasia/MTC), pheochromocytoma, and parathyroid hyperplasia/adenoma (20–30% of cases) defines MEN2A (Sipple syndrome). Step 2. Unlike MEN1, MEN4, and HPT-JT (all tumor suppressor losses lacking genotype–phenotype correlation), MEN2A is caused by gain-of-function mutations in the RET proto-oncogene (chr 10, receptor tyrosine kinase; 85% missense at codon 634) with a strong genotype–phenotype correlation predicting MTC aggressiveness.",
+      "choice_rationales": [
+        "Correct. MEN2A (Sipple syndrome) results from gain-of-function RET proto-oncogene mutations (often codon 634) and exhibits strong genotype–phenotype correlation.",
+        "MEN1 loss causes parathyroid, pancreatic, and pituitary tumors rather than medullary thyroid carcinoma and pheochromocytoma.",
+        "CDKN1B (p27) mutations cause MEN4, which mimics MEN1 clinically rather than causing MTC and pheochromocytoma.",
+        "CDC73 mutations cause HPT-JT syndrome (jaw tumors and parathyroid carcinoma), whereas carcinomas are not a feature of MEN2A."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 29
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 30
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 31
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E17 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "MEN2A (Sipple Syndrome) & RET Proto-Oncogene",
+      "condition_overview": "Autosomal dominant gain-of-function RET proto-oncogene (chr 10, 85% codon 634) with strong genotype–phenotype correlation; MTC, pheochromocytoma, and 20–30% benign parathyroid disease."
+    },
+    {
+      "question_id": "q-e17-men4-cdkn1b-p27",
+      "source_group_id": "g-770c8975c6373de36e20",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Hereditary Syndromes & Cell Cycle",
+      "tested_concept": "MEN4 is caused by CDKN1B (chr 12) mutations encoding p27 (inhibitor of G1/S progression); clinically mimics MEN1 (parathyroid, pancreas, pituitary) with later/milder course and single adenoma (~75%)",
+      "stem": "A 44-year-old woman with mild asymptomatic hypercalcemia, a pituitary adenoma, and a negative MEN1 gene panel is found to have a germline CDKN1B mutation. Which protein function and parathyroid lesion are most characteristic of her diagnosis?",
+      "options": [
+        "Loss of p27 G1/S cell cycle inhibition; single parathyroid adenoma",
+        "Constitutive c-Ret tyrosine kinase activation; multiglandular hyperplasia",
+        "Loss of parafibromin chromatin regulation; parathyroid carcinoma",
+        "Loss of menin transcriptional control; four-gland nodular hyperplasia"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Germline mutations in the CDKN1B tumor suppressor gene (chromosome 12) cause MEN4 syndrome, which is clinically indistinguishable from MEN1 (parathyroid, endocrine pancreas, and anterior pituitary tumors) but typically presents later with a milder course. Step 2. CDKN1B encodes the nuclear CDK inhibitor p27 (p27kip1) that blocks G1/S transition; parathyroid lesions occur in ~75% of cases, most commonly as a single benign adenoma (carcinomas are not a feature).",
+      "choice_rationales": [
+        "Correct. MEN4 results from CDKN1B loss (inactivating the G1/S inhibitor p27) and most commonly presents with a single benign parathyroid adenoma (~75%).",
+        "Constitutive c-Ret tyrosine kinase activation causes MEN2A rather than CDKN1B-associated MEN4.",
+        "Loss of parafibromin (CDC73) causes HPT-JT syndrome and parathyroid carcinoma, whereas carcinoma is not a feature of MEN4.",
+        "Menin is encoded by the MEN1 gene (chromosome 11), which was negative in this patient."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 32
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 33
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 34
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E17 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "MEN4 Syndrome (CDKN1B / p27)",
+      "condition_overview": "Extremely rare autosomal dominant syndrome caused by CDKN1B (p27 G1/S inhibitor, chr 12) mimicking MEN1 with later/milder presentation and single parathyroid adenomas (~75%)."
+    },
+    {
+      "question_id": "q-e17-hereditary-carcinoma-comparison",
+      "source_group_id": "g-875bf2829f55f5451f96",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Cross-Syndrome Comparison",
+      "tested_concept": "Among hereditary PHPT syndromes (MEN1, MEN2A, MEN4, HPT-JT), parathyroid carcinoma occurs in 10–15% of HPT-JT patients and is NOT a feature of MEN1, MEN2A, or MEN4",
+      "stem": "Among the four major hereditary hyperparathyroidism syndromes (MEN1, MEN2A, MEN4, and HPT-JT), which syndrome carries a substantial risk (10–15%) of malignant parathyroid carcinoma?",
+      "options": [
+        "Multiple Endocrine Neoplasia Type 1 (MEN1)",
+        "Multiple Endocrine Neoplasia Type 2A (MEN2A)",
+        "Multiple Endocrine Neoplasia Type 4 (MEN4)",
+        "Hyperparathyroidism–Jaw Tumor (HPT-JT) syndrome"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. In MEN1 (~90% parathyroid penetrance), MEN2A (20–30%), and MEN4 (~75%), parathyroid involvement consists of benign adenomas or hyperplasia—parathyroid carcinoma is explicitly NOT a feature. Step 2. In contrast, HPT-JT syndrome (CDC73/parafibromin) involves parathyroid neoplasia in ~80% of patients (usually 1 gland), with 85–90% having adenomas and 10–15% developing parathyroid carcinoma (requiring twice-yearly calcium surveillance starting at age 5–10).",
+      "choice_rationales": [
+        "MEN1 causes multiglandular parathyroid adenomas or hyperplasia (~90% penetrance), but carcinomas are not a feature.",
+        "MEN2A causes parathyroid hyperplasia or adenoma in 20–30% of patients, but carcinomas are not a feature.",
+        "MEN4 most commonly causes mild single parathyroid adenomas (~75%), and carcinomas are not a feature.",
+        "Correct. HPT-JT syndrome (CDC73 mutation) is the hereditary PHPT syndrome associated with a 10–15% risk of parathyroid carcinoma."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 28
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 31
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 34
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 37
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E17 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Hereditary PHPT Syndromes — Carcinoma Risk",
+      "condition_overview": "Parathyroid carcinoma is not a feature of MEN1, MEN2A, or MEN4, whereas HPT-JT (CDC73) carries a 10–15% risk of parathyroid carcinoma."
     }
   ],
   "cases": [],

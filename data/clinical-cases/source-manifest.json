@@ -1,5 +1,202 @@
 {
   "schema_version": 2,
   "section": "clinical-cases",
-  "sources": []
+  "sources": [
+    {
+      "asset_id": "a-5129bac02bd3891e70bb33e107bf6c7120aa8576678411d1503c024885a0b807",
+      "source_id": "s-68e8c91269d25f1a3046",
+      "source_group_id": "g-cb562a9cca04adb73a23",
+      "lecture_id": "E11",
+      "relative_path": "E11/Large Sellar Mass Gadolinium MRI - MRI.png",
+      "sha256": "5129bac02bd3891e70bb33e107bf6c7120aa8576678411d1503c024885a0b807",
+      "dimensions": [
+        2098,
+        745
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E11 clinical case original and quiz-safe derivative.",
+      "tested_concept": "Coronal and sagittal gadolinium MRI of a large sellar macroadenoma compressing the optic chiasm",
+      "original_asset": "assets/originals/5129bac02bd3891e.png",
+      "display_asset": "assets/display/e11-sellar-mass-mri-5129bac02bd3891e.webp",
+      "source_origin": "lecture",
+      "source_collection": "E11 Pituitary Diseases Cases",
+      "source_citation": {
+        "document": "E11 Pituitary Diseases RLS.pdf",
+        "page": 16
+      },
+      "source_document_sha256": "3b597589a1779da2ea7a37e450a36964421dae4b797dad4f0e90b07ba569978d",
+      "current_document_sha256": "3b597589a1779da2ea7a37e450a36964421dae4b797dad4f0e90b07ba569978d",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E11 Pituitary Diseases RLS slides and Blank Case Studies.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-f1f3760584e4d80881b0",
+          "asset": "assets/display/e11-sellar-mass-mri-5129bac02bd3891e.webp",
+          "zoom_asset": "assets/zoom/e11-sellar-mass-mri-5129bac02bd3891e.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              2098,
+              745
+            ],
+            "output_dimensions": [
+              1400,
+              498
+            ],
+            "reason": "Unmasked quiz-safe display and zoom derivatives of coronal/sagittal pituitary macroadenoma MRI."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-e6fab5338fc5cd6308aec29d6ada82d5e6381500d5bb24d2794c950b5e7bc8db",
+      "source_id": "s-c539e0576c8f0209f0cb",
+      "source_group_id": "g-cd2a5a0da312da0f8fd6",
+      "lecture_id": "E11",
+      "relative_path": "E11/Serum Prolactin Ranges by Cause of Hyperprolactinemia - Diagram.png",
+      "sha256": "e6fab5338fc5cd6308aec29d6ada82d5e6381500d5bb24d2794c950b5e7bc8db",
+      "dimensions": [
+        1693,
+        1226
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E11 clinical case original and quiz-safe derivative.",
+      "tested_concept": "Serum prolactin concentration ranges distinguishing lactotroph macroadenoma (>200 ng/mL) from microadenoma, stalk compression, stress, and drugs",
+      "original_asset": "assets/originals/e6fab5338fc5cd63.png",
+      "display_asset": "assets/display/e11-prolactin-ranges-e6fab5338fc5cd63.webp",
+      "source_origin": "lecture",
+      "source_collection": "E11 Pituitary Diseases Cases",
+      "source_citation": {
+        "document": "E11 Pituitary Diseases RLS.pdf",
+        "page": 27
+      },
+      "source_document_sha256": "3b597589a1779da2ea7a37e450a36964421dae4b797dad4f0e90b07ba569978d",
+      "current_document_sha256": "3b597589a1779da2ea7a37e450a36964421dae4b797dad4f0e90b07ba569978d",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E11 Pituitary Diseases RLS slides and Blank Case Studies.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-5fa4c72be79bdcb4d4fb",
+          "asset": "assets/display/e11-prolactin-ranges-e6fab5338fc5cd63.webp",
+          "zoom_asset": "assets/zoom/e11-prolactin-ranges-e6fab5338fc5cd63.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1693,
+              1226
+            ],
+            "output_dimensions": [
+              1400,
+              1014
+            ],
+            "reason": "Quiz-safe derivative replacing the leftmost Lactotroph macro-adenoma x-axis label with neutral Cause A."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-15e02aedacb5db41cd088be66b1a36de2d10a218e9372ad90b7edade734eb40c",
+      "source_id": "s-386b3a6cdbd987913740",
+      "source_group_id": "g-0a2da01a319a11549932",
+      "lecture_id": "E11",
+      "relative_path": "E11/Lactotroph Macroadenoma Shrinkage with Cabergoline - MRI.png",
+      "sha256": "15e02aedacb5db41cd088be66b1a36de2d10a218e9372ad90b7edade734eb40c",
+      "dimensions": [
+        2129,
+        699
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E11 clinical case original and quiz-safe derivative.",
+      "tested_concept": "Serial coronal pituitary MRIs demonstrating marked shrinkage of a lactotroph macroadenoma with dopamine agonist therapy",
+      "original_asset": "assets/originals/15e02aedacb5db41.png",
+      "display_asset": "assets/display/e11-cabergoline-shrinkage-mri-15e02aedacb5db41.webp",
+      "source_origin": "lecture",
+      "source_collection": "E11 Pituitary Diseases Cases",
+      "source_citation": {
+        "document": "E11 Pituitary Diseases RLS.pdf",
+        "page": 28
+      },
+      "source_document_sha256": "3b597589a1779da2ea7a37e450a36964421dae4b797dad4f0e90b07ba569978d",
+      "current_document_sha256": "3b597589a1779da2ea7a37e450a36964421dae4b797dad4f0e90b07ba569978d",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E11 Pituitary Diseases RLS slides and Blank Case Studies.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-b568ec24d76489c2a35b",
+          "asset": "assets/display/e11-cabergoline-shrinkage-mri-15e02aedacb5db41.webp",
+          "zoom_asset": "assets/zoom/e11-cabergoline-shrinkage-mri-15e02aedacb5db41.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              2129,
+              699
+            ],
+            "output_dimensions": [
+              1400,
+              460
+            ],
+            "reason": "Unmasked quiz-safe display and zoom derivatives of serial coronal MRIs showing tumor shrinkage."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-44596e3faa54d4db58bb3455dbbbdd5d81d3000b6050009ab25a0876fa73d31a",
+      "source_id": "s-353c6190a5e263cba201",
+      "source_group_id": "g-5c5014a833c8d09a168d",
+      "lecture_id": "E11",
+      "relative_path": "E11/Facial Features of Acromegaly - Clinical Photo.png",
+      "sha256": "44596e3faa54d4db58bb3455dbbbdd5d81d3000b6050009ab25a0876fa73d31a",
+      "dimensions": [
+        1039,
+        1428
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E11 clinical case original and quiz-safe derivative.",
+      "tested_concept": "Clinical facial features of acromegaly including macrognathia, prognathism, frontal bossing, and coarse facial soft tissues",
+      "original_asset": "assets/originals/44596e3faa54d4db.png",
+      "display_asset": "assets/display/e11-acromegaly-facies-44596e3faa54d4db.webp",
+      "source_origin": "lecture",
+      "source_collection": "E11 Pituitary Diseases Cases",
+      "source_citation": {
+        "document": "E11 Pituitary Diseases RLS.pdf",
+        "page": 31
+      },
+      "source_document_sha256": "3b597589a1779da2ea7a37e450a36964421dae4b797dad4f0e90b07ba569978d",
+      "current_document_sha256": "3b597589a1779da2ea7a37e450a36964421dae4b797dad4f0e90b07ba569978d",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E11 Pituitary Diseases RLS slides and Blank Case Studies.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-4289e1b09f733233b339",
+          "asset": "assets/display/e11-acromegaly-facies-44596e3faa54d4db.webp",
+          "zoom_asset": "assets/zoom/e11-acromegaly-facies-44596e3faa54d4db.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1039,
+              1428
+            ],
+            "output_dimensions": [
+              1019,
+              1400
+            ],
+            "reason": "Unmasked quiz-safe display and zoom derivatives of clinical facial features."
+          }
+        }
+      ]
+    }
+  ]
 }
