@@ -13,7 +13,7 @@ export const BANKS = Object.fromEntries(BANK_OPTIONS.map(({ id, label, href }) =
     brand: `${label.toUpperCase()} PICTURE QUIZ`,
     eyebrow: `Endocrine · ${label}`,
     description: id === 'physiology'
-        ? 'Practice E1–E4, E7–E10, E13, and E16 lectures plus EX RxBricks (EX.1–EX.5, EX.7, EX.11) covering embryology, histology, hormone physiology, receptor signaling, hypothalamic-pituitary axes, posterior pituitary water balance, thyroid physiology, calcium/CaSR/FHH, vitamin D, appetite control, GH/prolactin, E9 mini-case review, and E13 Quiz 1 review.'
+        ? 'Practice E1–E4, E7–E10, E13, E14, and E16 lectures plus EX RxBricks (EX.1–EX.5, EX.7, EX.11) covering embryology, histology, hormone physiology, receptor signaling, hypothalamic-pituitary axes, posterior pituitary water balance, thyroid physiology, PTH/calcium/vitamin D/CaSR/FHH, appetite control, GH/prolactin, E9 mini-case review, and E13 Quiz 1 review.'
         : 'Practice E5 pituitary pathology, E12 thyroid pathology (Graves, Hashimoto, thyroiditis, goiter), and E17 parathyroid pathology & MEN syndromes plus EX RxBricks (EX.4–EX.6, EX.8, EX.9, EX.12).',
     footer: `Endocrine · ${label} · Local picture quiz`,
     homeUrl: href,
@@ -42,7 +42,7 @@ export const PHARMACOLOGY = {
     title: 'Endocrine · Pharmacology Quiz',
     brand: 'PHARMACOLOGY QUIZ',
     eyebrow: 'Endocrine · Pharmacology',
-    description: 'Practice E6 pituitary pharmacology plus EX RxBricks (EX.4, EX.5, EX.10) covering dopamine agonists, GnRH analogs, octreotide, pegvisomant, desmopressin, abiraterone, biotin, amiodarone, lithium, steroids, and checkpoint inhibitors.',
+    description: 'Practice E6 pituitary pharmacology and E15 thyroid pharmacology (levothyroxine, resmetirom, methimazole, PTU, potassium iodide, ¹³¹I, β-blockers/CCBs, teprotumumab) plus EX RxBricks (EX.4, EX.5, EX.10).',
     footer: 'Endocrine · Pharmacology · Local quiz',
     homeUrl: '?bank=pharmacology',
 };

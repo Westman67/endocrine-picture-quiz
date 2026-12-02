@@ -11608,6 +11608,664 @@
       "case_context": null,
       "condition_name": "Endocrine, Paracrine & Autocrine Signaling",
       "condition_overview": "Endocrine hormones travel via blood to distant organs, paracrine signals diffuse locally to neighboring cells (e.g., β-cell insulin inhibiting α-cell glucagon), and autocrine signals act on the secreting cell."
+    },
+    {
+      "question_id": "q-e14-pth-calcitonin-curve",
+      "source_id": "s-0962f51ad790cf0885b5",
+      "source_group_id": "g-5954233d4e2f4d0620fc",
+      "variant_id": "v-0d345dd1a5a8cfaf2737",
+      "collection": "E14",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Hormone Secretion Curves",
+      "tested_concept": "Hormone A (PTH) rises steeply as plasma Ca²⁺ falls (defending against hypocalcemia), whereas Hormone B (calcitonin) rises linearly as plasma Ca²⁺ increases and acts directly on osteoclasts",
+      "stem": "In this calcium-regulation graph, Hormone B rises linearly as plasma calcium increases above normal. Which hormone and primary skeletal target cell correspond to Hormone B?",
+      "options": [
+        "Parathyroid hormone acting directly on osteoclasts",
+        "Calcitonin acting directly on osteoclasts",
+        "Parathyroid hormone acting directly on osteoblasts",
+        "Calcitonin acting directly on osteoblasts"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Hormone A decreases sharply as plasma calcium rises (defending against hypocalcemia = PTH), whereas Hormone B increases linearly with rising plasma calcium (defending against hypercalcemia = calcitonin). Step 2. Calcitonin binds membrane receptors (increasing cAMP) expressed exclusively on osteoclasts to inhibit osteoclast-mediated bone resorption and lower plasma Ca²⁺ and PO₄³⁻.",
+      "choice_rationales": [
+        "Parathyroid hormone corresponds to Hormone A (inversely related to plasma Ca²⁺), and PTH receptors reside on osteoblasts rather than osteoclasts.",
+        "Correct. Hormone B is calcitonin, which rises in response to hypercalcemia and acts directly on osteoclasts (the only bone cells expressing calcitonin receptors) to reduce bone resorption.",
+        "Parathyroid hormone acts directly on osteoblasts, but PTH secretion falls (Hormone A) rather than rises as plasma calcium increases.",
+        "Calcitonin receptors are expressed on osteoclasts rather than osteoblasts; any osteoblast effect is indirect via osteoclasts."
+      ],
+      "visual_clues": [
+        "Hormone A (black line) slopes steeply downward as plasma calcium rises from 5 to 12 mg/100 mL",
+        "Hormone B (blue line) rises linearly as plasma calcium climbs above ~10 mg/100 mL",
+        "Opposing slopes reflect counter-regulatory defense against hypocalcemia (A) vs. hypercalcemia (B)"
+      ],
+      "visual_target": "Upward-sloping Hormone B (calcitonin) defending against hypercalcemia via osteoclast inhibition",
+      "joint_panels": [],
+      "image": "assets/display/e14-pth-calcitonin-curve-5441b679407ca7dc.webp",
+      "zoom_image": "assets/zoom/e14-pth-calcitonin-curve-5441b679407ca7dc.webp",
+      "original_image": "assets/originals/5441b679407ca7dc.png",
+      "original_filename": "PTH and Calcitonin Secretion Versus Plasma Calcium - Diagram.png",
+      "citations": [
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 10
+        },
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 13
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E14 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "PTH vs. Calcitonin Calcium Secretion Curves",
+      "condition_overview": "PTH falls steeply with rising Ca²⁺ to defend against hypocalcemia, while calcitonin rises linearly with hypercalcemia and binds osteoclast receptors to inhibit bone resorption."
+    },
+    {
+      "question_id": "q-e14-casr-vitd-feedback",
+      "source_id": "s-a425db30230100ad0706",
+      "source_group_id": "g-b78be399b8547cc7be7d",
+      "variant_id": "v-d284926eace6a9b53c20",
+      "collection": "E14",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Parathyroid Chief Cell Regulation",
+      "tested_concept": "1,25(OH)₂D₃ (Hormone X) exerts genomic negative feedback on parathyroid chief cells by suppressing PTH gene transcription and upregulating CaSR gene expression",
+      "stem": "In this parathyroid chief cell signaling diagram, Hormone X enters the nucleus to inhibit PTH gene transcription while stimulating CaSR gene transcription. Which hormone is Hormone X?",
+      "options": [
+        "Active 1,25-dihydroxyvitamin D₃",
+        "Thyroid C-cell calcitonin",
+        "Parathyroid hormone–related protein",
+        "Bone-derived osteoprotegerin"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Extracellular Ca²⁺ activates the Gq/Gi-coupled calcium-sensing receptor (CaSR) on parathyroid chief cells to rapidly inhibit PTH exocytosis and PTH gene transcription. Step 2. Active 1,25(OH)₂D₃ (Hormone X) provides slower genomic negative feedback directly on the chief cell nucleus, inhibiting PTH gene transcription while upregulating CaSR gene expression to heighten calcium sensitivity.",
+      "choice_rationales": [
+        "Correct. Active 1,25(OH)₂D₃ acts via nuclear steroid-like receptors in chief cells to inhibit PTH gene transcription and upregulate CaSR expression.",
+        "Calcitonin signals via plasma membrane cAMP receptors on osteoclasts rather than acting genomically on chief cell PTH and CaSR genes.",
+        "Parathyroid hormone–related protein (PTHrP) mimics PTH at bone and kidney receptors rather than providing genomic negative feedback on the PTH and CaSR genes.",
+        "Osteoprotegerin is a soluble bone decoy receptor for RANKL rather than a nuclear regulator of parathyroid chief cell genes."
+      ],
+      "visual_clues": [
+        "Hormone X bypasses the cell-surface CaSR and travels directly into the chief cell nucleus",
+        "Negative (−) arrow from Hormone X suppresses the PTH gene",
+        "Positive (+) arrow from Hormone X upregulates the CaSR gene"
+      ],
+      "visual_target": "Genomic feedback by 1,25(OH)₂D₃ (Hormone X) inhibiting PTH gene and upregulating CaSR gene",
+      "joint_panels": [],
+      "image": "assets/display/e14-casr-vitd-pth-682e893e63b651c0.webp",
+      "zoom_image": "assets/zoom/e14-casr-vitd-pth-682e893e63b651c0.webp",
+      "original_image": "assets/originals/682e893e63b651c0.png",
+      "original_filename": "Calcium Decreases PTH Secretion Pathway - Diagram.png",
+      "citations": [
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 25
+        },
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 27
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E14 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "CaSR & 1,25(OH)₂D₃ Feedback on Chief Cells",
+      "condition_overview": "Extracellular Ca²⁺ suppresses PTH exocytosis via CaSR (Gq/Gi), while 1,25(OH)₂D₃ exerts genomic feedback suppressing PTH transcription and increasing CaSR expression."
+    },
+    {
+      "question_id": "q-e14-rank-rankl-opg-decoy",
+      "source_id": "s-670acdc6fc1c507b0dcd",
+      "source_group_id": "g-2bccfbe13efac255812f",
+      "variant_id": "v-86d0dc32b730f424fcb1",
+      "collection": "E14",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Bone Remodeling Signaling",
+      "tested_concept": "Osteoblasts express RANKL (activating RANK on preosteoclasts/osteoclasts) and secrete osteoprotegerin (OPG, Decoy X), which blocks RANKL–RANK binding to inhibit bone resorption",
+      "stem": "In this bone resorption pathway, osteoblasts secrete soluble Decoy X to block RANKL from binding RANK on preosteoclasts and mature osteoclasts. Which protein is Decoy X?",
+      "options": [
+        "Macrophage colony-stimulating factor",
+        "Osteoprotegerin (OPG)",
+        "Fibroblast growth factor 23",
+        "Core-binding factor α1 (Cbfa1)"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Because PTH receptors reside on osteoblasts rather than osteoclasts, prolonged PTH stimulates bone resorption indirectly by increasing osteoblast RANKL expression and suppressing Decoy X. Step 2. Decoy X is osteoprotegerin (OPG), a soluble decoy receptor secreted by osteoblasts that binds RANKL and prevents activation of RANK on preosteoclasts and polykaryonic osteoclasts.",
+      "choice_rationales": [
+        "M-CSF is already shown binding CSF-R on monocyte/macrophage preosteoclasts to drive differentiation rather than inhibiting RANKL.",
+        "Correct. Osteoprotegerin (OPG) is secreted by osteoblasts to inhibit RANKL binding to RANK, thereby suppressing osteoclast fusion, activation, and bone resorption.",
+        "Fibroblast growth factor 23 (FGF23) is an osteocyte phosphatonin acting on renal proximal tubules and 1α-hydroxylase rather than serving as a local RANKL decoy receptor.",
+        "Cbfa1 is a transcription factor promoting osteoblast maturation during intermittent PTH exposure rather than a secreted RANKL decoy."
+      ],
+      "visual_clues": [
+        "Osteoblast secretes Decoy X with dashed inhibitory bars directly targeting RANKL",
+        "Blocking RANKL prevents stimulation of RANK on both preosteoclasts and mature osteoclasts",
+        "Downstream osteoclast activity releases H⁺, hydrolytic enzymes, Ca²⁺, and Pi from bone"
+      ],
+      "visual_target": "Osteoprotegerin (OPG, Decoy X) blocking RANKL–RANK osteoclast activation",
+      "joint_panels": [],
+      "image": "assets/display/e14-rank-rankl-opg-7e3c01d07eefe8ad.webp",
+      "zoom_image": "assets/zoom/e14-rank-rankl-opg-7e3c01d07eefe8ad.webp",
+      "original_image": "assets/originals/7e3c01d07eefe8ad.png",
+      "original_filename": "Bone Resorption RANK RANKL OPG Pathway - Diagram.png",
+      "citations": [
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 36
+        },
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 39
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E14 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "RANK / RANKL / OPG Bone Resorption Pathway",
+      "condition_overview": "Osteoblasts control osteoclastogenesis by balancing pro-resorptive RANKL/M-CSF against the inhibitory soluble decoy receptor osteoprotegerin (OPG)."
+    },
+    {
+      "question_id": "q-e14-pth-intermittent-vs-continuous",
+      "source_id": "s-741f6fdb8582e515da03",
+      "source_group_id": "g-52816e35355439453efc",
+      "variant_id": "v-5b89f0c7ddc125e69130",
+      "collection": "E14",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Temporal Hormone Dynamics",
+      "tested_concept": "Brief once-daily intermittent PTH (Regimen A) activates osteoblasts/reduces osteoblast apoptosis to build bone mass, whereas continuous PTH (>16 hr, Regimen B) increases RANKL/lowers OPG to drive bone resorption",
+      "stem": "This schematic contrasts two distinct skeletal outcomes of PTH exposure. Which clinical scenario matches Regimen A versus Regimen B?",
+      "options": [
+        "Regimen A: once-daily osteoporosis therapy; Regimen B: continuous hyperparathyroidism",
+        "Regimen A: continuous hyperparathyroidism; Regimen B: once-daily osteoporosis therapy",
+        "Regimen A: chronic kidney disease; Regimen B: brief post-exercise PTH pulse",
+        "Regimen A: parathyroid carcinoma; Regimen B: normal dietary calcium intake"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Regimen A reduces osteoblast apoptosis and activates bone lining cells/Cbfa1 to increase osteoblast number, bone formation, and bone mass—the anabolic effect of brief, once-daily intermittent PTH (used clinically for osteoporosis). Step 2. Regimen B raises RANKL and lowers OPG to recruit and activate osteoclasts, producing net bone resorption and hypercalcemia—the catabolic effect of continuous (> 16 hour) PTH elevation in hyperparathyroidism.",
+      "choice_rationales": [
+        "Correct. Brief once-daily intermittent PTH (Regimen A) is net anabolic for osteoporosis therapy, whereas continuous elevated PTH (Regimen B) drives osteoclast resorption and hypercalcemia.",
+        "This reverses the two pathways: continuous hyperparathyroidism drives ↑RANKL/↓OPG bone resorption (Regimen B), not anabolic bone formation (Regimen A).",
+        "Chronic kidney disease causes sustained secondary hyperparathyroidism (catabolic Regimen B) rather than anabolic bone mass gain.",
+        "Parathyroid carcinoma produces severe continuous PTH excess (Regimen B) with net bone resorption and hypercalcemia."
+      ],
+      "visual_clues": [
+        "Regimen A decreases osteoblast apoptosis and increases Cbfa1 → ↑bone formation and ↑bone mass/strength",
+        "Regimen B increases RANKL and decreases OPG → ↑osteoclasts → ↑bone resorption and ↑serum Ca²⁺",
+        "Opposite skeletal outcomes depend on intermittent once-daily vs. continuous exposure duration"
+      ],
+      "visual_target": "Once-daily intermittent anabolic PTH (Regimen A) vs. continuous catabolic PTH (Regimen B)",
+      "joint_panels": [],
+      "image": "assets/display/e14-pth-daily-vs-continuous-32703a3d9fa70183.webp",
+      "zoom_image": "assets/zoom/e14-pth-daily-vs-continuous-32703a3d9fa70183.webp",
+      "original_image": "assets/originals/32703a3d9fa70183.png",
+      "original_filename": "PTH Once Daily Versus Continuous Exposure - Diagram.png",
+      "citations": [
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 40
+        },
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 42
+        },
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 43
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E14 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Intermittent vs. Continuous PTH Effects on Bone",
+      "condition_overview": "Brief once-daily PTH exposure stimulates osteoblasts and increases bone mass (osteoporosis therapy), whereas continuous exposure (>16 hr) raises RANKL/lowers OPG to drive bone resorption."
+    },
+    {
+      "question_id": "q-e14-ckd-fgf23-secondary-hpt",
+      "source_id": "s-8d538f44dcd39763e1a1",
+      "source_group_id": "g-b759a6e765e7624abeec",
+      "variant_id": "v-b75256a624c8b984d47a",
+      "collection": "E14",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Pathophysiology Cascade",
+      "tested_concept": "In CKD, phosphate retention elevates FGF23 (Factor X), which promotes urinary Pi excretion but suppresses renal 1,25(OH)₂D synthesis, triggering ↓Ca²⁺ and secondary hyperparathyroidism",
+      "stem": "In this cascade showing the pathogenesis of secondary hyperparathyroidism in chronic kidney disease, phosphate retention triggers a rise in Factor X, which promotes phosphaturia but suppresses renal 1,25(OH)₂D synthesis. What is Factor X?",
+      "options": [
+        "Parathyroid hormone–related protein",
+        "Fibroblast growth factor 23 (FGF23)",
+        "Procalcitonin (PCT)",
+        "Osteoprotegerin (OPG)"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Progressive loss of renal mass in CKD impairs renal phosphate excretion, causing phosphate retention that stimulates bone secretion of FGF23 (Factor X). Step 2. Although FGF23 increases urinary phosphate excretion per remaining nephron, it inhibits renal 1α-hydroxylase to lower 1,25(OH)₂D, which reduces intestinal calcium absorption (↓Ca²⁺) and removes vitamin D feedback on the parathyroid—driving secondary hyperparathyroidism.",
+      "choice_rationales": [
+        "Parathyroid hormone–related protein (PTHrP) is secreted by certain malignancies and raises rather than lowers serum calcium.",
+        "Correct. Phosphate retention in CKD elevates FGF23 (Factor X), which lowers 1,25(OH)₂D and triggers hypocalcemia and secondary hyperparathyroidism.",
+        "Procalcitonin is an inflammatory biomarker of bacterial infection rather than a renal phosphate/vitamin D regulator in CKD.",
+        "Osteoprotegerin is a bone decoy receptor inhibiting RANKL rather than a circulating hormone triggered by CKD phosphate retention."
+      ],
+      "visual_clues": [
+        "Phosphate retention directly elevates Factor X early in the CKD cascade",
+        "Factor X acts on the kidney to raise urinary Pi excretion while lowering 1,25(OH)₂D",
+        "Reduced 1,25(OH)₂D leads to ↓Ca²⁺ and ↑PTH, culminating in secondary hyperparathyroidism"
+      ],
+      "visual_target": "Elevated FGF23 (Factor X) linking CKD phosphate retention to ↓1,25(OH)₂D and secondary HPT",
+      "joint_panels": [],
+      "image": "assets/display/e14-ckd-secondary-hpt-0695e1794f6933d6.webp",
+      "zoom_image": "assets/zoom/e14-ckd-secondary-hpt-0695e1794f6933d6.webp",
+      "original_image": "assets/originals/0695e1794f6933d6.png",
+      "original_filename": "Pathogenesis of Secondary Hyperparathyroidism in CKD - Diagram.png",
+      "citations": [
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 20
+        },
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 21
+        },
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 45
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E14 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "FGF23 & Secondary Hyperparathyroidism in CKD",
+      "condition_overview": "CKD phosphate retention elevates FGF23, which suppresses renal 1,25(OH)₂D synthesis and leads to hypocalcemia and secondary hyperparathyroidism."
+    },
+    {
+      "question_id": "q-e14-calcium-ph-acidosis",
+      "source_group_id": "g-6dee5083ebfebafb0045",
+      "collection": "E14",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Plasma Calcium Chemistry",
+      "tested_concept": "Plasma Ca²⁺ is ~50% free ionized, ~40% macromolecule-bound (non-filtrable), and ~10% ultrafiltrable bound; decreased blood pH (acidosis) shifts binding left to increase free ionized Ca²⁺",
+      "stem": "A patient with normal total serum calcium develops acute metabolic acidosis (decreased blood pH). How does this pH shift alter the equilibrium between protein-bound and free ionized plasma calcium?",
+      "options": [
+        "Increases free ionized Ca²⁺ by shifting protein binding to the left",
+        "Decreases free ionized Ca²⁺ by increasing albumin calcium affinity",
+        "Eliminates the 10% ultrafiltrable fraction while sparing ionized Ca²⁺",
+        "Leaves free ionized Ca²⁺ unchanged because binding is pH-independent"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Plasma calcium (~4.3–5.3 mEq/L) exists as ~50% free ionized Ca²⁺, ~40% bound to large non-filtrable macromolecules (chiefly albumin), and ~10% bound to small ultrafiltrable anions. Step 2. Because H⁺ competes with Ca²⁺ for negatively charged protein-binding sites, a fall in pH (acidosis) shifts the equilibrium Ca²⁺(free) + Bound-protein ⇄ Bound-Ca²⁺ to the left, increasing biologically active free ionized Ca²⁺.",
+      "choice_rationales": [
+        "Correct. Decreased blood pH (acidosis) shifts the calcium–protein equilibrium to the left, displacing Ca²⁺ from plasma proteins and increasing free ionized Ca²⁺.",
+        "Increased albumin binding and lower free ionized Ca²⁺ occur in alkalosis (elevated pH), the opposite of acidosis.",
+        "Acidosis specifically alters protein-bound vs. free ionized Ca²⁺ rather than selectively abolishing ultrafiltrable complexes.",
+        "Calcium binding to plasma proteins is strongly pH-dependent."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 7
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E14 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Plasma Calcium Fractions & pH Dependence",
+      "condition_overview": "Plasma calcium is ~50% free ionized, ~40% protein-bound, and ~10% ultrafiltrable bound; acidosis (↓pH) shifts binding left to raise ionized Ca²⁺."
+    },
+    {
+      "question_id": "q-e14-procalcitonin-bacterial",
+      "source_group_id": "g-814e9f6ea2c62d51ed89",
+      "collection": "E14",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Prohormone & Clinical Biomarker",
+      "tested_concept": "Under normal conditions thyroid C cells cleave procalcitonin (PCT) to calcitonin, whereas parenchymal tissues increase uncleaved PCT in bacterial (not viral) infection",
+      "stem": "A hospitalized patient with fever and pneumonia has a markedly elevated serum procalcitonin (PCT) level with normal serum calcitonin. What explains this biochemical dissociation?",
+      "options": [
+        "Thyroid C cells overproduce calcitonin during viral upper respiratory infections",
+        "Parenchymal tissues release uncleaved PCT in response to bacterial infection",
+        "Parathyroid chief cells secrete PCT during acute hypocalcemia",
+        "Hepatic enzymes rapidly convert circulating calcitonin back into PCT"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Normally, the prohormone procalcitonin (PCT) is produced by thyroid parafollicular C cells and cleaved intracellularly into calcitonin. Step 2. During bacterial (but not viral) infection, parenchymal tissues throughout the body upregulate PCT synthesis without cleaving it to calcitonin, making serum PCT a useful inflammatory marker of bacterial infection.",
+      "choice_rationales": [
+        "PCT rises selectively in bacterial rather than viral infections, and thyroid C cells cleave PCT into calcitonin.",
+        "Correct. Peripheral parenchymal tissues increase PCT production during bacterial (not viral) infection and do not cleave PCT to calcitonin.",
+        "Parathyroid chief cells synthesize preproPTH/PTH rather than procalcitonin.",
+        "Circulating calcitonin is not converted back into procalcitonin by the liver."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 12
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E14 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Procalcitonin (PCT) Synthesis & Bacterial Sepsis",
+      "condition_overview": "Thyroid C cells cleave PCT to calcitonin normally, whereas peripheral parenchymal tissues release uncleaved PCT during bacterial (not viral) infections."
+    },
+    {
+      "question_id": "q-e14-pth-indirect-gi-vitd",
+      "source_group_id": "g-47e5897e546dab03a236",
+      "collection": "E14",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Organ-Specific Hormone Receptors",
+      "tested_concept": "There are no PTH receptors in the GI tract; PTH raises intestinal Ca²⁺ and PO₄³⁻ absorption strictly indirectly by activating renal 1α-hydroxylase to form 1,25(OH)₂D₃",
+      "stem": "How does elevated parathyroid hormone increase absorption of dietary calcium and phosphate across the intestinal epithelium?",
+      "options": [
+        "Direct activation of brush-border PTH receptors on enterocytes",
+        "Indirect activation via renal 1α-hydroxylase synthesis of 1,25(OH)₂D₃",
+        "Direct stimulation of basolateral PMCA pumps by circulating PTH",
+        "Suppression of hepatic 25-hydroxylase to increase free vitamin D₃"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Intestinal epithelial cells lack receptors for PTH, so PTH has no direct action on the gastrointestinal tract. Step 2. Instead, PTH stimulates renal 1α-hydroxylase to generate active 1,25(OH)₂D₃, which acts on intestinal brush-border and transport proteins to increase active Ca²⁺ and PO₄³⁻ absorption.",
+      "choice_rationales": [
+        "There are no PTH receptors in the GI tract, so PTH cannot act directly on enterocytes.",
+        "Correct. PTH enhances intestinal Ca²⁺ and PO₄³⁻ uptake indirectly by stimulating renal 1α-hydroxylase to synthesize active 1,25(OH)₂D₃.",
+        "Basolateral PMCA calcium extrusion is regulated downstream of vitamin D₃ rather than direct PTH binding to enterocytes.",
+        "Hepatic 25-hydroxylation is required upstream of renal 1α-hydroxylase rather than being suppressed by PTH."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 15
+        },
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 17
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E14 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Indirect GI Action of PTH via Vitamin D₃",
+      "condition_overview": "The GI tract has no PTH receptors; PTH raises intestinal Ca²⁺ and PO₄³⁻ absorption indirectly by stimulating renal 1,25(OH)₂D₃ formation."
+    },
+    {
+      "question_id": "q-e14-pth-kidney-separation",
+      "source_group_id": "g-20b4535c9ebcfaf5d254",
+      "collection": "E14",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Renal Tubular Physiology",
+      "tested_concept": "The kidney separates Ca²⁺ from PO₄³⁻ under PTH: PTH lowers proximal tubular PO₄³⁻ reabsorption (~90% → ~60%, controlling ~30% of filtered load) while increasing distal tubular Ca²⁺ recovery (~5% of filtered load)",
+      "stem": "Because both bone resorption and vitamin D–mediated intestinal uptake add calcium and phosphate together into plasma, which pair of renal tubular actions allows PTH to raise serum Ca²⁺ while lowering serum PO₄³⁻?",
+      "options": [
+        "Decreases proximal tubular PO₄³⁻ reabsorption and increases distal tubular Ca²⁺ recovery",
+        "Increases proximal tubular PO₄³⁻ reabsorption and decreases distal tubular Ca²⁺ recovery",
+        "Decreases distal tubular PO₄³⁻ reabsorption and increases proximal tubular Ca²⁺ secretion",
+        "Inhibits renal 1α-hydroxylase while blocking distal tubular Ca²⁺ channels"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The kidney is uniquely critical for separating calcium from phosphate because bone resorption and gut absorption mobilize both ions together. Step 2. PTH inhibits proximal tubular phosphate transporters (dropping PO₄³⁻ reabsorption from ~90% to ~60%, controlling ~30% of filtered phosphate) while stimulating distal tubular Ca²⁺ reabsorption (increasing recovery by ~5% of the filtered calcium load).",
+      "choice_rationales": [
+        "Correct. PTH decreases proximal tubular PO₄³⁻ reabsorption (phosphaturia) while increasing distal tubular Ca²⁺ reabsorption, separating serum Ca²⁺ from PO₄³⁻.",
+        "This reverses both renal tubular effects of PTH; PTH wastes phosphate proximally and conserves calcium distally.",
+        "PTH inhibits phosphate reabsorption in the proximal tubule (not distal tubule) and promotes Ca²⁺ reabsorption (not secretion).",
+        "PTH stimulates (rather than inhibits) renal 1α-hydroxylase and enhances distal Ca²⁺ reabsorption."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 30
+        },
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 31
+        },
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 32
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E14 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Renal Separation of Ca²⁺ and PO₄³⁻ by PTH",
+      "condition_overview": "PTH inhibits proximal tubular PO₄³⁻ reabsorption (90% → 60%), enhances distal tubular Ca²⁺ recovery (~5% of filtered load), and activates renal 1α-hydroxylase."
+    },
+    {
+      "question_id": "q-e14-vitamin-d3-vs-d2",
+      "source_group_id": "g-6270a87b4f66faa32c5f",
+      "collection": "E14",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Vitamin D Biosynthesis & Kinetics",
+      "tested_concept": "Cutaneous D₃ is converted to hepatic 25(OH)D₃ (major circulating form) and renal 1,25(OH)₂D₃ (10× most potent); D₃ binds plasma vitamin D-binding protein with higher affinity and longer half-life than plant D₂",
+      "stem": "Why does endogenous cholecalciferol (vitamin D₃) exhibit a longer circulating half-life than plant-derived ergocalciferol (vitamin D₂) despite similar vitamin D receptor affinity?",
+      "options": [
+        "Vitamin D₃ binds plasma vitamin D–binding protein with higher affinity",
+        "Vitamin D₃ bypasses hepatic 25-hydroxylation and acts directly",
+        "Vitamin D₂ is rapidly degraded by parathyroid chief cell proteases",
+        "Vitamin D₂ cannot be hydroxylated by renal 1α-hydroxylase"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Epidermal 7-dehydrocholesterol forms vitamin D₃ under UV light, is converted in the liver to 25(OH)D₃ (the major circulating form), and is activated in the kidney by PTH-regulated 1α-hydroxylase to 1,25(OH)₂D₃ (10× most potent). Step 2. Although plant sterol D₂ (ergosterol-derived, with an extra 21–22 double bond) has essentially equal receptor affinity, D₃ binds the plasma α-globulin vitamin D–binding protein with higher affinity, giving D₃ a longer circulating half-life.",
+      "choice_rationales": [
+        "Correct. Vitamin D₃ binds plasma vitamin D–binding protein with higher affinity than vitamin D₂, prolonging its circulating half-life.",
+        "Vitamin D₃ still requires hepatic 25-hydroxylation and renal 1α-hydroxylation to form maximally active 1,25(OH)₂D₃.",
+        "Parathyroid chief cells do not selectively degrade vitamin D₂.",
+        "Both vitamin D₂ and vitamin D₃ undergo sequential hepatic 25-hydroxylation and renal 1α-hydroxylation."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 34
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E14 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Vitamin D₃ vs. D₂ Synthesis & Transport",
+      "condition_overview": "Skin D₃ → hepatic 25(OH)D₃ (major circulating form) → renal 1,25(OH)₂D₃ (10× most potent); D₃ has higher affinity for vitamin D–binding protein and a longer half-life than D₂."
+    },
+    {
+      "question_id": "q-e14-low-phosphate-activates-vitd",
+      "source_group_id": "g-1d9a443a14773ed29860",
+      "collection": "E14",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Phosphate–Vitamin D Feedback",
+      "tested_concept": "Hypophosphatemia stimulates renal 1α-hydroxylase even in the absence of PTH by reducing circulating FGF23 levels (removing FGF23 inhibition)",
+      "stem": "A patient with isolated hypophosphatemia and low-normal PTH shows an appropriate increase in circulating 1,25(OH)₂D₃. Which mechanism activates renal 1α-hydroxylase in the absence of elevated PTH?",
+      "options": [
+        "Reduced FGF23 levels removing inhibition of renal 1α-hydroxylase",
+        "Direct stimulation of 1α-hydroxylase by elevated plasma calcitonin",
+        "Increased conversion of 25(OH)D₃ into 24,25(OH)₂D₃ in the liver",
+        "Activation of parathyroid CaSR by low extracellular phosphate"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Normally, PTH is the primary activator of renal 1α-hydroxylase, whereas bone-derived FGF23 inhibits 1α-hydroxylase. Step 2. When serum phosphate falls, hypophosphatemia reduces FGF23 secretion, thereby lifting FGF23 inhibition on renal 1α-hydroxylase and boosting active 1,25(OH)₂D₃ synthesis even in the absence of PTH.",
+      "choice_rationales": [
+        "Correct. Hypophosphatemia lowers FGF23 levels, removing FGF23-mediated inhibition of renal 1α-hydroxylase so active 1,25(OH)₂D₃ rises even without PTH.",
+        "Calcitonin defends against hypercalcemia via osteoclasts and does not mediate hypophosphatemic 1α-hydroxylase activation.",
+        "24,25(OH)₂D₃ is the relatively inactive metabolite rather than biologically active 1,25(OH)₂D₃.",
+        "Parathyroid CaSR senses extracellular Ca²⁺ (suppressing PTH when activated) rather than activating renal 1α-hydroxylase."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 20
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E14 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Hypophosphatemia & PTH-Independent Vitamin D Activation",
+      "condition_overview": "Low serum phosphate activates renal 1α-hydroxylase even without PTH by decreasing FGF23 levels and removing FGF23 inhibition."
+    },
+    {
+      "question_id": "q-e14-pthrp-physiology-cancer",
+      "source_group_id": "g-b92015260c5d31bede68",
+      "collection": "E14",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "PTHrP Physiology & Pathophysiology",
+      "tested_concept": "PTHrP has normal physiologic roles in bone development/tooth eruption and mammary calcium transfer to milk, and causes unregulated hypercalcemia of malignancy in breast and lung cancers",
+      "stem": "Parathyroid hormone–related protein (PTHrP) is a frequent cause of unregulated hypercalcemia of malignancy in breast and lung cancers. Which normal physiologic role is mediated by PTHrP in healthy individuals?",
+      "options": [
+        "Bone development, tooth eruption, and mammary calcium transfer to milk",
+        "Baseline minute-to-minute feedback regulation of adult serum calcium",
+        "Direct cleavage of hepatic 25(OH)D₃ into inactive 24,25(OH)₂D₃",
+        "Inhibition of osteoclast resorption during acute hypercalcemia"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. PTHrP belongs to the PTH hormone family and is secreted normally by mesenchymal stem cells and local tissues for bone development, tooth eruption, and calcium transfer into breast milk in the mammary gland. Step 2. When ectopically secreted by cancers (e.g., breast or lung cancer), PTHrP acts without negative feedback regulation to cause hypercalcemia of malignancy.",
+      "choice_rationales": [
+        "Correct. Normal physiologic actions of PTHrP include bone development, tooth eruption, and mammary gland calcium transfer into milk.",
+        "Minute-to-minute systemic calcium homeostasis is regulated by parathyroid gland PTH via CaSR, not PTHrP.",
+        "PTHrP does not cleave 25(OH)D₃ into inactive 24,25(OH)₂D₃ in the liver.",
+        "Inhibition of osteoclast resorption during hypercalcemia is the role of calcitonin rather than PTHrP."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 46
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E14 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "PTHrP — Normal Physiology & Malignancy",
+      "condition_overview": "PTHrP supports normal bone development, tooth eruption, and mammary Ca²⁺ transfer to milk; unregulated secretion by breast/lung cancers causes hypercalcemia of malignancy."
     }
   ],
   "cases": [],

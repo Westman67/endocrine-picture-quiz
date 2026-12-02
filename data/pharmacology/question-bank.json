@@ -1388,6 +1388,634 @@
       "case_context": null,
       "condition_name": "First-Line Prolactinoma Management",
       "condition_overview": "Confirm normal TSH to exclude hypothyroidism, then initiate first-line dopamine D₂ agonist therapy (cabergoline) for prolactinomas."
+    },
+    {
+      "question_id": "q-e15-methimazole-vs-ptu-curve",
+      "source_id": "s-1b6253725137e22b430b",
+      "source_group_id": "g-95879fa2d40c221408cb",
+      "variant_id": "v-b6ddde72e8deb059a21c",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Antithyroid Drug Comparison",
+      "tested_concept": "Methimazole (Drug A) achieves euthyroidism faster with once-daily dosing and lower hepatotoxicity, whereas PTU (Drug B) also inhibits D₁, carries a black-box hepatotoxicity warning, and is preferred in the 1st trimester of pregnancy",
+      "stem": "In this clinical comparison of two thioamide inhibitors of thyroid peroxidase, which statement accurately distinguishes Drug A from Drug B?",
+      "options": [
+        "Drug A is methimazole (once-daily, preferred after 1st trimester); Drug B is PTU (blocks D₁, 1st-trimester preferred)",
+        "Drug A is PTU (once-daily, blocks D₁); Drug B is methimazole (black-box hepatotoxicity, twice-daily)",
+        "Drug A is potassium iodide (rapid proteolysis block); Drug B is methimazole (irreversible thyroid ablation)",
+        "Drug A is propranolol (blocks SNS tachycardia); Drug B is PTU (preferred lifelong therapy in all pregnancies)"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Both methimazole and propylthiouracil (PTU) are thioamides that inhibit thyroid peroxidase with a delayed 3–4 week onset (until preformed colloid stores are depleted), but methimazole (Drug A) restores euthyroidism faster with once-daily dosing and lower hepatotoxicity. Step 2. PTU (Drug B) additionally blocks peripheral 5'-deiodinase (D₁) and is preferred during the 1st trimester of pregnancy (organogenesis) to reduce birth-defect risk, then switched to methimazole after the 1st trimester because PTU carries a black-box warning for severe hepatotoxicity/liver failure.",
+      "choice_rationales": [
+        "Correct. Drug A (faster curve) is methimazole (once-daily, preferred generally and after the 1st trimester), whereas Drug B is PTU (inhibits D₁, black-box hepatotoxicity, preferred in the 1st trimester).",
+        "This reverses the two drugs: methimazole is once-daily and faster-acting, whereas PTU is twice-daily and carries the black-box hepatotoxicity warning.",
+        "Both curves represent thioamides reaching euthyroidism over weeks (10–50 weeks), not potassium iodide (1–7 days) or ablative ¹³¹I.",
+        "Propranolol controls symptoms without restoring euthyroid hormone levels, and PTU is switched to methimazole after the 1st trimester due to hepatotoxicity."
+      ],
+      "visual_clues": [
+        "Drug A (blue curve) reaches ~80–100% euthyroid significantly faster (by ~15–20 weeks)",
+        "Drug B (red curve) lags behind Drug A and requires up to ~50 weeks to approach 100% euthyroid",
+        "Illustrates clinical superiority of methimazole (A) over PTU (B) outside 1st-trimester pregnancy/thyroid storm"
+      ],
+      "visual_target": "Faster euthyroidism with methimazole (Drug A) vs. slower response with PTU (Drug B)",
+      "joint_panels": [],
+      "image": "assets/display/e15-methimazole-ptu-curve-56b533b7f4a5c171.webp",
+      "zoom_image": "assets/zoom/e15-methimazole-ptu-curve-56b533b7f4a5c171.webp",
+      "original_image": "assets/originals/56b533b7f4a5c171.png",
+      "original_filename": "Methimazole and PTU Percent Euthyroid Over Time - Diagram.png",
+      "citations": [
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 17
+        },
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 18
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E15 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Methimazole vs. Propylthiouracil (PTU)",
+      "condition_overview": "Methimazole is once-daily, faster, and less hepatotoxic (preferred overall and after 1st trimester); PTU also inhibits D₁, has black-box hepatotoxicity, and is preferred in the 1st trimester."
+    },
+    {
+      "question_id": "q-e15-graves-orbitopathy-rai",
+      "source_id": "s-c12d70422acabdce7ace",
+      "source_group_id": "g-d56441d2715c84607be6",
+      "variant_id": "v-42fccd9101af0f74cd02",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Pathogenesis & Therapeutic Selection",
+      "tested_concept": "In Graves orbitopathy, TRAb stimulates orbital fibroblast TSHR (Y) to overproduce hyaluronan (Matrix X) and IL-6; radioactive iodine (¹³¹I) can worsen active GO via ↑TRAb, so thioamides are preferred",
+      "stem": "In this orbital fibroblast pathway of Graves orbitopathy, TRAb activates receptor Y to drive overproduction of IL-6 and Matrix X (hyaluronan). Which hyperthyroidism treatment should be avoided or paired with glucocorticoids in active moderate-to-severe orbitopathy because it elevates TRAb?",
+      "options": [
+        "Oral methimazole therapy",
+        "Radioactive iodine (¹³¹I) ablation",
+        "Oral propranolol therapy",
+        "Smoking cessation counseling"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Orbital fibroblasts expressing the TSH receptor (Y) are stimulated by TRAb to overproduce hyaluronan (Matrix X) and inflammatory cytokines (IL-6), causing extraocular muscle and fat expansion (exophthalmos). Step 2. Radioactive iodine (¹³¹I) can increase TRAb levels and worsen active moderate-to-severe Graves orbitopathy; thioamides (which do not raise TRAb) are preferred, smoking must be stopped, and glucocorticoids after RAI reduce GO progression risk.",
+      "choice_rationales": [
+        "Thioamide antithyroid drugs (like methimazole) do not increase TRAb levels and are preferred over ¹³¹I in patients with active moderate-to-severe Graves orbitopathy.",
+        "Correct. Radioactive iodine (¹³¹I) can elevate TRAb levels and exacerbate active Graves orbitopathy; thioamides are preferred, or glucocorticoids are given post-RAI.",
+        "Propranolol controls adrenergic symptoms without elevating TRAb or worsening orbital hyaluronan deposition.",
+        "Smoking increases the risk of Graves orbitopathy, so smoking cessation is strongly recommended rather than avoided."
+      ],
+      "visual_clues": [
+        "Infiltrating CD34⁺ fibrocytes differentiate into orbital fibroblasts expressing receptor Y (TSHR)",
+        "Activation triggers IL-6, Matrix X (hyaluronan), and adipocyte/myofibroblast differentiation",
+        "Explains why therapies that surge TRAb (¹³¹I) worsen orbital swelling and proptosis"
+      ],
+      "visual_target": "Orbital fibroblast TSHR (Y) driving hyaluronan (Matrix X) and IL-6 in Graves orbitopathy",
+      "joint_panels": [],
+      "image": "assets/display/e15-graves-orbitopathy-pathway-fb266527cb10dd2a.webp",
+      "zoom_image": "assets/zoom/e15-graves-orbitopathy-pathway-fb266527cb10dd2a.webp",
+      "original_image": "assets/originals/fb266527cb10dd2a.png",
+      "original_filename": "Orbital Fibroblast Pathway in Graves Orbitopathy - Diagram.png",
+      "citations": [
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 20
+        },
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 24
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E15 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Graves Orbitopathy — Pathogenesis & RAI Caution",
+      "condition_overview": "TRAb activates orbital fibroblast TSHRs to produce hyaluronan and cytokines; ¹³¹I can worsen active GO via ↑TRAb, so thioamides (plus smoking cessation and steroids/teprotumumab) are preferred."
+    },
+    {
+      "question_id": "q-e15-resmetirom-tr-beta-mash",
+      "source_group_id": "g-9d2615cdd5cdcbfec294",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Receptor Isoform Pharmacology",
+      "tested_concept": "TRα mediates cardiac/muscle/bone/CNS effects, whereas TRβ mediates hepatic lipid metabolism and pituitary feedback; resmetirom is a selective TRβ agonist for MASH lacking TRα cardiac toxicity",
+      "stem": "Resmetirom is an oral selective thyroid hormone receptor–β (TRβ) agonist approved for metabolic dysfunction–associated steatohepatitis (MASH). Why does it avoid the tachycardia and arrhythmias associated with nonselective thyroid hormone excess?",
+      "options": [
+        "Heart rate and contractility are mediated primarily by TRα isoforms",
+        "TRβ receptors are restricted strictly to adipose tissue and skeletal muscle",
+        "Resmetirom irreversibly blocks cardiac β₁-adrenergic receptors",
+        "Resmetirom inhibits peripheral D₁ conversion of T₄ into T₃"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Nuclear thyroid hormone receptors exist as two isoforms encoded on separate chromosomes: TRα (concentrated in heart, muscle, bone, and CNS, driving heart rate, contractility, thermogenesis, and bone growth) and TRβ (concentrated in liver, kidney, brain, and pituitary, driving lipid/cholesterol metabolism and pituitary negative feedback). Step 2. By selectively activating hepatic TRβ, resmetirom improves fatty liver inflammation and fibrosis in MASH while avoiding TRα-mediated tachycardia and arrhythmias.",
+      "choice_rationales": [
+        "Correct. Cardiac rate and contractility are mediated predominantly by TRα, so selective TRβ activation by resmetirom targets hepatic lipid metabolism without cardiac adverse effects.",
+        "TRβ is most concentrated in liver, kidney, brain, and pituitary rather than adipose and skeletal muscle (which express TRα).",
+        "Resmetirom is a nuclear TRβ agonist rather than a cardiac β-adrenergic receptor antagonist.",
+        "Resmetirom directly activates hepatic TRβ rather than inhibiting peripheral T₄ deiodination."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 9
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E15 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "TRα vs. TRβ Isoforms & Resmetirom (MASH)",
+      "condition_overview": "TRα drives cardiac/bone/muscle effects while TRβ drives hepatic lipid metabolism and pituitary feedback; selective TRβ agonist resmetirom treats MASH without cardiac arrhythmias."
+    },
+    {
+      "question_id": "q-e15-levothyroxine-interactions",
+      "source_group_id": "g-00c3b35bc233b3e8d56c",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Drug Interactions & Absorption",
+      "tested_concept": "Exogenous T₄ patients lack HPT buffering and must take T₄ on an empty stomach; aluminum antacids impair GI absorption, carbamazepine increases hepatic T₄ metabolism, and lithium suppresses TSH signaling",
+      "stem": "A 58-year-old woman on stable daily levothyroxine develops fatigue and a newly elevated TSH after starting an over-the-counter aluminum-containing antacid with breakfast. Why are patients taking exogenous T₄ especially vulnerable to this interaction?",
+      "options": [
+        "Antacids impair GI T₄ absorption and exogenous T₄ lacks endogenous HPT buffering",
+        "Aluminum antacids directly stimulate thyroid peroxidase in residual follicular cells",
+        "Antacids convert oral levothyroxine into biologically inactive reverse T₃",
+        "Aluminum ions permanently displace T₄ from nuclear TR–RXR heterodimers"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Aluminum-containing antacids impair gastrointestinal absorption of oral levothyroxine (which should be taken on an empty stomach), while drugs like carbamazepine accelerate hepatic T₄ metabolism. Step 2. Unlike euthyroid individuals whose HPT axis compensates for perturbations, patients dependent on exogenous T₄ cannot adjust endogenous secretion, making them prone to hypothyroidism or hyperthyroidism from drug interactions.",
+      "choice_rationales": [
+        "Correct. Aluminum-containing antacids reduce GI absorption of levothyroxine, and patients on exogenous T₄ lack endogenous HPT feedback buffering to compensate.",
+        "Aluminum antacids impair gut absorption rather than stimulating thyroid peroxidase.",
+        "Inner-ring inactivation to reverse T₃ is mediated by type 3 deiodinase rather than aluminum antacids in the stomach.",
+        "Aluminum antacids act locally in the gastrointestinal lumen to bind T₄ rather than displacing nuclear TR–RXR complexes."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 7
+        },
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 10
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E15 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Levothyroxine Absorption & Drug Interactions",
+      "condition_overview": "Take levothyroxine on an empty stomach; aluminum antacids impair GI absorption, carbamazepine accelerates hepatic metabolism, and exogenous T₄ patients lack HPT buffering."
+    },
+    {
+      "question_id": "q-e15-levothyroxine-elderly-bone",
+      "source_group_id": "g-7ec59bcf279d9beefe7f",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Dosing Safety & Long-Term Toxicity",
+      "tested_concept": "Slowly titrate oral T₄ in elderly/cardiac patients (reduce/stop if angina or arrhythmia); chronic over-replacement (subclinical hyperthyroidism) predisposes postmenopausal women to osteoporosis and fractures",
+      "stem": "A 74-year-old woman with coronary artery disease and newly diagnosed primary hypothyroidism is starting oral levothyroxine. Which prescribing and monitoring strategy is most appropriate?",
+      "options": [
+        "Start full replacement dose immediately and target a suppressed TSH < 0.1 mU/L",
+        "Titrate slowly for cardiac safety and keep TSH 0.5–2.5 mU/L",
+        "Prescribe liothyronine (T₃) monotherapy to avoid cardiac stimulation",
+        "Maintain mild subclinical hyperthyroidism to protect postmenopausal bone density"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. While young healthy patients can start full oral levothyroxine immediately, elderly patients likely to have underlying cardiac disease require slow titration—stopping or reducing the dose immediately if angina or arrhythmias develop. Step 2. Regular TSH monitoring (target 0.5–2.5 mU/L) is critical because chronic over-treatment (even asymptomatic subclinical hyperthyroidism) predisposes postmenopausal women to osteoporosis and bone fractures.",
+      "choice_rationales": [
+        "Starting a full dose immediately risks angina or arrhythmias in elderly cardiac patients, and suppressing TSH < 0.1 mU/L promotes osteoporosis.",
+        "Correct. Slowly titrate levothyroxine in elderly/cardiac patients (reducing if angina/arrhythmias occur) and keep TSH within 0.5–2.5 mU/L to prevent osteoporosis and fractures.",
+        "T₃ (liothyronine) has rapid peaks and strong cardiac activity, making it less suitable than slowly titrated levothyroxine.",
+        "Subclinical hyperthyroidism accelerates bone loss and fractures in postmenopausal women rather than protecting bone density."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 12
+        },
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 13
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E15 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Levothyroxine Titration & Over-Treatment Risks",
+      "condition_overview": "Slowly titrate T₄ in elderly/cardiac patients to avoid angina/arrhythmias; keep TSH 0.5–2.5 mU/L because chronic subclinical hyperthyroidism causes osteoporosis and fractures."
+    },
+    {
+      "question_id": "q-e15-myxedema-coma-treatment",
+      "source_group_id": "g-3463e700fdd1a7afeb10",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Endocrine Emergency Management",
+      "tested_concept": "Myxedema coma (coma, hypothermia, hypoventilation, often elderly with possible coexisting adrenal insufficiency) requires supportive care, an IV levothyroxine loading dose, and IV corticosteroids",
+      "stem": "An 81-year-old woman is brought to the emergency department in winter with coma, hypothermia (33.5 °C), hypoventilation, bradycardia, and markedly elevated TSH with undetectable free T₄. Alongside supportive airway and warming care, which pharmacologic regimen is indicated?",
+      "options": [
+        "Oral levothyroxine started at a low dose with outpatient follow-up",
+        "Intravenous levothyroxine loading dose plus intravenous corticosteroids",
+        "Intravenous propranolol plus oral potassium iodide solution",
+        "Oral methimazole loading dose plus radioactive iodine"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Coma, hypothermia, and hypoventilation in an elderly patient with severe untreated hypothyroidism define myxedema coma—a life-threatening endocrine emergency frequently accompanied by adrenal insufficiency. Step 2. Management combines supportive care with an intravenous levothyroxine (T₄) loading dose to rapidly restore hormone levels plus intravenous corticosteroids to treat potential coexisting adrenal insufficiency.",
+      "choice_rationales": [
+        "Low-dose oral therapy is far too slow for life-threatening myxedema coma and ignores potential coexisting adrenal insufficiency.",
+        "Correct. Myxedema coma requires supportive care, an IV T₄ loading dose to rapidly restore hormone levels, and IV corticosteroids for possible concurrent adrenal insufficiency.",
+        "Propranolol and potassium iodide treat thyroid storm (severe hyperthyroidism), not myxedema coma.",
+        "Methimazole and radioactive iodine reduce thyroid hormone synthesis and would worsen fatal hypothyroidism."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 13
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E15 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Myxedema Coma — Emergency Pharmacology",
+      "condition_overview": "End-stage severe hypothyroidism (coma, hypothermia, hypoventilation); treat with supportive care, an IV T₄ loading dose, and IV corticosteroids for possible adrenal insufficiency."
+    },
+    {
+      "question_id": "q-e15-thioamides-onset-agranulocytosis",
+      "source_group_id": "g-644384c29eba64c3c543",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Mechanism & Adverse Effects",
+      "tested_concept": "Thioamides take 3–4 weeks to lower circulating hormone because preformed colloid thyroglobulin stores must be depleted; their most serious adverse effect is agranulocytosis (sore throat/fever → stop immediately)",
+      "stem": "A 26-year-old woman started on methimazole for Graves disease returns 3 weeks later with an acute sore throat and fever (39.2 °C). Which complication must be ruled out immediately, and what action should she take?",
+      "options": [
+        "Agranulocytosis; stop methimazole immediately and seek urgent evaluation",
+        "Thyroid storm; double the methimazole dose and add levothyroxine",
+        "Wolff–Chaikoff escape; switch immediately to potassium iodide monotherapy",
+        "Expected 3-week onset delay; continue methimazole and reassure"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Thioamides (methimazole and PTU) inhibit thyroid peroxidase and require 3–4 weeks for clinical effect while preformed colloid thyroglobulin stores are depleted. Step 2. Their most serious adverse effect is agranulocytosis (0.1–0.3% of patients); patients must be counseled to stop the drug immediately and seek urgent medical evaluation if sore throat or fever develops.",
+      "choice_rationales": [
+        "Correct. Agranulocytosis (0.1–0.3%) is the most serious adverse effect of methimazole and PTU; sore throat or fever mandates immediate drug discontinuation and urgent evaluation.",
+        "Doubling methimazole in a febrile patient with sore throat could be fatal if neutropenia/agranulocytosis is present.",
+        "Wolff–Chaikoff escape occurs after 2–8 weeks of high-dose iodide therapy and does not cause febrile pharyngitis.",
+        "Reassurance without stopping methimazole and checking a CBC risks life-threatening sepsis from agranulocytosis."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 17
+        },
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 18
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E15 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Thioamide Delayed Onset & Agranulocytosis",
+      "condition_overview": "Thioamides inhibit TPO with a 3–4 week onset (preformed colloid stores); their most serious adverse effect is agranulocytosis (stop immediately for fever or sore throat)."
+    },
+    {
+      "question_id": "q-e15-potassium-iodide-timing",
+      "source_group_id": "g-842721652f5f1aadfda7",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Severe Thyrotoxicosis & Sequencing",
+      "tested_concept": "High-dose potassium iodide rapidly inhibits thyroglobulin proteolysis/release (1–7 days) and reduces gland vascularity, but must be given ≥1 hour AFTER methimazole/PTU and escapes after 2–8 weeks",
+      "stem": "A patient admitted with severe thyrotoxicosis (thyroid storm) is scheduled to receive both propylthiouracil (PTU) and high-dose potassium iodide. Why must potassium iodide be administered at least 1 hour after the thioamide?",
+      "options": [
+        "Giving iodide first supplies substrate that increases new thyroid hormone synthesis",
+        "Giving iodide first irreversibly destroys the sodium–iodide symporter",
+        "Thioamides cannot be absorbed from the GI tract in the presence of potassium",
+        "Potassium iodide rapidly induces hepatic CYP enzymes that degrade PTU"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. High-dose potassium iodide inhibits both organification and thyroglobulin proteolysis, rapidly lowering circulating T₃ and T₄ within 1–7 days while reducing gland vascularity and fragility before surgery (useful for 2–8 weeks before escape occurs). Step 2. If given alone or before a thioamide, iodide expands intrathyroidal iodine and hormone precursor stores, risking increased synthesis and delaying thioamide onset—so it must be given at least 1 hour after methimazole or PTU.",
+      "choice_rationales": [
+        "Correct. Blocking TPO first with methimazole or PTU prevents the high iodide load from fueling new thyroid hormone synthesis before iodide blocks proteolysis and release.",
+        "Potassium iodide saturates thyroid iodine stores temporarily (escaping in 2–8 weeks) rather than permanently destroying NIS.",
+        "Potassium iodide does not prevent GI absorption of oral thioamides.",
+        "Potassium iodide does not induce hepatic CYP-mediated degradation of PTU."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 19
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E15 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "High-Dose Potassium Iodide in Thyrotoxicosis",
+      "condition_overview": "High-dose iodide inhibits thyroglobulin proteolysis/release within 1–7 days and lowers pre-op vascularity; give ≥1 hr after a thioamide and note escape after 2–8 weeks."
+    },
+    {
+      "question_id": "q-e15-radioactive-iodine-131i",
+      "source_group_id": "g-d46bd5095ee12084daca",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "except",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Radioactive Iodine Pharmacology",
+      "tested_concept": "¹³¹I is an oral β-emitter (8-day half-life, 2 mm penetration) causing hypothyroidism in 2–6 months, does NOT increase cancer risk, is contraindicated in pregnancy, and uses high TSH pre-treatment in thyroid cancer",
+      "stem": "Radioactive iodine (¹³¹I) is the most common definitive therapy for Graves disease in the United States. All of the following statements accurately describe ¹³¹I EXCEPT:",
+      "options": [
+        "It is an oral β-emitter with an 8-day half-life and 2 mm tissue penetration",
+        "Most treated patients become hypothyroid in 2–6 months and need lifelong T₄",
+        "It is contraindicated during pregnancy and may worsen active Graves orbitopathy",
+        "It significantly increases the long-term incidence of thyroid and solid malignancies"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Oral ¹³¹I (sodium iodide salt) emits short-range β particles (2 mm penetration, 8-day half-life) selectively trapped by follicular cells, rendering most Graves patients hypothyroid within 2–6 months (requiring lifelong levothyroxine); it is contraindicated in pregnancy and can exacerbate active Graves orbitopathy via rising TRAb. Step 2. Clinical ¹³¹I therapy does NOT increase the risk of thyroid or other cancers.",
+      "choice_rationales": [
+        "¹³¹I is indeed administered orally as a β-emitter with an 8-day half-life and ~2 mm tissue penetration.",
+        "Selective follicular destruction causes hypothyroidism in most patients within 2–6 months, requiring lifelong T₄ replacement.",
+        "¹³¹I is contraindicated in pregnant women and may worsen active moderate-to-severe Graves orbitopathy.",
+        "Correct. Contrary to this statement, therapeutic ¹³¹I does not increase the risk of thyroid or other cancers."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 20
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E15 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Radioactive Iodine (¹³¹I) Therapy",
+      "condition_overview": "Oral β-emitter (8-day t₁/₂, 2 mm penetration) destroying follicular cells (hypothyroid in 2–6 mo); no increased cancer risk, contraindicated in pregnancy, and can worsen active GO."
+    },
+    {
+      "question_id": "q-e15-beta-blocker-asthma-ccb",
+      "source_group_id": "g-1c0815af3e2c2f193eb2",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Symptomatic Hyperthyroidism Care",
+      "tested_concept": "β-blockers (e.g., propranolol) control adrenergic hyperthyroid symptoms across all etiologies; non-dihydropyridine CCBs (diltiazem or verapamil) are used when β-blockers are contraindicated (e.g., asthma)",
+      "stem": "A 34-year-old woman with moderate persistent asthma presents with Graves disease, resting heart rate 128/min, and palpitations. Which agent is most appropriate for rapid heart-rate control while avoiding bronchospasm?",
+      "options": [
+        "Nonselective propranolol",
+        "Diltiazem or verapamil",
+        "Oral levothyroxine",
+        "Intravenous liothyronine"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. β-adrenergic receptor blockers (such as propranolol) are widely used across all hyperthyroid states to control sympathetic symptoms (tachycardia, palpitations, arrhythmias, anxiety) independently of thyroid hormone levels. Step 2. In patients who cannot tolerate β-blockers—such as those with asthma—non-dihydropyridine calcium channel blockers (diltiazem or verapamil) provide rate control safely.",
+      "choice_rationales": [
+        "Nonselective β-blockers like propranolol can precipitate severe bronchospasm in patients with asthma.",
+        "Correct. Diltiazem or verapamil is used to control tachycardia and arrhythmias in hyperthyroid patients who cannot tolerate β-blockers (e.g., asthmatics).",
+        "Levothyroxine is exogenous T₄ and would worsen hyperthyroidism and tachycardia.",
+        "Liothyronine is active T₃ and would precipitate severe thyrotoxicosis or cardiac arrhythmias."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 16
+        },
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 21
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E15 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Rate Control in Hyperthyroidism (β-Blockers vs. CCBs)",
+      "condition_overview": "β-blockers (propranolol) control adrenergic symptoms across all hyperthyroid states; diltiazem or verapamil are alternatives when β-blockers are contraindicated (e.g., asthma)."
+    },
+    {
+      "question_id": "q-e15-thyroiditis-supportive-care",
+      "source_group_id": "g-a57d1e28a5d409ef0efa",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Etiology-Guided Therapy",
+      "tested_concept": "Self-limited thyroiditis (e.g., postpartum thyroiditis) causes transient hormone leakage rather than overproduction and is managed with supportive β-blockers, NSAIDs, or corticosteroids rather than thioamides or ¹³¹I",
+      "stem": "A 30-year-old woman develops transient hyperthyroidism from self-limited postpartum thyroiditis with low radioactive iodine uptake. Which management strategy is recommended?",
+      "options": [
+        "Supportive care with β-blockers, NSAIDs, or corticosteroids",
+        "Definitive ablation with oral radioactive iodine (¹³¹I)",
+        "Long-term methimazole to block new hormone synthesis",
+        "Subtotal surgical thyroidectomy after Lugol's iodine"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. In self-limited thyroiditis (such as postpartum or subacute thyroiditis), hyperthyroidism results from inflammatory leakage of preformed thyroid hormone rather than autonomous overproduction. Step 2. Because the gland is not actively synthesizing or trapping iodine, neither thioamides nor ¹³¹I is effective; management is supportive with β-blockers, NSAIDs, or corticosteroids.",
+      "choice_rationales": [
+        "Correct. Self-limited inflammatory thyroiditis is treated with supportive care using β-blockers for adrenergic symptoms and NSAIDs or corticosteroids for inflammation.",
+        "Radioactive iodine requires active glandular iodine uptake and is ineffective in low-RAIU destructive thyroiditis.",
+        "Methimazole inhibits new hormone synthesis (TPO), which is already suppressed during inflammatory hormone leakage.",
+        "Subtotal surgical thyroidectomy after Lugol's iodine is reserved for Graves disease, toxic nodules, or compressive goiters rather than self-limited thyroiditis."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 16
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E15 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Management of Inflammatory Thyroiditis",
+      "condition_overview": "Self-limited thyroiditis releases preformed hormone rather than synthesizing excess hormone, so management is supportive (β-blockers, NSAIDs, corticosteroids)."
+    },
+    {
+      "question_id": "q-e15-teprotumumab-igf1r",
+      "source_group_id": "g-698e6216fb7ce03fe741",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Biologic Targeted Therapy",
+      "tested_concept": "Teprotumumab is the first biologic approved for thyroid eye disease (Graves orbitopathy) and acts as a targeted inhibitor of the insulin-like growth factor-1 receptor (IGF-1R)",
+      "stem": "A 43-year-old woman has severe active Graves orbitopathy with progressive proptosis despite euthyroid labs. She is started on teprotumumab infusions every 3 weeks. Which molecular target does this biologic inhibit?",
+      "options": [
+        "Thyroid peroxidase enzyme",
+        "IGF-1 receptor (IGF-1R)",
+        "Nuclear retinoid X receptor (RXR)",
+        "Peripheral type 1 5'-deiodinase"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Graves orbitopathy (thyroid eye disease) involves T-cell and orbital fibroblast–mediated inflammation and expansion of retro-orbital muscles and fat that may persist or worsen even after T₃/T₄ normalize. Step 2. Teprotumumab is the first targeted biologic approved for thyroid eye disease (given once every 3 weeks for 8 infusions) and works by inhibiting the insulin-like growth factor-1 receptor (IGF-1R).",
+      "choice_rationales": [
+        "Thyroid peroxidase is inhibited by oral thioamides (methimazole and PTU), which do not directly reverse severe orbital proptosis.",
+        "Correct. Teprotumumab is a biologic targeted inhibitor of the insulin-like growth factor-1 receptor (IGF-1R) approved for thyroid eye disease.",
+        "RXR is the nuclear heterodimer partner of TR rather than the cell-surface target of teprotumumab.",
+        "Peripheral type 1 deiodinase is inhibited by PTU and radiocontrast agents rather than teprotumumab."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 15
+        },
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 25
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E15 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Teprotumumab (Anti-IGF-1R) in Thyroid Eye Disease",
+      "condition_overview": "Teprotumumab is a targeted IGF-1R inhibitor biologic (8 infusions every 3 weeks) approved for thyroid eye disease (Graves orbitopathy)."
     }
   ],
   "cases": [],

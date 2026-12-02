@@ -197,6 +197,104 @@
           }
         }
       ]
+    },
+    {
+      "asset_id": "a-56b533b7f4a5c171473fb73f5682a745eed132eb248f3f0110c3e87345a8b460",
+      "source_id": "s-1b6253725137e22b430b",
+      "source_group_id": "g-95879fa2d40c221408cb",
+      "lecture_id": "E15",
+      "relative_path": "E15/Methimazole and PTU Percent Euthyroid Over Time - Diagram.png",
+      "sha256": "56b533b7f4a5c171473fb73f5682a745eed132eb248f3f0110c3e87345a8b460",
+      "dimensions": [
+        1056,
+        987
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E15 lecture original and quiz-safe derivative.",
+      "tested_concept": "Methimazole (Drug A: faster return to euthyroidism, once-daily, lower hepatotoxicity) vs. PTU (Drug B: inhibits D₁, black-box hepatotoxicity, 1st-trimester pregnancy)",
+      "original_asset": "assets/originals/56b533b7f4a5c171.png",
+      "display_asset": "assets/display/e15-methimazole-ptu-curve-56b533b7f4a5c171.webp",
+      "source_origin": "lecture",
+      "source_collection": "E15 Lecture RLS",
+      "source_citation": {
+        "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+        "page": 18
+      },
+      "source_document_sha256": "a51a01568ecd97b42f43c6c76f828671d7e916c5b9c19731ac6194c018b54435",
+      "current_document_sha256": "a51a01568ecd97b42f43c6c76f828671d7e916c5b9c19731ac6194c018b54435",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E15 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-b6ddde72e8deb059a21c",
+          "asset": "assets/display/e15-methimazole-ptu-curve-56b533b7f4a5c171.webp",
+          "zoom_asset": "assets/zoom/e15-methimazole-ptu-curve-56b533b7f4a5c171.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1056,
+              987
+            ],
+            "output_dimensions": [
+              1056,
+              987
+            ],
+            "reason": "Quiz-safe derivative replacing Methimazole and PTU curve labels with neutral Drug A and Drug B callouts."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-fb266527cb10dd2a1f6cf235d5e15fd2145b6d2cd42dd746ca1e63bcdc10b84f",
+      "source_id": "s-c12d70422acabdce7ace",
+      "source_group_id": "g-d56441d2715c84607be6",
+      "lecture_id": "E15",
+      "relative_path": "E15/Orbital Fibroblast Pathway in Graves Orbitopathy - Diagram.png",
+      "sha256": "fb266527cb10dd2a1f6cf235d5e15fd2145b6d2cd42dd746ca1e63bcdc10b84f",
+      "dimensions": [
+        1325,
+        674
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E15 lecture original and quiz-safe derivative.",
+      "tested_concept": "Orbital fibroblasts expressing TSHR (Y) stimulated by TRAb to overproduce hyaluronan (Matrix X) and IL-6 in Graves orbitopathy; worsened by RAI via ↑TRAb",
+      "original_asset": "assets/originals/fb266527cb10dd2a.png",
+      "display_asset": "assets/display/e15-graves-orbitopathy-pathway-fb266527cb10dd2a.webp",
+      "source_origin": "lecture",
+      "source_collection": "E15 Lecture RLS",
+      "source_citation": {
+        "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+        "page": 24
+      },
+      "source_document_sha256": "a51a01568ecd97b42f43c6c76f828671d7e916c5b9c19731ac6194c018b54435",
+      "current_document_sha256": "a51a01568ecd97b42f43c6c76f828671d7e916c5b9c19731ac6194c018b54435",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E15 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-42fccd9101af0f74cd02",
+          "asset": "assets/display/e15-graves-orbitopathy-pathway-fb266527cb10dd2a.webp",
+          "zoom_asset": "assets/zoom/e15-graves-orbitopathy-pathway-fb266527cb10dd2a.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1325,
+              674
+            ],
+            "output_dimensions": [
+              1325,
+              674
+            ],
+            "reason": "Quiz-safe derivative replacing TSHR with Y and Hyaluronan with Matrix X."
+          }
+        }
+      ]
     }
   ]
 }

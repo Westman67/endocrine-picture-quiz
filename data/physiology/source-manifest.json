@@ -4630,6 +4630,251 @@
           }
         }
       ]
+    },
+    {
+      "asset_id": "a-5441b679407ca7dc48697d95fd17375d690484929dfa06a35ed97f4b50e3cab7",
+      "source_id": "s-0962f51ad790cf0885b5",
+      "source_group_id": "g-5954233d4e2f4d0620fc",
+      "lecture_id": "E14",
+      "relative_path": "E14/PTH and Calcitonin Secretion Versus Plasma Calcium - Diagram.png",
+      "sha256": "5441b679407ca7dc48697d95fd17375d690484929dfa06a35ed97f4b50e3cab7",
+      "dimensions": [
+        3081,
+        1654
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E14 lecture original and quiz-safe derivative.",
+      "tested_concept": "Inverse PTH secretion vs. plasma Ca²⁺ (defends against hypocalcemia) and direct calcitonin secretion vs. plasma Ca²⁺ (defends against hypercalcemia)",
+      "original_asset": "assets/originals/5441b679407ca7dc.png",
+      "display_asset": "assets/display/e14-pth-calcitonin-curve-5441b679407ca7dc.webp",
+      "source_origin": "lecture",
+      "source_collection": "E14 Lecture RLS",
+      "source_citation": {
+        "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+        "page": 10
+      },
+      "source_document_sha256": "9006ae191328d575043bb7b1db21efd6b784a535887978327cb02904dd5724a2",
+      "current_document_sha256": "9006ae191328d575043bb7b1db21efd6b784a535887978327cb02904dd5724a2",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E14 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-0d345dd1a5a8cfaf2737",
+          "asset": "assets/display/e14-pth-calcitonin-curve-5441b679407ca7dc.webp",
+          "zoom_asset": "assets/zoom/e14-pth-calcitonin-curve-5441b679407ca7dc.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              3081,
+              1654
+            ],
+            "output_dimensions": [
+              1400,
+              752
+            ],
+            "reason": "Quiz-safe derivative replacing PTH and Calcitonin curve/axis labels with neutral Hormone A and Hormone B callouts."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-682e893e63b651c0faf46b298bb20b1ecd607fd5e9f1af06c49f763f716e4bfc",
+      "source_id": "s-a425db30230100ad0706",
+      "source_group_id": "g-b78be399b8547cc7be7d",
+      "lecture_id": "E14",
+      "relative_path": "E14/Calcium Decreases PTH Secretion Pathway - Diagram.png",
+      "sha256": "682e893e63b651c0faf46b298bb20b1ecd607fd5e9f1af06c49f763f716e4bfc",
+      "dimensions": [
+        2336,
+        1883
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E14 lecture original and quiz-safe derivative.",
+      "tested_concept": "Parathyroid chief cell CaSR signaling and genomic negative feedback by 1,25(OH)₂D₃ suppressing the PTH gene while upregulating the CaSR gene",
+      "original_asset": "assets/originals/682e893e63b651c0.png",
+      "display_asset": "assets/display/e14-casr-vitd-pth-682e893e63b651c0.webp",
+      "source_origin": "lecture",
+      "source_collection": "E14 Lecture RLS",
+      "source_citation": {
+        "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+        "page": 27
+      },
+      "source_document_sha256": "9006ae191328d575043bb7b1db21efd6b784a535887978327cb02904dd5724a2",
+      "current_document_sha256": "9006ae191328d575043bb7b1db21efd6b784a535887978327cb02904dd5724a2",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E14 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-d284926eace6a9b53c20",
+          "asset": "assets/display/e14-casr-vitd-pth-682e893e63b651c0.webp",
+          "zoom_asset": "assets/zoom/e14-casr-vitd-pth-682e893e63b651c0.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              2336,
+              1883
+            ],
+            "output_dimensions": [
+              1400,
+              1129
+            ],
+            "reason": "Quiz-safe derivative replacing 1,25 Vitamin D label with neutral Hormone X callout."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-7e3c01d07eefe8ad1ec6c00428a13a69d4f3dbc04b76bbaad1e72d33887ee3c0",
+      "source_id": "s-670acdc6fc1c507b0dcd",
+      "source_group_id": "g-2bccfbe13efac255812f",
+      "lecture_id": "E14",
+      "relative_path": "E14/Bone Resorption RANK RANKL OPG Pathway - Diagram.png",
+      "sha256": "7e3c01d07eefe8ad1ec6c00428a13a69d4f3dbc04b76bbaad1e72d33887ee3c0",
+      "dimensions": [
+        2296,
+        1813
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E14 lecture original and quiz-safe derivative.",
+      "tested_concept": "Osteoblast RANKL/M-CSF activation of preosteoclasts and osteoclasts vs. osteoprotegerin (OPG) decoy inhibition of bone resorption",
+      "original_asset": "assets/originals/7e3c01d07eefe8ad.png",
+      "display_asset": "assets/display/e14-rank-rankl-opg-7e3c01d07eefe8ad.webp",
+      "source_origin": "lecture",
+      "source_collection": "E14 Lecture RLS",
+      "source_citation": {
+        "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+        "page": 39
+      },
+      "source_document_sha256": "9006ae191328d575043bb7b1db21efd6b784a535887978327cb02904dd5724a2",
+      "current_document_sha256": "9006ae191328d575043bb7b1db21efd6b784a535887978327cb02904dd5724a2",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E14 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-86d0dc32b730f424fcb1",
+          "asset": "assets/display/e14-rank-rankl-opg-7e3c01d07eefe8ad.webp",
+          "zoom_asset": "assets/zoom/e14-rank-rankl-opg-7e3c01d07eefe8ad.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              2296,
+              1813
+            ],
+            "output_dimensions": [
+              1400,
+              1106
+            ],
+            "reason": "Quiz-safe derivative replacing OPG label with neutral Decoy X callout."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-32703a3d9fa70183c23fc200570a02084e1c6542c699a186f868eef25db6c99c",
+      "source_id": "s-741f6fdb8582e515da03",
+      "source_group_id": "g-52816e35355439453efc",
+      "lecture_id": "E14",
+      "relative_path": "E14/PTH Once Daily Versus Continuous Exposure - Diagram.png",
+      "sha256": "32703a3d9fa70183c23fc200570a02084e1c6542c699a186f868eef25db6c99c",
+      "dimensions": [
+        2276,
+        1712
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E14 lecture original and quiz-safe derivative.",
+      "tested_concept": "Once-daily intermittent PTH (anabolic bone formation via osteoblasts) vs. continuous PTH exposure (catabolic bone resorption via ↑RANKL/↓OPG)",
+      "original_asset": "assets/originals/32703a3d9fa70183.png",
+      "display_asset": "assets/display/e14-pth-daily-vs-continuous-32703a3d9fa70183.webp",
+      "source_origin": "lecture",
+      "source_collection": "E14 Lecture RLS",
+      "source_citation": {
+        "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+        "page": 43
+      },
+      "source_document_sha256": "9006ae191328d575043bb7b1db21efd6b784a535887978327cb02904dd5724a2",
+      "current_document_sha256": "9006ae191328d575043bb7b1db21efd6b784a535887978327cb02904dd5724a2",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E14 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-5b89f0c7ddc125e69130",
+          "asset": "assets/display/e14-pth-daily-vs-continuous-32703a3d9fa70183.webp",
+          "zoom_asset": "assets/zoom/e14-pth-daily-vs-continuous-32703a3d9fa70183.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              2276,
+              1712
+            ],
+            "output_dimensions": [
+              1400,
+              1054
+            ],
+            "reason": "Quiz-safe derivative replacing Once-daily and Continuous headers with neutral Regimen A and Regimen B callouts."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-0695e1794f6933d6f3556d1094126c0e57b5af798ddd7e702fa9bab2be009d61",
+      "source_id": "s-8d538f44dcd39763e1a1",
+      "source_group_id": "g-b759a6e765e7624abeec",
+      "lecture_id": "E14",
+      "relative_path": "E14/Pathogenesis of Secondary Hyperparathyroidism in CKD - Diagram.png",
+      "sha256": "0695e1794f6933d6f3556d1094126c0e57b5af798ddd7e702fa9bab2be009d61",
+      "dimensions": [
+        1515,
+        1643
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E14 lecture original and quiz-safe derivative.",
+      "tested_concept": "Pathogenesis of secondary hyperparathyroidism in CKD: phosphate retention → ↑FGF23 → ↓1,25(OH)₂D → ↓Ca²⁺ and ↑PTH",
+      "original_asset": "assets/originals/0695e1794f6933d6.png",
+      "display_asset": "assets/display/e14-ckd-secondary-hpt-0695e1794f6933d6.webp",
+      "source_origin": "lecture",
+      "source_collection": "E14 Lecture RLS",
+      "source_citation": {
+        "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+        "page": 45
+      },
+      "source_document_sha256": "9006ae191328d575043bb7b1db21efd6b784a535887978327cb02904dd5724a2",
+      "current_document_sha256": "9006ae191328d575043bb7b1db21efd6b784a535887978327cb02904dd5724a2",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E14 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-b75256a624c8b984d47a",
+          "asset": "assets/display/e14-ckd-secondary-hpt-0695e1794f6933d6.webp",
+          "zoom_asset": "assets/zoom/e14-ckd-secondary-hpt-0695e1794f6933d6.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1515,
+              1643
+            ],
+            "output_dimensions": [
+              1291,
+              1400
+            ],
+            "reason": "Quiz-safe derivative replacing FGF23 boxes with neutral Factor X callouts."
+          }
+        }
+      ]
     }
   ]
 }
