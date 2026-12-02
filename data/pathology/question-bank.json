@@ -4472,6 +4472,688 @@
       "case_context": null,
       "condition_name": "Hereditary PHPT Syndromes — Carcinoma Risk",
       "condition_overview": "Parathyroid carcinoma is not a feature of MEN1, MEN2A, or MEN4, whereas HPT-JT (CDC73) carries a 10–15% risk of parathyroid carcinoma."
+    },
+    {
+      "question_id": "q-e18-ptc-nuclear-features-spread",
+      "source_id": "s-2a989314f71e09aef4cf",
+      "source_group_id": "g-f4dce7fe9eba3f9b102e",
+      "variant_id": "v-ccfb909e766c86d7dd7d",
+      "collection": "E18",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Histopathology & Spread Pattern",
+      "tested_concept": "Optically clear nuclei, nuclear grooves, and pseudoinclusions define papillary thyroid carcinoma, which spreads predominantly via lymphatics to cervical lymph nodes",
+      "stem": "A 36-year-old woman undergoes FNA and resection of a painless thyroid nodule showing the defining nuclear feature indicated by the arrow. What is the characteristic primary route of spread for this neoplasm?",
+      "options": [
+        "Lymphatic spread to cervical lymph nodes",
+        "Early hematogenous spread to bone and lung",
+        "Direct C-cell invasion into parathyroid glands",
+        "Perineural extension along the vagus nerve"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The arrow highlights enlarged, optically clear ('ground-glass') nuclei characteristic of papillary thyroid carcinoma (PTC), which is defined by optically clear nuclei, nuclear grooves, and intranuclear pseudoinclusions (psammoma bodies and fibrovascular papillae may also occur). Step 2. PTC is the most common thyroid malignancy and characteristically spreads via lymphatics to regional cervical lymph nodes.",
+      "choice_rationales": [
+        "Correct. Papillary thyroid carcinoma is defined by optically clear nuclei, grooves, and pseudoinclusions and predominantly spreads via lymphatics to cervical lymph nodes.",
+        "Early hematogenous spread to bone and lung via vascular invasion is characteristic of follicular thyroid carcinoma rather than PTC.",
+        "PTC arises from follicular epithelial cells rather than parafollicular C cells.",
+        "Perineural extension along the vagus nerve is not the primary defining spread route of PTC."
+      ],
+      "visual_clues": [
+        "Arrow points to markedly enlarged, optically clear ('empty'/ground-glass) chromatin nuclei",
+        "Overlapping follicular epithelial nuclei with peripheral chromatin margination",
+        "Classic defining cytologic hallmark of papillary thyroid carcinoma"
+      ],
+      "visual_target": "Optically clear nuclei (arrow) defining papillary thyroid carcinoma",
+      "joint_panels": [],
+      "image": "assets/display/e18-ptc-optically-clear-nuclei-74876d81c0235d5b.webp",
+      "zoom_image": "assets/zoom/e18-ptc-optically-clear-nuclei-74876d81c0235d5b.webp",
+      "original_image": "assets/originals/74876d81c0235d5b.png",
+      "original_filename": "Papillary Thyroid Carcinoma High Power Inset - Histology.png",
+      "citations": [
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 9
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E18 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Papillary Thyroid Carcinoma (PTC)",
+      "condition_overview": "Most common thyroid cancer; defined by optically clear nuclei, grooves, and pseudoinclusions (psammoma bodies optional) with lymphatic spread to cervical nodes."
+    },
+    {
+      "question_id": "q-e18-ftc-vascular-invasion-fna",
+      "source_id": "s-30744da1ffc74dfd02f6",
+      "source_group_id": "g-a07d327442d4a27aef50",
+      "variant_id": "v-7785be13a7e4edd56579",
+      "collection": "E18",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "morphology",
+      "question_type": "Diagnostic Criteria & Spread",
+      "tested_concept": "Follicular thyroid carcinoma lacks classic PTC nuclei and requires histologic demonstration of capsular and/or vascular invasion (FNA cannot distinguish adenoma from carcinoma); vascular invasion predicts hematogenous spread",
+      "stem": "A 48-year-old woman had an indeterminate follicular neoplasm on FNA and underwent lobectomy revealing the finding shown. Why was surgical histology required rather than FNA alone, and how does this tumor typically metastasize?",
+      "options": [
+        "FNA cannot assess capsular or vascular invasion; spreads hematogenously to bone and lung",
+        "FNA cannot detect optically clear PTC nuclei; spreads via cervical lymphatics",
+        "FNA cannot stain stromal amyloid; spreads via parafollicular C-cell tracts",
+        "FNA cannot detect BRAF V600E; spreads via rapid tracheal invasion"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The surgical section demonstrates follicular-patterned tumor protruding directly into a capsular blood vessel containing red blood cells (vascular invasion), establishing follicular thyroid carcinoma (FTC). Step 2. Because FTC lacks classic PTC nuclear features, FNA cytology alone cannot reliably distinguish benign follicular adenoma from carcinoma—histologic proof of capsular and/or vascular invasion is required, and vascular invasion predicts hematogenous spread to bone and lung.",
+      "choice_rationales": [
+        "Correct. Follicular thyroid carcinoma requires histologic capsular or vascular invasion (not visible on FNA) and spreads hematogenously to bone and lung.",
+        "Optically clear PTC nuclei can be recognized directly on FNA cytology and indicate papillary carcinoma rather than FTC.",
+        "Stromal amyloid and C-cell origin characterize medullary thyroid carcinoma rather than follicular carcinoma.",
+        "Rapid tracheal invasion with BRAF V600E testing characterizes anaplastic thyroid carcinoma."
+      ],
+      "visual_clues": [
+        "Fibrous tumor capsule bordering a blood vessel containing bright red RBCs",
+        "Follicular tumor nest protruding directly into the vascular lumen (arrow)",
+        "Absence of optically clear PTC nuclei; vascular invasion establishes FTC"
+      ],
+      "visual_target": "Vascular invasion within the tumor capsule establishing follicular thyroid carcinoma",
+      "joint_panels": [],
+      "image": "assets/display/e18-ftc-vascular-invasion-cfa2d7e9a56c137c.webp",
+      "zoom_image": "assets/zoom/e18-ftc-vascular-invasion-cfa2d7e9a56c137c.webp",
+      "original_image": "assets/originals/cfa2d7e9a56c137c.png",
+      "original_filename": "Follicular Thyroid Carcinoma Vascular Invasion - Histology.png",
+      "citations": [
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 10
+        },
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 21
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E18 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Follicular Thyroid Carcinoma (FTC)",
+      "condition_overview": "Follicular architecture without PTC nuclei; requires histologic capsular/vascular invasion (FNA cannot separate from adenoma) and spreads hematogenously to bone and lung."
+    },
+    {
+      "question_id": "q-e18-oncocytic-thyroid-carcinoma",
+      "source_id": "s-627545d29c5297eb18b5",
+      "source_group_id": "g-98b82ba433aaff8f31d7",
+      "variant_id": "v-781e3290bedcc6946b96",
+      "collection": "E18",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "WHO 2022 Classification & Therapy Implication",
+      "tested_concept": "Oncocytic thyroid carcinoma (formerly Hürthle cell carcinoma, distinct in WHO 2022) features large granular eosinophilic oncocytes, requires capsular/vascular invasion for malignancy, and often has reduced/variable RAI uptake",
+      "stem": "A 57-year-old man undergoes thyroidectomy for an invasive follicular-derived neoplasm composed of the large granular eosinophilic cells pictured. How does this WHO 2022 entity behave regarding postoperative radioactive iodine (¹³¹I) therapy?",
+      "options": [
+        "Radioactive iodine uptake is often reduced and variable",
+        "Radioactive iodine is uniformly curative due to avid uptake",
+        "Calcitonin replaces thyroglobulin because it arises from C cells",
+        "Lymphoma chemotherapy replaces surgery as first-line care"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The histology displays sheets of large oncocytes with abundant granular eosinophilic cytoplasm and prominent nucleoli—characteristic of oncocytic thyroid carcinoma (formerly Hürthle cell carcinoma, classified as a distinct entity in WHO 2022, requiring capsular or vascular invasion for malignancy). Step 2. Compared with classic PTC/FTC, oncocytic thyroid carcinoma often shows reduced or variable radioactive iodine uptake and can spread to cervical nodes or distant sites.",
+      "choice_rationales": [
+        "Correct. Oncocytic thyroid carcinoma (formerly Hürthle cell carcinoma) frequently exhibits reduced and variable radioiodine uptake.",
+        "Unlike well-differentiated PTC, oncocytic carcinoma frequently loses avid radioactive iodine (¹³¹I) uptake and is not uniformly cured by RAI.",
+        "Oncocytic carcinoma is follicular-derived rather than parafollicular C-cell–derived (medullary carcinoma).",
+        "Chemotherapy for lymphoma applies to primary thyroid lymphoma (MALT/DLBCL), not epithelial oncocytic carcinoma."
+      ],
+      "visual_clues": [
+        "Large polygonal oncocytes packed with abundant granular pink (eosinophilic) cytoplasm",
+        "Round nuclei with prominent central nucleoli",
+        "Classic morphology of oncocytic (formerly Hürthle cell) thyroid carcinoma"
+      ],
+      "visual_target": "Large granular eosinophilic oncocytes of oncocytic thyroid carcinoma",
+      "joint_panels": [],
+      "image": "assets/display/e18-oncocytic-thyroid-carcinoma-738f2cb6f8cd2904.webp",
+      "zoom_image": "assets/zoom/e18-oncocytic-thyroid-carcinoma-738f2cb6f8cd2904.webp",
+      "original_image": "assets/originals/738f2cb6f8cd2904.png",
+      "original_filename": "Oncocytic Thyroid Carcinoma - Histology.png",
+      "citations": [
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 11
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E18 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Oncocytic Thyroid Carcinoma (WHO 2022)",
+      "condition_overview": "Formerly Hürthle cell carcinoma; large granular eosinophilic oncocytes requiring capsular/vascular invasion for malignancy, with often reduced/variable radioiodine uptake."
+    },
+    {
+      "question_id": "q-e18-atc-giant-cell-braf",
+      "source_id": "s-6c6eec5803a541528655",
+      "source_group_id": "g-27d96c378304fc51bd7f",
+      "variant_id": "v-c453019114846871e485",
+      "collection": "E18",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Pathology Emergency & Molecular Testing",
+      "tested_concept": "Anaplastic thyroid carcinoma shows undifferentiated pleomorphic/giant/spindle cells with rapid airway invasion in older adults; requires urgent multidisciplinary care and immediate BRAF V600E testing for dabrafenib/trametinib",
+      "stem": "A 73-year-old man presents with a rapidly enlarging, rock-hard fixed anterior neck mass, hoarseness, and stridor. Biopsy shows the undifferentiated pleomorphic giant cells pictured. Which molecular test should be ordered urgently to guide targeted therapy?",
+      "options": [
+        "BRAF V600E mutation testing",
+        "Serum calcitonin and CEA",
+        "Anti-thyroglobulin antibody titer",
+        "PAX8::PPARG rearrangement panel"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Markedly pleomorphic, multinucleated giant and spindle cells in an older adult with a rapidly enlarging fixed neck mass and airway compromise define anaplastic thyroid carcinoma (ATC)—a true pathology and airway emergency. Step 2. Urgent multidisciplinary airway/oncology care and rapid BRAF V600E testing are mandatory because BRAF V600E–mutant advanced ATC can be treated rapidly with combined dabrafenib plus trametinib.",
+      "choice_rationales": [
+        "Correct. Urgent BRAF V600E testing is required in anaplastic thyroid carcinoma because BRAF V600E–positive advanced ATC responds to combined dabrafenib and trametinib.",
+        "Calcitonin and CEA are diagnostic and surveillance biomarkers for C-cell medullary thyroid carcinoma, not ATC.",
+        "Anti-thyroglobulin antibodies assist with thyroglobulin surveillance in differentiated thyroid cancer rather than urgent ATC targeted therapy.",
+        "PAX8::PPARG rearrangements are classic molecular drivers of follicular thyroid carcinoma rather than urgent targeted therapy for ATC."
+      ],
+      "visual_clues": [
+        "Bizarre, markedly pleomorphic multinucleated giant tumor cells",
+        "Undifferentiated high-grade background with atypical nuclei and loss of follicular architecture",
+        "Classic giant-cell/pleomorphic morphology of anaplastic thyroid carcinoma"
+      ],
+      "visual_target": "Undifferentiated pleomorphic giant cells of anaplastic thyroid carcinoma",
+      "joint_panels": [],
+      "image": "assets/display/e18-anaplastic-giant-cell-3d80c7c3249f76d6.webp",
+      "zoom_image": "assets/zoom/e18-anaplastic-giant-cell-3d80c7c3249f76d6.webp",
+      "original_image": "assets/originals/3d80c7c3249f76d6.png",
+      "original_filename": "Anaplastic Thyroid Carcinoma Giant Cell - Histology.png",
+      "citations": [
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 12
+        },
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 13
+        },
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 30
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E18 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Anaplastic Thyroid Carcinoma (ATC)",
+      "condition_overview": "Undifferentiated giant/spindle/pleomorphic tumor presenting as a rapidly growing fixed neck mass threatening the airway in older adults; requires urgent BRAF V600E testing (dabrafenib/trametinib)."
+    },
+    {
+      "question_id": "q-e18-mtc-amyloid-ret-testing",
+      "source_id": "s-c3669e49891475d67b49",
+      "source_group_id": "g-4434f9a43fd511aa18bb",
+      "variant_id": "v-407e0598bfcc4132b100",
+      "collection": "E18",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "morphology",
+      "question_type": "Histopathology, Stain & Genetics",
+      "tested_concept": "Medullary thyroid carcinoma shows C-cell nests with salt-and-pepper chromatin and Congo red–positive stromal amyloid (Deposit X); every newly diagnosed patient should be offered germline RET testing",
+      "stem": "A 45-year-old woman with a thyroid nodule and chronic watery diarrhea undergoes biopsy showing nests of neuroendocrine cells with stippled 'salt and pepper' chromatin and pink extracellular Deposit X (Congo red–positive). Which genetic test is recommended for every newly diagnosed patient with this tumor?",
+      "options": [
+        "Germline RET mutation testing",
+        "Somatic PAX8::PPARG fusion assay",
+        "Germline CDKN1B mutation testing",
+        "Somatic BRAF V600E testing"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Nests of neuroendocrine cells with 'salt and pepper' chromatin, Congo red–positive extracellular amyloid (Deposit X), and secretory diarrhea are diagnostic of medullary thyroid carcinoma (MTC) arising from calcitonin-producing parafollicular C cells. Step 2. Because hereditary MEN2 accounts for a substantial fraction of cases (and can be multifocal/bilateral), germline RET testing must be offered to every newly diagnosed MTC patient—even without a family history.",
+      "choice_rationales": [
+        "Correct. Every patient newly diagnosed with medullary thyroid carcinoma should be offered germline RET mutation testing to identify hereditary MEN2 and screen relatives.",
+        "PAX8::PPARG is a somatic driver in follicular thyroid carcinoma rather than C-cell medullary carcinoma.",
+        "CDKN1B causes MEN4 (parathyroid, pancreas, pituitary tumors) rather than hereditary medullary thyroid carcinoma.",
+        "BRAF V600E is a somatic driver of papillary and anaplastic thyroid carcinomas rather than hereditary MTC."
+      ],
+      "visual_clues": [
+        "Nests of tumor cells displaying neuroendocrine stippled 'salt and pepper' chromatin (inset)",
+        "Homogeneous pink extracellular stromal Deposit X (amyloid, Congo red–positive)",
+        "Classic microscopic triad of parafollicular C-cell medullary thyroid carcinoma"
+      ],
+      "visual_target": "Nests of neuroendocrine cells with salt-and-pepper chromatin and stromal amyloid (Deposit X) in MTC",
+      "joint_panels": [],
+      "image": "assets/display/e18-medullary-thyroid-carcinoma-74162b7d69746be5.webp",
+      "zoom_image": "assets/zoom/e18-medullary-thyroid-carcinoma-74162b7d69746be5.webp",
+      "original_image": "assets/originals/74162b7d69746be5.png",
+      "original_filename": "Medullary Thyroid Carcinoma - Histology.png",
+      "citations": [
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 14
+        },
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 15
+        },
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 16
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E18 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Medullary Thyroid Carcinoma (MTC)",
+      "condition_overview": "Parafollicular C-cell tumor with neuroendocrine nests, salt-and-pepper chromatin, Congo red amyloid, calcitonin/CEA markers, secretory diarrhea, and mandatory germline RET testing."
+    },
+    {
+      "question_id": "q-e18-primary-thyroid-lymphoma-ct",
+      "source_id": "s-821837e2f7881c62d512",
+      "source_group_id": "g-ccf77c2cb8509fd9361e",
+      "variant_id": "v-7c16b0b5fc5296990719",
+      "collection": "E18",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Differential Diagnosis & Imaging",
+      "tested_concept": "Primary thyroid lymphoma (usually B-cell MALT or DLBCL) presents as a rapidly enlarging neck mass compressing the trachea (key differential for ATC) and is strongly associated with Hashimoto thyroiditis",
+      "stem": "A 63-year-old woman with longstanding autoimmune hypothyroidism presents with a rapidly enlarging anterior neck mass and dyspnea. Axial neck CT shows massive bilateral thyroid enlargement encircling the trachea. Which preexisting thyroid disorder is strongly associated with this key non-epithelial mimic of anaplastic carcinoma?",
+      "options": [
+        "Hashimoto thyroiditis",
+        "Simple iodine-deficient colloid goiter",
+        "Subacute De Quervain thyroiditis",
+        "Autonomous toxic thyroid adenoma"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. A rapidly enlarging thyroid mass causing tracheal compression, dysphagia, or stridor in an older adult raises concern for anaplastic thyroid carcinoma, with primary thyroid lymphoma (usually B-cell MALT lymphoma or DLBCL) as the crucial alternative diagnosis requiring adequate biopsy to guide lymphoma-specific therapy. Step 2. Primary thyroid lymphoma is strongly associated with preexisting Hashimoto thyroiditis.",
+      "choice_rationales": [
+        "Correct. Primary thyroid lymphoma (MALT or DLBCL) is strongly associated with Hashimoto thyroiditis and must be differentiated from ATC by adequate tissue biopsy.",
+        "Simple colloid goiter is caused by iodine deficiency/TSH stimulation and is not the classic precursor to primary thyroid lymphoma.",
+        "De Quervain thyroiditis is a self-limited post-viral granulomatous inflammation rather than a precursor to B-cell lymphoma.",
+        "Autonomous toxic adenomas are benign hyperfunctioning follicular lesions unrelated to primary thyroid lymphoma."
+      ],
+      "visual_clues": [
+        "Massive symmetric bilateral enlargement of both thyroid lobes on axial neck CT",
+        "Circumferential encirclement and narrowing of the central airway (trachea)",
+        "Classic imaging mimic of anaplastic carcinoma seen in primary thyroid lymphoma"
+      ],
+      "visual_target": "Massive bilateral thyroid mass compressing the trachea in primary thyroid lymphoma",
+      "joint_panels": [],
+      "image": "assets/display/e18-thyroid-lymphoma-ct-3997d5308ffbafc2.webp",
+      "zoom_image": "assets/zoom/e18-thyroid-lymphoma-ct-3997d5308ffbafc2.webp",
+      "original_image": "assets/originals/3997d5308ffbafc2.png",
+      "original_filename": "Primary Thyroid Lymphoma Tracheal Compression - CT.png",
+      "citations": [
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 7
+        },
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 13
+        },
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 17
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E18 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Primary Thyroid Lymphoma (MALT / DLBCL)",
+      "condition_overview": "Rapidly enlarging compressive thyroid mass mimicking ATC; strongly associated with Hashimoto thyroiditis, usually B-cell MALT or DLBCL, and requires adequate biopsy for lymphoma therapy."
+    },
+    {
+      "question_id": "q-e18-molecular-drivers-matching",
+      "source_id": "s-35b6a2ca96cd8848d656",
+      "source_group_id": "g-0e7ef86987afe35b00ba",
+      "variant_id": "v-425d5fd2c64c6f3f0bcb",
+      "collection": "E18",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "matching",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Molecular Genetics Mapping",
+      "tested_concept": "Thyroid neoplasm molecular drivers: Tumor A = PTC (BRAF V600E, RET/NTRK fusions), Tumor B = FTC (RAS-like, PAX8::PPARG, PI3K), Tumor C = ATC (TP53, TERT), Tumor D = MTC (activating RET)",
+      "stem": "In this molecular driver map of thyroid neoplasms, which pairing correctly identifies Tumor B and Tumor C?",
+      "options": [
+        "Tumor B: follicular thyroid carcinoma; Tumor C: anaplastic thyroid carcinoma",
+        "Tumor B: papillary thyroid carcinoma; Tumor C: medullary thyroid carcinoma",
+        "Tumor B: medullary thyroid carcinoma; Tumor C: follicular thyroid carcinoma",
+        "Tumor B: anaplastic thyroid carcinoma; Tumor C: papillary thyroid carcinoma"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Tumor A displays BRAF V600E and RET/NTRK fusions (papillary thyroid carcinoma), whereas Tumor B shows RAS-like changes, PAX8::PPARG rearrangements, and PI3K signaling (follicular thyroid carcinoma). Step 2. Tumor C acquires TP53 and TERT alterations during high-grade progression (anaplastic thyroid carcinoma), and Tumor D is driven by somatic or germline activating RET variants (medullary thyroid carcinoma).",
+      "choice_rationales": [
+        "Correct. Tumor B (RAS-like, PAX8::PPARG, PI3K) is follicular thyroid carcinoma (FTC), and Tumor C (TP53 and TERT progression alterations) is anaplastic thyroid carcinoma (ATC).",
+        "PTC corresponds to Tumor A (BRAF V600E, RET/NTRK fusions) and MTC corresponds to Tumor D (activating RET variants).",
+        "MTC is Tumor D (activating RET) and FTC is Tumor B (RAS-like, PAX8::PPARG).",
+        "ATC is Tumor C (TP53/TERT) and PTC is Tumor A (BRAF V600E, RET/NTRK fusions)."
+      ],
+      "visual_clues": [
+        "Tumor A lists BRAF V600E and RET/NTRK fusions (PTC)",
+        "Tumor B lists RAS-like changes, PAX8::PPARG, and PI3K signaling (FTC)",
+        "Tumor C lists TP53 and TERT alterations in disease progression (ATC)"
+      ],
+      "visual_target": "Matching FTC (Tumor B) and ATC (Tumor C) to their defining molecular drivers",
+      "joint_panels": [],
+      "image": "assets/display/e18-molecular-drivers-4f9720cf4682e83d.webp",
+      "zoom_image": "assets/zoom/e18-molecular-drivers-4f9720cf4682e83d.webp",
+      "original_image": "assets/originals/4f9720cf4682e83d.png",
+      "original_filename": "Molecular Drivers in Thyroid Neoplasm - Diagram.png",
+      "citations": [
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 8
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E18 RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Molecular Drivers of Thyroid Neoplasms",
+      "condition_overview": "PTC: BRAF V600E, RET/NTRK fusions; FTC: RAS, PAX8::PPARG, PI3K; ATC: TP53, TERT progression; MTC: somatic/germline activating RET variants."
+    },
+    {
+      "question_id": "q-e18-childhood-radiation-ptc",
+      "source_group_id": "g-9042375c39752849abb1",
+      "collection": "E18",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Risk Factors & Oncogenesis",
+      "tested_concept": "Childhood ionizing radiation exposure (e.g., therapeutic head/neck irradiation) produces DNA injury and oncogenic rearrangements, specifically increasing papillary thyroid carcinoma risk",
+      "stem": "A 33-year-old man who received therapeutic head-and-neck ionizing radiation at age 7 for childhood lymphoma presents with a firm thyroid nodule. Exposure to childhood radiation most strongly increases his risk for which malignancy?",
+      "options": [
+        "Papillary thyroid carcinoma via oncogenic rearrangements",
+        "Medullary thyroid carcinoma via germline RET mutation",
+        "Primary thyroid MALT lymphoma via Epstein–Barr virus",
+        "Parathyroid carcinoma via CDC73 promoter methylation"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Childhood ionizing radiation exposure (such as therapeutic head/neck irradiation) is a major clinical risk factor that must be asked about during thyroid nodule evaluation; risk increases with younger age at exposure and dose. Step 2. Ionizing radiation induces DNA injury and oncogenic rearrangements that specifically elevate the risk of papillary thyroid carcinoma (PTC).",
+      "choice_rationales": [
+        "Correct. Childhood ionizing radiation induces DNA breaks and oncogenic rearrangements that strongly increase the risk of papillary thyroid carcinoma.",
+        "Hereditary medullary thyroid carcinoma is driven by inherited germline RET mutations rather than childhood radiation.",
+        "Primary thyroid lymphoma is strongly associated with Hashimoto thyroiditis rather than childhood head/neck irradiation.",
+        "Parathyroid carcinoma is linked to CDC73/parafibromin inactivation rather than childhood ionizing radiation."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 6
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E18 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Radiation Exposure & Papillary Thyroid Carcinoma",
+      "condition_overview": "Childhood ionizing head/neck irradiation causes DNA injury and oncogenic rearrangements that significantly increase papillary thyroid carcinoma risk."
+    },
+    {
+      "question_id": "q-e18-mtc-no-rai-pheo-screen",
+      "source_group_id": "g-51964bc49111376d67f7",
+      "collection": "E18",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Cell of Origin & Preoperative Safety",
+      "tested_concept": "MTC arises from parafollicular C cells (so it does NOT concentrate radioactive iodine), and preoperative MEN2 evaluation must rule out pheochromocytoma (metanephrines) before thyroid surgery",
+      "stem": "A 38-year-old man is newly diagnosed with medullary thyroid carcinoma. Why is radioactive iodine (¹³¹I) ineffective for his tumor, and which preoperative test is essential before thyroidectomy?",
+      "options": [
+        "C cells do not trap iodine; screen plasma/urine metanephrines for pheochromocytoma",
+        "C cells degrade ¹³¹I rapidly; measure serum thyroglobulin to stage metastases",
+        "C cells lack TSH receptors; administer Lugol's iodine to prevent thyroid storm",
+        "C cells overexpress BRAF V600E; start dabrafenib prior to neck ultrasound"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Medullary thyroid carcinoma arises from neuroendocrine parafollicular C cells rather than follicular epithelial cells, so it does not express the sodium–iodide symporter and cannot concentrate radioactive iodine (¹³¹I). Step 2. Because MTC may be the presenting feature of MEN2, preoperative biochemical screening (metanephrines) to exclude pheochromocytoma is essential before surgery to prevent intraoperative hypertensive crisis.",
+      "choice_rationales": [
+        "Correct. Parafollicular C cells do not take up iodine (making ¹³¹I ineffective), and pheochromocytoma must be excluded via metanephrines prior to surgery in potential MEN2.",
+        "Thyroglobulin reflects follicular-derived thyroid tissue (PTC/FTC), whereas MTC is followed with calcitonin and CEA.",
+        "Lugol's iodine is used in hyperthyroid Graves disease before surgery, not for ruling out MEN2 pheochromocytoma in MTC.",
+        "BRAF V600E and dabrafenib apply to advanced anaplastic thyroid carcinoma rather than C-cell MTC."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 4
+        },
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 14
+        },
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics Tran.pdf",
+          "page": 5
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E18 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "MTC — Cell of Origin & Preoperative MEN2 Safety",
+      "condition_overview": "C-cell MTC does not trap ¹³¹I, is monitored via calcitonin/CEA, and requires germline RET testing plus preoperative pheochromocytoma screening (metanephrines)."
+    },
+    {
+      "question_id": "q-e18-thyroglobulin-surveillance-dtc",
+      "source_group_id": "g-00707cbdd6b2856d1d02",
+      "collection": "E18",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Postoperative Biomarker Surveillance",
+      "tested_concept": "Serial serum thyroglobulin (Tg) plus anti-Tg antibodies monitor treated differentiated thyroid cancer (PTC/FTC), whereas MTC is monitored with calcitonin and CEA",
+      "stem": "A 44-year-old woman completed total thyroidectomy and radioactive iodine ablation for papillary thyroid carcinoma. Which paired blood tests are used for ongoing postoperative recurrence surveillance?",
+      "options": [
+        "Serial serum thyroglobulin (Tg) plus anti-thyroglobulin antibodies",
+        "Serial serum calcitonin plus carcinoembryonic antigen (CEA)",
+        "Serial anti-TSH receptor antibodies plus free T₃",
+        "Serial serum procalcitonin plus intact parathyroid hormone"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Thyroglobulin (Tg) is produced exclusively by follicular-derived thyroid tissue, making serial Tg measurements (interpreted alongside TSH and prior radioiodine) the cornerstone of surveillance in treated differentiated thyroid cancer (PTC/FTC). Step 2. Anti-thyroglobulin antibodies must be measured concurrently because they interfere with Tg assays; rising Tg suggests possible persistence or recurrence, whereas MTC is monitored with calcitonin and CEA.",
+      "choice_rationales": [
+        "Correct. Treated differentiated thyroid cancer (PTC/FTC) is monitored with serial serum thyroglobulin plus anti-Tg antibodies.",
+        "Calcitonin and CEA are the postoperative surveillance markers for C-cell medullary thyroid carcinoma, not follicular-derived PTC.",
+        "TSH-receptor antibodies (TRAb) diagnose and track autoimmune Graves disease rather than PTC recurrence.",
+        "Procalcitonin marks bacterial infection and PTH monitors postoperative hypoparathyroidism rather than PTC recurrence."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 23
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E18 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Thyroglobulin Surveillance in Differentiated Thyroid Cancer",
+      "condition_overview": "Serial thyroglobulin (Tg) paired with anti-Tg antibodies monitors follicular-derived differentiated thyroid cancer (PTC/FTC) after treatment; MTC uses calcitonin and CEA."
+    },
+    {
+      "question_id": "q-e18-ultrasound-suspicious-features",
+      "source_group_id": "g-a809b02149dd68c898ba",
+      "collection": "E18",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "except",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Thyroid Nodule Risk Stratification",
+      "tested_concept": "High-resolution ultrasound is first-line imaging for thyroid nodules; suspicious features include irregular margins, punctate echogenic foci, taller-than-wide shape, and abnormal cervical nodes, whereas nodule count alone does not determine malignancy risk",
+      "stem": "High-resolution neck ultrasound is the first-line imaging test to stratify thyroid nodules for FNA biopsy. All of the following are high-risk clinical or sonographic features EXCEPT:",
+      "options": [
+        "Irregular margins and taller-than-wide nodule shape",
+        "Punctate echogenic foci with abnormal cervical lymph nodes",
+        "Hard, fixed nodule accompanied by persistent hoarseness",
+        "Multiple nodules alone confirming a benign thyroid gland"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Suspicious ultrasound and clinical features guiding FNA include irregular margins, punctate echogenic foci, taller-than-wide orientation, abnormal cervical lymph nodes, hard/fixed consistency, hoarseness, childhood irradiation, or hereditary history. Step 2. Both solitary and multinodular glands can harbor carcinoma—nodule count alone does not determine malignancy risk, so each nodule must be assessed individually.",
+      "choice_rationales": [
+        "Irregular margins and taller-than-wide shape are classic suspicious ultrasound features prompting FNA.",
+        "Punctate echogenic foci (microcalcifications) and abnormal cervical lymph nodes raise malignancy suspicion.",
+        "A hard, fixed nodule with persistent hoarseness is a clinical red flag for locally invasive thyroid cancer.",
+        "Correct. Nodule count alone does not establish benignity or malignancy; both solitary and multinodular glands can harbor carcinoma and require individual nodule evaluation."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 3
+        },
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 7
+        },
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 20
+        },
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 24
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E18 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Thyroid Nodule Ultrasound & Risk Assessment",
+      "condition_overview": "High-resolution ultrasound is first-line imaging; assess irregular margins, punctate foci, taller-than-wide shape, and cervical nodes individually regardless of nodule count."
+    },
+    {
+      "question_id": "q-e18-targeted-therapy-matching",
+      "source_group_id": "g-20bc9e89128485ba940f",
+      "collection": "E18",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Precision Oncology",
+      "tested_concept": "Targeted therapy matches driver mutation: BRAF V600E advanced ATC → dabrafenib + trametinib; NTRK-fusion thyroid cancer → larotrectinib or entrectinib; RET-mutant MTC/RET-fusion → selective RET inhibitor",
+      "stem": "Molecular profiling of a refractory metastatic thyroid carcinoma identifies an NTRK gene fusion. Which targeted agent is specifically matched to this oncogenic driver?",
+      "options": [
+        "Larotrectinib or entrectinib",
+        "Combined dabrafenib and trametinib",
+        "High-dose potassium iodide solution",
+        "Oral methimazole monotherapy"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. While most localized PTC and FTC do not require systemic targeted therapy, advanced or refractory thyroid cancers are matched to kinase inhibitors based on molecular drivers along the RTK → RAS → BRAF → MEK → ERK pathway. Step 2. NTRK-fusion thyroid cancers are treated with selective TRK inhibitors (larotrectinib or entrectinib), whereas BRAF V600E advanced ATC uses combined dabrafenib/trametinib and RET-altered cancers use selective RET inhibitors.",
+      "choice_rationales": [
+        "Correct. Larotrectinib and entrectinib are targeted TRK inhibitors matched specifically to NTRK-fusion thyroid cancers.",
+        "Combined dabrafenib (BRAF inhibitor) and trametinib (MEK inhibitor) is matched to BRAF V600E–mutant advanced anaplastic thyroid carcinoma.",
+        "Potassium iodide blocks thyroid hormone proteolysis in thyrotoxicosis rather than treating NTRK-fusion malignancy.",
+        "Methimazole inhibits thyroid peroxidase for hyperthyroidism and has no antineoplastic activity against NTRK-fusion carcinoma."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 29
+        },
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 30
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E18 RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Targeted Therapy in Advanced Thyroid Cancer",
+      "condition_overview": "Match therapy to driver: BRAF V600E advanced ATC → dabrafenib/trametinib; NTRK fusion → larotrectinib/entrectinib; RET-mutant MTC/fusion → selective RET inhibitor."
     }
   ],
   "cases": [],

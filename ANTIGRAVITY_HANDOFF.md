@@ -125,6 +125,7 @@ Endo Quiz App/
 - Every entry in `cases[]` (`{ case_id, lecture, title, question_ids }`) must contain at least 2 `question_ids` (`validate_bank.py` enforces `>= 2`).
 - Every question belonging to a case must include `case_id`, `scenario`, `lead_in`, and `stem` (set `stem = lead_in`).
 - Keep questions for the same `case_id` contiguous in `question-bank.json` in the exact order listed in `cases[].question_ids`.
+- **Immediate non-spoiler Learn-mode feedback:** In Learn mode (both dedicated Clinical Cases and Combined Practice), reveal `explanation` and `choice_rationales` immediately after locking each case question (`reveal = canReveal(s, it)`), and write every case item's `explanation`, `choice_rationales`, `condition_overview`, and `visual_clues` so they explain each choice thoroughly without giving away later questions in the same case or session.
 
 ### 4.4 Option-Length Parity & Typography
 

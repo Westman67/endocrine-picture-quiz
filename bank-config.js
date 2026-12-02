@@ -14,7 +14,7 @@ export const BANKS = Object.fromEntries(BANK_OPTIONS.map(({ id, label, href }) =
     eyebrow: `Endocrine · ${label}`,
     description: id === 'physiology'
         ? 'Practice E1–E4, E7–E10, E13, E14, and E16 lectures plus EX RxBricks (EX.1–EX.5, EX.7, EX.11) covering embryology, histology, hormone physiology, receptor signaling, hypothalamic-pituitary axes, posterior pituitary water balance, thyroid physiology, PTH/calcium/vitamin D/CaSR/FHH, appetite control, GH/prolactin, E9 mini-case review, and E13 Quiz 1 review.'
-        : 'Practice E5 pituitary pathology, E12 thyroid pathology (Graves, Hashimoto, thyroiditis, goiter), and E17 parathyroid pathology & MEN syndromes plus EX RxBricks (EX.4–EX.6, EX.8, EX.9, EX.12).',
+        : 'Practice E5 pituitary pathology, E12 non-neoplastic thyroid pathology, E17 parathyroid pathology & MEN syndromes, and E18 thyroid neoplasms & molecular genetics plus EX RxBricks (EX.4–EX.6, EX.8, EX.9, EX.12).',
     footer: `Endocrine · ${label} · Local picture quiz`,
     homeUrl: href,
 }]));

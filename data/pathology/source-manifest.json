@@ -2304,6 +2304,349 @@
           }
         }
       ]
+    },
+    {
+      "asset_id": "a-74876d81c0235d5bbc0f4b7ba21556cf418605b0629c4c881c61b4e6921a6efa",
+      "source_id": "s-2a989314f71e09aef4cf",
+      "source_group_id": "g-f4dce7fe9eba3f9b102e",
+      "lecture_id": "E18",
+      "relative_path": "E18/Papillary Thyroid Carcinoma High Power Inset - Histology.png",
+      "sha256": "74876d81c0235d5bbc0f4b7ba21556cf418605b0629c4c881c61b4e6921a6efa",
+      "dimensions": [
+        535,
+        872
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E18 lecture original and quiz-safe derivative.",
+      "tested_concept": "Papillary thyroid carcinoma defining nuclear features: optically clear nuclei, grooves, pseudoinclusions; lymphatic spread to cervical nodes",
+      "original_asset": "assets/originals/74876d81c0235d5b.png",
+      "display_asset": "assets/display/e18-ptc-optically-clear-nuclei-74876d81c0235d5b.webp",
+      "source_origin": "lecture",
+      "source_collection": "E18 Lecture RLS",
+      "source_citation": {
+        "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+        "page": 9
+      },
+      "source_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "current_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E18 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-ccfb909e766c86d7dd7d",
+          "asset": "assets/display/e18-ptc-optically-clear-nuclei-74876d81c0235d5b.webp",
+          "zoom_asset": "assets/zoom/e18-ptc-optically-clear-nuclei-74876d81c0235d5b.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              535,
+              872
+            ],
+            "output_dimensions": [
+              535,
+              872
+            ],
+            "reason": "Unmasked quiz-safe high-power histology showing optically clear PTC nuclei (zero text present)."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-cfa2d7e9a56c137cec54eef53ae384b6bf253c1fc90a57b6932564dc03a91d9e",
+      "source_id": "s-30744da1ffc74dfd02f6",
+      "source_group_id": "g-a07d327442d4a27aef50",
+      "lecture_id": "E18",
+      "relative_path": "E18/Follicular Thyroid Carcinoma Vascular Invasion - Histology.png",
+      "sha256": "cfa2d7e9a56c137cec54eef53ae384b6bf253c1fc90a57b6932564dc03a91d9e",
+      "dimensions": [
+        1593,
+        1383
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E18 lecture original and quiz-safe derivative.",
+      "tested_concept": "Follicular thyroid carcinoma: capsular/vascular invasion establishes malignancy (cannot be diagnosed by FNA alone); hematogenous spread to bone/lung",
+      "original_asset": "assets/originals/cfa2d7e9a56c137c.png",
+      "display_asset": "assets/display/e18-ftc-vascular-invasion-cfa2d7e9a56c137c.webp",
+      "source_origin": "lecture",
+      "source_collection": "E18 Lecture RLS",
+      "source_citation": {
+        "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+        "page": 10
+      },
+      "source_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "current_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E18 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-7785be13a7e4edd56579",
+          "asset": "assets/display/e18-ftc-vascular-invasion-cfa2d7e9a56c137c.webp",
+          "zoom_asset": "assets/zoom/e18-ftc-vascular-invasion-cfa2d7e9a56c137c.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1593,
+              1383
+            ],
+            "output_dimensions": [
+              1300,
+              1129
+            ],
+            "reason": "Quiz-safe derivative replacing top-right diagnosis box with neutral Thyroid Neoplasm callout while preserving capsule and vascular invasion arrows."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-738f2cb6f8cd2904f53523551c24a80cbe2bd3754fdaeda35fbb9a6b62114ea9",
+      "source_id": "s-627545d29c5297eb18b5",
+      "source_group_id": "g-98b82ba433aaff8f31d7",
+      "lecture_id": "E18",
+      "relative_path": "E18/Oncocytic Thyroid Carcinoma - Histology.png",
+      "sha256": "738f2cb6f8cd2904f53523551c24a80cbe2bd3754fdaeda35fbb9a6b62114ea9",
+      "dimensions": [
+        1623,
+        1157
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E18 lecture original and quiz-safe derivative.",
+      "tested_concept": "Oncocytic thyroid carcinoma (formerly Hürthle cell carcinoma): large granular eosinophilic oncocytes, capsular/vascular invasion, reduced/variable RAI uptake",
+      "original_asset": "assets/originals/738f2cb6f8cd2904.png",
+      "display_asset": "assets/display/e18-oncocytic-thyroid-carcinoma-738f2cb6f8cd2904.webp",
+      "source_origin": "lecture",
+      "source_collection": "E18 Lecture RLS",
+      "source_citation": {
+        "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+        "page": 11
+      },
+      "source_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "current_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E18 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-781e3290bedcc6946b96",
+          "asset": "assets/display/e18-oncocytic-thyroid-carcinoma-738f2cb6f8cd2904.webp",
+          "zoom_asset": "assets/zoom/e18-oncocytic-thyroid-carcinoma-738f2cb6f8cd2904.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1623,
+              1157
+            ],
+            "output_dimensions": [
+              1300,
+              927
+            ],
+            "reason": "Unmasked quiz-safe histology showing large oncocytes with granular eosinophilic cytoplasm."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-3d80c7c3249f76d6af2c330e7180af9c0ec1d4b03784c6e2ff9a142473d90bc8",
+      "source_id": "s-6c6eec5803a541528655",
+      "source_group_id": "g-27d96c378304fc51bd7f",
+      "lecture_id": "E18",
+      "relative_path": "E18/Anaplastic Thyroid Carcinoma Giant Cell - Histology.png",
+      "sha256": "3d80c7c3249f76d6af2c330e7180af9c0ec1d4b03784c6e2ff9a142473d90bc8",
+      "dimensions": [
+        1623,
+        1221
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E18 lecture original and quiz-safe derivative.",
+      "tested_concept": "Anaplastic thyroid carcinoma: undifferentiated giant/spindle/pleomorphic cells, airway emergency, urgent BRAF V600E testing",
+      "original_asset": "assets/originals/3d80c7c3249f76d6.png",
+      "display_asset": "assets/display/e18-anaplastic-giant-cell-3d80c7c3249f76d6.webp",
+      "source_origin": "lecture",
+      "source_collection": "E18 Lecture RLS",
+      "source_citation": {
+        "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+        "page": 12
+      },
+      "source_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "current_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E18 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-c453019114846871e485",
+          "asset": "assets/display/e18-anaplastic-giant-cell-3d80c7c3249f76d6.webp",
+          "zoom_asset": "assets/zoom/e18-anaplastic-giant-cell-3d80c7c3249f76d6.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1623,
+              1221
+            ],
+            "output_dimensions": [
+              1300,
+              686
+            ],
+            "reason": "Quiz-safe crop removing top diagnosis header and bottom watermark while preserving giant pleomorphic tumor cells."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-74162b7d69746be5e87c3de2565e69db23b5fa3bf46c31bb5dbab2672c3cbcc2",
+      "source_id": "s-c3669e49891475d67b49",
+      "source_group_id": "g-4434f9a43fd511aa18bb",
+      "lecture_id": "E18",
+      "relative_path": "E18/Medullary Thyroid Carcinoma - Histology.png",
+      "sha256": "74162b7d69746be5e87c3de2565e69db23b5fa3bf46c31bb5dbab2672c3cbcc2",
+      "dimensions": [
+        1623,
+        1242
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E18 lecture original and quiz-safe derivative.",
+      "tested_concept": "Medullary thyroid carcinoma: C-cell nests, salt-and-pepper chromatin, Congo red stromal amyloid, calcitonin/CEA, universal germline RET testing",
+      "original_asset": "assets/originals/74162b7d69746be5.png",
+      "display_asset": "assets/display/e18-medullary-thyroid-carcinoma-74162b7d69746be5.webp",
+      "source_origin": "lecture",
+      "source_collection": "E18 Lecture RLS",
+      "source_citation": {
+        "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+        "page": 14
+      },
+      "source_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "current_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E18 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-407e0598bfcc4132b100",
+          "asset": "assets/display/e18-medullary-thyroid-carcinoma-74162b7d69746be5.webp",
+          "zoom_asset": "assets/zoom/e18-medullary-thyroid-carcinoma-74162b7d69746be5.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1623,
+              1242
+            ],
+            "output_dimensions": [
+              1300,
+              995
+            ],
+            "reason": "Quiz-safe derivative replacing diagnosis header and Amyloid deposition label with neutral callouts."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-3997d5308ffbafc264a111972dec659231652cc6eb01cea8ea2da4f84efe3ff0",
+      "source_id": "s-821837e2f7881c62d512",
+      "source_group_id": "g-ccf77c2cb8509fd9361e",
+      "lecture_id": "E18",
+      "relative_path": "E18/Primary Thyroid Lymphoma Tracheal Compression - CT.png",
+      "sha256": "3997d5308ffbafc264a111972dec659231652cc6eb01cea8ea2da4f84efe3ff0",
+      "dimensions": [
+        716,
+        616
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E18 lecture original and quiz-safe derivative.",
+      "tested_concept": "Primary thyroid lymphoma (MALT/DLBCL): rapidly enlarging neck mass compressing trachea strongly associated with Hashimoto thyroiditis",
+      "original_asset": "assets/originals/3997d5308ffbafc2.png",
+      "display_asset": "assets/display/e18-thyroid-lymphoma-ct-3997d5308ffbafc2.webp",
+      "source_origin": "lecture",
+      "source_collection": "E18 Lecture RLS",
+      "source_citation": {
+        "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+        "page": 17
+      },
+      "source_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "current_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E18 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-7c16b0b5fc5296990719",
+          "asset": "assets/display/e18-thyroid-lymphoma-ct-3997d5308ffbafc2.webp",
+          "zoom_asset": "assets/zoom/e18-thyroid-lymphoma-ct-3997d5308ffbafc2.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              716,
+              616
+            ],
+            "output_dimensions": [
+              716,
+              616
+            ],
+            "reason": "Unmasked quiz-safe axial neck CT showing bilateral thyroid mass compressing the trachea."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-4f9720cf4682e83d085cb6e97d5341ba17314791d452e7531a6bd254b0a480ce",
+      "source_id": "s-35b6a2ca96cd8848d656",
+      "source_group_id": "g-0e7ef86987afe35b00ba",
+      "lecture_id": "E18",
+      "relative_path": "E18/Molecular Drivers in Thyroid Neoplasm - Diagram.png",
+      "sha256": "4f9720cf4682e83d085cb6e97d5341ba17314791d452e7531a6bd254b0a480ce",
+      "dimensions": [
+        3285,
+        1434
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E18 lecture original and quiz-safe derivative.",
+      "tested_concept": "Molecular drivers across thyroid neoplasms: PTC (BRAF V600E, RET/NTRK), FTC (RAS, PAX8::PPARG), ATC (TP53/TERT), MTC (activating RET)",
+      "original_asset": "assets/originals/4f9720cf4682e83d.png",
+      "display_asset": "assets/display/e18-molecular-drivers-4f9720cf4682e83d.webp",
+      "source_origin": "lecture",
+      "source_collection": "E18 Lecture RLS",
+      "source_citation": {
+        "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+        "page": 8
+      },
+      "source_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "current_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E18 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-425d5fd2c64c6f3f0bcb",
+          "asset": "assets/display/e18-molecular-drivers-4f9720cf4682e83d.webp",
+          "zoom_asset": "assets/zoom/e18-molecular-drivers-4f9720cf4682e83d.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              3285,
+              1434
+            ],
+            "output_dimensions": [
+              1300,
+              568
+            ],
+            "reason": "Quiz-safe derivative replacing PTC, FTC, ATC, and MTC badges with neutral Tumor A–D callouts."
+          }
+        }
+      ]
     }
   ]
 }
