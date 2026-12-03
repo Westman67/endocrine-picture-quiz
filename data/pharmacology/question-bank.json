@@ -2461,6 +2461,648 @@
       "case_context": null,
       "condition_name": "Adjunctive Agents in Severe Hyperthyroidism (Ipodate, Steroids, Acetaminophen)",
       "condition_overview": "Severe hyperthyroidism adjuncts: ipodate (off-label T₄→T₃ deiodinase block), glucocorticoids (adrenal insufficiency & GO), acetaminophen (fever), and β-blockers/CCBs (rate control)."
+    },
+    {
+      "question_id": "q-e19-bisphosphonate-fpps-mechanism",
+      "source_id": "s-064f23d45950b9ca0036",
+      "source_group_id": "g-a615d4d0a8603cf749d0",
+      "variant_id": "v-51241d11c120f55fb247",
+      "collection": "E19",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Molecular Pharmacology",
+      "tested_concept": "Nitrogen-containing bisphosphonates (alendronate, risedronate, tiludronate, ibandronate, zoledronate) inhibit osteoclast farnesyl pyrophosphate synthase (FPPS), blocking protein prenylation and inducing osteoclast apoptosis",
+      "stem": "In this osteoclast pathway, nitrogen-containing bisphosphonates (such as alendronate, risedronate, ibandronate, and zoledronate) are endocytosed from bone and inhibit Enzyme X to impair protein prenylation and trigger osteoclast apoptosis. Which enzyme is Enzyme X?",
+      "options": [
+        "Farnesyl pyrophosphate synthase (FPPS)",
+        "HMG-CoA reductase",
+        "Bone-specific alkaline phosphatase",
+        "Renal 1α-hydroxylase"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Nitrogen-containing bisphosphonates incorporate into mineralized bone hydroxyapatite and enter resorbing osteoclasts by endocytosis. Step 2. Inside osteoclasts, they inhibit farnesyl pyrophosphate synthase (FPPS, Enzyme X) in the mevalonate pathway, blocking geranylgeranyl/farnesyl pyrophosphate synthesis and protein prenylation, which decreases osteoclast survival and resorptive activity.",
+      "choice_rationales": [
+        "Correct. Nitrogen-containing bisphosphonates inhibit farnesyl pyrophosphate synthase (FPPS), blocking protein prenylation and inducing osteoclast apoptosis.",
+        "HMG-CoA reductase acts upstream converting HMG-CoA to mevalonic acid (inhibited by statins), not at the geranyl/farnesyl pyrophosphate steps.",
+        "Bone-specific alkaline phosphatase is an osteoblast product serving as a biochemical indicator of bone formation rather than a bisphosphonate target.",
+        "Renal 1α-hydroxylase activates 25(OH)D₃ to 1,25(OH)₂D₃ in the kidney rather than mediating osteoclast protein prenylation."
+      ],
+      "visual_clues": [
+        "Enzyme X sits downstream of mevalonic acid blocking conversion to geranyl and farnesyl pyrophosphate",
+        "Inhibition blocks downstream protein prenylation and cholesterol synthesis",
+        "Panel B shows bisphosphonate endocytosis from bone inducing osteoclast apoptosis"
+      ],
+      "visual_target": "Farnesyl pyrophosphate synthase (FPPS, Enzyme X) inhibited by nitrogen-containing bisphosphonates",
+      "joint_panels": [],
+      "image": "assets/display/e19-bisphosphonate-fpps-3865e7374b704fc0.webp",
+      "zoom_image": "assets/zoom/e19-bisphosphonate-fpps-3865e7374b704fc0.webp",
+      "original_image": "assets/originals/3865e7374b704fc0.png",
+      "original_filename": "Bisphosphonate Inhibition of Farnesyl Pyrophosphate Synthase - Diagram.png",
+      "citations": [
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 13
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E19 Dr. Powers RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Nitrogen-Containing Bisphosphonates — FPPS Inhibition",
+      "condition_overview": "Nitrogen bisphosphonates (alendronate, risedronate, ibandronate, zoledronate) enter osteoclasts and inhibit FPPS, blocking protein prenylation and triggering osteoclast apoptosis."
+    },
+    {
+      "question_id": "q-e19-onj-prevention-timing",
+      "source_id": "s-f4cfcc150ebd108f11e7",
+      "source_group_id": "g-65e49a1098faeb9b13bb",
+      "variant_id": "v-eaf7273687e5813c1858",
+      "collection": "E19",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Adverse Effect Recognition & Prevention",
+      "tested_concept": "Osteonecrosis of the jaw (ONJ) is associated with bisphosphonates, denosumab, and cancer antiresorptive/anti-angiogenic therapy; tooth extractions should be completed 3–6 months before starting bisphosphonates",
+      "stem": "A 69-year-old woman taking a nitrogen-containing bisphosphonate develops the exposed necrotic jaw lesion shown following a recent dental extraction. Which preventive measure reduces the risk of this complication when initiating bisphosphonate therapy?",
+      "options": [
+        "Complete necessary tooth extractions 3–6 months before starting therapy",
+        "Switch from oral alendronate to high-dose cancer intravenous antiresorptives",
+        "Co-administer chronic high-dose systemic glucocorticoids during dental surgery",
+        "Take oral bisphosphonates immediately with a calcium-rich meal"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The photograph shows osteonecrosis of the jaw (ONJ) near a tooth extraction site—a rare adverse effect linked to bisphosphonates, denosumab, anti-angiogenic cancer agents, and immunosuppressants (highest risk in cancer antiresorptive therapy). Step 2. Because tooth extractions and dental surgery are independent risk factors requiring bone healing, patients should complete necessary dental extractions 3–6 months before starting bisphosphonate therapy.",
+      "choice_rationales": [
+        "Correct. Performing needed tooth extractions or dental surgery 3–6 months prior to starting bisphosphonate therapy allows bone healing and reduces ONJ risk.",
+        "Patients receiving high-dose antiresorptive therapy for cancer carry the highest risk of developing ONJ.",
+        "Systemic glucocorticoids and immunosuppressants increase rather than decrease the risk of ONJ.",
+        "Food blocks oral bisphosphonate absorption (must be taken on an empty stomach with no food for 30 min) and does not prevent ONJ."
+      ],
+      "visual_clues": [
+        "Non-healing mucosal defect with exposed necrotic alveolar bone at a recent tooth extraction site",
+        "Classic clinical presentation of antiresorptive-associated osteonecrosis of the jaw (ONJ)",
+        "Risk rises with prolonged bisphosphonate duration, denosumab, cancer therapy, and dental surgery"
+      ],
+      "visual_target": "Exposed necrotic alveolar bone of osteonecrosis of the jaw (ONJ) near a tooth extraction site",
+      "joint_panels": [],
+      "image": "assets/display/e19-osteonecrosis-jaw-e5ab4e0488c7a68b.webp",
+      "zoom_image": "assets/zoom/e19-osteonecrosis-jaw-e5ab4e0488c7a68b.webp",
+      "original_image": "assets/originals/e5ab4e0488c7a68b.png",
+      "original_filename": "Osteonecrosis of the Jaw - Clinical Photo.png",
+      "citations": [
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 14
+        },
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 22
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E19 Dr. Powers RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Osteonecrosis of the Jaw (ONJ) Prevention",
+      "condition_overview": "ONJ is associated with bisphosphonates, denosumab, cancer antiresorptives, and dental surgery; complete tooth extractions 3–6 months before starting bisphosphonates."
+    },
+    {
+      "question_id": "q-e19-bmd-coupled-remodeling-plateau",
+      "source_id": "s-ad3fda4f0b08468fadab",
+      "source_group_id": "g-df33164befcbd1c2278d",
+      "variant_id": "v-e364943ad2a2f560c9ee",
+      "collection": "E19",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Bone Remodeling & Drug Class Curves",
+      "tested_concept": "Resorption inhibitors (Class B: bisphosphonates, denosumab, estrogen, calcitonin) yield only a small initial BMD gain and plateau because bone formation is coupled to prior resorption, whereas formation stimulators (Class A: PTH/romosozumab) produce sizable BMD gains",
+      "stem": "In this 5-year bone mineral density (BMD) chart, Class B therapies (bisphosphonates, denosumab, estrogen, calcitonin) produce a small initial BMD rise and then plateau, whereas Class A therapies produce a large sustained gain. Why do Class B agents plateau?",
+      "options": [
+        "Inhibiting bone resorption impairs subsequent coupled bone formation",
+        "Osteoclasts rapidly upregulate sclerostin to block drug uptake",
+        "Class B agents accelerate cortical bone loss while sparing trabeculae",
+        "Bone formation requires continuous high-dose glucocorticoid exposure"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Normal bone remodeling is a coupled cycle (~17 weeks in young adults) in which osteoblast-mediated bone formation occurs at sites where osteoclast resorption has occurred. Step 2. Resorption inhibitors (Class B) initially raise BMD slightly by halting resorption in active remodeling cavities, but because inhibiting resorption also suppresses subsequent coupled bone formation, BMD plateaus—unlike anabolic formation stimulators (Class A: teriparatide, romosozumab).",
+      "choice_rationales": [
+        "Correct. Because bone formation is coupled to prior resorption in the remodeling cycle, drugs that inhibit osteoclast resorption also limit subsequent bone formation and plateau BMD.",
+        "Sclerostin is secreted by osteocytes (not osteoclasts) and inhibits osteoblast proliferation; it does not block bisphosphonate uptake.",
+        "Osteoporosis preferentially affects high-turnover cancellous (trabecular) bone, and Class B antiresorptives stabilize rather than accelerate cortical bone loss.",
+        "Chronic high-dose glucocorticoids antagonize vitamin D, inhibit bone formation, and enhance resorption, causing osteoporosis."
+      ],
+      "visual_clues": [
+        "Class A curve rises steeply and continuously to ~40% BMD gain (anabolic formation stimulators)",
+        "Class B curve shows a modest initial ~5–10% rise followed by a flat plateau (antiresorptive agents)",
+        "No-treatment curve declines steadily below baseline due to net resorption"
+      ],
+      "visual_target": "Plateaued BMD curve of antiresorptive drugs (Class B) vs. steep gain of anabolic agents (Class A)",
+      "joint_panels": [],
+      "image": "assets/display/e19-bmd-therapy-curves-941542462e5f9b68.webp",
+      "zoom_image": "assets/zoom/e19-bmd-therapy-curves-941542462e5f9b68.webp",
+      "original_image": "assets/originals/941542462e5f9b68.png",
+      "original_filename": "Bone Mineral Density Change With Osteoporosis Therapies - Diagram.png",
+      "citations": [
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 11
+        },
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 21
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E19 Dr. Powers RLS slides, transcript, and full-size visual inspection.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Coupled Bone Remodeling & Antiresorptive Plateau",
+      "condition_overview": "Because bone formation is coupled to prior resorption, antiresorptive drugs stabilize bone with a small initial BMD gain and plateau, whereas anabolic agents markedly increase BMD."
+    },
+    {
+      "question_id": "q-e19-etidronate-vs-nitrogen-bp",
+      "source_group_id": "g-47c4afb175c4619f451b",
+      "collection": "E19",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Bisphosphonate Generations",
+      "tested_concept": "1st-generation non-nitrogen bisphosphonate etidronate (obsolete) inhibits bone mineralization and causes osteomalacia, whereas 2nd-generation nitrogen bisphosphonates do not cause osteomalacia and are 1st-line for osteoporosis and glucocorticoid-induced bone loss",
+      "stem": "Why has the first-generation non-nitrogen bisphosphonate etidronate become obsolete in favor of second-generation nitrogen-containing bisphosphonates (such as alendronate and risedronate)?",
+      "options": [
+        "Etidronate inhibits bone mineralization and can cause osteomalacia",
+        "Etidronate stimulates osteocyte sclerostin and causes hypercalcemia",
+        "Nitrogen bisphosphonates are cleared hepatically rather than renally",
+        "Nitrogen bisphosphonates directly activate osteoblast PTH receptors"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Bisphosphonates are structural analogs of pyrophosphate (a component of hydroxyapatite). First-generation etidronate inhibits bone mineralization and can produce osteomalacia. Step 2. Second-generation nitrogen-containing bisphosphonates (alendronate, risedronate, tiludronate, ibandronate, zoledronate) inhibit osteoclast FPPS without causing osteomalacia and are first-line for osteoporosis and preventing glucocorticoid-induced bone loss.",
+      "choice_rationales": [
+        "Correct. First-generation etidronate impairs bone mineralization and can induce osteomalacia, whereas nitrogen-containing bisphosphonates do not.",
+        "Etidronate is an obsolete antiresorptive pyrophosphate analog rather than a sclerostin-stimulating hypercalcemic agent.",
+        "Nitrogen bisphosphonates are excreted unchanged by the kidneys (contraindicated when GFR < 30 mL/min), not cleared hepatically.",
+        "Nitrogen bisphosphonates inhibit osteoclast FPPS rather than activating osteoblast PTH receptors (the mechanism of teriparatide)."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 12
+        },
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 14
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E19 Dr. Powers RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Etidronate vs. Nitrogen-Containing Bisphosphonates",
+      "condition_overview": "1st-gen etidronate impairs mineralization (osteomalacia) and is obsolete; 2nd-gen nitrogen bisphosphonates (alendronate, risedronate, ibandronate, zoledronate) are 1st-line for osteoporosis and steroid bone loss."
+    },
+    {
+      "question_id": "q-e19-bp-oral-pk-zoledronate-renal",
+      "source_group_id": "g-250f0c5cf94eb156e4e8",
+      "collection": "E19",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Pharmacokinetics & Renal Safety",
+      "tested_concept": "Oral bisphosphonates are poorly absorbed (empty stomach, no food 30 min; esophageal irritation); all bisphosphonates are excreted unchanged renally (avoid GFR < 30; infuse IV zoledronate slowly to prevent acute kidney failure)",
+      "stem": "A 66-year-old woman with osteoporosis and normal renal function is prescribed weekly oral alendronate, while another patient receives intravenous zoledronate. Which administration precautions are essential for these two agents respectively?",
+      "options": [
+        "Alendronate on empty stomach (no food 30 min); zoledronate infused slowly to prevent AKI",
+        "Alendronate taken with dinner; zoledronate given as a rapid IV bolus for peak uptake",
+        "Alendronate paired with antacids; zoledronate preferred when GFR < 30 mL/min",
+        "Alendronate given intranasally; zoledronate limited to a 2-year course for osteosarcoma"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Oral bisphosphonates (alendronate, risedronate, ibandronate, tiludronate) are poorly absorbed and blocked by food—they must be taken on an empty stomach with no food for 30 minutes to ensure absorption and reduce esophageal/gastric irritation. Step 2. Bisphosphonates are excreted unchanged by the kidneys (avoid if GFR < 30 mL/min), and rapid IV injection of zoledronate can cause acute kidney failure, so it must be infused slowly.",
+      "choice_rationales": [
+        "Correct. Oral alendronate must be taken on an empty stomach (no food for 30 min), and IV zoledronate must be infused slowly to prevent acute kidney injury.",
+        "Food blocks oral bisphosphonate absorption, and rapid IV zoledronate infusion risks acute kidney failure.",
+        "Bisphosphonates are contraindicated when GFR < 30 mL/min (denosumab is preferred in severe renal insufficiency).",
+        "Salmon calcitonin is given intranasally, and the 2-year osteosarcoma limit applies to teriparatide/abaloparatide rather than zoledronate."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 14
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E19 Dr. Powers RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Bisphosphonate Administration & Renal Precautions",
+      "condition_overview": "Take oral bisphosphonates on an empty stomach (no food 30 min; esophageal irritation); avoid if GFR < 30 mL/min and infuse IV zoledronate slowly to avoid acute kidney failure."
+    },
+    {
+      "question_id": "q-e19-denosumab-rankl-severe-ckd",
+      "source_group_id": "g-1f48d84c2a7799551273",
+      "collection": "E19",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Drug Selection in Comorbid CKD",
+      "tested_concept": "Denosumab is a parenteral anti-RANKL monoclonal antibody that blocks osteoclast recruitment/activation, reduces spine and hip fractures, and is the agent of choice in severe renal insufficiency (GFR < 30 mL/min)",
+      "stem": "A 76-year-old woman with severe osteoporosis (spine and hip T-scores −3.2) and stage 4 chronic kidney disease (GFR 22 mL/min) needs antiresorptive therapy. Which agent and mechanism are preferred?",
+      "options": [
+        "Denosumab; monoclonal antibody blocking RANKL-mediated osteoclast activation",
+        "Intravenous zoledronate; irreversible inhibition of osteoblast sclerostin",
+        "Oral raloxifene; selective stimulation of hip cortical mineralization",
+        "Oral etidronate; direct stimulation of renal 1α-hydroxylase"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Because bisphosphonates are excreted unchanged by the kidneys, they are contraindicated in patients with GFR < 30 mL/min. Step 2. Denosumab—a parenteral monoclonal antibody against RANKL that blocks osteoclast recruitment and activation and reduces both spine and hip fractures—is the antiresorptive agent of choice in severe renal insufficiency.",
+      "choice_rationales": [
+        "Correct. Denosumab (anti-RANKL monoclonal antibody) reduces both spine and hip fractures and is the preferred antiresorptive agent when GFR < 30 mL/min.",
+        "Zoledronate is a bisphosphonate contraindicated when GFR < 30 mL/min, and romosozumab (not zoledronate) inhibits sclerostin.",
+        "Raloxifene does not reduce hip fracture risk and is a second-line SERM rather than the agent of choice for severe renal insufficiency.",
+        "Etidronate is an obsolete first-generation bisphosphonate that causes osteomalacia and is renally cleared."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 14
+        },
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 19
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E19 Dr. Powers RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Denosumab (Anti-RANKL) & Severe Renal Insufficiency",
+      "condition_overview": "Denosumab is a parenteral anti-RANKL monoclonal antibody reducing spine and hip fractures; it is the agent of choice when GFR < 30 mL/min (where bisphosphonates are contraindicated)."
+    },
+    {
+      "question_id": "q-e19-estrogen-opg-whi-risks",
+      "source_group_id": "g-2abe30e771a59b264900",
+      "collection": "E19",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Estrogen Bone Pharmacology",
+      "tested_concept": "Estrogens (conjugated estrogens/estrone sulfate, oral or transdermal) inhibit osteoclasts via ↑osteoblast OPG and reduce hip/spine fractures, but are NOT 1st-line due to WHI findings (↑30% breast cancer with E+P, VTE, stroke, no cardiac mortality benefit)",
+      "stem": "Although oral or transdermal estrogen replacement decreases hip and spine fractures in postmenopausal women, why is estrogen no longer a first-line therapy for osteoporosis?",
+      "options": [
+        "Less effective than bisphosphonates with increased risks of VTE, stroke, and breast cancer",
+        "Inhibits osteoblast osteoprotegerin secretion and accelerates trabecular loss",
+        "Fails to reduce hip fractures and causes severe acute kidney injury",
+        "Induces osteosarcoma in rats and must be stopped after 12 months"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Estrogens (e.g., conjugated estrogens/estrone sulfate, oral or transdermal to avoid hepatic first-pass effects) suppress bone resorption by stimulating osteoblast osteoprotegerin (OPG) release to block RANKL, reducing both hip and spine fractures. Step 2. However, estrogens are not first-line because they are less effective than bisphosphonates and carry serious risks of VTE, stroke, and breast cancer (WHI showed no cardiac mortality benefit and a 30% increase in breast cancer with estrogen plus progestin).",
+      "choice_rationales": [
+        "Correct. Estrogens are less effective than bisphosphonates and are contraindicated in VTE or high breast cancer risk due to VTE, stroke, and breast cancer risks (WHI findings).",
+        "Estrogens increase (rather than inhibit) osteoblast osteoprotegerin release to block RANKL and decrease bone resorption.",
+        "Estrogens do reduce both hip and spine fractures and do not cause acute kidney injury.",
+        "Rat osteosarcoma is the 2-year limit warning for teriparatide/abaloparatide, and the 1-year limit applies to romosozumab."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 17
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E19 Dr. Powers RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Estrogen Replacement in Osteoporosis (OPG & WHI)",
+      "condition_overview": "Estrogens increase osteoblast OPG to reduce hip/spine fractures, but are not 1st-line due to lower efficacy than bisphosphonates and VTE, stroke, and breast cancer risks."
+    },
+    {
+      "question_id": "q-e19-raloxifene-serm-profile",
+      "source_group_id": "g-2d03304d7aeb21f52af4",
+      "collection": "E19",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "SERM Clinical Profile",
+      "tested_concept": "Raloxifene (SERM) reduces spinal fractures (does NOT affect hip fractures), reduces/prevents breast cancer in high-risk postmenopausal women, increases VTE risk, and causes hot flashes → 2nd-line osteoporosis drug",
+      "stem": "A 62-year-old postmenopausal woman with vertebral osteopenia and high familial risk of breast cancer is prescribed raloxifene. Which clinical profile accurately describes this selective estrogen receptor modulator?",
+      "options": [
+        "Reduces spinal fractures and breast cancer risk, does not reduce hip fractures, increases VTE",
+        "Reduces hip and spinal fractures, increases breast cancer risk, decreases VTE risk",
+        "Stimulates osteoblast bone formation, eliminates hot flashes, requires daily s.c. injection",
+        "Inhibits osteoclast FPPS, causes osteomalacia, contraindicated when GFR < 30 mL/min"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Raloxifene is a SERM marketed for osteoporosis prevention/treatment and approved for breast cancer prevention in high-risk postmenopausal women (inspired by tamoxifen's bone-sparing effect). Step 2. It reduces spinal fractures without increasing breast cancer risk, but remains a second-line osteoporosis drug because it does NOT reduce hip fractures, increases venous thromboembolism (VTE) risk, and evokes hot flashes.",
+      "choice_rationales": [
+        "Correct. Raloxifene lowers spinal fracture and breast cancer risk, lacks hip fracture efficacy, increases VTE risk, and causes hot flashes.",
+        "Raloxifene neither reduces hip fractures nor increases breast cancer risk, and it increases (not decreases) VTE risk.",
+        "Daily subcutaneous anabolic bone formation describes teriparatide/abaloparatide rather than oral raloxifene (which evokes hot flashes).",
+        "FPPS inhibition describes nitrogen bisphosphonates, and osteomalacia describes obsolete etidronate."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 18
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E19 Dr. Powers RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Raloxifene (SERM) in Osteoporosis & Breast Cancer Prevention",
+      "condition_overview": "Raloxifene reduces spinal fractures and prevents breast cancer in high-risk postmenopausal women, but does not reduce hip fractures, increases VTE risk, and causes hot flashes."
+    },
+    {
+      "question_id": "q-e19-salmon-calcitonin-analgesic",
+      "source_group_id": "g-7680823dba12ed2513ac",
+      "collection": "E19",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Peptide Antiresorptive & Analgesia",
+      "tested_concept": "Synthetic salmon calcitonin (longer half-life, intranasal or parenteral) binds osteoclast receptors to inhibit resorption; much less effective than other osteoporosis drugs, very safe, and provides analgesic effects on bone pain",
+      "stem": "A 78-year-old woman with painful osteoporotic vertebral compression fractures cannot tolerate bisphosphonates or other antiresorptives. Why might intranasal synthetic salmon calcitonin be considered despite its lower antiresorptive efficacy?",
+      "options": [
+        "High safety profile, longer half-life than human calcitonin, and bone-pain analgesia",
+        "Superior hip fracture reduction and sustained 40% increase in bone mass",
+        "Irreversible blockade of osteocyte sclerostin for 12 months after a single dose",
+        "Elimination of renal phosphate excretion via proximal tubular activation"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Calcitonin is a peptide hormone that binds directly to osteoclast receptors to inhibit bone resorption; synthetic salmon calcitonin is preferred clinically because it has a longer plasma half-life and can be given intranasally or parenterally. Step 2. Although rarely used now because it is much less effective than bisphosphonates or denosumab, it is very safe with few adverse effects and provides useful analgesic effects on bone pain (osteoporosis, hypercalcemia, and Paget disease).",
+      "choice_rationales": [
+        "Correct. Synthetic salmon calcitonin has a longer half-life, an excellent safety profile, and analgesic effects on bone pain despite lower antiresorptive potency.",
+        "Calcitonin is much less effective than bisphosphonates, denosumab, or anabolic agents for fracture reduction and bone mass gain.",
+        "Blockade of osteocyte sclerostin is the mechanism of romosozumab, not calcitonin.",
+        "Calcitonin increases (rather than eliminates) renal excretion of Ca²⁺ and PO₄³⁻."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 9
+        },
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 23
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E19 Dr. Powers RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Synthetic Salmon Calcitonin",
+      "condition_overview": "Intranasal/parenteral salmon calcitonin (longer t₁/₂) inhibits osteoclasts; lower efficacy than other osteoporosis therapies, but very safe with analgesic effects on bone pain."
+    },
+    {
+      "question_id": "q-e19-teriparatide-abaloparatide-2yr",
+      "source_group_id": "g-a681a2b22abea930249a",
+      "collection": "E19",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Anabolic Osteoporosis Therapy",
+      "tested_concept": "Teriparatide (synthetic PTH 1–34) and abaloparatide are daily s.c. intermittent low-dose bone formation stimulators (inhibit sclerostin, reduce spine & hip fractures, may cause hypercalcemia); limited to 2 years (rat osteosarcoma) then switch to antiresorptive",
+      "stem": "A 68-year-old woman with severe osteoporosis (multiple spinal compression fractures, T-score −3.5) starts daily subcutaneous teriparatide (or abaloparatide). Why must therapy be limited to 2 years and followed by an antiresorptive agent?",
+      "options": [
+        "Rat osteosarcoma risk limits duration to 2 years; antiresorptives preserve gained bone mass",
+        "Severe jaw osteonecrosis occurs commonly beyond 24 months of PTH therapy",
+        "Autoantibodies neutralize teriparatide after 2 years, causing acute hypocalcemia",
+        "Accumulation of pyrophosphate crystals induces irreversible osteomalacia after 2 years"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Intermittent low-dose daily subcutaneous teriparatide (synthetic PTH 1–34) or abaloparatide inhibits osteocyte sclerostin and stimulates bone formation, yielding large gains in bone mass and reducing both spine and hip fractures (may cause hypercalcemia). Step 2. Use is limited to 2 years because of osteosarcoma induction in rats, after which patients are switched to an antiresorptive drug (e.g., bisphosphonate or denosumab) to preserve the newly gained bone mass.",
+      "choice_rationales": [
+        "Correct. Teriparatide/abaloparatide is capped at 2 years due to rat osteosarcoma risk, followed by an antiresorptive agent to maintain the gained bone mass.",
+        "Severe jaw osteonecrosis (ONJ) is linked to antiresorptive drugs (bisphosphonates/denosumab), not the 2-year cap on teriparatide.",
+        "Teriparatide may cause hypercalcemia (not antibody-mediated acute hypocalcemia) and is limited due to rat osteosarcoma.",
+        "Osteomalacia from pyrophosphate-like mineralization block occurs with obsolete first-generation etidronate."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 19
+        },
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 24
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E19 Dr. Powers RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Teriparatide (PTH 1–34) & Abaloparatide",
+      "condition_overview": "Daily s.c. intermittent low-dose PTH analogs stimulate bone formation and cut spine/hip fractures; limited to 2 years (rat osteosarcoma) then switched to an antiresorptive."
+    },
+    {
+      "question_id": "q-e19-romosozumab-sclerostin-1yr",
+      "source_group_id": "g-3dfb658596e0e1a0b386",
+      "collection": "E19",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Newest Anabolic Agent Comparison",
+      "tested_concept": "Romosozumab is an anti-sclerostin monoclonal antibody (given for 1 year, then switched to antiresorptive) that stimulates osteoblast proliferation AND suppresses osteoclasts initially (unlike PTH)",
+      "stem": "Romosozumab is a monoclonal antibody approved for severe osteoporosis that stimulates bone formation and reduces spinal compression fractures. What is its molecular target, and how does its osteoclast effect differ from teriparatide?",
+      "options": [
+        "Inhibits osteocyte sclerostin; suppresses osteoclasts initially rather than stimulating them",
+        "Inhibits osteoblast RANKL; stimulates osteoclast proliferation before osteoblast activation",
+        "Activates osteoclast calcitonin receptors; requires daily subcutaneous dosing for 2 years",
+        "Blocks osteoclast FPPS; maintains bone mass without needing sequential antiresorptive therapy"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Osteocytes secrete sclerostin, a BMP-pathway protein that inhibits osteoblast proliferation; romosozumab is a monoclonal antibody against sclerostin that increases bone formation and reduces spinal compression fractures (typically given for 1 year, then followed by an antiresorptive to preserve gained bone mass). Step 2. Unlike PTH/teriparatide (which also increases RANKL and osteoclast activity), romosozumab does not stimulate osteoclasts and actually suppresses osteoclasts initially.",
+      "choice_rationales": [
+        "Correct. Romosozumab neutralizes osteocyte-derived sclerostin to boost bone formation and initially suppresses (rather than stimulates) osteoclast activity; given for 1 year then followed by an antiresorptive.",
+        "Blocking osteoblast RANKL is the mechanism of denosumab (an antiresorptive), not romosozumab.",
+        "Daily s.c. 2-year dosing describes teriparatide/abaloparatide, and calcitonin binds osteoclast calcitonin receptors.",
+        "FPPS blockade is the mechanism of nitrogen bisphosphonates, whereas romosozumab is followed after 1 year by an antiresorptive agent."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 6
+        },
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 20
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E19 Dr. Powers RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Romosozumab (Anti-Sclerostin Monoclonal Antibody)",
+      "condition_overview": "Blocks osteocyte sclerostin to increase bone formation while initially suppressing osteoclasts (unlike PTH); given for 1 year then switched to an antiresorptive."
+    },
+    {
+      "question_id": "q-e19-paget-disease-treatment",
+      "source_group_id": "g-9a437008a1080e3d5ae3",
+      "collection": "E19",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Paget Disease Pharmacology",
+      "tested_concept": "Paget disease (>60 yr, focal excessive disorganized bone remodeling, marked ↑alkaline phosphatase) is treated with select bisphosphonates (single IV zoledronic acid or 60 days oral risedronate/alendronate → years of remission); denosumab is NOT used",
+      "stem": "A 67-year-old man has focal pelvic and tibial bone pain, bowing deformity, disorganized non-lamellar bone remodeling, and markedly elevated plasma alkaline phosphatase (Paget disease). Which pharmacologic regimen achieves years of remission?",
+      "options": [
+        "Short-course zoledronic acid or oral risedronate",
+        "Long-term subcutaneous denosumab monotherapy every 6 months",
+        "Daily subcutaneous teriparatide for 24 months to accelerate remodeling",
+        "High-dose oral estrogen plus progestin to suppress alkaline phosphatase"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Paget disease (typically > 60 years) features focal excessive bone resorption followed by exuberant, disorganized non-lamellar bone formation, causing pain, deformities, fractures, osteoarthritis, and markedly elevated plasma alkaline phosphatase. Step 2. Select bisphosphonates (zoledronic acid, risedronate, alendronate) reduce pain, excessive remodeling, and alkaline phosphatase—often yielding years of remission after a single IV dose of zoledronic acid or 60 days of oral risedronate (denosumab is not used; s.c. calcitonin is a less effective fallback for pain).",
+      "choice_rationales": [
+        "Correct. Short-course select bisphosphonates (single IV zoledronic acid or 60 days oral risedronate) suppress excessive Paget remodeling and alkaline phosphatase for years.",
+        "Denosumab is explicitly not used for Paget disease of bone.",
+        "Teriparatide stimulates bone turnover and is contraindicated in states of excessive bone remodeling like Paget disease.",
+        "Estrogen–progestin therapy is not used to treat Paget disease of bone."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 23
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E19 Dr. Powers RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Paget Disease of Bone — Bisphosphonate Therapy",
+      "condition_overview": "Focal disorganized remodeling with marked ↑alkaline phosphatase; treated with short-course zoledronic acid, risedronate, or alendronate (years of remission); denosumab is not used."
     }
   ],
   "cases": [],

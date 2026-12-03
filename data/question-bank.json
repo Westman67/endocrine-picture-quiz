@@ -12266,6 +12266,588 @@
       "case_context": null,
       "condition_name": "PTHrP — Normal Physiology & Malignancy",
       "condition_overview": "PTHrP supports normal bone development, tooth eruption, and mammary Ca²⁺ transfer to milk; unregulated secretion by breast/lung cancers causes hypercalcemia of malignancy."
+    },
+    {
+      "question_id": "q-e20-fasting-muscle-glycogen-export",
+      "source_group_id": "g-04b94aa13bfba37c8650",
+      "collection": "E20",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Inter-Organ Fasting Metabolism",
+      "tested_concept": "Skeletal muscle glycogen is restricted to local ATP generation because muscle lacks glucose-6-phosphatase, whereas hepatocytes hydrolyze G6P and export free glucose via GLUT2",
+      "stem": "In this fasting-phase metabolic map, hepatocytes (HEPATO) convert glycogen-derived G6P into circulating blood glucose, whereas skeletal muscle (SKM) directs its glycogen-derived G6P straight to local ATP generation. Why is skeletal muscle unable to export free glucose into the bloodstream?",
+      "options": [
+        "Skeletal muscle lacks glycogen phosphorylase during fasting",
+        "Skeletal muscle lacks glucose-6-phosphatase enzyme activity",
+        "Skeletal muscle retains internalized GLUT1 membrane channels",
+        "Skeletal muscle converts glycogen directly into ketone bodies"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. In the fasting diagram, both hepatocytes and skeletal muscle mobilize stored glycogen (GLY) to glucose-6-phosphate (G6P), yet an export arrow to plasma glucose arises from HEPATO via GLUT2 (G2) and not from SKM. Step 2. Hydrolyzing G6P back into free, transportable glucose requires glucose-6-phosphatase, which is expressed in liver and kidney but absent in skeletal muscle. Step 3. Consequently, skeletal muscle glycogen (~350 g) serves strictly local muscular energy demand, while hepatic glycogen (~100 g) buffers systemic blood glucose for obligate glucose consumers such as the brain and red blood cells.",
+      "choice_rationales": [
+        "Incorrect. Skeletal muscle expresses glycogen phosphorylase and actively breaks down glycogen to G6P for local glycolysis during fasting and exercise.",
+        "Correct. Because skeletal muscle lacks glucose-6-phosphatase, phosphorylated G6P cannot be dephosphorylated to free glucose for export into blood.",
+        "Incorrect. Skeletal muscle utilizes insulin-regulated GLUT4 (internalized as G4-i during fasting), and glucose export is blocked biochemically by missing G6P hydrolysis rather than GLUT1 retention.",
+        "Incorrect. Ketone bodies are synthesized in the liver from mobilized free fatty acids, not converted from muscle glycogen."
+      ],
+      "citations": [
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 9
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism Notes.pdf",
+          "page": 1
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E20 RLS slides, lecture notes, and transcript.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Fasting-Phase Glycogen Partitioning",
+      "condition_overview": "Hepatic glycogen defends systemic blood glucose via glucose-6-phosphatase, whereas skeletal muscle glycogen is trapped intracellularly as G6P for local ATP production.",
+      "source_id": "s-c0841f454b606089e3dc",
+      "variant_id": "v-affed5202cb55d56f168",
+      "visual_clues": [
+        "HEPATO box shows GLY -> G6P -> G2 -> plasma Glucose.",
+        "SKM box shows GLY -> G6P -> ATP with no export arrow to blood glucose."
+      ],
+      "visual_target": "Absence of a glucose-export pathway from SKM compared with HEPATO",
+      "joint_panels": [],
+      "image": "assets/display/e20-fasting-phase-metabolism-503c0e8a9e0ed10a.webp",
+      "zoom_image": "assets/zoom/e20-fasting-phase-metabolism-503c0e8a9e0ed10a.webp",
+      "original_image": "assets/originals/503c0e8a9e0ed10a.png",
+      "original_filename": "Energy Utilization in the Fasting Phase - Diagram.png"
+    },
+    {
+      "question_id": "q-e20-prolonged-exercise-respiratory-quotient",
+      "source_group_id": "g-d13348136ed8c2bb241c",
+      "collection": "E20",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Exercise Bioenergetics & RQ",
+      "tested_concept": "During prolonged exercise, RQ declines from ~0.93 toward ~0.74 as fat oxidation (Fuel A) replaces carbohydrate (Fuel B), but lipid oxidation alone supports at most 50–60% VO₂ max",
+      "stem": "Over 6 hours of sustained exercise, the respiratory quotient (RQ) declines from ~0.93 toward ~0.74 as Fuel A replaces Fuel B as the dominant energy source. What major performance limitation occurs once skeletal muscle must rely predominantly on Fuel A?",
+      "options": [
+        "Sustainable intensity caps near 50–60% VO₂ max",
+        "Adipose triglyceride stores exhaust within 60 minutes",
+        "Red blood cells switch to oxidizing Fuel A",
+        "Hepatic ketogenesis ceases during prolonged endurance exercise"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. A falling RQ from ~0.93 toward 0.70 signifies a progressive shift from carbohydrate oxidation (Fuel B, RQ ~1.0) to fatty acid oxidation (Fuel A, RQ ~0.70) as muscle glycogen becomes depleted. Step 2. Although adipose triglyceride is the body's largest energy reservoir and can supply energy for weeks, fatty acid oxidation generates ATP more slowly than carbohydrate oxidation. Step 3. As a result, fat oxidation alone can sustain exercise intensity up to approximately 50–60% VO₂ max; higher intensities require carbohydrate, and glycogen depletion forces the athlete to slow down.",
+      "choice_rationales": [
+        "Correct. Once carbohydrate stores decline and Fuel A (fat) dominates, the slower rate of lipid oxidation limits maximal sustainable workload to roughly 50–60% VO₂ max.",
+        "Incorrect. Adipose triglyceride is an abundant fuel store capable of supplying energy for weeks rather than exhausting in 60 minutes.",
+        "Incorrect. Red blood cells lack mitochondria and depend on anaerobic glycolysis of glucose rather than oxidizing fatty acids (Fuel A).",
+        "Incorrect. Prolonged fasting and endurance exercise increase fatty acid delivery to the liver, promoting rather than halting hepatic ketogenesis."
+      ],
+      "citations": [
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 17
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 33
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism Notes.pdf",
+          "page": 5
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E20 RLS slides, lecture notes, and transcript.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Prolonged Exercise Substrate Crossover",
+      "condition_overview": "As endurance exercise continues, RQ falls toward 0.7 as lipid oxidation replaces carbohydrate, capping sustainable power output near 50–60% VO₂ max.",
+      "source_id": "s-90f173e3fda6f6ff8718",
+      "variant_id": "v-264a677b68824af5714b",
+      "visual_clues": [
+        "Top panel shows RQ dropping from ~0.93 at start to ~0.74 at 6 hours.",
+        "Bottom panel shows Fuel A rising from ~22% to ~80% while Fuel B falls from ~75% to ~15%."
+      ],
+      "visual_target": "RQ decline toward 0.7 paired with Fuel A crossover above Fuel B after ~2.5 hours",
+      "joint_panels": [],
+      "image": "assets/display/e20-prolonged-exercise-rq-fuel-b4ace90db7decdb1.webp",
+      "zoom_image": "assets/zoom/e20-prolonged-exercise-rq-fuel-b4ace90db7decdb1.webp",
+      "original_image": "assets/originals/b4ace90db7decdb1.png",
+      "original_filename": "Respiratory Quotient and Fuel Use in Prolonged Exercise - Diagram.png"
+    },
+    {
+      "question_id": "q-e20-cortisol-permissive-synergy",
+      "source_group_id": "g-c394e15e24ac91d2d432",
+      "collection": "E20",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Counter-Regulatory Hormone Synergy",
+      "tested_concept": "Glucagon plus epinephrine yields an additive glycemic rise, whereas adding cortisol (Regimen A) produces a synergistic and prolonged elevation via cortisol's permissive action",
+      "stem": "In this 5-hour infusion study, cortisol infused by itself minimally alters blood glucose, and glucagon plus epinephrine yields an approximately additive rise. Which hormone combination and interaction mechanism explains Regimen A?",
+      "options": [
+        "Insulin plus glucagon causing reciprocal hepatic glycogenolysis",
+        "Growth hormone plus thyroid hormone blocking peripheral lipolysis",
+        "Cortisol plus glucagon and epinephrine showing permissive synergy",
+        "Glucagon plus somatostatin sustaining rapid beta-cell secretion"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. On the graph, cortisol alone keeps blood glucose nearly flat near ~95–100 mg/dL, while glucagon alone produces a brief spike and epinephrine produces a moderate rise; combining glucagon and epinephrine roughly equals their additive sum (~150 mg/dL). Step 2. Regimen A represents Cortisol + Glucagon + Epinephrine, which drives blood glucose steeply and continuously upward toward ~245 mg/dL over 5 hours. Step 3. Because the combined response far exceeds the sum of the individual hormones, this curve is the classic demonstration of cortisol's permissive, synergistic role amplifying catecholamine and glucagon hyperglycemic signaling.",
+      "choice_rationales": [
+        "Incorrect. Insulin lowers blood glucose by promoting cellular uptake and storage rather than producing synergistic hyperglycemia with glucagon.",
+        "Incorrect. Growth hormone and thyroid hormone promote lipolysis rather than blocking it, and neither accounts for the triple-hormone infusion curve shown.",
+        "Correct. Adding cortisol to glucagon and epinephrine produces a markedly greater and more prolonged rise in blood glucose than the additive sum of its components, illustrating permissive synergy.",
+        "Incorrect. Somatostatin inhibits both insulin and glucagon secretion rather than sustaining beta-cell release or driving this hyperglycemic curve."
+      ],
+      "citations": [
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 28
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism Notes.pdf",
+          "page": 4
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E20 RLS slides, lecture notes, and transcript.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Permissive Counter-Regulatory Synergy",
+      "condition_overview": "Cortisol has modest acute glycemic effects alone but acts permissively to amplify and prolong the hyperglycemic actions of glucagon and epinephrine.",
+      "source_id": "s-f81a0f6200e18d8edce5",
+      "variant_id": "v-aa449ee71f14124711d3",
+      "visual_clues": [
+        "Cortisol alone stays flat near 95–100 mg/dL.",
+        "Glucagon + Epinephrine plateaus near 140–150 mg/dL, whereas Regimen A climbs steeply to ~245 mg/dL."
+      ],
+      "visual_target": "Synergistic divergence of Regimen A above the additive Glucagon + Epinephrine curve",
+      "joint_panels": [],
+      "image": "assets/display/e20-hormone-synergy-blood-glucose-4babd96e6ef9756a.webp",
+      "zoom_image": "assets/zoom/e20-hormone-synergy-blood-glucose-4babd96e6ef9756a.webp",
+      "original_image": "assets/originals/4babd96e6ef9756a.png",
+      "original_filename": "Hormone Interactions on Blood Glucose - Diagram.png"
+    },
+    {
+      "question_id": "q-e20-exercise-insulin-decline-lipolysis",
+      "source_group_id": "g-0c0ed80161d01c4e6c77",
+      "collection": "E20",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Exercise Hormonal Regulation",
+      "tested_concept": "During 50% VO₂ max exercise, plasma glucose remains stable while plasma insulin declines, removing anabolic inhibition of adipose lipolysis and increasing FFA mobilization",
+      "stem": "During 90 minutes of exercise at 50% VO₂ max, plasma glucose remains steady near 5.5 mmol/L in both men and women while Plasma Hormone X steadily declines as shown. What is the primary metabolic purpose of this decline in Plasma Hormone X?",
+      "options": [
+        "Suppress hepatic glycogenolysis to conserve liver glycogen",
+        "Stimulate adipose triglyceride storage during skeletal muscle contraction",
+        "Block GLUT4 translocation in actively contracting skeletal muscle",
+        "Remove anabolic inhibition of adipose lipolysis and glucose release"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Plasma Hormone X is insulin, which declines progressively from ~45–50 pmol/L to ~18 pmol/L across 90 minutes of moderate exercise even though plasma glucose stays constant near 5.5 mmol/L. Step 2. Because insulin is the primary anabolic hormone that suppresses lipolysis and hepatic glucose output during the digestive phase, lowering plasma insulin acts functionally like adding a catabolic stimulus. Step 3. Falling insulin disinhibits adipose tissue lipase and hepatic fuel mobilization, freeing fatty acids and glucose to sustain working muscle while contraction-mediated uptake continues.",
+      "choice_rationales": [
+        "Incorrect. Lowering insulin removes suppression of hepatic glycogenolysis and gluconeogenesis, helping maintain plasma glucose at ~5.5 mmol/L.",
+        "Incorrect. Falling insulin inhibits rather than stimulates adipose triglyceride storage so stored fat can be mobilized as free fatty acids.",
+        "Incorrect. Contracting skeletal muscle takes up glucose via contraction-stimulated mechanisms even as plasma insulin falls; the purpose of the drop is systemic fuel mobilization.",
+        "Correct. Because insulin inhibits catabolic pathways during feeding, its steady decline during exercise disinhibits adipose lipolysis and hepatic glucose mobilization."
+      ],
+      "citations": [
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 31
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism Notes.pdf",
+          "page": 5
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E20 RLS slides, lecture notes, and transcript.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Exercise-Induced Insulin Suppression",
+      "condition_overview": "During moderate steady-state exercise, declining plasma insulin despite euglycemia acts as a potent catabolic signal that disinhibits FFA release and hepatic glucose output.",
+      "source_id": "s-0081b23f24e02f5c7d0d",
+      "variant_id": "v-ebdda25f0a49597a19e0",
+      "visual_clues": [
+        "Y-axis hormone drops steadily from ~45–50 pmol/L to ~18 pmol/L over 90 min of 50% VO₂ max exercise.",
+        "Pattern is identical in both male (filled squares) and female (open circles) subjects."
+      ],
+      "visual_target": "Progressive decline of Plasma Hormone X (insulin) across 90 minutes of moderate exercise",
+      "joint_panels": [],
+      "image": "assets/display/e20-exercise-insulin-decline-5e9fb2b9ff22cfb9.webp",
+      "zoom_image": "assets/zoom/e20-exercise-insulin-decline-5e9fb2b9ff22cfb9.webp",
+      "original_image": "assets/originals/5e9fb2b9ff22cfb9.png",
+      "original_filename": "Plasma Insulin During Exercise at 50 Percent VO2 max - Diagram.png"
+    },
+    {
+      "question_id": "q-e20-prolonged-fasting-ketone-sparing",
+      "source_group_id": "g-634837fc480074436130",
+      "collection": "E20",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Prolonged Fasting Adaptation",
+      "tested_concept": "During prolonged fasting, hepatic conversion of mobilized fatty acids into ketone bodies supplies alternative CNS fuel and spares body protein from gluconeogenic catabolism",
+      "stem": "During a prolonged fast lasting several days, liver glycogen is exhausted and mobilizing body protein for gluconeogenesis carries high physiological cost. How does the liver adapt to sustain central nervous system energy supply while sparing structural protein?",
+      "options": [
+        "Converts mobilized fatty acids into hepatic ketone bodies",
+        "Synthesizes net glucose directly from adipose fatty acids",
+        "Exports intact skeletal muscle glycogen into portal blood",
+        "Halts cerebral metabolism to eliminate obligate glucose demand"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The central nervous system and red blood cells are major obligate glucose consumers, yet liver glycogen (~100 g) is depleted within roughly a day of fasting and body protein is a costly, last-resort fuel. Step 2. As adipose tissue mobilizes abundant free fatty acids, hepatocytes oxidize them and synthesize water-soluble ketone bodies. Step 3. The brain adapts during prolonged fasting to derive a substantial fraction of its ATP from hepatic ketone bodies, reducing systemic glucose demand and sparing skeletal muscle and organ protein.",
+      "choice_rationales": [
+        "Correct. Hepatic ketogenesis from mobilized fatty acids provides an alternative cerebral fuel during prolonged fasting, markedly reducing gluconeogenic protein breakdown.",
+        "Incorrect. Fatty acid carbon chains cannot undergo net conversion into glucose in humans; only the glycerol backbone of triglycerides contributes to gluconeogenesis.",
+        "Incorrect. Skeletal muscle lacks glucose-6-phosphatase and cannot export glycogen-derived glucose into the bloodstream.",
+        "Incorrect. Cerebral energy demand remains high and continuous; the brain adapts by using ketone bodies alongside glucose rather than halting metabolism."
+      ],
+      "citations": [
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 9
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 14
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism Notes.pdf",
+          "page": 2
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E20 RLS slides, lecture notes, and transcript.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Ketone-Mediated Protein Sparing",
+      "condition_overview": "Hepatic ketogenesis from adipose free fatty acids allows the brain to reduce glucose reliance during prolonged fasting, preserving vital body protein."
+    },
+    {
+      "question_id": "q-e20-growth-hormone-protein-anabolism",
+      "source_group_id": "g-a5653af4edb797e1bacf",
+      "collection": "E20",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Counter-Regulatory Hormone Comparison",
+      "tested_concept": "Growth hormone is catabolic for carbohydrate and lipid (glucose-sparing via decreased peripheral insulin sensitivity) but is uniquely protein-anabolic in skeletal muscle via IGF-1",
+      "stem": "Growth hormone promotes adipose lipolysis and lowers peripheral insulin sensitivity to spare glucose during fasting and stress. Which metabolic effect distinguishes growth hormone from cortisol in skeletal muscle?",
+      "options": [
+        "Accelerates net skeletal muscle proteolysis for gluconeogenesis",
+        "Promotes skeletal muscle protein anabolism via IGF-1",
+        "Inhibits free fatty acid oxidation in resting muscle",
+        "Increases basal metabolic rate through direct mitochondrial uncoupling"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Like cortisol, growth hormone acts as a glucose-sparing, counter-regulatory hormone by mobilizing free fatty acids and reducing peripheral insulin sensitivity so glucose is conserved for the CNS. Step 2. However, cortisol is broadly catabolic for skeletal muscle protein to supply gluconeogenic amino acids, whereas growth hormone is an exception in protein metabolism. Step 3. Acting largely through IGF-1, growth hormone stimulates amino acid uptake and protein synthesis in skeletal muscle, preserving or expanding lean muscle mass.",
+      "choice_rationales": [
+        "Incorrect. Net skeletal muscle proteolysis for gluconeogenic substrates is driven by cortisol rather than growth hormone.",
+        "Correct. Growth hormone is carbohydrate- and lipid-catabolic (glucose-sparing) yet uniquely promotes skeletal muscle protein anabolism via IGF-1.",
+        "Incorrect. Growth hormone increases lipid mobilization and fatty acid oxidation to spare glucose rather than inhibiting it.",
+        "Incorrect. Setting overall basal metabolic rate is the permissive role of thyroid hormone rather than growth hormone."
+      ],
+      "citations": [
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 25
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism Notes.pdf",
+          "page": 4
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E20 RLS slides, lecture notes, and transcript.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Growth Hormone Metabolic Specificity",
+      "condition_overview": "Growth hormone spares glucose by promoting lipolysis and peripheral insulin resistance while preserving skeletal muscle protein through IGF-1–mediated anabolism."
+    },
+    {
+      "question_id": "q-e20-renal-gluconeogenesis-acidosis",
+      "source_group_id": "g-cd7a89e83f77f30efda4",
+      "collection": "E20",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Renal Metabolic Integration",
+      "tested_concept": "During prolonged fasting or severe stress with metabolic acidosis, the kidney becomes a significant glucose producer from amino acids while generating NH₃ to buffer acid",
+      "stem": "During prolonged fasting complicated by ketoacidosis, an extra-hepatic organ becomes a major contributor to systemic glucose production from amino acids while simultaneously generating NH₃ to regulate acid–base balance. Which organ performs this dual role?",
+      "options": [
+        "Skeletal muscle via branched-chain amino acid oxidation",
+        "Adipose tissue via glycerol-3-phosphate dephosphorylation",
+        "Kidney via renal gluconeogenesis and ammonia excretion",
+        "Pancreas via alpha-cell amino acid conversion"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. While the liver is the primary short-term glucose producer, prolonged fasting and severe stress activate substantial gluconeogenesis in the kidney. Step 2. Renal gluconeogenesis utilizes amino acids (notably glutamine), releasing ammonium/ammonia (NH₃) into the urine to buffer excess hydrogen ions during metabolic acidosis while returning newly synthesized glucose to the bloodstream. Step 3. Growth hormone further supports this renal glucose-producing response during prolonged stress and acidosis.",
+      "choice_rationales": [
+        "Incorrect. Skeletal muscle lacks glucose-6-phosphatase and cannot export newly formed glucose into the systemic circulation.",
+        "Incorrect. Adipose tissue releases glycerol and free fatty acids to the liver rather than performing systemic gluconeogenesis or NH₃ buffering.",
+        "Correct. During prolonged fasting and acidosis, the kidney becomes a significant source of systemic glucose while simultaneously producing NH₃ to buffer excess acid.",
+        "Incorrect. Pancreatic alpha cells secrete glucagon to regulate hepatic metabolism rather than serving as a major organ of gluconeogenesis or acid buffering."
+      ],
+      "citations": [
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 7
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 25
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism Notes.pdf",
+          "page": 2
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism Notes.pdf",
+          "page": 4
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E20 RLS slides, lecture notes, and transcript.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Renal Gluconeogenesis in Acidosis",
+      "condition_overview": "In prolonged fasting and acidosis, the kidney couples amino acid–derived gluconeogenesis with NH₃ generation to defend both glycemia and acid–base balance."
+    },
+    {
+      "question_id": "q-e20-epinephrine-vs-glucagon-specificity",
+      "source_group_id": "g-77fe58970d7f6bc5880b",
+      "collection": "E20",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Acute Counter-Regulatory Comparison",
+      "tested_concept": "Glucagon acts predominantly on the liver to defend blood glucose above 2.5 mmol/L, whereas epinephrine rapidly drives muscle glycogenolysis, adipose lipolysis, and increased cardiac output",
+      "stem": "Both glucagon and epinephrine act rapidly to mobilize energy during acute stress, yet their target tissues differ substantially. Compared with glucagon, which triad of actions is specifically mediated by epinephrine?",
+      "options": [
+        "Hepatic ketogenesis, renal NH₃ buffering, and muscle anabolism",
+        "Hepatic glycogenesis, adipose lipid storage, and decreased heart rate",
+        "Hepatic glycogenolysis and hepatic gluconeogenesis in the liver",
+        "Muscle glycogenolysis, adipose lipolysis, and increased cardiac output"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Glucagon is secreted by pancreatic alpha cells primarily to defend against hypoglycemia (maintaining blood glucose above ~2.5 mmol/L) and acts almost exclusively on the liver. Step 2. Epinephrine, released rapidly by the adrenal medulla during acute stress or exercise, acts broadly across extra-hepatic tissues as well as the liver. Step 3. Specifically, epinephrine stimulates skeletal muscle glycogenolysis, accelerates adipose tissue lipolysis, and increases cardiac output to ensure rapid vascular delivery of mobilized fuels and oxygen to working muscle.",
+      "choice_rationales": [
+        "Incorrect. Muscle protein anabolism and renal NH₃-coupled gluconeogenesis are characteristic of growth hormone rather than acute epinephrine signaling.",
+        "Incorrect. Glycogenesis and lipid storage are insulin-mediated anabolic processes, and epinephrine increases rather than decreases heart rate.",
+        "Incorrect. Acting almost exclusively on the liver describes glucagon, not epinephrine.",
+        "Correct. Unlike liver-focused glucagon, epinephrine mobilizes muscle glycogen and adipose FFA while elevating cardiac output to speed fuel delivery."
+      ],
+      "citations": [
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 23
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 24
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism Notes.pdf",
+          "page": 3
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism Notes.pdf",
+          "page": 4
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E20 RLS slides, lecture notes, and transcript.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Epinephrine vs. Glucagon Target Specificity",
+      "condition_overview": "Glucagon defends systemic glycemia primarily at the liver, whereas epinephrine coordinates muscle glycogenolysis, adipose lipolysis, and cardiovascular fuel delivery."
+    },
+    {
+      "question_id": "q-e20-pre-exercise-glucose-lipolysis-block",
+      "source_group_id": "g-432107c3a68c7f75f8cc",
+      "collection": "E20",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Exercise Nutrition Timing",
+      "tested_concept": "Ingesting glucose immediately before exercise raises plasma insulin, which suppresses adipose tissue lipase activity, reduces FFA availability, and forces earlier reliance on limited glucose",
+      "stem": "A recreational runner drinks a concentrated glucose beverage immediately before starting a 60-minute moderate-intensity run. How does this pre-exercise glucose load adversely affect substrate mobilization during the run?",
+      "options": [
+        "Elevated insulin suppresses adipose lipase and FFA mobilization",
+        "Elevated glucagon blocks skeletal muscle glycogen phosphorylase activity",
+        "Elevated cortisol halts hepatic gluconeogenesis from circulating lactate",
+        "Elevated epinephrine prevents glucose entry into working muscle"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Ingesting a glucose bolus right before exercise triggers a brisk pancreatic insulin surge to handle the absorbed carbohydrate load. Step 2. High circulating insulin potently inhibits hormone-sensitive lipase in adipose tissue, blunting free fatty acid mobilization at the very time working muscle needs lipid fuel. Step 3. With adipose FFA release suppressed, the exercising muscle relies more heavily on limited carbohydrate stores, explaining why water is generally preferred over sugary drinks for non-maximal exercise.",
+      "choice_rationales": [
+        "Correct. The pre-exercise glucose load elevates insulin, which suppresses adipose lipase activity, lowers plasma FFA availability, and increases reliance on finite carbohydrate reserves.",
+        "Incorrect. Pre-exercise glucose suppresses rather than elevates glucagon, and glucagon does not block skeletal muscle glycogen phosphorylase.",
+        "Incorrect. Cortisol stimulates rather than halts hepatic gluconeogenesis and is not suppressed by a glucose bolus in a way that blocks lactate recycling.",
+        "Incorrect. Contracting skeletal muscle takes up glucose effectively during exercise; the defect from pre-exercise sugar is insulin-mediated suppression of lipolysis."
+      ],
+      "citations": [
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 34
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism Notes.pdf",
+          "page": 5
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E20 RLS slides, lecture notes, and transcript.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Pre-Exercise Hyperinsulinemia",
+      "condition_overview": "Glucose ingestion immediately before exercise elevates insulin, suppressing adipose lipolysis and forcing premature dependence on limited carbohydrate stores."
+    },
+    {
+      "question_id": "q-e20-cortisol-essential-24h",
+      "source_group_id": "g-7768294d51c5230d0f1d",
+      "collection": "E20",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 1,
+      "study_skill": "mechanism",
+      "question_type": "Counter-Regulatory Hormone Essentiality",
+      "tested_concept": "Cortisol is essential for life—complete acute absence typically leads to mortality within approximately 24 hours due to loss of gluconeogenic and permissive counter-regulatory support",
+      "stem": "Among the hormones coordinating systemic energy homeostasis and stress adaptation, complete acute absence of which hormone is typically fatal within approximately 24 hours without replacement?",
+      "options": [
+        "Growth hormone",
+        "Cortisol",
+        "Thyroid hormone",
+        "Glucagon"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Counter-regulatory hormones operate on overlapping timescales, with glucagon and epinephrine acting rapidly and cortisol and thyroid hormone providing slower, permissive support. Step 2. Despite having modest acute glycemic effects when infused by itself, cortisol is uniquely essential for life; in its complete absence, mortality typically ensues within ~24 hours. Step 3. This lethality reflects cortisol's indispensable role in sustaining hepatic gluconeogenesis and enabling permissive responsiveness to catecholamines and glucagon during physiological stress.",
+      "choice_rationales": [
+        "Incorrect. Growth hormone deficiency alters body composition and linear growth over months to years rather than causing death within 24 hours.",
+        "Correct. Cortisol is essential for life, and complete acute deficiency typically results in mortality within approximately 24 hours without glucocorticoid replacement.",
+        "Incorrect. Thyroid hormone has a long half-life and permissive role in basal metabolic rate; deficiency develops gradually over weeks rather than killing within 24 hours.",
+        "Incorrect. Epinephrine, cortisol, and growth hormone provide redundant counter-regulatory defense against hypoglycemia, so isolated glucagon loss is not fatal within 24 hours."
+      ],
+      "citations": [
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 26
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism Notes.pdf",
+          "page": 4
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E20 RLS slides, lecture notes, and transcript.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Glucocorticoid Essentiality",
+      "condition_overview": "Cortisol is uniquely essential for survival (~24 hours without replacement) because it sustains hepatic gluconeogenesis and permissive stress hormone signaling."
+    },
+    {
+      "question_id": "q-e20-post-exercise-repletion-partition",
+      "source_group_id": "g-6e914228313e4edffa66",
+      "collection": "E20",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Post-Exercise Fuel Repletion",
+      "tested_concept": "Post-exercise recovery is anabolic in skeletal muscle (replenishing glycogen and intramuscular lipids) while catabolic in liver and adipose tissue, coordinated by the insulin-to-glucagon ratio",
+      "stem": "Following strenuous endurance exercise, skeletal muscle must replenish both glycogen and intramuscular lipid (IMCL) stores before the next bout of activity. How are metabolic states partitioned across organs during this post-exercise recovery phase?",
+      "options": [
+        "Catabolic in skeletal muscle with anabolic storage in adipose tissue",
+        "Anabolic in liver and fat with catabolic breakdown in muscle",
+        "Anabolic in skeletal muscle with catabolic mobilization in liver and fat",
+        "Catabolic across muscle, liver, and adipose tissue simultaneously"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Strenuous exercise depletes both skeletal muscle glycogen and intramuscular lipid (IMCL) droplets, both of which must be restored during recovery. Step 2. To supply skeletal muscle with fatty acids for IMCL re-esterification and glucose for glycogen resynthesis (supplemented by dietary intake when liver glycogen is exhausted), adipose tissue and liver remain net fuel exporters. Step 3. Thus, post-exercise recovery is simultaneously anabolic in skeletal muscle and catabolic in liver and adipose tissue, coordinated not by a single hormone level alone but by the dynamic ratio of insulin, glucagon, and epinephrine.",
+      "choice_rationales": [
+        "Incorrect. Skeletal muscle is rebuilding glycogen and IMCL (anabolic), whereas adipose tissue is exporting free fatty acids (catabolic).",
+        "Incorrect. This reverses the physiological post-exercise partition: muscle is the anabolic recipient while liver and adipose mobilize substrates.",
+        "Correct. Post-exercise recovery is anabolic in skeletal muscle (replenishing glycogen and IMCL) while catabolic in liver and adipose tissue, guided by the insulin/glucagon ratio.",
+        "Incorrect. If skeletal muscle remained catabolic during recovery, neither muscle glycogen nor intramuscular lipids could be repleted."
+      ],
+      "citations": [
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 35
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism Notes.pdf",
+          "page": 5
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism Notes.pdf",
+          "page": 6
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E20 RLS slides, lecture notes, and transcript.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Post-Exercise Fuel Repletion",
+      "condition_overview": "Recovery after endurance exercise pairs anabolic glycogen and IMCL restoration in muscle with catabolic mobilization from liver and adipose tissue."
     }
   ],
   "cases": [],

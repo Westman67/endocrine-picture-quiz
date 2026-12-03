@@ -4875,6 +4875,202 @@
           }
         }
       ]
+    },
+    {
+      "asset_id": "a-503c0e8a9e0ed10ac87a9b70391903c06bd6860ae35222b75e7d068fdaf8b030",
+      "source_id": "s-c0841f454b606089e3dc",
+      "source_group_id": "g-04b94aa13bfba37c8650",
+      "lecture_id": "E20",
+      "relative_path": "E20/Energy Utilization in the Fasting Phase - Diagram.png",
+      "sha256": "503c0e8a9e0ed10ac87a9b70391903c06bd6860ae35222b75e7d068fdaf8b030",
+      "dimensions": [
+        580,
+        428
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E20 lecture original and quiz-safe derivative.",
+      "tested_concept": "Fasting-phase inter-organ metabolism: hepatocytes export glucose via G6P hydrolysis, whereas skeletal muscle lacks glucose-6-phosphatase and retains glycogen locally",
+      "original_asset": "assets/originals/503c0e8a9e0ed10a.png",
+      "display_asset": "assets/display/e20-fasting-phase-metabolism-503c0e8a9e0ed10a.webp",
+      "source_origin": "lecture",
+      "source_collection": "E20 Lecture RLS",
+      "source_citation": {
+        "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+        "page": 9
+      },
+      "source_document_sha256": "559e37c1bb427fe25da8f066ec1a3149dc000168cc4525654db1cb4e88c642b0",
+      "current_document_sha256": "559e37c1bb427fe25da8f066ec1a3149dc000168cc4525654db1cb4e88c642b0",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E20 RLS slides, lecture notes, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-affed5202cb55d56f168",
+          "asset": "assets/display/e20-fasting-phase-metabolism-503c0e8a9e0ed10a.webp",
+          "zoom_asset": "assets/zoom/e20-fasting-phase-metabolism-503c0e8a9e0ed10a.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              580,
+              428
+            ],
+            "output_dimensions": [
+              435,
+              321
+            ],
+            "reason": "Quiz-safe derivative preserving compact tissue abbreviations without naming glucose-6-phosphatase."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-b4ace90db7decdb11c8697abdb6863192c553017c00a26c2c72735d76c884c49",
+      "source_id": "s-90f173e3fda6f6ff8718",
+      "source_group_id": "g-d13348136ed8c2bb241c",
+      "lecture_id": "E20",
+      "relative_path": "E20/Respiratory Quotient and Fuel Use in Prolonged Exercise - Diagram.png",
+      "sha256": "b4ace90db7decdb11c8697abdb6863192c553017c00a26c2c72735d76c884c49",
+      "dimensions": [
+        379,
+        437
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E20 lecture original and quiz-safe derivative.",
+      "tested_concept": "Prolonged endurance exercise shifts RQ from ~0.93 toward ~0.74 as lipid oxidation replaces carbohydrate, capping maximal sustainable intensity near 50–60% VO₂ max",
+      "original_asset": "assets/originals/b4ace90db7decdb1.png",
+      "display_asset": "assets/display/e20-prolonged-exercise-rq-fuel-b4ace90db7decdb1.webp",
+      "source_origin": "lecture",
+      "source_collection": "E20 Lecture RLS",
+      "source_citation": {
+        "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+        "page": 17
+      },
+      "source_document_sha256": "559e37c1bb427fe25da8f066ec1a3149dc000168cc4525654db1cb4e88c642b0",
+      "current_document_sha256": "559e37c1bb427fe25da8f066ec1a3149dc000168cc4525654db1cb4e88c642b0",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E20 RLS slides, lecture notes, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-264a677b68824af5714b",
+          "asset": "assets/display/e20-prolonged-exercise-rq-fuel-b4ace90db7decdb1.webp",
+          "zoom_asset": "assets/zoom/e20-prolonged-exercise-rq-fuel-b4ace90db7decdb1.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              379,
+              437
+            ],
+            "output_dimensions": [
+              285,
+              328
+            ],
+            "reason": "Quiz-safe derivative masking legend labels FAT and CHO as Fuel A and Fuel B."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-4babd96e6ef9756acd877c3413f22e7c8dc1f1ecd4516e0e8e18f887173202c6",
+      "source_id": "s-f81a0f6200e18d8edce5",
+      "source_group_id": "g-c394e15e24ac91d2d432",
+      "lecture_id": "E20",
+      "relative_path": "E20/Hormone Interactions on Blood Glucose - Diagram.png",
+      "sha256": "4babd96e6ef9756acd877c3413f22e7c8dc1f1ecd4516e0e8e18f887173202c6",
+      "dimensions": [
+        592,
+        720
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E20 lecture original and quiz-safe derivative.",
+      "tested_concept": "Counter-regulatory hormone synergy: glucagon plus epinephrine is additive, whereas adding cortisol produces permissive, markedly amplified and sustained hyperglycemia",
+      "original_asset": "assets/originals/4babd96e6ef9756a.png",
+      "display_asset": "assets/display/e20-hormone-synergy-blood-glucose-4babd96e6ef9756a.webp",
+      "source_origin": "lecture",
+      "source_collection": "E20 Lecture RLS",
+      "source_citation": {
+        "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+        "page": 28
+      },
+      "source_document_sha256": "559e37c1bb427fe25da8f066ec1a3149dc000168cc4525654db1cb4e88c642b0",
+      "current_document_sha256": "559e37c1bb427fe25da8f066ec1a3149dc000168cc4525654db1cb4e88c642b0",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E20 RLS slides, lecture notes, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-aa449ee71f14124711d3",
+          "asset": "assets/display/e20-hormone-synergy-blood-glucose-4babd96e6ef9756a.webp",
+          "zoom_asset": "assets/zoom/e20-hormone-synergy-blood-glucose-4babd96e6ef9756a.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              592,
+              720
+            ],
+            "output_dimensions": [
+              444,
+              540
+            ],
+            "reason": "Quiz-safe derivative masking the top curve label Cortisol + Glucagon + Epinephrine as Regimen A."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-5e9fb2b9ff22cfb97c12bbeedc09637e8bd57adb419d75b04a865eac8aba1fc2",
+      "source_id": "s-0081b23f24e02f5c7d0d",
+      "source_group_id": "g-0c0ed80161d01c4e6c77",
+      "lecture_id": "E20",
+      "relative_path": "E20/Plasma Insulin During Exercise at 50 Percent VO2 max - Diagram.png",
+      "sha256": "5e9fb2b9ff22cfb97c12bbeedc09637e8bd57adb419d75b04a865eac8aba1fc2",
+      "dimensions": [
+        376,
+        326
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E20 lecture original and quiz-safe derivative.",
+      "tested_concept": "During moderate exercise at 50% VO₂ max, plasma glucose remains stable while plasma insulin declines, relieving inhibition of adipose lipolysis and FFA release",
+      "original_asset": "assets/originals/5e9fb2b9ff22cfb9.png",
+      "display_asset": "assets/display/e20-exercise-insulin-decline-5e9fb2b9ff22cfb9.webp",
+      "source_origin": "lecture",
+      "source_collection": "E20 Lecture RLS",
+      "source_citation": {
+        "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+        "page": 31
+      },
+      "source_document_sha256": "559e37c1bb427fe25da8f066ec1a3149dc000168cc4525654db1cb4e88c642b0",
+      "current_document_sha256": "559e37c1bb427fe25da8f066ec1a3149dc000168cc4525654db1cb4e88c642b0",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E20 RLS slides, lecture notes, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-ebdda25f0a49597a19e0",
+          "asset": "assets/display/e20-exercise-insulin-decline-5e9fb2b9ff22cfb9.webp",
+          "zoom_asset": "assets/zoom/e20-exercise-insulin-decline-5e9fb2b9ff22cfb9.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              376,
+              326
+            ],
+            "output_dimensions": [
+              282,
+              245
+            ],
+            "reason": "Quiz-safe derivative masking Y-axis label Plasma Insulin as Plasma Hormone X."
+          }
+        }
+      ]
     }
   ]
 }

@@ -191,6 +191,16 @@
       ],
       "gaps": [],
       "basis": "All 26 Physiology items from 26-27 Endocrine Quiz 1 (Examplify), including the reconstructed Q10 dose-response curve visual."
+    },
+    "E20": {
+      "status": "Reviewed and integrated (Quiz 2)",
+      "tested_summary": [
+        "Fasting vs. digestive fuel partitioning and absence of glucose-6-phosphatase in skeletal muscle (e20-fasting-phase-metabolism)",
+        "Prolonged exercise RQ crossover, 50–60% VO₂ max lipid oxidation ceiling, and pre-exercise glucose-induced insulin suppression of lipolysis",
+        "Counter-regulatory hormone roles: cortisol permissive synergy with glucagon + epinephrine, cortisol 24-hour essentiality, GH protein anabolism via IGF-1, renal gluconeogenesis/NH₃ buffering in acidosis, epinephrine vs. glucagon specificity, exercise insulin decline, and post-exercise muscle vs. liver/adipose recovery partition"
+      ],
+      "gaps": [],
+      "basis": "11 schema-v2 Physiology items (4 masked/verified visuals + 7 text items) grounded in E20 RLS, Notes, and Transcript (Dr. Carl Thompson), excluding non-tested rote biochemistry pathways and table numbers."
     }
   }
 }

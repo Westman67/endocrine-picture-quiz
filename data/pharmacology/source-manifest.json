@@ -295,6 +295,153 @@
           }
         }
       ]
+    },
+    {
+      "asset_id": "a-3865e7374b704fc09b8bdad49985c80c0224baaa812aa8a4ccd3831ea823ab41",
+      "source_id": "s-064f23d45950b9ca0036",
+      "source_group_id": "g-a615d4d0a8603cf749d0",
+      "lecture_id": "E19",
+      "relative_path": "E19/Bisphosphonate Inhibition of Farnesyl Pyrophosphate Synthase - Diagram.png",
+      "sha256": "3865e7374b704fc09b8bdad49985c80c0224baaa812aa8a4ccd3831ea823ab41",
+      "dimensions": [
+        2088,
+        1684
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E19 lecture original and quiz-safe derivative.",
+      "tested_concept": "Nitrogen-containing bisphosphonates inhibit osteoclast farnesyl pyrophosphate synthase (FPPS), impairing protein prenylation and causing osteoclast apoptosis",
+      "original_asset": "assets/originals/3865e7374b704fc0.png",
+      "display_asset": "assets/display/e19-bisphosphonate-fpps-3865e7374b704fc0.webp",
+      "source_origin": "lecture",
+      "source_collection": "E19 Lecture RLS",
+      "source_citation": {
+        "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+        "page": 13
+      },
+      "source_document_sha256": "115118e645ede66d3b3150b88f3a527cdf91f74885de0da5b034944da4c1ba4e",
+      "current_document_sha256": "115118e645ede66d3b3150b88f3a527cdf91f74885de0da5b034944da4c1ba4e",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E19 Dr. Powers RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-51241d11c120f55fb247",
+          "asset": "assets/display/e19-bisphosphonate-fpps-3865e7374b704fc0.webp",
+          "zoom_asset": "assets/zoom/e19-bisphosphonate-fpps-3865e7374b704fc0.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              2088,
+              1684
+            ],
+            "output_dimensions": [
+              1300,
+              1049
+            ],
+            "reason": "Quiz-safe derivative replacing FPPS labels with neutral Enzyme X callouts."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-e5ab4e0488c7a68b22e84cb7f1181664a3c72b33d9d8954a19217c91091633b2",
+      "source_id": "s-f4cfcc150ebd108f11e7",
+      "source_group_id": "g-65e49a1098faeb9b13bb",
+      "lecture_id": "E19",
+      "relative_path": "E19/Osteonecrosis of the Jaw - Clinical Photo.png",
+      "sha256": "e5ab4e0488c7a68b22e84cb7f1181664a3c72b33d9d8954a19217c91091633b2",
+      "dimensions": [
+        1111,
+        745
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E19 lecture original and quiz-safe derivative.",
+      "tested_concept": "Osteonecrosis of the jaw (ONJ) near a tooth extraction site in a patient on antiresorptive therapy; complete dental extractions 3–6 months before starting",
+      "original_asset": "assets/originals/e5ab4e0488c7a68b.png",
+      "display_asset": "assets/display/e19-osteonecrosis-jaw-e5ab4e0488c7a68b.webp",
+      "source_origin": "lecture",
+      "source_collection": "E19 Lecture RLS",
+      "source_citation": {
+        "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+        "page": 14
+      },
+      "source_document_sha256": "115118e645ede66d3b3150b88f3a527cdf91f74885de0da5b034944da4c1ba4e",
+      "current_document_sha256": "115118e645ede66d3b3150b88f3a527cdf91f74885de0da5b034944da4c1ba4e",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E19 Dr. Powers RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-eaf7273687e5813c1858",
+          "asset": "assets/display/e19-osteonecrosis-jaw-e5ab4e0488c7a68b.webp",
+          "zoom_asset": "assets/zoom/e19-osteonecrosis-jaw-e5ab4e0488c7a68b.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1111,
+              745
+            ],
+            "output_dimensions": [
+              1111,
+              745
+            ],
+            "reason": "Unmasked quiz-safe clinical photo of osteonecrosis of the jaw near a tooth extraction site."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-941542462e5f9b6851b551fa5e40e0617916434ad318c705ccb038ad9859888f",
+      "source_id": "s-ad3fda4f0b08468fadab",
+      "source_group_id": "g-df33164befcbd1c2278d",
+      "lecture_id": "E19",
+      "relative_path": "E19/Bone Mineral Density Change With Osteoporosis Therapies - Diagram.png",
+      "sha256": "941542462e5f9b6851b551fa5e40e0617916434ad318c705ccb038ad9859888f",
+      "dimensions": [
+        2634,
+        1626
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E19 lecture original and quiz-safe derivative.",
+      "tested_concept": "BMD curves comparing anabolic bone formation stimulators (Class A) vs. antiresorptive inhibitors (Class B, limited by coupled remodeling)",
+      "original_asset": "assets/originals/941542462e5f9b68.png",
+      "display_asset": "assets/display/e19-bmd-therapy-curves-941542462e5f9b68.webp",
+      "source_origin": "lecture",
+      "source_collection": "E19 Lecture RLS",
+      "source_citation": {
+        "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+        "page": 21
+      },
+      "source_document_sha256": "115118e645ede66d3b3150b88f3a527cdf91f74885de0da5b034944da4c1ba4e",
+      "current_document_sha256": "115118e645ede66d3b3150b88f3a527cdf91f74885de0da5b034944da4c1ba4e",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E19 Dr. Powers RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-e364943ad2a2f560c9ee",
+          "asset": "assets/display/e19-bmd-therapy-curves-941542462e5f9b68.webp",
+          "zoom_asset": "assets/zoom/e19-bmd-therapy-curves-941542462e5f9b68.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              2634,
+              1626
+            ],
+            "output_dimensions": [
+              1300,
+              687
+            ],
+            "reason": "Quiz-safe derivative replacing anabolic and antiresorptive drug labels with neutral Class A and Class B callouts."
+          }
+        }
+      ]
     }
   ]
 }
