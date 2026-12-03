@@ -2016,6 +2016,451 @@
       "case_context": null,
       "condition_name": "Teprotumumab (Anti-IGF-1R) in Thyroid Eye Disease",
       "condition_overview": "Teprotumumab is a targeted IGF-1R inhibitor biologic (8 infusions every 3 weeks) approved for thyroid eye disease (Graves orbitopathy)."
+    },
+    {
+      "question_id": "q-e6-conivaptan-vs-tolvaptan",
+      "source_group_id": "g-c05e8e65173fa581bfc5",
+      "collection": "E6",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Drug Comparison & Receptor Selectivity",
+      "tested_concept": "Conivaptan is an IV V₁/V₂ antagonist used for hyponatremia and heart failure, whereas tolvaptan is an oral selective V₂ antagonist used for hyponatremia",
+      "stem": "A hospitalized patient with decompensated heart failure and hyponatremia is started on intravenous conivaptan rather than oral tolvaptan. Which pharmacologic property distinguishes conivaptan from tolvaptan?",
+      "options": [
+        "Blocks both V₁ and V₂ receptors and is given intravenously",
+        "Selectively activates V₂ receptors and is given intranasally",
+        "Selectively blocks V₂ receptors and is given orally",
+        "Stimulates both V₁ and V₂ receptors and is given subcutaneously"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Both conivaptan and tolvaptan are vasopressin receptor antagonists ('vaptans') used to treat hyponatremia by blocking V₂-mediated collecting-duct free water reabsorption. Step 2. Conivaptan blocks both V₁ and V₂ receptors (useful in hyponatremia and heart failure) and is administered intravenously, whereas tolvaptan is an oral selective V₂ receptor antagonist.",
+      "choice_rationales": [
+        "Correct. Conivaptan is an intravenous dual V₁ and V₂ receptor antagonist used for hyponatremia and heart failure.",
+        "Selective V₂ receptor activation by intranasal spray describes desmopressin (DDAVP), which can cause rather than treat hyponatremia.",
+        "Selective V₂ receptor blockade via oral dosing describes tolvaptan rather than conivaptan.",
+        "Dual V₁ and V₂ receptor activation via parenteral dosing describes native vasopressin rather than a vaptan antagonist."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 9
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E6 Dr. Powers RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Vasopressin Antagonists (Conivaptan vs. Tolvaptan)",
+      "condition_overview": "Conivaptan is an IV V₁/V₂ antagonist for hyponatremia and heart failure; tolvaptan is an oral selective V₂ antagonist for hyponatremia."
+    },
+    {
+      "question_id": "q-e6-oxytocin-uses-toxicity",
+      "source_group_id": "g-a0e5aecdf45fac531bfd",
+      "collection": "E6",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Clinical Uses & Adverse Effects",
+      "tested_concept": "Oxytocin IV infusion induces labor and treats postpartum hemorrhage/incomplete abortion (intranasal spray facilitates lactation); excessive dosing causes uterine rupture, cervical laceration, neonatal trauma, and hypertension",
+      "stem": "An obstetric patient receives a titrated intravenous infusion of oxytocin to induce labor. Which major adverse effect can result from excessive dosing of this posterior pituitary peptide?",
+      "options": [
+        "Uterine rupture, hemorrhage, neonatal trauma, and hypertension",
+        "Severe hyponatremia from collecting duct V₂ hyperactivation",
+        "Ovarian hyperstimulation syndrome with massive capillary-leak ascites",
+        "Agranulocytosis presenting with acute pharyngitis and fever"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Oxytocin acts on uterine smooth muscle and lactating mammary myoepithelium; intravenous infusions are titrated to induce/facilitate labor, treat incomplete abortion, or control postpartum hemorrhage, while intranasal spray facilitates lactation. Step 2. Excessive oxytocin dosing can cause severe uterine overstimulation leading to uterine rupture, cervical laceration with hemorrhage, neonatal trauma, and elevated blood pressure.",
+      "choice_rationales": [
+        "Correct. Excessive oxytocin dosing causes hemorrhage from uterine rupture or cervical laceration, trauma to the neonate, and increased blood pressure.",
+        "Fatal hyponatremia from renal collecting duct V₂ activation is the classic toxicity of vasopressin and desmopressin.",
+        "Ovarian hyperstimulation syndrome with capillary-leak ascites is an adverse effect of exogenous gonadotropins (FSH/hCG), not oxytocin.",
+        "Agranulocytosis is the most serious adverse effect of thioamide antithyroid drugs (methimazole/PTU)."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 9
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E6 Dr. Powers RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Oxytocin — Clinical Uses & Toxicity",
+      "condition_overview": "IV oxytocin induces labor and treats postpartum hemorrhage/incomplete abortion (intranasal for lactation); overdose risks uterine rupture, cervical laceration, neonatal trauma, and hypertension."
+    },
+    {
+      "question_id": "q-e6-corticotropin-cosyntropin-uses",
+      "source_group_id": "g-d3c61adab2dbfcd2b555",
+      "collection": "E6",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Clinical Indications",
+      "tested_concept": "Corticotropin (ACTH 1–39) and cosyntropin (ACTH 1–24) have few therapeutic uses because oral corticosteroids produce similar effects, but ACTH is used for infantile spasms (West syndrome) and steroid-refractory MS/SLE",
+      "stem": "Corticotropin (ACTH 1–39) and cosyntropin (ACTH 1–24) are rarely used clinically because oral corticosteroids achieve similar glucocorticoid effects. For which neurodevelopmental condition does corticotropin retain a recognized therapeutic role?",
+      "options": [
+        "Infantile spasms (West syndrome)",
+        "Laron dwarfism with GH resistance",
+        "Central diabetes insipidus with polyuria",
+        "Castration-resistant prostate cancer"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. ACTH stimulates endogenous adrenal steroid (cortisol) production, so oral corticosteroids have largely replaced it for most inflammatory indications. Step 2. Corticotropin remains used for infantile spasms (West syndrome) and occasionally for relapsing multiple sclerosis or SLE unresponsive to standard corticosteroid therapy.",
+      "choice_rationales": [
+        "Correct. Corticotropin (ACTH) is used clinically for infantile spasms (West syndrome) as well as selected corticosteroid-refractory autoimmune disorders.",
+        "Laron dwarfism (GH receptor resistance) is treated with recombinant IGF-1 complexed with IGF-BP3 (mecasermin), not ACTH.",
+        "Central diabetes insipidus is treated with the selective V₂ agonist desmopressin (DDAVP).",
+        "Castration-resistant prostate cancer is treated with abiraterone or androgen receptor antagonists (enzalutamide, bicalutamide)."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 14
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E6 Dr. Powers RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Corticotropin (ACTH 1–39) & Cosyntropin (ACTH 1–24)",
+      "condition_overview": "Rarely used because oral corticosteroids achieve similar effects; retained indications include infantile spasms (West syndrome) and selected steroid-refractory MS/SLE."
+    },
+    {
+      "question_id": "q-e6-gonadorelin-pulsatile-pump",
+      "source_group_id": "g-d25be839f08838a784cf",
+      "collection": "E6",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Dosing Pattern & Receptor Physiology",
+      "tested_concept": "Native GnRH (gonadorelin, 4-min half-life) given via chronic pulsatile infusion pump every 30–60 min restores physiologic LH/FSH in hypothalamic infertility while avoiding multiple births and OHSS",
+      "stem": "A woman with hypothalamic amenorrhea receives native GnRH (gonadorelin, half-life 4 minutes) via a portable infusion pump programmed to pulse every 30–60 minutes. What is the key clinical advantage of this pulsatile regimen over exogenous FSH/hCG injections?",
+      "options": [
+        "Avoids ovarian hyperstimulation syndrome and multiple births",
+        "Induces rapid chemical castration via pituitary receptor downregulation",
+        "Requires a single depot injection every 24 weeks",
+        "Directly replaces endometrial progesterone for embryo implantation"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Native GnRH (gonadorelin) has a ~4-minute half-life and requires pulsatile delivery (every 30–60 min) to mimic physiologic hypothalamic secretion and stimulate normal pituitary LH and FSH release. Step 2. Because it preserves physiologic feedback regulation, pulsatile gonadorelin avoids the risks of ovarian hyperstimulation syndrome (OHSS) and multiple births seen with exogenous gonadotropins (whereas continuous GnRH superagonists cause receptor downregulation and chemical castration).",
+      "choice_rationales": [
+        "Correct. Chronic pulsatile gonadorelin reproduces physiologic LH/FSH patterns and avoids the multiple births and ovarian hyperstimulation syndrome associated with exogenous gonadotropins.",
+        "Receptor desensitization and chemical castration occur with continuous long-acting GnRH superagonists (e.g., leuprolide), the opposite of pulsatile gonadorelin.",
+        "Depot formulations lasting 1–12 months (such as 24-week leuprolide) are long-acting GnRH superagonists, not native 4-minute gonadorelin.",
+        "Progesterone is administered separately during IVF to prepare the endometrium for implantation."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 20
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E6 Dr. Powers RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Pulsatile Gonadorelin (Native GnRH) Therapy",
+      "condition_overview": "Native GnRH (4-min t₁/₂) given in 30–60 min pulses restores physiologic LH/FSH in hypothalamic infertility while avoiding OHSS and multiple births."
+    },
+    {
+      "question_id": "q-e6-bromocriptine-vs-cabergoline",
+      "source_group_id": "g-10949aa7354ffd817577",
+      "collection": "E6",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Dopamine Agonist Comparison",
+      "tested_concept": "Bromocriptine (ergot D₂ agonist, 8-hr duration, 2–3× daily, more N/V) vs. cabergoline (14-day duration, 2×/wk, less N/V); D₂ agonists also paradoxically reduce GH in mixed PRL/GH-secreting acromegaly",
+      "stem": "Both bromocriptine and cabergoline are ergot-derived D₂ receptor agonists used for prolactinomas at much lower doses than in Parkinson disease. Which clinical profile accurately describes bromocriptine compared with cabergoline?",
+      "options": [
+        "Shorter 8-hour duration requiring 2–3× daily dosing with more nausea",
+        "Longer 14-day duration requiring twice-weekly dosing with less nausea",
+        "Selective V₂ receptor agonism ineffective against mixed PRL/GH adenomas",
+        "Direct somatostatin receptor blockade used for Parkinson disease"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Bromocriptine and cabergoline are ergot D₂ agonists that shrink prolactinomas (~85% of cases), restore fertility, and can paradoxically lower GH in mixed prolactin/GH-secreting acromegaly. Step 2. Bromocriptine has an 8-hour duration requiring oral dosing 2–3 times daily and tends to cause more nausea and vomiting, whereas cabergoline has a 14-day duration allowing twice-weekly dosing with better GI tolerability.",
+      "choice_rationales": [
+        "Correct. Bromocriptine has an 8-hour duration (dosed 2–3× daily orally) and causes more nausea and vomiting than twice-weekly cabergoline.",
+        "A 14-day duration with twice-weekly dosing and less nausea describes cabergoline rather than bromocriptine.",
+        "Bromocriptine is a D₂ receptor agonist (not a V₂ agonist) and can paradoxically lower GH in tumors secreting both prolactin and GH.",
+        "Bromocriptine activates D₂ receptors rather than blocking somatostatin receptors, and it is widely used in endocrine hyperprolactinemia."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 28
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E6 Dr. Powers RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Bromocriptine vs. Cabergoline (D₂ Agonists)",
+      "condition_overview": "Both are ergot D₂ agonists shrinking prolactinomas (lower doses than Parkinson disease) and paradoxically lowering GH in mixed PRL/GH tumors; bromocriptine is 2–3×/day (8-hr) vs. cabergoline 2×/wk (14-day)."
+    },
+    {
+      "question_id": "q-e6-enzalutamide-vs-abiraterone",
+      "source_group_id": "g-94b2ea8f8ca5e18ae7c2",
+      "collection": "E6",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Prostate Cancer Pharmacology",
+      "tested_concept": "In castration-resistant prostate cancer (driven partly by adrenal androstenedione/DHEA), bicalutamide/nilutamide/enzalutamide directly block androgen receptors, whereas abiraterone inhibits CYP17A1 (17α-hydroxylase) and requires glucocorticoid replacement",
+      "stem": "A man with castration-resistant prostate cancer progressing despite depot leuprolide is evaluated for enzalutamide versus abiraterone. How does the mechanism of enzalutamide (or bicalutamide/nilutamide) differ from abiraterone?",
+      "options": [
+        "Directly antagonizes androgen receptors without blocking adrenal cortisol synthesis",
+        "Inhibits adrenal 17α-hydroxylase and requires concurrent glucocorticoid replacement",
+        "Downregulates pituitary GnRH receptors to eliminate testicular LH stimulation",
+        "Blocks peripheral 5'-deiodinase to reduce circulating testosterone conversion"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Castration-resistant prostate cancer progresses despite GnRH-analog castration in part because adrenal androgens (androstenedione and DHEA) weakly activate the androgen receptor. Step 2. Enzalutamide, bicalutamide, and nilutamide are potent androgen receptor antagonists that block residual androgen signaling directly, whereas abiraterone inhibits adrenal 17α-hydroxylase (blocking both androgen and cortisol precursors, thus requiring glucocorticoid replacement).",
+      "choice_rationales": [
+        "Correct. Enzalutamide, bicalutamide, and nilutamide directly block androgen receptors against residual adrenal androgens without inhibiting cortisol synthesis.",
+        "Inhibition of adrenal 17α-hydroxylase (CYP17A1) requiring glucocorticoid replacement is the mechanism of abiraterone rather than enzalutamide.",
+        "Pituitary GnRH receptor downregulation is the mechanism of GnRH superagonists such as leuprolide, not androgen receptor antagonists.",
+        "Peripheral 5'-deiodinase converts T₄ to T₃ in thyroid physiology rather than mediating prostate androgen signaling."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 24
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E6 Dr. Powers RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Androgen Receptor Antagonists vs. Abiraterone in CRPC",
+      "condition_overview": "In CRPC, bicalutamide, nilutamide, and enzalutamide block androgen receptors directly, whereas abiraterone inhibits adrenal 17α-hydroxylase and requires glucocorticoid replacement."
+    },
+    {
+      "question_id": "q-e15-liothyronine-liotrix-vs-t4",
+      "source_group_id": "g-4d9bb0b3068cd475cbba",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Thyroid Replacement Formulations",
+      "tested_concept": "Levothyroxine (T₄, Vd 10 L) is preferred over liothyronine (T₃, Vd 40 L, 10× receptor potency) and liotrix (T₄/T₃ mix) because T₄ provides a stable circulating protein-bound depot converted peripherally to T₃",
+      "stem": "Although liothyronine (T₃) and liotrix (a T₄/T₃ mixture) are available for hypothyroidism, levothyroxine (T₄) is the most commonly prescribed replacement agent. What pharmacokinetic advantage favors levothyroxine over liothyronine?",
+      "options": [
+        "Provides a stable circulating depot converted gradually to active T₃",
+        "Exhibits tenfold higher nuclear receptor potency than liothyronine",
+        "Has a larger volume of distribution (40 L) than liothyronine (10 L)",
+        "Avoids plasma protein binding so free T₄ exceeds 50% in blood"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. T₃ (liothyronine) is the active nuclear-receptor ligand (T₄ has ~10% of T₃'s receptor potency) and has a larger volume of distribution (40 L vs. 10 L for T₄). Step 2. Because T₄ is > 99.96% bound to plasma proteins (chiefly TBG), levothyroxine serves as a large, stable circulating depot that peripheral D₁ and D₂ deiodinases gradually convert into active T₃, making it preferred over liothyronine or liotrix.",
+      "choice_rationales": [
+        "Correct. Levothyroxine (T₄) provides a stable, highly protein-bound circulating depot converted steadily into active T₃ by peripheral tissues.",
+        "T₃ (liothyronine) has ~10× greater receptor potency than T₄, not vice versa.",
+        "T₃ has the larger volume of distribution (40 L), whereas T₄ has a smaller volume of distribution (10 L).",
+        "Over 99.96% of circulating T₄ is bound to plasma proteins (primarily TBG), leaving < 0.04% free."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 7
+        },
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 13
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E15 Dr. Powers RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Levothyroxine vs. Liothyronine & Liotrix",
+      "condition_overview": "Levothyroxine (T₄) is preferred over liothyronine (T₃) and liotrix (T₄/T₃ mix) because highly bound T₄ provides a stable circulating depot converted peripherally to active T₃."
+    },
+    {
+      "question_id": "q-e15-lithium-carbamazepine-thyroid",
+      "source_group_id": "g-410fbad992f339e577b0",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Drug-Induced Thyroid Dysfunction",
+      "tested_concept": "Lithium inhibits T₃ and T₄ synthesis by suppressing TSH signaling, whereas carbamazepine accelerates hepatic metabolism of exogenous T₄",
+      "stem": "A 42-year-old man with bipolar disorder develops hypothyroidism after starting lithium therapy, while another hypothyroid patient on stable levothyroxine develops an elevated TSH after starting carbamazepine. Which mechanisms explain these two drug effects respectively?",
+      "options": [
+        "Lithium suppresses TSH signaling; carbamazepine accelerates hepatic T₄ metabolism",
+        "Lithium accelerates hepatic T₄ metabolism; carbamazepine blocks TSH signaling",
+        "Lithium destroys thyroid C cells; carbamazepine blocks gastrointestinal NIS",
+        "Lithium activates thyroid TRβ; carbamazepine inhibits peripheral D₃ deiodinase"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Lithium inhibits thyroid hormone synthesis and release by suppressing TSH receptor signaling in follicular cells, frequently causing hypothyroidism or goiter. Step 2. Carbamazepine induces hepatic metabolic enzymes that accelerate T₄ clearance, raising levothyroxine dose requirements in patients dependent on exogenous T₄.",
+      "choice_rationales": [
+        "Correct. Lithium suppresses TSH signaling to inhibit T₃/T₄ synthesis, whereas carbamazepine accelerates hepatic T₄ metabolism.",
+        "This reverses the two drug mechanisms: lithium suppresses TSH signaling and carbamazepine accelerates hepatic T₄ metabolism.",
+        "Lithium acts on follicular TSH signaling rather than destroying C cells, and carbamazepine induces hepatic enzymes rather than blocking GI NIS.",
+        "Resmetirom (not lithium) is a selective TRβ agonist, and carbamazepine accelerates T₄ inactivation rather than inhibiting D₃."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 10
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E15 Dr. Powers RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Lithium & Carbamazepine Effects on Thyroid Status",
+      "condition_overview": "Lithium inhibits T₃/T₄ synthesis by suppressing TSH signaling; carbamazepine increases hepatic T₄ metabolism, raising levothyroxine requirements."
+    },
+    {
+      "question_id": "q-e15-ipodate-steroids-acetaminophen",
+      "source_group_id": "g-2d882b685851b5b423d2",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Adjunctive Severe Hyperthyroidism Drugs",
+      "tested_concept": "In severe hyperthyroidism/thyroid storm, iodinated radiocontrast media (ipodate, off-label) inhibit T₄→T₃ deiodination, glucocorticoids treat adrenal insufficiency/Graves orbitopathy, and acetaminophen controls fever",
+      "stem": "In addition to antithyroid thioamides and β-blockers, several adjunctive agents are used in severe hyperthyroidism. Which mechanism explains the historical off-label use of iodinated radiocontrast agents such as ipodate?",
+      "options": [
+        "Inhibits peripheral deiodination of T₄ into active T₃",
+        "Directly antagonizes cardiac β₁-adrenergic receptors",
+        "Destroys follicular cells via short-range β-particle emission",
+        "Blocks orbital fibroblast IGF-1 receptors in thyroid eye disease"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Adjunctive agents in severe hyperthyroidism include β-blockers (or diltiazem/verapamil in asthma) for rate control, glucocorticoids (for possible adrenal insufficiency or Graves orbitopathy), and acetaminophen (plus cooling blankets) for fever. Step 2. Iodinated radiocontrast media such as ipodate have been used off-label because they inhibit peripheral deiodination of T₄ to biologically active T₃.",
+      "choice_rationales": [
+        "Correct. Iodinated radiocontrast media (e.g., ipodate) inhibit peripheral conversion (deiodination) of T₄ to active T₃.",
+        "Cardiac β-adrenergic blockade is provided by propranolol or metoprolol rather than radiocontrast media.",
+        "Short-range β-particle follicular destruction is the mechanism of radioactive iodine (¹³¹I), not ipodate.",
+        "IGF-1 receptor inhibition in thyroid eye disease is the mechanism of the biologic teprotumumab."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only conceptual reasoning item",
+      "joint_panels": [],
+      "image": null,
+      "zoom_image": null,
+      "original_image": null,
+      "original_filename": null,
+      "citations": [
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 21
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against E15 Dr. Powers RLS slides and spoken transcript.",
+      "accepted_synonyms": [],
+      "review_status": "approved",
+      "case_context": null,
+      "condition_name": "Adjunctive Agents in Severe Hyperthyroidism (Ipodate, Steroids, Acetaminophen)",
+      "condition_overview": "Severe hyperthyroidism adjuncts: ipodate (off-label T₄→T₃ deiodinase block), glucocorticoids (adrenal insufficiency & GO), acetaminophen (fever), and β-blockers/CCBs (rate control)."
     }
   ],
   "cases": [],

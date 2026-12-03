@@ -100,6 +100,7 @@ Endo Quiz App/
 ### 4.1 Medical Grounding & Scope
 
 - Never fabricate clinical, pathologic, radiographic, or pharmacologic facts not explicitly stated in the lecture RLS/transcript/Obsidian Detailed Notes or directly visible in the image.
+- **Dr. Powers pharmacology drug coverage invariant:** For every pharmacology lecture given by Dr. C. Andrew Powers (`E6`, `E15`, `E19`, and upcoming Diabetes lectures), ensure **every covered drug** in the RLS gets a dedicated question covering its mechanism, clinical indication, pharmacokinetics/dosing, or key toxicity.
 - Strictly honor `Not Required` exclusions in each lecture's Obsidian note (for example: E6 omits ACTH gelatin vial cost, recombinant vs. urinary gonadotropin origin, and granular IVF day-by-day protocols; E9 omits the endocrine disease grid, hyperphosphatemic rickets/raised FGF23, random GH/low GH during hypoglycemia, Carney complex, T₃ for depression/cardiac surgery, and MC4R/setmelanotide).
 - 3rd-party visuals (`source_origin: "third_party"`): Only include 3rd-party images (Bootcamp, B&B, First Aid) that strictly match in-scope lecture topics, and always label them `source_origin: "third_party"`.
 
