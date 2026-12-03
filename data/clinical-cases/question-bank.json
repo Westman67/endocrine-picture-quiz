@@ -742,6 +742,300 @@
       "zoom_image": null,
       "original_image": null,
       "original_filename": null
+    },
+    {
+      "question_id": "q-e15-c5-graves-tsh-r-ab",
+      "source_group_id": "g-03f4b1aaef73203a489a",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Clinical Case (E10 + E12 + E15)",
+      "tested_concept": "Graves disease combines TSH-receptor stimulating antibodies driving autonomous thyroid hormone excess with orbital fibroblast GAG deposition causing proptosis",
+      "stem": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min after an upper respiratory infection. Exam shows a diffuse bruit over the thyroid; TSH is < 0.01 mIU/L and free T₄ is markedly elevated. What immune mechanism explains both her diffuse thyroid hyperactivity and her bilateral eye findings?",
+      "options": [
+        "Cytotoxic T-cell destruction of follicles with passive hormone leak",
+        "TSH-receptor stimulating IgG activating follicular cells and orbital fibroblasts",
+        "Anti-thyroperoxidase antibodies blocking colloid iodination and coupling",
+        "Granulomatous macrophage infiltration expanding retro-orbital fat"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Diffuse thyroid enlargement with a bruit, severe hyperthyroidism, and bilateral proptosis (orbitopathy) identify Graves disease decompensating into thyroid storm. Step 2. Graves disease is driven by IgG autoantibodies that bind and activate the TSH receptor (TSHR) on thyroid follicular cells, stimulating unregulated hormone synthesis and hyperplasia. Step 3. Activation of TSHR (and IGF-1R crosstalk) on retro-orbital fibroblasts induces glycosaminoglycan (GAG) accumulation and inflammation, causing proptosis.",
+      "choice_rationales": [
+        "Incorrect. Cytotoxic follicle destruction with passive hormone release characterizes painless or subacute thyroiditis rather than diffuse Graves goiter with orbitopathy.",
+        "Correct. TSH-receptor stimulating antibodies drive both diffuse thyroid hormone overproduction and retro-orbital fibroblast GAG deposition.",
+        "Incorrect. Anti-TPO antibodies are associated with Hashimoto thyroiditis and impaired synthesis rather than stimulatory hyperthyroidism and proptosis.",
+        "Incorrect. Granulomatous infiltration characterizes subacute De Quervain thyroiditis, which causes a tender thyroid without Graves orbitopathy."
+      ],
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 14
+        },
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 22
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and transcripts.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Graves Disease Pathogenesis",
+      "condition_overview": "TSH-receptor stimulating IgG drives both diffuse hyperthyroidism and orbital fibroblast GAG accumulation in Graves disease.",
+      "case_id": "case-e15-thyroid-storm",
+      "scenario": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min after an upper respiratory infection. Exam shows a diffuse thyroid bruit; TSH is < 0.01 mIU/L and free T₄ is markedly elevated.",
+      "lead_in": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min after an upper respiratory infection. Exam shows a diffuse bruit over the thyroid; TSH is < 0.01 mIU/L and free T₄ is markedly elevated. What immune mechanism explains both her diffuse thyroid hyperactivity and her bilateral eye findings?"
+    },
+    {
+      "question_id": "q-e15-c5-storm-beta-blocker",
+      "source_group_id": "g-0c03f01db8945c2f5578",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Cross-Lecture Clinical Case (E10 + E15)",
+      "tested_concept": "Propranolol provides rapid adrenergic symptom control in thyroid storm and additionally inhibits peripheral D₁-mediated T₄-to-T₃ conversion",
+      "stem": "To immediately stabilize this patient's severe tachycardia, tremor, and adrenergic hyperresponsiveness while also blunting peripheral conversion of T₄ to active T₃, which agent is most appropriate?",
+      "options": [
+        "Propranolol",
+        "Levothyroxine",
+        "Radioactive iodine (¹³¹I)",
+        "Teprotumumab"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Thyroid hormone upregulates beta-adrenergic receptors, amplifying catecholamine-driven tachycardia and arrhythmia risk during thyroid storm. Step 2. Propranolol rapidly blocks beta-adrenergic receptors to control heart rate and agitation while additionally inhibiting peripheral deiodinase-mediated T₄→T₃ conversion. Step 3. This dual action makes propranolol a cornerstone of immediate thyroid storm stabilization.",
+      "choice_rationales": [
+        "Correct. Propranolol rapidly blunts beta-adrenergic symptoms (tachycardia, tremor) and reduces peripheral T₄-to-T₃ conversion.",
+        "Incorrect. Levothyroxine is exogenous T₄ replacement for hypothyroidism and would dangerously worsen thyroid storm.",
+        "Incorrect. Radioactive iodine takes weeks to months to reduce thyroid function and can initially trigger thyroiditis with further hormone release.",
+        "Incorrect. Teprotumumab is an anti-IGF-1R monoclonal antibody for chronic Graves orbitopathy rather than acute cardiovascular stabilization in thyroid storm."
+      ],
+      "citations": [
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 18
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and transcripts.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Adrenergic Blockade in Thyroid Storm",
+      "condition_overview": "Propranolol controls severe beta-adrenergic manifestations and inhibits peripheral T₄→T₃ conversion in thyroid storm.",
+      "case_id": "case-e15-thyroid-storm",
+      "scenario": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min after an upper respiratory infection. Exam shows a diffuse thyroid bruit; TSH is < 0.01 mIU/L and free T₄ is markedly elevated.",
+      "lead_in": "To immediately stabilize this patient's severe tachycardia, tremor, and adrenergic hyperresponsiveness while also blunting peripheral conversion of T₄ to active T₃, which agent is most appropriate?"
+    },
+    {
+      "question_id": "q-e15-c5-iodide-after-thioamide",
+      "source_group_id": "g-2502e4022a019ad7ce20",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Clinical Case (E10 + E15)",
+      "tested_concept": "In thyroid storm, PTU must be administered before high-dose potassium iodide (SSKI) so TPO organification is blocked first, preventing the iodide load from fueling new thyroid hormone synthesis",
+      "stem": "The team initiates PTU and plans to add high-dose potassium iodide (SSKI) to rapidly halt colloid hormone release. Why must PTU be administered at least one hour before SSKI?",
+      "options": [
+        "SSKI forms an insoluble gastric complex that blocks PTU absorption",
+        "Blocking TPO first prevents iodide from fueling new hormone synthesis",
+        "PTU upregulates basolateral NIS channels so SSKI can enter follicles",
+        "SSKI irreversibly inhibits peripheral propranolol beta-receptor binding"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. High-dose iodide (SSKI/Lugol solution) rapidly inhibits thyroid hormone proteolysis and release from colloid (Wolff-Chaikoff / release blockade). Step 2. However, if excess iodide is supplied before thioamide blockade of thyroid peroxidase (TPO), autonomous Graves follicles can incorporate the iodide substrate into additional T₄ and T₃ (Jod-Basedow phenomenon). Step 3. Giving PTU first blocks TPO organification and coupling, allowing subsequent iodide to safely halt hormone release.",
+      "choice_rationales": [
+        "Incorrect. SSKI does not form an insoluble gastric complex with PTU; the sequencing rule reflects intrathyroidal TPO blockade before iodide exposure.",
+        "Correct. Inhibiting TPO with PTU first prevents the subsequent iodide load from serving as substrate for new thyroid hormone synthesis.",
+        "Incorrect. PTU inhibits TPO and D₁ rather than upregulating NIS to facilitate SSKI uptake.",
+        "Incorrect. Potassium iodide does not interfere with propranolol binding at cardiac beta-adrenergic receptors."
+      ],
+      "citations": [
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 14
+        },
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 18
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and transcripts.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Thioamide-Before-Iodide Sequencing",
+      "condition_overview": "Blocking TPO with PTU before administering high-dose iodide prevents iodide-fueled hormone synthesis while enabling rapid release blockade.",
+      "case_id": "case-e15-thyroid-storm",
+      "scenario": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min after an upper respiratory infection. Exam shows a diffuse thyroid bruit; TSH is < 0.01 mIU/L and free T₄ is markedly elevated.",
+      "lead_in": "The team initiates PTU and plans to add high-dose potassium iodide (SSKI) to rapidly halt colloid hormone release. Why must PTU be administered at least one hour before SSKI?"
+    },
+    {
+      "question_id": "q-e17-c6-albumin-corrected-ca",
+      "source_group_id": "g-3254f65173b300c5af4f",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Cross-Lecture Clinical Case (E14 + E16 + E17)",
+      "tested_concept": "Because ~40% of total serum calcium is albumin-bound, hypoalbuminemia masks true hypercalcemia; correcting for albumin (+0.8 mg/dL per 1 g/dL below 4.0) or measuring ionized Ca²⁺ reveals clinically significant hypercalcemia",
+      "stem": "A 64-year-old woman with chronic malnutrition and recurrent kidney stones has a total serum calcium of 10.1 mg/dL (normal 8.5–10.2), serum albumin of 2.5 g/dL, and elevated intact PTH (118 pg/mL). What is the most accurate interpretation of her calcium status?",
+      "options": [
+        "Normocalcemia ruling out autonomous parathyroid hormone excess",
+        "Hypercalcemia masked by hypoalbuminemia (corrected Ca²⁺ ~11.3 mg/dL)",
+        "Hypocalcemia driving compensatory secondary hyperparathyroidism",
+        "Pseudohypercalcemia from elevated albumin–calcium binding affinity"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Roughly 40% of total serum calcium is bound to albumin, whereas only ionized Ca²⁺ is physiologically active and sensed by the parathyroid CaSR (E16). Step 2. Using the standard correction (+0.8 mg/dL for each 1.0 g/dL drop in albumin below 4.0 g/dL), her albumin of 2.5 g/dL adds 1.2 mg/dL → corrected calcium ≈ 11.3 mg/dL. Step 3. Pairing elevated corrected (or directly measured ionized) Ca²⁺ with elevated PTH confirms PTH-dependent hypercalcemia.",
+      "choice_rationales": [
+        "Incorrect. Normocalcemia on uncorrected total calcium is misleading when serum albumin is low, so autonomous parathyroid hormone excess is not ruled out.",
+        "Correct. Adjusting for hypoalbuminemia (albumin 2.5 g/dL adds ~1.2 mg/dL) reveals true hypercalcemia (~11.3 mg/dL) paired with elevated PTH.",
+        "Incorrect. Hypoalbuminemia lowers protein-bound calcium rather than causing true hypocalcemia or compensatory secondary hyperparathyroidism; corrected calcium is elevated.",
+        "Incorrect. Low albumin reduces rather than increases protein-bound calcium, masking true hypercalcemia rather than creating pseudohypercalcemia."
+      ],
+      "citations": [
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 10
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 10
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and transcripts.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Albumin Correction in Hypercalcemia",
+      "condition_overview": "Hypoalbuminemia lowers total serum calcium and can mask true hypercalcemia; calculate corrected Ca²⁺ or measure ionized Ca²⁺ directly.",
+      "case_id": "case-e17-hypercalcemia-bone",
+      "scenario": "A 64-year-old woman with chronic malnutrition and recurrent nephrolithiasis has a total serum calcium of 10.1 mg/dL (normal 8.5–10.2), serum albumin of 2.5 g/dL, and elevated intact PTH (118 pg/mL).",
+      "lead_in": "A 64-year-old woman with chronic malnutrition and recurrent kidney stones has a total serum calcium of 10.1 mg/dL (normal 8.5–10.2), serum albumin of 2.5 g/dL, and elevated intact PTH (118 pg/mL). What is the most accurate interpretation of her calcium status?"
+    },
+    {
+      "question_id": "q-e17-c6-fhh-vs-phpt-feca",
+      "source_group_id": "g-861665a51247e3f78cdb",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Cross-Lecture Clinical Case (E16 + E17)",
+      "tested_concept": "Measuring 24-hour urinary calcium excretion (FeCa) distinguishes primary hyperparathyroidism (normal/high urinary Ca²⁺, FeCa > 0.02) from FHH (FeCa < 0.01) before committing to surgery",
+      "stem": "Before considering parathyroid surgery in this patient with PTH-dependent hypercalcemia, which test best distinguishes sporadic primary hyperparathyroidism from familial hypocalciuric hypercalcemia (FHH)?",
+      "options": [
+        "24-hour urine calcium and fractional excretion of calcium (FeCa)",
+        "Serum 25-hydroxyvitamin D and total alkaline phosphatase",
+        "Contrast neck CT to measure parathyroid gland diameter and size",
+        "Oral glucose tolerance test with serial serum phosphate"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Both primary hyperparathyroidism (E17) and FHH (E16) present with hypercalcemia and normal-to-elevated PTH, so serum calcium and PTH alone cannot reliably separate them. Step 2. In FHH, inactivating CaSR mutations in the renal thick ascending limb cause avid calcium reabsorption (FeCa < 0.01), whereas primary HPT typically produces elevated filtered calcium load and normal-to-high urinary calcium (FeCa > 0.02, contributing to nephrolithiasis). Step 3. Confirming FeCa > 0.02 supports primary HPT rather than FHH.",
+      "choice_rationales": [
+        "Correct. Calculating 24-hour urinary calcium / FeCa cleanly separates hypocalciuric FHH (< 0.01) from primary hyperparathyroidism (> 0.02).",
+        "Incorrect. Serum 25(OH)D and alkaline phosphatase assess vitamin D status and bone turnover but cannot distinguish FHH from primary HPT.",
+        "Incorrect. Anatomical imaging localizes a parathyroid adenoma after biochemical diagnosis; it cannot exclude FHH.",
+        "Incorrect. Oral glucose tolerance testing evaluates acromegaly or diabetes rather than parathyroid CaSR handling."
+      ],
+      "citations": [
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 24
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 10
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and transcripts.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "FeCa Discrimination of Primary HPT vs. FHH",
+      "condition_overview": "24-hour urinary calcium (FeCa) is the key biochemical gate separating surgical primary HPT (> 0.02) from benign FHH (< 0.01).",
+      "case_id": "case-e17-hypercalcemia-bone",
+      "scenario": "A 64-year-old woman with chronic malnutrition and recurrent nephrolithiasis has a total serum calcium of 10.1 mg/dL (normal 8.5–10.2), serum albumin of 2.5 g/dL, and elevated intact PTH (118 pg/mL).",
+      "lead_in": "Before considering parathyroid surgery in this patient with PTH-dependent hypercalcemia, which test best distinguishes sporadic primary hyperparathyroidism from familial hypocalciuric hypercalcemia (FHH)?"
+    },
+    {
+      "question_id": "q-e17-c6-osteoporosis-anabolic-agent",
+      "source_group_id": "g-17c261f233e7af07136f",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Cross-Lecture Clinical Case (E14 + E19)",
+      "tested_concept": "After curative parathyroidectomy, severe osteoporosis with prior vertebral fractures benefits from an osteoanabolic agent such as intermittent recombinant PTH(1–34) (teriparatide), which stimulates osteoblast formation unlike continuous PTH",
+      "stem": "One year after curative resection of a solitary parathyroid adenoma, her serum calcium and PTH are normal, but DEXA still shows severe osteoporosis (spine T-score −3.4) with two prior vertebral compression fractures. Which therapy directly stimulates new osteoblastic bone formation via intermittent PTH1R activation?",
+      "options": [
+        "Teriparatide",
+        "Calcitonin",
+        "Raloxifene",
+        "Zoledronic acid"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Continuous PTH elevation (as in her prior parathyroid adenoma) is net catabolic on bone via sustained RANKL upregulation, whereas once-daily intermittent PTH(1–34) (teriparatide) shifts signaling toward osteoblast survival and new bone formation (E14/E19). Step 2. In severe postmenopausal osteoporosis with very low T-score and multiple fragility fractures, an osteoanabolic agent is preferred to rapidly rebuild trabecular bone mass. Step 3. Unlike antiresorptive drugs (bisphosphonates, raloxifene, calcitonin), teriparatide directly increases osteoblastic bone formation.",
+      "choice_rationales": [
+        "Correct. Once-daily intermittent teriparatide (PTH 1–34) acts as an osteoanabolic agent that stimulates new bone formation in severe osteoporosis.",
+        "Incorrect. Calcitonin is a weak antiresorptive peptide that inhibits osteoclasts and is reserved for short-term acute vertebral fracture pain rather than rebuilding severe bone loss.",
+        "Incorrect. Raloxifene is a selective estrogen receptor modulator (antiresorptive) rather than an osteoanabolic PTH1R agonist.",
+        "Incorrect. Zoledronic acid is a potent antiresorptive bisphosphonate that inhibits osteoclast FPPS rather than stimulating intermittent PTH1R bone formation."
+      ],
+      "citations": [
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 15
+        },
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 28
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and transcripts.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Intermittent vs. Continuous PTH Bone Therapy",
+      "condition_overview": "Once-daily intermittent teriparatide stimulates osteoblastic bone formation, contrasting with the catabolic bone loss of continuous PTH excess.",
+      "case_id": "case-e17-hypercalcemia-bone",
+      "scenario": "A 64-year-old woman with chronic malnutrition and recurrent nephrolithiasis has a total serum calcium of 10.1 mg/dL (normal 8.5–10.2), serum albumin of 2.5 g/dL, and elevated intact PTH (118 pg/mL).",
+      "lead_in": "One year after curative resection of a solitary parathyroid adenoma, her serum calcium and PTH are normal, but DEXA still shows severe osteoporosis (spine T-score −3.4) with two prior vertebral compression fractures. Which therapy directly stimulates new osteoblastic bone formation via intermittent PTH1R activation?"
     }
   ],
   "cases": [
@@ -784,6 +1078,26 @@
         "q-e11-c4-acromegaly-facies",
         "q-e11-c4-igf1-ogtt-workup",
         "q-e11-c4-acromegaly-treatment"
+      ]
+    },
+    {
+      "case_id": "case-e15-thyroid-storm",
+      "lecture": "E15",
+      "title": "Case 5: Graves Disease & Thyroid Storm (E10 + E12 + E15)",
+      "question_ids": [
+        "q-e15-c5-graves-tsh-r-ab",
+        "q-e15-c5-storm-beta-blocker",
+        "q-e15-c5-iodide-after-thioamide"
+      ]
+    },
+    {
+      "case_id": "case-e17-hypercalcemia-bone",
+      "lecture": "E17",
+      "title": "Case 6: Hypercalcemia Workup & Metabolic Bone Therapy (E14 + E16 + E17 + E19)",
+      "question_ids": [
+        "q-e17-c6-albumin-corrected-ca",
+        "q-e17-c6-fhh-vs-phpt-feca",
+        "q-e17-c6-osteoporosis-anabolic-agent"
       ]
     }
   ],

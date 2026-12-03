@@ -54,6 +54,26 @@
       ],
       "gaps": [],
       "basis": "All 3 Pharmacology items (Q15–Q17) from 26-27 Endocrine Quiz 1 (Examplify)."
+    },
+    "E15": {
+      "status": "Reviewed and integrated (Quiz 2)",
+      "tested_summary": [
+        "100% Dr. Powers E15 drug-by-drug coverage: levothyroxine, liothyronine, liotrix, desiccated thyroid, methimazole, PTU, potassium iodide (Lugol/SSKI), radioactive iodine (¹³¹I), propranolol, corticosteroids, cholestyramine, and teprotumumab"
+      ],
+      "gaps": [
+        "Add cross-lecture E10+E12+E15 thyroid storm/pregnancy/orbitopathy synthesis items"
+      ],
+      "basis": "15 schema-v2 Pharmacology items (2 visuals + 13 text) grounded in E15 RLS, Slides, and Transcript."
+    },
+    "E19": {
+      "status": "Reviewed and integrated (Quiz 2)",
+      "tested_summary": [
+        "100% Dr. Powers E19 drug-by-drug coverage: bisphosphonates (alendronate, risedronate, ibandronate, zoledronic acid), denosumab, estrogens, raloxifene, calcitonin, teriparatide/abaloparatide, romosozumab, calcium/vitamin D, and Paget disease therapy"
+      ],
+      "gaps": [
+        "Add cross-lecture E14+E17+E19 bone remodeling & osteoporosis drug-selection synthesis items"
+      ],
+      "basis": "12 schema-v2 Pharmacology items (3 visuals + 9 text) grounded in E19 RLS, Slides, and Transcript."
     }
   }
 }

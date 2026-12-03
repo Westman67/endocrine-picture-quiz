@@ -1,5 +1,32 @@
 {
   "schema_version": 1,
   "section": "clinical-cases",
-  "lectures": {}
+  "lectures": {
+    "E11": {
+      "status": "Reviewed and integrated (Quiz 2)",
+      "tested_summary": [
+        "4 linked multi-question pituitary clinical cases: Sheehan syndrome/hypopituitarism, nonfunctioning pituitary macroadenoma & post-op AVP-D, prolactinoma (cabergoline), and acromegaly (IGF-1/OGTT/transsphenoidal resection)"
+      ],
+      "gaps": [
+        "Consider adding Quiz 2 thyroid and calcium/MEN clinical cases"
+      ],
+      "basis": "13 schema-v2 Clinical Case items (4 visuals + 9 text) across 4 cases grounded in E11 RLS and Blank CS."
+    },
+    "E15": {
+      "status": "Reviewed and integrated (Quiz 2 Cross-Lecture Case 5)",
+      "tested_summary": [
+        "Graves disease TSHR-stimulating IgG + orbitopathy, thyroid storm propranolol stabilization, and PTU-before-SSKI sequencing (E10 + E12 + E15)"
+      ],
+      "gaps": [],
+      "basis": "3 linked clinical case questions in case-e15-thyroid-storm."
+    },
+    "E17": {
+      "status": "Reviewed and integrated (Quiz 2 Cross-Lecture Case 6)",
+      "tested_summary": [
+        "Hypoalbuminemia calcium correction, FeCa discrimination of primary HPT vs. FHH, and post-parathyroidectomy osteoanabolic teriparatide therapy (E14 + E16 + E17 + E19)"
+      ],
+      "gaps": [],
+      "basis": "3 linked clinical case questions in case-e17-hypercalcemia-bone."
+    }
+  }
 }

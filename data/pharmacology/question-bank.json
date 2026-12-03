@@ -3103,6 +3103,230 @@
       "case_context": null,
       "condition_name": "Paget Disease of Bone — Bisphosphonate Therapy",
       "condition_overview": "Focal disorganized remodeling with marked ↑alkaline phosphatase; treated with short-course zoledronic acid, risedronate, or alendronate (years of remission); denosumab is not used."
+    },
+    {
+      "question_id": "q-e15-xlec-follicular-cell-storm-sites",
+      "source_group_id": "g-13e36e7b28e568364969",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Synthesis (E10 + E15)",
+      "tested_concept": "In thyroid storm, PTU blocks TPO-mediated iodination (B), coupling (C), and D₁ deiodination (F), while high-dose iodide blocks colloid resorption (D)",
+      "stem": "A patient in thyroid storm receives propylthiouracil (PTU) followed one hour later by high-dose potassium iodide (SSKI). Which lettered steps in this thyroid follicular cell diagram are directly inhibited by this two-drug regimen?",
+      "options": [
+        "Steps A, B, and E",
+        "Steps B, C, D, and F",
+        "Steps A, D, and E",
+        "Steps C, E, and F"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. In the follicular cell diagram, Step A is basolateral NIS iodide uptake, Steps B and C are TPO-catalyzed iodination and coupling on thyroglobulin, Step D is colloid resorption/proteolysis, Step E is intracellular dehalogenase recycling, and Step F is T₄-to-T₃ conversion by deiodinases. Step 2. PTU inhibits TPO (Steps B and C) and also blocks peripheral/local D₁-mediated T₄→T₃ conversion (Step F). Step 3. High-dose potassium iodide given after PTU rapidly inhibits colloid resorption and hormone release (Step D), making B, C, D, and F the exact combined targets.",
+      "choice_rationales": [
+        "Incorrect. Step A (NIS) is inhibited by perchlorate or thiocyanate rather than PTU, and Step E (dehalogenase) is not a target of PTU or iodide.",
+        "Correct. PTU inhibits TPO-mediated iodination (B) and coupling (C) plus T₄→T₃ conversion (F), while high-dose iodide rapidly blocks colloid resorption (D).",
+        "Incorrect. Neither PTU nor potassium iodide directly blocks basolateral NIS transport (A) or intracellular dehalogenase (E).",
+        "Incorrect. This omits TPO-mediated iodination (B) and iodide-mediated blockade of colloid resorption (D), while incorrectly including dehalogenase (E)."
+      ],
+      "citations": [
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 10
+        },
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 6
+        },
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 18
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and transcripts.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Thyroid Storm Dual-Site Blockade",
+      "condition_overview": "Combining PTU (blocking TPO steps B/C and D₁ step F) with delayed high-dose iodide (blocking release step D) halts both hormone synthesis and acute secretion.",
+      "source_id": "s-13e36e7b28e568364969",
+      "variant_id": "v-eb484ebb82ee849ceb36",
+      "visual_clues": [
+        "B and C mark TPO + H₂O₂ iodination and coupling in colloid.",
+        "D marks colloid resorption back into the follicular cell; F marks D₁/D₂ T₄→T₃ conversion."
+      ],
+      "visual_target": "Combined inhibition of steps B, C, D, and F by PTU plus high-dose iodide",
+      "joint_panels": [],
+      "image": "assets/display/e15-xlec-follicular-cell-steps-d63514fc101d97db.webp",
+      "zoom_image": "assets/zoom/e15-xlec-follicular-cell-steps-d63514fc101d97db.webp",
+      "original_image": "assets/originals/d63514fc101d97db.png",
+      "original_filename": "Thyroid Hormone Synthesis in the Follicular Cell - Diagram.png"
+    },
+    {
+      "question_id": "q-e15-xlec-graves-pregnancy-trimester",
+      "source_group_id": "g-228e67c3fc650eb9ad23",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Cross-Lecture Synthesis (E12 + E15)",
+      "tested_concept": "In Graves disease during the first trimester of pregnancy, PTU is preferred over methimazole to avoid embryopathy, then switched to methimazole in the second trimester to reduce maternal hepatotoxicity, while ¹³¹I is contraindicated",
+      "stem": "A 28-year-old woman at 7 weeks' gestation presents with heat intolerance, diffuse goiter, exophthalmos, suppressed TSH, and elevated TSH-receptor stimulating antibodies. Which antithyroid strategy best balances fetal safety and maternal hepatic risk?",
+      "options": [
+        "Radioactive iodine ablation followed by levothyroxine replacement",
+        "Methimazole during the first trimester switched to PTU later",
+        "PTU during the first trimester switched to methimazole later",
+        "High-dose potassium iodide monotherapy throughout gestation"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Diffuse goiter, exophthalmos, and TSH-receptor stimulating antibodies confirm Graves disease (E12). Step 2. Radioactive iodine (¹³¹I) is strictly contraindicated in pregnancy because it crosses the placenta and ablates the fetal thyroid. Step 3. Methimazole carries first-trimester teratogenic risk (aplasia cutis, embryopathy), whereas PTU carries higher maternal hepatotoxicity risk; therefore PTU is used during the first trimester and transitioned to methimazole in the second trimester.",
+      "choice_rationales": [
+        "Incorrect. Radioactive iodine crosses the placenta and destroys the developing fetal thyroid gland, making it contraindicated during pregnancy.",
+        "Incorrect. This reverses the trimester-specific sequence: methimazole causes first-trimester embryopathy and should be avoided during organogenesis.",
+        "Correct. PTU avoids methimazole-associated first-trimester teratogenicity during organogenesis, and switching to methimazole afterward reduces maternal PTU hepatotoxicity.",
+        "Incorrect. Chronic high-dose iodide crosses the placenta and can induce fetal goiter and hypothyroidism, so it is avoided as ongoing monotherapy."
+      ],
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 14
+        },
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 16
+        },
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 20
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and transcripts.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Graves Disease Management in Pregnancy",
+      "condition_overview": "First-trimester PTU followed by second-trimester methimazole minimizes both fetal teratogenicity and maternal hepatotoxicity while avoiding ¹³¹I."
+    },
+    {
+      "question_id": "q-e19-xlec-rankl-opg-denosumab-pth",
+      "source_group_id": "g-014f87a6e82171771862",
+      "collection": "E19",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Synthesis (E14 + E17 + E19)",
+      "tested_concept": "Continuous PTH (as in primary hyperparathyroidism) upregulates osteoblast RANKL to drive osteoclast resorption; denosumab mimics endogenous OPG by binding RANKL and blocking the circled interaction",
+      "stem": "Continuous elevation of PTH in primary hyperparathyroidism stimulates osteoblasts to upregulate the circled ligand–receptor interaction, driving severe bone resorption. Which osteoporosis medication mimics endogenous OPG to directly block this circled pathway?",
+      "options": [
+        "Denosumab",
+        "Alendronate",
+        "Teriparatide",
+        "Romosozumab"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The green circle highlights osteoblast-expressed RANKL binding to RANK on osteoclasts and their precursors, which stimulates osteoclast differentiation and resorptive activity; endogenous osteoprotegerin (OPG) acts as a soluble decoy receptor blocking this interaction. Step 2. Continuous high PTH (as in primary hyperparathyroidism, E14/E17) increases the RANKL/OPG ratio, causing net catabolic bone loss. Step 3. Denosumab (E19) is a human monoclonal antibody against RANKL that functionally mimics OPG, preventing RANK activation and suppressing resorption.",
+      "choice_rationales": [
+        "Correct. Denosumab is an anti-RANKL monoclonal antibody that mimics endogenous OPG by binding RANKL and blocking the circled RANKL–RANK signal.",
+        "Incorrect. Alendronate is a nitrogen-containing bisphosphonate that inhibits osteoclast FPPS enzyme activity after bone uptake rather than binding extracellular RANKL.",
+        "Incorrect. Teriparatide is intermittent recombinant PTH(1–34) that stimulates osteoblastic bone formation rather than acting as an OPG-mimetic RANKL blocker.",
+        "Incorrect. Romosozumab is a monoclonal antibody that inhibits sclerostin (Wnt pathway inhibitor) rather than binding RANKL directly."
+      ],
+      "citations": [
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 12
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 12
+        },
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 20
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and transcripts.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "RANKL/OPG Axis & Denosumab Integration",
+      "condition_overview": "Continuous PTH drives osteoclast resorption via osteoblast RANKL; denosumab acts as a pharmacologic OPG mimic to block RANKL–RANK binding.",
+      "source_id": "s-014f87a6e82171771862",
+      "variant_id": "v-bd08cbe3ef43cb24d8fd",
+      "visual_clues": [
+        "Green circle encloses osteoblast RANKL activating osteoclast RANK.",
+        "Endogenous OPG is shown right beside the circled interaction intercepting RANKL."
+      ],
+      "visual_target": "RANKL–RANK interaction inhibited by OPG-mimetic denosumab",
+      "joint_panels": [],
+      "image": "assets/display/e19-xlec-osteoblast-rankl-osteoclast-20514739b271c77d.webp",
+      "zoom_image": "assets/zoom/e19-xlec-osteoblast-rankl-osteoclast-20514739b271c77d.webp",
+      "original_image": "assets/originals/20514739b271c77d.png",
+      "original_filename": "Osteoblast RANKL Osteoclast Differentiation - Diagram.png"
+    },
+    {
+      "question_id": "q-e19-xlec-ckd-mbd-bisphosphonate-contra",
+      "source_group_id": "g-d23d004756b878669014",
+      "collection": "E19",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Cross-Lecture Synthesis (E14 + E17 + E19)",
+      "tested_concept": "In stage 4–5 CKD, phosphate retention elevates FGF23 and suppresses 1,25(OH)₂D (causing secondary HPT), and bisphosphonates are avoided because they are renally excreted and risk nephrotoxicity or adynamic bone",
+      "stem": "A 68-year-old man with stage 4 chronic kidney disease (eGFR 22 mL/min) has hyperphosphatemia, elevated FGF23, low 1,25(OH)₂D, elevated PTH, and a low hip T-score. Why should intravenous zoledronic acid be avoided in this patient?",
+      "options": [
+        "Rapid hepatic metabolism eliminates bisphosphonates in renal failure",
+        "Renal excretion failure risks nephrotoxicity and adynamic bone",
+        "High FGF23 directly inactivates bisphosphonate hydroxyapatite binding",
+        "Secondary hyperparathyroidism completely blocks osteoclast apoptosis"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. In advanced CKD, declining renal mass causes phosphate retention, elevated FGF23, suppressed renal 1α-hydroxylase (↓1,25(OH)₂D), hypocalcemia, and secondary hyperparathyroidism (E14/E17). Step 2. Bisphosphonates such as zoledronic acid are eliminated unchanged by the kidneys rather than metabolized by the liver (E19). Step 3. In severe renal impairment (CrCl < 30–35 mL/min), bisphosphonates accumulate, risking acute nephrotoxicity and oversuppression of bone turnover (adynamic bone disease).",
+      "choice_rationales": [
+        "Incorrect. Bisphosphonates are not metabolized by the liver; they either bind hydroxyapatite in bone or are excreted unchanged in the urine.",
+        "Correct. Because bisphosphonates rely on renal excretion, severe CKD predisposes to drug accumulation, nephrotoxicity, and adynamic bone disease.",
+        "Incorrect. FGF23 suppresses renal 1α-hydroxylase and promotes phosphaturia, but it does not chemically block bisphosphonate binding to hydroxyapatite.",
+        "Incorrect. Bisphosphonates can still suppress osteoclasts, which is problematic in CKD-MBD because oversuppression worsens adynamic bone disease."
+      ],
+      "citations": [
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 45
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 22
+        },
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 15
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and transcripts.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "CKD-MBD & Bisphosphonate Contraindication",
+      "condition_overview": "Advanced CKD drives ↑FGF23/↓calcitriol secondary HPT and contraindicates renally cleared bisphosphonates due to nephrotoxicity and adynamic bone risk."
     }
   ],
   "cases": [],

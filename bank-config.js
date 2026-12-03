@@ -28,7 +28,7 @@ export const CLINICAL_CASES = {
     title: 'Endocrine · Clinical Cases',
     brand: 'CLINICAL CASES',
     eyebrow: 'Endocrine · Clinical Cases',
-    description: 'Practice E11 Pituitary Diseases linked multi-question clinical cases covering Sheehan syndrome/hypopituitarism, nonfunctioning pituitary macroadenoma & post-op AVP-D, prolactinoma, and acromegaly.',
+    description: 'Practice linked multi-question clinical cases covering E11 pituitary diseases (Sheehan syndrome, nonfunctioning macroadenoma & post-op AVP-D, prolactinoma, acromegaly) plus cross-lecture Quiz 2 cases on Graves thyroid storm (E10/E12/E15) and hypercalcemia/metabolic bone therapy (E14/E16/E17/E19).',
     footer: 'Endocrine · Clinical Cases',
     homeUrl: '?bank=clinical-cases',
 };
@@ -65,7 +65,7 @@ export const COMBINED = {
 };
 
 export const EXAM_SCOPE_KEY = 'endocrine-exam-scope-v1';
-export const DEFAULT_EXAM_SCOPE = 'quiz1';
+export const DEFAULT_EXAM_SCOPE = 'quiz2';
 export const EXAM_SCOPES = [
     { id: 'quiz1', label: 'Quiz 1', detail: 'E1–E9 · EX.1–EX.5 · Q1' },
     { id: 'quiz2', label: 'Quiz 2', detail: 'E10+ · EX.6–EX.12' },

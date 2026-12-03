@@ -2647,6 +2647,55 @@
           }
         }
       ]
+    },
+    {
+      "asset_id": "a-13e317b4c0e2933bddd858c724ea70bab44e3076409af659dea488e10286d74c",
+      "source_id": "s-3c81317eb6d4fcb5a83b",
+      "source_group_id": "g-3c81317eb6d4fcb5a83b",
+      "lecture_id": "E18",
+      "relative_path": "E18/Diagnostic Approach to a Thyroid Nodule - Algorithm.png",
+      "sha256": "13e317b4c0e2933bddd858c724ea70bab44e3076409af659dea488e10286d74c",
+      "dimensions": [
+        810,
+        335
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E18 cross-lecture synthesis visual.",
+      "tested_concept": "Thyroid nodule diagnostic algorithm: suppressed TSH triggers radionuclide scintigraphy to identify a hot (usually benign) nodule",
+      "original_asset": "assets/originals/13e317b4c0e2933b.png",
+      "display_asset": "assets/display/e18-xlec-thyroid-nodule-algorithm-13e317b4c0e2933b.webp",
+      "source_origin": "lecture",
+      "source_collection": "E18 Lecture RLS",
+      "source_citation": {
+        "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+        "page": 11
+      },
+      "source_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "current_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E18 RLS slides and cross-lecture sources.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-ad8541e8d13eec4dec1b",
+          "asset": "assets/display/e18-xlec-thyroid-nodule-algorithm-13e317b4c0e2933b.webp",
+          "zoom_asset": "assets/zoom/e18-xlec-thyroid-nodule-algorithm-13e317b4c0e2933b.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              810,
+              335
+            ],
+            "output_dimensions": [
+              608,
+              213
+            ],
+            "reason": "Cropped Key Takeaway banner and masked Step 4 suppressed-TSH bullet with neutral Step 4A callout box."
+          }
+        }
+      ]
     }
   ]
 }

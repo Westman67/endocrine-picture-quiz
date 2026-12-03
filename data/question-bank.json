@@ -1476,7 +1476,7 @@
         "Extracellular ligand protease cleaving agonist off the GPCR"
       ],
       "correct_index": 2,
-      "explanation": "Step 1. Moving from the middle ACTIVE state to the bottom INACTIVE state releases Pi, converts Gα-GTP back to Gα-GDP, and reassociates Gα with Gβγ. Step 2. Per & Tran p.3, this reversibility is driven by the intrinsically weak Gα-GTPase activity, whose rate sets the duration of GPCR signal activation.",
+      "explanation": "Step 1. Moving from the middle ACTIVE state to the bottom INACTIVE state releases Pi, converts Gα-GTP back to Gα-GDP, and reassociates Gα with Gβγ. Step 2. This reversibility is driven by the intrinsically weak Gα-GTPase activity, whose rate sets the duration of GPCR signal activation.",
       "choice_rationales": [
         "Phosphodiesterase terminates downstream cAMP accumulation rather than directly hydrolyzing GTP on the Gα subunit; a cAMP-to-5′-AMP diagram would point to PDE.",
         "Trans-autophosphorylation and SH2 adaptor recruitment are hallmarks of receptor tyrosine kinases rather than seven-pass GPCRs.",
@@ -8408,10 +8408,10 @@
       "visual_kind": "text",
       "question_type": "vignette",
       "format_type": "vignette",
-      "reasoning_order": 1,
+      "reasoning_order": 2,
       "study_skill": "mechanism",
       "tested_concept": "Endocrine vs paracrine, autocrine, and direct gap-junction signaling",
-      "stem": "Which intercellular signaling mode is defined by hormones secreted into the systemic bloodstream to act on distant target tissues bearing specific receptors?",
+      "stem": "Anterior pituitary thyrotrophs secrete TSH into the systemic bloodstream to act on distant thyroid follicular cells. Which intercellular signaling mode does this pathway represent?",
       "options": [
         "Autocrine self-signaling",
         "Direct gap-junction transfer",
@@ -12762,11 +12762,11 @@
       "category": "Questions",
       "visual_kind": "text",
       "format_type": "vignette",
-      "reasoning_order": 1,
+      "reasoning_order": 2,
       "study_skill": "mechanism",
       "question_type": "Counter-Regulatory Hormone Essentiality",
       "tested_concept": "Cortisol is essential for life—complete acute absence typically leads to mortality within approximately 24 hours due to loss of gluconeogenic and permissive counter-regulatory support",
-      "stem": "Among the hormones coordinating systemic energy homeostasis and stress adaptation, complete acute absence of which hormone is typically fatal within approximately 24 hours without replacement?",
+      "stem": "A patient with acute bilateral adrenal hemorrhage loses all endogenous counter-regulatory hormone output from the adrenal cortex. Without replacement, acute loss of which hormone is typically fatal within approximately 24 hours?",
       "options": [
         "Growth hormone",
         "Cortisol",
@@ -12848,6 +12848,152 @@
       "case_context": "",
       "condition_name": "Post-Exercise Fuel Repletion",
       "condition_overview": "Recovery after endurance exercise pairs anabolic glycogen and IMCL restoration in muscle with catabolic mobilization from liver and adipose tissue."
+    },
+    {
+      "question_id": "q-e16-xlec-fhh-casr-avoid-surgery",
+      "source_group_id": "g-f01d9a38d08205013f4d",
+      "collection": "E16",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Cross-Lecture Synthesis (E14 + E16 + E17)",
+      "tested_concept": "Familial hypocalciuric hypercalcemia (FHH) results from an inactivating CaSR mutation in parathyroid and renal TAL cells, producing mild hypercalcemia, normal/mildly elevated PTH, and FeCa < 0.01—managed conservatively without parathyroidectomy",
+      "stem": "An asymptomatic 27-year-old man has mild hypercalcemia (10.8 mg/dL), upper-normal PTH, and a 24-hour fractional excretion of calcium (FeCa) of 0.004; his father has identical lifelong labs. Which mechanism and management plan apply?",
+      "options": [
+        "Parathyroid adenoma requiring minimally invasive single-gland resection",
+        "Inactivating CaSR mutation managed conservatively without neck surgery",
+        "Activating CaSR mutation requiring calcitriol and thiazide supplementation",
+        "Excess 1α-hydroxylase activity treated with systemic glucocorticoids"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Lifelong asymptomatic mild hypercalcemia with non-suppressed PTH, family history, and very low urinary calcium excretion (FeCa < 0.01) is classic for familial hypocalciuric hypercalcemia (FHH, E16). Step 2. An inactivating mutation in the calcium-sensing receptor (CaSR) raises the parathyroid set-point for PTH suppression and increases renal thick ascending limb Ca²⁺ reabsorption (E14/E16). Step 3. Unlike primary hyperparathyroidism (E17), FHH is benign and does not benefit from parathyroidectomy; surgery fails to cure the altered set-point and risks permanent hypoparathyroidism.",
+      "choice_rationales": [
+        "Incorrect. Primary hyperparathyroidism from an adenoma typically produces hypercalciuria (FeCa > 0.02) rather than profound hypocalciuria, and surgery is inappropriate in FHH.",
+        "Correct. Inactivating CaSR mutations cause FHH with FeCa < 0.01; patients are benignly asymptomatic and should avoid unnecessary parathyroidectomy.",
+        "Incorrect. Activating CaSR mutations cause autosomal dominant hypocalcemia with hypercalciuria rather than hypercalcemia.",
+        "Incorrect. Excess extrarenal 1α-hydroxylase (granulomatous disease) suppresses PTH via high 1,25(OH)₂D and produces hypercalciuria."
+      ],
+      "citations": [
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 24
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 10
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and transcripts.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "FHH vs. Primary HPT Surgical Gate",
+      "condition_overview": "Inactivating CaSR mutations (FHH) mimic mild primary HPT biochemically but show FeCa < 0.01 and require reassurance rather than parathyroidectomy."
+    },
+    {
+      "question_id": "q-e20-xlec-cortisol-synergy-sheehan-t4",
+      "source_group_id": "g-80e3e77e34d44d08da2b",
+      "collection": "E20",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Synthesis (E11 + E15 + E20)",
+      "tested_concept": "Because cortisol is essential for gluconeogenesis and permissive counter-regulatory synergy (E20), initiating levothyroxine (E15) before hydrocortisone in panhypopituitarism (E11) accelerates cortisol clearance and precipitates acute adrenal crisis",
+      "stem": "A woman with postpartum panhypopituitarism (Sheehan syndrome) has both central adrenal insufficiency and central hypothyroidism. Integrating endocrine hormone interactions, why must hydrocortisone be started before levothyroxine?",
+      "options": [
+        "Levothyroxine increases cortisol clearance and precipitates adrenal crisis",
+        "Hydrocortisone stimulates pituitary TSH release to restore thyroid mass",
+        "Levothyroxine blocks peripheral conversion of cortisone into active cortisol",
+        "Hydrocortisone inhibits thyroid peroxidase until free T₄ normalizes"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Cortisol is essential for survival (~24 h without replacement) because it sustains hepatic gluconeogenesis and provides permissive synergy with catecholamines and glucagon (E20). Step 2. Thyroid hormone increases basal metabolic rate and accelerates hepatic metabolism/clearance of cortisol (E15/E20). Step 3. In panhypopituitarism (E11), starting levothyroxine before glucocorticoid replacement depletes residual cortisol reserves and can precipitate life-threatening acute adrenal crisis.",
+      "choice_rationales": [
+        "Correct. Levothyroxine raises metabolic rate and accelerates cortisol clearance; without prior hydrocortisone replacement, this precipitates acute adrenal crisis.",
+        "Incorrect. Glucocorticoids do not regenerate infarcted pituitary thyrotrophs or stimulate TSH release.",
+        "Incorrect. The danger of premature levothyroxine is accelerated cortisol catabolism and increased metabolic demand, not blockade of cortisone activation.",
+        "Incorrect. Hydrocortisone is given to replace missing cortisol and prevent crisis, not to inhibit thyroid peroxidase in a hypothyroid patient."
+      ],
+      "citations": [
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 9
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 26
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and transcripts.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Glucocorticoid Priority in Panhypopituitarism",
+      "condition_overview": "Cortisol's essential gluconeogenic and permissive roles require replacing hydrocortisone before levothyroxine in central hypopituitarism."
+    },
+    {
+      "question_id": "q-e20-xlec-gh-insulin-resistance-acromegaly",
+      "source_group_id": "g-7d0d476198d70752b8af",
+      "collection": "E20",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Synthesis (E11 + E20)",
+      "tested_concept": "Chronic growth hormone excess in acromegaly (E11) exaggerates GH's normal counter-regulatory glucose-sparing actions—promoting adipose lipolysis and decreasing peripheral insulin sensitivity (E20)—leading to impaired glucose tolerance",
+      "stem": "A 49-year-old man with acromegaly (elevated IGF-1 and unsuppressed GH on oral glucose tolerance testing) is newly diagnosed with diabetes mellitus. Which normal metabolic action of growth hormone directly drives this hyperglycemia?",
+      "options": [
+        "Stimulation of adipose lipolysis and reduced peripheral insulin sensitivity",
+        "Direct destruction of pancreatic beta cells via autoimmune insulitis",
+        "Inhibition of hepatic gluconeogenesis and renal ammonia synthesis",
+        "Accelerated skeletal muscle glucose uptake via upregulated GLUT4"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. In normal energy homeostasis, growth hormone acts as a glucose-sparing counter-regulatory hormone by promoting adipose tissue lipolysis (elevating FFA) and decreasing peripheral insulin sensitivity in muscle and fat (E20). Step 2. In acromegaly (E11), autonomous GH secretion from a somatotroph adenoma persistently exaggerates these diabetogenic effects. Step 3. Chronic peripheral insulin resistance and increased hepatic glucose output frequently produce impaired glucose tolerance or overt secondary diabetes mellitus.",
+      "choice_rationales": [
+        "Correct. Growth hormone's counter-regulatory lipolysis and peripheral insulin resistance directly explain secondary hyperglycemia and diabetes in acromegaly.",
+        "Incorrect. Acromegaly causes secondary insulin resistance rather than autoimmune beta-cell destruction.",
+        "Incorrect. Growth hormone promotes glucose sparing and supports renal gluconeogenesis rather than inhibiting glucose production.",
+        "Incorrect. Growth hormone decreases rather than increases insulin-mediated peripheral glucose uptake in skeletal muscle."
+      ],
+      "citations": [
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 26
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 25
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and transcripts.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Acromegaly-Induced Insulin Resistance",
+      "condition_overview": "Excess GH in acromegaly amplifies GH's physiologic lipolytic and insulin-antagonistic actions, causing secondary glucose intolerance."
     }
   ],
   "cases": [],

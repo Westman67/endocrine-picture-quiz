@@ -442,6 +442,104 @@
           }
         }
       ]
+    },
+    {
+      "asset_id": "a-d63514fc101d97db90c49b75fea44f7cfbc960035702268b3af81429656a7f94",
+      "source_id": "s-13e36e7b28e568364969",
+      "source_group_id": "g-13e36e7b28e568364969",
+      "lecture_id": "E15",
+      "relative_path": "E15/Thyroid Hormone Synthesis in the Follicular Cell - Diagram.png",
+      "sha256": "d63514fc101d97db90c49b75fea44f7cfbc960035702268b3af81429656a7f94",
+      "dimensions": [
+        936,
+        378
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E15 cross-lecture synthesis visual.",
+      "tested_concept": "Thyroid follicular cell synthesis steps A–F mapped to PTU (B, C, F) and high-dose iodide (D) inhibition in thyroid storm",
+      "original_asset": "assets/originals/d63514fc101d97db.png",
+      "display_asset": "assets/display/e15-xlec-follicular-cell-steps-d63514fc101d97db.webp",
+      "source_origin": "lecture",
+      "source_collection": "E15 Lecture RLS",
+      "source_citation": {
+        "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+        "page": 6
+      },
+      "source_document_sha256": "a51a01568ecd97b42f43c6c76f828671d7e916c5b9c19731ac6194c018b54435",
+      "current_document_sha256": "a51a01568ecd97b42f43c6c76f828671d7e916c5b9c19731ac6194c018b54435",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E15 RLS slides and cross-lecture sources.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-eb484ebb82ee849ceb36",
+          "asset": "assets/display/e15-xlec-follicular-cell-steps-d63514fc101d97db.webp",
+          "zoom_asset": "assets/zoom/e15-xlec-follicular-cell-steps-d63514fc101d97db.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              936,
+              378
+            ],
+            "output_dimensions": [
+              399,
+              165
+            ],
+            "reason": "Cropped to top-left follicular cell panel to remove inhibitor KEY table and chemical structures."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-20514739b271c77dbbb48c4ce8489bad6f9d8a5c44f84f40cf88b810002c592e",
+      "source_id": "s-014f87a6e82171771862",
+      "source_group_id": "g-014f87a6e82171771862",
+      "lecture_id": "E19",
+      "relative_path": "E19/Osteoblast RANKL Osteoclast Differentiation - Diagram.png",
+      "sha256": "20514739b271c77dbbb48c4ce8489bad6f9d8a5c44f84f40cf88b810002c592e",
+      "dimensions": [
+        679,
+        376
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E19 cross-lecture synthesis visual.",
+      "tested_concept": "Osteoblast RANKL–RANK signaling to osteoclasts (upregulated by continuous PTH) blocked by denosumab mimicking endogenous OPG",
+      "original_asset": "assets/originals/20514739b271c77d.png",
+      "display_asset": "assets/display/e19-xlec-osteoblast-rankl-osteoclast-20514739b271c77d.webp",
+      "source_origin": "lecture",
+      "source_collection": "E19 Lecture RLS",
+      "source_citation": {
+        "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+        "page": 20
+      },
+      "source_document_sha256": "115118e645ede66d3b3150b88f3a527cdf91f74885de0da5b034944da4c1ba4e",
+      "current_document_sha256": "115118e645ede66d3b3150b88f3a527cdf91f74885de0da5b034944da4c1ba4e",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E19 RLS slides and cross-lecture sources.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-bd08cbe3ef43cb24d8fd",
+          "asset": "assets/display/e19-xlec-osteoblast-rankl-osteoclast-20514739b271c77d.webp",
+          "zoom_asset": "assets/zoom/e19-xlec-osteoblast-rankl-osteoclast-20514739b271c77d.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              679,
+              376
+            ],
+            "output_dimensions": [
+              510,
+              282
+            ],
+            "reason": "Clean lecture diagram showing RANKL/RANK/OPG axis without drug-name leaks."
+          }
+        }
+      ]
     }
   ]
 }

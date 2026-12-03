@@ -93,6 +93,36 @@
       ],
       "gaps": [],
       "basis": "Pathology item (Q3) from 26-27 Endocrine Quiz 1 (Examplify)."
+    },
+    "E12": {
+      "status": "Reviewed and integrated (Quiz 2)",
+      "tested_summary": [
+        "Autoimmune thyroiditis (Hashimoto, Graves), subacute/granulomatous (De Quervain), Riedel thyroiditis, and multinodular/colloid goiter"
+      ],
+      "gaps": [
+        "Add cross-lecture E10+E12+E15 thyroid autoimmune/management synthesis items"
+      ],
+      "basis": "14 schema-v2 Pathology items (10 visuals + 4 text) grounded in E12 RLS, Slides, and Transcript."
+    },
+    "E17": {
+      "status": "Reviewed and integrated (Quiz 2)",
+      "tested_summary": [
+        "Normal parathyroid histology, parathyroid adenoma vs. hyperplasia vs. carcinoma, secondary/tertiary HPT, and MEN1 syndrome"
+      ],
+      "gaps": [
+        "Add cross-lecture E14+E16+E17 parathyroid/FHH/MEN1 synthesis items"
+      ],
+      "basis": "14 schema-v2 Pathology items (7 visuals + 7 text) grounded in E17 RLS, LO, PQs, and Transcript."
+    },
+    "E18": {
+      "status": "Reviewed and integrated (Quiz 2)",
+      "tested_summary": [
+        "Follicular adenoma vs. carcinoma, papillary thyroid carcinoma (Orphan Annie, BRAF/RET-PTC), oncocytic/anaplastic carcinoma, and medullary thyroid carcinoma (amyloid, RET/MEN2)"
+      ],
+      "gaps": [
+        "Add cross-lecture E10+E12+E18 thyroid nodule workup & MEN2 synthesis items"
+      ],
+      "basis": "12 schema-v2 Pathology items (7 visuals + 5 text) grounded in E18 RLS, Slides, and Transcript."
     }
   }
 }

@@ -201,6 +201,35 @@
       ],
       "gaps": [],
       "basis": "11 schema-v2 Physiology items (4 masked/verified visuals + 7 text items) grounded in E20 RLS, Notes, and Transcript (Dr. Carl Thompson), excluding non-tested rote biochemistry pathways and table numbers."
+    },
+    "E10": {
+      "status": "Reviewed and integrated (Quiz 2)",
+      "tested_summary": [
+        "Thyroid hormone synthesis (NIS, pendrin, TPO, organification, coupling), Wolff-Chaikoff effect, and T₄→T₃ deiodinases (D₁/D₂/D₃)",
+        "Nuclear TR/RXR signaling, TBG vs. free T₄ dynamics, and peripheral metabolic/cardiovascular actions"
+      ],
+      "gaps": [
+        "Add cross-lecture thyroid physiology→pathology→pharmacology synthesis items"
+      ],
+      "basis": "12 schema-v2 Physiology items (5 visuals + 7 text) grounded in E10 RLS, Slides, LO, and Transcript."
+    },
+    "E13": {
+      "status": "Reviewed and integrated (Quiz 1 Review)",
+      "tested_summary": [
+        "High-yield Quiz 1 review concepts: paracrine insulin-glucagon signaling, receptor kinetics, and dose-response potency/efficacy"
+      ],
+      "gaps": [],
+      "basis": "6 schema-v2 Physiology items (1 visual + 5 text) grounded in E13 Quiz 1 Review RLS and Transcript."
+    },
+    "E14": {
+      "status": "Reviewed and integrated (Quiz 2)",
+      "tested_summary": [
+        "PTH, vitamin D (1α-hydroxylase, 24-hydroxylase, FGF23), calcitonin, RANK/RANKL/OPG bone remodeling, and CKD secondary hyperparathyroidism"
+      ],
+      "gaps": [
+        "Add cross-lecture E14+E16+E17+E19 calcium/parathyroid/bone synthesis items"
+      ],
+      "basis": "12 schema-v2 Physiology items (5 visuals + 7 text) grounded in E14 RLS, Slides, Notes, and Transcript."
     }
   }
 }

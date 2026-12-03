@@ -5154,6 +5154,160 @@
       "case_context": null,
       "condition_name": "Targeted Therapy in Advanced Thyroid Cancer",
       "condition_overview": "Match therapy to driver: BRAF V600E advanced ATC → dabrafenib/trametinib; NTRK fusion → larotrectinib/entrectinib; RET-mutant MTC/fusion → selective RET inhibitor."
+    },
+    {
+      "question_id": "q-e18-xlec-nodule-suppressed-tsh-scan",
+      "source_group_id": "g-3c81317eb6d4fcb5a83b",
+      "collection": "E18",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Cross-Lecture Synthesis (E10 + E12 + E18)",
+      "tested_concept": "In a patient with a palpable thyroid nodule and suppressed TSH, radionuclide scintigraphy (Step 4A) is performed to identify an autonomously functioning 'hot' nodule, which is rarely malignant",
+      "stem": "A 52-year-old woman with a 2.2 cm solitary thyroid nodule has a suppressed serum TSH (< 0.05 mIU/L) and elevated free T₄. According to this diagnostic algorithm, what is the indicated test at Step 4A and its primary clinical purpose?",
+      "options": [
+        "Radionuclide scintigraphy to identify a benign hot nodule",
+        "Immediate total thyroidectomy to stage follicular capsular invasion",
+        "Serum calcitonin assay to confirm papillary thyroid carcinoma",
+        "Empirical levothyroxine therapy to suppress autonomous hormone release"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. When initial thyroid nodule testing (Step 2) reveals a suppressed TSH, autonomous thyroid hormone production (toxic adenoma or toxic multinodular goiter, E10/E12) is suspected. Step 2. At Step 4A, radionuclide scintigraphy (¹²³I or ⁹⁹ᵐTc uptake scan) distinguishes a hyperfunctioning ('hot') nodule from a nonfunctioning ('cold') nodule (E18). Step 3. Because autonomously functioning hot nodules are almost invariably benign, identifying a hot nodule typically avoids unnecessary FNA biopsy.",
+      "choice_rationales": [
+        "Correct. A suppressed TSH directs Step 4A to radionuclide scintigraphy; confirming an autonomously functioning hot nodule indicates low malignancy risk.",
+        "Incorrect. Immediate total thyroidectomy is premature without first confirming whether the nodule is a benign hyperfunctioning toxic adenoma.",
+        "Incorrect. Calcitonin is a biomarker for parafollicular C-cell medullary thyroid carcinoma, not papillary thyroid carcinoma.",
+        "Incorrect. Levothyroxine would worsen overt hyperthyroidism in a patient who already has suppressed TSH and elevated free T₄."
+      ],
+      "citations": [
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 25
+        },
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 28
+        },
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 11
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and transcripts.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Suppressed-TSH Thyroid Nodule Workup",
+      "condition_overview": "A solitary thyroid nodule with suppressed TSH warrants radionuclide scintigraphy to detect a benign hyperfunctioning ('hot') nodule before considering FNA.",
+      "source_id": "s-3c81317eb6d4fcb5a83b",
+      "variant_id": "v-ad8541e8d13eec4dec1b",
+      "visual_clues": [
+        "Step 2 measures TSH + ultrasound.",
+        "Step 4 shows a thyroid radionuclide scan icon directly above the Step 4A callout box."
+      ],
+      "visual_target": "Step 4A radionuclide scintigraphy for suppressed-TSH thyroid nodule",
+      "joint_panels": [],
+      "image": "assets/display/e18-xlec-thyroid-nodule-algorithm-13e317b4c0e2933b.webp",
+      "zoom_image": "assets/zoom/e18-xlec-thyroid-nodule-algorithm-13e317b4c0e2933b.webp",
+      "original_image": "assets/originals/13e317b4c0e2933b.png",
+      "original_filename": "Diagnostic Approach to a Thyroid Nodule - Algorithm.png"
+    },
+    {
+      "question_id": "q-e18-xlec-men2-pheo-before-thyroidectomy",
+      "source_group_id": "g-07927ac59f93fc6a4a41",
+      "collection": "E18",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Cross-Lecture Synthesis (E18 + EX.8)",
+      "tested_concept": "Before thyroidectomy for RET-associated medullary thyroid carcinoma (MEN2), clinicians must screen for pheochromocytoma (plasma/urine metanephrines) to avoid catastrophic intraoperative hypertensive crisis",
+      "stem": "A 36-year-old man is diagnosed with medullary thyroid carcinoma showing Congo red–positive amyloid stroma, elevated calcitonin, and a germline RET proto-oncogene mutation. Which preoperative evaluation is essential before proceeding to total thyroidectomy?",
+      "options": [
+        "Plasma or urinary fractionated metanephrines for pheochromocytoma",
+        "High-dose dexamethasone suppression test for pituitary Cushing disease",
+        "Serum gastrin and vasoactive intestinal peptide for pancreatic tumors",
+        "Radioactive iodine uptake scan to plan postoperative ablation"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Germline RET gain-of-function mutations cause MEN2A and MEN2B, both of which pair medullary thyroid carcinoma (MTC, E18) with adrenal medullary pheochromocytoma (EX.8). Step 2. Operating on an unrecognized pheochromocytoma can trigger massive catecholamine release and fatal intraoperative hypertensive crisis. Step 3. Therefore, biochemical screening with plasma or 24-hour urinary fractionated metanephrines must precede thyroid surgery, and if present, pheochromocytoma is resected first after alpha-blockade.",
+      "choice_rationales": [
+        "Correct. Germline RET mutations indicate MEN2; ruling out pheochromocytoma with metanephrines before thyroidectomy prevents lethal intraoperative catecholamine crisis.",
+        "Incorrect. Pituitary Cushing disease is not a defining feature of RET-associated MEN2 syndromes.",
+        "Incorrect. Pancreatic neuroendocrine tumors (gastrinoma, VIPoma) characterize MEN1 (menin mutation), not RET-associated MEN2.",
+        "Incorrect. Medullary thyroid carcinoma arises from parafollicular C cells, which do not express NIS or concentrate radioactive iodine."
+      ],
+      "citations": [
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 32
+        },
+        {
+          "document": "EX.8 Adrenal Gland Pathology (Scholar Rx Brick)",
+          "page": 1
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and transcripts.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "MEN2 Preoperative Pheochromocytoma Gate",
+      "condition_overview": "Germline RET-mutated medullary thyroid carcinoma requires preoperative pheochromocytoma screening before thyroidectomy."
+    },
+    {
+      "question_id": "q-e17-xlec-men1-hyperplasia-vs-adenoma",
+      "source_group_id": "g-51b94594f6b2ea9a6517",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "morphology",
+      "question_type": "Cross-Lecture Synthesis (E11 + E17)",
+      "tested_concept": "Unlike sporadic primary hyperparathyroidism (usually a single parathyroid adenoma), MEN1-associated hyperparathyroidism presents with asymmetric multiglandular parathyroid hyperplasia alongside pituitary and pancreatic tumors",
+      "stem": "A 32-year-old woman treated with cabergoline for a pituitary prolactinoma develops recurrent duodenal ulcers (elevated gastrin) and persistent hypercalcemia with elevated PTH. Compared with sporadic primary hyperparathyroidism, what parathyroid pathology is expected at surgery?",
+      "options": [
+        "Solitary encapsulated chief-cell adenoma with a compressed normal rim",
+        "Asymmetric multiglandular hyperplasia involving all four parathyroid glands",
+        "Invasive parathyroid carcinoma with thick fibrous bands and mitoses",
+        "Diffuse parathyroid atrophy from ectopic gastrin-mediated feedback"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. The triad of pituitary prolactinoma (E11), pancreatic gastrinoma, and primary hyperparathyroidism defines MEN1 (autosomal dominant MEN1/menin tumor suppressor loss, E17). Step 2. Whereas ~80–85% of sporadic primary hyperparathyroidism results from a solitary parathyroid adenoma, hereditary MEN1 typically causes asymmetric multiglandular hyperplasia across all four glands. Step 3. Recognizing multiglandular involvement is essential because removing a single enlarged gland leads to persistent or recurrent hyperparathyroidism.",
+      "choice_rationales": [
+        "Incorrect. A solitary adenoma with a rim of compressed normal tissue is the classic pattern of sporadic primary hyperparathyroidism rather than MEN1.",
+        "Correct. MEN1-associated primary hyperparathyroidism characteristically involves multiglandular (four-gland) asymmetric parathyroid hyperplasia.",
+        "Incorrect. Parathyroid carcinoma is rare (<1%) and typically presents with markedly severe hypercalcemia and palpable neck mass rather than classic MEN1 triad.",
+        "Incorrect. Elevated PTH and hypercalcemia reflect autonomous parathyroid proliferation rather than gland atrophy."
+      ],
+      "citations": [
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 19
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 25
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and transcripts.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "MEN1 Multiglandular Parathyroid Pathology",
+      "condition_overview": "MEN1 pairs pituitary and pancreatic endocrine tumors with four-gland parathyroid hyperplasia rather than a solitary sporadic adenoma."
     }
   ],
   "cases": [],

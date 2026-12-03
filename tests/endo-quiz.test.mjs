@@ -265,12 +265,12 @@ test('combinedSession keeps every multi-question clinical case contiguous and ne
 });
 
 test('Quiz 1 (E1-E9 + EX.1-EX.5) and Quiz 2 (E10+ + EX.6-EX.12) exam_block scoping and integrated cross-lecture questions stay consistent', () => {
-    assert.equal(DEFAULT_EXAM_SCOPE, 'quiz1');
+    assert.equal(DEFAULT_EXAM_SCOPE, 'quiz2');
     assert.deepEqual(EXAM_SCOPES.map(s => s.id), ['quiz1', 'quiz2', 'all']);
-    assert.equal(resolveExamScope(''), 'quiz1');
-    assert.equal(resolveExamScope('', 'quiz2'), 'quiz2');
-    assert.equal(resolveExamScope('?bank=pathology&exam=all', 'quiz1'), 'all');
-    assert.equal(resolveExamScope('?exam=invalid', 'quiz2'), 'quiz2');
+    assert.equal(resolveExamScope(''), 'quiz2');
+    assert.equal(resolveExamScope('', 'quiz1'), 'quiz1');
+    assert.equal(resolveExamScope('?bank=pathology&exam=all', 'quiz2'), 'all');
+    assert.equal(resolveExamScope('?exam=invalid', 'quiz1'), 'quiz1');
     assert.equal(inferExamBlock('E1'), 'quiz1');
     assert.equal(inferExamBlock('E9'), 'quiz1');
     assert.equal(inferExamBlock('Q1'), 'quiz1');
@@ -289,25 +289,25 @@ test('Quiz 1 (E1-E9 + EX.1-EX.5) and Quiz 2 (E10+ + EX.6-EX.12) exam_block scopi
     const groupQ1 = allCore.filter(q => q.collection === 'Q1');
     assert.equal(groupQ1.length, 30, `expected all 30 Q1 Group Quiz 1 items, got ${groupQ1.length}`);
     assert.ok(groupQ1.every(q => q.exam_block === 'quiz1'), 'every Q1 item must be tagged quiz1');
-    assert.ok(q2Core.length >= 157, `expected at least 157 Quiz 2 questions (E10, E11, E12, E14, E15, E16, E17, E18, E19, E20 + EX.6-EX.12), got ${q2Core.length}`);
+    assert.ok(q2Core.length >= 173, `expected at least 173 Quiz 2 questions (E10-E20 + EX.6-EX.12 + cross-lecture synthesis), got ${q2Core.length}`);
     for (const [lec, expectedCount, expectedBlock] of [
         ['E10', 12, 'quiz2'],
         ['E11', 13, 'quiz2'],
         ['E12', 14, 'quiz2'],
         ['E13', 6, 'quiz1'],
         ['E14', 12, 'quiz2'],
-        ['E15', 15, 'quiz2'],
-        ['E16', 19, 'quiz2'],
-        ['E17', 14, 'quiz2'],
-        ['E18', 12, 'quiz2'],
-        ['E19', 12, 'quiz2'],
-        ['E20', 11, 'quiz2'],
+        ['E15', 20, 'quiz2'],
+        ['E16', 20, 'quiz2'],
+        ['E17', 18, 'quiz2'],
+        ['E18', 14, 'quiz2'],
+        ['E19', 14, 'quiz2'],
+        ['E20', 13, 'quiz2'],
     ]) {
         const qs = allCore.filter(q => q.collection === lec);
         assert.equal(qs.length, expectedCount, `expected ${expectedCount} ${lec} questions, got ${qs.length}`);
         assert.ok(qs.every(q => q.exam_block === expectedBlock), `every ${lec} question must be tagged ${expectedBlock}`);
     }
-    assert.equal(casesList.length, 4, `expected 4 E11 clinical cases, got ${casesList.length}`);
+    assert.equal(casesList.length, 6, `expected 6 clinical cases (4 E11 + 2 Quiz 2 cross-lecture), got ${casesList.length}`);
     const crossLectureQs = allCore.filter(q => /Cross-Lecture/i.test(q.question_type || ''));
     assert.ok(crossLectureQs.length >= 36, `expected at least 36 integrated cross-lecture items across Physio/Patho/Pharm, got ${crossLectureQs.length}`);
     assert.equal(allCore.filter(q => matchesExamScope(q, 'all')).length, allCore.length);
