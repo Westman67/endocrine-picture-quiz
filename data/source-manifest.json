@@ -5316,6 +5316,55 @@
           }
         }
       ]
+    },
+    {
+      "asset_id": "a-d9636e1d7d7580fb0e085bd8b25247a636ccca3ed876b5b17296da1231a67781",
+      "source_id": "s-0689235c3a60a855e188",
+      "source_group_id": "g-985c4c28037adc7576bb",
+      "lecture_id": "E20",
+      "relative_path": "E20/Glucose Utilization in the Digestive Phase - Diagram.png",
+      "sha256": "d9636e1d7d7580fb0e085bd8b25247a636ccca3ed876b5b17296da1231a67781",
+      "dimensions": [
+        564,
+        431
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E20 digestive-phase glucose utilization diagram.",
+      "tested_concept": "Digestive (fed) phase insulin recruits GLUT4 (G4-m) to skeletal muscle and adipose membranes for glycogen/TG storage, whereas RBCs (G1), CNS (G3), and liver (G2) use insulin-independent transporters",
+      "original_asset": "assets/originals/d9636e1d7d7580fb.png",
+      "display_asset": "assets/display/e20-digestive-phase-glucose-d9636e1d7d7580fb.webp",
+      "source_origin": "lecture",
+      "source_collection": "E20 Lecture RLS",
+      "source_citation": {
+        "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+        "page": 8
+      },
+      "source_document_sha256": "559e37c1bb427fe25da8f066ec1a3149dc000168cc4525654db1cb4e88c642b0",
+      "current_document_sha256": "559e37c1bb427fe25da8f066ec1a3149dc000168cc4525654db1cb4e88c642b0",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E20 RLS p.8, Notes, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-564fc25ac97951990425",
+          "asset": "assets/display/e20-digestive-phase-glucose-d9636e1d7d7580fb.webp",
+          "zoom_asset": "assets/zoom/e20-digestive-phase-glucose-d9636e1d7d7580fb.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              564,
+              431
+            ],
+            "output_dimensions": [
+              564,
+              431
+            ],
+            "reason": "Clean digestive-phase transporter/storage schematic using compact abbreviations (G1, G2, G3, G4-m)."
+          }
+        }
+      ]
     }
   ]
 }

@@ -5308,6 +5308,52 @@
       "case_context": "",
       "condition_name": "MEN1 Multiglandular Parathyroid Pathology",
       "condition_overview": "MEN1 pairs pituitary and pancreatic endocrine tumors with four-gland parathyroid hyperplasia rather than a solitary sporadic adenoma."
+    },
+    {
+      "question_id": "q-e18-men1-vs-men2a-vs-men2b-comparison",
+      "source_group_id": "g-dbf9961494eb73120dc9",
+      "collection": "E18",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Cross-Lecture Comparison (E17 + E18)",
+      "tested_concept": "MEN1 (menin) causes parathyroid, pituitary, and pancreatic tumors; MEN2A (RET) causes MTC, pheochromocytoma, and parathyroid hyperplasia; MEN2B (RET) causes aggressive MTC, pheochromocytoma, marfanoid habitus, and mucosal neuromas without parathyroid disease",
+      "stem": "A 19-year-old man with a marfanoid habitus and multiple mucosal neuromas of the lips and tongue is diagnosed with medullary thyroid carcinoma and bilateral pheochromocytomas, with normal serum calcium and PTH. Which genetic syndrome and mutation account for this presentation?",
+      "options": [
+        "MEN1 caused by an inactivating MEN1 (menin) mutation",
+        "MEN2A caused by an activating RET mutation with parathyroid hyperplasia",
+        "MEN2B caused by an activating RET proto-oncogene mutation",
+        "Sporadic papillary thyroid carcinoma caused by a BRAF V600E mutation"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Hereditary multiple endocrine neoplasia syndromes are separated by both gene defect and tumor triad: MEN1 (menin tumor suppressor loss) produces Parathyroid, Pituitary, and Pancreatic tumors (E17). Step 2. Both MEN2A and MEN2B are caused by autosomal dominant gain-of-function RET proto-oncogene mutations and share medullary thyroid carcinoma (MTC) plus pheochromocytoma (E18). Step 3. MEN2A includes primary hyperparathyroidism, whereas MEN2B features mucosal neuromas, marfanoid habitus, and aggressive early-onset MTC without parathyroid hyperplasia.",
+      "choice_rationales": [
+        "Incorrect. MEN1 (menin mutation) causes parathyroid hyperplasia, pituitary adenomas, and pancreatic neuroendocrine tumors rather than MTC, pheochromocytoma, or mucosal neuromas.",
+        "Incorrect. MEN2A features parathyroid hyperplasia alongside MTC and pheochromocytoma, whereas mucosal neuromas and marfanoid habitus define MEN2B.",
+        "Correct. MEN2B (activating RET mutation) combines aggressive MTC and pheochromocytoma with marfanoid habitus and mucosal neuromas, sparing the parathyroids.",
+        "Incorrect. BRAF V600E is a somatic mutation in papillary and anaplastic thyroid carcinoma rather than hereditary MTC with pheochromocytoma and mucosal neuromas."
+      ],
+      "citations": [
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 25
+        },
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 32
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and notes.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "MEN1 vs. MEN2A vs. MEN2B Discrimination",
+      "condition_overview": "MEN1 (menin) = 3Ps; MEN2A (RET) = MTC + pheo + parathyroid; MEN2B (RET) = MTC + pheo + marfanoid habitus + mucosal neuromas."
     }
   ],
   "cases": [],

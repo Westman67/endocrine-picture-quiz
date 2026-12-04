@@ -289,20 +289,20 @@ test('Quiz 1 (E1-E9 + EX.1-EX.5) and Quiz 2 (E10+ + EX.6-EX.12) exam_block scopi
     const groupQ1 = allCore.filter(q => q.collection === 'Q1');
     assert.equal(groupQ1.length, 30, `expected all 30 Q1 Group Quiz 1 items, got ${groupQ1.length}`);
     assert.ok(groupQ1.every(q => q.exam_block === 'quiz1'), 'every Q1 item must be tagged quiz1');
-    assert.ok(q2Core.length >= 186, `expected at least 186 Quiz 2 questions (E10-E20, E22 + EX.6-EX.12 + cross-lecture synthesis), got ${q2Core.length}`);
+    assert.ok(q2Core.length >= 194, `expected at least 194 Quiz 2 questions (E10-E20, E22 + EX.6-EX.12 + cross-lecture synthesis), got ${q2Core.length}`);
     for (const [lec, expectedCount, expectedBlock] of [
-        ['E10', 12, 'quiz2'],
+        ['E10', 13, 'quiz2'],
         ['E11', 13, 'quiz2'],
         ['E12', 14, 'quiz2'],
         ['E13', 6, 'quiz1'],
-        ['E14', 12, 'quiz2'],
+        ['E14', 13, 'quiz2'],
         ['E15', 20, 'quiz2'],
         ['E16', 20, 'quiz2'],
         ['E17', 18, 'quiz2'],
-        ['E18', 14, 'quiz2'],
+        ['E18', 15, 'quiz2'],
         ['E19', 14, 'quiz2'],
-        ['E20', 13, 'quiz2'],
-        ['E22', 13, 'quiz2'],
+        ['E20', 14, 'quiz2'],
+        ['E22', 17, 'quiz2'],
     ]) {
         const qs = allCore.filter(q => q.collection === lec);
         assert.equal(qs.length, expectedCount, `expected ${expectedCount} ${lec} questions, got ${qs.length}`);

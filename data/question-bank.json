@@ -13256,8 +13256,8 @@
       "explanation": "Step 1. Resting/basal metabolic rate (RMR/BMR) represents approximately 70% of total daily energy expenditure, while thermogenesis (~15%) and physical activity (~15%) account for the remainder. Step 2. The three major cellular contributors to basal metabolic thermogenesis are futile cycles, Na⁺/K⁺-ATPase activity, and mitochondrial proton leak. Step 3. Mitochondrial proton leak is the most important quantitative contributor and can explain up to 50% of basal metabolic rate.",
       "choice_rationales": [
         "Mitochondrial proton leak is the largest single quantitative contributor to basal metabolic thermogenesis, accounting for up to 50% of BMR.",
-        "Physical activity contributes only ~15% of total daily energy expenditure and is separate from basal metabolic rate.",
-        "Diet-induced thermogenesis belongs to the ~15% thermogenic component (food, cold, stress) rather than basal metabolic rate.",
+        "Incorrect. Voluntary skeletal muscle contraction during walking represents physical activity energy expenditure (~20% of daily total), far smaller than basal metabolic rate (~70%).",
+        "Incorrect. Thermic energy required to digest and absorb meals (thermic effect of food) accounts for only ~10% of daily energy expenditure, not the ~70% basal metabolic rate.",
         "Parasympathetic nervous system activity decreases energy expenditure, whereas sympathetic outflow increases energy expenditure."
       ],
       "citations": [
@@ -13567,6 +13567,332 @@
       "case_context": "",
       "condition_name": "Ghrelin & Short-Term Appetite Control",
       "condition_overview": "Ghrelin is secreted by the stomach ~30 minutes before meals to initiate hunger (and stimulate GH release) and is reduced after successful gastric bypass."
+    },
+    {
+      "question_id": "q-e20-digestive-phase-glut-storage",
+      "source_group_id": "g-985c4c28037adc7576bb",
+      "collection": "E20",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Digestive (Fed) Phase Metabolism",
+      "tested_concept": "During the digestive (fed) phase, rising insulin recruits GLUT4 (G4-m) to skeletal muscle and adipose membranes to drive glycogen and triglyceride storage, whereas RBCs (G1), CNS (G3), and liver (G2) take up glucose independently of GLUT4",
+      "stem": "In this digestive-phase metabolic map, which hormonal signal drives the membrane appearance of G4-m in skeletal muscle (SKM) and adipose tissue (ADIPO) to promote postprandial glycogen and triglyceride storage?",
+      "options": [
+        "Rising insulin following dietary carbohydrate absorption",
+        "Rising glucagon acting on skeletal muscle receptors",
+        "Rising epinephrine activating adipose hormone-sensitive lipase",
+        "Rising cortisol promoting skeletal muscle proteolysis"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. During the digestive (fed) phase, dietary glucose enters the circulation and stimulates pancreatic beta-cell insulin secretion. Step 2. Insulin triggers translocation of GLUT4 vesicles to the plasma membrane (labeled G4-m) in skeletal muscle and adipose tissue, enabling rapid glucose uptake for glycogen (GLY) synthesis and glycerol-3-phosphate (G'OL3P)–dependent triglyceride (TG) storage. Step 3. By contrast, RBCs (GLUT1), CNS (GLUT3), and hepatocytes (GLUT2) take up glucose via insulin-independent transporters.",
+      "choice_rationales": [
+        "Correct. Postprandial insulin is the dominant anabolic signal that recruits GLUT4 (G4-m) to muscle and adipose membranes and drives glycogen and triglyceride storage.",
+        "Incorrect. Glucagon is a fasting counter-regulatory hormone that acts predominantly on the liver rather than recruiting GLUT4 in skeletal muscle.",
+        "Incorrect. Epinephrine activates hormone-sensitive lipase to mobilize fatty acids during stress/exercise rather than promoting fed-state storage.",
+        "Incorrect. Cortisol promotes catabolic proteolysis and hepatic gluconeogenesis during fasting/stress rather than digestive-phase GLUT4 translocation."
+      ],
+      "citations": [
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism Notes.pdf",
+          "page": 1
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and notes.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Digestive-Phase Glucose Partitioning",
+      "condition_overview": "Postprandial insulin recruits GLUT4 (G4-m) in skeletal muscle and adipose tissue for glycogen and triglyceride storage while RBC, CNS, and liver use G1/G3/G2.",
+      "source_id": "s-0689235c3a60a855e188",
+      "variant_id": "v-564fc25ac97951990425",
+      "visual_clues": [
+        "SKM and ADIPO show membrane-recruited G4-m transporters taking up dietary glucose.",
+        "RBC (G1), CNS (G3), and HEPATO (G2) take up glucose via non-GLUT4 transporters."
+      ],
+      "visual_target": "Insulin-dependent G4-m membrane recruitment in SKM and ADIPO during the digestive phase",
+      "joint_panels": [],
+      "image": "assets/display/e20-digestive-phase-glucose-d9636e1d7d7580fb.webp",
+      "zoom_image": "assets/zoom/e20-digestive-phase-glucose-d9636e1d7d7580fb.webp",
+      "original_image": "assets/originals/d9636e1d7d7580fb.png",
+      "original_filename": "Glucose Utilization in the Digestive Phase - Diagram.png"
+    },
+    {
+      "question_id": "q-e22-appetite-stimulators-npy-mch-galanin",
+      "source_group_id": "g-29279af82c89387ca679",
+      "collection": "E22",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Appetite-Regulating Peptides",
+      "tested_concept": "Hypothalamic and peripheral appetite stimulators (orexigenic signals) include neuropeptide Y (NPY), galanin, melanin-concentrating hormone (MCH), and ghrelin, whereas PYY, CCK, serotonin, and GLP-1 suppress appetite",
+      "stem": "Which group consists of orexigenic peptides and neurotransmitters that directly stimulate appetite and food intake?",
+      "options": [
+        "Neuropeptide Y (NPY), galanin, MCH, and ghrelin",
+        "Peptide YY (PYY), cholecystokinin (CCK), serotonin, and GLP-1",
+        "Insulin, enterostatin, corticotropin-releasing hormone, and TRH",
+        "Leptin, α-melanocyte-stimulating hormone, PYY, and insulin"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Appetite regulation balances orexigenic (food-intake stimulators) against anorexigenic (food-intake inhibitors) signals in the hypothalamus and periphery. Step 2. Key appetite stimulators highlighted in E22 include neuropeptide Y (NPY), galanin, melanin-concentrating hormone (MCH), and gastric ghrelin. Step 3. Conversely, PYY, CCK, serotonin (via 5-HT2C), insulin, leptin, α-MSH, CRH (urocortin), enterostatin, TRH, and GLP-1 act as appetite suppressors.",
+      "choice_rationales": [
+        "Correct. NPY, galanin, melanin-concentrating hormone (MCH), and ghrelin are classic orexigenic signals that stimulate appetite and food intake.",
+        "Incorrect. PYY, CCK, serotonin, and GLP-1 are anorexigenic appetite suppressors rather than stimulators.",
+        "Incorrect. Insulin, enterostatin, CRH, and TRH inhibit food intake rather than stimulating appetite.",
+        "Incorrect. Leptin, α-MSH, PYY, and insulin suppress appetite and promote satiety."
+      ],
+      "citations": [
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 45
+        },
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 46
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and notes.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Orexigenic vs. Anorexigenic Signals",
+      "condition_overview": "NPY, galanin, MCH, and ghrelin stimulate food intake, whereas PYY, CCK, serotonin, insulin, leptin, α-MSH, and GLP-1 suppress appetite."
+    },
+    {
+      "question_id": "q-e22-appetite-suppressors-serotonin-5ht2c-insulin",
+      "source_group_id": "g-c37baa8040d1be81c522",
+      "collection": "E22",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Central Appetite Suppression",
+      "tested_concept": "Serotonin suppresses food intake via hypothalamic 5-HT2C receptors, and insulin acts centrally in the hypothalamus to inhibit orexigenic NPY-sensitive neurons",
+      "stem": "In central hypothalamic appetite control, through which respective mechanisms do serotonin and insulin suppress food intake?",
+      "options": [
+        "Serotonin activates hypothalamic 5-HT2C receptors; insulin inhibits NPY-sensitive neurons",
+        "Serotonin stimulates gastric ghrelin release; insulin activates lateral hypothalamic MCH",
+        "Serotonin blocks arcuate POMC firing; insulin upregulates hypothalamic galanin",
+        "Serotonin inhibits intestinal PYY release; insulin stimulates orexigenic NPY neurons"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Multiple central signals converge on the hypothalamus to inhibit food intake during and after meals. Step 2. Serotonin acts through hypothalamic 5-HT2C receptors to reduce food intake (the pathway targeted by serotonergic anorectic agents). Step 3. Insulin crosses into the CNS and acts centrally to inhibit orexigenic neuropeptide Y (NPY)–sensitive neurons, reinforcing satiety.",
+      "choice_rationales": [
+        "Correct. Serotonin reduces food intake via hypothalamic 5-HT2C receptors, and insulin acts centrally to inhibit orexigenic NPY-sensitive neurons.",
+        "Incorrect. Stimulating gastric ghrelin or activating MCH would increase appetite rather than suppress food intake.",
+        "Incorrect. Blocking POMC or upregulating galanin would promote hunger rather than central appetite suppression.",
+        "Incorrect. Inhibiting intestinal PYY or stimulating NPY neurons would stimulate feeding rather than suppress it."
+      ],
+      "citations": [
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 46
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and notes.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Central Serotonin & Insulin Satiety",
+      "condition_overview": "Hypothalamic 5-HT2C serotonin signaling and central insulin inhibition of NPY-sensitive neurons suppress food intake."
+    },
+    {
+      "question_id": "q-e22-pyy-small-intestine-satiety-luteal",
+      "source_group_id": "g-982ed2c71d40948f244f",
+      "collection": "E22",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Short-Term Peripheral Appetite Control",
+      "tested_concept": "Peptide YY (PYY) is released from the small intestine after meals to signal satiety, contrasting with pre-meal gastric ghrelin secretion and increased appetite during the menstrual luteal phase",
+      "stem": "Following a mixed meal, which gut-derived peptide is secreted by the small intestine to signal short-term postprandial satiety and terminate eating?",
+      "options": [
+        "Gastric ghrelin",
+        "Peptide YY (PYY)",
+        "Melanin-concentrating hormone (MCH)",
+        "Neuropeptide Y (NPY)"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Short-term meal-to-meal appetite control pairs pre-meal hunger initiators with post-meal satiety signals. Step 2. Peptide YY (PYY) is released from the small intestine in response to nutrient arrival and signals satiety to the brain alongside other incretins and CCK. Step 3. By contrast, ghrelin is secreted by the stomach ~30 minutes before meals to initiate eating, while NPY and MCH are central hypothalamic appetite stimulators.",
+      "choice_rationales": [
+        "Incorrect. Ghrelin is released from the stomach roughly 30 minutes before meals to initiate hunger rather than from the small intestine to signal satiety.",
+        "Correct. Peptide YY (PYY) is secreted by the small intestine after nutrient ingestion to signal short-term satiety.",
+        "Incorrect. Melanin-concentrating hormone (MCH) is a central hypothalamic orexigenic peptide that stimulates feeding.",
+        "Incorrect. Neuropeptide Y (NPY) is a hypothalamic neurotransmitter that stimulates appetite rather than a small-intestinal satiety peptide."
+      ],
+      "citations": [
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 44
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and notes.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Small-Intestinal PYY Satiety",
+      "condition_overview": "Small-intestinal PYY signals postprandial satiety, counterbalancing pre-meal gastric ghrelin and central orexigenic peptides."
+    },
+    {
+      "question_id": "q-e22-adiponectin-leptin-inverse-obesity",
+      "source_group_id": "g-282e1a049b9a9734b021",
+      "collection": "E22",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Adipose Endocrine Signaling",
+      "tested_concept": "Adipose tissue functions as an endocrine organ; in common human obesity, circulating leptin is elevated (with central leptin resistance) while insulin-sensitizing adiponectin is inversely decreased",
+      "stem": "Adipose tissue acts as an endocrine organ regulating long-term energy balance. Which circulating adipokine profile is characteristically observed in common human obesity?",
+      "options": [
+        "Elevated leptin with leptin resistance and decreased adiponectin",
+        "Undetectable leptin with elevated adiponectin and high insulin sensitivity",
+        "Decreased leptin with normal hypothalamic sensitivity and elevated adiponectin",
+        "Elevated leptin with absent adiponectin receptors and acute hypoglycemia"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Adipocytes secrete peptide hormones (adipokines) including leptin and adiponectin that regulate long-term energy stores and metabolic sensitivity. Step 2. Because leptin secretion rises in proportion to adipose mass, most individuals with obesity have elevated circulating leptin but blunted hypothalamic responsiveness (leptin resistance). Step 3. In contrast, adiponectin varies inversely with fat mass (`1/Adiponectin`), falling as adiposity increases.",
+      "choice_rationales": [
+        "Correct. Common human obesity features elevated plasma leptin accompanied by central leptin resistance together with reduced circulating adiponectin.",
+        "Incorrect. Complete congenital leptin deficiency is rare; typical human obesity shows elevated leptin with reduced rather than elevated adiponectin.",
+        "Incorrect. Leptin rises proportionally with fat mass rather than falling, and adiponectin decreases inversely with adiposity.",
+        "Incorrect. Obesity-associated adipokine imbalance promotes insulin resistance rather than acute hypoglycemia."
+      ],
+      "citations": [
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 41
+        },
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 42
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and notes.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Leptin Resistance & Inverse Adiponectin",
+      "condition_overview": "Human obesity exhibits elevated leptin (with central leptin resistance) paired with inversely decreased adiponectin."
+    },
+    {
+      "question_id": "q-e14-calcitonin-vs-nonhormonal-calcium",
+      "source_group_id": "g-f65d5ee6240ae1df0c14",
+      "collection": "E14",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Synthesis (E14 + E16)",
+      "tested_concept": "Non-hormonal factors such as acute respiratory alkalosis lower physiologically active ionized Ca²⁺ by increasing negative charge on albumin (enhancing Ca²⁺–albumin binding) without altering total serum calcium or requiring calcitonin",
+      "stem": "A 26-year-old woman experiencing a panic attack hyperventilates acutely (arterial pH 7.56) and develops perioral paresthesias and carpopedal spasm despite a normal total serum calcium (9.4 mg/dL) and normal serum albumin. Which non-hormonal mechanism explains her acute symptoms?",
+      "options": [
+        "Alkalemia increases albumin negative charge, binding more Ca²⁺ and lowering ionized Ca²⁺",
+        "Alkalemia stimulates thyroid C-cell calcitonin release, causing rapid renal Ca²⁺ wasting",
+        "Alkalemia inhibits renal 1α-hydroxylase within minutes, depleting circulating 1,25(OH)₂D",
+        "Alkalemia directly activates osteoblast mineralization, acutely lowering total serum calcium"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Total serum calcium comprises ~40% albumin-bound, ~10% anion-complexed, and ~50% physiologically active ionized Ca²⁺; hydrogen ions (H⁺) compete with Ca²⁺ for negatively charged binding sites on albumin (E16). Step 2. During acute hyperventilation-induced respiratory alkalosis, lower H⁺ exposes more negative charges on albumin, shifting free ionized Ca²⁺ onto albumin and causing symptomatic hypocalcemia even though total calcium remains normal. Step 3. Unlike hormonal regulators (PTH, calcitonin, vitamin D), this pH–albumin shift is a rapid non-hormonal determinant of ionized Ca²⁺.",
+      "choice_rationales": [
+        "Correct. Acute alkalemia strips H⁺ from albumin, increasing albumin–Ca²⁺ binding and acutely reducing free ionized Ca²⁺ while total serum calcium stays normal.",
+        "Incorrect. Calcitonin is a hormonal regulator secreted in response to hypercalcemia, not acute respiratory alkalosis.",
+        "Incorrect. Renal 1,25(OH)₂D synthesis changes over hours to days and would lower total calcium rather than causing acute symptomatic hypocalcemia with normal total Ca²⁺.",
+        "Incorrect. Her total serum calcium is normal (9.4 mg/dL); the acute drop affects the ionized fraction via pH-dependent albumin binding."
+      ],
+      "citations": [
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 6
+        },
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 11
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and notes.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Non-Hormonal pH Effect on Ionized Ca²⁺",
+      "condition_overview": "Acute alkalemia increases Ca²⁺ binding to albumin, lowering physiologically active ionized Ca²⁺ and provoking tetany despite normal total calcium."
+    },
+    {
+      "question_id": "q-e10-thyroid-biosynthesis-tpo-coupling-sequence",
+      "source_group_id": "g-ec3d129e9bfff4d41a87",
+      "collection": "E10",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Thyroid Hormone Biosynthesis",
+      "tested_concept": "Thyroid hormone biosynthesis proceeds from basolateral NIS iodide trapping and apical pendrin efflux to TPO-catalyzed oxidation/organification (MIT/DIT) and coupling (T₃/T₄), followed by colloid endocytosis, proteolysis, and dehalogenase iodide recycling",
+      "stem": "During thyroid hormone biosynthesis in the follicular cell, which enzymatic step directly generates iodinated thyroglobulin residues (MIT and DIT) and subsequently couples them into T₃ and T₄ inside the colloid lumen?",
+      "options": [
+        "Apical thyroid peroxidase (TPO) in the presence of H₂O₂",
+        "Basolateral Na⁺/I⁻ symporter (NIS) driven by Na⁺/K⁺-ATPase",
+        "Intracellular iodotyrosine dehalogenase recycling free iodide",
+        "Peripheral type 1 deiodinase (D₁) converting T₄ into active T₃"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Biosynthesis begins with active basolateral iodide trapping via NIS and apical efflux into the colloid lumen via pendrin. Step 2. At the apical–colloid interface, thyroid peroxidase (TPO) using H₂O₂ oxidizes iodide, organifies tyrosine residues on thyroglobulin into MIT and DIT, and couples MIT+DIT (T₃) and DIT+DIT (T₄). Step 3. Following colloid endocytosis and lysosomal proteolysis, free T₄ and T₃ are secreted while intracellular dehalogenase recycles iodide from unused MIT/DIT.",
+      "choice_rationales": [
+        "Correct. Thyroid peroxidase (TPO) with H₂O₂ catalyzes iodide oxidation, thyroglobulin organification (MIT/DIT), and coupling to form T₃ and T₄ in the colloid.",
+        "Incorrect. Basolateral NIS concentrates iodide into the follicular cell but does not catalyze organification or coupling.",
+        "Incorrect. Intracellular dehalogenase strips iodide from uncoupled MIT and DIT after proteolysis to recycle iodide back into the intracellular pool.",
+        "Incorrect. Deiodinases (D₁/D₂) remove an outer-ring iodine from T₄ to form T₃ after synthesis rather than catalyzing intrathyroidal organification and coupling."
+      ],
+      "citations": [
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 10
+        },
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 11
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and notes.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Thyroid Biosynthesis Enzymatic Steps",
+      "condition_overview": "TPO + H₂O₂ at the apical colloid border catalyzes iodide oxidation, MIT/DIT organification, and coupling into T₃ and T₄."
     }
   ],
   "cases": [],
