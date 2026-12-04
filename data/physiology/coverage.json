@@ -230,6 +230,17 @@
         "Add cross-lecture E14+E16+E17+E19 calcium/parathyroid/bone synthesis items"
       ],
       "basis": "12 schema-v2 Physiology items (5 visuals + 7 text) grounded in E14 RLS, Slides, Notes, and Transcript."
+    },
+    "E22": {
+      "status": "Reviewed and integrated (Quiz 2)",
+      "tested_summary": [
+        "Energy expenditure breakdown (70% RMR, 15% thermogenesis, 15% physical activity), mitochondrial proton leak (up to 50% of BMR), and exercise-alone 500 kcal/day deficit (+133% daily exercise)",
+        "BMI J-shaped mortality curves (age-related flattening ≥80 yr), clinical vs. preclinical obesity (2025 Lancet framework), sarcopenic obesity in elderly, and BMI ≥30 screening sensitivity (~43%) vs. specificity (~96%)",
+        "Sex differences in essential (~12% vs. 3%) vs. storage fat and abdominal MRI visceral vs. subcutaneous depots",
+        "Lipostatic set-point defense (TEE drop below predicted on weight loss), substrate oxidation adaptation on low-carb vs. low-fat diets, leptin resistance in human obesity, ghrelin reduction after gastric bypass, and GLP-1R multi-organ signaling"
+      ],
+      "gaps": [],
+      "basis": "13 schema-v2 Physiology items (5 masked/verified visuals + 8 text items) grounded in E22 Body Weight Control RLS and Transcript (Dr. Carl Thompson), excluding adiponectin (explicitly skipped in lecture)."
     }
   }
 }

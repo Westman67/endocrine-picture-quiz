@@ -12994,6 +12994,579 @@
       "case_context": "",
       "condition_name": "Acromegaly-Induced Insulin Resistance",
       "condition_overview": "Excess GH in acromegaly amplifies GH's physiologic lipolytic and insulin-antagonistic actions, causing secondary glucose intolerance."
+    },
+    {
+      "question_id": "q-e22-abdominal-mri-visceral-fat",
+      "source_id": "s-b9ed243fe1a1886f2584",
+      "source_group_id": "g-b9ed243fe1a1886f2584",
+      "variant_id": "v-b9ed243fe1a1886f2584",
+      "collection": "E22",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "MRI Body Fat Distribution",
+      "tested_concept": "Cross-sectional abdominal MRI distinguishes intraperitoneal visceral adipose tissue (more prominent in obese men, higher metabolic risk) from subcutaneous adipose tissue (more prominent in obese women)",
+      "visual_target": "Abdominal MRI Depot A (intraperitoneal visceral adipose tissue) vs. Depot B (subcutaneous adipose tissue)",
+      "image": "assets/display/e22-8269a352272cec97.webp",
+      "original_image": "assets/originals/8269a352272cec97.png",
+      "zoom_image": "assets/zoom/e22-8269a352272cec97.webp",
+      "stem": "Cross-sectional abdominal MRIs from two obese adults (Subject 1 and Subject 2) indicate two distinct adipose compartments labeled Depot A and Depot B. Which statement best characterizes Depot A?",
+      "options": [
+        "Peripheral subcutaneous fat conferring minimal metabolic disease risk",
+        "Intraperitoneal visceral fat conferring elevated metabolic disease risk",
+        "Organ-specific essential fat required primarily to sustain fertility",
+        "Retroperitoneal brown adipose tissue driving adaptive thermogenesis"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. The arrows for Depot A point deep inside the abdominal cavity surrounding the viscera, identifying intraperitoneal visceral adipose tissue (mesenteric and omental fat), which is more prominent in the obese man (Subject 2). Step 2. In contrast, Depot B points to the peripheral subcutaneous adipose layer outside the abdominal musculature, which is thicker in the obese woman (Subject 1). Step 3. Excess intraperitoneal visceral fat ('android' obesity) carries substantially greater risk for metabolic disease such as type 2 diabetes than subcutaneous fat.",
+      "choice_rationales": [
+        "Subcutaneous adipose tissue corresponds to Depot B located external to the abdominal wall muscles, not the deep intra-abdominal Depot A.",
+        "Depot A arrows localize deep intraperitoneal visceral fat (mesenteric/omental depots), which predominates in android obesity and drives higher cardiometabolic risk.",
+        "Essential fat is organ-specific lipid (~12% in women vs. 3% in men) needed for normal physiological and reproductive function, not the excess intra-abdominal depot shown here.",
+        "Brown adipose tissue is not the compartment indicated on this cross-sectional adult abdominal MRI and functions in thermogenesis rather than android fat storage."
+      ],
+      "visual_clues": "Arrows for Depot A terminate deep within the peritoneal cavity around internal organs (larger area in Subject 2), whereas Depot B arrows point to the bright outer subcutaneous rim (thicker in Subject 1).",
+      "citations": [
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 33
+        },
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 34
+        }
+      ],
+      "case_context": "",
+      "condition_name": "Visceral vs. Subcutaneous Abdominal Adiposity",
+      "condition_overview": "Android (intra-abdominal visceral) fat accumulation is greater in obese men than women and confers markedly higher metabolic risk than subcutaneous fat."
+    },
+    {
+      "question_id": "q-e22-set-point-tee-weight-loss",
+      "source_id": "s-aca241434f457225bbcb",
+      "source_group_id": "g-aca241434f457225bbcb",
+      "variant_id": "v-aca241434f457225bbcb",
+      "collection": "E22",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Lipostatic Set-Point Graph",
+      "tested_concept": "Experimental body weight set-point: forced weight loss lowers total energy expenditure more than predicted by reduced mass alone, promoting weight regain",
+      "visual_target": "Deviation of actual total energy expenditure (pink curve) below the predicted weight-adjusted blue line at State B",
+      "image": "assets/display/e22-fb6e8dba6f2b5d23.webp",
+      "original_image": "assets/originals/fb6e8dba6f2b5d23.png",
+      "zoom_image": "assets/zoom/e22-fb6e8dba6f2b5d23.webp",
+      "stem": "In this experimental energy-balance plot, an adult is shifted from baseline Point X to State B. Which physiological adaptation is illustrated by the pink curve at State B?",
+      "options": [
+        "Energy expenditure rises above predicted levels, accelerating weight loss",
+        "Energy expenditure tracks the linear reference line without compensation",
+        "Energy expenditure drops below predicted levels, promoting weight regain",
+        "Energy expenditure becomes independent of basal metabolic rate"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. State B lies to the left of baseline Point X (normal set-point weight), representing forced weight loss via caloric restriction. Step 2. At State B, the pink curve falls well below the blue linear reference line, showing that total energy expenditure (TEE) decreases by a larger margin than expected from reduced body mass alone. Step 3. This increased metabolic efficiency (primarily reduced basal metabolic rate) resists sustained weight loss and drives weight regain back toward Point X (yo-yo dieting).",
+      "choice_rationales": [
+        "A disproportionate rise in TEE above the blue reference line occurs at State A (forced weight gain), not at the lower-weight State B.",
+        "The pink curve clearly bows away from the blue linear reference line, demonstrating active metabolic compensation rather than passive mass scaling.",
+        "At the reduced body weight of State B, TEE drops further than body-mass scaling predicts, increasing metabolic efficiency and pushing weight back toward Point X.",
+        "Basal metabolic rate is the primary effector altered during set-point defense rather than becoming uncoupled from total energy expenditure."
+      ],
+      "visual_clues": "State B sits at the lower-left (reduced body weight) where the pink curve dips distinctly below the straight blue baseline TEE line, with green dots curving back toward Point X.",
+      "citations": [
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 35
+        },
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 36
+        }
+      ],
+      "case_context": "",
+      "condition_name": "Lipostatic Set-Point Defense",
+      "condition_overview": "Forced weight loss depresses total energy expenditure disproportionately below mass-predicted levels, favoring weight regain back to the hypothalamic set point."
+    },
+    {
+      "question_id": "q-e22-substrate-oxidation-carb-restriction",
+      "source_id": "s-6d136140d7ef73b03600",
+      "source_group_id": "g-6d136140d7ef73b03600",
+      "variant_id": "v-6d136140d7ef73b03600",
+      "collection": "E22",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Substrate Oxidation Graph",
+      "tested_concept": "Short-term substrate utilization: reducing dietary carbohydrate (non-fat) intake sharply increases fat oxidation, whereas reducing dietary fat intake causes minimal change in fat oxidation",
+      "visual_target": "Panel B sharp reciprocal rise in fat oxidation (red) and fall in non-fat oxidation (blue) as Nutrient Y intake decreases",
+      "image": "assets/display/e22-9790327255d34ac0.webp",
+      "original_image": "assets/originals/9790327255d34ac0.png",
+      "zoom_image": "assets/zoom/e22-9790327255d34ac0.webp",
+      "stem": "In these short-term substrate utilization curves, moving from right to left along the horizontal axis represents caloric restriction by reducing a single dietary macronutrient. Which dietary restriction is depicted in Panel B?",
+      "options": [
+        "Reduced carbohydrate intake driving a sharp rise in fat oxidation",
+        "Reduced dietary fat intake causing minimal shift in fat oxidation",
+        "Reduced dietary protein intake suppressing resting metabolic rate",
+        "Reduced total calorie intake halting both lipid and carb oxidation"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. In Panel B, moving right to left (reducing Nutrient Y intake) produces a steep fall in non-fat (carbohydrate) oxidation (blue line) paired with a dramatic reciprocal rise in fat oxidation (red line). Step 2. In contrast, Panel A shows nearly flat red and blue lines when Nutrient X (dietary fat) is reduced, indicating that lowering fat intake barely alters short-term fat oxidation. Step 3. Therefore, Panel B illustrates a reduced-carbohydrate (non-fat) diet, the physiological rationale behind low-carbohydrate diets.",
+      "choice_rationales": [
+        "Panel B demonstrates that restricting non-fat (carbohydrate) calories forces a large reciprocal increase in fat oxidation to meet energy demands.",
+        "Reducing dietary fat corresponds to Panel A, where both fat oxidation and non-fat oxidation remain nearly unchanged across intake levels.",
+        "The figure compares fat versus non-fat (carbohydrate) oxidation rates rather than isolated protein restriction suppressing basal metabolic rate.",
+        "In Panel B, total oxidation does not halt; instead, fat oxidation rises steeply to compensate as non-fat oxidation declines."
+      ],
+      "visual_clues": "Panel B features an X-shaped crossover where moving right to left drives the red Fat Oxidation line steeply upward while the blue Non-Fat Oxidation line drops steeply downward.",
+      "citations": [
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 39
+        }
+      ],
+      "case_context": "",
+      "condition_name": "Macronutrient-Specific Oxidation Adaptation",
+      "condition_overview": "Restricting dietary carbohydrate (non-fat) intake robustly increases fat oxidation, whereas restricting dietary fat causes minimal acute change in fat oxidation."
+    },
+    {
+      "question_id": "q-e22-bmi-mortality-elderly-curve",
+      "source_id": "s-e37ec9af4c82581b5b74",
+      "source_group_id": "g-e37ec9af4c82581b5b74",
+      "variant_id": "v-e37ec9af4c82581b5b74",
+      "collection": "E22",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "matching",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Epidemiology Mortality Curve",
+      "tested_concept": "BMI vs all-cause mortality exhibits a J-shaped curve that progressively flattens in older adults (≥80 years)",
+      "visual_target": "Panel B green curve (Group 4) showing the flattest BMI vs. all-cause mortality hazard ratio slope",
+      "image": "assets/display/e22-59aa81450e4b93e8.webp",
+      "original_image": "assets/originals/59aa81450e4b93e8.png",
+      "zoom_image": "assets/zoom/e22-59aa81450e4b93e8.webp",
+      "stem": "Panel B displays all-cause mortality hazard ratios across BMI for four never-smoker age cohorts (<50, 50–69, 70–79, and ≥80 years). Which labeled curve corresponds to adults aged ≥80 years?",
+      "options": [
+        "Group 1 (red curve)",
+        "Group 2 (blue curve)",
+        "Group 3 (purple curve)",
+        "Group 4 (green curve)"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Across all cohorts, BMI versus all-cause mortality follows a J-shaped relationship with the lowest hazard ratio near BMI 20–25 kg/m². Step 2. With advancing age, the BMI–mortality slope progressively flattens so that high BMI confers a smaller relative hazard ratio in the elderly (likely reflecting survivor selection and removal of pre-existing conditions). Step 3. In Panel B, Group 4 (green curve) shows the flattest slope across both low and high BMI ranges, identifying the ≥80-year cohort.",
+      "choice_rationales": [
+        "Group 1 (red curve) has the steepest upward mortality slope above BMI 25 kg/m², corresponding to the youngest cohort (<50 years).",
+        "Group 2 (blue curve) exhibits the second-steepest hazard ratio rise with increasing BMI, corresponding to adults aged 50–69 years.",
+        "Group 3 (purple curve) sits between the 50–69 and ≥80 curves, corresponding to adults aged 70–79 years.",
+        "Group 4 (green curve) demonstrates the marked flattening of the J-shaped BMI–mortality relationship characteristic of adults aged ≥80 years."
+      ],
+      "visual_clues": "In Panel B, the green curve (Group 4) lies lowest at both extremes of BMI (15 and 40–50 kg/m²), showing the flattest hazard-ratio trajectory.",
+      "citations": [
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 15
+        }
+      ],
+      "case_context": "",
+      "condition_name": "Age Modification of BMI–Mortality Risk",
+      "condition_overview": "BMI and all-cause mortality follow a J-shaped curve that progressively flattens with advancing age, peaking in steepness in adults <50 years and flattening most in those ≥80 years."
+    },
+    {
+      "question_id": "q-e22-glp1r-signaling-identification",
+      "source_id": "s-4fc3d4c60d818b4ee03d",
+      "source_group_id": "g-4fc3d4c60d818b4ee03d",
+      "variant_id": "v-4fc3d4c60d818b4ee03d",
+      "collection": "E22",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Hormone Signaling Diagram",
+      "tested_concept": "GLP-1 receptor agonists act on brain and pancreas to decrease food intake, increase insulin secretion, decrease glucagon secretion, reduce hepatic glucose production, and enhance brown adipose thermogenesis",
+      "visual_target": "Brain (↓ food intake) and pancreatic (↑ insulin, ↓ glucagon) actions of Receptor X / Agonist X",
+      "image": "assets/display/e22-4ce4da3b599cdc65.webp",
+      "original_image": "assets/originals/4ce4da3b599cdc65.png",
+      "zoom_image": "assets/zoom/e22-4ce4da3b599cdc65.webp",
+      "stem": "Based on the central and peripheral metabolic actions illustrated in this signaling diagram, which FDA-approved weight-control therapeutic class is represented by Agonist X?",
+      "options": [
+        "Gastrointestinal lipase inhibitors",
+        "GLP-1 receptor agonists",
+        "Melanocortin-4 receptor agonists",
+        "Central sympathomimetic combinations"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. The diagram shows Agonist X binding a membrane receptor in both the brain (decreasing food intake, raising brown adipose thermogenesis, lowering hepatic glucose output) and the pancreas (increasing insulin secretion while decreasing glucagon secretion). Step 2. This combined incretin-pancreatic and hypothalamic satiety signature uniquely identifies GLP-1 receptor agonists (e.g., liraglutide, semaglutide, tirzepatide). Step 3. Because endogenous GLP-1 has a plasma half-life of only ~2 minutes, these analogs are engineered for prolonged half-life to improve patient compliance.",
+      "choice_rationales": [
+        "Gastrointestinal lipase inhibitors (orlistat) act locally in the gut lumen to reduce dietary fat absorption without activating pancreatic or brain incretin receptors.",
+        "GLP-1 receptor agonists directly stimulate pancreatic insulin secretion, suppress glucagon secretion, and act centrally to decrease food intake and enhance satiety.",
+        "Melanocortin-4 receptor agonists (setmelanotide) are approved for rare genetic obesity disorders and do not directly drive pancreatic insulin/glucagon incretin signaling.",
+        "Sympathomimetic combinations (phentermine–topiramate) suppress appetite centrally without directly binding pancreatic receptors to stimulate insulin and inhibit glucagon."
+      ],
+      "visual_clues": "Agonist X binds a 7-transmembrane receptor in both the brain (Food intake ↓) and pancreas (↑ Insulin secretion, ↓ Glucagon secretion) with downstream liver and brown adipose effects.",
+      "citations": [
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 6
+        },
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 47
+        }
+      ],
+      "case_context": "",
+      "condition_name": "GLP-1 Receptor Agonist Signaling",
+      "condition_overview": "GLP-1 receptor agonists lower body weight and glycemia by decreasing hypothalamic food intake, slowing gastric emptying, stimulating insulin, and suppressing glucagon."
+    },
+    {
+      "question_id": "q-e22-energy-expenditure-proton-leak",
+      "source_group_id": "g-2d43310e264d2556aac6",
+      "collection": "E22",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Basal Metabolic Rate Physiology",
+      "tested_concept": "Resting/basal metabolic rate accounts for ~70% of daily energy expenditure, and mitochondrial proton leak is the largest quantitative contributor (up to 50% of BMR)",
+      "stem": "A 34-year-old sedentary office worker asks what cellular process accounts for the single largest quantitative share of his basal metabolic rate (which makes up ~70% of his daily energy expenditure). Which mechanism is the primary contributor?",
+      "options": [
+        "Mitochondrial proton leak across the inner membrane",
+        "Voluntary skeletal muscle contraction during walking",
+        "Thermic energy required to digest and absorb meals",
+        "Parasympathetic neural outflow to visceral organs"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Resting/basal metabolic rate (RMR/BMR) represents approximately 70% of total daily energy expenditure, while thermogenesis (~15%) and physical activity (~15%) account for the remainder. Step 2. The three major cellular contributors to basal metabolic thermogenesis are futile cycles, Na⁺/K⁺-ATPase activity, and mitochondrial proton leak. Step 3. Mitochondrial proton leak is the most important quantitative contributor and can explain up to 50% of basal metabolic rate.",
+      "choice_rationales": [
+        "Mitochondrial proton leak is the largest single quantitative contributor to basal metabolic thermogenesis, accounting for up to 50% of BMR.",
+        "Physical activity contributes only ~15% of total daily energy expenditure and is separate from basal metabolic rate.",
+        "Diet-induced thermogenesis belongs to the ~15% thermogenic component (food, cold, stress) rather than basal metabolic rate.",
+        "Parasympathetic nervous system activity decreases energy expenditure, whereas sympathetic outflow increases energy expenditure."
+      ],
+      "citations": [
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 5
+        },
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 36
+        }
+      ],
+      "case_context": "",
+      "condition_name": "Basal Metabolic Rate & Mitochondrial Proton Leak",
+      "condition_overview": "RMR/BMR accounts for ~70% of daily energy expenditure, driven quantitatively by mitochondrial proton leak (up to 50% of BMR), Na⁺/K⁺-ATPase activity, and futile cycles."
+    },
+    {
+      "question_id": "q-e22-exercise-alone-caloric-deficit",
+      "source_group_id": "g-67b6d9af332845f7a83a",
+      "collection": "E22",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Energy Balance Quantitative Reasoning",
+      "tested_concept": "Losing 1 lb of fat (~3,500 kcal) per week requires a 500 kcal/day deficit; because physical activity is only ~15% (~375 kcal/day of 2,500 kcal), exercise alone requires ~133% additional daily exercise",
+      "stem": "A 42-year-old man with a daily energy expenditure of 2,500 kcal wants to lose 1 pound of fat per week (~3,500 kcal) strictly by adding exercise without altering his diet. Why is this strategy difficult to sustain?",
+      "options": [
+        "Resting metabolic rate rises sharply to offset exercise calories",
+        "Physical activity accounts for 70% of fixed daily expenditure",
+        "Daily physical activity must more than double every single day",
+        "Dietary thermogenesis falls to zero during aerobic training"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Losing 1 lb of fat (~3,500 kcal) per week requires a net deficit of 500 kcal/day. Step 2. Roughly 85% of total energy expenditure is fixed (70% resting metabolic rate + 15% thermogenesis), leaving only ~15% for variable physical activity (0.15 × 2,500 = 375 kcal/day). Step 3. Burning an extra 500 kcal/day strictly through exercise demands an additional ~133% (more than doubling) of normal daily physical activity 7 days a week, creating a major compliance barrier unless paired with dietary restriction.",
+      "choice_rationales": [
+        "Weight loss tends to lower—not raise—resting energy expenditure via increased metabolic efficiency, which opposes further weight loss.",
+        "Resting metabolic rate (not physical activity) accounts for ~70% of daily energy expenditure, while physical activity represents only ~15%.",
+        "Adding a 500 kcal/day deficit on top of a ~375 kcal/day baseline activity budget requires an extra 133% of daily exercise every day.",
+        "Diet-induced thermogenesis (~15% with cold/stress) continues whenever food is consumed and does not drop to zero with exercise."
+      ],
+      "citations": [
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 37
+        },
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 38
+        }
+      ],
+      "case_context": "",
+      "condition_name": "Exercise-Only Weight Loss Limitation",
+      "condition_overview": "Because ~85% of daily energy expenditure is fixed (70% RMR + 15% thermogenesis), achieving a 500 kcal/day deficit solely by exercise requires >133% extra daily activity."
+    },
+    {
+      "question_id": "q-e22-clinical-vs-preclinical-obesity",
+      "source_group_id": "g-7ebbaedbb8837705cf3b",
+      "collection": "E22",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Clinical vs. Preclinical Obesity",
+      "tested_concept": "Clinical obesity is defined by organ dysfunction or daily-activity limitations directly induced by excess adiposity, whereas preclinical obesity has confirmed excess adiposity without organ dysfunction",
+      "stem": "A 46-year-old woman has a BMI of 33 kg/m² and confirmed excess body fat by waist circumference and DEXA. She exercises regularly, reports no limitations in daily activities, and has normal cardiopulmonary, hepatic, renal, and glycemic testing. How is she classified under the 2025 clinical obesity framework?",
+      "options": [
+        "No obesity, because organ function remains intact",
+        "Preclinical obesity, lacking organ dysfunction",
+        "Clinical obesity, because BMI exceeds 30 kg/m²",
+        "Hypermuscular obesity, from regular exercise"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Under the 2025 Lancet Diabetes & Endocrinology framework, elevated BMI first requires confirmation of excess adiposity (excluding muscular athletes with no excess fat mass). Step 2. Once excess adiposity is confirmed, patients are evaluated for obesity-related organ dysfunction or limitations of daily activities. Step 3. Excess adiposity without major signs or symptoms of organ dysfunction is classified as preclinical obesity, whereas adiposity-induced organ dysfunction defines clinical obesity.",
+      "choice_rationales": [
+        "'No obesity' applies to individuals with high BMI but no confirmed excess fat mass (such as Olympic athletes), whereas this patient has confirmed excess adiposity.",
+        "Confirmed excess adiposity in the absence of obesity-related organ dysfunction or daily activity limitations defines preclinical obesity.",
+        "Clinical obesity requires evidence of organ dysfunction or daily-activity limitations directly induced by excess adiposity, not BMI ≥ 30 kg/m² alone.",
+        "Hypermuscular obesity refers to elevated BMI driven by high lean muscle mass rather than confirmed excess body fat on DEXA."
+      ],
+      "citations": [
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 22
+        },
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 24
+        }
+      ],
+      "case_context": "",
+      "condition_name": "Preclinical vs. Clinical Obesity",
+      "condition_overview": "Preclinical obesity is excess adiposity without organ dysfunction; clinical obesity is a chronic illness with organ dysfunction or activity limitation caused directly by excess adiposity."
+    },
+    {
+      "question_id": "q-e22-sarcopenic-obesity-elderly",
+      "source_group_id": "g-4970676f39083f248d4c",
+      "collection": "E22",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Body Composition Phenotype",
+      "tested_concept": "Sarcopenic obesity in the elderly occurs when muscle mass is replaced by fat mass, keeping total weight and BMI unchanged while conferring high-adiposity health risks",
+      "stem": "A 76-year-old woman's weight and BMI (24.2 kg/m²) have remained unchanged over 15 years, yet her waist circumference has widened and her grip strength has steadily declined. Which condition best explains her elevated cardiometabolic risk despite a normal BMI?",
+      "options": [
+        "Hypermuscular obesity with excess lean mass",
+        "Adaptive increase in essential organ fat",
+        "Height-related distortion of the Ponderal index",
+        "Sarcopenic obesity with muscle replaced by fat"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. BMI alone cannot distinguish fat mass from fat-free (muscle) mass and is particularly unreliable in older adults. Step 2. In sarcopenic obesity, aging-related loss of skeletal muscle is offset by progressive fat accumulation, leaving total body weight and BMI deceptively normal. Step 3. Despite the normal BMI, the rising percentage of body fat (and abdominal adiposity detected by waist circumference or WHR) confers the full health risks of obesity.",
+      "choice_rationales": [
+        "Hypermuscular obesity produces an elevated BMI from abundant skeletal muscle (as in athletes), the opposite of muscle loss with normal BMI.",
+        "Essential fat is a relatively fixed organ-specific fraction required for physiological function and does not explain progressive abdominal fat gain with muscle wasting.",
+        "While height influences anthropometric ratios, this patient's widening waist and declining strength specifically reflect loss of muscle replaced by adipose tissue.",
+        "Sarcopenic obesity replaces lean muscle mass with fat mass at a stable body weight, masking high adiposity and cardiometabolic risk behind a normal BMI."
+      ],
+      "citations": [
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 25
+        },
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 26
+        }
+      ],
+      "case_context": "",
+      "condition_name": "Sarcopenic Obesity",
+      "condition_overview": "In elderly adults, replacement of muscle mass with fat mass preserves a normal BMI while increasing body fat percentage, waist circumference, and cardiometabolic risk."
+    },
+    {
+      "question_id": "q-e22-bmi-screening-sensitivity-specificity",
+      "source_group_id": "g-f241cc33c75ffb944bb8",
+      "collection": "E22",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "BMI Screening Test Performance",
+      "tested_concept": "Using BMI ≥ 30 kg/m² to screen for excess body fat has low sensitivity (~43%, missing >50% of individuals with excess fat) but very high specificity (~96%)",
+      "stem": "A preventive medicine clinic evaluates BMI ≥ 30 kg/m² as a screening cutoff to detect excess body fat percentage in adults. Which diagnostic performance profile best describes this threshold?",
+      "options": [
+        "Low sensitivity with high specificity",
+        "High sensitivity with low specificity",
+        "High sensitivity with high specificity",
+        "Low sensitivity with low positive predictive value"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. In population validation studies comparing BMI ≥ 30 kg/m² against direct body fat percentage, overall sensitivity is only ~43% (36% in men, 49% in women), meaning more than half of adults with excess body fat are missed (false negatives). Step 2. Conversely, specificity is very high at ~96% (95% in men, 99% in women), and positive predictive value is also high (87% in men, 99% in women). Step 3. Consequently, a BMI ≥ 30 kg/m² strongly predicts excess adiposity, but a BMI < 30 kg/m² does not rule out excess body fat.",
+      "choice_rationales": [
+        "BMI ≥ 30 kg/m² misses ~57% of people with excess body fat (low sensitivity ~43%) while rarely misclassifying lean adults as obese (high specificity ~96%).",
+        "High sensitivity with low specificity would imply few missed cases and many false positives, the inverse of BMI ≥ 30 kg/m² performance.",
+        "Although specificity is high (~96%), sensitivity is poor (~43%), especially in the overweight BMI 25–29.9 kg/m² range.",
+        "Positive predictive value at BMI ≥ 30 kg/m² is actually high (87% in men, 99% in women), not low."
+      ],
+      "citations": [
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 28
+        },
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 29
+        }
+      ],
+      "case_context": "",
+      "condition_name": "BMI Screening Sensitivity & Specificity",
+      "condition_overview": "BMI ≥ 30 kg/m² has high specificity (~96%) and high PPV for excess adiposity, but low sensitivity (~43%), missing over half of individuals with excess body fat."
+    },
+    {
+      "question_id": "q-e22-essential-vs-storage-body-fat",
+      "source_group_id": "g-29170a79c324c7839f95",
+      "collection": "E22",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Sex Differences in Body Fat",
+      "tested_concept": "Healthy women have higher total body fat percentage (~25–27%) than men (~15–18%) primarily due to higher essential organ-specific fat (~12% vs. ~3%) needed for fertility, whereas storage fat is similar (~15% vs. ~12%)",
+      "stem": "Healthy young women typically have ~25–27% total body fat compared with ~15–18% in healthy young men. Which fat compartment accounts for most of this baseline sex difference?",
+      "options": [
+        "Intraperitoneal visceral adipose tissue",
+        "Sub-epidermal storage adipose tissue",
+        "Essential organ-specific adipose tissue",
+        "Brown adipose tissue depots in the neck"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Total body fat is divided into essential fat (organ-specific lipid required for normal physiological function and fertility) and storage fat (largely sub-epidermal/subcutaneous). Step 2. Storage fat percentages are nearly similar between women (~15%) and men (~12%). Step 3. Essential fat is roughly fourfold higher in women (~12%) than in men (~3%), accounting for almost the entire baseline sex difference in healthy body fat percentage.",
+      "choice_rationales": [
+        "Men—not women—tend to accumulate more intraperitoneal visceral fat, so visceral fat does not explain women's higher baseline body fat percentage.",
+        "Storage fat represents ~15% of body weight in women and ~12% in men, a modest difference compared with essential fat.",
+        "Essential fat averages ~12% in women (needed to support fertility) versus ~3% in men, explaining the bulk of the sex difference in total body fat.",
+        "Brown adipose tissue is a specialized thermogenic tissue and does not account for the ~10% baseline total body fat gap between women and men."
+      ],
+      "citations": [
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 32
+        }
+      ],
+      "case_context": "",
+      "condition_name": "Essential vs. Storage Body Fat",
+      "condition_overview": "Women have ~12% essential fat (vs. ~3% in men) to support fertility, whereas storage fat is comparable (~15% vs. ~12%)."
+    },
+    {
+      "question_id": "q-e22-leptin-resistance-human-obesity",
+      "source_group_id": "g-231dec0bb901f4bfd70e",
+      "collection": "E22",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Leptin Feedback & Resistance",
+      "tested_concept": "Adipose tissue secretes leptin in proportion to fat mass to inhibit hypothalamic NPY and raise energy expenditure; common human obesity features elevated leptin with leptin resistance",
+      "stem": "A 38-year-old man with class II obesity asks why recombinant leptin injections—which completely reverse obesity in leptin-deficient rodents—are ineffective for most obese patients. Which hormonal profile explains this clinical observation?",
+      "options": [
+        "Absent adipose leptin synthesis due to adipocyte hypertrophy",
+        "Rapid hepatic degradation shortening leptin half-life to seconds",
+        "Excessive hypothalamic NPY suppression causing hyperphagia",
+        "Elevated circulating leptin paired with central leptin resistance"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Adipose tissue secretes leptin in direct proportion to fat mass; normally, leptin signals the hypothalamus to inhibit neuropeptide Y (NPY), decrease food intake, and increase sympathetic outflow and energy expenditure. Step 2. Unlike rare congenital leptin deficiency, common human obesity is characterized by elevated circulating leptin levels proportional to expanded fat stores. Step 3. Target pathways exhibit leptin resistance (analogous to insulin resistance in type 2 diabetes), preventing high endogenous or exogenous leptin from suppressing appetite.",
+      "choice_rationales": [
+        "Adipose tissue continues to secrete leptin in proportion to total fat mass in common human obesity, so circulating leptin is high rather than absent.",
+        "The failure of leptin therapy in common obesity reflects target-tissue resistance rather than ultra-rapid degradation (which instead characterizes native GLP-1).",
+        "Neuropeptide Y stimulates appetite; suppressing NPY reduces food intake rather than causing hyperphagia.",
+        "Most obese humans already have high plasma leptin levels combined with hypothalamic leptin resistance, blunting its anorexigenic and thermogenic feedback."
+      ],
+      "citations": [
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 41
+        },
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 45
+        }
+      ],
+      "case_context": "",
+      "condition_name": "Leptin Resistance in Human Obesity",
+      "condition_overview": "Leptin is secreted in proportion to adipose mass to inhibit hypothalamic NPY and raise SNS expenditure; common human obesity shows elevated leptin with leptin resistance."
+    },
+    {
+      "question_id": "q-e22-ghrelin-gastric-bypass",
+      "source_group_id": "g-a0ddccdd23d0822624ce",
+      "collection": "E22",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Short-Term Appetite Regulation",
+      "tested_concept": "Ghrelin is secreted by the stomach ~30 minutes before meals to stimulate appetite (and acts as a GH secretagogue) and is reduced after successful gastric bypass surgery",
+      "stem": "Six months after successful gastric bypass surgery, a 45-year-old woman reports markedly reduced pre-meal hunger. Decreased secretion of which stomach-derived peptide hormone—originally identified as a growth hormone secretagogue—best explains this effect?",
+      "options": [
+        "Peptide YY (PYY)",
+        "Ghrelin",
+        "Cholecystokinin (CCK)",
+        "Glucagon-like peptide-1 (GLP-1)"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Ghrelin is synthesized and secreted by the stomach and rises in plasma roughly 30 minutes before a meal to promote appetite initiation. Step 2. Originally discovered as a growth hormone secretagogue, ghrelin acts centrally in the hypothalamus as a major short-term orexigenic signal. Step 3. Successful gastric bypass lowers circulating ghrelin levels, contributing to reduced pre-meal hunger and sustained weight loss.",
+      "choice_rationales": [
+        "Peptide YY (PYY) is released from the small intestine to signal satiety (appetite suppression), not pre-meal hunger from the stomach.",
+        "Ghrelin is secreted by the stomach, rises ~30 minutes before meals to stimulate appetite, acts as a GH secretagogue, and falls after successful gastric bypass.",
+        "Cholecystokinin (CCK) is a gut satiety signal that suppresses food intake rather than a stomach-derived pre-meal appetite stimulator.",
+        "GLP-1 is an intestinal incretin that suppresses appetite and slows gastric emptying rather than initiating pre-meal hunger."
+      ],
+      "citations": [
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 44
+        },
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 45
+        },
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 46
+        }
+      ],
+      "case_context": "",
+      "condition_name": "Ghrelin & Short-Term Appetite Control",
+      "condition_overview": "Ghrelin is secreted by the stomach ~30 minutes before meals to initiate hunger (and stimulate GH release) and is reduced after successful gastric bypass."
     }
   ],
   "cases": [],

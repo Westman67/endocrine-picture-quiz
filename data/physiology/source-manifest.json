@@ -5071,6 +5071,251 @@
           }
         }
       ]
+    },
+    {
+      "asset_id": "a-8269a352272cec97896416b4560dd720bad7a29fa92b33919c0256e9a16ef53e",
+      "source_id": "s-b9ed243fe1a1886f2584",
+      "source_group_id": "g-b9ed243fe1a1886f2584",
+      "lecture_id": "E22",
+      "relative_path": "E22/Abdominal Fat MRI Obese Woman vs Man - Radiograph.png",
+      "sha256": "8269a352272cec97896416b4560dd720bad7a29fa92b33919c0256e9a16ef53e",
+      "dimensions": [
+        2889,
+        1118
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E22 lecture original and quiz-safe derivative.",
+      "tested_concept": "Cross-sectional abdominal MRI distinguishes intraperitoneal visceral adipose tissue (more prominent in obese men, higher metabolic risk) from subcutaneous adipose tissue (more prominent in obese women)",
+      "original_asset": "assets/originals/8269a352272cec97.png",
+      "display_asset": "assets/display/e22-8269a352272cec97.webp",
+      "source_origin": "lecture",
+      "source_collection": "E22 Lecture RLS",
+      "source_citation": {
+        "document": "E22 Body Weight Control RLS.pdf",
+        "page": 33
+      },
+      "source_document_sha256": "8895e81f6d989334ee5d6354de283da559378bd0c4691920a0f1966cf4ec13fa",
+      "current_document_sha256": "8895e81f6d989334ee5d6354de283da559378bd0c4691920a0f1966cf4ec13fa",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E22 RLS slides (pp. 33–34), transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-b9ed243fe1a1886f2584",
+          "asset": "assets/display/e22-8269a352272cec97.webp",
+          "zoom_asset": "assets/zoom/e22-8269a352272cec97.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              2889,
+              1118
+            ],
+            "output_dimensions": [
+              1400,
+              542
+            ],
+            "reason": "Quiz-safe derivative replacing Visceral/Subcutaneous adipose tissue and Obese woman/man labels with Depot A/B and Subject 1/2."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-fb6e8dba6f2b5d2378d97e520aef0b2aa51d2415ed6f4afdf48cd21a426c01a7",
+      "source_id": "s-aca241434f457225bbcb",
+      "source_group_id": "g-aca241434f457225bbcb",
+      "lecture_id": "E22",
+      "relative_path": "E22/Experimental Set-Point Energy Expenditure vs Body Weight - Diagram.png",
+      "sha256": "fb6e8dba6f2b5d2378d97e520aef0b2aa51d2415ed6f4afdf48cd21a426c01a7",
+      "dimensions": [
+        2699,
+        1917
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E22 lecture original and quiz-safe derivative.",
+      "tested_concept": "Experimental body weight set-point: forced weight loss lowers total energy expenditure more than predicted by reduced mass alone, promoting weight regain",
+      "original_asset": "assets/originals/fb6e8dba6f2b5d23.png",
+      "display_asset": "assets/display/e22-fb6e8dba6f2b5d23.webp",
+      "source_origin": "lecture",
+      "source_collection": "E22 Lecture RLS",
+      "source_citation": {
+        "document": "E22 Body Weight Control RLS.pdf",
+        "page": 35
+      },
+      "source_document_sha256": "8895e81f6d989334ee5d6354de283da559378bd0c4691920a0f1966cf4ec13fa",
+      "current_document_sha256": "8895e81f6d989334ee5d6354de283da559378bd0c4691920a0f1966cf4ec13fa",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E22 RLS slides (pp. 35–36), transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-aca241434f457225bbcb",
+          "asset": "assets/display/e22-fb6e8dba6f2b5d23.webp",
+          "zoom_asset": "assets/zoom/e22-fb6e8dba6f2b5d23.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              2699,
+              1917
+            ],
+            "output_dimensions": [
+              1400,
+              994
+            ],
+            "reason": "Quiz-safe derivative replacing Weight Gain, Weight Loss, and Normal Weight labels with State A, State B, and Point X."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-9790327255d34ac0ca91c8d523ddaf1c6b5e943a0b4b942a9a8e4f6e286678d8",
+      "source_id": "s-6d136140d7ef73b03600",
+      "source_group_id": "g-6d136140d7ef73b03600",
+      "lecture_id": "E22",
+      "relative_path": "E22/Substrate Oxidation vs Fat and Non-Fat Intake - Diagram.png",
+      "sha256": "9790327255d34ac0ca91c8d523ddaf1c6b5e943a0b4b942a9a8e4f6e286678d8",
+      "dimensions": [
+        1333,
+        2072
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E22 lecture original and quiz-safe derivative.",
+      "tested_concept": "Short-term substrate utilization: reducing dietary carbohydrate (non-fat) intake sharply increases fat oxidation, whereas reducing dietary fat intake causes minimal change in fat oxidation",
+      "original_asset": "assets/originals/9790327255d34ac0.png",
+      "display_asset": "assets/display/e22-9790327255d34ac0.webp",
+      "source_origin": "lecture",
+      "source_collection": "E22 Lecture RLS",
+      "source_citation": {
+        "document": "E22 Body Weight Control RLS.pdf",
+        "page": 39
+      },
+      "source_document_sha256": "8895e81f6d989334ee5d6354de283da559378bd0c4691920a0f1966cf4ec13fa",
+      "current_document_sha256": "8895e81f6d989334ee5d6354de283da559378bd0c4691920a0f1966cf4ec13fa",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E22 RLS slides (p. 39), transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-6d136140d7ef73b03600",
+          "asset": "assets/display/e22-9790327255d34ac0.webp",
+          "zoom_asset": "assets/zoom/e22-9790327255d34ac0.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1333,
+              2072
+            ],
+            "output_dimensions": [
+              901,
+              1400
+            ],
+            "reason": "Quiz-safe derivative replacing Fat/Non-Fat intake and diet arrow labels with Nutrient X and Nutrient Y."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-59aa81450e4b93e8bb48afe4c82b6936feab7509f52a32ee41402c8bcebdddd0",
+      "source_id": "s-e37ec9af4c82581b5b74",
+      "source_group_id": "g-e37ec9af4c82581b5b74",
+      "lecture_id": "E22",
+      "relative_path": "E22/BMI and All-Cause Mortality Curves by Sex and Age - Diagram.png",
+      "sha256": "59aa81450e4b93e8bb48afe4c82b6936feab7509f52a32ee41402c8bcebdddd0",
+      "dimensions": [
+        1629,
+        2247
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E22 lecture original and quiz-safe derivative.",
+      "tested_concept": "BMI vs all-cause mortality exhibits a J-shaped curve that progressively flattens in older adults (≥80 years)",
+      "original_asset": "assets/originals/59aa81450e4b93e8.png",
+      "display_asset": "assets/display/e22-59aa81450e4b93e8.webp",
+      "source_origin": "lecture",
+      "source_collection": "E22 Lecture RLS",
+      "source_citation": {
+        "document": "E22 Body Weight Control RLS.pdf",
+        "page": 15
+      },
+      "source_document_sha256": "8895e81f6d989334ee5d6354de283da559378bd0c4691920a0f1966cf4ec13fa",
+      "current_document_sha256": "8895e81f6d989334ee5d6354de283da559378bd0c4691920a0f1966cf4ec13fa",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E22 RLS slides (p. 15), transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-e37ec9af4c82581b5b74",
+          "asset": "assets/display/e22-59aa81450e4b93e8.webp",
+          "zoom_asset": "assets/zoom/e22-59aa81450e4b93e8.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1629,
+              2247
+            ],
+            "output_dimensions": [
+              1015,
+              1400
+            ],
+            "reason": "Quiz-safe derivative replacing Panel B age cohort legend labels with Group 1–4."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-4ce4da3b599cdc65bf2b871c750963a1f279873ee6211d415228355f69fbbac4",
+      "source_id": "s-4fc3d4c60d818b4ee03d",
+      "source_group_id": "g-4fc3d4c60d818b4ee03d",
+      "lecture_id": "E22",
+      "relative_path": "E22/GLP-1 Receptor Signaling Brain and Periphery - Diagram.png",
+      "sha256": "4ce4da3b599cdc65bf2b871c750963a1f279873ee6211d415228355f69fbbac4",
+      "dimensions": [
+        2142,
+        1696
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E22 lecture original and quiz-safe derivative.",
+      "tested_concept": "GLP-1 receptor agonists act on brain and pancreas to decrease food intake, increase insulin secretion, decrease glucagon secretion, reduce hepatic glucose production, and enhance brown adipose thermogenesis",
+      "original_asset": "assets/originals/4ce4da3b599cdc65.png",
+      "display_asset": "assets/display/e22-4ce4da3b599cdc65.webp",
+      "source_origin": "lecture",
+      "source_collection": "E22 Lecture RLS",
+      "source_citation": {
+        "document": "E22 Body Weight Control RLS.pdf",
+        "page": 47
+      },
+      "source_document_sha256": "8895e81f6d989334ee5d6354de283da559378bd0c4691920a0f1966cf4ec13fa",
+      "current_document_sha256": "8895e81f6d989334ee5d6354de283da559378bd0c4691920a0f1966cf4ec13fa",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E22 RLS slides (pp. 6, 47), transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-4fc3d4c60d818b4ee03d",
+          "asset": "assets/display/e22-4ce4da3b599cdc65.webp",
+          "zoom_asset": "assets/zoom/e22-4ce4da3b599cdc65.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              2142,
+              1696
+            ],
+            "output_dimensions": [
+              1400,
+              1108
+            ],
+            "reason": "Quiz-safe derivative replacing GLP-1R and GLP-1R agonist labels with Receptor X and Agonist X."
+          }
+        }
+      ]
     }
   ]
 }
