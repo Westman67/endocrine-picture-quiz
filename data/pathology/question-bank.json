@@ -3010,7 +3010,31 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Graves Disease — Microscopic & Gross Pathology",
-      "condition_overview": "Graves disease features a diffusely enlarged beefy-red gross gland and hyperplastic tall columnar follicles with papillary infoldings and scalloped colloid."
+      "condition_overview": "Graves disease features a diffusely enlarged beefy-red gross gland and hyperplastic tall columnar follicles with papillary infoldings and scalloped colloid.",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/e12-riedel-histology-af73df78ae686bdf.webp",
+            "caption": "Riedel thyroiditis dense extrathyroidal fibrosis",
+            "source": "E12 Lecture RLS"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/e12-hashimoto-gross-d5a8ac5b6d2705e7.webp",
+            "caption": "Hashimoto thyroiditis pale tan-gray 'fish flesh' cut surface",
+            "source": "E12 Lecture RLS"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/e12-mng-gross-0117771b34617369.webp",
+            "caption": "Multinodular goiter gross specimen with irregular nodules",
+            "source": "E12 Lecture RLS"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e12-hashimoto-gross-fishflesh",
@@ -3065,7 +3089,31 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Hashimoto Thyroiditis — Gross Pathology",
-      "condition_overview": "Hashimoto thyroiditis grossly shows a diffusely enlarged, firm, pale tan-gray ('fish flesh') gland with an intact capsule due to dense lymphoid replacement."
+      "condition_overview": "Hashimoto thyroiditis grossly shows a diffusely enlarged, firm, pale tan-gray ('fish flesh') gland with an intact capsule due to dense lymphoid replacement.",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/e12-graves-histology-ed6354b8f9c76eb8.webp",
+            "caption": "Graves disease hyperplastic scalloped colloid",
+            "source": "E12 Lecture RLS"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/e12-riedel-histology-af73df78ae686bdf.webp",
+            "caption": "Riedel thyroiditis dense keloid-like fibrosis",
+            "source": "E12 Lecture RLS"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/e12-mng-gross-0117771b34617369.webp",
+            "caption": "Multinodular goiter gross hemorrhagic/calcified nodules",
+            "source": "E12 Lecture RLS"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e12-hashimoto-germinal-centers-malt",
@@ -3179,7 +3227,19 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Hashimoto Thyroiditis — Hürthle (Oncocytic) Cells",
-      "condition_overview": "Hürthle (oncocytic) cells in Hashimoto thyroiditis are reactive follicular cells packed with mitochondria, producing abundant granular eosinophilic cytoplasm."
+      "condition_overview": "Hürthle (oncocytic) cells in Hashimoto thyroiditis are reactive follicular cells packed with mitochondria, producing abundant granular eosinophilic cytoplasm.",
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/e18-medullary-thyroid-carcinoma-74162b7d69746be5.webp",
+            "caption": "Medullary thyroid carcinoma pink extracellular amyloid",
+            "source": "E18 Lecture RLS"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-e12-dequervain-granulomatous",
@@ -3238,7 +3298,25 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "De Quervain (Subacute Granulomatous) Thyroiditis",
-      "condition_overview": "Post-viral painful thyroiditis with ↑ESR/CRP, low early RAIU, triphasic course, and multinucleated giant cells engulfing colloid; self-limited and treated with NSAIDs/steroids."
+      "condition_overview": "Post-viral painful thyroiditis with ↑ESR/CRP, low early RAIU, triphasic course, and multinucleated giant cells engulfing colloid; self-limited and treated with NSAIDs/steroids.",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/e12-graves-histology-ed6354b8f9c76eb8.webp",
+            "caption": "Graves disease hyperplastic follicles",
+            "source": "E12 Lecture RLS"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/e12-graves-ophthalmopathy-544cd5f76c2225d2.webp",
+            "caption": "Graves disease TRAb-driven ophthalmopathy",
+            "source": "E12 Lecture RLS"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-e12-riedel-fibrosis-capsule",
@@ -3301,7 +3379,31 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Riedel Thyroiditis (IgG4-Related Fibrosis)",
-      "condition_overview": "Riedel thyroiditis produces a rock-hard fixed neck mass mimicking malignancy; dense hyalinized fibrosis crosses the thyroid capsule, with IgG4+ plasma cells, obliterative phlebitis, and no Hürthle cells."
+      "condition_overview": "Riedel thyroiditis produces a rock-hard fixed neck mass mimicking malignancy; dense hyalinized fibrosis crosses the thyroid capsule, with IgG4+ plasma cells, obliterative phlebitis, and no Hürthle cells.",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/e12-hashimoto-germinal-centers-333d171981504e33.webp",
+            "caption": "Hashimoto thyroiditis germinal centers & Hürthle cells",
+            "source": "E12 Lecture RLS"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/e12-graves-histology-ed6354b8f9c76eb8.webp",
+            "caption": "Graves disease papillary infoldings & scalloped colloid",
+            "source": "E12 Lecture RLS"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/e12-dequervain-histology-f616bd49f8023994.webp",
+            "caption": "De Quervain subacute granulomatous giant cells",
+            "source": "E12 Lecture RLS"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e12-colloid-goiter-histology",
@@ -3419,7 +3521,25 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Multinodular Goiter — Gross & Pathogenesis",
-      "condition_overview": "Multinodular goiter is the most common thyroid disease; chronic TSH cycles of hyperplasia and involution create variably sized nodules with hemorrhage, cysts, fibrosis, and calcification."
+      "condition_overview": "Multinodular goiter is the most common thyroid disease; chronic TSH cycles of hyperplasia and involution create variably sized nodules with hemorrhage, cysts, fibrosis, and calcification.",
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/e12-graves-histology-ed6354b8f9c76eb8.webp",
+            "caption": "Graves disease diffuse TSH-receptor stimulation",
+            "source": "E12 Lecture RLS"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/e12-hashimoto-germinal-centers-333d171981504e33.webp",
+            "caption": "Hashimoto autoimmune lymphoid follicles",
+            "source": "E12 Lecture RLS"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e12-tmng-raiu-plummer",
@@ -3482,7 +3602,25 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Toxic Multinodular Goiter (Plummer Disease)",
-      "condition_overview": "Autonomous nodules within a multinodular goiter cause hyperthyroidism in older adults, displaying multiple hot nodules with suppressed surrounding tissue on RAIU."
+      "condition_overview": "Autonomous nodules within a multinodular goiter cause hyperthyroidism in older adults, displaying multiple hot nodules with suppressed surrounding tissue on RAIU.",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/ex6-raiu-patterns-939a6ec292ee1f45.webp",
+            "caption": "RAIU pattern comparison (diffuse Graves vs. patchy TMNG vs. low thyroiditis)",
+            "source": "EX.6 RxBrick"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/e12-dequervain-histology-f616bd49f8023994.webp",
+            "caption": "Subacute granulomatous thyroiditis histology",
+            "source": "E12 Lecture RLS"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e12-wolff-chaikoff-vs-jod-basedow",
@@ -3767,7 +3905,25 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Parathyroid Hyperplasia",
-      "condition_overview": "Causes 10–15% of primary hyperparathyroidism with asymmetric multiglandular enlargement, increased chief-cell cellularity, decreased stromal fat, and altered cell cords."
+      "condition_overview": "Causes 10–15% of primary hyperparathyroidism with asymmetric multiglandular enlargement, increased chief-cell cellularity, decreased stromal fat, and altered cell cords.",
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/e17-parathyroid-adenoma-rim-34536ac6570d159d.webp",
+            "caption": "Parathyroid adenoma with compressed normal rim",
+            "source": "E17 Lecture RLS"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/e17-parathyroid-carcinoma-vessel-93e8fa9c9189d3a5.webp",
+            "caption": "Parathyroid carcinoma with vascular invasion",
+            "source": "E17 Lecture RLS"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e17-parathyroid-adenoma-rim",
@@ -3826,7 +3982,25 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Sporadic Parathyroid Adenoma",
-      "condition_overview": "Causes ~80–85% of PHPT (single gland, 3–4:1 women:men); well-circumscribed encapsulated chief-cell tumor with a compressed rim of normal/atrophic parathyroid."
+      "condition_overview": "Causes ~80–85% of PHPT (single gland, 3–4:1 women:men); well-circumscribed encapsulated chief-cell tumor with a compressed rim of normal/atrophic parathyroid.",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/e17-parathyroid-hyperplasia-32eb4b82693e167a.webp",
+            "caption": "Diffuse parathyroid hyperplasia",
+            "source": "E17 Lecture RLS"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/e17-parathyroid-carcinoma-thyroid-506eaaeceb94c858.webp",
+            "caption": "Parathyroid carcinoma invading adjacent thyroid",
+            "source": "E17 Lecture RLS"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-e17-pleomorphic-nuclei-benign",
@@ -3889,7 +4063,31 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Parathyroid Adenoma — Endocrine Nuclear Pleomorphism",
-      "condition_overview": "Enlarged pleomorphic nuclei and mitoses can occur in benign parathyroid adenomas; definitive carcinoma diagnosis requires unequivocal invasion or metastasis."
+      "condition_overview": "Enlarged pleomorphic nuclei and mitoses can occur in benign parathyroid adenomas; definitive carcinoma diagnosis requires unequivocal invasion or metastasis.",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/e17-parathyroid-carcinoma-vessel-93e8fa9c9189d3a5.webp",
+            "caption": "True parathyroid carcinoma showing vascular invasion",
+            "source": "E17 Lecture RLS"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/e18-medullary-thyroid-carcinoma-74162b7d69746be5.webp",
+            "caption": "Medullary thyroid carcinoma histology",
+            "source": "E18 Lecture RLS"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/e17-parathyroid-hyperplasia-32eb4b82693e167a.webp",
+            "caption": "Secondary parathyroid hyperplasia",
+            "source": "E17 Lecture RLS"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e17-carcinoma-thyroid-invasion",
@@ -4133,7 +4331,25 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "MEN1 (Wermer Syndrome) — Parathyroid Pathology",
-      "condition_overview": "#1 familial cause of PHPT (parathyroid, pancreas, pituitary); autosomal dominant MEN1/menin loss (chr 11), ~90% multiglandular parathyroid penetrance, no carcinoma, no genotype–phenotype correlation."
+      "condition_overview": "#1 familial cause of PHPT (parathyroid, pancreas, pituitary); autosomal dominant MEN1/menin loss (chr 11), ~90% multiglandular parathyroid penetrance, no carcinoma, no genotype–phenotype correlation.",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/e18-medullary-thyroid-carcinoma-74162b7d69746be5.webp",
+            "caption": "RET-associated MEN2 medullary thyroid carcinoma",
+            "source": "E18 Lecture RLS"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/e17-hptjt-skull-ct-47e687501a5b3d7c.webp",
+            "caption": "CDC73-associated HPT-JT jaw ossifying fibroma CT",
+            "source": "E17 Lecture RLS"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-e17-normal-parathyroid-histology",
@@ -4571,7 +4787,25 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Papillary Thyroid Carcinoma (PTC)",
-      "condition_overview": "Most common thyroid cancer; defined by optically clear nuclei, grooves, and pseudoinclusions (psammoma bodies optional) with lymphatic spread to cervical nodes."
+      "condition_overview": "Most common thyroid cancer; defined by optically clear nuclei, grooves, and pseudoinclusions (psammoma bodies optional) with lymphatic spread to cervical nodes.",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/e18-ftc-vascular-invasion-cfa2d7e9a56c137c.webp",
+            "caption": "Follicular thyroid carcinoma vascular invasion (hematogenous spread)",
+            "source": "E18 Lecture RLS"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/e18-medullary-thyroid-carcinoma-74162b7d69746be5.webp",
+            "caption": "Medullary thyroid carcinoma C-cell nests",
+            "source": "E18 Lecture RLS"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-e18-ftc-vascular-invasion-fna",
@@ -4630,7 +4864,31 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Follicular Thyroid Carcinoma (FTC)",
-      "condition_overview": "Follicular architecture without PTC nuclei; requires histologic capsular/vascular invasion (FNA cannot separate from adenoma) and spreads hematogenously to bone and lung."
+      "condition_overview": "Follicular architecture without PTC nuclei; requires histologic capsular/vascular invasion (FNA cannot separate from adenoma) and spreads hematogenously to bone and lung.",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/e18-ptc-optically-clear-nuclei-74876d81c0235d5b.webp",
+            "caption": "Papillary thyroid carcinoma optically clear nuclei",
+            "source": "E18 Lecture RLS"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/e18-medullary-thyroid-carcinoma-74162b7d69746be5.webp",
+            "caption": "Medullary thyroid carcinoma stromal amyloid",
+            "source": "E18 Lecture RLS"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/e18-anaplastic-giant-cell-3d80c7c3249f76d6.webp",
+            "caption": "Anaplastic thyroid carcinoma pleomorphic giant cells",
+            "source": "E18 Lecture RLS"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e18-oncocytic-thyroid-carcinoma",
@@ -4748,7 +5006,25 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Anaplastic Thyroid Carcinoma (ATC)",
-      "condition_overview": "Undifferentiated giant/spindle/pleomorphic tumor presenting as a rapidly growing fixed neck mass threatening the airway in older adults; requires urgent BRAF V600E testing (dabrafenib/trametinib)."
+      "condition_overview": "Undifferentiated giant/spindle/pleomorphic tumor presenting as a rapidly growing fixed neck mass threatening the airway in older adults; requires urgent BRAF V600E testing (dabrafenib/trametinib).",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/e18-medullary-thyroid-carcinoma-74162b7d69746be5.webp",
+            "caption": "Medullary thyroid carcinoma (calcitonin/CEA positive)",
+            "source": "E18 Lecture RLS"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/e18-ftc-vascular-invasion-cfa2d7e9a56c137c.webp",
+            "caption": "Follicular thyroid carcinoma (PAX8::PPARG / RAS)",
+            "source": "E18 Lecture RLS"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e18-mtc-amyloid-ret-testing",
@@ -4811,7 +5087,25 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Medullary Thyroid Carcinoma (MTC)",
-      "condition_overview": "Parafollicular C-cell tumor with neuroendocrine nests, salt-and-pepper chromatin, Congo red amyloid, calcitonin/CEA markers, secretory diarrhea, and mandatory germline RET testing."
+      "condition_overview": "Parafollicular C-cell tumor with neuroendocrine nests, salt-and-pepper chromatin, Congo red amyloid, calcitonin/CEA markers, secretory diarrhea, and mandatory germline RET testing.",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/e18-ftc-vascular-invasion-cfa2d7e9a56c137c.webp",
+            "caption": "Follicular thyroid carcinoma (PAX8::PPARG)",
+            "source": "E18 Lecture RLS"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/e18-ptc-optically-clear-nuclei-74876d81c0235d5b.webp",
+            "caption": "Papillary thyroid carcinoma (BRAF V600E)",
+            "source": "E18 Lecture RLS"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e18-primary-thyroid-lymphoma-ct",
@@ -4874,7 +5168,31 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Primary Thyroid Lymphoma (MALT / DLBCL)",
-      "condition_overview": "Rapidly enlarging compressive thyroid mass mimicking ATC; strongly associated with Hashimoto thyroiditis, usually B-cell MALT or DLBCL, and requires adequate biopsy for lymphoma therapy."
+      "condition_overview": "Rapidly enlarging compressive thyroid mass mimicking ATC; strongly associated with Hashimoto thyroiditis, usually B-cell MALT or DLBCL, and requires adequate biopsy for lymphoma therapy.",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/e12-hashimoto-germinal-centers-333d171981504e33.webp",
+            "caption": "Hashimoto thyroiditis predisposing to thyroid MALT lymphoma",
+            "source": "E12 Lecture RLS"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/e12-colloid-goiter-histology-9c5e5672ed410149.webp",
+            "caption": "Simple colloid goiter distended follicles",
+            "source": "E12 Lecture RLS"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/e12-dequervain-histology-f616bd49f8023994.webp",
+            "caption": "Subacute De Quervain thyroiditis",
+            "source": "E12 Lecture RLS"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-e18-molecular-drivers-matching",

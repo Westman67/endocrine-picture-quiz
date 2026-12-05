@@ -211,6 +211,23 @@ function weakestSkillInfo(){
     }
     return weakest;
 }
+function weakestLectureInfo(){
+    const gp=withGlobalSeen(p);
+    const lectures=sortLectureIds(bank.filter(q=>q.collection).map(q=>q.collection));
+    let weakest=null;
+    for(const id of lectures){
+        const pool=bank.filter(q=>q.collection===id);
+        const answered=pool.reduce((sum,q)=>sum+(gp.questions[q.question_id]?.times_answered||0),0);
+        if(answered<3)continue;
+        const correct=pool.reduce((sum,q)=>sum+(gp.questions[q.question_id]?.correct_count||0),0);
+        const accuracy=correct/answered;
+        if(accuracy>=0.85)continue;
+        if(!weakest||accuracy<weakest.accuracy){
+            weakest={id,accuracy,pct:Math.round(accuracy*100),pool};
+        }
+    }
+    return weakest;
+}
 function skillReport(stats){
     const rows=Object.entries(STUDY_SKILLS).filter(([key])=>stats[key]).map(([key,label])=>{
         const {correct,answered}=stats[key];
@@ -398,6 +415,7 @@ function combinedHome() {
     const lectureFiltered=settings.origin!=='all'||settings.skill!=='all'||(settings.category&&settings.category!=='all'&&chosenCategories.length<categories.length)||settings.filters.length>0||Object.keys(settings.sectionFilters).length>0;
     const combinedSkillPool=combinedPool({...settings,skill:'all'}).filter(q=>selected.has(q.studySection));
     const weakest=weakestSkillInfo();
+    const weakestLec=weakestLectureInfo();
     root.innerHTML=`<section class="summary combined-summary">
         <h1>Combined Practice</h1>
         <p class="muted">Choose one or more sections. Clinical cases always stay together as complete contiguous sets whenever any of their questions match your filters.</p>
@@ -465,6 +483,7 @@ function combinedHome() {
             <p class="fine mt" id="combined-count" role="status">${total?`${total} questions available`:'No questions match the selected sections, source type and filters.'}</p>
             <button id="start" class="primary full" ${!total?'disabled':''}>Start practice</button>
             ${weakest?`<button id="drill-weakest" class="full mt">Drill weakest skill: ${esc(weakest.label)} (${weakest.pct}%)</button>`:''}
+            ${weakestLec?`<button id="drill-weakest-lecture" class="full mt">Drill weakest lecture: ${esc(weakestLec.id)} (${weakestLec.pct}%)</button>`:''}
             ${p.session?`<button id="resume" class="full mt">${p.session.complete?'Review last session':'Resume saved session'}</button>`:''}
         </div>
     </section>`;
@@ -574,6 +593,15 @@ function combinedHome() {
             save();resetZoom();quiz();window.scrollTo(0,0);
         });
     }
+    if(weakestLec){
+        bind('drill-weakest-lecture',async ()=>{
+            if(p.session&&!p.session.complete&&!(await confirmDialog('Start a new session?','Your scored progress is kept, but the unfinished session will be replaced.','Start drill')))return;
+            const weakMatchingCases=new Set(bank.filter(q=>q.case_id&&q.collection===weakestLec.id).map(q=>q.case_id));
+            const pools=STUDY_SECTIONS.map(section=>bank.filter(q=>q.studySection===section.id&&(q.case_id?weakMatchingCases.has(q.case_id):q.collection===weakestLec.id)));
+            p.session=combinedSession(pools,'learn','10',Math.random,{progress:withGlobalSeen(p)});
+            save();resetZoom();quiz();window.scrollTo(0,0);
+        });
+    }
     bind('resume',()=>{
         resetZoom();
         if(p.session.complete)results();else quiz();
@@ -581,8 +609,8 @@ function combinedHome() {
     });
 }
 
-function home(){if(caseMode)return caseHome();if(combinedMode)return combinedHome();screen='home';setPageTitle('');if(!bank.length){root.innerHTML=`<section class="summary"><p class="eyebrow">${esc(CONFIG.eyebrow)}</p><h1>${esc(CONFIG.title)}</h1><div class="card mt"><h2>Coming soon</h2><p class="muted">${esc(CONFIG.description)}</p><p class="mt"><a href="?bank=physiology" class="button primary">Practice Physiology</a> <a href="?bank=pathology" class="button">Practice Pathology</a></p></div></section>`;return;}const gp=withGlobalSeen(p),pool=filtered(bank,gp,settings),scopePool=filtered(bank,gp,{...settings,filter:'all'}),seen=scopePool.filter(q=>gp.groups[q.source_group_id]?.times_seen).length,unseen=filtered(bank,gp,{...settings,filter:'unseen'}).length,missed=filtered(bank,gp,{...settings,filter:'incorrect'}).length,lectures=sortLectureIds(bank.filter(q=>q.source_origin==='lecture').map(q=>q.collection)),chosenLectures=settings.collection==='all'?lectures:settings.collection,categories=CONTENT_CATEGORIES,chosenCategories=settings.category==='all'?categories:(Array.isArray(settings.category)?settings.category:[settings.category]),lectureFiltered=settings.filter!=='all'||settings.origin!=='all'||(settings.category!=='all'&&chosenCategories.length<categories.length)||settings.skill!=='all',count=sessionSize(pool.length,settings.length),weakest=weakestSkillInfo();
- root.innerHTML=`<section class="hero"><div class="intro"><p class="eyebrow">${esc(CONFIG.eyebrow)}</p><h1>Look closely.<br>Learn what matters.</h1><p class="muted">${esc(CONFIG.description)} ${bank.some(q=>q.visual_kind==='text')?'Every visual question starts with the image.':'Every question starts with the image.'}</p><div class="stats"><div class="card stat"><strong>${scopePool.length}</strong><span>${scopePool.length===bank.length?'Verified questions':'Selected questions'}</span></div><div class="card stat"><strong>${new Set(scopePool.map(q=>q.source_group_id)).size}</strong><span>Source groups</span></div><div class="card stat"><strong>${missed}</strong><span>To revisit</span></div></div><span class="tag">${seen} / ${scopePool.length} from seen sources · ${unseen} unseen</span>${weakest?`<p class="mt"><button id="drill-weakest" class="quiet">Drill weakest skill: ${esc(weakest.label)} (${weakest.pct}%)</button></p>`:''}<p class="fine mt">Reviewed images from the selected Endocrine collection. See coverage below for included topics and remaining gaps. Related questions share source history.</p></div><div class="card practice-panel"><p class="eyebrow">Make this session yours</p><h2>Choose your practice</h2><fieldset class="box-group"><legend>Mode</legend><div class="mode-boxes">${[['learn','Learn','Feedback after each answer'],['exam','Exam','Feedback at the end']].map(([value,title,description])=>`<label class="select-box"><input type="radio" name="mode" value="${value}" aria-label="${title}" ${settings.mode===value?'checked':''}><span class="box-face"><strong>${title}</strong><small>${description}</small></span></label>`).join('')}</div></fieldset><fieldset class="box-group"><legend>Session length</legend><div class="length-boxes">${[['10','10','10 questions'],['20','20','20 questions'],['40','40','40 questions'],['all','All available','All available'],['endless','Endless','Endless practice']].map(([value,title,label])=>`<label class="select-box ${value==='all'||value==='endless'?'wide':''}"><input type="radio" name="length" value="${value}" aria-label="${label}" ${settings.length===value?'checked':''}><span class="box-face"><strong>${title}</strong></span></label>`).join('')}</div></fieldset>${(()=>{
+function home(){if(caseMode)return caseHome();if(combinedMode)return combinedHome();screen='home';setPageTitle('');if(!bank.length){root.innerHTML=`<section class="summary"><p class="eyebrow">${esc(CONFIG.eyebrow)}</p><h1>${esc(CONFIG.title)}</h1><div class="card mt"><h2>Coming soon</h2><p class="muted">${esc(CONFIG.description)}</p><p class="mt"><a href="?bank=physiology" class="button primary">Practice Physiology</a> <a href="?bank=pathology" class="button">Practice Pathology</a></p></div></section>`;return;}const gp=withGlobalSeen(p),pool=filtered(bank,gp,settings),scopePool=filtered(bank,gp,{...settings,filter:'all'}),seen=scopePool.filter(q=>gp.groups[q.source_group_id]?.times_seen).length,unseen=filtered(bank,gp,{...settings,filter:'unseen'}).length,missed=filtered(bank,gp,{...settings,filter:'incorrect'}).length,lectures=sortLectureIds(bank.filter(q=>q.source_origin==='lecture').map(q=>q.collection)),chosenLectures=settings.collection==='all'?lectures:settings.collection,categories=CONTENT_CATEGORIES,chosenCategories=settings.category==='all'?categories:(Array.isArray(settings.category)?settings.category:[settings.category]),lectureFiltered=settings.filter!=='all'||settings.origin!=='all'||(settings.category!=='all'&&chosenCategories.length<categories.length)||settings.skill!=='all',count=sessionSize(pool.length,settings.length),weakest=weakestSkillInfo(),weakestLec=weakestLectureInfo();
+ root.innerHTML=`<section class="hero"><div class="intro"><p class="eyebrow">${esc(CONFIG.eyebrow)}</p><h1>Look closely.<br>Learn what matters.</h1><p class="muted">${esc(CONFIG.description)} ${bank.some(q=>q.visual_kind==='text')?'Every visual question starts with the image.':'Every question starts with the image.'}</p><div class="stats"><div class="card stat"><strong>${scopePool.length}</strong><span>${scopePool.length===bank.length?'Verified questions':'Selected questions'}</span></div><div class="card stat"><strong>${new Set(scopePool.map(q=>q.source_group_id)).size}</strong><span>Source groups</span></div><div class="card stat"><strong>${missed}</strong><span>To revisit</span></div></div><span class="tag">${seen} / ${scopePool.length} from seen sources · ${unseen} unseen</span>${weakest||weakestLec?`<div class="row mt">${weakest?`<button id="drill-weakest" class="quiet">Drill weakest skill: ${esc(weakest.label)} (${weakest.pct}%)</button>`:''}${weakestLec?`<button id="drill-weakest-lecture" class="quiet">Drill weakest lecture: ${esc(weakestLec.id)} (${weakestLec.pct}%)</button>`:''}</div>`:''}<p class="fine mt">Reviewed images from the selected Endocrine collection. See coverage below for included topics and remaining gaps. Related questions share source history.</p></div><div class="card practice-panel"><p class="eyebrow">Make this session yours</p><h2>Choose your practice</h2><fieldset class="box-group"><legend>Mode</legend><div class="mode-boxes">${[['learn','Learn','Feedback after each answer'],['exam','Exam','Feedback at the end']].map(([value,title,description])=>`<label class="select-box"><input type="radio" name="mode" value="${value}" aria-label="${title}" ${settings.mode===value?'checked':''}><span class="box-face"><strong>${title}</strong><small>${description}</small></span></label>`).join('')}</div></fieldset><fieldset class="box-group"><legend>Session length</legend><div class="length-boxes">${[['10','10','10 questions'],['20','20','20 questions'],['40','40','40 questions'],['all','All available','All available'],['endless','Endless','Endless practice']].map(([value,title,label])=>`<label class="select-box ${value==='all'||value==='endless'?'wide':''}"><input type="radio" name="length" value="${value}" aria-label="${label}" ${settings.length===value?'checked':''}><span class="box-face"><strong>${title}</strong></span></label>`).join('')}</div></fieldset>${(()=>{
     const coreLectures=lectures.filter(id=>!id.startsWith('EX.'));
     const exLectures=lectures.filter(id=>id.startsWith('EX.'));
     const chosenCore=coreLectures.filter(id=>chosenLectures.includes(id));
@@ -607,6 +635,13 @@ function home(){if(caseMode)return caseHome();if(combinedMode)return combinedHom
     bind('drill-weakest',async ()=>{
         if(p.session&&!p.session.complete&&!(await confirmDialog('Start a new session?','Your scored progress is kept, but the unfinished session will be replaced.','Start drill')))return;
         p.session=session(weakest.pool,'learn','10',Math.random,{progress:withGlobalSeen(p)});
+        save();resetZoom();quiz();window.scrollTo(0,0);
+    });
+ }
+ if(weakestLec){
+    bind('drill-weakest-lecture',async ()=>{
+        if(p.session&&!p.session.complete&&!(await confirmDialog('Start a new session?','Your scored progress is kept, but the unfinished session will be replaced.','Start drill')))return;
+        p.session=session(weakestLec.pool,'learn','10',Math.random,{progress:withGlobalSeen(p)});
         save();resetZoom();quiz();window.scrollTo(0,0);
     });
  }
