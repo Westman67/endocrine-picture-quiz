@@ -396,10 +396,10 @@
       "correct_index": 1,
       "explanation": "Step 1. The diagram depicts acute hemorrhage/infarction within a sellar tumor expanding superiorly into the optic chiasm (2) and third ventricle (1, obstructive hydrocephalus) and laterally into both cavernous sinuses (3, CN III/IV/VI ophthalmoplegia). Step 2. Pituitary apoplexy is a neuroendocrine emergency requiring immediate IV glucocorticoid replacement (to prevent fatal adrenal crisis) and urgent transsphenoidal surgical decompression for neuro-ophthalmic deficits.",
       "choice_rationales": [
-        "Cabergoline is first-line for stable prolactinomas, not an acute neurosurgical and adrenal emergency like pituitary apoplexy.",
-        "Correct. Pituitary apoplexy (acute PitNET hemorrhage or ischemic infarction) requires immediate stress-dose IV glucocorticoids and urgent transsphenoidal decompression to protect vision and cranial nerves.",
-        "Starting thyroid hormone before replacing deficient cortisol can precipitate fatal adrenal crisis.",
-        "Outpatient observation with serial visual fields is dangerous because pituitary apoplexy risks permanent blindness, cranial nerve palsy, and cardiovascular collapse."
+        "Incorrect: cabergoline shrinks prolactinomas over time and cannot relieve acute hemorrhage or replace missing cortisol.",
+        "Correct: IV glucocorticoid replaces acutely lost ACTH-driven cortisol and supports blood pressure. Decompression removes blood and tissue pressing on the visual pathway and cranial nerves.",
+        "Incorrect: thyroid hormone before cortisol can worsen adrenal crisis and does nothing for the mass.",
+        "Incorrect: outpatient observation leaves cortisol deficiency and compression of the visual pathway untreated."
       ],
       "visual_clues": [
         "Central hemorrhagic crimson sellar mass expanding acutely in all four directions",
@@ -1028,10 +1028,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Euvolemic hyponatremia (<130 mEq/L) with low plasma osmolality (<270 mOsm/kg) and inappropriately concentrated urine (>300 mOsm/kg) defines SIAD (excess ADH action). Step 2. Vaptans (green drug) competitively block basolateral V₂ receptors on collecting duct principal cells, preventing vesicular aquaporin-2 (AQP2) insertion into the apical membrane and inducing selective free-water diuresis (aquaresis) that raises plasma osmolality.",
       "choice_rationales": [
-        "Vaptans antagonize principal-cell V₂ receptors to block AQP2 trafficking, increasing free-water excretion and normalizing serum Na⁺ in SIAD.",
-        "V₁a receptors mediate vascular smooth muscle vasoconstriction rather than collecting duct AQP2 water channel insertion.",
-        "Mineralocorticoid receptor antagonists (e.g., spironolactone) block aldosterone-driven ENaC Na⁺ reabsorption rather than ADH-driven AQP2 water channels.",
-        "V₂ receptor agonism (e.g., desmopressin) accelerates aquaporin-2 (AQP2) insertion to treat central DI and would worsen hyponatremia in SIAD."
+        "Correct: the vaptan occupies V₂ receptors so AVP cannot drive AQP2 into the apical membrane. Less water is reabsorbed, free water is excreted with little solute, and Na⁺ rises.",
+        "Incorrect: V₁a receptors act mainly on vessels. Blocking them would not stop collecting-duct water reabsorption through AQP2.",
+        "Incorrect: mineralocorticoid blockade changes Na⁺ and K⁺ handling through ENaC. It does not address AVP-driven water retention.",
+        "Incorrect: stimulating V₂ would insert more AQP2 and retain more water, worsening hyponatremia."
       ],
       "visual_clues": [
         "Basolateral receptor on a collecting duct principal cell blocked by the green antagonist (red X)",
@@ -1315,10 +1315,10 @@
       "correct_index": 1,
       "explanation": "Step 1. A 2.2 cm sellar macroadenoma (>1 cm) paired with a markedly elevated serum prolactin (>200 ng/mL) confirms a macroprolactinoma rather than stalk-effect hyperprolactinemia (which is usually <200 ng/mL). Step 2. Unlike other PitNETs where surgery is first-line, first-line treatment for both micro- and macroprolactinomas is a dopamine agonist (cabergoline or bromocriptine), which lowers prolactin and reliably shrinks tumor volume.",
       "choice_rationales": [
-        "Transsphenoidal surgery is reserved for prolactinomas that are resistant to or intolerant of dopamine agonists, or for acute apoplexy—not routine first-line therapy.",
-        "Dopamine agonists (cabergoline preferred over bromocriptine) are first-line therapy even for macroprolactinomas, restoring gonadal function and decompressing the optic chiasm medically.",
-        "Octreotide and pegvisomant are medical therapies for somatotroph tumors (acromegaly), not lactotroph prolactinomas.",
-        "Stalk compression typically raises prolactin modestly (<200 ng/mL); a level of 640 ng/mL with a 2.2 cm mass indicates an autonomous macroprolactinoma requiring active therapy."
+        "Incorrect: macroadenomas that secrete prolactin usually respond to dopamine agonists, so surgery is not required first.",
+        "Correct: the agonist activates tumor D₂ receptors, cutting prolactin and shrinking the mass. This eases chiasm pressure and lets cycles return.",
+        "Incorrect: octreotide and pegvisomant target GH excess through somatostatin and GH receptors. Neither restores the dopamine brake on lactotrophs.",
+        "Incorrect: a prolactin this high with a mass indicates a prolactinoma rather than stalk compression, and observation would leave the visual pathway at risk."
       ],
       "visual_clues": [
         "Large well-circumscribed round sellar mass (>1 cm) expanding upward into the suprasellar cistern",
@@ -1374,10 +1374,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Frontal bossing, coarse facial features, broadened nose, elevated IGF-1, and non-suppressible GH on OGTT confirm acromegaly from a somatotroph PitNET. Step 2. Unlike prolactinomas (where dopamine agonists are first-line), the first-line definitive treatment for a GH-secreting PitNET is transsphenoidal surgical resection.",
       "choice_rationales": [
-        "Fluid restriction and vaptans treat SIAD (euvolemic hyponatremia), not GH excess.",
-        "Cabergoline is first-line for prolactinomas, not acromegaly, where it has only modest adjunctive efficacy.",
-        "Transsphenoidal resection is first-line treatment for somatotroph PitNETs; somatostatin analogs (octreotide/lanreotide), cabergoline, or pegvisomant are used if surgery fails or is contraindicated.",
-        "IV hydrocortisone is used for adrenal crisis or pituitary apoplexy, and fludrocortisone replaces aldosterone in primary adrenal insufficiency."
+        "Incorrect: fluid restriction and tolvaptan act on water balance. They do not reduce GH or IGF-1.",
+        "Incorrect: cabergoline monotherapy can lower GH in some tumors but is much less effective and does not cure a GH-secreting adenoma.",
+        "Correct: removing the somatotroph tumor removes the source of excess GH, so IGF-1 can fall and the sellar mass effect is relieved.",
+        "Incorrect: hydrocortisone and fludrocortisone replace adrenal hormones. They have no action on a GH-secreting tumor."
       ],
       "visual_clues": [
         "Prominent supraorbital ridge (frontal bossing) and elongated facial proportions",
@@ -1746,10 +1746,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Sudden thunderclap headache, cavernous sinus cranial neuropathies (ophthalmoplegia/diplopia), visual loss, and hypotension in a PitNET define pituitary apoplexy (acute hemorrhage and/or ischemic infarction). Step 2. Immediate IV glucocorticoids treat life-threatening acute secondary adrenal crisis alongside urgent transsphenoidal decompression to preserve vision and cranial nerve function.",
       "choice_rationales": [
-        "Correct: pituitary apoplexy with visual deficits, ophthalmoplegia, and hypotension requires urgent IV glucocorticoids and emergent transsphenoidal decompression.",
-        "Incorrect: cabergoline is first-line medical therapy for stable prolactinomas, not an acute neurosurgical emergency with apoplexy and hypotension.",
-        "Incorrect: waiting 72 hours risks permanent blindness and fatal adrenal crisis from acute corticotroph infarction.",
-        "Incorrect: starting thyroid hormone before glucocorticoids accelerates cortisol clearance and precipitates refractory adrenal crisis."
+        "Correct: glucocorticoid treats the acute cortisol deficiency behind his hypotension, and transsphenoidal decompression relieves pressure on the optic pathway and oculomotor nerve.",
+        "Incorrect: cabergoline acts slowly on prolactin-secreting tissue and does not decompress an acute bleed.",
+        "Incorrect: if you observe for 72 hours, the patient risks permanent visual loss and adrenal crisis.",
+        "Incorrect: levothyroxine first would speed cortisol clearance while cortisol is already deficient."
       ],
       "visual_clues": [],
       "visual_target": "Text-only cross-lecture synthesis item",
@@ -1799,10 +1799,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Post-pituitary surgery hypopituitarism can affect both ACTH (cortisol) and TSH (T₄), and perioperative dexamethasone can temporarily mask endogenous cortisol deficiency until cleared. Step 2. Glucocorticoids must always be replaced BEFORE thyroid hormone because levothyroxine increases cortisol metabolism and metabolic demand, precipitating acute adrenal crisis if cortisol is deficient.",
       "choice_rationales": [
-        "Incorrect: replacing thyroid hormone first for 4 weeks accelerates cortisol clearance and triggers acute adrenal crisis before TSH can safely normalize.",
-        "Correct: always replace glucocorticoids before starting thyroid hormone in hypopituitarism to prevent adrenal crisis.",
-        "Incorrect: post-pituitary hypopituitarism preserves RAAS-driven aldosterone (no routine fludrocortisone needed) and requires immediate glucocorticoid coverage.",
-        "Incorrect: delaying glucocorticoids for an outpatient oral glucose suppression test risks acute adrenal collapse after pituitary surgery."
+        "Incorrect: thyroid hormone first speeds cortisol clearance and raises demand while cortisol is already low, which risks adrenal crisis.",
+        "Correct: glucocorticoid first restores the cortisol needed for blood pressure and stress. Thyroid hormone can then be added safely.",
+        "Incorrect: GH and fludrocortisone do not replace cortisol, so holding glucocorticoid leaves the dangerous deficit.",
+        "Incorrect: both deficits need replacement before discharge. Waiting for a later test leaves her exposed to crisis."
       ],
       "visual_clues": [],
       "visual_target": "Text-only cross-lecture synthesis item",
@@ -1852,10 +1852,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Lymphocytic hypophysitis is an autoimmune pituitary infiltration strongly linked to late pregnancy/postpartum, coexisting Hashimoto thyroiditis (~80% anti-thyroid antibodies), and CTLA-4 checkpoint blockade; it mimics a PitNET on MRI with symmetric stalk thickening, hypopituitarism, and often diabetes insipidus. Step 2. Unlike PitNETs requiring surgery, lymphocytic hypophysitis is treated medically with glucocorticoids and targeted hormone replacement.",
       "choice_rationales": [
-        "Incorrect: empty sella shows CSF filling the sella and flattening the pituitary rim rather than a diffusely enlarged gland and thickened stalk.",
-        "Incorrect: Sheehan syndrome occurs AFTER massive postpartum hemorrhage/shock and typically spares the posterior pituitary (no DI).",
-        "Incorrect: gonadotroph microadenomas (<1 cm) rarely cause mass effects or diabetes insipidus and are not linked to diffuse symmetric stalk thickening in pregnancy.",
-        "Correct: late-pregnancy symmetric stalk thickening, hypopituitarism, DI, and positive anti-thyroid antibodies are classic for autoimmune lymphocytic hypophysitis."
+        "Incorrect: empty sella flattens the gland, so it does not explain enlargement or call for the same treatment.",
+        "Incorrect: Sheehan syndrome follows delivery hemorrhage and does not explain this enlarged gland before delivery.",
+        "Incorrect: a small gonadotroph tumor would not produce symmetric stalk thickening with diabetes insipidus.",
+        "Correct: autoimmune inflammation enlarges the gland and stalk. Glucocorticoids reduce the inflammation and also replace lost cortisol, with other hormones replaced as needed."
       ],
       "visual_clues": [],
       "visual_target": "Text-only cross-lecture synthesis item",
@@ -1905,10 +1905,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Abruptly stopping chronic exogenous glucocorticoids causes secondary (central) adrenal insufficiency due to prolonged HPA suppression (low CRH/ACTH and low cortisol), which lacks POMC/MSH mucosal hyperpigmentation. Step 2. Because zona glomerulosa aldosterone is regulated mainly by angiotensin II and serum K⁺ (RAAS) rather than ACTH, mineralocorticoid function and serum K⁺ remain preserved.",
       "choice_rationales": [
-        "Incorrect: exogenous glucocorticoids suppress hypothalamic CRH and pituitary ACTH (causing zona fasciculata atrophy) rather than destroying the adrenal medulla.",
-        "Incorrect: aldosterone preservation in central adrenal insufficiency is driven by intact RAAS/angiotensin II signaling, not low POMC.",
-        "Incorrect: insulin shifts K⁺ into cells (lowering serum K⁺) rather than blocking renal excretion, and suppressed ACTH does not stimulate insulin.",
-        "Correct: secondary adrenal insufficiency spares RAAS-regulated zona glomerulosa aldosterone secretion, preserving normal serum potassium without salt craving."
+        "Incorrect: prednisone does not destroy the medulla, and medullary loss would not explain K⁺ handling.",
+        "Incorrect: POMC does not regulate aldosterone synthase this way.",
+        "Incorrect: ACTH suppression does not protect K⁺ through insulin.",
+        "Correct: prednisone suppressed ACTH, which mainly drives cortisol. Aldosterone is controlled mainly by renin-angiotensin and K⁺, so it continues and K⁺ stays normal. The missing hormone to replace is glucocorticoid."
       ],
       "visual_clues": [],
       "visual_target": "Text-only cross-lecture synthesis item",
@@ -2420,10 +2420,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Pheochromocytomas secrete high levels of catecholamines that stimulate both vasoconstrictive α₁ receptors and vasodilatory β₂ receptors (as well as cardiac β₁ receptors). Step 2. Why α-blockade (phenoxybenzamine/prazosin) must always precede β-blockade: giving a β-blocker first blocks β₂-mediated skeletal muscle vasodilation while leaving α₁-mediated peripheral vasoconstriction completely unopposed, precipitating severe, potentially fatal hypertensive crisis. Step 3. Once α-blockade establishes vasodilation and volume expansion, a β-blocker can be safely added to control reflex tachycardia.",
       "choice_rationales": [
-        "β-blockers do not up-regulate tyrosine hydroxylase; the danger is hemodynamic loss of β₂ vasodilation.",
-        "The mandatory α-before-β rule prevents acute hypertensive crisis, not hypoglycemia.",
-        "Unopposed α₁-adrenergic vasoconstriction occurs if β₂-vasodilation is blocked first, so α-blockade (phenoxybenzamine/doxazosin) must precede β-blockade before adrenalectomy.",
-        "Pheochromocytomas arise from neural crest chromaffin cells in the adrenal medulla and are not ACTH-dependent."
+        "Incorrect: the danger is vascular. β-blockers are not given later because they raise catecholamine synthesis.",
+        "Incorrect: α blockade is for blood pressure, not for preventing hypoglycemia.",
+        "Correct: α₁ blockade stops catecholamine vasoconstriction first. If β is blocked first, β₂ vasodilation is lost while α₁ constriction continues, and pressure can surge. After α blockade, β blockade controls heart rate safely.",
+        "Incorrect: α-blockers block receptors. They do not shrink the tumor or act through ACTH."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -2532,10 +2532,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Both MEN2A and MEN2B (germline RET mutations) pair medullary thyroid carcinoma (MTC) with adrenal pheochromocytoma. Step 2. Why pheochromocytoma must be excluded and resected first: anesthetic induction or surgical manipulation during thyroidectomy can trigger massive catecholamine release from an unrecognized pheochromocytoma, causing catastrophic intraoperative hypertensive crisis and arrhythmia. Step 3. Therefore, plasma/urine metanephrines are checked preoperatively, and any pheochromocytoma is treated with α-blockade followed by adrenalectomy before thyroid surgery.",
       "choice_rationales": [
-        "Resecting the pheochromocytoma first under α-adrenergic blockade prevents lethal intraoperative catecholamine crisis during subsequent thyroidectomy.",
-        "Calcitonin rarely causes severe hypocalcemia, whereas an untreated pheochromocytoma poses an immediate fatal surgical risk.",
-        "Starting β-blockade (propranolol) without prior α-blockade precipitates unopposed α₁ hypertensive crisis.",
-        "Medullary thyroid carcinoma arises from C cells (which do not trap iodine, so radioiodine is ineffective), and pheochromocytoma must be treated first."
+        "Correct: α blockade protects against catecholamine surges, and removing the pheochromocytoma takes away their source, so the later thyroidectomy is not complicated by hypertensive crisis.",
+        "Incorrect: operating on the neck first leaves the pheochromocytoma able to release catecholamines under anesthesia. Calcitonin-driven hypocalcemia is not the priority.",
+        "Incorrect: a β-blocker alone removes vasodilation and leaves unopposed α constriction.",
+        "Incorrect: waiting leaves the catecholamine source in place through surgery, and radioiodine does not treat medullary carcinoma."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -3306,10 +3306,10 @@
       "correct_index": 0,
       "explanation": "Step 1. The biopsy demonstrates granulomatous inflammation surrounding disrupted follicles with prominent multinucleated giant cells engulfing colloid—diagnostic of De Quervain (subacute granulomatous) thyroiditis. Step 2. Typically triggered by a viral URI, it causes a painful thyroid, elevated ESR/CRP, a self-limited triphasic course (hyper → hypo → recovery) with low early RAIU, and is treated symptomatically with NSAIDs or corticosteroids.",
       "choice_rationales": [
-        "Correct. De Quervain thyroiditis presents after a viral illness with a tender thyroid, elevated ESR/CRP, low early RAIU (destructive hormone release), and responds to NSAIDs/steroids.",
-        "Normal ESR occurs in painless postpartum/silent lymphocytic thyroiditis, and high diffuse RAIU indicates Graves disease.",
-        "TRAb and high RAIU define Graves disease rather than destructive viral granulomatous thyroiditis.",
-        "Surgery for decompression is used in obstructive goiters or Riedel thyroiditis, not self-limited De Quervain thyroiditis."
+        "Correct: inflamed follicles leak stored hormone, so uptake is low and ESR high. NSAIDs or corticosteroids reduce the inflammation causing pain and leakage.",
+        "Incorrect: methimazole blocks new synthesis, but here hormone is leaking from damaged follicles and uptake is low, so there is little synthesis to block.",
+        "Incorrect: radioactive iodine needs avid uptake and is for Graves-type overactivity. It would not treat inflammation.",
+        "Incorrect: this is self-limited inflammation with a raised ESR and low uptake, so surgical decompression is not needed."
       ],
       "visual_clues": [
         "Disrupted thyroid follicles surrounded by granulomatous inflammation",
@@ -3690,10 +3690,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Acute exposure to an iodine overload (e.g., Lugol's iodine, CT contrast, amiodarone, or kelp) triggers an autoregulatory temporary block in thyroid hormone synthesis and release known as the Wolff–Chaikoff effect. Step 2. Clinically, Lugol's iodine exploits this effect in thyroid storm and preoperatively to decrease gland vascularity, and KI tablets flood the gland in nuclear emergencies; the opposite phenomenon—iodine-induced hyperthyroidism in autonomous nodules—is Jod-Basedow.",
       "choice_rationales": [
-        "The Jod-Basedow effect is the opposite phenomenon: iodine-induced hyperthyroidism occurring in a gland with autonomous nodules or prior iodine deficiency.",
-        "Correct. The Wolff–Chaikoff effect is the protective autoregulatory inhibition of thyroid hormone synthesis and release in response to acute iodine overload.",
-        "Hashitoxicosis refers to transient hyperthyroidism from follicular rupture and stored hormone leakage in early Hashimoto thyroiditis.",
-        "Euthyroid sick syndrome describes non-thyroidal low T₃ during severe systemic illness rather than acute iodine-mediated blockade."
+        "Incorrect: Jod-Basedow is iodine causing more hormone production, the opposite of the intended effect.",
+        "Correct: a large iodide load temporarily inhibits organification and release, lowering hormone output and gland vascularity before surgery. The effect wanes with time.",
+        "Incorrect: hashitoxicosis is a transient thyrotoxic phase from autoimmune follicle damage, not a drug effect of iodine.",
+        "Incorrect: euthyroid sick adaptation is a change in hormone levels during illness and does not explain the iodine effect."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -4969,10 +4969,10 @@
       "correct_index": 0,
       "explanation": "Step 1. The histology displays sheets of large oncocytes with abundant granular eosinophilic cytoplasm and prominent nucleoli—characteristic of oncocytic thyroid carcinoma (formerly Hürthle cell carcinoma, classified as a distinct entity in WHO 2022, requiring capsular or vascular invasion for malignancy). Step 2. Compared with classic PTC/FTC, oncocytic thyroid carcinoma often shows reduced or variable radioactive iodine uptake and can spread to cervical nodes or distant sites.",
       "choice_rationales": [
-        "Correct. Oncocytic thyroid carcinoma (formerly Hürthle cell carcinoma) frequently exhibits reduced and variable radioiodine uptake.",
-        "Unlike well-differentiated PTC, oncocytic carcinoma frequently loses avid radioactive iodine (¹³¹I) uptake and is not uniformly cured by RAI.",
-        "Oncocytic carcinoma is follicular-derived rather than parafollicular C-cell–derived (medullary carcinoma).",
-        "Chemotherapy for lymphoma applies to primary thyroid lymphoma (MALT/DLBCL), not epithelial oncocytic carcinoma."
+        "Correct: ¹³¹I works only if tumor cells concentrate iodine. Oncocytic carcinoma often takes it up poorly and variably, so the treatment is less dependable.",
+        "Incorrect: uniform cure would need avid uptake in all cells, which this tumor often lacks.",
+        "Incorrect: this is a follicular-cell tumor, so thyroglobulin rather than calcitonin is the relevant marker.",
+        "Incorrect: it is not a lymphoma, so chemotherapy does not replace thyroidectomy."
       ],
       "visual_clues": [
         "Large polygonal oncocytes packed with abundant granular pink (eosinophilic) cytoplasm",
@@ -5380,10 +5380,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Medullary thyroid carcinoma arises from neuroendocrine parafollicular C cells rather than follicular epithelial cells, so it does not express the sodium–iodide symporter and cannot concentrate radioactive iodine (¹³¹I). Step 2. Because MTC may be the presenting feature of MEN2, preoperative biochemical screening (metanephrines) to exclude pheochromocytoma is essential before surgery to prevent intraoperative hypertensive crisis.",
       "choice_rationales": [
-        "Correct. Parafollicular C cells do not take up iodine (making ¹³¹I ineffective), and pheochromocytoma must be excluded via metanephrines prior to surgery in potential MEN2.",
-        "Thyroglobulin reflects follicular-derived thyroid tissue (PTC/FTC), whereas MTC is followed with calcitonin and CEA.",
-        "Lugol's iodine is used in hyperthyroid Graves disease before surgery, not for ruling out MEN2 pheochromocytoma in MTC.",
-        "BRAF V600E and dabrafenib apply to advanced anaplastic thyroid carcinoma rather than C-cell MTC."
+        "Correct: ¹³¹I destroys cells that trap iodine, and C cells do not. Metanephrines are checked first because an unrecognized pheochromocytoma can cause crisis during surgery.",
+        "Incorrect: the problem is lack of uptake, not rapid breakdown, and thyroglobulin is a follicular-cell marker.",
+        "Incorrect: Lugol's iodine reduces release from follicular cells and does not address a C-cell tumor or its main surgical risk.",
+        "Incorrect: medullary carcinoma is linked to RET rather than BRAF V600E, so this targeted pair does not fit."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -5547,10 +5547,10 @@
       "correct_index": 0,
       "explanation": "Step 1. While most localized PTC and FTC do not require systemic targeted therapy, advanced or refractory thyroid cancers are matched to kinase inhibitors based on molecular drivers along the RTK → RAS → BRAF → MEK → ERK pathway. Step 2. NTRK-fusion thyroid cancers are treated with selective TRK inhibitors (larotrectinib or entrectinib), whereas BRAF V600E advanced ATC uses combined dabrafenib/trametinib and RET-altered cancers use selective RET inhibitors.",
       "choice_rationales": [
-        "Correct. Larotrectinib and entrectinib are targeted TRK inhibitors matched specifically to NTRK-fusion thyroid cancers.",
-        "Combined dabrafenib (BRAF inhibitor) and trametinib (MEK inhibitor) is matched to BRAF V600E–mutant advanced anaplastic thyroid carcinoma.",
-        "Potassium iodide blocks thyroid hormone proteolysis in thyrotoxicosis rather than treating NTRK-fusion malignancy.",
-        "Methimazole inhibits thyroid peroxidase for hyperthyroidism and has no antineoplastic activity against NTRK-fusion carcinoma."
+        "Correct: larotrectinib and entrectinib inhibit TRK kinases made by NTRK fusions, switching off the growth signal driving this tumor.",
+        "Incorrect: dabrafenib with trametinib blocks BRAF and MEK and is matched to BRAF-driven disease, not an NTRK fusion.",
+        "Incorrect: potassium iodide limits thyroid hormone release. It does not block a fusion kinase in metastatic cancer.",
+        "Incorrect: methimazole blocks hormone synthesis and has no anticancer action on this driver."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",

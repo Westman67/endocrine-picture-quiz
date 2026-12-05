@@ -1567,10 +1567,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Enzyme X catalyzes the hydrolysis of cAMP into 5′-AMP—that enzyme is phosphodiesterase (PDE). Step 2. Inhibiting PDE prevents cAMP breakdown, elevating intracellular cAMP and sustaining PKA activation and CREB-mediated gene transcription.",
       "choice_rationales": [
-        "Adenylate cyclase (AC, shown at the membrane) synthesizes cAMP from ATP; blocking AC—not Enzyme X (PDE)—would lower cAMP.",
-        "Gαi dissociation is triggered by ligand binding to the inhibitory GPCR at the top right, upstream of cAMP hydrolysis.",
-        "PIP₂ cleavage into IP₃ and DAG is catalyzed by phospholipase C-beta in the Gαq pathway rather than by the cAMP/PKA pathway.",
-        "Enzyme X is phosphodiesterase (PDE), which degrades cAMP to 5′-AMP; inhibiting it sustains cAMP-driven PKA activation rather than blocking receptor-G protein coupling."
+        "Incorrect: that would be adenylate cyclase inhibition, which lowers cAMP. Enzyme X is phosphodiesterase, so inhibiting it acts on cAMP breakdown, not synthesis.",
+        "Incorrect: G protein dissociation happens at the receptor, upstream. A phosphodiesterase inhibitor does not act there.",
+        "Incorrect: PIP₂ cleavage is done by phospholipase C in the Gq pathway, which this inhibitor does not target.",
+        "Correct: phosphodiesterase normally breaks cAMP down to 5′-AMP. Blocking it lets cAMP persist, so PKA and CREB stay active longer."
       ],
       "visual_clues": [
         "Phosphodiesterase (PDE) sits on the cytosolic arrow hydrolyzing orange cAMP circles into inactive 5′-AMP, while Gαs and Gαi converge oppositely on adenylate cyclase (AC)."
@@ -2025,10 +2025,10 @@
       "correct_index": 2,
       "explanation": "Step 1. In the left panel, SERM competitively blocks E2 and allows ERα dimerization on ERE while blocking co-activator recruitment (flat red bar). Step 2. In the right panel, the glowing ERα Y537S gain-of-function mutant is constitutively active and has reduced affinity for SERM binding, driving persistent CoReg recruitment and cell proliferation despite endocrine therapy.",
       "choice_rationales": [
-        ", SERM-bound wild-type ERα CAN still dimerize and bind chromatin (shown at bottom left)—SERMs instead block co-activator recruitment.",
-        "Progestins bind progesterone receptors (PR) and do not enzymatically convert SERMs into estrogen agonists.",
-        "ERα Y537S is a gain-of-function mutation that is constitutively active and exhibits reduced SERM affinity, rendering cells resistant to SERM endocrine therapy.",
-        "Misfolding and impaired plasma membrane trafficking describe loss-of-function seven-pass GPCR mutations (such as FSHR/LHCGR), not nuclear ERα Y537S."
+        "Incorrect: SERM-bound wild-type ERα can still dimerize and bind DNA. The SERM works by preventing coactivator recruitment.",
+        "Incorrect: progestins act on progesterone receptors and do not turn a SERM into an estrogen.",
+        "Correct: a SERM works by occupying ERα and blocking coactivators. The Y537S receptor is active without ligand and binds the SERM poorly, so transcription and proliferation continue.",
+        "Incorrect: ERα is a nuclear receptor, and this mutation causes gain of activity rather than failed membrane trafficking."
       ],
       "visual_clues": [
         "Left panel shows SERM blocking E2 and halting ERE activation; right panel shows glowing ERα Y537S driving ERE/PRE transcription and proliferation."
@@ -2562,10 +2562,10 @@
       "correct_index": 2,
       "explanation": "Step 1. The hypophyseal portal system delivers minute quantities of hypothalamic releasing hormones directly to the anterior pituitary in a single-pass circuit, preserving sharp pulsatile signals. Step 2. Because gonadotropes require intermittent pulsatile GnRH to maintain receptor responsiveness, continuous non-pulsatile GnRH exposure desensitizes and down-regulates GnRH receptors, suppressing LH and FSH release.",
       "choice_rationales": [
-        "Sustained LH and FSH elevation requires pulsatile GnRH signaling; continuous exposure initially flares then suppresses the axis.",
-        "Cross-activation of lactotropes is triggered by elevated TRH in primary hypothyroidism rather than continuous GnRH administration.",
-        "Continuous GnRH receptor stimulation induces receptor down-regulation and desensitization in gonadotropes, which is exploited clinically to delay precocious puberty or suppress gonadal steroids.",
-        "Posterior pituitary magnocellular terminals receive direct neural axons rather than hypophyseal portal blood."
+        "Incorrect: sustained LH and FSH output needs pulses that let GnRH receptors recover. A continuous analog removes that recovery.",
+        "Incorrect: a GnRH analog acts on gonadotroph GnRH receptors, not on lactotroph TRH receptors.",
+        "Correct: constant receptor occupancy desensitizes and downregulates gonadotroph GnRH receptors, so LH and FSH fall and sex steroids fall with them. This is why continuous analogs can halt precocious puberty.",
+        "Incorrect: posterior pituitary terminals are neural extensions and are not the target of GnRH carried in portal blood."
       ],
       "visual_clues": [
         "First capillary bed at the median eminence collecting hypothalamic neurosecretory vesicles",
@@ -3200,10 +3200,10 @@
       "correct_index": 1,
       "explanation": "Step 1. The rhythm strip demonstrates marked QT prolongation (>440 ms) driven by lengthening of the flat ST segment (ventricular action potential plateau), the hallmark cardiac finding of severe hypocalcemia. Step 2. Because acute symptomatic hypocalcemia, corrected Ca²⁺ ≤7.5 mg/dL, or QT prolongation carries arrhythmia risk, treat immediately with IV calcium and check/replace Mg²⁺ (severe hypomagnesemia makes hypocalcemia refractory).",
       "choice_rationales": [
-        "IV isotonic saline and calcitonin treat severe hypercalcemia (short QT), not prolonged-QT hypocalcemia.",
-        "Correct. This Lead II strip shows marked QT prolongation (>440 ms from ST-segment lengthening); acute symptomatic hypocalcemia with prolonged QT requires immediate IV calcium plus checking/replacing Mg²⁺.",
-        "Oral vitamin D₃ works far too slowly for symptomatic hypocalcemia with QT prolongation and arrhythmia risk.",
-        "IV zoledronic acid lowers serum calcium in severe hypercalcemia and would dangerously worsen hypocalcemia."
+        "Incorrect: saline and calcitonin lower serum calcium. They treat hypercalcemia and would deepen his deficit.",
+        "Correct: IV calcium raises ionized Ca²⁺ quickly and corrects the prolonged repolarization. Magnesium is checked because low Mg²⁺ impairs PTH release and action, so calcium will not stay up until it is replaced.",
+        "Incorrect: oral cholecalciferol must be activated and raises gut absorption slowly, too slow for arrhythmia risk.",
+        "Incorrect: zoledronic acid, an IV bisphosphonate, suppresses osteoclast release of calcium and would worsen hypocalcemia."
       ],
       "visual_clues": [
         "Long, flat isoelectric ST segment stretching the QT interval well beyond 440 ms in Lead II",
@@ -3557,10 +3557,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Severe hypomagnesemia (e.g., chronic alcohol use, malabsorption, diuretics, aminoglycosides) impairs both parathyroid PTH secretion and peripheral tissue responsiveness to PTH, keeping hypocalcemia refractory until Mg²⁺ is repleted. Step 2. Conversely, marked hypermagnesemia (such as IV MgSO₄ for preeclampsia) activates parathyroid CaSR, falsely signaling elevated Ca²⁺ and suppressing PTH release—which is why serum Mg²⁺ must be checked in hypocalcemia.",
       "choice_rationales": [
-        "Correct. Excess magnesium activates parathyroid CaSR, falsely signaling high Ca²⁺ and suppressing PTH release (whereas severe hypomagnesemia also causes refractory hypocalcemia by impairing PTH secretion and responsiveness).",
-        "Hypermagnesemia acts reversibly on parathyroid CaSR rather than destroying renal 1α-hydroxylase.",
-        "Intravascular calcium chelation occurs with citrate during massive blood transfusions rather than magnesium sulfate therapy.",
-        "Magnesium sulfate suppresses PTH via CaSR rather than blocking intestinal nuclear vitamin D receptors."
+        "Correct: high Mg²⁺ activates the parathyroid CaSR, which the cell reads like high Ca²⁺, so PTH release falls. Less PTH means less bone release, renal reabsorption and calcitriol, and serum Ca²⁺ drops.",
+        "Incorrect: magnesium acts on the sensing receptor and the effect is reversible. It does not destroy 1α-hydroxylase.",
+        "Incorrect: binding of ionized Ca²⁺ in blood is the citrate effect of massive transfusion, not the way magnesium sulfate acts here.",
+        "Incorrect: magnesium does not block vitamin D receptors. Its rapid effect is through PTH suppression."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -3610,10 +3610,10 @@
       "correct_index": 1,
       "explanation": "Step 1. The classic HAM triad—Hypoparathyroidism, Adrenal insufficiency (fatigue/hyperpigmentation), and Mucocutaneous candidiasis—identifies autoimmune polyendocrine syndrome type 1 (APS-1), caused by AIRE gene mutations impairing immune tolerance. Step 2. Because PTH is required to stimulate renal 1α-hydroxylase (converting 25-OH-D to active calcitriol), chronic hypoparathyroidism (and severe CKD) requires active calcitriol (1,25-(OH)₂D) plus oral calcium to bypass impaired renal activation.",
       "choice_rationales": [
-        "Candida infection does not inhibit hepatic 25-hydroxylation; the activation block occurs in the kidney due to absent PTH.",
-        "Correct. APS-1 (AIRE gene, HAM triad) causes hypoparathyroidism; without PTH to stimulate renal 1α-hydroxylase, conventional vitamin D₃ cannot be activated efficiently, so active calcitriol (1,25-(OH)₂D) is required.",
-        "Adrenal insufficiency does not cause selective intestinal malabsorption of cholecalciferol.",
-        "Elevated phosphate inhibits 1α-hydroxylase physiologically alongside absent PTH rather than chemically degrading oral vitamin D₃."
+        "Incorrect: candidiasis does not block hepatic 25-hydroxylation. The missing step is renal activation.",
+        "Correct: PTH normally drives renal 1α-hydroxylase. Without it, cholecalciferol is poorly turned into the active form, while calcitriol is already active and raises gut Ca²⁺ absorption directly.",
+        "Incorrect: adrenal insufficiency does not cause a selective loss of vitamin D from the gut.",
+        "Incorrect: high phosphate restrains activation but does not destroy oral vitamin D₃."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -3663,10 +3663,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Young onset (<30), family history, mild asymptomatic hypercalcemia (<11 mg/dL), normal/mildly elevated PTH, and LOW 24-hour urine calcium / low calcium-to-creatinine clearance ratio establish familial hypocalciuric hypercalcemia (FHH), most often from autosomal-dominant inactivating CaSR variants (FHH1). Step 2. Because the defective CaSR causes both parathyroid chief cells and renal TAL/DCT tubules to sense serum calcium as too low, parathyroidectomy fails to cure it and is contraindicated—rule out FHH before surgery and manage with reassurance alone.",
       "choice_rationales": [
-        "Parathyroidectomy is definitive for primary hyperparathyroidism but fails to cure familial hypocalciuric hypercalcemia (FHH) and must be avoided.",
-        "Correct. Mild asymptomatic familial hypercalcemia (<11 mg/dL) with nonsuppressed PTH and low 24-hour urine Ca²⁺ diagnoses FHH (inactivating CaSR variant), which is benign and managed with reassurance alone.",
-        "Prednisone treats extrarenal macrophage calcitriol excess in granulomatous disease (where PTH is suppressed), not FHH.",
-        "Calcitriol and oral calcium treat hypoparathyroidism and would worsen hypercalcemia."
+        "Incorrect: subtotal parathyroidectomy removes tissue but does not repair the inherited CaSR in kidney and remaining cells, so it does not cure FHH.",
+        "Correct: the inactivating CaSR variant only raises the set point for Ca²⁺ in a benign way. There is no disease to remove, so observation avoids a useless and risky operation.",
+        "Incorrect: prednisone reduces macrophage calcitriol production in granulomatous disease. His PTH and family history point to a receptor set point instead.",
+        "Incorrect: calcitriol and calcium raise serum Ca²⁺ and would worsen his hypercalcemia."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -3728,10 +3728,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Once suppressed PTH confirms non-parathyroid-mediated hypercalcemia (always check PTH before ordering PTHrP), elevated calcitriol in sarcoidosis or lymphoma reflects extrarenal 1α-hydroxylase activity in activated macrophages escaping normal PTH control. Step 2. Glucocorticoids (prednisone 20–40 mg/day) plus a low-calcium diet directly suppress macrophage calcitriol synthesis—distinct from severe malignancy hypercalcemia (80% PTHrP, 20% osteolysis, treated acutely with IV saline, calcitonin bridge for 24–48 h, and IV bisphosphonate).",
       "choice_rationales": [
-        "Thiazide diuretics increase renal tubular Ca²⁺ reabsorption and worsen hypercalcemia.",
-        "Correct. Activated macrophages in sarcoidosis (and some lymphomas) autonomously produce calcitriol via extrarenal 1α-hydroxylase; prednisone (20–40 mg/day) plus a low-calcium diet suppresses this production.",
-        "Completely eliminating dietary calcium can paradoxically stimulate PTH; granulomatous hypercalcemia requires glucocorticoids to suppress macrophage 1α-hydroxylase.",
-        "Suppressed intact PTH excludes autonomous parathyroid disease, so parathyroidectomy has no role."
+        "Incorrect: hydrochlorothiazide, a thiazide diuretic, increases renal Ca²⁺ reabsorption and would raise calcium further.",
+        "Correct: prednisone suppresses the activated macrophages that make calcitriol, and a low-calcium diet limits what the excess calcitriol can absorb.",
+        "Incorrect: limiting calcium alone leaves macrophage calcitriol production unchanged, and removing all dietary calcium can stimulate PTH.",
+        "Incorrect: parathyroidectomy would not help because her PTH is suppressed, so the parathyroids are not the source."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -3793,10 +3793,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Rapid lysis of malignant cells releases intracellular K⁺, PO₄³⁻, and nucleic acids (uric acid), producing tumor lysis syndrome—where excess serum phosphate binds circulating Ca²⁺ to cause secondary hypocalcemia alongside AKI and arrhythmia risk. Step 2. When hypocalcemia in tumor lysis syndrome is asymptomatic (no tetany or QT prolongation), exogenous calcium is generally avoided because raising Ca²⁺ in the setting of severe hyperphosphatemia accelerates calcium-phosphate precipitation in kidneys and tissues.",
       "choice_rationales": [
-        "Activating CaSR suppresses PTH rather than causing rebound hypercalcemia, and the acute hazard in tumor lysis syndrome is calcium-phosphate crystal precipitation.",
-        "Intravenous calcium enters the bloodstream directly (bypassing intestinal VDR), so absorption blockade is not the reason to withhold it.",
-        "Correct. In tumor lysis syndrome with marked hyperphosphatemia, administering calcium for asymptomatic hypocalcemia promotes calcium-phosphate deposition and worsens acute kidney injury.",
-        "Hyperkalemia combined with hypocalcemia increases (rather than protects against) the risk of fatal cardiac arrhythmias."
+        "Incorrect: CaSR activation suppresses PTH. The concern with giving calcium here is precipitation, not rebound.",
+        "Incorrect: intravenous Ca²⁺ does not depend on intestinal vitamin D receptors, so chemotherapy blocking uptake is not the issue.",
+        "Correct: phosphate released from lysed cells is high. Adding calcium raises the calcium-phosphate product and deposits crystals in kidney and tissue, worsening injury. His lack of tetany or QT change means the risk outweighs benefit.",
+        "Incorrect: high K⁺ adds arrhythmia risk and does not protect him."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -3948,10 +3948,10 @@
       "correct_index": 2,
       "explanation": "Step 1. In chronic hypernatremia (>48 hours or unknown duration), brain cells synthesize intracellular idiogenic osmoles to restore cell volume against extracellular hypertonicity. Step 2. Because these intracellular osmoles dissipate slowly, lowering plasma Na⁺ faster than 0.5 mmol/L/hr creates an osmotic gradient driving water into brain cells and causing life-threatening cerebral edema.",
       "choice_rationales": [
-        "Incorrect: free-water replacement does not block renal V₂ receptors or induce nephrogenic diabetes insipidus.",
-        "Incorrect: urea is an ineffective osmole that freely equilibrates across cell membranes and does not drive transmembrane water shrinkage.",
-        "Correct: intracellular idiogenic osmoles accumulated during chronic hypernatremia clear slowly, so lowering serum Na⁺ faster than 0.5 mmol/L/hr draws water into brain cells and precipitates cerebral edema.",
-        "Incorrect: cerebral edema from rapid correction is driven by brain-cell idiogenic osmoles, not pituicyte retraction or ADH surges."
+        "Incorrect: giving free water does not block V₂ receptors.",
+        "Incorrect: urea crosses membranes freely and does not drive the harmful water shift.",
+        "Correct: brain cells built up osmoles to hold water during chronic hypernatremia. If replacement lowers plasma Na⁺ faster than they can be shed, water moves into brain cells and causes edema.",
+        "Incorrect: the harm is osmotic water movement into brain cells, not an AVP surge."
       ],
       "visual_clues": [],
       "visual_target": "Text-only cross-lecture synthesis item",
@@ -4001,10 +4001,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Arrested midline thyroid migration from the foramen cecum produces an ectopic lingual thyroid that is often the patient's sole thyroid tissue; elevated TSH stimulates hypertrophy of the mass. Step 2. Oral levothyroxine treats hypothyroidism and suppresses TSH-driven hypertrophy, avoiding premature surgical excision that would render the child permanently athyreotic.",
       "choice_rationales": [
-        "Incorrect: premature excision removes the child's only thyroid tissue, and updated embryology assigns thyroid follicular and C cells to endoderm rather than neural crest.",
-        "Incorrect: radioactive iodine destroys the patient's only thyroid tissue, and calcitonin is physiologically non-essential for calcium homeostasis in humans.",
-        "Correct: oral levothyroxine treats hypothyroidism and lowers TSH stimulation to reduce hypertrophy of an ectopic midline thyroid without premature excision.",
-        "Incorrect: lingual midline masses along the foramen cecum tract reflect thyroid descent arrest rather than 3rd-pouch inferior parathyroid tissue."
+        "Incorrect: surgical excision would remove his only thyroid tissue and does not address the high TSH enlarging the mass.",
+        "Incorrect: radioactive iodine would destroy the only functioning thyroid, and calcitonin replacement is not what he needs.",
+        "Correct: levothyroxine supplies the missing hormone. Restored feedback lowers TSH, which removes the growth stimulus on the ectopic gland so it can shrink.",
+        "Incorrect: a lingual midline mass reflects arrested thyroid descent, so a search for parathyroid tissue would not treat it."
       ],
       "visual_clues": [],
       "visual_target": "Text-only cross-lecture synthesis item",
@@ -4213,10 +4213,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Continuous insulin pumps infuse small basal pulses of rapid-acting insulin without any long-acting subcutaneous depot (unlike glargine or detemir, which last ~24 hours). Step 2. When tubing kinks or dislodges, circulating insulin disappears rapidly, disinhibiting α-cell glucagon and adipose hormone-sensitive lipase so free fatty acids flood hepatic β-oxidation into ketoacids within hours.",
       "choice_rationales": [
-        "Incorrect: rapid-acting insulin analogs clear quickly rather than having a 7-day albumin-bound half-life (which describes levothyroxine).",
-        "Incorrect: brain GLUT1 is insulin-independent, and ketone bodies are synthesized by hepatic β-oxidation rather than cerebral ketogenesis.",
-        "Correct: because insulin pumps deliver only short-acting insulin without a 24-hour basal depot, tubing occlusion quickly removes insulin and unleashes glucagon/HSL ketogenesis.",
-        "Incorrect: patients with established type 1 diabetes have autoimmune β-cell destruction and cannot secrete endogenous insulin or proinsulin."
+        "Incorrect: rapid-acting pump insulin clears quickly. It has no days-long albumin-bound reserve.",
+        "Incorrect: brain glucose uptake through GLUT1 does not depend on insulin, and ketones are made by the liver.",
+        "Correct: the pump gives only short-acting insulin, so a blocked line soon leaves almost none. Without insulin's brake, hormone-sensitive lipase releases fatty acids and glucagon drives the liver to make ketones.",
+        "Incorrect: her β cells are destroyed in type 1 diabetes, so a kinked line cannot make them release proinsulin."
       ],
       "visual_clues": [],
       "visual_target": "Text-only cross-lecture synthesis item",
@@ -4319,10 +4319,10 @@
       "correct_index": 1,
       "explanation": "Step 1. In young infants on exclusively liquid milk feeds, pairing continuous DDAVP with obligate fluid intake for calories creates extreme risk of water intoxication and severe dilutional hyponatremia. Step 2. Neonatal AVP deficiency is managed safely with a low-solute diet plus thiazide diuretics (chlorothiazide ± amiloride, reducing distal free-water delivery) or carefully titrated intermittent low-dose DDAVP allowing daily urine breakthrough.",
       "choice_rationales": [
-        "Incorrect: continuous maximal DDAVP without daily urine breakthrough during obligate milk feeding causes dangerous water retention and dilutional hyponatremia.",
-        "Correct: low-solute nutrition plus thiazide diuretics (or carefully titrated intermittent low-dose DDAVP with breakthrough) balances caloric growth against hyponatremia risk.",
-        "Incorrect: increasing dietary solute load raises obligatory urine volume and worsens hypernatremic dehydration in DI.",
-        "Incorrect: tolvaptan is a V₂ receptor antagonist used for SIAD/hyponatremia and would worsen polyuria in DI."
+        "Incorrect: continuous desmopressin holds water while the infant must keep drinking milk for calories, which invites severe hyponatremia.",
+        "Correct: a low-solute diet leaves less solute to excrete, so less urine water is lost, and a thiazide reduces distal free-water delivery. Careful intermittent low-dose desmopressin with breakthrough is the alternative.",
+        "Incorrect: more protein raises the solute load and the urine volume needed to clear it, worsening dehydration.",
+        "Incorrect: tolvaptan blocks V₂ receptors and increases water loss, which is the opposite of what AVP deficiency needs."
       ],
       "visual_clues": [],
       "visual_target": "Text-only cross-lecture synthesis item",
@@ -4692,10 +4692,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Panel A shows a markedly prolonged flat ST segment and QT interval (>440 ms), the hallmark of acute hypocalcemia calling for immediate IV calcium and checking/correcting serum Mg²⁺. Step 2. Panel B shows a markedly shortened ST segment/QT interval with ST elevation and a J (Osborn) wave—the classic hypercalcemia STEMI mimic treated acutely with IV isotonic saline, subcutaneous calcitonin (24–48 h bridge), and an IV bisphosphonate (e.g., zoledronic acid).",
       "choice_rationales": [
-        "This reverses the two ECG signatures: hypocalcemia prolongs the QT interval (Panel A), whereas hypercalcemia shortens the QT interval with ST elevation and J waves (Panel B).",
-        "Correct. Panel A is prolonged-QT hypocalcemia (requiring IV calcium and Mg²⁺ evaluation), whereas Panel B is short-QT/J-wave hypercalcemia (requiring IV saline, calcitonin, and IV bisphosphonate).",
-        "Oral vitamin D₃ is far too slow for prolonged-QT hypocalcemia, and severe acute hypercalcemia must be normalized medically before addressing underlying surgical causes.",
-        "Hyperkalemia produces peaked T waves and QRS widening rather than an isolated flat prolonged ST segment, and hypomagnesemia prolongs rather than shortens the QT interval."
+        "Incorrect: this reverses the tracings. Long QT goes with low calcium and short QT with high calcium, so these treatments would drive each patient further the wrong way.",
+        "Correct: Panel A needs IV calcium to restore ionized Ca²⁺ and normal repolarization, with Mg²⁺ checked. Panel B needs saline to increase renal calcium excretion and calcitonin to slow bone resorption.",
+        "Incorrect: oral vitamin D acts too slowly for the unstable low-calcium patient, and the high-calcium patient needs medical lowering first.",
+        "Incorrect: these tracings reflect calcium disturbances, so insulin or magnesium infusion would not correct them."
       ],
       "visual_clues": [
         "Panel A displays an elongated, flat ST segment stretching the QT interval well above 440 ms",
@@ -4935,10 +4935,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Chronic lithium alters parathyroid calcium sensing, producing PTH-mediated hypercalcemia, whereas thiazide diuretics increase distal renal calcium reabsorption (non-PTH hypercalcemia—both should be avoided in hypercalcemia). Step 2. Excess calcium carbonate antacids cause milk-alkali (calcium-alkali) syndrome (hypercalcemia, metabolic alkalosis, and AKI), while high-dose IV magnesium sulfate activates CaSR to suppress PTH and cause hypocalcemia.",
       "choice_rationales": [
-        "Thiazide diuretics increase (not waste) renal tubular Ca²⁺ reabsorption, predisposing to hypercalcemia rather than hypocalcemia.",
-        "Correct. Lithium shifts parathyroid CaSR calcium sensing upward, producing PTH-mediated hypercalcemia alongside its well-known thyroid and nephrogenic DI effects.",
-        "Excess calcium carbonate causes milk-alkali syndrome characterized by hypercalcemia, metabolic alkalosis (not acidosis), and acute kidney injury.",
-        "Excess magnesium activates (rather than blocks) parathyroid CaSR, falsely signaling high Ca²⁺ to suppress PTH and induce hypocalcemia."
+        "Incorrect: thiazides increase renal Ca²⁺ reabsorption, so they tend to raise rather than lower serum calcium.",
+        "Correct: lithium shifts the parathyroid CaSR set point, so more Ca²⁺ is needed to suppress PTH and serum calcium settles higher.",
+        "Incorrect: a large calcium carbonate load causes milk-alkali syndrome, with hypercalcemia, metabolic alkalosis and kidney injury.",
+        "Incorrect: magnesium activates the CaSR, suppressing PTH and lowering calcium. It does not block the receptor."
       ],
       "visual_clues": [],
       "visual_target": "Text-only cross-lecture synthesis item",
@@ -5721,10 +5721,10 @@
       "correct_index": 1,
       "explanation": "Step 1. In normal gut-brain appetite physiology, gastric ghrelin rises before meals to stimulate hunger, whereas postprandial intestinal peptides (PYY, CCK, and GLP-1) signal satiety to the hypothalamus and brainstem. Step 2. GLP-1 receptor agonists replicate and extend both pancreatic incretin actions (glucose-dependent insulin secretion and glucagon suppression) and gastrointestinal/central actions (delayed gastric emptying and central appetite reduction).",
       "choice_rationales": [
-        "Incorrect: ghrelin is the pre-meal gastric hunger hormone and raising glucagon or speeding gastric emptying would worsen rather than improve postprandial hyperglycemia and satiety.",
-        "Correct: GLP-1 receptor agonists stimulate glucose-dependent insulin release, suppress glucagon, delay gastric emptying, and act centrally on satiety circuits to lower glycemia and body weight.",
-        "Incorrect: GLP-1 agonism enhances insulin secretion in a glucose-dependent manner (minimizing hypoglycemia), lowers hepatic glucose output via glucagon suppression, and augments rather than blocks satiety.",
-        "Incorrect: intestinal PYY and CCK are postprandial satiety peptides that work alongside GLP-1 to suppress appetite rather than being inhibited to drive pre-meal hunger."
+        "Incorrect: a GLP-1 agonist does not release ghrelin. Faster emptying and more glucagon would raise post-meal glucose and hunger.",
+        "Correct: GLP-1 receptor activation boosts insulin only when glucose is raised and lowers glucagon, which improves glycemia. Slower gastric emptying and central satiety signaling explain the early fullness.",
+        "Incorrect: the insulin effect is glucose dependent, hepatic glucose output falls with lower glucagon and satiety signaling increases rather than being blocked.",
+        "Incorrect: PYY and CCK are satiety signals, and the drug does not act by suppressing them or promoting hunger."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -6009,10 +6009,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Surgical trauma to the pituitary stalk (where AVP axons converge) produces a classic triphasic response: Phase 1 DI (0.5–2 d, axonal shock/edema impairing release), Phase 2 SIADH (1–10 d, degenerating/necrotic neurons dumping stored AVP uncontrollably → dilutional hyponatremia), and Phase 3 permanent DI (loss of ~80–90% of AVP neurons). Step 2. Long-acting desmopressin is avoided in the first 48–72 hours because an unpredictable shift into Phase 2 SIADH combined with lingering DDAVP can cause severe, dangerous hyponatremia.",
       "choice_rationales": [
-        "Post-stalk-injury Phase 1 DI is central (transient axonal shock/edema), so renal V₂ receptors remain responsive.",
-        "Correct. Days 4–10 bring Phase 2 SIADH as degenerating neurohypophyseal axons abruptly leak stored AVP; lingering long-acting DDAVP from Phase 1 compounds water retention and risks severe hyponatremia.",
-        "DDAVP acts selectively on renal collecting-duct V₂ receptors and does not destroy surviving hypothalamic magnocellular neurons.",
-        "Pituitary apoplexy is acute sellar hemorrhage or infarction and is not triggered by desmopressin."
+        "Incorrect: the first phase is central. His kidney V₂ receptors can respond to desmopressin.",
+        "Correct: desmopressin keeps V₂ receptors active for hours. If injured neurons then release stored AVP, water retention adds up and Na⁺ can fall dangerously.",
+        "Incorrect: desmopressin acts at the kidney and does not destroy hypothalamic neurons.",
+        "Incorrect: apoplexy is hemorrhage or infarction of the pituitary and is not caused by desmopressin."
       ],
       "visual_clues": [
         "Dashed transection lines crossing the narrowed pituitary stalk where AVP axons converge",
@@ -6187,10 +6187,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Deaminating Cys¹ blocks aminopeptidase cleavage, extending half-life from ~5 minutes to ~12 hours (Effect 1), while substituting D-Arg⁸ confers selective V₂ antidiuretic agonism with minimal V₁ vasoconstriction (Effect 2). Step 2. Because desmopressin locks the kidneys into maximal urine concentration, fluid intake MUST be restricted (~1 L/m²/day) and doses timed to allow daily dilute urine breakthrough—otherwise water retention causes severe hyponatremia.",
       "choice_rationales": [
-        "Cys¹ deamination resists plasma aminopeptidases rather than hepatic cortisol clearance, and D-Arg⁸ confers V₂ selectivity rather than V₃ ACTH stimulation.",
-        "Desmopressin dramatically lengthens half-life and minimizes V₁ vasoconstrictor activity rather than shortening half-life or increasing pressor potency.",
-        "Correct. Deaminating Cys¹ blocks aminopeptidase cleavage to extend half-life from ~5 minutes to ~12 hours (Effect 1), while substituting D-Arg⁸ yields selective V₂ antidiuretic agonism with minimal V₁ pressor effect (Effect 2). Clinically, fluids must be restricted (~1 L/m²/d) with daily dilute urine breakthrough.",
-        "Desmopressin retains low oral bioavailability and activates (rather than blocks) collecting-duct V₂ receptors to insert AQP2 channels."
+        "Incorrect: removing the Cys¹ amino group protects against peptidases, not cortisol clearance, and D-Arg⁸ gives V₂ selectivity rather than V₃ stimulation.",
+        "Incorrect: the edits lengthen action and reduce V₁ pressor activity, the opposite of this.",
+        "Correct: removing the amino group protects the peptide from aminopeptidase, so it lasts far longer. D-Arg⁸ favors V₂ over V₁, so it concentrates urine with little vasoconstriction. Fluid limits are needed because the effect persists.",
+        "Incorrect: oral bioavailability stays low, and the drug activates the V₂ pathway that inserts AQP2 rather than blocking it."
       ],
       "visual_clues": [
         "Red slash removing N-terminal NH₂ on Cys¹ (des-Amino → Effect 1)",
@@ -6980,10 +6980,10 @@
       "correct_index": 0,
       "explanation": "Step 1. A 2 cm pituitary macroadenoma expands out of the sella to compress crossing nasal retinal fibers at the optic chiasm, producing bitemporal visual field loss. Step 2. Prolactinomas are managed medically with a dopamine agonist—typically cabergoline (once or twice weekly) or daily bromocriptine—rather than neurosurgery; follow-up at ~4 weeks tracks falling prolactin along with recovery of visual fields and hypogonadism.",
       "choice_rationales": [
-        "Correct. Dopamine D₂ agonists (first-line cabergoline, acting outside the BBB) rapidly lower prolactin, shrink macroadenomas, and restore visual fields and gonadal function (rechecked around 4 weeks).",
-        "Unlike most other macroadenomas, prolactinomas are treated medically first rather than with urgent transsphenoidal resection.",
-        "Somatostatin analogs (octreotide) are used for GH-secreting or neuroendocrine tumors, not first-line prolactinoma management.",
-        "Oral levothyroxine is unnecessary because his total T₄ is normal (8 μg/dL), ruling out primary hypothyroidism as the cause of hyperprolactinemia."
+        "Correct: cabergoline activates lactotroph D₂ receptors, lowering prolactin and shrinking the tumor, which relieves pressure on the optic chiasm.",
+        "Incorrect: transsphenoidal resection decompresses physically, but prolactinomas usually shrink with a dopamine agonist, so surgery is not first.",
+        "Incorrect: octreotide works through somatostatin receptors and is aimed at GH-secreting and other tumors. It is not the effective suppressor of prolactin.",
+        "Incorrect: levothyroxine helps only if hypothyroidism is raising TRH. His T₄ is normal."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -7137,10 +7137,10 @@
       "correct_index": 3,
       "explanation": "Step 1. In adults, GH stimulates lipolysis (releasing free fatty acids as alternative fuel) and promotes peripheral insulin resistance in GLUT4-dependent tissues (muscle and fat), potentially causing diabetes-like hyperglycemia while sparing insulin-independent brain glucose uptake. Step 2. After pituitary surgery (check cortisol and thyroid hormone before discharge; monitor for stalk-injury diabetes insipidus), glucocorticoids must be replaced before thyroid hormone because thyroid replacement raises metabolic rate and can precipitate adrenal crisis if cortisol is deficient.",
       "choice_rationales": [
-        "Starting thyroid hormone before cortisol accelerates metabolic clearance of remaining cortisol and can precipitate life-threatening adrenal crisis.",
-        "Recombinant GH is contraindicated in acromegaly and never takes priority over replacing deficient cortisol.",
-        "Withholding glucocorticoid replacement in confirmed postoperative adrenal insufficiency risks hemodynamic collapse and adrenal crisis.",
-        "Correct. Always replace glucocorticoids before initiating thyroid hormone after pituitary surgery so increased thyroid-driven metabolic rate does not precipitate adrenal crisis. (Recall also that excess GH drives lipolysis and GLUT4 peripheral insulin resistance.)"
+        "Incorrect: thyroid hormone speeds cortisol clearance and raises metabolic demand, so giving it first can trigger adrenal crisis.",
+        "Incorrect: he has just had a GH-secreting tumor removed, so GH is not what is missing, and it would not protect against cortisol deficiency.",
+        "Incorrect: waiting for ACTH leaves him without cortisol for stress and blood pressure, which is dangerous.",
+        "Correct: replacing glucocorticoid first restores the cortisol needed for stress and vascular tone. Thyroid hormone can then be started without exposing a cortisol shortfall."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -7186,10 +7186,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Growth hormone is a critical counterregulatory hormone in infancy, so newborns with congenital hypopituitarism such as septo-optic dysplasia (jaundice, hypoglycemia, nystagmus) require early GH and full hormone replacement to prevent dangerous fasting hypoglycemia between feeds. Step 2. Physiologic GH secretion is normally stimulated by deep-sleep onset, hypoglycemia, exercise, and puberty (and in adults presenting with GH-secreting pituitary adenomas/acromegaly, clinicians screen for MEN1 involving pituitary, pancreas, and parathyroid glands).",
       "choice_rationales": [
-        "Incorrect: GH promotes longitudinal bone growth rather than epiphyseal closure (sex steroids close epiphyses), and a newborn with septo-optic dysplasia has GH deficiency rather than excess.",
-        "Incorrect: GH stimulates hypothalamic somatostatin via negative feedback rather than suppressing it, and thyroid follicular iodine uptake is driven by TSH rather than GH.",
-        "Incorrect: clinical screening for MEN1 (pituitary, pancreas, parathyroid—asking about peptic ulcer medications and family tumors) is indicated in adult GH-secreting adenoma/acromegaly, not neonatal septo-optic dysplasia.",
-        "Correct: GH plays an essential counterregulatory metabolic role in newborns, so early GH replacement (with full pituitary hormone replacement) prevents severe hypoglycemia between feeds in septo-optic dysplasia."
+        "Incorrect: GH drives bone growth and does not close epiphyses, and this infant lacks GH rather than having excess.",
+        "Incorrect: thyroid iodine uptake is driven by TSH, not GH.",
+        "Incorrect: MEN1 screening belongs to adult pituitary tumors and is not why a hypopituitary newborn needs GH.",
+        "Correct: GH opposes insulin and helps supply fuel during fasting. Replacing it, with the other missing hormones, protects the newborn from hypoglycemia between feeds."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -7292,10 +7292,10 @@
       "correct_index": 1,
       "explanation": "Step 1. GLUT1 (brain, RBCs, placenta) and GLUT2 (pancreas, liver, kidney) transport glucose independently of insulin, whereas GLUT4 (skeletal muscle and adipose tissue) requires insulin for membrane translocation. Step 2. Sulfonylureas (binding K_ATP SUR subunits) and GLP-1 agonists stimulate endogenous β-cell insulin release and therefore fail in β-cell-depleted type 1 diabetes, which requires exogenous insulin (such as 24-hour basal glargine/detemir plus mealtime boluses).",
       "choice_rationales": [
-        "Sulfonylureas act on pancreatic β-cell SUR/K_ATP channels rather than crossing brain GLUT1 transporters.",
-        "Correct. Sulfonylureas close β-cell K_ATP channels to stimulate endogenous insulin secretion, so they fail once autoimmune destruction depletes pancreatic β-cells (while GLUT1/GLUT2 remain insulin-independent).",
-        "Sulfonylureas stimulate β-cell insulin release rather than directly stimulating glucagon secretion.",
-        "T1DM hyperglycemia reflects absent insulin signaling to translocate GLUT4, not chemical destruction of GLUT4 by ketoacids."
+        "Incorrect: sulfonylureas act on β-cell K_ATP channels, so brain glucose transporters are irrelevant.",
+        "Correct: sulfonylureas close K_ATP channels to make β cells release stored insulin. With β cells destroyed there is little to release, so insulin itself must be given.",
+        "Incorrect: their action is on β cells to release insulin, not on α cells to release glucagon.",
+        "Incorrect: the problem is absent insulin signaling, not destruction of GLUT4 by ketoacids."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -7606,10 +7606,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Positive anti-TPO/anti-thyroglobulin antibodies in this patient mark autoimmune lymphocytic injury in Hashimoto thyroiditis (with elevated TSH driving goiter). Step 2. Because oral levothyroxine (T₄) has a long circulating half-life of ~7 days, reaching steady state requires ~4–5 half-lives (~4–5 weeks), making 4–5 weeks the proper interval before rechecking TSH and free T₄.",
       "choice_rationales": [
-        "Incorrect: T₄ has a ~7-day (not 12-hour) half-life, so checking labs at 24–48 hours reflects a non-steady-state level and misguides dose titration.",
-        "Correct: levothyroxine's ~7-day half-life requires 4–5 half-lives (~4–5 weeks) to achieve steady state before rechecking TSH and T₄.",
-        "Incorrect: thyroid antibodies are markers of lymphocytic injury and do not need to disappear before steady-state TSH normalization at 4–5 weeks.",
-        "Incorrect: T₄ circulates bound to TBG with a ~7-day half-life rather than converting completely to T₃ within 72 hours."
+        "Incorrect: T₄ lasts about a week, so levels and TSH have not settled after 1 to 2 days.",
+        "Correct: T₄ accumulates over several half-lives. Waiting 4 to 5 weeks lets T₄ and TSH reflect the full effect of the dose before it is changed.",
+        "Incorrect: levothyroxine replaces hormone and does not require antibodies to clear before TSH responds.",
+        "Incorrect: peripheral deiodination converts T₄ to T₃ gradually, not the entire dose within days, and the long T₄ half-life still governs steady state."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -7706,10 +7706,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Suppressed ACTH (Hormone X) with elevated cortisol (Hormone Y) defines ACTH-independent Cushing syndrome—most commonly caused by exogenous glucocorticoids in the general population, or by an autonomous adrenal tumor when steroid exposure is excluded. Step 2. Chronic excess cortisol suppresses pituitary ACTH and atrophies the contralateral normal adrenal gland, so patients must be discharged on temporary glucocorticoid replacement with stress-dose instructions until contralateral morning cortisol recovers.",
       "choice_rationales": [
-        "Correct: chronic ACTH suppression atrophies the contralateral adrenal gland, requiring temporary postoperative glucocorticoid replacement and stress-dose teaching until recovery.",
-        "Incorrect: withholding glucocorticoids after unilateral adenoma resection precipitates acute adrenal crisis because the suppressed contralateral gland cannot immediately produce cortisol.",
-        "Incorrect: zona glomerulosa aldosterone is regulated primarily by the renin-angiotensin system (not ACTH) and remains intact in the remaining contralateral adrenal gland.",
-        "Incorrect: bilateral transsphenoidal hypophysectomy is completely inappropriate because pituitary corticotrophs are suppressed rather than neoplastic in an adrenal adenoma."
+        "Correct: the adenoma's cortisol suppressed ACTH, so the other adrenal has atrophied. Replacement covers the gap, and extra stress dosing covers illness, until the axis recovers.",
+        "Incorrect: ACTH does not recover and rebuild the atrophied gland within a day, so withholding steroid risks adrenal crisis.",
+        "Incorrect: fludrocortisone replaces mineralocorticoid, but the deficit here is cortisol and the other gland still makes aldosterone.",
+        "Incorrect: ACTH is already suppressed. Removing the pituitary would deepen the deficiency."
       ],
       "visual_clues": [
         "Pituitary Gland sending a stimulatory (+) arrow via Hormone X to the Adrenal Glands",
@@ -7816,10 +7816,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Salt craving (mineralocorticoid loss) combined with oral mucosal hyperpigmentation (loss of cortisol feedback elevating POMC → ACTH + MSH) localizes to primary adrenal insufficiency (Type A: low cortisol, low aldosterone, high ACTH), whereas secondary pituitary disease (Type B) preserves RAAS-driven aldosterone and lacks hyperpigmentation. Step 2. Primary adrenal insufficiency requires replacing both glucocorticoid (hydrocortisone) and mineralocorticoid (fludrocortisone).",
       "choice_rationales": [
-        "Glucocorticoid monotherapy suffices in central (secondary) adrenal insufficiency where RAAS-driven aldosterone is preserved, but fails to replace lost aldosterone in primary Addison disease.",
-        "Correct. Primary adrenal destruction eliminates both cortisol and aldosterone (raising ACTH/POMC → mucosal hyperpigmentation), requiring both glucocorticoid (hydrocortisone) and mineralocorticoid (fludrocortisone) replacement.",
-        "Fludrocortisone alone replaces mineralocorticoid activity without preventing life-threatening cortisol deficiency and adrenal crisis.",
-        "Giving levothyroxine without cortisol replacement accelerates cortisol metabolism and can precipitate acute adrenal crisis."
+        "Incorrect: hydrocortisone replaces cortisol but not enough of the lost aldosterone action, so salt wasting and hypotension would persist. Monotherapy suits secondary disease.",
+        "Correct: destroyed adrenals make neither hormone. Hydrocortisone restores cortisol and feedback on ACTH, and fludrocortisone restores Na⁺ retention and K⁺ excretion.",
+        "Incorrect: fludrocortisone addresses salt balance but leaves cortisol deficiency and risk of crisis.",
+        "Incorrect: levothyroxine replaces neither adrenal hormone and can speed cortisol clearance."
       ],
       "visual_clues": [
         "Left branch (Type A): damaged adrenal gland on top of kidney causing Pattern A hormone deficits",
@@ -7926,10 +7926,10 @@
       "correct_index": 1,
       "explanation": "Step 1. After repeating prolactin and excluding pregnancy and dopamine-blocking drugs, the flowchart tests serum TSH (Lab Test A) because primary hypothyroidism elevates hypothalamic TRH, which stimulates both thyrotropes and lactotropes. Step 2. If TSH is elevated, Action B is treating hypothyroidism (then rechecking PRL and TSH in 6–12 weeks); pituitary enlargement from pregnancy or severe primary hypothyroidism is non-surgical, whereas a normal TSH leads to pituitary MRI/CT (Study C).",
       "choice_rationales": [
-        "Pituitary hyperplasia secondary to untreated primary hypothyroidism reverses with thyroid replacement and does not require neurosurgery.",
-        "Correct. Elevated TRH in primary hypothyroidism stimulates both thyrotropes and lactotrophs; initiating oral levothyroxine normalizes TSH, lowers prolactin, and shrinks pituitary enlargement.",
-        "Octreotide targets somatotroph/neuroendocrine tumors rather than TRH-driven hypothyroid hyperprolactinemia.",
-        "Prednisone treats lymphocytic hypophysitis or granulomatous disease rather than primary hypothyroidism."
+        "Incorrect: pituitary resection is not needed because the enlargement is hyperplasia driven by low thyroid hormone and can reverse.",
+        "Correct: levothyroxine restores feedback, so TRH and TSH fall. With less TRH stimulating lactotrophs, prolactin falls and the pituitary shrinks.",
+        "Incorrect: octreotide suppresses secretion through somatostatin receptors but leaves the thyroid hormone deficiency that is driving TRH.",
+        "Incorrect: prednisone suppresses inflammatory disease. It does not correct hypothyroidism."
       ],
       "visual_clues": [
         "After Repeat Prolactin confirms an Elevated level, the pathway checks Lab Test A",
@@ -8588,10 +8588,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Gq-coupled receptors activate phospholipase C to hydrolyze PIP₂ into IP₃ (mobilizing intracellular Ca²⁺) and DAG (activating PKC). Step 2. Among these hormones, TRH signals via the Gq–PLC–IP₃/DAG pathway, whereas ACTH and FSH activate Gs–cAMP and dopamine inhibits cAMP via Gi.",
       "choice_rationales": [
-        "ACTH activates Gs-coupled melanocortin-2 receptors to stimulate adenylate cyclase and cAMP rather than phospholipase C.",
-        "Dopamine binds Gi-coupled D₂ receptors on lactotrophs to lower cAMP rather than cleaving PIP₂ via phospholipase C.",
-        "FSH signals through Gs-coupled receptors that raise intracellular cAMP rather than relying on the IP₃/DAG cascade.",
-        "TRH binds Gq-coupled receptors on anterior pituitary thyrotrophs and lactotrophs, directly requiring PLC-mediated PIP₂ cleavage into IP₃ and DAG."
+        "Incorrect: ACTH signals through Gs and cAMP, so blocking phospholipase C would leave its main pathway intact.",
+        "Incorrect: dopamine at D₂ receptors uses Gi to lower cAMP, not PLC.",
+        "Incorrect: FSH signals through Gs and cAMP.",
+        "Correct: TRH acts through Gq, which needs phospholipase C to make IP₃ and DAG. Blocking the enzyme cuts the Ca²⁺ and protein kinase C signals."
       ],
       "condition_name": "Gq / Phospholipase C (IP₃/DAG) Signaling",
       "condition_overview": "Hypothalamic TRH (along with GnRH, oxytocin, and V₁a vasopressin) uses Gq-activated phospholipase C to generate IP₃ and DAG second messengers.",
@@ -8904,10 +8904,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Potency is reflected by horizontal position (EC₅₀): Hormone A lies farthest left (EC₅₀ ≈ 10⁻⁷), requiring roughly 500-fold less concentration than Hormone D (EC₅₀ ≈ 5×10⁻⁵) to reach half-maximal effect. Step 2. Maximal efficacy (Eₘₐₓ) is shown by plateau height: Hormone A reaches 1.00 (full agonist), whereas Hormone D plateaus below 1.00 (lower efficacy / partial agonist).",
       "choice_rationales": [
-        "Curve A is shifted far left (lower EC₅₀ = higher potency, needing a smaller dose) and reaches a full plateau of 1.00 compared with Curve D's submaximal plateau.",
-        "Curve D is shifted farthest right (highest EC₅₀ = lowest potency) and plateaus below 1.00, making it both less potent and less efficacious than Curve A.",
-        "Their half-maximal drop lines fall orders of magnitude apart on the log [Hormone] axis (10⁻⁷ vs. ~5×10⁻⁵), so their required doses differ markedly.",
-        "Curve D is rightward-shifted (lower potency) and reaches a lower plateau (~0.80 vs. 1.00), so it neither matches Hormone A's potency nor its efficacy."
+        "Correct: Curve A sits to the left, so less analog is needed for half-maximal effect, and its higher plateau means greater efficacy.",
+        "Incorrect: Curve D lies to the right with a lower plateau, so it is less potent and less efficacious.",
+        "Incorrect: the half-maximal concentrations are far apart on the log axis, so the EC₅₀ values are not the same.",
+        "Incorrect: Curve D needs more drug, not less, and does not reach A's plateau."
       ],
       "visual_clues": [
         "Curve A sits farthest left on the logarithmic [Hormone] axis with EC₅₀ at 10⁻⁷",
@@ -9225,10 +9225,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Vasopressin acts through three GPCR subtypes: V₁a on vascular smooth muscle (vasoconstriction), V₂ on renal collecting duct principal cells (AQP2 water reabsorption), and V₁b/V₃ on pituitary corticotrophs (ACTH release). Step 2. In vasodilatory shock, exogenous vasopressin binds V₁a receptors on arteriolar smooth muscle cells to trigger contraction, raise systemic vascular resistance, and elevate blood pressure.",
       "choice_rationales": [
-        "Vasopressin raises blood pressure directly at peripheral arteriolar smooth muscle rather than via central hypothalamic sympathetic activation.",
-        "Endothelial V₁a/V₂ activation mediates von Willebrand factor release rather than direct arteriolar muscular constriction.",
-        "Binding V₁a receptors on arteriolar smooth muscle triggers Gq/Ca²⁺-mediated vasoconstriction, elevating total peripheral resistance and blood pressure.",
-        "Arteriolar smooth muscle—not venous endothelium—is the primary resistance vessel target through which vasopressin increases arterial pressure."
+        "Incorrect: the pressor effect is direct on vessels rather than through increased sympathetic outflow.",
+        "Incorrect: the contraction comes from arteriolar smooth muscle cells, not endothelial cells.",
+        "Correct: V₁a activation on arteriolar smooth muscle raises intracellular Ca²⁺ and constricts the resistance vessels, so systemic resistance and blood pressure rise.",
+        "Incorrect: venous endothelium is not the main resistance site that raises arterial pressure."
       ],
       "condition_name": "Vasopressin V₁a Vasoconstriction",
       "condition_overview": "Exogenous vasopressin binds V₁a receptors on arteriolar smooth muscle cells to increase systemic vascular resistance in ICU hypotension and variceal bleeding.",
@@ -9558,10 +9558,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Most hormones and corticosteroids follow first-order elimination kinetics, meaning a constant fraction is cleared per unit time. Step 2. Consequently, elimination half-life (t₁/₂ = 0.693 × Vd / CL) stays unchanged regardless of dose, while steady-state and peak plasma concentrations double linearly when the dose doubles.",
       "choice_rationales": [
-        "Prolonging half-life with supra-proportional plasma levels occurs in saturated zero-order kinetics, not standard first-order corticosteroid clearance.",
-        "Correct. Under first-order kinetics, elimination half-life stays constant at 90 minutes while plasma levels double proportionally with a doubled dose.",
-        "Doubling the administered dose increases steady-state plasma levels proportionally rather than leaving plasma levels constant.",
-        "Doubling the dose does not shorten half-life or yield a sub-proportional rise in plasma levels under linear first-order clearance."
+        "Incorrect: a longer half-life and more than doubled levels happen when elimination saturates, which is not assumed for usual first-order handling.",
+        "Correct: in first-order elimination a constant fraction is cleared per unit time, so half-life stays the same and concentration scales with dose.",
+        "Incorrect: with the same clearance, giving twice the drug must raise plasma levels.",
+        "Incorrect: dose does not shorten first-order half-life or blunt the proportional rise."
       ],
       "visual_clues": [],
       "visual_target": "26-27 Endocrine Quiz 1 Question 4 (E2 Hormone Kinetics).",
@@ -10058,10 +10058,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Arginine vasopressin (AVP) binds distinct GPCR subtypes: V₁a receptors on vascular smooth muscle couple to Gq/IP₃/Ca²⁺ to drive potent systemic arteriolar vasoconstriction (raising blood pressure in vasodilatory shock). Step 2. Renal collecting-duct V₂ receptors couple to Gs/cAMP/PKA to insert AQP2 water channels and enhance urea permeability for antidiuresis.",
       "choice_rationales": [
-        "Correct. V₁ (V₁a) receptors on vascular smooth muscle couple to Gq to mediate arteriolar vasoconstriction during septic shock.",
-        "Antidiuretic free-water conservation in the renal collecting duct is mediated by Gs-coupled V₂ receptors, not V₁ receptors.",
-        "Aquaporin-2 (AQP2) insertion into the collecting-duct apical membrane is triggered by V₂ receptor–cAMP–PKA signaling.",
-        "Collecting-duct urea transporter activation is mediated by V₂ receptors rather than vascular V₁ receptors."
+        "Correct: vasopressin activating V₁ receptors on vascular smooth muscle constricts vessels and supports blood pressure in septic shock.",
+        "Incorrect: water retention is a V₂ action in the collecting duct. It is not the V₁ effect.",
+        "Incorrect: AQP2 insertion follows V₂ activation and cAMP signaling.",
+        "Incorrect: collecting-duct urea transport is also a V₂ effect."
       ],
       "visual_clues": [],
       "visual_target": "26-27 Endocrine Quiz 1 Question 14 (E7 Posterior Pituitary).",
@@ -11524,10 +11524,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Desmopressin (DDAVP) is a selective V₂ receptor agonist used in central diabetes insipidus as well as von Willebrand disease type 1 and mild hemophilia A. Step 2. Activation of endothelial V₂ receptors triggers release of von Willebrand factor and Factor VIII, whereas smooth muscle vasoconstriction and platelet aggregation are mediated by V₁a receptors.",
       "choice_rationales": [
-        "Vasoconstriction is mediated by V₁a receptors, which desmopressin selectively spares.",
-        "Correct. Desmopressin selectively activates endothelial V₂ receptors to release von Willebrand factor and Factor VIII.",
-        "Platelet aggregation is mediated by V₁a receptors rather than the V₂-selective agonist desmopressin.",
-        "Collecting duct aquaporin-2 insertion is a renal V₂ effect that concentrates urine rather than correcting bleeding in von Willebrand disease."
+        "Incorrect: desmopressin has little V₁a activity, so vasoconstriction is not how it helps.",
+        "Correct: V₂ activation releases stored von Willebrand factor, which carries factor VIII, from endothelium. More of both improves hemostasis for the procedure.",
+        "Incorrect: the drug does not work by V₁a-driven platelet aggregation.",
+        "Incorrect: AQP2 insertion is the renal V₂ effect that retains water. It does not improve clotting."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -11626,10 +11626,10 @@
       "correct_index": 0,
       "explanation": "Step 1. In hormone replacement therapy, doubling a dose doubles the resulting plasma concentration without changing the drug's intrinsic half-life. Step 2. Because roughly 5–6 half-lives are required to achieve steady-state levels and levothyroxine has a half-life of ~1 week, clinicians wait 4–5 weeks before repeating labs.",
       "choice_rationales": [
-        "Correct. Steady-state plasma levels require ~5–6 half-lives; with levothyroxine's ~1-week half-life, steady state is reached in roughly 4–5 weeks.",
-        "Doubling the dose doubles the plasma concentration while leaving the hormone's half-life unchanged.",
-        "Levothyroxine binds plasma transport proteins (primarily TBG) immediately upon entering the circulation rather than taking 4 weeks.",
-        "Peripheral D₁ and D₂ deiodinases actively convert T₄ to T₃ continuously and do not require a 1-month activation delay."
+        "Correct: each dose adds to what remains until elimination matches intake, which takes about 5 to 6 half-lives. With a half-life near 1 week, earlier tests would understate the final effect.",
+        "Incorrect: dose changes the level reached, not the half-life.",
+        "Incorrect: protein binding happens as soon as hormone is in blood.",
+        "Incorrect: deiodinases are active from the start. The delay comes from accumulation."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -11675,10 +11675,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Receptor tyrosine kinases (such as the insulin receptor signaling via autophosphorylation, PI3K, and MAPK) are major therapeutic targets in oncology. Step 2. Because tyrosine kinase receptors exist throughout the body—including endocrine organs—systemic TKI therapy can cause off-target thyroid and multi-endocrine gland dysfunction.",
       "choice_rationales": [
-        "TKIs do not selectively ablate anterior pituitary lactotrophs; they inhibit widely expressed tyrosine kinase receptors.",
-        "Correct. Because tyrosine kinase receptors are distributed across multiple endocrine glands, cancer therapy with TKIs can cause thyroid and other endocrine dysfunction.",
-        "Displacing T₄ from TBG would not account for the receptor-mediated endocrine toxicity of TKIs.",
-        "TKIs target kinase catalytic domains on signaling receptors rather than cross-linking nuclear retinoid X receptors."
+        "Incorrect: these drugs inhibit kinases found in many tissues and are not selective lactotroph toxins.",
+        "Correct: the drug blocks tyrosine kinase signaling wherever those receptors are used, including endocrine glands, so thyroid function can be impaired while the cancer is treated.",
+        "Incorrect: TKIs inhibit kinases. Displacing T₄ from binding globulin is not how they act and would not produce lasting hypothyroidism.",
+        "Incorrect: the targets are kinases, not nuclear retinoid X receptors."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -11959,10 +11959,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Regimen A reduces osteoblast apoptosis and activates bone lining cells/Cbfa1 to increase osteoblast number, bone formation, and bone mass—the anabolic effect of brief, once-daily intermittent PTH (used clinically for osteoporosis). Step 2. Regimen B raises RANKL and lowers OPG to recruit and activate osteoclasts, producing net bone resorption and hypercalcemia—the catabolic effect of continuous (> 16 hour) PTH elevation in hyperparathyroidism.",
       "choice_rationales": [
-        "Correct. Brief once-daily intermittent PTH (Regimen A) is net anabolic for osteoporosis therapy, whereas continuous elevated PTH (Regimen B) drives osteoclast resorption and hypercalcemia.",
-        "This reverses the two pathways: continuous hyperparathyroidism drives ↑RANKL/↓OPG bone resorption (Regimen B), not anabolic bone formation (Regimen A).",
-        "Chronic kidney disease causes sustained secondary hyperparathyroidism (catabolic Regimen B) rather than anabolic bone mass gain.",
-        "Parathyroid carcinoma produces severe continuous PTH excess (Regimen B) with net bone resorption and hypercalcemia."
+        "Correct: a brief daily PTH pulse favors osteoblast survival and formation, which is used to treat osteoporosis. Continuous PTH keeps RANKL high and OPG low, so osteoclasts resorb bone.",
+        "Incorrect: this reverses the effects. Continuous exposure is catabolic and the daily pulse anabolic.",
+        "Incorrect: kidney disease produces sustained PTH excess, not an anabolic regimen.",
+        "Incorrect: carcinoma gives continuous excess, and dietary calcium is not a PTH regimen that builds bone."
       ],
       "visual_clues": [
         "Regimen A decreases osteoblast apoptosis and increases Cbfa1 → ↑bone formation and ↑bone mass/strength",
@@ -13108,10 +13108,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Lifelong asymptomatic mild hypercalcemia with non-suppressed PTH, family history, and very low urinary calcium excretion (FeCa < 0.01) is classic for familial hypocalciuric hypercalcemia (FHH, E16). Step 2. An inactivating mutation in the calcium-sensing receptor (CaSR) raises the parathyroid set-point for PTH suppression and increases renal thick ascending limb Ca²⁺ reabsorption (E14/E16). Step 3. Unlike primary hyperparathyroidism (E17), FHH is benign and does not benefit from parathyroidectomy; surgery fails to cure the altered set-point and risks permanent hypoparathyroidism.",
       "choice_rationales": [
-        "Incorrect. Primary hyperparathyroidism from an adenoma typically produces hypercalciuria (FeCa > 0.02) rather than profound hypocalciuria, and surgery is inappropriate in FHH.",
-        "Correct. Inactivating CaSR mutations cause FHH with FeCa < 0.01; patients are benignly asymptomatic and should avoid unnecessary parathyroidectomy.",
-        "Incorrect. Activating CaSR mutations cause autosomal dominant hypocalcemia with hypercalciuria rather than hypercalcemia.",
-        "Incorrect. Excess extrarenal 1α-hydroxylase (granulomatous disease) suppresses PTH via high 1,25(OH)₂D and produces hypercalciuria."
+        "Incorrect: an adenoma usually gives higher urine calcium, and removing a gland would treat a problem he does not appear to have.",
+        "Correct: the inactivating CaSR variant makes parathyroid and kidney tolerate more Ca²⁺. The condition is benign, and surgery cannot change the receptor, so watchful management is right.",
+        "Incorrect: an activating variant lowers serum calcium, and calcitriol with thiazide would raise it further in him.",
+        "Incorrect: excess activation of vitamin D would suppress PTH. Glucocorticoids do not address a receptor set point."
       ],
       "citations": [
         {
@@ -13165,10 +13165,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Cortisol is essential for survival (~24 h without replacement) because it sustains hepatic gluconeogenesis and provides permissive synergy with catecholamines and glucagon (E20). Step 2. Thyroid hormone increases basal metabolic rate and accelerates hepatic metabolism/clearance of cortisol (E15/E20). Step 3. In panhypopituitarism (E11), starting levothyroxine before glucocorticoid replacement depletes residual cortisol reserves and can precipitate life-threatening acute adrenal crisis.",
       "choice_rationales": [
-        "Correct. Levothyroxine raises metabolic rate and accelerates cortisol clearance; without prior hydrocortisone replacement, this precipitates acute adrenal crisis.",
-        "Incorrect. Glucocorticoids do not regenerate infarcted pituitary thyrotrophs or stimulate TSH release.",
-        "Incorrect. The danger of premature levothyroxine is accelerated cortisol catabolism and increased metabolic demand, not blockade of cortisone activation.",
-        "Incorrect. Hydrocortisone is given to replace missing cortisol and prevent crisis, not to inhibit thyroid peroxidase in a hypothyroid patient."
+        "Correct: hydrocortisone first replaces cortisol that supports glucose supply and vascular responses. If levothyroxine came first it would speed cortisol clearance and demand, which could trigger crisis.",
+        "Incorrect: hydrocortisone replaces cortisol and cannot restore infarcted thyrotrophs.",
+        "Incorrect: the issue is faster cortisol clearance, not blocked activation of cortisone.",
+        "Incorrect: she is hypothyroid, so inhibiting peroxidase is not a goal."
       ],
       "citations": [
         {
@@ -13474,10 +13474,10 @@
       "correct_index": 1,
       "explanation": "Step 1. The diagram shows Agonist X binding a membrane receptor in both the brain (decreasing food intake, raising brown adipose thermogenesis, lowering hepatic glucose output) and the pancreas (increasing insulin secretion while decreasing glucagon secretion). Step 2. This combined incretin-pancreatic and hypothalamic satiety signature uniquely identifies GLP-1 receptor agonists (e.g., liraglutide, semaglutide, tirzepatide). Step 3. Because endogenous GLP-1 has a plasma half-life of only ~2 minutes, these analogs are engineered for prolonged half-life to improve patient compliance.",
       "choice_rationales": [
-        "Gastrointestinal lipase inhibitors (orlistat) act locally in the gut lumen to reduce dietary fat absorption without activating pancreatic or brain incretin receptors.",
-        "GLP-1 receptor agonists directly stimulate pancreatic insulin secretion, suppress glucagon secretion, and act centrally to decrease food intake and enhance satiety.",
-        "Melanocortin-4 receptor agonists (setmelanotide) are approved for rare genetic obesity disorders and do not directly drive pancreatic insulin/glucagon incretin signaling.",
-        "Sympathomimetic combinations (phentermine–topiramate) suppress appetite centrally without directly binding pancreatic receptors to stimulate insulin and inhibit glucagon."
+        "Incorrect: lipase inhibitors work in the gut lumen to reduce fat absorption. They do not produce this brain and pancreas receptor signaling.",
+        "Correct: activating GLP-1 receptors raises insulin, lowers glucagon and signals satiety in the brain, so food intake and weight fall, matching Agonist X.",
+        "Incorrect: melanocortin-4 agonists act centrally on appetite circuits and do not give this pancreatic incretin pattern.",
+        "Incorrect: sympathomimetic combinations suppress appetite centrally without the pancreatic receptor actions shown."
       ],
       "visual_clues": "Agonist X binds a 7-transmembrane receptor in both the brain (Food intake ↓) and pancreas (↑ Insulin secretion, ↓ Glucagon secretion) with downstream liver and brown adipose effects.",
       "citations": [
@@ -13814,10 +13814,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Ghrelin is synthesized and secreted by the stomach and rises in plasma roughly 30 minutes before a meal to promote appetite initiation. Step 2. Originally discovered as a growth hormone secretagogue, ghrelin acts centrally in the hypothalamus as a major short-term orexigenic signal. Step 3. Successful gastric bypass lowers circulating ghrelin levels, contributing to reduced pre-meal hunger and sustained weight loss.",
       "choice_rationales": [
-        "Peptide YY (PYY) is released from the small intestine to signal satiety (appetite suppression), not pre-meal hunger from the stomach.",
-        "Ghrelin is secreted by the stomach, rises ~30 minutes before meals to stimulate appetite, acts as a GH secretagogue, and falls after successful gastric bypass.",
-        "Cholecystokinin (CCK) is a gut satiety signal that suppresses food intake rather than a stomach-derived pre-meal appetite stimulator.",
-        "GLP-1 is an intestinal incretin that suppresses appetite and slows gastric emptying rather than initiating pre-meal hunger."
+        "Incorrect: PYY signals satiety from the intestine, so less of it would increase hunger.",
+        "Correct: ghrelin from the stomach rises before meals and drives hunger. Lower secretion after bypass removes part of that signal.",
+        "Incorrect: CCK is a satiety signal, so lowering it would not reduce hunger.",
+        "Incorrect: GLP-1 suppresses appetite, so a fall would not explain reduced hunger."
       ],
       "citations": [
         {

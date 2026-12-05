@@ -159,10 +159,10 @@
       "correct_index": 1,
       "explanation": "Step 1. In suspected or confirmed hypopituitarism, glucocorticoid replacement (e.g., hydrocortisone or prednisone) must always be initiated before levothyroxine. Step 2. Why this is essential: thyroid hormone raises basal metabolic rate and accelerates hepatic metabolism/clearance of cortisol; starting levothyroxine first rapidly depletes marginal endogenous cortisol reserves and increases tissue cortisol demand, precipitating life-threatening acute adrenal crisis (hypotension, shock, hypoglycemia). Step 3. Once levothyroxine is safely added after glucocorticoids, dosing is titrated to keep free T₄ in the upper normal range—not by following TSH, because the damaged pituitary cannot mount a compensatory TSH rise.",
       "choice_rationales": [
-        "Starting levothyroxine before glucocorticoids can precipitate acute adrenal crisis, and TSH is unreliable for monitoring central hypothyroidism (monitor free T₄ instead).",
-        "Correct. Glucocorticoid replacement must always precede levothyroxine in hypopituitarism, and levothyroxine is then titrated to maintain free T₄ in the upper normal range.",
-        "Deferring cortisol replacement leaves the patient vulnerable to life-threatening adrenal crisis.",
-        "Mineralocorticoid (fludrocortisone) replacement is unnecessary in central adrenal insufficiency because renin-angiotensin–driven aldosterone secretion remains intact."
+        "Incorrect: levothyroxine first speeds cortisol clearance and can trigger crisis. TSH also cannot guide dosing in central hypothyroidism.",
+        "Correct: glucocorticoid first covers the cortisol deficit. Levothyroxine can then raise metabolic rate without precipitating adrenal crisis.",
+        "Incorrect: estrogen addresses gonadal deficiency but leaves life-threatening cortisol deficiency untreated.",
+        "Incorrect: central adrenal insufficiency mainly spares aldosterone, which is controlled by renin-angiotensin, so fludrocortisone is not the priority."
       ],
       "visual_clues": [],
       "visual_target": "Text-only clinical case reasoning item",
@@ -292,10 +292,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Nonfunctioning pituitary adenomas typically arise from gonadotroph cells without clinically relevant FSH/LH hypersecretion and present with mass effects such as bitemporal hemianopsia and headaches. Step 2. Because the mass is compressing the optic chiasm and causing visual field deficits, transsphenoidal resection is the standard first-line treatment.",
       "choice_rationales": [
-        "Dopamine agonists such as cabergoline target lactotroph tumors rather than nonfunctioning gonadotroph adenomas compressing the optic chiasm.",
-        "Somatostatin analogs such as octreotide are used as adjuvant medical therapy for acromegaly or TSH-secreting adenomas.",
-        "Correct. Transsphenoidal surgical resection is the standard first-line treatment for a nonfunctioning pituitary macroadenoma causing visual field deficits.",
-        "Observation alone risks permanent vision loss when a macroadenoma is already compressing the optic chiasm."
+        "Incorrect: cabergoline shrinks prolactin-secreting tumors through D₂ receptors. Her prolactin is normal, so it is not expected to decompress this tumor.",
+        "Incorrect: octreotide lowers hormone secretion and is used mainly for GH-secreting tumors. It is not reliable for decompressing a nonfunctioning mass.",
+        "Correct: surgery physically removes the mass pressing on the chiasm, which gives the quickest chance to protect and recover vision.",
+        "Incorrect: observation leaves the chiasm compressed while vision is already affected."
       ],
       "visual_clues": [],
       "visual_target": "Text-only clinical case reasoning item",
@@ -423,10 +423,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Arginine vasopressin deficiency (AVP-D) results from inadequate endogenous AVP secretion from the posterior pituitary/hypothalamus, leaving renal collecting ducts impermeable to water and causing massive dilute polyuria. Step 2. How desmopressin (DDAVP) works: it is a synthetic, selective V₂-receptor agonist that binds basolateral V₂ receptors on renal collecting-duct principal cells, activating Gs/cAMP signaling to translocate aquaporin-2 (AQP2) water channels to the apical membrane and restore water reabsorption. Step 3. Because DDAVP selectively targets renal V₂ receptors with minimal V₁ activity, it corrects polyuria and hypernatremia without causing systemic vasoconstriction.",
       "choice_rationales": [
-        "Tolvaptan is a V₂ receptor antagonist used for hyponatremia/SIADH and would worsen free water loss in AVP-D.",
-        "Correct. Desmopressin is a synthetic AVP analog and the treatment of choice for arginine vasopressin deficiency (central diabetes insipidus).",
-        "Hydrocortisone treats adrenal insufficiency rather than posterior pituitary AVP deficiency.",
-        "Octreotide is a somatostatin analog used in acromegaly and neuroendocrine tumors, not AVP-D."
+        "Incorrect: tolvaptan blocks V₂ receptors and increases water loss, which would worsen her polyuria.",
+        "Correct: desmopressin replaces the missing AVP at V₂ receptors, inserting AQP2 so the collecting duct reabsorbs water.",
+        "Incorrect: hydrocortisone replaces cortisol and does not restore antidiuretic action.",
+        "Incorrect: octreotide suppresses hormone secretion and has no antidiuretic effect."
       ],
       "visual_clues": [],
       "visual_target": "Text-only clinical case reasoning item",
@@ -600,10 +600,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Prolactinomas—including large macroadenomas compressing the optic chiasm—are uniquely responsive to primary medical therapy rather than requiring immediate surgical resection. Step 2. How dopamine agonists (cabergoline, bromocriptine) work: they mimic tonic hypothalamic dopamine by binding Gi-coupled D₂ receptors on lactotroph tumor cells, decreasing intracellular cAMP to suppress prolactin gene transcription/secretion and induce lactotroph cell shrinkage and apoptosis. Step 3. As demonstrated across the serial MRIs (A → B → C), cabergoline both normalizes serum prolactin and shrinks the tumor enough to decompress the optic chiasm.",
       "choice_rationales": [
-        "Correct. Dopamine agonist therapy (e.g., cabergoline) is first-line treatment for prolactinomas and shrinks even large macroadenomas dramatically on serial MRI.",
-        "Transsphenoidal surgery is reserved for prolactinomas that fail or do not tolerate dopamine agonists, rather than serving as initial care.",
-        "Pituitary radiation is reserved for refractory tumors rather than first-line management of prolactinoma.",
-        "Somatostatin analogs are used as adjuvant therapy in acromegaly rather than first-line prolactinoma treatment."
+        "Correct: a dopamine agonist activates tumor D₂ receptors, reducing prolactin production and tumor cell size, which gives the serial shrinkage seen.",
+        "Incorrect: surgical resection removes tumor at once rather than producing this medical response, and it is reserved for failure or intolerance.",
+        "Incorrect: radiation acts slowly and is not first-line for a prolactinoma that can respond to a drug.",
+        "Incorrect: somatostatin analogs mainly suppress GH and do not supply the dopamine signal prolactin cells respond to."
       ],
       "visual_clues": [
         "Panel A shows a large enhancing suprasellar lactotroph macroadenoma (yellow arrow)",
@@ -807,10 +807,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Transsphenoidal surgical resection is first-line therapy for acromegaly because removing the somatotroph adenoma immediately decompresses the optic chiasm and offers the only chance for definitive biochemical cure (~40–50% for macroadenomas vs. > 85% for microadenomas). Step 2. When GH/IGF-1 excess persists postoperatively, adjuvant medical agents act at distinct sites: somatostatin analogs (octreotide, lanreotide) bind somatotroph SSTR receptors to suppress GH release, dopamine agonists (cabergoline) inhibit GH via D₂ receptors, and pegvisomant blocks peripheral GH receptors to prevent hepatic IGF-1 synthesis. Step 3. Radiation therapy is reserved for refractory residual tumor when surgery and medical therapy fail to normalize IGF-1.",
       "choice_rationales": [
-        "Correct. Transsphenoidal resection is first-line treatment for acromegaly; persistent postoperative disease is treated with adjuvant somatostatin analogs, dopamine agonists, or GH receptor antagonists.",
-        "Cabergoline monotherapy is first-line for prolactinomas rather than GH-secreting macroadenomas compressing the optic chiasm.",
-        "Radiation therapy is not first-line due to delayed effect and hypopituitarism risk, and desmopressin/ketoconazole do not treat GH excess.",
-        "Adrenalectomy and radioactive iodine target adrenal and thyroid disease rather than somatotroph pituitary adenomas."
+        "Correct: removing the adenoma lowers GH and IGF-1 at the source and relieves pressure on the optic chiasm.",
+        "Incorrect: cabergoline has limited GH-lowering effect and does not quickly decompress the chiasm.",
+        "Incorrect: radiation takes a long time to lower GH and leaves the chiasm compressed meanwhile.",
+        "Incorrect: adrenalectomy would not lower GH, because the source is the pituitary, and removing both adrenals would cause adrenal failure."
       ],
       "visual_clues": [],
       "visual_target": "Text-only clinical case reasoning item",
@@ -925,10 +925,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Thyroid hormone upregulates beta-adrenergic receptors, amplifying catecholamine-driven tachycardia and arrhythmia risk during thyroid storm. Step 2. Propranolol rapidly blocks beta-adrenergic receptors to control heart rate and agitation while additionally inhibiting peripheral deiodinase-mediated T₄→T₃ conversion. Step 3. This dual action makes propranolol a cornerstone of immediate thyroid storm stabilization.",
       "choice_rationales": [
-        "Correct. Propranolol rapidly blunts beta-adrenergic symptoms (tachycardia, tremor) and reduces peripheral T₄-to-T₃ conversion.",
-        "Incorrect. Levothyroxine is exogenous T₄ replacement for hypothyroidism and would dangerously worsen thyroid storm.",
-        "Incorrect. Radioactive iodine takes weeks to months to reduce thyroid function and can initially trigger thyroiditis with further hormone release.",
-        "Incorrect. Teprotumumab is an anti-IGF-1R monoclonal antibody for chronic Graves orbitopathy rather than acute cardiovascular stabilization in thyroid storm."
+        "Correct: propranolol blocks β receptors, quickly slowing heart rate and reducing tremor, and also lowers T₄ to T₃ conversion.",
+        "Incorrect: levothyroxine adds hormone and would intensify the storm.",
+        "Incorrect: ¹³¹I destroys tissue slowly and can release stored hormone, so it does not stabilize him now.",
+        "Incorrect: teprotumumab blocks IGF-1 receptors for eye disease and has no rapid effect on heart rate or conversion."
       ],
       "citations": [
         {
@@ -981,10 +981,10 @@
       "correct_index": 1,
       "explanation": "Step 1. High-dose iodide (SSKI/Lugol solution) rapidly inhibits thyroid hormone proteolysis and release from colloid (Wolff-Chaikoff / release blockade). Step 2. However, if excess iodide is supplied before thioamide blockade of thyroid peroxidase (TPO), autonomous Graves follicles can incorporate the iodide substrate into additional T₄ and T₃ (Jod-Basedow phenomenon). Step 3. Giving PTU first blocks TPO organification and coupling, allowing subsequent iodide to safely halt hormone release.",
       "choice_rationales": [
-        "Incorrect. SSKI does not form an insoluble gastric complex with PTU; the sequencing rule reflects intrathyroidal TPO blockade before iodide exposure.",
-        "Correct. Inhibiting TPO with PTU first prevents the subsequent iodide load from serving as substrate for new thyroid hormone synthesis.",
-        "Incorrect. PTU inhibits TPO and D₁ rather than upregulating NIS to facilitate SSKI uptake.",
-        "Incorrect. Potassium iodide does not interfere with propranolol binding at cardiac beta-adrenergic receptors."
+        "Incorrect: SSKI does not need spacing because of gastric absorption. The order matters for hormone synthesis inside the gland.",
+        "Correct: PTU first blocks peroxidase, so the iodide cannot be built into new hormone. SSKI then blocks release. PTU also slows T₄ to T₃ conversion.",
+        "Incorrect: PTU does not need to open the symporter for iodide to enter.",
+        "Incorrect: iodide does not act on β receptors."
       ],
       "citations": [
         {
@@ -1154,10 +1154,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Continuous PTH elevation (as in her prior parathyroid adenoma) is net catabolic on bone via sustained RANKL upregulation, whereas once-daily intermittent PTH(1–34) (teriparatide) shifts signaling toward osteoblast survival and new bone formation (E14/E19). Step 2. In severe postmenopausal osteoporosis with very low T-score and multiple fragility fractures, an osteoanabolic agent is preferred to rapidly rebuild trabecular bone mass. Step 3. Unlike antiresorptive drugs (bisphosphonates, raloxifene, calcitonin), teriparatide directly increases osteoblastic bone formation.",
       "choice_rationales": [
-        "Correct. Once-daily intermittent teriparatide (PTH 1–34) acts as an osteoanabolic agent that stimulates new bone formation in severe osteoporosis.",
-        "Incorrect. Calcitonin is a weak antiresorptive peptide that inhibits osteoclasts and is reserved for short-term acute vertebral fracture pain rather than rebuilding severe bone loss.",
-        "Incorrect. Raloxifene is a selective estrogen receptor modulator (antiresorptive) rather than an osteoanabolic PTH1R agonist.",
-        "Incorrect. Zoledronic acid is a potent antiresorptive bisphosphonate that inhibits osteoclast FPPS rather than stimulating intermittent PTH1R bone formation."
+        "Correct: once-daily teriparatide gives brief PTH1R activation that favors osteoblast formation, building new bone. An antiresorptive follows to keep the gain.",
+        "Incorrect: calcitonin acts on osteoclasts to slow resorption. It does not stimulate formation and is weak.",
+        "Incorrect: raloxifene slows resorption through estrogen receptor action and does not drive new formation.",
+        "Incorrect: zoledronic acid disables osteoclasts to reduce resorption. It preserves bone rather than stimulating osteoblasts."
       ],
       "citations": [
         {
