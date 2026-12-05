@@ -5261,7 +5261,14 @@
       "review_status": "verified",
       "case_context": "",
       "condition_name": "MEN2 Preoperative Pheochromocytoma Gate",
-      "condition_overview": "Germline RET-mutated medullary thyroid carcinoma requires preoperative pheochromocytoma screening before thyroidectomy."
+      "condition_overview": "Germline RET-mutated medullary thyroid carcinoma requires preoperative pheochromocytoma screening before thyroidectomy.",
+      "about_images": [
+        {
+          "image": "assets/display/e18-medullary-thyroid-carcinoma-74162b7d69746be5.webp",
+          "caption": "Medullary thyroid carcinoma histology (neuroendocrine nests & amyloid)",
+          "source": "E18 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e17-xlec-men1-hyperplasia-vs-adenoma",
@@ -5307,7 +5314,19 @@
       "review_status": "verified",
       "case_context": "",
       "condition_name": "MEN1 Multiglandular Parathyroid Pathology",
-      "condition_overview": "MEN1 pairs pituitary and pancreatic endocrine tumors with four-gland parathyroid hyperplasia rather than a solitary sporadic adenoma."
+      "condition_overview": "MEN1 pairs pituitary and pancreatic endocrine tumors with four-gland parathyroid hyperplasia rather than a solitary sporadic adenoma.",
+      "about_images": [
+        {
+          "image": "assets/display/e17-parathyroid-hyperplasia-32eb4b82693e167a.webp",
+          "caption": "Multiglandular parathyroid hyperplasia (MEN1 pattern)",
+          "source": "E17 Lecture RLS"
+        },
+        {
+          "image": "assets/display/e17-parathyroid-adenoma-rim-34536ac6570d159d.webp",
+          "caption": "Sporadic parathyroid adenoma with compressed normal rim",
+          "source": "E17 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e18-men1-vs-men2a-vs-men2b-comparison",
@@ -5353,7 +5372,19 @@
       "review_status": "verified",
       "case_context": "",
       "condition_name": "MEN1 vs. MEN2A vs. MEN2B Discrimination",
-      "condition_overview": "MEN1 (menin) = 3Ps; MEN2A (RET) = MTC + pheo + parathyroid; MEN2B (RET) = MTC + pheo + marfanoid habitus + mucosal neuromas."
+      "condition_overview": "MEN1 (menin) = 3Ps; MEN2A (RET) = MTC + pheo + parathyroid; MEN2B (RET) = MTC + pheo + marfanoid habitus + mucosal neuromas.",
+      "about_images": [
+        {
+          "image": "assets/display/e17-men1-parathyroid-3d87170da027ae8e.webp",
+          "caption": "MEN1 multiglandular parathyroid hyperplasia specimen",
+          "source": "E17 Lecture RLS"
+        },
+        {
+          "image": "assets/display/e18-medullary-thyroid-carcinoma-74162b7d69746be5.webp",
+          "caption": "MEN2-associated medullary thyroid carcinoma histology",
+          "source": "E18 Lecture RLS"
+        }
+      ]
     }
   ],
   "cases": [],

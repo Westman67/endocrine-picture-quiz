@@ -26,7 +26,7 @@
         "Elevated TSH and ACTH driven by end-organ failure"
       ],
       "correct_index": 1,
-      "explanation": "Step 1. Severe postpartum hemorrhage with hypotension causes ischemic pituitary infarction (Sheehan syndrome), presenting with failure to lactate (low prolactin), amenorrhea, and fatigue. Step 2. In hypopituitarism, GH and gonadotropins (FSH/LH) are typically lost first while ACTH and TSH decline later; unlike pituitary stalk compression (which raises prolactin), pituitary infarction lowers prolactin.",
+      "explanation": "Step 1. During pregnancy, high estrogen drives lactotroph hyperplasia and markedly enlarges the anterior pituitary without a matching increase in blood supply, making the gland uniquely vulnerable to ischemic infarction during severe postpartum hemorrhage (Sheehan syndrome). Step 2. Because ischemic infarction directly destroys anterior pituitary lactotrophs, prolactin falls and prevents lactation (unlike pituitary stalk compression, which removes tonic hypothalamic dopamine inhibition and raises prolactin). Step 3. In progressive hypopituitarism, GH and gonadotropins (FSH/LH) are typically lost earliest—explaining persistent amenorrhea—while ACTH and TSH decline later.",
       "choice_rationales": [
         "Elevated prolactin occurs when a sellar mass compresses the pituitary stalk and blocks dopamine inhibition, not in diffuse pituitary infarction.",
         "Correct. Sheehan syndrome (pituitary infarction) causes low prolactin (agalactia) and typically impairs GH and FSH/LH before ACTH and TSH.",
@@ -57,7 +57,14 @@
       "image": null,
       "zoom_image": null,
       "original_image": null,
-      "original_filename": null
+      "original_filename": null,
+      "about_images": [
+        {
+          "image": "assets/display/supp-bc-prolactin-reg-30c5c18cc5df7131.webp",
+          "caption": "3rd party (Bootcamp): Prolactin regulation & stalk effect vs. lactotroph loss",
+          "source": "Bootcamp Endocrinology"
+        }
+      ]
     },
     {
       "question_id": "q-e11-c1-central-ai-labs",
@@ -82,7 +89,7 @@
         "Normal morning cortisol with markedly elevated plasma renin"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Evaluating suspected hypopituitarism requires measuring both pituitary hormones and their target-organ hormones. Central adrenal insufficiency shows morning cortisol ≤ 3 μg/dL (or < 18 μg/dL after cosyntropin) paired with low or inappropriately normal morning ACTH. Step 2. Because aldosterone secretion is preserved via the renin-angiotensin system and POMC/ACTH is not elevated, central adrenal insufficiency lacks the hyperkalemia, salt wasting, and hyperpigmentation of primary adrenal insufficiency.",
+      "explanation": "Step 1. Central (secondary) adrenal insufficiency stems from pituitary ACTH deficiency rather than intrinsic adrenal destruction, so morning serum cortisol is low (≤ 3 μg/dL) paired with a low or inappropriately normal ACTH. Step 2. The cosyntropin stimulation test administers synthetic ACTH to probe adrenal cortisol reserve; in chronic central AI, the unstimulated adrenal zona fasciculata atrophies over weeks and fails to mount a normal peak cortisol (≥ 18 μg/dL). Step 3. Because zona glomerulosa aldosterone secretion is driven primarily by the renin–angiotensin–aldosterone system (not ACTH) and pituitary POMC/MSH is not elevated, central AI lacks the hyperkalemia, salt wasting, and hyperpigmentation of primary adrenal insufficiency.",
       "choice_rationales": [
         "Correct. Central adrenal insufficiency presents with low cortisol (≤ 3 μg/dL), low or inappropriately normal ACTH, and absence of hyperkalemia, salt wasting, or hyperpigmentation.",
         "High ACTH and mucosal/skin hyperpigmentation are hallmarks of primary adrenal insufficiency (Addison disease), not pituitary failure.",
@@ -138,7 +145,7 @@
         "Start fludrocortisone prior to hydrocortisone for salt wasting"
       ],
       "correct_index": 1,
-      "explanation": "Step 1. In suspected or confirmed hypopituitarism, glucocorticoid replacement (e.g., hydrocortisone or prednisone) must be started before thyroid hormone replacement to avoid precipitating adrenal crisis. Step 2. Once levothyroxine is added for central hypothyroidism, dosing is adjusted to keep free T₄ in the upper normal range rather than following TSH.",
+      "explanation": "Step 1. In suspected or confirmed hypopituitarism, glucocorticoid replacement (e.g., hydrocortisone or prednisone) must always be initiated before levothyroxine. Step 2. Why this is essential: thyroid hormone raises basal metabolic rate and accelerates hepatic metabolism/clearance of cortisol; starting levothyroxine first rapidly depletes marginal endogenous cortisol reserves and increases tissue cortisol demand, precipitating life-threatening acute adrenal crisis (hypotension, shock, hypoglycemia). Step 3. Once levothyroxine is safely added after glucocorticoids, dosing is titrated to keep free T₄ in the upper normal range—not by following TSH, because the damaged pituitary cannot mount a compensatory TSH rise.",
       "choice_rationales": [
         "Starting levothyroxine before glucocorticoids can precipitate acute adrenal crisis, and TSH is unreliable for monitoring central hypothyroidism (monitor free T₄ instead).",
         "Correct. Glucocorticoid replacement must always precede levothyroxine in hypopituitarism, and levothyroxine is then titrated to maintain free T₄ in the upper normal range.",
@@ -169,7 +176,14 @@
       "image": null,
       "zoom_image": null,
       "original_image": null,
-      "original_filename": null
+      "original_filename": null,
+      "about_images": [
+        {
+          "image": "assets/display/e20-hormone-synergy-blood-glucose-4babd96e6ef9756a.webp",
+          "caption": "Cortisol permissive synergy sustaining metabolic & stress counter-regulation",
+          "source": "E20 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e11-c2-sellar-mri-chiasm",
@@ -231,7 +245,14 @@
       "image": "assets/display/e11-sellar-mass-mri-5129bac02bd3891e.webp",
       "zoom_image": "assets/zoom/e11-sellar-mass-mri-5129bac02bd3891e.webp",
       "original_image": "assets/originals/5129bac02bd3891e.png",
-      "original_filename": "Large Sellar Mass Gadolinium MRI - MRI.png"
+      "original_filename": "Large Sellar Mass Gadolinium MRI - MRI.png",
+      "about_images": [
+        {
+          "image": "assets/display/supp-bc-bitemporal-20a004cf01e4aed0.webp",
+          "caption": "3rd party (Bootcamp): Optic chiasm compression causing bitemporal hemianopsia",
+          "source": "Bootcamp Endocrinology"
+        }
+      ]
     },
     {
       "question_id": "q-e11-c2-transsphenoidal-rx",
@@ -291,7 +312,19 @@
       "image": null,
       "zoom_image": null,
       "original_image": null,
-      "original_filename": null
+      "original_filename": null,
+      "about_images": [
+        {
+          "image": "assets/display/e11-sellar-mass-mri-5129bac02bd3891e.webp",
+          "caption": "Pituitary macroadenoma compressing the optic chiasm on MRI",
+          "source": "E11 Lecture RLS"
+        },
+        {
+          "image": "assets/display/supp-bc-bitemporal-20a004cf01e4aed0.webp",
+          "caption": "3rd party (Bootcamp): Visual field defect from chiasmal compression",
+          "source": "Bootcamp Endocrinology"
+        }
+      ]
     },
     {
       "question_id": "q-e11-c2-postop-avpd-dx",
@@ -316,7 +349,7 @@
         "Concentrated urine with elevated plasma copeptin after fluid restriction"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Acute dilute polyuria (up to 500 mL/hr) and polydipsia after pituitary surgery signify arginine vasopressin deficiency (AVP-D, formerly central diabetes insipidus), risking hypernatremia if free water intake lags behind losses. Step 2. On a water deprivation test, urine remains inappropriately dilute despite rising plasma osmolality and plasma copeptin is low.",
+      "explanation": "Step 1. Acute dilute polyuria (up to 500 mL/hr) and polydipsia after pituitary surgery signify arginine vasopressin deficiency (AVP-D, formerly central diabetes insipidus), caused by surgical disruption of hypothalamic–posterior pituitary AVP release. Step 2. What the water deprivation test does: withholding free water raises plasma osmolality, which physiologically triggers endogenous AVP secretion to insert collecting-duct aquaporin-2 channels and concentrate urine; in AVP-D, urine stays inappropriately dilute despite rising plasma osmolality and plasma copeptin (the stable C-terminal fragment co-secreted 1:1 with AVP) remains low. Step 3. Unreplaced free water losses rapidly drive hypernatremia unless water intake or AVP replacement keeps pace.",
       "choice_rationales": [
         "Correct. In AVP-D (central DI), lack of AVP prevents urine concentration during water deprivation, leaving urine dilute despite high plasma osmolality and low plasma copeptin.",
         "Concentrated urine with low plasma osmolality and hyponatremia characterizes SIADH (excess AVP), the opposite of AVP-D.",
@@ -368,7 +401,7 @@
         "Subcutaneous octreotide"
       ],
       "correct_index": 1,
-      "explanation": "Step 1. Arginine vasopressin deficiency (AVP-D) results from inadequate endogenous AVP secretion from the posterior pituitary/hypothalamus, causing excessive renal free water loss. Step 2. Treatment is replacement with desmopressin (DDAVP), a synthetic analog of AVP that restores renal collecting duct water reabsorption.",
+      "explanation": "Step 1. Arginine vasopressin deficiency (AVP-D) results from inadequate endogenous AVP secretion from the posterior pituitary/hypothalamus, leaving renal collecting ducts impermeable to water and causing massive dilute polyuria. Step 2. How desmopressin (DDAVP) works: it is a synthetic, selective V₂-receptor agonist that binds basolateral V₂ receptors on renal collecting-duct principal cells, activating Gs/cAMP signaling to translocate aquaporin-2 (AQP2) water channels to the apical membrane and restore water reabsorption. Step 3. Because DDAVP selectively targets renal V₂ receptors with minimal V₁ activity, it corrects polyuria and hypernatremia without causing systemic vasoconstriction.",
       "choice_rationales": [
         "Tolvaptan is a V₂ receptor antagonist used for hyponatremia/SIADH and would worsen free water loss in AVP-D.",
         "Correct. Desmopressin is a synthetic AVP analog and the treatment of choice for arginine vasopressin deficiency (central diabetes insipidus).",
@@ -447,7 +480,14 @@
       "image": null,
       "zoom_image": null,
       "original_image": null,
-      "original_filename": null
+      "original_filename": null,
+      "about_images": [
+        {
+          "image": "assets/display/supp-bc-prolactin-reg-30c5c18cc5df7131.webp",
+          "caption": "3rd party (Bootcamp): Hypothalamic dopamine inhibition of prolactin & GnRH axis",
+          "source": "Bootcamp Endocrinology"
+        }
+      ]
     },
     {
       "question_id": "q-e11-c3-prolactin-ranges",
@@ -530,7 +570,7 @@
         "Monthly depot somatostatin analog injections"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Prolactinomas—including large macroadenomas—are uniquely responsive to medical therapy rather than requiring immediate surgical resection. Step 2. Dopamine agonists (such as cabergoline) bind lactotroph D₂ receptors to normalize prolactin and shrink the tumor markedly over serial MRIs (A → B → C).",
+      "explanation": "Step 1. Prolactinomas—including large macroadenomas compressing the optic chiasm—are uniquely responsive to primary medical therapy rather than requiring immediate surgical resection. Step 2. How dopamine agonists (cabergoline, bromocriptine) work: they mimic tonic hypothalamic dopamine by binding Gi-coupled D₂ receptors on lactotroph tumor cells, decreasing intracellular cAMP to suppress prolactin gene transcription/secretion and induce lactotroph cell shrinkage and apoptosis. Step 3. As demonstrated across the serial MRIs (A → B → C), cabergoline both normalizes serum prolactin and shrinks the tumor enough to decompress the optic chiasm.",
       "choice_rationales": [
         "Correct. Dopamine agonist therapy (e.g., cabergoline) is first-line treatment for prolactinomas and shrinks even large macroadenomas dramatically on serial MRI.",
         "Transsphenoidal surgery is reserved for prolactinomas that fail or do not tolerate dopamine agonists, rather than serving as initial care.",
@@ -567,7 +607,14 @@
       "image": "assets/display/e11-cabergoline-shrinkage-mri-15e02aedacb5db41.webp",
       "zoom_image": "assets/zoom/e11-cabergoline-shrinkage-mri-15e02aedacb5db41.webp",
       "original_image": "assets/originals/15e02aedacb5db41.png",
-      "original_filename": "Lactotroph Macroadenoma Shrinkage with Cabergoline - MRI.png"
+      "original_filename": "Lactotroph Macroadenoma Shrinkage with Cabergoline - MRI.png",
+      "about_images": [
+        {
+          "image": "assets/display/supp-bc-prolactin-reg-30c5c18cc5df7131.webp",
+          "caption": "3rd party (Bootcamp): Dopamine D₂ receptor inhibition of lactotrophs",
+          "source": "Bootcamp Endocrinology"
+        }
+      ]
     },
     {
       "question_id": "q-e11-c4-acromegaly-facies",
@@ -629,7 +676,14 @@
       "image": "assets/display/e11-acromegaly-facies-44596e3faa54d4db.webp",
       "zoom_image": "assets/zoom/e11-acromegaly-facies-44596e3faa54d4db.webp",
       "original_image": "assets/originals/44596e3faa54d4db.png",
-      "original_filename": "Facial Features of Acromegaly - Clinical Photo.png"
+      "original_filename": "Facial Features of Acromegaly - Clinical Photo.png",
+      "about_images": [
+        {
+          "image": "assets/display/supp-fa-acromegaly-later-83b288eebf25fcbb.webp",
+          "caption": "3rd party (First Aid): Systemic & craniofacial manifestations of acromegaly",
+          "source": "First Aid Endocrinology"
+        }
+      ]
     },
     {
       "question_id": "q-e11-c4-igf1-ogtt-workup",
@@ -654,7 +708,7 @@
         "Fasting serum prolactin screen, followed by TRH stimulation test"
       ],
       "correct_index": 1,
-      "explanation": "Step 1. Because GH is secreted in pulses, an elevated random GH is not diagnostic; serum IGF-1 (interpreted against an age- and sex-specific reference range) is the recommended initial screen reflecting integrated daily GH secretion. Step 2. When IGF-1 is elevated, the gold-standard confirmatory test is a 75 g oral glucose tolerance test (OGTT): hyperglycemia normally suppresses GH nadir to < 1.0 ng/mL, whereas acromegaly fails to suppress GH (nadir > 2.0 ng/mL in 85%).",
+      "explanation": "Step 1. Why age- and sex-specific serum IGF-1 is the screening test: pituitary GH is secreted in erratic spikes with a ~20-minute half-life (so a random GH can look normal or falsely high), whereas hepatic IGF-1 has a long half-life that integrates 24-hour GH exposure steadily. Step 2. What the 75 g oral glucose tolerance test (OGTT) actually does and tests for: ingesting 75 g of glucose induces acute hyperglycemia, which physiologically stimulates hypothalamic somatostatin to suppress normal pituitary GH secretion to < 0.4–1 ng/mL. Step 3. In acromegaly, the autonomous somatotroph adenoma ignores glucose-induced somatostatin feedback and fails to suppress GH during the OGTT, confirming autonomous GH hypersecretion.",
       "choice_rationales": [
         "Random GH fluctuates too widely to serve as the diagnostic screen, and insulin-induced hypoglycemia is a stimulation test for GH deficiency, not GH excess.",
         "Correct. Screen with age- and sex-adjusted serum IGF-1, then confirm autonomous GH secretion by failure to suppress GH (< 1.0 ng/mL) during a 75 g OGTT.",
@@ -689,7 +743,14 @@
       "image": null,
       "zoom_image": null,
       "original_image": null,
-      "original_filename": null
+      "original_filename": null,
+      "about_images": [
+        {
+          "image": "assets/display/supp-fa-acromegaly-later-83b288eebf25fcbb.webp",
+          "caption": "3rd party (First Aid): Acromegaly clinical & diagnostic summary",
+          "source": "First Aid Endocrinology"
+        }
+      ]
     },
     {
       "question_id": "q-e11-c4-acromegaly-treatment",
@@ -714,7 +775,7 @@
         "Bilateral adrenalectomy"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Transsphenoidal surgical resection is the treatment of choice for acromegaly, especially with optic chiasm compression; surgical cure rates are inversely related to tumor size and preoperative GH levels (~40–50% for macroadenomas vs. > 85% for microadenomas). Step 2. When biochemical excess persists after surgery, adjuvant medical options include somatostatin analogs, dopamine agonists, and GH receptor antagonists (plus radiation therapy if needed).",
+      "explanation": "Step 1. Transsphenoidal surgical resection is first-line therapy for acromegaly because removing the somatotroph adenoma immediately decompresses the optic chiasm and offers the only chance for definitive biochemical cure (~40–50% for macroadenomas vs. > 85% for microadenomas). Step 2. When GH/IGF-1 excess persists postoperatively, adjuvant medical agents act at distinct sites: somatostatin analogs (octreotide, lanreotide) bind somatotroph SSTR receptors to suppress GH release, dopamine agonists (cabergoline) inhibit GH via D₂ receptors, and pegvisomant blocks peripheral GH receptors to prevent hepatic IGF-1 synthesis. Step 3. Radiation therapy is reserved for refractory residual tumor when surgery and medical therapy fail to normalize IGF-1.",
       "choice_rationales": [
         "Correct. Transsphenoidal resection is first-line treatment for acromegaly; persistent postoperative disease is treated with adjuvant somatostatin analogs, dopamine agonists, or GH receptor antagonists.",
         "Cabergoline monotherapy is first-line for prolactinomas rather than GH-secreting macroadenomas compressing the optic chiasm.",
@@ -741,7 +802,14 @@
       "image": null,
       "zoom_image": null,
       "original_image": null,
-      "original_filename": null
+      "original_filename": null,
+      "about_images": [
+        {
+          "image": "assets/display/e11-acromegaly-facies-44596e3faa54d4db.webp",
+          "caption": "Acromegaly craniofacial features from chronic GH/IGF-1 excess",
+          "source": "E11 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e15-c5-graves-tsh-r-ab",
@@ -790,7 +858,19 @@
       "condition_overview": "TSH-receptor stimulating IgG drives both diffuse hyperthyroidism and orbital fibroblast GAG accumulation in Graves disease.",
       "case_id": "case-e15-thyroid-storm",
       "scenario": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min after an upper respiratory infection. Exam shows a diffuse thyroid bruit; TSH is < 0.01 mIU/L and free T₄ is markedly elevated.",
-      "lead_in": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min after an upper respiratory infection. Exam shows a diffuse bruit over the thyroid; TSH is < 0.01 mIU/L and free T₄ is markedly elevated. What immune mechanism explains both her diffuse thyroid hyperactivity and her bilateral eye findings?"
+      "lead_in": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min after an upper respiratory infection. Exam shows a diffuse bruit over the thyroid; TSH is < 0.01 mIU/L and free T₄ is markedly elevated. What immune mechanism explains both her diffuse thyroid hyperactivity and her bilateral eye findings?",
+      "about_images": [
+        {
+          "image": "assets/display/e15-graves-orbitopathy-pathway-fb266527cb10dd2a.webp",
+          "caption": "Graves orbitopathy: TRAb/TSHR & IGF-1R orbital fibroblast pathway",
+          "source": "E15 Lecture RLS"
+        },
+        {
+          "image": "assets/display/e12-graves-ophthalmopathy-544cd5f76c2225d2.webp",
+          "caption": "Clinical presentation of Graves ophthalmopathy (proptosis & lid retraction)",
+          "source": "E12 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e15-c5-storm-beta-blocker",
@@ -839,7 +919,14 @@
       "condition_overview": "Propranolol controls severe beta-adrenergic manifestations and inhibits peripheral T₄→T₃ conversion in thyroid storm.",
       "case_id": "case-e15-thyroid-storm",
       "scenario": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min after an upper respiratory infection. Exam shows a diffuse thyroid bruit; TSH is < 0.01 mIU/L and free T₄ is markedly elevated.",
-      "lead_in": "To immediately stabilize this patient's severe tachycardia, tremor, and adrenergic hyperresponsiveness while also blunting peripheral conversion of T₄ to active T₃, which agent is most appropriate?"
+      "lead_in": "To immediately stabilize this patient's severe tachycardia, tremor, and adrenergic hyperresponsiveness while also blunting peripheral conversion of T₄ to active T₃, which agent is most appropriate?",
+      "about_images": [
+        {
+          "image": "assets/display/e10-t4-t3-rt3-4c8693fb38bb992a.webp",
+          "caption": "Peripheral T₄ → T₃ deiodination pathway inhibited by propranolol & PTU",
+          "source": "E10 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e15-c5-iodide-after-thioamide",
@@ -888,7 +975,14 @@
       "condition_overview": "Blocking TPO with PTU before administering high-dose iodide prevents iodide-fueled hormone synthesis while enabling rapid release blockade.",
       "case_id": "case-e15-thyroid-storm",
       "scenario": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min after an upper respiratory infection. Exam shows a diffuse thyroid bruit; TSH is < 0.01 mIU/L and free T₄ is markedly elevated.",
-      "lead_in": "The team initiates PTU and plans to add high-dose potassium iodide (SSKI) to rapidly halt colloid hormone release. Why must PTU be administered at least one hour before SSKI?"
+      "lead_in": "The team initiates PTU and plans to add high-dose potassium iodide (SSKI) to rapidly halt colloid hormone release. Why must PTU be administered at least one hour before SSKI?",
+      "about_images": [
+        {
+          "image": "assets/display/e15-xlec-follicular-cell-steps-d63514fc101d97db.webp",
+          "caption": "Follicular cell synthesis steps (B/C TPO vs. D colloid release blockade)",
+          "source": "E15 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e17-c6-albumin-corrected-ca",
@@ -937,7 +1031,14 @@
       "condition_overview": "Hypoalbuminemia lowers total serum calcium and can mask true hypercalcemia; calculate corrected Ca²⁺ or measure ionized Ca²⁺ directly.",
       "case_id": "case-e17-hypercalcemia-bone",
       "scenario": "A 64-year-old woman with chronic malnutrition and recurrent nephrolithiasis has a total serum calcium of 10.1 mg/dL (normal 8.5–10.2), serum albumin of 2.5 g/dL, and elevated intact PTH (118 pg/mL).",
-      "lead_in": "A 64-year-old woman with chronic malnutrition and recurrent kidney stones has a total serum calcium of 10.1 mg/dL (normal 8.5–10.2), serum albumin of 2.5 g/dL, and elevated intact PTH (118 pg/mL). What is the most accurate interpretation of her calcium status?"
+      "lead_in": "A 64-year-old woman with chronic malnutrition and recurrent kidney stones has a total serum calcium of 10.1 mg/dL (normal 8.5–10.2), serum albumin of 2.5 g/dL, and elevated intact PTH (118 pg/mL). What is the most accurate interpretation of her calcium status?",
+      "about_images": [
+        {
+          "image": "assets/display/ex7-acidemia-alkalemia-ca-852cec5cb622f3b2.webp",
+          "caption": "Albumin binding & pH effects on physiologically active ionized Ca²⁺",
+          "source": "EX.7 RxBrick"
+        }
+      ]
     },
     {
       "question_id": "q-e17-c6-fhh-vs-phpt-feca",
@@ -986,7 +1087,14 @@
       "condition_overview": "24-hour urinary calcium (FeCa) is the key biochemical gate separating surgical primary HPT (> 0.02) from benign FHH (< 0.01).",
       "case_id": "case-e17-hypercalcemia-bone",
       "scenario": "A 64-year-old woman with chronic malnutrition and recurrent nephrolithiasis has a total serum calcium of 10.1 mg/dL (normal 8.5–10.2), serum albumin of 2.5 g/dL, and elevated intact PTH (118 pg/mL).",
-      "lead_in": "Before considering parathyroid surgery in this patient with PTH-dependent hypercalcemia, which test best distinguishes sporadic primary hyperparathyroidism from familial hypocalciuric hypercalcemia (FHH)?"
+      "lead_in": "Before considering parathyroid surgery in this patient with PTH-dependent hypercalcemia, which test best distinguishes sporadic primary hyperparathyroidism from familial hypocalciuric hypercalcemia (FHH)?",
+      "about_images": [
+        {
+          "image": "assets/display/e16-pth-calcium-quadrants-ad829aabab71c08e.webp",
+          "caption": "PTH vs. serum Ca²⁺ diagnostic quadrants (primary HPT & FHH share high-Ca/high-PTH)",
+          "source": "E16 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e17-c6-osteoporosis-anabolic-agent",
@@ -1035,7 +1143,19 @@
       "condition_overview": "Once-daily intermittent teriparatide stimulates osteoblastic bone formation, contrasting with the catabolic bone loss of continuous PTH excess.",
       "case_id": "case-e17-hypercalcemia-bone",
       "scenario": "A 64-year-old woman with chronic malnutrition and recurrent nephrolithiasis has a total serum calcium of 10.1 mg/dL (normal 8.5–10.2), serum albumin of 2.5 g/dL, and elevated intact PTH (118 pg/mL).",
-      "lead_in": "One year after curative resection of a solitary parathyroid adenoma, her serum calcium and PTH are normal, but DEXA still shows severe osteoporosis (spine T-score −3.4) with two prior vertebral compression fractures. Which therapy directly stimulates new osteoblastic bone formation via intermittent PTH1R activation?"
+      "lead_in": "One year after curative resection of a solitary parathyroid adenoma, her serum calcium and PTH are normal, but DEXA still shows severe osteoporosis (spine T-score −3.4) with two prior vertebral compression fractures. Which therapy directly stimulates new osteoblastic bone formation via intermittent PTH1R activation?",
+      "about_images": [
+        {
+          "image": "assets/display/e14-pth-daily-vs-continuous-32703a3d9fa70183.webp",
+          "caption": "Intermittent (anabolic) vs. continuous (catabolic) PTH effects on bone",
+          "source": "E14 Lecture RLS"
+        },
+        {
+          "image": "assets/display/e19-bmd-therapy-curves-941542462e5f9b68.webp",
+          "caption": "5-year BMD trajectories across osteoporosis drug classes",
+          "source": "E19 Lecture RLS"
+        }
+      ]
     }
   ],
   "cases": [

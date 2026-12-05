@@ -12551,7 +12551,14 @@
       "review_status": "verified",
       "case_context": "",
       "condition_name": "Ketone-Mediated Protein Sparing",
-      "condition_overview": "Hepatic ketogenesis from adipose free fatty acids allows the brain to reduce glucose reliance during prolonged fasting, preserving vital body protein."
+      "condition_overview": "Hepatic ketogenesis from adipose free fatty acids allows the brain to reduce glucose reliance during prolonged fasting, preserving vital body protein.",
+      "about_images": [
+        {
+          "image": "assets/display/e20-fasting-phase-metabolism-503c0e8a9e0ed10a.webp",
+          "caption": "Fasting-phase inter-organ metabolism & hepatic ketogenesis",
+          "source": "E20 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e20-growth-hormone-protein-anabolism",
@@ -12751,7 +12758,14 @@
       "review_status": "verified",
       "case_context": "",
       "condition_name": "Pre-Exercise Hyperinsulinemia",
-      "condition_overview": "Glucose ingestion immediately before exercise elevates insulin, suppressing adipose lipolysis and forcing premature dependence on limited carbohydrate stores."
+      "condition_overview": "Glucose ingestion immediately before exercise elevates insulin, suppressing adipose lipolysis and forcing premature dependence on limited carbohydrate stores.",
+      "about_images": [
+        {
+          "image": "assets/display/e20-exercise-insulin-decline-5e9fb2b9ff22cfb9.webp",
+          "caption": "Normal insulin decline during exercise disinhibiting adipose FFA release",
+          "source": "E20 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e20-cortisol-essential-24h",
@@ -12897,7 +12911,14 @@
       "review_status": "verified",
       "case_context": "",
       "condition_name": "FHH vs. Primary HPT Surgical Gate",
-      "condition_overview": "Inactivating CaSR mutations (FHH) mimic mild primary HPT biochemically but show FeCa < 0.01 and require reassurance rather than parathyroidectomy."
+      "condition_overview": "Inactivating CaSR mutations (FHH) mimic mild primary HPT biochemically but show FeCa < 0.01 and require reassurance rather than parathyroidectomy.",
+      "about_images": [
+        {
+          "image": "assets/display/e16-pth-calcium-quadrants-ad829aabab71c08e.webp",
+          "caption": "PTH vs. Ca²⁺ diagnostic quadrants (FHH vs. primary HPT)",
+          "source": "E16 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e20-xlec-cortisol-synergy-sheehan-t4",
@@ -12947,7 +12968,14 @@
       "review_status": "verified",
       "case_context": "",
       "condition_name": "Glucocorticoid Priority in Panhypopituitarism",
-      "condition_overview": "Cortisol's essential gluconeogenic and permissive roles require replacing hydrocortisone before levothyroxine in central hypopituitarism."
+      "condition_overview": "Cortisol's essential gluconeogenic and permissive roles require replacing hydrocortisone before levothyroxine in central hypopituitarism.",
+      "about_images": [
+        {
+          "image": "assets/display/e20-hormone-synergy-blood-glucose-4babd96e6ef9756a.webp",
+          "caption": "Cortisol permissive synergy amplifying glucagon and epinephrine",
+          "source": "E20 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e20-xlec-gh-insulin-resistance-acromegaly",
@@ -13670,7 +13698,14 @@
       "review_status": "verified",
       "case_context": "",
       "condition_name": "Orexigenic vs. Anorexigenic Signals",
-      "condition_overview": "NPY, galanin, MCH, and ghrelin stimulate food intake, whereas PYY, CCK, serotonin, insulin, leptin, α-MSH, and GLP-1 suppress appetite."
+      "condition_overview": "NPY, galanin, MCH, and ghrelin stimulate food intake, whereas PYY, CCK, serotonin, insulin, leptin, α-MSH, and GLP-1 suppress appetite.",
+      "about_images": [
+        {
+          "image": "assets/display/ex11-leptin-arcuate-9032b2e18f0e5069.webp",
+          "caption": "Arcuate nucleus orexigenic (NPY/AgRP) vs. anorexigenic (POMC) circuit",
+          "source": "EX.11 RxBrick"
+        }
+      ]
     },
     {
       "question_id": "q-e22-appetite-suppressors-serotonin-5ht2c-insulin",
@@ -13712,7 +13747,14 @@
       "review_status": "verified",
       "case_context": "",
       "condition_name": "Central Serotonin & Insulin Satiety",
-      "condition_overview": "Hypothalamic 5-HT2C serotonin signaling and central insulin inhibition of NPY-sensitive neurons suppress food intake."
+      "condition_overview": "Hypothalamic 5-HT2C serotonin signaling and central insulin inhibition of NPY-sensitive neurons suppress food intake.",
+      "about_images": [
+        {
+          "image": "assets/display/ex11-leptin-arcuate-9032b2e18f0e5069.webp",
+          "caption": "Central hypothalamic appetite suppression inhibiting NPY neurons",
+          "source": "EX.11 RxBrick"
+        }
+      ]
     },
     {
       "question_id": "q-e22-pyy-small-intestine-satiety-luteal",
@@ -13846,7 +13888,19 @@
       "review_status": "verified",
       "case_context": "",
       "condition_name": "Non-Hormonal pH Effect on Ionized Ca²⁺",
-      "condition_overview": "Acute alkalemia increases Ca²⁺ binding to albumin, lowering physiologically active ionized Ca²⁺ and provoking tetany despite normal total calcium."
+      "condition_overview": "Acute alkalemia increases Ca²⁺ binding to albumin, lowering physiologically active ionized Ca²⁺ and provoking tetany despite normal total calcium.",
+      "about_images": [
+        {
+          "image": "assets/display/ex7-acidemia-alkalemia-ca-852cec5cb622f3b2.webp",
+          "caption": "Acidemia vs. alkalemia shift in albumin-bound and ionized Ca²⁺",
+          "source": "EX.7 RxBrick"
+        },
+        {
+          "image": "assets/display/e14-pth-calcitonin-curve-5441b679407ca7dc.webp",
+          "caption": "Hormonal PTH vs. calcitonin response curves across serum Ca²⁺",
+          "source": "E14 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e10-thyroid-biosynthesis-tpo-coupling-sequence",
@@ -13892,7 +13946,14 @@
       "review_status": "verified",
       "case_context": "",
       "condition_name": "Thyroid Biosynthesis Enzymatic Steps",
-      "condition_overview": "TPO + H₂O₂ at the apical colloid border catalyzes iodide oxidation, MIT/DIT organification, and coupling into T₃ and T₄."
+      "condition_overview": "TPO + H₂O₂ at the apical colloid border catalyzes iodide oxidation, MIT/DIT organification, and coupling into T₃ and T₄.",
+      "about_images": [
+        {
+          "image": "assets/display/e10-thyroid-synthesis-3dd5ef6e9b397653.webp",
+          "caption": "Thyroid follicular cell hormone biosynthesis pathway",
+          "source": "E10 Lecture RLS"
+        }
+      ]
     }
   ],
   "cases": [],

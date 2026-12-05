@@ -1683,7 +1683,7 @@
         "Oral methimazole loading dose plus radioactive iodine"
       ],
       "correct_index": 1,
-      "explanation": "Step 1. Coma, hypothermia, and hypoventilation in an elderly patient with severe untreated hypothyroidism define myxedema coma—a life-threatening endocrine emergency frequently accompanied by adrenal insufficiency. Step 2. Management combines supportive care with an intravenous levothyroxine (T₄) loading dose to rapidly restore hormone levels plus intravenous corticosteroids to treat potential coexisting adrenal insufficiency.",
+      "explanation": "Step 1. Coma, hypothermia (33.5 °C), hypoventilation, and bradycardia with markedly elevated TSH and undetectable free T₄ define myxedema coma—a life-threatening decompensation of severe hypothyroidism. Step 2. How IV levothyroxine (T₄) loading helps: intravenous delivery bypasses erratic, unreliable gastrointestinal absorption caused by myxedema gut edema and ileus, rapidly saturating plasma binding proteins and restoring intracellular T₃ nuclear receptor transcription to reverse hypothermia, respiratory depression, and cardiac suppression. Step 3. Why IV corticosteroids are co-administered empirically: severe hypothyroidism frequently masks coexisting adrenal insufficiency, and suddenly restoring thyroid hormone accelerates hepatic cortisol clearance and metabolic demand—so giving IV hydrocortisone prevents fatal acute adrenal crisis.",
       "choice_rationales": [
         "Low-dose oral therapy is far too slow for life-threatening myxedema coma and ignores potential coexisting adrenal insufficiency.",
         "Correct. Myxedema coma requires supportive care, an IV T₄ loading dose to rapidly restore hormone levels, and IV corticosteroids for possible concurrent adrenal insufficiency.",
@@ -1709,7 +1709,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Myxedema Coma — Emergency Pharmacology",
-      "condition_overview": "End-stage severe hypothyroidism (coma, hypothermia, hypoventilation); treat with supportive care, an IV T₄ loading dose, and IV corticosteroids for possible adrenal insufficiency."
+      "condition_overview": "End-stage severe hypothyroidism (coma, hypothermia, hypoventilation); treat with supportive care, an IV T₄ loading dose, and IV corticosteroids for possible adrenal insufficiency.",
+      "about_images": [
+        {
+          "image": "assets/display/e10-thyroid-cell-action-a022e1b75d15f41b.webp",
+          "caption": "Intracellular T₄→T₃ nuclear TR/RXR mechanism restored by IV levothyroxine",
+          "source": "E10 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e15-thioamides-onset-agranulocytosis",
@@ -1762,7 +1769,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Thioamide Delayed Onset & Agranulocytosis",
-      "condition_overview": "Thioamides inhibit TPO with a 3–4 week onset (preformed colloid stores); their most serious adverse effect is agranulocytosis (stop immediately for fever or sore throat)."
+      "condition_overview": "Thioamides inhibit TPO with a 3–4 week onset (preformed colloid stores); their most serious adverse effect is agranulocytosis (stop immediately for fever or sore throat).",
+      "about_images": [
+        {
+          "image": "assets/display/e15-xlec-follicular-cell-steps-d63514fc101d97db.webp",
+          "caption": "TPO organification/coupling steps (B, C) blocked by thioamides",
+          "source": "E15 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e15-potassium-iodide-timing",
@@ -1811,7 +1825,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "High-Dose Potassium Iodide in Thyrotoxicosis",
-      "condition_overview": "High-dose iodide inhibits thyroglobulin proteolysis/release within 1–7 days and lowers pre-op vascularity; give ≥1 hr after a thioamide and note escape after 2–8 weeks."
+      "condition_overview": "High-dose iodide inhibits thyroglobulin proteolysis/release within 1–7 days and lowers pre-op vascularity; give ≥1 hr after a thioamide and note escape after 2–8 weeks.",
+      "about_images": [
+        {
+          "image": "assets/display/e15-xlec-follicular-cell-steps-d63514fc101d97db.webp",
+          "caption": "High-dose iodide blocks colloid proteolysis/release (Step D) after thioamide TPO block",
+          "source": "E15 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e15-radioactive-iodine-131i",
@@ -2015,7 +2036,19 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Teprotumumab (Anti-IGF-1R) in Thyroid Eye Disease",
-      "condition_overview": "Teprotumumab is a targeted IGF-1R inhibitor biologic (8 infusions every 3 weeks) approved for thyroid eye disease (Graves orbitopathy)."
+      "condition_overview": "Teprotumumab is a targeted IGF-1R inhibitor biologic (8 infusions every 3 weeks) approved for thyroid eye disease (Graves orbitopathy).",
+      "about_images": [
+        {
+          "image": "assets/display/e15-graves-orbitopathy-pathway-fb266527cb10dd2a.webp",
+          "caption": "Orbital fibroblast TSHR/IGF-1R crosstalk targeted by teprotumumab",
+          "source": "E15 Lecture RLS"
+        },
+        {
+          "image": "assets/display/e12-graves-ophthalmopathy-544cd5f76c2225d2.webp",
+          "caption": "Graves ophthalmopathy proptosis caused by orbital GAG expansion",
+          "source": "E12 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e6-conivaptan-vs-tolvaptan",
@@ -2739,7 +2772,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Bisphosphonate Administration & Renal Precautions",
-      "condition_overview": "Take oral bisphosphonates on an empty stomach (no food 30 min; esophageal irritation); avoid if GFR < 30 mL/min and infuse IV zoledronate slowly to avoid acute kidney failure."
+      "condition_overview": "Take oral bisphosphonates on an empty stomach (no food 30 min; esophageal irritation); avoid if GFR < 30 mL/min and infuse IV zoledronate slowly to avoid acute kidney failure.",
+      "about_images": [
+        {
+          "image": "assets/display/e19-bisphosphonate-fpps-3865e7374b704fc0.webp",
+          "caption": "Nitrogen-containing bisphosphonate inhibition of osteoclast FPPS",
+          "source": "E19 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e19-denosumab-rankl-severe-ckd",
@@ -2792,7 +2832,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Denosumab (Anti-RANKL) & Severe Renal Insufficiency",
-      "condition_overview": "Denosumab is a parenteral anti-RANKL monoclonal antibody reducing spine and hip fractures; it is the agent of choice when GFR < 30 mL/min (where bisphosphonates are contraindicated)."
+      "condition_overview": "Denosumab is a parenteral anti-RANKL monoclonal antibody reducing spine and hip fractures; it is the agent of choice when GFR < 30 mL/min (where bisphosphonates are contraindicated).",
+      "about_images": [
+        {
+          "image": "assets/display/e19-xlec-osteoblast-rankl-osteoclast-20514739b271c77d.webp",
+          "caption": "Osteoblast RANKL–RANK osteoclast differentiation blocked by denosumab",
+          "source": "E19 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e19-estrogen-opg-whi-risks",
@@ -3000,7 +3047,19 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Teriparatide (PTH 1–34) & Abaloparatide",
-      "condition_overview": "Daily s.c. intermittent low-dose PTH analogs stimulate bone formation and cut spine/hip fractures; limited to 2 years (rat osteosarcoma) then switched to an antiresorptive."
+      "condition_overview": "Daily s.c. intermittent low-dose PTH analogs stimulate bone formation and cut spine/hip fractures; limited to 2 years (rat osteosarcoma) then switched to an antiresorptive.",
+      "about_images": [
+        {
+          "image": "assets/display/e14-pth-daily-vs-continuous-32703a3d9fa70183.webp",
+          "caption": "Daily intermittent (anabolic) vs. continuous (catabolic) PTH bone remodeling",
+          "source": "E14 Lecture RLS"
+        },
+        {
+          "image": "assets/display/e19-bmd-therapy-curves-941542462e5f9b68.webp",
+          "caption": "5-year BMD response curves for anabolic vs. antiresorptive therapies",
+          "source": "E19 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e19-romosozumab-sclerostin-1yr",
@@ -3053,7 +3112,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Romosozumab (Anti-Sclerostin Monoclonal Antibody)",
-      "condition_overview": "Blocks osteocyte sclerostin to increase bone formation while initially suppressing osteoclasts (unlike PTH); given for 1 year then switched to an antiresorptive."
+      "condition_overview": "Blocks osteocyte sclerostin to increase bone formation while initially suppressing osteoclasts (unlike PTH); given for 1 year then switched to an antiresorptive.",
+      "about_images": [
+        {
+          "image": "assets/display/e19-bmd-therapy-curves-941542462e5f9b68.webp",
+          "caption": "BMD curves comparing osteoanabolic and antiresorptive osteoporosis regimens",
+          "source": "E19 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e19-paget-disease-treatment",
@@ -3214,7 +3280,14 @@
       "review_status": "verified",
       "case_context": "",
       "condition_name": "Graves Disease Management in Pregnancy",
-      "condition_overview": "First-trimester PTU followed by second-trimester methimazole minimizes both fetal teratogenicity and maternal hepatotoxicity while avoiding ¹³¹I."
+      "condition_overview": "First-trimester PTU followed by second-trimester methimazole minimizes both fetal teratogenicity and maternal hepatotoxicity while avoiding ¹³¹I.",
+      "about_images": [
+        {
+          "image": "assets/display/e15-methimazole-ptu-curve-56b533b7f4a5c171.webp",
+          "caption": "Methimazole vs. PTU clinical potency comparison",
+          "source": "E15 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e19-xlec-rankl-opg-denosumab-pth",
@@ -3326,7 +3399,14 @@
       "review_status": "verified",
       "case_context": "",
       "condition_name": "CKD-MBD & Bisphosphonate Contraindication",
-      "condition_overview": "Advanced CKD drives ↑FGF23/↓calcitriol secondary HPT and contraindicates renally cleared bisphosphonates due to nephrotoxicity and adynamic bone risk."
+      "condition_overview": "Advanced CKD drives ↑FGF23/↓calcitriol secondary HPT and contraindicates renally cleared bisphosphonates due to nephrotoxicity and adynamic bone risk.",
+      "about_images": [
+        {
+          "image": "assets/display/e14-ckd-secondary-hpt-0695e1794f6933d6.webp",
+          "caption": "CKD-MBD cascade: ↑PO₄³⁻ → ↑FGF23 → ↓1,25(OH)₂D → secondary HPT",
+          "source": "E14 Lecture RLS"
+        }
+      ]
     }
   ],
   "cases": [],
