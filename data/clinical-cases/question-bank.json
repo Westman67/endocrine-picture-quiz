@@ -179,7 +179,7 @@
       "original_filename": null,
       "about_images": [
         {
-          "image": "assets/display/e20-hormone-synergy-blood-glucose-4babd96e6ef9756a.webp",
+          "image": "assets/originals/4babd96e6ef9756a.png",
           "caption": "Cortisol permissive synergy sustaining metabolic & stress counter-regulation",
           "source": "E20 Lecture RLS"
         }
@@ -315,7 +315,7 @@
       "original_filename": null,
       "about_images": [
         {
-          "image": "assets/display/e11-sellar-mass-mri-5129bac02bd3891e.webp",
+          "image": "assets/originals/5129bac02bd3891e.png",
           "caption": "Pituitary macroadenoma compressing the optic chiasm on MRI",
           "source": "E11 Lecture RLS"
         },
@@ -376,7 +376,14 @@
       "image": null,
       "zoom_image": null,
       "original_image": null,
-      "original_filename": null
+      "original_filename": null,
+      "about_images": [
+        {
+          "image": "assets/display/teach-avpd-compare-966fc10c2f289b2b.webp",
+          "caption": "Central (AVP-D) vs. nephrogenic diabetes insipidus comparison",
+          "source": "Endo Pictures · E11"
+        }
+      ]
     },
     {
       "question_id": "q-e11-c2-avpd-desmopressin",
@@ -428,7 +435,14 @@
       "image": null,
       "zoom_image": null,
       "original_image": null,
-      "original_filename": null
+      "original_filename": null,
+      "about_images": [
+        {
+          "image": "assets/display/teach-avpd-compare-966fc10c2f289b2b.webp",
+          "caption": "Central (AVP-D) vs. nephrogenic diabetes insipidus comparison",
+          "source": "Endo Pictures · E11"
+        }
+      ]
     },
     {
       "question_id": "q-e11-c3-gnrh-inhibition",
@@ -610,9 +624,9 @@
       "original_filename": "Lactotroph Macroadenoma Shrinkage with Cabergoline - MRI.png",
       "about_images": [
         {
-          "image": "assets/display/supp-bc-prolactin-reg-30c5c18cc5df7131.webp",
-          "caption": "3rd party (Bootcamp): Dopamine D₂ receptor inhibition of lactotrophs",
-          "source": "Bootcamp Endocrinology"
+          "image": "assets/display/teach-da-prolactin-0a18433f96becdc7.webp",
+          "caption": "Dopamine D₂ agonist inhibition of lactotroph prolactin signaling",
+          "source": "Endo Pictures · E11"
         }
       ]
     },
@@ -746,9 +760,9 @@
       "original_filename": null,
       "about_images": [
         {
-          "image": "assets/display/supp-fa-acromegaly-later-83b288eebf25fcbb.webp",
-          "caption": "3rd party (First Aid): Acromegaly clinical & diagnostic summary",
-          "source": "First Aid Endocrinology"
+          "image": "assets/display/teach-acro-body-785e2b71ce5843c4.webp",
+          "caption": "Systemic findings of chronic GH/IGF-1 excess in acromegaly",
+          "source": "Endo Pictures · E11"
         }
       ]
     },
@@ -805,7 +819,7 @@
       "original_filename": null,
       "about_images": [
         {
-          "image": "assets/display/e11-acromegaly-facies-44596e3faa54d4db.webp",
+          "image": "assets/originals/44596e3faa54d4db.png",
           "caption": "Acromegaly craniofacial features from chronic GH/IGF-1 excess",
           "source": "E11 Lecture RLS"
         }
@@ -861,12 +875,12 @@
       "lead_in": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min after an upper respiratory infection. Exam shows a diffuse bruit over the thyroid; TSH is < 0.01 mIU/L and free T₄ is markedly elevated. What immune mechanism explains both her diffuse thyroid hyperactivity and her bilateral eye findings?",
       "about_images": [
         {
-          "image": "assets/display/e15-graves-orbitopathy-pathway-fb266527cb10dd2a.webp",
+          "image": "assets/originals/fb266527cb10dd2a.png",
           "caption": "Graves orbitopathy: TRAb/TSHR & IGF-1R orbital fibroblast pathway",
           "source": "E15 Lecture RLS"
         },
         {
-          "image": "assets/display/e12-graves-ophthalmopathy-544cd5f76c2225d2.webp",
+          "image": "assets/originals/544cd5f76c2225d2.png",
           "caption": "Clinical presentation of Graves ophthalmopathy (proptosis & lid retraction)",
           "source": "E12 Lecture RLS"
         }
@@ -922,7 +936,7 @@
       "lead_in": "To immediately stabilize this patient's severe tachycardia, tremor, and adrenergic hyperresponsiveness while also blunting peripheral conversion of T₄ to active T₃, which agent is most appropriate?",
       "about_images": [
         {
-          "image": "assets/display/e10-t4-t3-rt3-4c8693fb38bb992a.webp",
+          "image": "assets/originals/4c8693fb38bb992a.png",
           "caption": "Peripheral T₄ → T₃ deiodination pathway inhibited by propranolol & PTU",
           "source": "E10 Lecture RLS"
         }
@@ -978,9 +992,14 @@
       "lead_in": "The team initiates PTU and plans to add high-dose potassium iodide (SSKI) to rapidly halt colloid hormone release. Why must PTU be administered at least one hour before SSKI?",
       "about_images": [
         {
-          "image": "assets/display/e15-xlec-follicular-cell-steps-d63514fc101d97db.webp",
-          "caption": "Follicular cell synthesis steps (B/C TPO vs. D colloid release blockade)",
-          "source": "E15 Lecture RLS"
+          "image": "assets/display/teach-iodine-load-179300c5d1f828c4.webp",
+          "caption": "Iodine load effects on thyroid function (Wolff-Chaikoff vs. Jod-Basedow)",
+          "source": "Endo Pictures · E15"
+        },
+        {
+          "image": "assets/display/teach-thyroid-synth-steps-30fcf41c8c26fe9e.webp",
+          "caption": "Key enzymatic steps in thyroid hormone biosynthesis",
+          "source": "Endo Pictures · E15"
         }
       ]
     },
@@ -1034,7 +1053,7 @@
       "lead_in": "A 64-year-old woman with chronic malnutrition and recurrent kidney stones has a total serum calcium of 10.1 mg/dL (normal 8.5–10.2), serum albumin of 2.5 g/dL, and elevated intact PTH (118 pg/mL). What is the most accurate interpretation of her calcium status?",
       "about_images": [
         {
-          "image": "assets/display/ex7-acidemia-alkalemia-ca-852cec5cb622f3b2.webp",
+          "image": "assets/originals/e264425d6e319602.png",
           "caption": "Albumin binding & pH effects on physiologically active ionized Ca²⁺",
           "source": "EX.7 RxBrick"
         }
@@ -1090,7 +1109,7 @@
       "lead_in": "Before considering parathyroid surgery in this patient with PTH-dependent hypercalcemia, which test best distinguishes sporadic primary hyperparathyroidism from familial hypocalciuric hypercalcemia (FHH)?",
       "about_images": [
         {
-          "image": "assets/display/e16-pth-calcium-quadrants-ad829aabab71c08e.webp",
+          "image": "assets/originals/ad829aabab71c08e.png",
           "caption": "PTH vs. serum Ca²⁺ diagnostic quadrants (primary HPT & FHH share high-Ca/high-PTH)",
           "source": "E16 Lecture RLS"
         }
@@ -1146,12 +1165,12 @@
       "lead_in": "One year after curative resection of a solitary parathyroid adenoma, her serum calcium and PTH are normal, but DEXA still shows severe osteoporosis (spine T-score −3.4) with two prior vertebral compression fractures. Which therapy directly stimulates new osteoblastic bone formation via intermittent PTH1R activation?",
       "about_images": [
         {
-          "image": "assets/display/e14-pth-daily-vs-continuous-32703a3d9fa70183.webp",
+          "image": "assets/originals/32703a3d9fa70183.png",
           "caption": "Intermittent (anabolic) vs. continuous (catabolic) PTH effects on bone",
           "source": "E14 Lecture RLS"
         },
         {
-          "image": "assets/display/e19-bmd-therapy-curves-941542462e5f9b68.webp",
+          "image": "assets/originals/941542462e5f9b68.png",
           "caption": "5-year BMD trajectories across osteoporosis drug classes",
           "source": "E19 Lecture RLS"
         }
