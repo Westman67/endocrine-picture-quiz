@@ -2248,7 +2248,19 @@
       "case_context": null,
       "condition_name": "Thyroiditis & Autoimmune Thyroid Disease",
       "condition_overview": "Subacute de Quervain thyroiditis is typically self-limited and biphasic (transient destructive hyperthyroidism with low RAIU → transient hypothyroidism → euthyroidism).",
-      "exam_block": "quiz2"
+      "exam_block": "quiz2",
+      "about_images": [
+        {
+          "image": "assets/display/e12-hashimoto-germinal-centers-333d171981504e33.webp",
+          "caption": "Hashimoto thyroiditis lymphoid follicles with germinal centers",
+          "source": "E12 Lecture RLS"
+        },
+        {
+          "image": "assets/display/e12-graves-histology-ed6354b8f9c76eb8.webp",
+          "caption": "Graves disease scalloped colloid & hyperplastic papillary infoldings",
+          "source": "E12 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-ex8-cah-enzyme-deficiencies",
@@ -2374,7 +2386,7 @@
         "α-blockers shrink the adrenal tumor by inhibiting pituitary ACTH secretion"
       ],
       "correct_index": 2,
-      "explanation": "Step 1. Pheochromocytomas secrete bursts of epinephrine and norepinephrine acting on α₁ (vasoconstriction) and β₁/β₂ (tachycardia / peripheral vasodilation) receptors. Step 2. Administering a β-blocker first abolishes β₂-mediated vasodilation while leaving α₁-mediated vasoconstriction unopposed, precipitating catastrophic hypertensive crisis—so α-blockade is always established before β-blockade.",
+      "explanation": "Step 1. Pheochromocytomas secrete high levels of catecholamines that stimulate both vasoconstrictive α₁ receptors and vasodilatory β₂ receptors (as well as cardiac β₁ receptors). Step 2. Why α-blockade (phenoxybenzamine/prazosin) must always precede β-blockade: giving a β-blocker first blocks β₂-mediated skeletal muscle vasodilation while leaving α₁-mediated peripheral vasoconstriction completely unopposed, precipitating severe, potentially fatal hypertensive crisis. Step 3. Once α-blockade establishes vasodilation and volume expansion, a β-blocker can be safely added to control reflex tachycardia.",
       "choice_rationales": [
         "β-blockers do not up-regulate tyrosine hydroxylase; the danger is hemodynamic loss of β₂ vasodilation.",
         "The mandatory α-before-β rule prevents acute hypertensive crisis, not hypoglycemia.",
@@ -2450,7 +2462,19 @@
       "case_context": null,
       "condition_name": "MEN 1, MEN 2A, and MEN 2B Syndromes",
       "condition_overview": "Because RET mutation carriers face an extremely high lifetime risk of aggressive medullary thyroid carcinoma (especially in MEN 2B), genetic testing of family members and prophylactic thyroidectomy in childhood are standard of care.",
-      "exam_block": "quiz2"
+      "exam_block": "quiz2",
+      "about_images": [
+        {
+          "image": "assets/display/e17-men1-parathyroid-3d87170da027ae8e.webp",
+          "caption": "MEN1 multiglandular parathyroid hyperplasia",
+          "source": "E17 Lecture RLS"
+        },
+        {
+          "image": "assets/display/e18-medullary-thyroid-carcinoma-74162b7d69746be5.webp",
+          "caption": "MEN2 medullary thyroid carcinoma with amyloid stroma",
+          "source": "E18 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-ex9-mtc-pheo-surgical-order",
@@ -2472,7 +2496,7 @@
         "Observe the pheochromocytoma until post-thyroidectomy radioiodine ablation is complete"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Operating on any patient with an undiagnosed or untreated pheochromocytoma risks massive intraoperative catecholamine release, malignant hypertension, arrhythmias, and death during anesthesia. Step 2. In MEN 2A/2B, pheochromocytoma must always be ruled out before thyroidectomy—and if present, α-blocked and resected FIRST before thyroid surgery.",
+      "explanation": "Step 1. Both MEN2A and MEN2B (germline RET mutations) pair medullary thyroid carcinoma (MTC) with adrenal pheochromocytoma. Step 2. Why pheochromocytoma must be excluded and resected first: anesthetic induction or surgical manipulation during thyroidectomy can trigger massive catecholamine release from an unrecognized pheochromocytoma, causing catastrophic intraoperative hypertensive crisis and arrhythmia. Step 3. Therefore, plasma/urine metanephrines are checked preoperatively, and any pheochromocytoma is treated with α-blockade followed by adrenalectomy before thyroid surgery.",
       "choice_rationales": [
         "Resecting the pheochromocytoma first under α-adrenergic blockade prevents lethal intraoperative catecholamine crisis during subsequent thyroidectomy.",
         "Calcitonin rarely causes severe hypocalcemia, whereas an untreated pheochromocytoma poses an immediate fatal surgical risk.",
@@ -2499,7 +2523,14 @@
       "case_context": null,
       "condition_name": "MEN 2 Preoperative Pheochromocytoma Rule",
       "condition_overview": "Always check plasma/urine metanephrines in any patient with medullary thyroid carcinoma before taking them to the operating room.",
-      "exam_block": "quiz2"
+      "exam_block": "quiz2",
+      "about_images": [
+        {
+          "image": "assets/display/e18-medullary-thyroid-carcinoma-74162b7d69746be5.webp",
+          "caption": "Medullary thyroid carcinoma histology (neuroendocrine nests & amyloid)",
+          "source": "E18 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-ex9-carcinoid-insulinoma-markers",
@@ -3500,7 +3531,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Wolff–Chaikoff vs. Jod-Basedow Effects",
-      "condition_overview": "Acute iodine overload transiently inhibits hormone synthesis/release (Wolff–Chaikoff; used with Lugol's iodine and KI tablets), whereas iodine-induced hyperthyroidism in autonomous nodules is Jod-Basedow."
+      "condition_overview": "Acute iodine overload transiently inhibits hormone synthesis/release (Wolff–Chaikoff; used with Lugol's iodine and KI tablets), whereas iodine-induced hyperthyroidism in autonomous nodules is Jod-Basedow.",
+      "about_images": [
+        {
+          "image": "assets/display/e15-xlec-follicular-cell-steps-d63514fc101d97db.webp",
+          "caption": "Intrathyroidal iodide organification & release steps governing Wolff-Chaikoff vs. Jod-Basedow",
+          "source": "E15 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e12-autoantibodies-tgab-surveillance",
@@ -3557,7 +3595,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Thyroid Autoantibodies (TPOAb, TRAb, TgAb)",
-      "condition_overview": "TPOAb is the primary Hashimoto marker (>90%); TRAb defines Graves (~90%); TgAb is less specific for Hashimoto and is key in post-thyroid cancer surveillance."
+      "condition_overview": "TPOAb is the primary Hashimoto marker (>90%); TRAb defines Graves (~90%); TgAb is less specific for Hashimoto and is key in post-thyroid cancer surveillance.",
+      "about_images": [
+        {
+          "image": "assets/display/e12-hashimoto-hurthle-cells-234e236493a236b3.webp",
+          "caption": "Hashimoto thyroiditis Hürthle (oncocytic) metaplasia & lymphocytic infiltrate",
+          "source": "E12 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e12-postpartum-lymphocytic-thyroiditis",

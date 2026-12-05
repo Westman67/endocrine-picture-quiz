@@ -471,7 +471,14 @@
       "case_context": null,
       "condition_name": "Lithium & Amiodarone Endocrine Effects",
       "condition_overview": "Distinguishing drug-induced thyroid disease from primary thyroid disease relies on timing after drug initiation, dose-response relationship, and reversibility on drug modification.",
-      "exam_block": "quiz2"
+      "exam_block": "quiz2",
+      "about_images": [
+        {
+          "image": "assets/display/e15-xlec-follicular-cell-steps-d63514fc101d97db.webp",
+          "caption": "Follicular cell synthesis & release sites affected by iodine-rich amiodarone and lithium",
+          "source": "E15 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-ex10-steroids-hpa-megestrol",
@@ -1554,7 +1561,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "TRα vs. TRβ Isoforms & Resmetirom (MASH)",
-      "condition_overview": "TRα drives cardiac/bone/muscle effects while TRβ drives hepatic lipid metabolism and pituitary feedback; selective TRβ agonist resmetirom treats MASH without cardiac arrhythmias."
+      "condition_overview": "TRα drives cardiac/bone/muscle effects while TRβ drives hepatic lipid metabolism and pituitary feedback; selective TRβ agonist resmetirom treats MASH without cardiac arrhythmias.",
+      "about_images": [
+        {
+          "image": "assets/display/e10-thyroid-cell-action-a022e1b75d15f41b.webp",
+          "caption": "Nuclear TR/RXR receptor mechanism targeted selectively (TRβ) by resmetirom",
+          "source": "E10 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e15-levothyroxine-interactions",
@@ -1607,7 +1621,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Levothyroxine Absorption & Drug Interactions",
-      "condition_overview": "Take levothyroxine on an empty stomach; aluminum antacids impair GI absorption, carbamazepine accelerates hepatic metabolism, and exogenous T₄ patients lack HPT buffering."
+      "condition_overview": "Take levothyroxine on an empty stomach; aluminum antacids impair GI absorption, carbamazepine accelerates hepatic metabolism, and exogenous T₄ patients lack HPT buffering.",
+      "about_images": [
+        {
+          "image": "assets/display/e10-thyroid-cell-action-a022e1b75d15f41b.webp",
+          "caption": "Exogenous T₄ relies on consistent GI absorption and intracellular D₂ conversion to T₃",
+          "source": "E10 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e15-levothyroxine-elderly-bone",
@@ -1660,7 +1681,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Levothyroxine Titration & Over-Treatment Risks",
-      "condition_overview": "Slowly titrate T₄ in elderly/cardiac patients to avoid angina/arrhythmias; keep TSH 0.5–2.5 mU/L because chronic subclinical hyperthyroidism causes osteoporosis and fractures."
+      "condition_overview": "Slowly titrate T₄ in elderly/cardiac patients to avoid angina/arrhythmias; keep TSH 0.5–2.5 mU/L because chronic subclinical hyperthyroidism causes osteoporosis and fractures.",
+      "about_images": [
+        {
+          "image": "assets/display/e10-elderly-deiodination-232958badf4e5a48.webp",
+          "caption": "Age-related shifts in thyroid hormone metabolism and cardiac sensitivity",
+          "source": "E10 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e15-myxedema-coma-treatment",
@@ -1881,7 +1909,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Radioactive Iodine (¹³¹I) Therapy",
-      "condition_overview": "Oral β-emitter (8-day t₁/₂, 2 mm penetration) destroying follicular cells (hypothyroid in 2–6 mo); no increased cancer risk, contraindicated in pregnancy, and can worsen active GO."
+      "condition_overview": "Oral β-emitter (8-day t₁/₂, 2 mm penetration) destroying follicular cells (hypothyroid in 2–6 mo); no increased cancer risk, contraindicated in pregnancy, and can worsen active GO.",
+      "about_images": [
+        {
+          "image": "assets/display/ex6-raiu-patterns-939a6ec292ee1f45.webp",
+          "caption": "Thyroid radioiodine uptake concentrating ¹³¹I inside hyperactive follicles",
+          "source": "EX.6 RxBrick"
+        }
+      ]
     },
     {
       "question_id": "q-e15-beta-blocker-asthma-ccb",
@@ -1904,7 +1939,7 @@
         "Intravenous liothyronine"
       ],
       "correct_index": 1,
-      "explanation": "Step 1. β-adrenergic receptor blockers (such as propranolol) are widely used across all hyperthyroid states to control sympathetic symptoms (tachycardia, palpitations, arrhythmias, anxiety) independently of thyroid hormone levels. Step 2. In patients who cannot tolerate β-blockers—such as those with asthma—non-dihydropyridine calcium channel blockers (diltiazem or verapamil) provide rate control safely.",
+      "explanation": "Step 1. Excess thyroid hormone upregulates β-adrenergic receptors, driving tachycardia, palpitations, and tremor; β-blockers (especially propranolol) rapidly relieve these symptoms and also inhibit peripheral D₁ conversion of T₄ to T₃. Step 2. Why nonselective β-blockers are contraindicated in asthma/COPD: blocking airway β₂-adrenergic receptors removes bronchodilation and can precipitate severe bronchospasm. Step 3. In asthmatic hyperthyroid patients, a non-dihydropyridine calcium channel blocker (diltiazem or verapamil) slows SA/AV nodal conduction to control heart rate without blocking airway β₂ receptors.",
       "choice_rationales": [
         "Nonselective β-blockers like propranolol can precipitate severe bronchospasm in patients with asthma.",
         "Correct. Diltiazem or verapamil is used to control tachycardia and arrhythmias in hyperthyroid patients who cannot tolerate β-blockers (e.g., asthmatics).",
@@ -1934,7 +1969,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Rate Control in Hyperthyroidism (β-Blockers vs. CCBs)",
-      "condition_overview": "β-blockers (propranolol) control adrenergic symptoms across all hyperthyroid states; diltiazem or verapamil are alternatives when β-blockers are contraindicated (e.g., asthma)."
+      "condition_overview": "β-blockers (propranolol) control adrenergic symptoms across all hyperthyroid states; diltiazem or verapamil are alternatives when β-blockers are contraindicated (e.g., asthma).",
+      "about_images": [
+        {
+          "image": "assets/display/e10-t4-t3-rt3-4c8693fb38bb992a.webp",
+          "caption": "Peripheral T₄→T₃ conversion blunted by propranolol",
+          "source": "E10 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e15-thyroiditis-supportive-care",
@@ -1957,7 +1999,7 @@
         "Subtotal surgical thyroidectomy after Lugol's iodine"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. In self-limited thyroiditis (such as postpartum or subacute thyroiditis), hyperthyroidism results from inflammatory leakage of preformed thyroid hormone rather than autonomous overproduction. Step 2. Because the gland is not actively synthesizing or trapping iodine, neither thioamides nor ¹³¹I is effective; management is supportive with β-blockers, NSAIDs, or corticosteroids.",
+      "explanation": "Step 1. Subacute (De Quervain) and postpartum thyroiditis cause a transient thyrotoxic phase followed by hypothyroidism and eventual recovery. Step 2. Why thioamides (methimazole/PTU) are ineffective: the hyperthyroidism results from inflammatory destruction of thyroid follicles releasing preformed colloid hormone passively into blood—not from active TPO-mediated new hormone synthesis (so RAI uptake is also low). Step 3. Management is therefore supportive: β-blockers blunt peripheral adrenergic symptoms (tachycardia, tremor) and NSAIDs/glucocorticoids relieve thyroid pain until the preformed leak resolves.",
       "choice_rationales": [
         "Correct. Self-limited inflammatory thyroiditis is treated with supportive care using β-blockers for adrenergic symptoms and NSAIDs or corticosteroids for inflammation.",
         "Radioactive iodine requires active glandular iodine uptake and is ineffective in low-RAIU destructive thyroiditis.",
@@ -1983,7 +2025,19 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Management of Inflammatory Thyroiditis",
-      "condition_overview": "Self-limited thyroiditis releases preformed hormone rather than synthesizing excess hormone, so management is supportive (β-blockers, NSAIDs, corticosteroids)."
+      "condition_overview": "Self-limited thyroiditis releases preformed hormone rather than synthesizing excess hormone, so management is supportive (β-blockers, NSAIDs, corticosteroids).",
+      "about_images": [
+        {
+          "image": "assets/display/e12-dequervain-histology-f616bd49f8023994.webp",
+          "caption": "Subacute granulomatous thyroiditis follicular disruption causing passive hormone leak",
+          "source": "E12 Lecture RLS"
+        },
+        {
+          "image": "assets/display/ex6-raiu-patterns-939a6ec292ee1f45.webp",
+          "caption": "Low radioactive iodine uptake pattern distinguishing thyroiditis from Graves disease",
+          "source": "EX.6 RxBrick"
+        }
+      ]
     },
     {
       "question_id": "q-e15-teprotumumab-igf1r",
@@ -2395,7 +2449,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Levothyroxine vs. Liothyronine & Liotrix",
-      "condition_overview": "Levothyroxine (T₄) is preferred over liothyronine (T₃) and liotrix (T₄/T₃ mix) because highly bound T₄ provides a stable circulating depot converted peripherally to active T₃."
+      "condition_overview": "Levothyroxine (T₄) is preferred over liothyronine (T₃) and liotrix (T₄/T₃ mix) because highly bound T₄ provides a stable circulating depot converted peripherally to active T₃.",
+      "about_images": [
+        {
+          "image": "assets/display/e10-t4-t3-rt3-4c8693fb38bb992a.webp",
+          "caption": "T₄ prohormone conversion to T₃ provides steady levels without T₃ peaks",
+          "source": "E10 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e15-lithium-carbamazepine-thyroid",
@@ -2418,7 +2479,7 @@
         "Lithium activates thyroid TRβ; carbamazepine inhibits peripheral D₃ deiodinase"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Lithium inhibits thyroid hormone synthesis and release by suppressing TSH receptor signaling in follicular cells, frequently causing hypothyroidism or goiter. Step 2. Carbamazepine induces hepatic metabolic enzymes that accelerate T₄ clearance, raising levothyroxine dose requirements in patients dependent on exogenous T₄.",
+      "explanation": "Step 1. Multiple non-thyroid medications alter thyroid hormone homeostasis through distinct mechanisms. Step 2. How lithium causes hypothyroidism: it inhibits TSH-stimulated cAMP signaling inside follicular cells, blocking colloid proteolysis and T₃/T₄ release (and can also impair synthesis). Step 3. How carbamazepine lowers T₄: it induces hepatic cytochrome P450 / glucuronidation enzymes, accelerating hepatic clearance of T₄ and necessitating higher levothyroxine doses in treated hypothyroid patients.",
       "choice_rationales": [
         "Correct. Lithium suppresses TSH signaling to inhibit T₃/T₄ synthesis, whereas carbamazepine accelerates hepatic T₄ metabolism.",
         "This reverses the two drug mechanisms: lithium suppresses TSH signaling and carbamazepine accelerates hepatic T₄ metabolism.",
@@ -2444,7 +2505,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Lithium & Carbamazepine Effects on Thyroid Status",
-      "condition_overview": "Lithium inhibits T₃/T₄ synthesis by suppressing TSH signaling; carbamazepine increases hepatic T₄ metabolism, raising levothyroxine requirements."
+      "condition_overview": "Lithium inhibits T₃/T₄ synthesis by suppressing TSH signaling; carbamazepine increases hepatic T₄ metabolism, raising levothyroxine requirements.",
+      "about_images": [
+        {
+          "image": "assets/display/e15-xlec-follicular-cell-steps-d63514fc101d97db.webp",
+          "caption": "Follicular cell colloid resorption (Step D) inhibited by lithium",
+          "source": "E15 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e15-ipodate-steroids-acetaminophen",
@@ -2467,7 +2535,7 @@
         "Blocks orbital fibroblast IGF-1 receptors in thyroid eye disease"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Adjunctive agents in severe hyperthyroidism include β-blockers (or diltiazem/verapamil in asthma) for rate control, glucocorticoids (for possible adrenal insufficiency or Graves orbitopathy), and acetaminophen (plus cooling blankets) for fever. Step 2. Iodinated radiocontrast media such as ipodate have been used off-label because they inhibit peripheral deiodination of T₄ to biologically active T₃.",
+      "explanation": "Step 1. In severe hyperthyroidism or thyroid storm, iodinated radiocontrast agents (ipodate, iopanoic acid) and glucocorticoids rapidly inhibit peripheral 5'-deiodinase (D₁/D₂), sharply lowering active T₃ levels alongside blocking hormone release. Step 2. Why acetaminophen is used instead of aspirin for fever in thyroid storm: salicylates competitively displace T₄ and T₃ from thyroxine-binding globulin (TBG), acutely increasing the free, biologically active hormone fraction and worsening storm. Step 3. Acetaminophen controls hyperpyrexia safely without displacing bound thyroid hormones from plasma proteins.",
       "choice_rationales": [
         "Correct. Iodinated radiocontrast media (e.g., ipodate) inhibit peripheral conversion (deiodination) of T₄ to active T₃.",
         "Cardiac β-adrenergic blockade is provided by propranolol or metoprolol rather than radiocontrast media.",
@@ -2493,7 +2561,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Adjunctive Agents in Severe Hyperthyroidism (Ipodate, Steroids, Acetaminophen)",
-      "condition_overview": "Severe hyperthyroidism adjuncts: ipodate (off-label T₄→T₃ deiodinase block), glucocorticoids (adrenal insufficiency & GO), acetaminophen (fever), and β-blockers/CCBs (rate control)."
+      "condition_overview": "Severe hyperthyroidism adjuncts: ipodate (off-label T₄→T₃ deiodinase block), glucocorticoids (adrenal insufficiency & GO), acetaminophen (fever), and β-blockers/CCBs (rate control).",
+      "about_images": [
+        {
+          "image": "assets/display/e10-t4-t3-rt3-4c8693fb38bb992a.webp",
+          "caption": "Deiodinase T₄→T₃ pathway inhibited by ipodate & glucocorticoids",
+          "source": "E10 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e19-bisphosphonate-fpps-mechanism",
@@ -2723,7 +2798,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Etidronate vs. Nitrogen-Containing Bisphosphonates",
-      "condition_overview": "1st-gen etidronate impairs mineralization (osteomalacia) and is obsolete; 2nd-gen nitrogen bisphosphonates (alendronate, risedronate, ibandronate, zoledronate) are 1st-line for osteoporosis and steroid bone loss."
+      "condition_overview": "1st-gen etidronate impairs mineralization (osteomalacia) and is obsolete; 2nd-gen nitrogen bisphosphonates (alendronate, risedronate, ibandronate, zoledronate) are 1st-line for osteoporosis and steroid bone loss.",
+      "about_images": [
+        {
+          "image": "assets/display/e19-bisphosphonate-fpps-3865e7374b704fc0.webp",
+          "caption": "Nitrogen-containing bisphosphonate FPPS inhibition vs. 1st-gen etidronate",
+          "source": "E19 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e19-bp-oral-pk-zoledronate-renal",
@@ -2888,7 +2970,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Estrogen Replacement in Osteoporosis (OPG & WHI)",
-      "condition_overview": "Estrogens increase osteoblast OPG to reduce hip/spine fractures, but are not 1st-line due to lower efficacy than bisphosphonates and VTE, stroke, and breast cancer risks."
+      "condition_overview": "Estrogens increase osteoblast OPG to reduce hip/spine fractures, but are not 1st-line due to lower efficacy than bisphosphonates and VTE, stroke, and breast cancer risks.",
+      "about_images": [
+        {
+          "image": "assets/display/e19-xlec-osteoblast-rankl-osteoclast-20514739b271c77d.webp",
+          "caption": "Estrogen raises osteoblast OPG to neutralize RANKL and curb osteoclast resorption",
+          "source": "E19 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e19-raloxifene-serm-profile",
@@ -2937,7 +3026,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Raloxifene (SERM) in Osteoporosis & Breast Cancer Prevention",
-      "condition_overview": "Raloxifene reduces spinal fractures and prevents breast cancer in high-risk postmenopausal women, but does not reduce hip fractures, increases VTE risk, and causes hot flashes."
+      "condition_overview": "Raloxifene reduces spinal fractures and prevents breast cancer in high-risk postmenopausal women, but does not reduce hip fractures, increases VTE risk, and causes hot flashes.",
+      "about_images": [
+        {
+          "image": "assets/display/e19-bmd-therapy-curves-941542462e5f9b68.webp",
+          "caption": "Antiresorptive BMD response profile across osteoporosis therapies",
+          "source": "E19 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e19-salmon-calcitonin-analgesic",
@@ -2994,7 +3090,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Synthetic Salmon Calcitonin",
-      "condition_overview": "Intranasal/parenteral salmon calcitonin (longer t₁/₂) inhibits osteoclasts; lower efficacy than other osteoporosis therapies, but very safe with analgesic effects on bone pain."
+      "condition_overview": "Intranasal/parenteral salmon calcitonin (longer t₁/₂) inhibits osteoclasts; lower efficacy than other osteoporosis therapies, but very safe with analgesic effects on bone pain.",
+      "about_images": [
+        {
+          "image": "assets/display/e14-pth-calcitonin-curve-5441b679407ca7dc.webp",
+          "caption": "Calcitonin physiologic counter-regulation of serum calcium and osteoclasts",
+          "source": "E14 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e19-teriparatide-abaloparatide-2yr",
@@ -3168,7 +3271,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Paget Disease of Bone — Bisphosphonate Therapy",
-      "condition_overview": "Focal disorganized remodeling with marked ↑alkaline phosphatase; treated with short-course zoledronic acid, risedronate, or alendronate (years of remission); denosumab is not used."
+      "condition_overview": "Focal disorganized remodeling with marked ↑alkaline phosphatase; treated with short-course zoledronic acid, risedronate, or alendronate (years of remission); denosumab is not used.",
+      "about_images": [
+        {
+          "image": "assets/display/e19-bisphosphonate-fpps-3865e7374b704fc0.webp",
+          "caption": "Potent nitrogen-containing bisphosphonates suppress excessive osteoclast turnover in Paget disease",
+          "source": "E19 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e15-xlec-follicular-cell-storm-sites",

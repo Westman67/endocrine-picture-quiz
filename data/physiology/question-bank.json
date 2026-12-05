@@ -5687,7 +5687,14 @@
       "case_context": null,
       "condition_name": "Gut-Brain Appetite Hormones & GLP-1 Agonists",
       "condition_overview": "Because GLP-1 stimulates insulin secretion in a glucose-dependent manner, GLP-1 receptor agonists carry a low intrinsic risk of hypoglycemia when used alone, unlike sulfonylureas or exogenous insulin.",
-      "exam_block": "quiz2"
+      "exam_block": "quiz2",
+      "about_images": [
+        {
+          "image": "assets/display/ex11-leptin-arcuate-9032b2e18f0e5069.webp",
+          "caption": "Hypothalamic arcuate appetite circuit integrating peripheral gut peptides",
+          "source": "EX.11 RxBrick"
+        }
+      ]
     },
     {
       "question_id": "q-e7-osmolar-vs-hemodynamic-avp",
@@ -10977,7 +10984,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Calcitonin & Parafollicular C Cells",
-      "condition_overview": "Parafollicular (C) cells secrete calcitonin, which inhibits osteoclasts, slightly decreases renal Ca²⁺ reabsorption, and diagnoses medullary thyroid cancer."
+      "condition_overview": "Parafollicular (C) cells secrete calcitonin, which inhibits osteoclasts, slightly decreases renal Ca²⁺ reabsorption, and diagnoses medullary thyroid cancer.",
+      "about_images": [
+        {
+          "image": "assets/display/e18-medullary-thyroid-carcinoma-74162b7d69746be5.webp",
+          "caption": "Parafollicular C-cell neoplasm (medullary thyroid carcinoma) secreting calcitonin",
+          "source": "E18 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e10-tbg-pregnancy-free-t4",
@@ -11212,7 +11226,7 @@
         "Graves disease in remission"
       ],
       "correct_index": 2,
-      "explanation": "Step 1. Severe acute illness, sepsis, major surgery, burns, or malnutrition frequently causes transient non-thyroidal alterations in circulating thyroid hormone levels. Step 2. Euthyroid sick syndrome characteristically presents with low total and free T₃ alongside low-to-normal T₄ and TSH without intrinsic thyroid pathology.",
+      "explanation": "Step 1. Severe acute illness, sepsis, major surgery, burns, or starvation frequently alter thyroid function tests even when the thyroid gland itself is structurally normal (euthyroid sick / non-thyroidal illness syndrome). Step 2. How this happens mechanistically: inflammatory cytokines and stress downregulate outer-ring D₁/D₂ deiodinases while upregulating inner-ring D₃ deiodinase, shunting T₄ away from active T₃ toward biologically inactive reverse T₃ (rT₃) as an adaptive energy-conserving response. Step 3. The classic pattern is low T₃, elevated rT₃, and normal-to-low TSH/T₄, which resolves spontaneously upon recovery without levothyroxine therapy.",
       "choice_rationales": [
         "Hashimoto thyroiditis is a primary thyroid disorder that produces an elevated TSH rather than isolated low T₃ with normal TSH.",
         "A TSH-secreting pituitary adenoma elevates TSH along with T₃ and T₄ rather than lowering T₃.",
@@ -11238,7 +11252,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Euthyroid Sick Syndrome",
-      "condition_overview": "Severe critical illness, sepsis, trauma, or malnutrition transiently lowers total and free T₃ with normal-to-low T₄ and TSH in the absence of intrinsic thyroid disease."
+      "condition_overview": "Severe critical illness, sepsis, trauma, or malnutrition transiently lowers total and free T₃ with normal-to-low T₄ and TSH in the absence of intrinsic thyroid disease.",
+      "about_images": [
+        {
+          "image": "assets/display/e10-t4-t3-rt3-4c8693fb38bb992a.webp",
+          "caption": "Outer-ring (D₁/D₂ → T₃) vs. inner-ring (D₃ → inactive rT₃) deiodination",
+          "source": "E10 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e10-secondary-hypothyroidism-tft",
@@ -11261,7 +11282,7 @@
         "Circulating thyroxine-binding globulin"
       ],
       "correct_index": 1,
-      "explanation": "Step 1. Screening with TSH and free T₄ distinguishes primary thyroid failure from central axis disease. In primary hypothyroidism, loss of T₄ feedback causes pituitary TSH to rise markedly. Step 2. Low free T₄ paired with a low TSH indicates secondary (central) hypothyroidism caused by pituitary or hypothalamic dysfunction.",
+      "explanation": "Step 1. Measuring serum TSH together with free T₄ localizes thyroid failure to either the thyroid gland itself or the hypothalamic–pituitary axis. Step 2. Why patterns diverge: in primary hypothyroidism, a failing thyroid produces low free T₄, removing negative feedback on an intact pituitary so TSH climbs markedly; in secondary (central) hypothyroidism, pituitary thyrotroph damage prevents TSH secretion, producing low free T₄ paired with a low or inappropriately normal TSH. Step 3. Because TSH cannot respond appropriately in central hypothyroidism, replacement therapy must be monitored with free T₄ rather than TSH.",
       "choice_rationales": [
         "A defect in thyroid follicular iodide trapping causes primary hypothyroidism, which would elevate TSH via loss of negative feedback.",
         "Correct. Low free T₄ accompanied by a low TSH localizes the defect to the anterior pituitary or hypothalamus (secondary hypothyroidism).",
@@ -11291,7 +11312,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Primary vs. Secondary Hypothyroidism Labs",
-      "condition_overview": "TSH and free T₄ are the standard screening panel: primary hypothyroidism shows high TSH and low fT₄, whereas secondary hypothyroidism shows low TSH and low fT₄."
+      "condition_overview": "TSH and free T₄ are the standard screening panel: primary hypothyroidism shows high TSH and low fT₄, whereas secondary hypothyroidism shows low TSH and low fT₄.",
+      "about_images": [
+        {
+          "image": "assets/display/e10-thyroid-cell-action-a022e1b75d15f41b.webp",
+          "caption": "Thyroid hormone synthesis and HPT negative-feedback axis",
+          "source": "E10 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e13-dorsal-pancreatic-bud-agenesis",
@@ -11959,7 +11987,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Plasma Calcium Fractions & pH Dependence",
-      "condition_overview": "Plasma calcium is ~50% free ionized, ~40% protein-bound, and ~10% ultrafiltrable bound; acidosis (↓pH) shifts binding left to raise ionized Ca²⁺."
+      "condition_overview": "Plasma calcium is ~50% free ionized, ~40% protein-bound, and ~10% ultrafiltrable bound; acidosis (↓pH) shifts binding left to raise ionized Ca²⁺.",
+      "about_images": [
+        {
+          "image": "assets/display/ex7-acidemia-alkalemia-ca-852cec5cb622f3b2.webp",
+          "caption": "Effect of acidemia vs. alkalemia on albumin-bound and free ionized Ca²⁺",
+          "source": "EX.7 RxBrick"
+        }
+      ]
     },
     {
       "question_id": "q-e14-procalcitonin-bacterial",
@@ -12031,7 +12066,7 @@
         "Suppression of hepatic 25-hydroxylase to increase free vitamin D₃"
       ],
       "correct_index": 1,
-      "explanation": "Step 1. Intestinal epithelial cells lack receptors for PTH, so PTH has no direct action on the gastrointestinal tract. Step 2. Instead, PTH stimulates renal 1α-hydroxylase to generate active 1,25(OH)₂D₃, which acts on intestinal brush-border and transport proteins to increase active Ca²⁺ and PO₄³⁻ absorption.",
+      "explanation": "Step 1. Intestinal epithelial cells do not express PTH receptors, so PTH cannot directly increase dietary calcium absorption across the gut wall. Step 2. How PTH raises intestinal Ca²⁺ absorption indirectly: PTH stimulates renal proximal-tubule 1α-hydroxylase to convert 25(OH)D into active 1,25(OH)₂D (calcitriol), which binds enterocyte nuclear vitamin D receptors (VDR) to induce apical TRPV6 calcium channels and cytosolic calbindin-D9k. Step 3. This renal vitamin D activation bridge explains why renal failure (loss of 1α-hydroxylase) causes impaired GI Ca²⁺ absorption and hypocalcemia despite high PTH.",
       "choice_rationales": [
         "There are no PTH receptors in the GI tract, so PTH cannot act directly on enterocytes.",
         "Correct. PTH enhances intestinal Ca²⁺ and PO₄³⁻ uptake indirectly by stimulating renal 1α-hydroxylase to synthesize active 1,25(OH)₂D₃.",
@@ -12061,7 +12096,19 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Indirect GI Action of PTH via Vitamin D₃",
-      "condition_overview": "The GI tract has no PTH receptors; PTH raises intestinal Ca²⁺ and PO₄³⁻ absorption indirectly by stimulating renal 1,25(OH)₂D₃ formation."
+      "condition_overview": "The GI tract has no PTH receptors; PTH raises intestinal Ca²⁺ and PO₄³⁻ absorption indirectly by stimulating renal 1,25(OH)₂D₃ formation.",
+      "about_images": [
+        {
+          "image": "assets/display/ex7-pth-actions-1bc3c534eae7ec56.webp",
+          "caption": "PTH multi-organ actions: direct bone/kidney effects and indirect calcitriol-mediated GI uptake",
+          "source": "EX.7 RxBrick"
+        },
+        {
+          "image": "assets/display/ex7-vitamin-d-activation-4fd396b644b75424.webp",
+          "caption": "Renal 1α-hydroxylase activation of vitamin D",
+          "source": "EX.7 RxBrick"
+        }
+      ]
     },
     {
       "question_id": "q-e14-pth-kidney-separation",
@@ -12118,7 +12165,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Renal Separation of Ca²⁺ and PO₄³⁻ by PTH",
-      "condition_overview": "PTH inhibits proximal tubular PO₄³⁻ reabsorption (90% → 60%), enhances distal tubular Ca²⁺ recovery (~5% of filtered load), and activates renal 1α-hydroxylase."
+      "condition_overview": "PTH inhibits proximal tubular PO₄³⁻ reabsorption (90% → 60%), enhances distal tubular Ca²⁺ recovery (~5% of filtered load), and activates renal 1α-hydroxylase.",
+      "about_images": [
+        {
+          "image": "assets/display/ex7-pth-actions-1bc3c534eae7ec56.webp",
+          "caption": "PTH renal separation: distal Ca²⁺ reabsorption paired with proximal PO₄³⁻ excretion",
+          "source": "EX.7 RxBrick"
+        }
+      ]
     },
     {
       "question_id": "q-e14-vitamin-d3-vs-d2",
@@ -12167,7 +12221,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Vitamin D₃ vs. D₂ Synthesis & Transport",
-      "condition_overview": "Skin D₃ → hepatic 25(OH)D₃ (major circulating form) → renal 1,25(OH)₂D₃ (10× most potent); D₃ has higher affinity for vitamin D–binding protein and a longer half-life than D₂."
+      "condition_overview": "Skin D₃ → hepatic 25(OH)D₃ (major circulating form) → renal 1,25(OH)₂D₃ (10× most potent); D₃ has higher affinity for vitamin D–binding protein and a longer half-life than D₂.",
+      "about_images": [
+        {
+          "image": "assets/display/ex7-vitamin-d-activation-4fd396b644b75424.webp",
+          "caption": "Hepatic 25-hydroxylation and renal 1α-hydroxylation of vitamin D",
+          "source": "EX.7 RxBrick"
+        }
+      ]
     },
     {
       "question_id": "q-e14-low-phosphate-activates-vitd",
@@ -12190,7 +12251,7 @@
         "Activation of parathyroid CaSR by low extracellular phosphate"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Normally, PTH is the primary activator of renal 1α-hydroxylase, whereas bone-derived FGF23 inhibits 1α-hydroxylase. Step 2. When serum phosphate falls, hypophosphatemia reduces FGF23 secretion, thereby lifting FGF23 inhibition on renal 1α-hydroxylase and boosting active 1,25(OH)₂D₃ synthesis even in the absence of PTH.",
+      "explanation": "Step 1. Normally, PTH activates renal proximal-tubule 1α-hydroxylase while bone-derived FGF23 inhibits it. Step 2. How hypophosphatemia overrides this: low serum phosphate directly stimulates renal 1α-hydroxylase and suppresses osteocyte FGF23 release, raising 1,25(OH)₂D (calcitriol) even when PTH is low or absent. Step 3. Elevated calcitriol then upregulates intestinal phosphate (and calcium) absorption to restore serum phosphate homeostasis.",
       "choice_rationales": [
         "Correct. Hypophosphatemia lowers FGF23 levels, removing FGF23-mediated inhibition of renal 1α-hydroxylase so active 1,25(OH)₂D₃ rises even without PTH.",
         "Calcitonin defends against hypercalcemia via osteoclasts and does not mediate hypophosphatemic 1α-hydroxylase activation.",
@@ -12216,7 +12277,19 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Hypophosphatemia & PTH-Independent Vitamin D Activation",
-      "condition_overview": "Low serum phosphate activates renal 1α-hydroxylase even without PTH by decreasing FGF23 levels and removing FGF23 inhibition."
+      "condition_overview": "Low serum phosphate activates renal 1α-hydroxylase even without PTH by decreasing FGF23 levels and removing FGF23 inhibition.",
+      "about_images": [
+        {
+          "image": "assets/display/ex7-vitamin-d-activation-4fd396b644b75424.webp",
+          "caption": "Regulation of renal 1α-hydroxylase by PTH, phosphate, and FGF23",
+          "source": "EX.7 RxBrick"
+        },
+        {
+          "image": "assets/display/e16-fgf23-kidney-gut-9a8d370885a37911.webp",
+          "caption": "FGF23 inhibitory axis on renal 1α-hydroxylase and phosphate reabsorption",
+          "source": "E16 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e14-pthrp-physiology-cancer",
@@ -12811,7 +12884,14 @@
       "review_status": "verified",
       "case_context": "",
       "condition_name": "Glucocorticoid Essentiality",
-      "condition_overview": "Cortisol is uniquely essential for survival (~24 hours without replacement) because it sustains hepatic gluconeogenesis and permissive stress hormone signaling."
+      "condition_overview": "Cortisol is uniquely essential for survival (~24 hours without replacement) because it sustains hepatic gluconeogenesis and permissive stress hormone signaling.",
+      "about_images": [
+        {
+          "image": "assets/display/e20-hormone-synergy-blood-glucose-4babd96e6ef9756a.webp",
+          "caption": "Cortisol permissive synergy sustaining counter-regulatory glycemic defense",
+          "source": "E20 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e20-post-exercise-repletion-partition",
@@ -12861,7 +12941,14 @@
       "review_status": "verified",
       "case_context": "",
       "condition_name": "Post-Exercise Fuel Repletion",
-      "condition_overview": "Recovery after endurance exercise pairs anabolic glycogen and IMCL restoration in muscle with catabolic mobilization from liver and adipose tissue."
+      "condition_overview": "Recovery after endurance exercise pairs anabolic glycogen and IMCL restoration in muscle with catabolic mobilization from liver and adipose tissue.",
+      "about_images": [
+        {
+          "image": "assets/display/e20-prolonged-exercise-rq-fuel-b4ace90db7decdb1.webp",
+          "caption": "Prolonged exercise glycogen depletion requiring post-exercise anabolic muscle repletion",
+          "source": "E20 Lecture RLS"
+        }
+      ]
     },
     {
       "question_id": "q-e16-xlec-fhh-casr-avoid-surgery",
@@ -13021,7 +13108,14 @@
       "review_status": "verified",
       "case_context": "",
       "condition_name": "Acromegaly-Induced Insulin Resistance",
-      "condition_overview": "Excess GH in acromegaly amplifies GH's physiologic lipolytic and insulin-antagonistic actions, causing secondary glucose intolerance."
+      "condition_overview": "Excess GH in acromegaly amplifies GH's physiologic lipolytic and insulin-antagonistic actions, causing secondary glucose intolerance.",
+      "about_images": [
+        {
+          "image": "assets/display/supp-fa-acromegaly-later-83b288eebf25fcbb.webp",
+          "caption": "3rd party (First Aid): Acromegaly secondary insulin resistance & systemic features",
+          "source": "First Aid Endocrinology"
+        }
+      ]
     },
     {
       "question_id": "q-e22-abdominal-mri-visceral-fat",
@@ -13548,7 +13642,14 @@
       ],
       "case_context": "",
       "condition_name": "Leptin Resistance in Human Obesity",
-      "condition_overview": "Leptin is secreted in proportion to adipose mass to inhibit hypothalamic NPY and raise SNS expenditure; common human obesity shows elevated leptin with leptin resistance."
+      "condition_overview": "Leptin is secreted in proportion to adipose mass to inhibit hypothalamic NPY and raise SNS expenditure; common human obesity shows elevated leptin with leptin resistance.",
+      "about_images": [
+        {
+          "image": "assets/display/ex11-leptin-arcuate-9032b2e18f0e5069.webp",
+          "caption": "Leptin signaling on hypothalamic arcuate POMC (+) and NPY/AgRP (−) neurons",
+          "source": "EX.11 RxBrick"
+        }
+      ]
     },
     {
       "question_id": "q-e22-ghrelin-gastric-bypass",
@@ -13594,7 +13695,14 @@
       ],
       "case_context": "",
       "condition_name": "Ghrelin & Short-Term Appetite Control",
-      "condition_overview": "Ghrelin is secreted by the stomach ~30 minutes before meals to initiate hunger (and stimulate GH release) and is reduced after successful gastric bypass."
+      "condition_overview": "Ghrelin is secreted by the stomach ~30 minutes before meals to initiate hunger (and stimulate GH release) and is reduced after successful gastric bypass.",
+      "about_images": [
+        {
+          "image": "assets/display/ex11-leptin-arcuate-9032b2e18f0e5069.webp",
+          "caption": "Peripheral appetite signals converging on the hypothalamic arcuate nucleus",
+          "source": "EX.11 RxBrick"
+        }
+      ]
     },
     {
       "question_id": "q-e20-digestive-phase-glut-storage",
@@ -13796,7 +13904,14 @@
       "review_status": "verified",
       "case_context": "",
       "condition_name": "Small-Intestinal PYY Satiety",
-      "condition_overview": "Small-intestinal PYY signals postprandial satiety, counterbalancing pre-meal gastric ghrelin and central orexigenic peptides."
+      "condition_overview": "Small-intestinal PYY signals postprandial satiety, counterbalancing pre-meal gastric ghrelin and central orexigenic peptides.",
+      "about_images": [
+        {
+          "image": "assets/display/ex11-leptin-arcuate-9032b2e18f0e5069.webp",
+          "caption": "Satiety peptides signaling to hypothalamic appetite circuits",
+          "source": "EX.11 RxBrick"
+        }
+      ]
     },
     {
       "question_id": "q-e22-adiponectin-leptin-inverse-obesity",
