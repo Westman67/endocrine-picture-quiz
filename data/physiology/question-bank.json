@@ -11044,7 +11044,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Thyroxine-Binding Globulin (TBG) Alterations",
-      "condition_overview": "Estrogen/pregnancy raise TBG (high total T₄/T₃, normal fT₄/fT₃); nephrotic syndrome, chronic hepatitis, and steroids lower TBG while generally preserving normal free hormone levels."
+      "condition_overview": "Estrogen/pregnancy raise TBG (high total T₄/T₃, normal fT₄/fT₃); nephrotic syndrome, chronic hepatitis, and steroids lower TBG while generally preserving normal free hormone levels.",
+      "about_images": [
+        {
+          "image": "assets/display/teach-tbg-response-269dcde0f0a53a47.webp",
+          "caption": "TBG elevation raising total T₄ while free T₄ stays normal",
+          "source": "Endo Pictures · E10"
+        }
+      ]
     },
     {
       "question_id": "q-e10-pregnancy-hcg-fetal-thyroid",
@@ -11097,7 +11104,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Thyroid Physiology in Pregnancy",
-      "condition_overview": "Thyroid hormone production rises ~50% in pregnancy; first-trimester hCG stimulates TSH receptors, and maternal hormone supports fetal neurodevelopment until fetal thyroid onset at 16–20 weeks."
+      "condition_overview": "Thyroid hormone production rises ~50% in pregnancy; first-trimester hCG stimulates TSH receptors, and maternal hormone supports fetal neurodevelopment until fetal thyroid onset at 16–20 weeks.",
+      "about_images": [
+        {
+          "image": "assets/display/teach-preg-thyroid-d794c4393c8ea1ed.webp",
+          "caption": "First-trimester hCG thyrotropic effect & maternal thyroid hormone curves",
+          "source": "Endo Pictures · E10"
+        }
+      ]
     },
     {
       "question_id": "q-e10-hpt-axis-ts-ratio",
@@ -11150,7 +11164,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "HPT Axis & Follicular Iodide Trapping",
-      "condition_overview": "Pituitary TSH stimulates follicular iodide trapping to maintain a 30:1 thyroid-to-serum iodide ratio; hypophysectomy lowers it while TSH excess increases it."
+      "condition_overview": "Pituitary TSH stimulates follicular iodide trapping to maintain a 30:1 thyroid-to-serum iodide ratio; hypophysectomy lowers it while TSH excess increases it.",
+      "about_images": [
+        {
+          "image": "assets/display/teach-hpt-axis-72ae102dc05db754.webp",
+          "caption": "Hypothalamic–pituitary–thyroid (HPT) axis regulation and negative feedback",
+          "source": "Endo Pictures · E10"
+        }
+      ]
     },
     {
       "question_id": "q-e10-metabolic-lipids-muscle",
@@ -11203,7 +11224,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Metabolic Actions of Thyroid Hormone",
-      "condition_overview": "Thyroid hormone increases BMR, O₂ consumption, and mitochondrial activity; T₃ excess lowers serum cholesterol/triglycerides and drives net skeletal muscle catabolism."
+      "condition_overview": "Thyroid hormone increases BMR, O₂ consumption, and mitochondrial activity; T₃ excess lowers serum cholesterol/triglycerides and drives net skeletal muscle catabolism.",
+      "about_images": [
+        {
+          "image": "assets/display/teach-thyroid-effects-77434c3c108eeae4.webp",
+          "caption": "Systemic metabolic, lipid, and cardiovascular actions of thyroid hormone",
+          "source": "Endo Pictures · E10"
+        }
+      ]
     },
     {
       "question_id": "q-e10-euthyroid-sick-syndrome",
@@ -11315,9 +11343,9 @@
       "condition_overview": "TSH and free T₄ are the standard screening panel: primary hypothyroidism shows high TSH and low fT₄, whereas secondary hypothyroidism shows low TSH and low fT₄.",
       "about_images": [
         {
-          "image": "assets/originals/a022e1b75d15f41b.png",
-          "caption": "Thyroid hormone synthesis and HPT negative-feedback axis",
-          "source": "E10 Lecture RLS"
+          "image": "assets/display/teach-thyroid-lab-patterns-4b3026da8b6d5bba.webp",
+          "caption": "Primary vs. secondary thyroid function laboratory patterns",
+          "source": "Endo Pictures · E10"
         }
       ]
     },
@@ -11990,9 +12018,9 @@
       "condition_overview": "Plasma calcium is ~50% free ionized, ~40% protein-bound, and ~10% ultrafiltrable bound; acidosis (↓pH) shifts binding left to raise ionized Ca²⁺.",
       "about_images": [
         {
-          "image": "assets/originals/e264425d6e319602.png",
-          "caption": "Effect of acidemia vs. alkalemia on albumin-bound and free ionized Ca²⁺",
-          "source": "EX.7 RxBrick"
+          "image": "assets/display/teach-protein-bound-ca-7bae35d5cc54b499.webp",
+          "caption": "Albumin binding & pH effects on free ionized vs. total serum calcium",
+          "source": "Endo Pictures · E16"
         }
       ]
     },
@@ -12099,14 +12127,9 @@
       "condition_overview": "The GI tract has no PTH receptors; PTH raises intestinal Ca²⁺ and PO₄³⁻ absorption indirectly by stimulating renal 1,25(OH)₂D₃ formation.",
       "about_images": [
         {
-          "image": "assets/originals/36ac59ab257a2389.png",
-          "caption": "PTH multi-organ actions: direct bone/kidney effects and indirect calcitriol-mediated GI uptake",
-          "source": "EX.7 RxBrick"
-        },
-        {
-          "image": "assets/originals/d76d013415119979.png",
-          "caption": "Renal 1α-hydroxylase activation of vitamin D",
-          "source": "EX.7 RxBrick"
+          "image": "assets/display/teach-pth-vitd-actions-b62256b64ad82e04.webp",
+          "caption": "Coordinated PTH and calcitriol (1,25(OH)₂D) actions across kidney, bone, and gut",
+          "source": "Endo Pictures · E14/E19"
         }
       ]
     },
@@ -12168,9 +12191,9 @@
       "condition_overview": "PTH inhibits proximal tubular PO₄³⁻ reabsorption (90% → 60%), enhances distal tubular Ca²⁺ recovery (~5% of filtered load), and activates renal 1α-hydroxylase.",
       "about_images": [
         {
-          "image": "assets/originals/36ac59ab257a2389.png",
-          "caption": "PTH renal separation: distal Ca²⁺ reabsorption paired with proximal PO₄³⁻ excretion",
-          "source": "EX.7 RxBrick"
+          "image": "assets/display/teach-pth-calcitonin-table-4b35afac10c82558.webp",
+          "caption": "Summary comparison of PTH and calcitonin organ effects",
+          "source": "Endo Pictures · E14/E19"
         }
       ]
     },
@@ -12224,9 +12247,9 @@
       "condition_overview": "Skin D₃ → hepatic 25(OH)D₃ (major circulating form) → renal 1,25(OH)₂D₃ (10× most potent); D₃ has higher affinity for vitamin D–binding protein and a longer half-life than D₂.",
       "about_images": [
         {
-          "image": "assets/originals/d76d013415119979.png",
-          "caption": "Hepatic 25-hydroxylation and renal 1α-hydroxylation of vitamin D",
-          "source": "EX.7 RxBrick"
+          "image": "assets/display/teach-pth-vitd-actions-b62256b64ad82e04.webp",
+          "caption": "Coordinated PTH and calcitriol (1,25(OH)₂D) actions across kidney, bone, and gut",
+          "source": "Endo Pictures · E14/E19"
         }
       ]
     },
@@ -12627,9 +12650,9 @@
       "condition_overview": "Hepatic ketogenesis from adipose free fatty acids allows the brain to reduce glucose reliance during prolonged fasting, preserving vital body protein.",
       "about_images": [
         {
-          "image": "assets/originals/503c0e8a9e0ed10a.png",
-          "caption": "Fasting-phase inter-organ metabolism & hepatic ketogenesis",
-          "source": "E20 Lecture RLS"
+          "image": "assets/display/teach-ketone-metab-aece208bb65963fb.webp",
+          "caption": "Hepatic ketogenesis from mobilized fatty acids sparing protein during prolonged fasting",
+          "source": "Endo Pictures · E20"
         }
       ]
     },
@@ -12792,7 +12815,14 @@
       "review_status": "verified",
       "case_context": "",
       "condition_name": "Epinephrine vs. Glucagon Target Specificity",
-      "condition_overview": "Glucagon defends systemic glycemia primarily at the liver, whereas epinephrine coordinates muscle glycogenolysis, adipose lipolysis, and cardiovascular fuel delivery."
+      "condition_overview": "Glucagon defends systemic glycemia primarily at the liver, whereas epinephrine coordinates muscle glycogenolysis, adipose lipolysis, and cardiovascular fuel delivery.",
+      "about_images": [
+        {
+          "image": "assets/display/teach-insulin-counterreg-feef0a3c8db3d638.webp",
+          "caption": "Balance of insulin and counter-regulatory hormones across fed/fasting/exercise states",
+          "source": "Endo Pictures · E20"
+        }
+      ]
     },
     {
       "question_id": "q-e20-pre-exercise-glucose-lipolysis-block",
@@ -12951,9 +12981,9 @@
       "condition_overview": "Recovery after endurance exercise pairs anabolic glycogen and IMCL restoration in muscle with catabolic mobilization from liver and adipose tissue.",
       "about_images": [
         {
-          "image": "assets/originals/b4ace90db7decdb1.png",
-          "caption": "Prolonged exercise glycogen depletion requiring post-exercise anabolic muscle repletion",
-          "source": "E20 Lecture RLS"
+          "image": "assets/display/teach-insulin-counterreg-feef0a3c8db3d638.webp",
+          "caption": "Balance of insulin and counter-regulatory hormones across fed/fasting/exercise states",
+          "source": "Endo Pictures · E20"
         }
       ]
     },
@@ -13008,9 +13038,9 @@
       "condition_overview": "Inactivating CaSR mutations (FHH) mimic mild primary HPT biochemically but show FeCa < 0.01 and require reassurance rather than parathyroidectomy.",
       "about_images": [
         {
-          "image": "assets/originals/ad829aabab71c08e.png",
-          "caption": "PTH vs. Ca²⁺ diagnostic quadrants (FHH vs. primary HPT)",
-          "source": "E16 Lecture RLS"
+          "image": "assets/display/teach-ca-pth-plot-e520c55d9bb32815.webp",
+          "caption": "Diagnostic serum Ca²⁺ vs. PTH quadrants across hypercalcemic disorders",
+          "source": "Endo Pictures · E16/E17"
         }
       ]
     },
@@ -14018,14 +14048,14 @@
       "condition_overview": "Acute alkalemia increases Ca²⁺ binding to albumin, lowering physiologically active ionized Ca²⁺ and provoking tetany despite normal total calcium.",
       "about_images": [
         {
-          "image": "assets/originals/e264425d6e319602.png",
-          "caption": "Acidemia vs. alkalemia shift in albumin-bound and ionized Ca²⁺",
-          "source": "EX.7 RxBrick"
+          "image": "assets/display/teach-protein-bound-ca-7bae35d5cc54b499.webp",
+          "caption": "Albumin binding & pH effects on free ionized vs. total serum calcium",
+          "source": "Endo Pictures · E16"
         },
         {
-          "image": "assets/originals/5441b679407ca7dc.png",
-          "caption": "Hormonal PTH vs. calcitonin response curves across serum Ca²⁺",
-          "source": "E14 Lecture RLS"
+          "image": "assets/display/teach-pth-calcitonin-table-4b35afac10c82558.webp",
+          "caption": "Summary comparison of PTH and calcitonin organ effects",
+          "source": "Endo Pictures · E14/E19"
         }
       ]
     },

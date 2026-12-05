@@ -527,7 +527,14 @@
       "case_context": null,
       "condition_name": "Iatrogenic HPA Axis Suppression",
       "condition_overview": "Remember that non-oral steroids (inhaled, intra-articular, topical) and megestrol acetate can all suppress the HPA axis; abrupt withdrawal without a taper risks adrenal crisis.",
-      "exam_block": "quiz2"
+      "exam_block": "quiz2",
+      "about_images": [
+        {
+          "image": "assets/display/teach-cortisol-reg-3375428708bea742.webp",
+          "caption": "HPA axis cortisol regulation and exogenous steroid feedback suppression",
+          "source": "Endo Pictures · E20"
+        }
+      ]
     },
     {
       "question_id": "q-ex10-estrogen-tbg-and-checkpoint",
@@ -576,7 +583,14 @@
       "case_context": null,
       "condition_name": "Transport Protein Interference & Checkpoint Endocrinopathies",
       "condition_overview": "Because women taking oral estrogens or during pregnancy have higher TBG, patients with preexisting hypothyroidism who cannot up-regulate endogenous T₄ often require an upward adjustment of their levothyroxine dose.",
-      "exam_block": "quiz2"
+      "exam_block": "quiz2",
+      "about_images": [
+        {
+          "image": "assets/display/teach-tbg-response-269dcde0f0a53a47.webp",
+          "caption": "TBG elevation raising total T₄ while free T₄ stays normal",
+          "source": "Endo Pictures · E10"
+        }
+      ]
     },
     {
       "question_id": "q-e6-degarelix-vs-leuprolide",
@@ -1740,9 +1754,9 @@
       "condition_overview": "End-stage severe hypothyroidism (coma, hypothermia, hypoventilation); treat with supportive care, an IV T₄ loading dose, and IV corticosteroids for possible adrenal insufficiency.",
       "about_images": [
         {
-          "image": "assets/originals/a022e1b75d15f41b.png",
-          "caption": "Intracellular T₄→T₃ nuclear TR/RXR mechanism restored by IV levothyroxine",
-          "source": "E10 Lecture RLS"
+          "image": "assets/display/teach-hypo-body-systems-c104994dc7f8cab4.webp",
+          "caption": "Multi-organ clinical manifestations of severe hypothyroidism / myxedema",
+          "source": "Endo Pictures · E10"
         }
       ]
     },
@@ -2922,9 +2936,9 @@
       "condition_overview": "Denosumab is a parenteral anti-RANKL monoclonal antibody reducing spine and hip fractures; it is the agent of choice when GFR < 30 mL/min (where bisphosphonates are contraindicated).",
       "about_images": [
         {
-          "image": "assets/originals/20514739b271c77d.png",
-          "caption": "Osteoblast RANKL–RANK osteoclast differentiation blocked by denosumab",
-          "source": "E19 Lecture RLS"
+          "image": "assets/display/teach-rankl-signaling-81b12457dde83299.webp",
+          "caption": "Osteoblast RANKL/OPG control of osteoclast differentiation",
+          "source": "Endo Pictures · E19"
         }
       ]
     },
@@ -2978,9 +2992,9 @@
       "condition_overview": "Estrogens increase osteoblast OPG to reduce hip/spine fractures, but are not 1st-line due to lower efficacy than bisphosphonates and VTE, stroke, and breast cancer risks.",
       "about_images": [
         {
-          "image": "assets/originals/20514739b271c77d.png",
-          "caption": "Estrogen raises osteoblast OPG to neutralize RANKL and curb osteoclast resorption",
-          "source": "E19 Lecture RLS"
+          "image": "assets/display/teach-rankl-signaling-81b12457dde83299.webp",
+          "caption": "Osteoblast RANKL/OPG control of osteoclast differentiation",
+          "source": "Endo Pictures · E19"
         }
       ]
     },

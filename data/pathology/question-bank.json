@@ -2364,7 +2364,14 @@
       "case_context": null,
       "condition_name": "Primary vs. Secondary Adrenal Insufficiency",
       "condition_overview": "Autoimmune adrenalitis is the most common cause of primary adrenal insufficiency in developed countries (tuberculosis worldwide); treatment requires both glucocorticoid (hydrocortisone) and mineralocorticoid (fludrocortisone) replacement.",
-      "exam_block": "quiz2"
+      "exam_block": "quiz2",
+      "about_images": [
+        {
+          "image": "assets/display/teach-cortisol-reg-3375428708bea742.webp",
+          "caption": "HPA axis cortisol regulation and exogenous steroid feedback suppression",
+          "source": "Endo Pictures · E20"
+        }
+      ]
     },
     {
       "question_id": "q-ex8-pheochromocytoma-alpha-first",
@@ -2413,7 +2420,14 @@
       "case_context": null,
       "condition_name": "Pheochromocytoma Preoperative Blockade",
       "condition_overview": "Classic screening uses plasma free metanephrines or 24-hour urinary fractionated metanephrines. Remember to evaluate for familial syndromes (MEN 2A/2B, VHL, NF1) in young or bilateral cases.",
-      "exam_block": "quiz2"
+      "exam_block": "quiz2",
+      "about_images": [
+        {
+          "image": "assets/display/teach-pheo-diagram-a8fa9df19b758a8a.webp",
+          "caption": "Pheochromocytoma catecholamine excess & α-before-β blockade physiology",
+          "source": "Endo Pictures · E17/E18"
+        }
+      ]
     },
     {
       "question_id": "q-ex9-men-syndromes-comparison",
@@ -2465,14 +2479,9 @@
       "exam_block": "quiz2",
       "about_images": [
         {
-          "image": "assets/originals/3d87170da027ae8e.png",
-          "caption": "MEN1 multiglandular parathyroid hyperplasia",
-          "source": "E17 Lecture RLS"
-        },
-        {
-          "image": "assets/originals/74162b7d69746be5.png",
-          "caption": "MEN2 medullary thyroid carcinoma with amyloid stroma",
-          "source": "E18 Lecture RLS"
+          "image": "assets/display/teach-men-venn-06a43af3e0b3c711.webp",
+          "caption": "MEN1 vs. MEN2A vs. MEN2B tumor spectrum comparison",
+          "source": "Endo Pictures · E17/E18"
         }
       ]
     },
@@ -2526,9 +2535,9 @@
       "exam_block": "quiz2",
       "about_images": [
         {
-          "image": "assets/originals/74162b7d69746be5.png",
-          "caption": "Medullary thyroid carcinoma histology (neuroendocrine nests & amyloid)",
-          "source": "E18 Lecture RLS"
+          "image": "assets/display/teach-pheo-diagram-a8fa9df19b758a8a.webp",
+          "caption": "Pheochromocytoma catecholamine excess & α-before-β blockade physiology",
+          "source": "Endo Pictures · E17/E18"
         }
       ]
     },
@@ -3672,9 +3681,9 @@
       "condition_overview": "Acute iodine overload transiently inhibits hormone synthesis/release (Wolff–Chaikoff; used with Lugol's iodine and KI tablets), whereas iodine-induced hyperthyroidism in autonomous nodules is Jod-Basedow.",
       "about_images": [
         {
-          "image": "assets/display/teach-iodine-load-179300c5d1f828c4.webp",
-          "caption": "Iodine load effects on thyroid function (Wolff-Chaikoff vs. Jod-Basedow)",
-          "source": "Endo Pictures · E15"
+          "image": "assets/display/teach-jod-basedow-326bfd12f6f0d7cc.webp",
+          "caption": "Jod-Basedow iodine-induced hyperthyroidism vs. Wolff-Chaikoff block",
+          "source": "Endo Pictures · E12"
         }
       ]
     },
@@ -5627,9 +5636,9 @@
       "condition_overview": "Germline RET-mutated medullary thyroid carcinoma requires preoperative pheochromocytoma screening before thyroidectomy.",
       "about_images": [
         {
-          "image": "assets/originals/74162b7d69746be5.png",
-          "caption": "Medullary thyroid carcinoma histology (neuroendocrine nests & amyloid)",
-          "source": "E18 Lecture RLS"
+          "image": "assets/display/teach-pheo-diagram-a8fa9df19b758a8a.webp",
+          "caption": "Pheochromocytoma catecholamine excess & α-before-β blockade physiology",
+          "source": "Endo Pictures · E17/E18"
         }
       ]
     },
@@ -5680,14 +5689,9 @@
       "condition_overview": "MEN1 pairs pituitary and pancreatic endocrine tumors with four-gland parathyroid hyperplasia rather than a solitary sporadic adenoma.",
       "about_images": [
         {
-          "image": "assets/originals/32eb4b82693e167a.png",
-          "caption": "Multiglandular parathyroid hyperplasia (MEN1 pattern)",
-          "source": "E17 Lecture RLS"
-        },
-        {
-          "image": "assets/originals/34536ac6570d159d.png",
-          "caption": "Sporadic parathyroid adenoma with compressed normal rim",
-          "source": "E17 Lecture RLS"
+          "image": "assets/display/teach-men1-organs-71ecbefc2a51c825.webp",
+          "caption": "MEN1 tumor distribution (Parathyroid, Pituitary, Pancreas)",
+          "source": "Endo Pictures · E17"
         }
       ]
     },
@@ -5738,14 +5742,14 @@
       "condition_overview": "MEN1 (menin) = 3Ps; MEN2A (RET) = MTC + pheo + parathyroid; MEN2B (RET) = MTC + pheo + marfanoid habitus + mucosal neuromas.",
       "about_images": [
         {
-          "image": "assets/originals/3d87170da027ae8e.png",
-          "caption": "MEN1 multiglandular parathyroid hyperplasia specimen",
-          "source": "E17 Lecture RLS"
+          "image": "assets/display/teach-men-venn-06a43af3e0b3c711.webp",
+          "caption": "MEN1 vs. MEN2A vs. MEN2B tumor spectrum comparison",
+          "source": "Endo Pictures · E17/E18"
         },
         {
-          "image": "assets/originals/74162b7d69746be5.png",
-          "caption": "MEN2-associated medullary thyroid carcinoma histology",
-          "source": "E18 Lecture RLS"
+          "image": "assets/display/teach-men2b-neuromas-ccb4bda32ffb8fcd.webp",
+          "caption": "MEN2B lip and tongue mucosal neuromas",
+          "source": "Endo Pictures · E18"
         }
       ]
     }
