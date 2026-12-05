@@ -785,12 +785,12 @@ function wireImage(q,reveal){
 function choiceImages(q,k){
  const pics=q.choice_images?.[k];
  if(!pics?.length)return '';
- return `<div class="choice-images">${pics.map(({image,caption,source})=>`<figure class="choice-image"><a href="${esc(image)}" target="_blank" rel="noopener" title="Open full size"><img src="${esc(image)}" alt="${esc(caption)}" loading="lazy" onerror="this.closest('figure').hidden=true"></a><figcaption>${esc(caption)}<span class="fine"> · ${esc(source)}</span></figcaption></figure>`).join('')}</div>`;
+ return `<div class="choice-images">${pics.map(({image:figure,slide_image,caption,source},_,__,image=slide_image||figure)=>`<figure class="choice-image"><a href="${esc(image)}" target="_blank" rel="noopener" title="Open full size"><img src="${esc(image)}" alt="${esc(caption)}" loading="lazy" onerror="this.closest('figure').hidden=true"></a><figcaption>${esc(caption)}<span class="fine"> · ${esc(source)}</span></figcaption></figure>`).join('')}</div>`;
 }
 function aboutImages(q){
  const pics=q.about_images;
  if(!pics?.length)return '';
- return `<div class="choice-images">${pics.map(({image,caption,source})=>`<figure class="choice-image"><a href="${esc(image)}" target="_blank" rel="noopener" title="Open full size"><img src="${esc(image)}" alt="${esc(caption)}" loading="lazy" onerror="this.closest('figure').hidden=true"></a><figcaption>${esc(caption)}<span class="fine"> · ${esc(source)}</span></figcaption></figure>`).join('')}</div>`;
+ return `<div class="choice-images">${pics.map(({image:figure,slide_image,caption,source},_,__,image=slide_image||figure)=>`<figure class="choice-image"><a href="${esc(image)}" target="_blank" rel="noopener" title="Open full size"><img src="${esc(image)}" alt="${esc(caption)}" loading="lazy" onerror="this.closest('figure').hidden=true"></a><figcaption>${esc(caption)}<span class="fine"> · ${esc(source)}</span></figcaption></figure>`).join('')}</div>`;
 }
 function distractorCompareMarkup(q,it){
  if(!q.image||q.visual_kind==='table')return '';
@@ -816,7 +816,7 @@ function distractorCompareMarkup(q,it){
                 <figcaption><strong>Question image</strong> · ${esc(q.options[q.correct_index])}</figcaption>
             </figure>
             <figure class="compare-pane" id="compare-target">
-                <img src="${esc(firstPic.image)}" alt="${esc(firstPic.caption||q.options[preferred.k])}" fetchpriority="low" loading="lazy">
+                <img src="${esc(firstPic.slide_image||firstPic.image)}" alt="${esc(firstPic.caption||q.options[preferred.k])}" fetchpriority="low" loading="lazy">
                 <figcaption><strong>${esc(q.options[preferred.k])}</strong>${firstPic.caption?` · ${esc(firstPic.caption)}`:''}</figcaption>
             </figure>
         </div>
@@ -938,7 +938,7 @@ function quiz(){screen='quiz';const s=p.session;if(!s?.items.length)return home(
         const pic=q.choice_images?.[k]?.[0];
         const target=$('#compare-target');
         if(!pic||!target)return;
-        target.querySelector('img').src=pic.image;
+        target.querySelector('img').src=pic.slide_image||pic.image;
         target.querySelector('img').alt=pic.caption||q.options[k];
         target.querySelector('figcaption').innerHTML=`<strong>${esc(q.options[k])}</strong>${pic.caption?` · ${esc(pic.caption)}`:''}`;
     };
