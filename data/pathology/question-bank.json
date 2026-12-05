@@ -6380,7 +6380,14 @@
       "case_context": "",
       "condition_name": "SIADH",
       "condition_overview": "Too much ADH retains water and dilutes sodium.",
-      "about_images": []
+      "about_images": [
+        {
+          "image": "assets/display/slide-79ab0903fb53bf67eb58.webp",
+          "slide_image": "assets/display/slide-79ab0903fb53bf67eb58.webp",
+          "caption": "SIADH causes and mechanism",
+          "source": "E5 slides, p. 17"
+        }
+      ]
     },
     {
       "question_id": "q-el-avp-resistance-lithium",
@@ -6435,7 +6442,14 @@
       "case_context": "",
       "condition_name": "AVP deficiency and resistance",
       "condition_overview": "Response to exogenous ADH separates them.",
-      "about_images": []
+      "about_images": [
+        {
+          "image": "assets/display/slide-a3d19a0063620bab1197.webp",
+          "slide_image": "assets/display/slide-a3d19a0063620bab1197.webp",
+          "caption": "Central and nephrogenic diabetes insipidus",
+          "source": "E5 slides, p. 15"
+        }
+      ]
     },
     {
       "question_id": "q-el-gh-excess-timing",
@@ -6486,7 +6500,14 @@
       "case_context": "",
       "condition_name": "Acromegaly and gigantism",
       "condition_overview": "Timing relative to growth plate closure decides the picture.",
-      "about_images": []
+      "about_images": [
+        {
+          "image": "assets/display/slide-1c53b690400798a51459.webp",
+          "slide_image": "assets/display/slide-1c53b690400798a51459.webp",
+          "caption": "Growth hormone excess before and after epiphyseal closure",
+          "source": "E5 slides, p. 10"
+        }
+      ]
     },
     {
       "question_id": "q-el-di-plus-anterior",
@@ -6537,7 +6558,14 @@
       "case_context": "",
       "condition_name": "Combined pituitary failure",
       "condition_overview": "Involvement of both lobes points higher up.",
-      "about_images": []
+      "about_images": [
+        {
+          "image": "assets/display/slide-a3d19a0063620bab1197.webp",
+          "slide_image": "assets/display/slide-a3d19a0063620bab1197.webp",
+          "caption": "Sites of diabetes insipidus lesions",
+          "source": "E5 slides, p. 15"
+        }
+      ]
     },
     {
       "question_id": "q-el-stalk-prolactin",
@@ -6584,7 +6612,14 @@
       "case_context": "",
       "condition_name": "Prolactin control",
       "condition_overview": "Prolactin is normally under tonic inhibition.",
-      "about_images": []
+      "about_images": [
+        {
+          "image": "assets/display/slide-bc05ab70c98edf367f97.webp",
+          "slide_image": "assets/display/slide-bc05ab70c98edf367f97.webp",
+          "caption": "Hypopituitarism and prolactin",
+          "source": "E11 slides, p. 8"
+        }
+      ]
     },
     {
       "question_id": "q-el-tsh-adenoma-labs",
@@ -6635,7 +6670,14 @@
       "case_context": "",
       "condition_name": "Hyperthyroid lab patterns",
       "condition_overview": "The TSH direction localizes the source.",
-      "about_images": []
+      "about_images": [
+        {
+          "image": "assets/display/slide-c9f727c8eb7535ca351d.webp",
+          "slide_image": "assets/display/slide-c9f727c8eb7535ca351d.webp",
+          "caption": "Causes of hyperthyroidism by TSH and uptake",
+          "source": "E12 slides, p. 18"
+        }
+      ]
     },
     {
       "question_id": "q-el-ophthalmopathy-vs-lidlag",
@@ -6682,7 +6724,14 @@
       "case_context": "",
       "condition_name": "Eye signs of hyperthyroidism",
       "condition_overview": "Stare is not the same as ophthalmopathy.",
-      "about_images": []
+      "about_images": [
+        {
+          "image": "assets/display/slide-9f83d258e3a291e4e1a1.webp",
+          "slide_image": "assets/display/slide-9f83d258e3a291e4e1a1.webp",
+          "caption": "Eye findings in thyrotoxicosis",
+          "source": "E12 slides, p. 15"
+        }
+      ]
     },
     {
       "question_id": "q-el-goiter-function",
@@ -6690,14 +6739,14 @@
       "collection": "EL",
       "exam_block": "quiz2",
       "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
+      "category": "Imaging",
+      "visual_kind": "image",
       "format_type": "vignette",
       "reasoning_order": 2,
-      "study_skill": "interpretation",
+      "study_skill": "morphology",
       "question_type": "Clinical Vignette",
       "tested_concept": "A goiter does not indicate thyroid functional state or cause",
-      "stem": "A student concludes that a patient with an enlarged thyroid must be hyperthyroid. Which response is correct?",
+      "stem": "A patient has the neck finding shown. A student concludes that this patient must be hyperthyroid. Which response is correct?",
       "options": [
         "An enlarged gland indicates overactivity",
         "An enlarged gland indicates underactivity",
@@ -6713,6 +6762,10 @@
         "Incorrect: an enlarged gland by itself indicates neither malignancy nor benignity, since many causes are not cancer."
       ],
       "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 50
+        },
         {
           "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
           "page": 49
@@ -6737,7 +6790,27 @@
       "case_context": "",
       "condition_name": "Goiter",
       "condition_overview": "Size is not function.",
-      "about_images": []
+      "about_images": [
+        {
+          "image": "assets/display/slide-fa8fc2c45a8deddc03eb.webp",
+          "slide_image": "assets/display/slide-fa8fc2c45a8deddc03eb.webp",
+          "caption": "Causes of simple colloid goiter",
+          "source": "E12 slides, p. 49"
+        }
+      ],
+      "source_id": "s-c2fea2b39e222dfe59d7",
+      "variant_id": "v-a9c5f43f444275ab5802",
+      "image": "assets/display/img-58297edf293108c6.webp",
+      "zoom_image": "assets/zoom/img-58297edf293108c6.webp",
+      "original_image": "assets/originals/img-ae915410aa0e02a6.png",
+      "original_filename": "el-ae915410aa0e02a6.png",
+      "visual_clues": [
+        "Diffuse enlargement of the front of the neck",
+        "The picture shows size, not hormone output"
+      ],
+      "visual_target": "Large goiter",
+      "joint_panels": [],
+      "slide_image": "assets/display/slide-fa8fc2c45a8deddc03eb.webp"
     },
     {
       "question_id": "q-el-dyshormonogenetic-tpo",
@@ -6769,6 +6842,10 @@
       ],
       "citations": [
         {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 12
+        },
+        {
           "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
           "page": 49
         },
@@ -6784,7 +6861,14 @@
       "case_context": "",
       "condition_name": "Dyshormonogenetic goiter",
       "condition_overview": "An inherited synthesis defect with goiter.",
-      "about_images": []
+      "about_images": [
+        {
+          "image": "assets/display/slide-a5ababb5414dc46b6a70.webp",
+          "slide_image": "assets/display/slide-a5ababb5414dc46b6a70.webp",
+          "caption": "Steps of thyroid hormone synthesis",
+          "source": "E10 slides, p. 12"
+        }
+      ]
     },
     {
       "question_id": "q-el-follicular-excision",
@@ -6839,7 +6923,14 @@
       "case_context": "",
       "condition_name": "Follicular neoplasms",
       "condition_overview": "Invasion is the discriminator.",
-      "about_images": []
+      "about_images": [
+        {
+          "image": "assets/display/slide-e71451d7f8de081a445b.webp",
+          "slide_image": "assets/display/slide-e71451d7f8de081a445b.webp",
+          "caption": "Follicular carcinoma invasion",
+          "source": "E18 slides, p. 10"
+        }
+      ]
     },
     {
       "question_id": "q-el-follicular-ras-spread",
@@ -6890,7 +6981,14 @@
       "case_context": "",
       "condition_name": "Follicular carcinoma",
       "condition_overview": "Vascular spread is its hallmark.",
-      "about_images": []
+      "about_images": [
+        {
+          "image": "assets/display/slide-90745ada18b124f4a0ef.webp",
+          "slide_image": "assets/display/slide-90745ada18b124f4a0ef.webp",
+          "caption": "Molecular drivers of thyroid neoplasms",
+          "source": "E18 slides, p. 8"
+        }
+      ]
     },
     {
       "question_id": "q-el-medullary-amyloid",
@@ -6937,7 +7035,14 @@
       "case_context": "",
       "condition_name": "Medullary carcinoma",
       "condition_overview": "A C cell tumor.",
-      "about_images": []
+      "about_images": [
+        {
+          "image": "assets/display/slide-d17164d5e0b0c278e706.webp",
+          "slide_image": "assets/display/slide-d17164d5e0b0c278e706.webp",
+          "caption": "Medullary carcinoma with amyloid",
+          "source": "E18 slides, p. 14"
+        }
+      ]
     },
     {
       "question_id": "q-el-cold-nodule",
@@ -6945,14 +7050,14 @@
       "collection": "EL",
       "exam_block": "quiz2",
       "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
+      "category": "Imaging",
+      "visual_kind": "image",
       "format_type": "vignette",
       "reasoning_order": 3,
-      "study_skill": "interpretation",
+      "study_skill": "morphology",
       "question_type": "Clinical Vignette",
       "tested_concept": "Most cold thyroid nodules are benign but need further assessment",
-      "stem": "A radioiodine scan shows a nodule taking up less tracer than the surrounding thyroid. How should this be explained to the patient?",
+      "stem": "A patient with a thyroid nodule has the radionuclide scan shown, with the nodule at the circled site. How should this result be explained?",
       "options": [
         "Diagnostic of cancer, so no more testing is needed",
         "Certainly benign, so no follow-up testing is needed",
@@ -6984,7 +7089,27 @@
       "case_context": "",
       "condition_name": "Hot and cold nodules",
       "condition_overview": "Scan results guide workup.",
-      "about_images": []
+      "about_images": [
+        {
+          "image": "assets/display/slide-695a5efcb6ef7540e624.webp",
+          "slide_image": "assets/display/slide-695a5efcb6ef7540e624.webp",
+          "caption": "Hot and cold nodules",
+          "source": "E18 slides, p. 25"
+        }
+      ],
+      "source_id": "s-4cfe17ce249282f5084b",
+      "variant_id": "v-a7c20a7df12a3f1ae728",
+      "image": "assets/display/img-b4bbdc763d5af560.webp",
+      "zoom_image": "assets/zoom/img-b4bbdc763d5af560.webp",
+      "original_image": "assets/originals/img-9fae50869b36c35b.png",
+      "original_filename": "el-9fae50869b36c35b.png",
+      "visual_clues": [
+        "Circled area takes up little or no tracer",
+        "Remaining thyroid tissue takes up tracer"
+      ],
+      "visual_target": "Area of reduced tracer uptake",
+      "joint_panels": [],
+      "slide_image": "assets/display/slide-695a5efcb6ef7540e624.webp"
     },
     {
       "question_id": "q-el-anaplastic-genetics",
@@ -6992,14 +7117,14 @@
       "collection": "EL",
       "exam_block": "quiz2",
       "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
+      "category": "Imaging",
+      "visual_kind": "image",
       "format_type": "vignette",
       "reasoning_order": 3,
-      "study_skill": "interpretation",
+      "study_skill": "morphology",
       "question_type": "Clinical Vignette",
       "tested_concept": "Anaplastic thyroid carcinoma is highly aggressive with TERT promoter, TP53 and BRAF mutations",
-      "stem": "An older man has a thyroid mass that has grown rapidly and now narrows his trachea. Sequencing shows TERT and TP53 alterations. Which diagnosis fits?",
+      "stem": "An older adult developed the neck mass shown (two views of advancing disease) over a short time and now has stridor. Sequencing shows TERT and TP53 alterations. Which diagnosis fits?",
       "options": [
         "Anaplastic thyroid carcinoma",
         "Papillary thyroid carcinoma",
@@ -7039,7 +7164,27 @@
       "case_context": "",
       "condition_name": "Anaplastic carcinoma",
       "condition_overview": "Rapid invasion threatens the airway.",
-      "about_images": []
+      "about_images": [
+        {
+          "image": "assets/display/slide-494529d9cd143e1492d3.webp",
+          "slide_image": "assets/display/slide-494529d9cd143e1492d3.webp",
+          "caption": "Anaplastic carcinoma warning signs",
+          "source": "E18 slides, p. 13"
+        }
+      ],
+      "source_id": "s-e2ebfe2ab416806799f7",
+      "variant_id": "v-5e28344ef4af162e3517",
+      "image": "assets/display/img-250023c0575562b9.webp",
+      "zoom_image": "assets/zoom/img-250023c0575562b9.webp",
+      "original_image": "assets/originals/img-f8708358b7e98fca.png",
+      "original_filename": "el-f8708358b7e98fca.png",
+      "visual_clues": [
+        "Very large anterior neck mass",
+        "Discolored, broken-down overlying skin and an airway device"
+      ],
+      "visual_target": "Rapidly enlarging, locally destructive neck mass",
+      "joint_panels": [],
+      "slide_image": "assets/display/slide-494529d9cd143e1492d3.webp"
     },
     {
       "question_id": "q-el-secondary-hpt-ckd",
@@ -7072,6 +7217,10 @@
       "citations": [
         {
           "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 45
+        },
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
           "page": 44
         },
         {
@@ -7086,7 +7235,14 @@
       "case_context": "",
       "condition_name": "Secondary hyperparathyroidism",
       "condition_overview": "A reactive rise in PTH.",
-      "about_images": []
+      "about_images": [
+        {
+          "image": "assets/display/slide-830cb3a339b58d182a85.webp",
+          "slide_image": "assets/display/slide-830cb3a339b58d182a85.webp",
+          "caption": "Secondary hyperparathyroidism in kidney disease",
+          "source": "E14 slides, p. 45"
+        }
+      ]
     },
     {
       "question_id": "q-el-phpt-clinical",
@@ -7094,14 +7250,14 @@
       "collection": "EL",
       "exam_block": "quiz2",
       "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
+      "category": "Imaging",
+      "visual_kind": "image",
       "format_type": "vignette",
       "reasoning_order": 3,
-      "study_skill": "interpretation",
+      "study_skill": "morphology",
       "question_type": "Clinical Vignette",
       "tested_concept": "Primary hyperparathyroidism presents with features of hypercalcemia",
-      "stem": "A woman has a PTH-secreting parathyroid adenoma. Which cluster of findings is most consistent with her disorder?",
+      "stem": "A patient with a high PTH level has the parathyroid pattern shown in this illustration of the back of the thyroid. Which cluster of findings is most consistent with this disorder?",
       "options": [
         "Muscle weakness, constipation and kidney stones",
         "Tetany, muscle cramps and perioral numbness",
@@ -7118,6 +7274,10 @@
       ],
       "citations": [
         {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 10
+        },
+        {
           "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
           "page": 20
         },
@@ -7133,7 +7293,27 @@
       "case_context": "",
       "condition_name": "Primary hyperparathyroidism",
       "condition_overview": "Findings follow the high calcium.",
-      "about_images": []
+      "about_images": [
+        {
+          "image": "assets/display/slide-ed9c520b3ef461dc1cf5.webp",
+          "slide_image": "assets/display/slide-ed9c520b3ef461dc1cf5.webp",
+          "caption": "Features of hypercalcemia",
+          "source": "E16 slides, p. 20"
+        }
+      ],
+      "source_id": "s-db13cd80c52cd4978437",
+      "variant_id": "v-37f60e14a1ad6357943b",
+      "image": "assets/display/img-29490c01f911b891.webp",
+      "zoom_image": "assets/zoom/img-29490c01f911b891.webp",
+      "original_image": "assets/originals/img-6f85400f5e6c53a0.png",
+      "original_filename": "el-6f85400f5e6c53a0.png",
+      "visual_clues": [
+        "One markedly enlarged parathyroid gland",
+        "The other three glands remain small"
+      ],
+      "visual_target": "Single enlarged parathyroid gland",
+      "joint_panels": [],
+      "slide_image": "assets/display/slide-ed9c520b3ef461dc1cf5.webp"
     },
     {
       "question_id": "q-el-men2b-features",
@@ -7180,7 +7360,14 @@
       "case_context": "",
       "condition_name": "MEN syndromes",
       "condition_overview": "MEN2B lacks parathyroid involvement.",
-      "about_images": []
+      "about_images": [
+        {
+          "image": "assets/display/slide-db572fb9fa7e23cc7213.webp",
+          "slide_image": "assets/display/slide-db572fb9fa7e23cc7213.webp",
+          "caption": "MEN2A and MEN2B",
+          "source": "E18 slides, p. 16"
+        }
+      ]
     }
   ],
   "cases": [],

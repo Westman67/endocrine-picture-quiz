@@ -2696,6 +2696,166 @@
           }
         }
       ]
+    },
+    {
+      "asset_id": "a-ae915410aa0e02a67938ec5c4cc7372434cefd3f0838c608336133fee94134c3",
+      "source_id": "s-c2fea2b39e222dfe59d7",
+      "source_group_id": "g-56dd57d12438c9b82198",
+      "lecture_id": "EL",
+      "relative_path": "EL/el-ae915410aa0e02a6.png",
+      "sha256": "ae915410aa0e02a67938ec5c4cc7372434cefd3f0838c608336133fee94134c3",
+      "dimensions": [
+        489,
+        342
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected crop from E12 slide 50.",
+      "tested_concept": "A goiter does not indicate thyroid functional state or cause",
+      "original_asset": "assets/originals/img-ae915410aa0e02a6.png",
+      "display_asset": "assets/display/img-58297edf293108c6.webp",
+      "source_origin": "lecture",
+      "source_collection": "E12 Lecture RLS",
+      "source_citation": {
+        "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+        "page": 50
+      },
+      "source_document_sha256": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3",
+      "current_document_sha256": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "E12 slide 50 and visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-a9c5f43f444275ab5802",
+          "asset": "assets/display/img-58297edf293108c6.webp",
+          "zoom_asset": "assets/zoom/img-58297edf293108c6.webp",
+          "transform": {
+            "type": "crop",
+            "reason": "Crop that removes slide title and labels."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-f8708358b7e98fcaeee49b8ac24ded17abd882af5124352b37d29bec3149a615",
+      "source_id": "s-e2ebfe2ab416806799f7",
+      "source_group_id": "g-6a0b01da29a38ae8b170",
+      "lecture_id": "EL",
+      "relative_path": "EL/el-f8708358b7e98fca.png",
+      "sha256": "f8708358b7e98fcaeee49b8ac24ded17abd882af5124352b37d29bec3149a615",
+      "dimensions": [
+        1215,
+        457
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected crop from E18 slide 13.",
+      "tested_concept": "Anaplastic thyroid carcinoma is highly aggressive with TERT promoter, TP53 and BRAF mutations",
+      "original_asset": "assets/originals/img-f8708358b7e98fca.png",
+      "display_asset": "assets/display/img-250023c0575562b9.webp",
+      "source_origin": "lecture",
+      "source_collection": "E18 Lecture RLS",
+      "source_citation": {
+        "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+        "page": 13
+      },
+      "source_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "current_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "E18 slide 13 and visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-5e28344ef4af162e3517",
+          "asset": "assets/display/img-250023c0575562b9.webp",
+          "zoom_asset": "assets/zoom/img-250023c0575562b9.webp",
+          "transform": {
+            "type": "crop",
+            "reason": "Crop that removes slide title and labels."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-9fae50869b36c35bd6d9041d0d8104c0a394bcdd262b9ca1de8ca39e6e5cca7a",
+      "source_id": "s-4cfe17ce249282f5084b",
+      "source_group_id": "g-4bdc235bef259a0e3a7a",
+      "lecture_id": "EL",
+      "relative_path": "EL/el-9fae50869b36c35b.png",
+      "sha256": "9fae50869b36c35bd6d9041d0d8104c0a394bcdd262b9ca1de8ca39e6e5cca7a",
+      "dimensions": [
+        568,
+        400
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected crop from E18 slide 25.",
+      "tested_concept": "Most cold thyroid nodules are benign but need further assessment",
+      "original_asset": "assets/originals/img-9fae50869b36c35b.png",
+      "display_asset": "assets/display/img-b4bbdc763d5af560.webp",
+      "source_origin": "lecture",
+      "source_collection": "E18 Lecture RLS",
+      "source_citation": {
+        "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+        "page": 25
+      },
+      "source_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "current_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "E18 slide 25 and visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-a7c20a7df12a3f1ae728",
+          "asset": "assets/display/img-b4bbdc763d5af560.webp",
+          "zoom_asset": "assets/zoom/img-b4bbdc763d5af560.webp",
+          "transform": {
+            "type": "crop",
+            "reason": "Crop that removes slide title and labels."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-6f85400f5e6c53a0df0cf7ff3e46c32ae3ee1d29bcaa434184efdb3bda09a148",
+      "source_id": "s-db13cd80c52cd4978437",
+      "source_group_id": "g-ea3f1a852a34224bfcf0",
+      "lecture_id": "EL",
+      "relative_path": "EL/el-6f85400f5e6c53a0.png",
+      "sha256": "6f85400f5e6c53a0df0cf7ff3e46c32ae3ee1d29bcaa434184efdb3bda09a148",
+      "dimensions": [
+        626,
+        598
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected crop from E17 slide 10.",
+      "tested_concept": "Primary hyperparathyroidism presents with features of hypercalcemia",
+      "original_asset": "assets/originals/img-6f85400f5e6c53a0.png",
+      "display_asset": "assets/display/img-29490c01f911b891.webp",
+      "source_origin": "lecture",
+      "source_collection": "E17 Lecture RLS",
+      "source_citation": {
+        "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+        "page": 10
+      },
+      "source_document_sha256": "f1ffff830ccfab4af711bc1896658f41a53233e3c107c4b0fb940869bfdb2954",
+      "current_document_sha256": "f1ffff830ccfab4af711bc1896658f41a53233e3c107c4b0fb940869bfdb2954",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "E17 slide 10 and visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-37f60e14a1ad6357943b",
+          "asset": "assets/display/img-29490c01f911b891.webp",
+          "zoom_asset": "assets/zoom/img-29490c01f911b891.webp",
+          "transform": {
+            "type": "crop",
+            "reason": "Crop that removes slide title and labels."
+          }
+        }
+      ]
     }
   ]
 }
