@@ -3566,6 +3566,180 @@
           "source": "Endo Pictures · E19"
         }
       ]
+    },
+    {
+      "question_id": "q-e23-pseudohypopara-treatment",
+      "source_group_id": "g-25b0bebd0cdc9a75d6b5",
+      "collection": "E23",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Pseudohypoparathyroidism with Albright hereditary osteodystrophy is treated with calcitriol plus calcium",
+      "stem": "A short boy with a round face and short fourth and fifth metacarpals has low calcium, high phosphate and high PTH. Which treatment is most appropriate?",
+      "options": [
+        "Cholecalciferol alone in small doses",
+        "Calcitriol with calcium supplements",
+        "Denosumab given every six months",
+        "Zoledronic acid given once a year"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. The habitus is Albright hereditary osteodystrophy. Step 2. Low calcium with high PTH indicates PTH resistance. Step 3. PTH normally drives calcitriol production, so give calcitriol with calcium to restore absorption.",
+      "choice_rationales": [
+        "Incorrect: cholecalciferol still needs renal activation, which depends on the PTH signal he cannot respond to.",
+        "Correct. Calcitriol is already the active form, so it raises gut calcium absorption without needing PTH to activate it in the kidney.",
+        "Incorrect: denosumab binds RANKL to block osteoclasts, which would lower calcium further.",
+        "Incorrect: zoledronic acid blocks farnesyl pyrophosphate synthase in osteoclasts and would lower calcium."
+      ],
+      "citations": [
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 3
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 19
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 26
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "E23 case session slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Pseudohypoparathyroidism",
+      "condition_overview": "Resistance to PTH, treated with active vitamin D and calcium.",
+      "about_images": [
+        {
+          "image": "assets/display/slide-67873d26ff5ab5057855.webp",
+          "slide_image": "assets/display/slide-67873d26ff5ab5057855.webp",
+          "caption": "Albright hereditary osteodystrophy",
+          "source": "E23 slides, p. 19"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e23-osteopenia-frax-treat",
+      "source_group_id": "g-f6db779b7189f40934ab",
+      "collection": "E23",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Osteopenia warrants drug therapy when 10-year hip fracture risk is at least 3 percent or major fracture risk at least 20 percent",
+      "stem": "A 68-year-old postmenopausal woman without fractures has a femoral neck T-score of minus 1.9. Her 10-year risk is 3.8 percent for hip fracture and 15 percent for major fracture. What is appropriate?",
+      "options": [
+        "Withhold therapy until the T-score is minus 2.5",
+        "Offer drug therapy to reduce fracture risk",
+        "Withhold therapy because major risk is under 20",
+        "Delay treatment until a hip or vertebral fracture"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. A T-score of minus 1.9 is osteopenia. Step 2. Treat osteopenia if 10-year hip risk is at least 3 percent or major osteoporotic fracture risk at least 20 percent. Step 3. She meets the hip threshold.",
+      "choice_rationales": [
+        "Incorrect: waiting for minus 2.5 ignores that fracture probability already qualifies her, leaving resorption untreated.",
+        "Correct. Her hip risk is at least 3 percent, which alone qualifies. The drugs work by slowing osteoclast resorption or building new bone.",
+        "Incorrect: either threshold is enough, so a major fracture risk under 20 percent does not cancel her hip risk.",
+        "Incorrect: delaying treatment until a fracture misses prevention, since antiresorptive or anabolic action can prevent the first one."
+      ],
+      "citations": [
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 23
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 24
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 25
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 26
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "E23 case session slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Who needs treatment",
+      "condition_overview": "T-score first, then fracture probability for osteopenia.",
+      "about_images": [
+        {
+          "image": "assets/display/slide-d952ef9080f1c9131539.webp",
+          "slide_image": "assets/display/slide-d952ef9080f1c9131539.webp",
+          "caption": "Drug therapy thresholds",
+          "source": "E23 slides, p. 24"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e23-romosozumab-sclerostin",
+      "source_group_id": "g-cfd2f1f0d833f13155aa",
+      "collection": "E23",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Romosozumab is an anti-sclerostin antibody that activates Wnt signaling and is limited to 12 months",
+      "stem": "A woman at very high fracture risk starts an antibody that raises bone density rapidly. Her course is limited to 12 months. Which mechanism does this drug use?",
+      "options": [
+        "Neutralizes RANKL, which blocks osteoclast formation",
+        "Activates the PTH-1 receptor to stimulate osteoblasts",
+        "Neutralizes sclerostin, which activates Wnt signaling",
+        "Inhibits farnesyl pyrophosphate synthase in osteoclasts"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. An antibody limited to 12 months is romosozumab. Step 2. Sclerostin normally restrains Wnt signaling in bone, so blocking it raises bone formation.",
+      "choice_rationales": [
+        "Incorrect: neutralizing RANKL is denosumab, which lowers resorption and is not given this 12 month limit.",
+        "Incorrect: PTH-1 receptor activation describes teriparatide and abaloparatide, which are not antibodies.",
+        "Correct. Romosozumab removes sclerostin, so Wnt and beta-catenin signaling increases osteoblast activity.",
+        "Incorrect: farnesyl pyrophosphate synthase inhibition is how bisphosphonates cause osteoclast apoptosis."
+      ],
+      "citations": [
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 25
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "E23 case session slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Osteoporosis drugs",
+      "condition_overview": "Antiresorptive and anabolic agents act on different cells.",
+      "about_images": [
+        {
+          "image": "assets/display/slide-f0584ccc5f1af98191e8.webp",
+          "slide_image": "assets/display/slide-f0584ccc5f1af98191e8.webp",
+          "caption": "Osteoporosis drugs",
+          "source": "E23 slides, p. 25"
+        }
+      ]
     }
   ],
   "cases": [],

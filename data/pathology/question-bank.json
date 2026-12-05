@@ -5844,6 +5844,1343 @@
           "source": "Endo Pictures · E18"
         }
       ]
+    },
+    {
+      "question_id": "q-e23-severe-hypercalcemia-concurrent",
+      "source_group_id": "g-eb2a1d3b482700af7808",
+      "collection": "E23",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Severe hypercalcemia (14 mg/dL or more) requires concurrent testing and treatment while results are pending",
+      "stem": "A 71-year-old woman is somnolent and dehydrated. Total calcium is 15.1 mg/dL. Which approach to the evaluation is appropriate?",
+      "options": [
+        "Repeat calcium in 3 months before ordering PTH",
+        "Image the parathyroid glands before measuring PTH",
+        "Test one cause at a time before any treatment",
+        "Order tests together and treat while awaiting results"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Mild is below 12, moderate 12 to 13.9 and severe 14 mg/dL or more. Step 2. Severe hypercalcemia is not worked up stepwise. Confirm it, measure intact PTH and assess common causes at the same time, and begin treatment.",
+      "choice_rationales": [
+        "Incorrect: waiting 3 months to repeat calcium would leave a symptomatic severe level untreated.",
+        "Incorrect: imaging the parathyroid glands does not diagnose a cause. PTH is the first test.",
+        "Incorrect: testing one cause at a time is the stepwise route used for mild to moderate levels.",
+        "Correct. At 14 mg/dL or higher the calcium is severe, so tests are sent at once and treatment starts before results return."
+      ],
+      "citations": [
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 9
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 10
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "E23 case session slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Severity of hypercalcemia",
+      "condition_overview": "Severity decides whether testing is stepwise or simultaneous.",
+      "about_images": [
+        {
+          "image": "assets/display/slide-59b1d23c20aab866a192.webp",
+          "slide_image": "assets/display/slide-59b1d23c20aab866a192.webp",
+          "caption": "Diagnostic approach to hypercalcemia",
+          "source": "E23 slides, p. 10"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e23-high-calcitriol-next",
+      "source_group_id": "g-669518e7f200c4956bf8",
+      "collection": "E23",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Suppressed PTH with high 1,25-dihydroxyvitamin D prompts evaluation for granulomatous disease or hematologic malignancy",
+      "stem": "A 45-year-old woman has total calcium 11.6 mg/dL and suppressed PTH. Her 25-hydroxyvitamin D is normal and 1,25-dihydroxyvitamin D is high. Which evaluation is most appropriate next?",
+      "options": [
+        "Review of vitamin D supplement doses alone",
+        "Chest imaging, tuberculosis testing and blood smear",
+        "Parathyroid scan to localize an adenoma",
+        "Urine calcium excretion testing for FHH"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Suppressed PTH means PTH-independent hypercalcemia. Step 2. High 1,25-dihydroxyvitamin D with normal 25-hydroxyvitamin D suggests activation by granulomas or lymphoma.",
+      "choice_rationales": [
+        "Incorrect: supplement review follows a high 25-hydroxyvitamin D level, which she does not have.",
+        "Correct. High 1,25-dihydroxyvitamin D with suppressed PTH points to granulomatous disease or a hematologic malignancy.",
+        "Incorrect: an adenoma would not leave PTH suppressed, so a parathyroid scan has no role.",
+        "Incorrect: FHH is PTH-dependent, so testing for it does not fit a suppressed PTH."
+      ],
+      "citations": [
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 7
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 10
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "E23 case session slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Non-PTH hypercalcemia",
+      "condition_overview": "Vitamin D metabolites separate intake from extrarenal activation.",
+      "about_images": [
+        {
+          "image": "assets/display/slide-59b1d23c20aab866a192.webp",
+          "slide_image": "assets/display/slide-59b1d23c20aab866a192.webp",
+          "caption": "Diagnostic approach to hypercalcemia",
+          "source": "E23 slides, p. 10"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e23-uncommon-cause-workup",
+      "source_group_id": "g-2ba22256d63ed1872fb2",
+      "collection": "E23",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Suppressed PTH, normal vitamin D metabolites and no malignancy prompt testing for pheochromocytoma and acromegaly",
+      "stem": "A 39-year-old man has confirmed hypercalcemia with suppressed PTH. Vitamin D metabolites are normal and evaluation finds no malignancy. He has episodic headaches and sweating. Which test is most appropriate?",
+      "options": [
+        "Serum calcitonin alone",
+        "Serum metanephrines",
+        "Parathyroid ultrasound",
+        "Urine calcium clearance"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. PTH is suppressed, vitamin D metabolites are normal and malignancy is absent. Step 2. Test uncommon causes with metanephrines for pheochromocytoma and IGF-1 for acromegaly.",
+      "choice_rationales": [
+        "Incorrect: calcitonin is not on the pathway for uncommon causes of high calcium.",
+        "Correct. With his spells, pheochromocytoma is an uncommon cause to test once vitamin D disorders and malignancy are excluded.",
+        "Incorrect: parathyroid ultrasound localizes disease when PTH is not suppressed, which is not the case here.",
+        "Incorrect: urine calcium clearance separates FHH from primary hyperparathyroidism, both PTH-dependent."
+      ],
+      "citations": [
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 7
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 10
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "E23 case session slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Uncommon causes of hypercalcemia",
+      "condition_overview": "Endocrine diseases can raise calcium independently of PTH.",
+      "about_images": [
+        {
+          "image": "assets/display/slide-59b1d23c20aab866a192.webp",
+          "slide_image": "assets/display/slide-59b1d23c20aab866a192.webp",
+          "caption": "Diagnostic approach to hypercalcemia",
+          "source": "E23 slides, p. 10"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e23-humoral-pthrp",
+      "source_group_id": "g-3d6b3e040e1303df0497",
+      "collection": "E23",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Squamous cell carcinoma causes humoral hypercalcemia of malignancy through PTHrP",
+      "stem": "A 64-year-old smoker with a squamous cell carcinoma of the lung has calcium 13.0 mg/dL. Bone scan shows no metastases. Which mediator most likely explains the hypercalcemia?",
+      "options": [
+        "Intact PTH released by the parathyroid glands",
+        "Local osteolysis from widespread skeletal deposits",
+        "Excess 1,25-dihydroxyvitamin D from the tumor",
+        "PTH-related peptide released by the tumor"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. The three mechanisms are PTHrP, osteolytic metastases and 1,25-dihydroxyvitamin D. Step 2. A squamous carcinoma without bone disease fits PTHrP.",
+      "choice_rationales": [
+        "Incorrect: the parathyroid glands are suppressed by this calcium, so intact PTH is low.",
+        "Incorrect: local osteolysis requires skeletal deposits, and his bone scan shows none.",
+        "Incorrect: tumor 1,25-dihydroxyvitamin D is the pattern of lymphomas and dysgerminomas.",
+        "Correct. Squamous cell carcinomas cause humoral hypercalcemia through PTHrP without needing bone metastases."
+      ],
+      "citations": [
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 8
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "E23 case session slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Hypercalcemia of malignancy",
+      "condition_overview": "Three mechanisms, each with typical tumors.",
+      "about_images": [
+        {
+          "image": "assets/display/slide-48b047ec0d65cb5a54e2.webp",
+          "slide_image": "assets/display/slide-48b047ec0d65cb5a54e2.webp",
+          "caption": "Hypercalcemia of malignancy mechanisms",
+          "source": "E23 slides, p. 8"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e23-dysgerminoma-calcitriol",
+      "source_group_id": "g-04c119667c8c25255eea",
+      "collection": "E23",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Ovarian dysgerminoma and lymphoma can cause hypercalcemia through 1,25-dihydroxyvitamin D",
+      "stem": "A 22-year-old woman with an ovarian dysgerminoma develops hypercalcemia with suppressed PTH. How does the mechanism typical of this tumor raise serum calcium?",
+      "options": [
+        "Excess calcitriol increases intestinal calcium absorption",
+        "Excess PTH increases distal tubular calcium uptake",
+        "Plasma cell deposits destroy bone around the marrow",
+        "Inactive calcium sensor shifts the parathyroid set point"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Lymphomas and ovarian dysgerminomas act through 1,25-dihydroxyvitamin D. Step 2. Calcitriol raises intestinal calcium absorption and bone resorption.",
+      "choice_rationales": [
+        "Correct. Dysgerminomas are listed with 1,25-dihydroxyvitamin D excess, which raises gut absorption of calcium.",
+        "Incorrect: PTH is suppressed here, so it cannot be driving distal tubular uptake.",
+        "Incorrect: marrow destruction by plasma cell deposits describes multiple myeloma.",
+        "Incorrect: an inactive calcium sensor causes FHH, an inherited PTH-dependent disorder."
+      ],
+      "citations": [
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 4
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 8
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "E23 case session slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Calcitriol-mediated malignancy",
+      "condition_overview": "A third route besides PTHrP and osteolysis.",
+      "about_images": [
+        {
+          "image": "assets/display/slide-48b047ec0d65cb5a54e2.webp",
+          "slide_image": "assets/display/slide-48b047ec0d65cb5a54e2.webp",
+          "caption": "Hypercalcemia of malignancy mechanisms",
+          "source": "E23 slides, p. 8"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e23-surgery-indication-age",
+      "source_group_id": "g-091adaba6b33c6fc61b7",
+      "collection": "E23",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Any one criterion, such as age under 50, is enough to advise surgery in asymptomatic primary hyperparathyroidism",
+      "stem": "Four asymptomatic adults have primary hyperparathyroidism. The upper limit of normal calcium is 10.5 mg/dL. Who should be advised to have parathyroidectomy on these findings?",
+      "options": [
+        "A 62-year-old with calcium 11.2 and an eGFR of 75",
+        "A 58-year-old with a hip T-score of minus 1.8",
+        "A 44-year-old with calcium 11.0 and no kidney or bone findings",
+        "A 67-year-old woman with urine calcium of 180 mg daily"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Criteria include calcium more than 1 mg/dL above the upper limit, T-score minus 2.5 or lower or vertebral fracture, eGFR below 60, high urine calcium, stones or nephrocalcinosis, and age under 50. Step 2. Meeting one is enough.",
+      "choice_rationales": [
+        "Incorrect: calcium 11.2 is less than 1 mg/dL above normal and an eGFR of 75 is not below 60.",
+        "Incorrect: a T-score of minus 1.8 does not reach the minus 2.5 skeletal threshold.",
+        "Correct. Age under 50 years is by itself an indication, and only one criterion is needed.",
+        "Incorrect: urine calcium of 180 mg daily is below the 250 mg threshold for women."
+      ],
+      "citations": [
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 11
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "E23 case session slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Asymptomatic primary hyperparathyroidism",
+      "condition_overview": "Check calcium, skeleton, kidney and age.",
+      "about_images": [
+        {
+          "image": "assets/display/slide-a7b8f10083cbef4d0540.webp",
+          "slide_image": "assets/display/slide-a7b8f10083cbef4d0540.webp",
+          "caption": "Surgery criteria in asymptomatic primary hyperparathyroidism",
+          "source": "E23 slides, p. 11"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e23-imaging-role-phpt",
+      "source_group_id": "g-2218e95a64164fee92dd",
+      "collection": "E23",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Primary hyperparathyroidism is diagnosed biochemically and imaging is reserved for localization before planned surgery",
+      "stem": "A 55-year-old woman has repeated calcium 11.8 mg/dL with high PTH and a kidney stone. She agrees to parathyroidectomy. What is the role of parathyroid imaging now?",
+      "options": [
+        "To establish the diagnosis of hyperparathyroidism",
+        "To decide whether PTH is the cause of the calcium",
+        "To localize the abnormal gland before the operation",
+        "To measure how much bone mineral has been lost"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. High calcium with high PTH makes the diagnosis. Step 2. Her stone is an indication for surgery. Step 3. Imaging is reserved for localizing adenomas once surgery is planned.",
+      "choice_rationales": [
+        "Incorrect: the diagnosis rests on calcium and PTH results, not on what an image shows.",
+        "Incorrect: measuring PTH answers whether it is the cause, and imaging adds nothing to that.",
+        "Correct. The diagnosis is already made by laboratory results, and imaging now guides which side to operate on.",
+        "Incorrect: bone mineral loss is measured by DXA, not by parathyroid imaging."
+      ],
+      "citations": [
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 11
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 26
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "E23 case session slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Imaging in hyperparathyroidism",
+      "condition_overview": "Laboratory tests diagnose. Imaging localizes.",
+      "about_images": [
+        {
+          "image": "assets/display/slide-a7b8f10083cbef4d0540.webp",
+          "slide_image": "assets/display/slide-a7b8f10083cbef4d0540.webp",
+          "caption": "Surgery criteria in asymptomatic primary hyperparathyroidism",
+          "source": "E23 slides, p. 11"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e23-z-score-premenopausal",
+      "source_group_id": "g-e87593e502d923ad2c0a",
+      "collection": "E23",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Z-scores rather than T-scores are used for premenopausal women and men younger than 50",
+      "stem": "A 34-year-old premenopausal woman with celiac disease has a DXA scan. Which result should be used to judge her bone density?",
+      "options": [
+        "T-score, compared with young adults",
+        "Fracture probability for adults over 50",
+        "Spine radiograph appearance alone",
+        "Z-score, compared with peers of her age"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. She is premenopausal. Step 2. The Z-score is recommended in premenopausal women and men under 50. Celiac disease is a secondary cause of low bone density.",
+      "choice_rationales": [
+        "Incorrect: the T-score and its minus 2.5 cutoff are for postmenopausal women and older men.",
+        "Incorrect: that probability rule applies to postmenopausal women and men at least 50 years old.",
+        "Incorrect: a spine radiograph does not give a density score against a reference population.",
+        "Correct. In premenopausal women the Z-score compares her with an age and ethnicity matched reference."
+      ],
+      "citations": [
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 11
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 22
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 23
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "E23 case session slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "T-score and Z-score",
+      "condition_overview": "Each uses a different reference population.",
+      "about_images": [
+        {
+          "image": "assets/display/slide-71ebc91b13ee0b3bbc10.webp",
+          "slide_image": "assets/display/slide-71ebc91b13ee0b3bbc10.webp",
+          "caption": "DXA T and Z scores",
+          "source": "E23 slides, p. 23"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e23-fragility-fracture",
+      "source_group_id": "g-1528a39e116827f81105",
+      "collection": "E23",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "A fragility fracture can establish osteoporosis despite an osteopenic T-score, and a vertebral fracture is an indication for therapy",
+      "stem": "A 72-year-old woman has a vertebral fracture after lifting a light bag. Her lowest T-score is minus 1.8. How should she be classified and managed?",
+      "options": [
+        "Osteoporosis, and offer drug therapy",
+        "Osteopenia, and repeat the scan later",
+        "Normal bone, and treat the pain",
+        "Osteopenia, and give calcium"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. A low-trauma vertebral fracture is a fragility fracture. Step 2. Osteoporosis can be diagnosed from the fracture even with a T-score above minus 2.5. Step 3. Hip or vertebral fracture history qualifies for drug therapy.",
+      "choice_rationales": [
+        "Correct. A fragility fracture establishes the diagnosis, and a vertebral fracture is an indication for drugs that limit resorption or build bone.",
+        "Incorrect: calling this osteopenia ignores the fracture, and a repeat scan alone does nothing to protect bone.",
+        "Incorrect: minus 1.8 is not normal bone, and pain relief does not act on osteoclasts or osteoblasts.",
+        "Incorrect: calcium supplies mineral but does not match an antiresorptive or anabolic drug after this fracture."
+      ],
+      "citations": [
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 21
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 23
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 24
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "E23 case session slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Fragility fracture",
+      "condition_overview": "Diagnosis does not rest on the T-score alone.",
+      "about_images": [
+        {
+          "image": "assets/display/slide-7c1d94e9df8573c94587.webp",
+          "slide_image": "assets/display/slide-7c1d94e9df8573c94587.webp",
+          "caption": "Osteoporosis definition",
+          "source": "E23 slides, p. 21"
+        }
+      ]
+    },
+    {
+      "question_id": "q-el-siadh-small-cell",
+      "source_group_id": "g-3832469a5fde5acb7f51",
+      "collection": "EL",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Ectopic ADH from small cell lung carcinoma causes SIADH with hyponatremia and typically escapes negative feedback",
+      "stem": "A 67-year-old smoker with a lung mass that proves to be small cell carcinoma is confused. Serum sodium is 121 mEq/L. Which statement best explains this picture?",
+      "options": [
+        "Pituitary damage stops ADH and wastes free water",
+        "Kidney resistance to ADH wastes free water",
+        "Tumor ADH causes water retention despite low osmolality",
+        "Pituitary ADH rises with a rise in osmolality"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Low sodium points to excess water retention. Step 2. Small cell carcinoma can secrete ADH ectopically. Step 3. ADH acting despite low plasma osmolality keeps stimulating V₂ receptors.",
+      "choice_rationales": [
+        "Incorrect: loss of ADH wastes free water and raises sodium, the pattern of diabetes insipidus.",
+        "Incorrect: resistance to ADH also wastes water and would not lower sodium this way.",
+        "Correct. Small cell carcinoma can secrete ADH ectopically, and release despite low plasma osmolality retains water.",
+        "Incorrect: ADH release driven by high osmolality is normal control and would not dilute his sodium."
+      ],
+      "citations": [
+        {
+          "document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+          "page": 17
+        },
+        {
+          "document": "EL_Lento.pdf",
+          "page": 5
+        },
+        {
+          "document": "EL_Lento.pdf",
+          "page": 8
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Dr. Lento review notes, limited to content also found in the cited course lecture slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "SIADH",
+      "condition_overview": "Too much ADH retains water and dilutes sodium.",
+      "about_images": []
+    },
+    {
+      "question_id": "q-el-avp-resistance-lithium",
+      "source_group_id": "g-ad3c02120e047a1351cd",
+      "collection": "EL",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Chronic lithium causes AVP resistance, which does not concentrate urine after exogenous ADH",
+      "stem": "A man on lithium for years has polyuria and a sodium of 148 mEq/L. Urine stays dilute during water deprivation. What happens after he receives exogenous ADH?",
+      "options": [
+        "Urine stays dilute because the kidney cannot respond",
+        "Urine concentrates once the missing ADH is replaced",
+        "Sodium falls sharply because ADH is now excessive",
+        "Urine output rises because ADH removes aquaporins"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Dilute urine despite water deprivation means diabetes insipidus. Step 2. Chronic lithium use points to AVP resistance. Step 3. Exogenous ADH cannot correct a kidney that does not respond.",
+      "choice_rationales": [
+        "Correct. Lithium is a common cause of AVP resistance, so added ADH fails to concentrate the urine.",
+        "Incorrect: concentration after ADH is expected in AVP deficiency, where the hormone itself was missing.",
+        "Incorrect: a sharp sodium fall would need a kidney that responds to ADH, which his does not.",
+        "Incorrect: ADH inserts aquaporins through V₂ receptors. It does not remove them."
+      ],
+      "citations": [
+        {
+          "document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+          "page": 15
+        },
+        {
+          "document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+          "page": 16
+        },
+        {
+          "document": "EL_Lento.pdf",
+          "page": 5
+        },
+        {
+          "document": "EL_Lento.pdf",
+          "page": 6
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Dr. Lento review notes, limited to content also found in the cited course lecture slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "AVP deficiency and resistance",
+      "condition_overview": "Response to exogenous ADH separates them.",
+      "about_images": []
+    },
+    {
+      "question_id": "q-el-gh-excess-timing",
+      "source_group_id": "g-8c43c3b737490e864d7c",
+      "collection": "EL",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "GH excess before growth plate closure causes gigantism and after closure causes acromegaly",
+      "stem": "A 48-year-old man has needed larger shoes and has a widening jaw and large tongue from a GH-secreting adenoma. Why has he not grown taller?",
+      "options": [
+        "His adenoma releases GH that cannot act on tissue",
+        "His long bone growth plates have already closed",
+        "His pituitary stalk compression blocks GH action",
+        "His excess hormone targets the thyroid gland"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. These are features of acromegaly. Step 2. Before closure of the plates GH excess causes gigantism. Afterward it causes bone and soft tissue overgrowth, often with hypertension and diabetes.",
+      "choice_rationales": [
+        "Incorrect: his adenoma releases GH that does act on tissue, as the jaw, feet and tongue overgrowth shows.",
+        "Correct. After closure, excess GH enlarges certain bones and soft tissue without adding height.",
+        "Incorrect: stalk compression does not block GH action, as his enlarging jaw and tongue show.",
+        "Incorrect: the thyroid is the target of TSH, not of growth hormone excess."
+      ],
+      "citations": [
+        {
+          "document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+          "page": 10
+        },
+        {
+          "document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+          "page": 46
+        },
+        {
+          "document": "EL_Lento.pdf",
+          "page": 7
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Dr. Lento review notes, limited to content also found in the cited course lecture slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Acromegaly and gigantism",
+      "condition_overview": "Timing relative to growth plate closure decides the picture.",
+      "about_images": []
+    },
+    {
+      "question_id": "q-el-di-plus-anterior",
+      "source_group_id": "g-bb4d2c5b8ae5dea89fa2",
+      "collection": "EL",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Combined anterior and posterior pituitary dysfunction points to the hypothalamus or stalk",
+      "stem": "A woman has polyuria with dilute urine together with low TSH, low free T₄ and amenorrhea. Where is a single lesion most likely?",
+      "options": [
+        "Adrenal cortex of both glands",
+        "Hypothalamus or pituitary stalk",
+        "Collecting ducts of the kidney",
+        "Thyroid follicular epithelium"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Polyuria with dilute urine indicates posterior pituitary pathway failure. Step 2. Low TSH and amenorrhea indicate anterior failure. Step 3. One lesion affecting both is at the hypothalamus or stalk.",
+      "choice_rationales": [
+        "Incorrect: adrenal cortex disease would not remove ADH, TSH and gonadal drive together.",
+        "Correct. Loss of both posterior and anterior functions suggests the hypothalamus or the stalk.",
+        "Incorrect: a kidney defect could explain dilute urine but not low TSH and amenorrhea.",
+        "Incorrect: thyroid follicle disease would raise TSH rather than lower it, and would not cause polyuria."
+      ],
+      "citations": [
+        {
+          "document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+          "page": 15
+        },
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "EL_Lento.pdf",
+          "page": 7
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Dr. Lento review notes, limited to content also found in the cited course lecture slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Combined pituitary failure",
+      "condition_overview": "Involvement of both lobes points higher up.",
+      "about_images": []
+    },
+    {
+      "question_id": "q-el-stalk-prolactin",
+      "source_group_id": "g-d6ad00e1101566f44a8b",
+      "collection": "EL",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Interrupting hypothalamic dopamine delivery raises prolactin while hormones needing stimulation fall",
+      "stem": "After head trauma transects the pituitary stalk, a patient develops galactorrhea while TSH and gonadotropins fall. What explains the galactorrhea?",
+      "options": [
+        "Lactotrophs gain a new releasing hormone",
+        "Posterior lobe oxytocin becomes prolactin",
+        "Gonadotrophs switch to making prolactin",
+        "Lactotrophs lose tonic dopamine inhibition"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Hormones that need hypothalamic stimulation fall when delivery is cut. Step 2. Prolactin is under tonic dopamine inhibition, so it rises.",
+      "choice_rationales": [
+        "Incorrect: no new releasing hormone appears after a transection. Delivery of signals is lost.",
+        "Incorrect: oxytocin is a separate posterior lobe hormone and is not converted to prolactin.",
+        "Incorrect: gonadotrophs do not switch products. Their output falls without releasing hormone.",
+        "Correct. Prolactin is normally held down by dopamine at D₂ receptors, so interrupting delivery releases it."
+      ],
+      "citations": [
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "EL_Lento.pdf",
+          "page": 4
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Dr. Lento review notes, limited to content also found in the cited course lecture slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Prolactin control",
+      "condition_overview": "Prolactin is normally under tonic inhibition.",
+      "about_images": []
+    },
+    {
+      "question_id": "q-el-tsh-adenoma-labs",
+      "source_group_id": "g-80ed45cf2abd387a028f",
+      "collection": "EL",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "A TSH-secreting adenoma gives high T₄ with high TSH, unlike Graves disease or toxic adenoma",
+      "stem": "A man has palpitations, heat intolerance, high free T₄ and a TSH that is also high. Which cause fits best?",
+      "options": [
+        "TSH-secreting pituitary adenoma",
+        "Graves disease with receptor antibody",
+        "Autonomous toxic thyroid adenoma",
+        "Subacute granulomatous thyroiditis"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. High T₄ should suppress TSH. Step 2. A high TSH means the drive is from the pituitary, which is rare.",
+      "choice_rationales": [
+        "Correct. Pituitary TSH excess drives the thyroid, so TSH and T₄ are both high.",
+        "Incorrect: in Graves disease the high T₄ suppresses TSH.",
+        "Incorrect: an autonomous thyroid nodule raises T₄ and suppresses TSH.",
+        "Incorrect: thyroiditis releases stored hormone, which also suppresses TSH."
+      ],
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "EL_Lento.pdf",
+          "page": 9
+        },
+        {
+          "document": "EL_Lento.pdf",
+          "page": 10
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Dr. Lento review notes, limited to content also found in the cited course lecture slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Hyperthyroid lab patterns",
+      "condition_overview": "The TSH direction localizes the source.",
+      "about_images": []
+    },
+    {
+      "question_id": "q-el-ophthalmopathy-vs-lidlag",
+      "source_group_id": "g-776cc4a3762b7a1100f0",
+      "collection": "EL",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Lid retraction and lag can occur in any hyperthyroidism from sympathetic activity, while proptosis is specific to Graves",
+      "stem": "A woman with a toxic thyroid adenoma has a wide stare and lid lag but no proptosis. What explains her eye findings?",
+      "options": [
+        "Inflammatory swelling behind the globes",
+        "Lymphocytes infiltrating the eye muscles",
+        "Heightened sympathetic tone to the eyelids",
+        "Direct compression of the optic chiasm"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. A toxic adenoma is not autoimmune. Step 2. Reversible lid findings reflect sympathetic activity. Infiltrative orbit disease is a separate Graves process.",
+      "choice_rationales": [
+        "Incorrect: that process pushes the globes forward in Graves ophthalmopathy, which she lacks.",
+        "Incorrect: T cell inflammation of the eye muscles belongs to Graves disease, not a toxic adenoma.",
+        "Correct. Lid lag and stare come from sympathetic activity and can occur in any hyperthyroid state.",
+        "Incorrect: compression of the chiasm causes visual field loss, not lid lag."
+      ],
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 15
+        },
+        {
+          "document": "EL_Lento.pdf",
+          "page": 10
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Dr. Lento review notes, limited to content also found in the cited course lecture slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Eye signs of hyperthyroidism",
+      "condition_overview": "Stare is not the same as ophthalmopathy.",
+      "about_images": []
+    },
+    {
+      "question_id": "q-el-goiter-function",
+      "source_group_id": "g-56dd57d12438c9b82198",
+      "collection": "EL",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "A goiter does not indicate thyroid functional state or cause",
+      "stem": "A student concludes that a patient with an enlarged thyroid must be hyperthyroid. Which response is correct?",
+      "options": [
+        "An enlarged gland indicates overactivity",
+        "An enlarged gland indicates underactivity",
+        "Goiter alone does not reveal thyroid function",
+        "An enlarged gland indicates malignancy"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Goiter describes size only. Step 2. Function and cause must be established separately.",
+      "choice_rationales": [
+        "Incorrect: iodine deficiency and Hashimoto disease cause goiter without an overactive gland.",
+        "Incorrect: Graves disease causes a goiter in an overactive rather than underactive gland.",
+        "Correct. A goiter may occur with high, low or normal function, so hormone tests are needed.",
+        "Incorrect: an enlarged gland by itself indicates neither malignancy nor benignity, since many causes are not cancer."
+      ],
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 49
+        },
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 32
+        },
+        {
+          "document": "EL_Lento.pdf",
+          "page": 10
+        },
+        {
+          "document": "EL_Lento.pdf",
+          "page": 14
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Dr. Lento review notes, limited to content also found in the cited course lecture slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Goiter",
+      "condition_overview": "Size is not function.",
+      "about_images": []
+    },
+    {
+      "question_id": "q-el-dyshormonogenetic-tpo",
+      "source_group_id": "g-71ef1de50f9e4088f5f2",
+      "collection": "EL",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Thyroid peroxidase dysfunction impairs hormone synthesis and causes goiter",
+      "stem": "An infant has a goiter, high TSH and low free T₄ from an inherited defect in hormone synthesis. A defect in which protein fits this picture?",
+      "options": [
+        "Thyroid peroxidase",
+        "Thyroxine-binding globulin",
+        "Thyroid hormone receptor",
+        "TSH beta subunit"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. High TSH with low T₄ shows the gland cannot make hormone. Step 2. TPO dysfunction blocks synthesis. Step 3. TSH stimulation then enlarges the gland.",
+      "choice_rationales": [
+        "Correct. Thyroid peroxidase dysfunction is an inherited block in hormone synthesis that leads to goiter.",
+        "Incorrect: low binding globulin lowers total hormone but leaves synthesis and TSH normal.",
+        "Incorrect: a receptor defect is a problem of action, not of hormone synthesis.",
+        "Incorrect: loss of the TSH beta subunit would give a low TSH and no goiter."
+      ],
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 49
+        },
+        {
+          "document": "EL_Lento.pdf",
+          "page": 11
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Dr. Lento review notes, limited to content also found in the cited course lecture slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Dyshormonogenetic goiter",
+      "condition_overview": "An inherited synthesis defect with goiter.",
+      "about_images": []
+    },
+    {
+      "question_id": "q-el-follicular-excision",
+      "source_group_id": "g-67fcf3c535f09ee029b8",
+      "collection": "EL",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Follicular carcinoma is separated from adenoma by capsular or vascular invasion on the excised lesion",
+      "stem": "A solitary thyroid nodule shows a follicular pattern on sampling and there are no metastases. What is needed to tell adenoma from carcinoma?",
+      "options": [
+        "Judge nuclear size on the sampled cells alone",
+        "Measure serum TSH and free T₄ concentrations",
+        "Repeat a radionuclide scan after three months",
+        "Remove the lesion and examine its capsule and vessels"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Adenoma and carcinoma can look alike. Step 2. Invasion defines carcinoma. Step 3. Finding it requires removing the lesion and examining it.",
+      "choice_rationales": [
+        "Incorrect: nuclear size on sampled cells cannot show whether the capsule has been breached.",
+        "Incorrect: most of these lesions are non-functional, so serum concentrations do not separate them.",
+        "Incorrect: a radionuclide scan shows uptake, not invasion of the capsule or vessels.",
+        "Correct. Surgical removal lets the pathologist look for capsular or vascular invasion, and removes the whole neoplasm."
+      ],
+      "citations": [
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 10
+        },
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 21
+        },
+        {
+          "document": "EL_Lento.pdf",
+          "page": 12
+        },
+        {
+          "document": "EL_Lento.pdf",
+          "page": 13
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Dr. Lento review notes, limited to content also found in the cited course lecture slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Follicular neoplasms",
+      "condition_overview": "Invasion is the discriminator.",
+      "about_images": []
+    },
+    {
+      "question_id": "q-el-follicular-ras-spread",
+      "source_group_id": "g-0032c393e968484ef3e1",
+      "collection": "EL",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Follicular carcinoma spreads through blood to bone and lung and carries RAS or PAX8-PPAR alterations",
+      "stem": "A woman presents with a bone lesion from a thyroid cancer that carries a PAX8-PPAR fusion. Which behavior is typical of this tumor type?",
+      "options": [
+        "Spread mainly to cervical lymph nodes first",
+        "Spread through blood vessels to bone and lung",
+        "Secretion of calcitonin with amyloid deposits",
+        "Rapid neck invasion with tracheal compression"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. A PAX8-PPAR fusion points to follicular carcinoma. Step 2. It favors vascular spread to bone and lungs.",
+      "choice_rationales": [
+        "Incorrect: spread to cervical lymph nodes is the habit of papillary carcinoma.",
+        "Correct. A PAX8-PPAR fusion fits follicular carcinoma, which metastasizes hematogenously.",
+        "Incorrect: calcitonin with amyloid defines medullary carcinoma of C cells.",
+        "Incorrect: rapid local invasion of the neck is anaplastic carcinoma."
+      ],
+      "citations": [
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 10
+        },
+        {
+          "document": "EL_Lento.pdf",
+          "page": 13
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Dr. Lento review notes, limited to content also found in the cited course lecture slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Follicular carcinoma",
+      "condition_overview": "Vascular spread is its hallmark.",
+      "about_images": []
+    },
+    {
+      "question_id": "q-el-medullary-amyloid",
+      "source_group_id": "g-3ba920451d7ebb0af342",
+      "collection": "EL",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Amyloid in medullary thyroid carcinoma derives from calcitonin made by C cells",
+      "stem": "A thyroid tumor shows nests of polygonal cells within extracellular amyloid. From which secreted product does the amyloid arise?",
+      "options": [
+        "Thyroglobulin from follicular cells",
+        "Calcitonin from parafollicular cells",
+        "Prolactin from lactotroph cells",
+        "Parathyroid hormone from chief cells"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Nests of cells with amyloid indicate medullary carcinoma. Step 2. The amyloid is derived from calcitonin.",
+      "choice_rationales": [
+        "Incorrect: thyroglobulin is made by follicular cells, not by this C cell tumor.",
+        "Correct. Medullary carcinoma arises from C cells and their calcitonin deposits as amyloid.",
+        "Incorrect: prolactin is a pituitary lactotroph product, not made by this thyroid tumor.",
+        "Incorrect: chief cells are parathyroid cells and are not the origin of this tumor."
+      ],
+      "citations": [
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 14
+        },
+        {
+          "document": "EL_Lento.pdf",
+          "page": 13
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Dr. Lento review notes, limited to content also found in the cited course lecture slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Medullary carcinoma",
+      "condition_overview": "A C cell tumor.",
+      "about_images": []
+    },
+    {
+      "question_id": "q-el-cold-nodule",
+      "source_group_id": "g-4bdc235bef259a0e3a7a",
+      "collection": "EL",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Most cold thyroid nodules are benign but need further assessment",
+      "stem": "A radioiodine scan shows a nodule taking up less tracer than the surrounding thyroid. How should this be explained to the patient?",
+      "options": [
+        "Diagnostic of cancer, so no more testing is needed",
+        "Certainly benign, so no follow-up testing is needed",
+        "Hyperfunctioning, so it needs no cancer workup",
+        "Usually benign, but cancer risk warrants more workup"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Less uptake means cold. Step 2. Most are benign, with a malignancy risk of about 5 to 10 percent. Step 3. TSH, ultrasound risk features and size guide biopsy.",
+      "choice_rationales": [
+        "Incorrect: a cold result does not make a diagnosis of cancer.",
+        "Incorrect: a cold nodule cannot be declared benign from the scan alone.",
+        "Incorrect: a hyperfunctioning nodule is hot and takes up more tracer.",
+        "Correct. Most cold nodules are benign, yet their cancer risk is higher than that of hot nodules."
+      ],
+      "citations": [
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 25
+        },
+        {
+          "document": "EL_Lento.pdf",
+          "page": 14
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Dr. Lento review notes, limited to content also found in the cited course lecture slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Hot and cold nodules",
+      "condition_overview": "Scan results guide workup.",
+      "about_images": []
+    },
+    {
+      "question_id": "q-el-anaplastic-genetics",
+      "source_group_id": "g-6a0b01da29a38ae8b170",
+      "collection": "EL",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Anaplastic thyroid carcinoma is highly aggressive with TERT promoter, TP53 and BRAF mutations",
+      "stem": "An older man has a thyroid mass that has grown rapidly and now narrows his trachea. Sequencing shows TERT and TP53 alterations. Which diagnosis fits?",
+      "options": [
+        "Anaplastic thyroid carcinoma",
+        "Papillary thyroid carcinoma",
+        "Follicular thyroid adenoma",
+        "Medullary thyroid carcinoma"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Rapid growth and airway compression in an older adult indicate an aggressive tumor. Step 2. TP53 and TERT alterations accompany this progression.",
+      "choice_rationales": [
+        "Correct. Rapid invasion of the airway in an older adult with TERT and TP53 alterations fits anaplastic carcinoma.",
+        "Incorrect: papillary carcinoma typically has BRAF V600E or fusion drivers and spreads to cervical nodes.",
+        "Incorrect: a follicular adenoma is benign and does not invade the trachea.",
+        "Incorrect: medullary carcinoma is linked mainly to RET and produces calcitonin."
+      ],
+      "citations": [
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 12
+        },
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 13
+        },
+        {
+          "document": "EL_Lento.pdf",
+          "page": 14
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Dr. Lento review notes, limited to content also found in the cited course lecture slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Anaplastic carcinoma",
+      "condition_overview": "Rapid invasion threatens the airway.",
+      "about_images": []
+    },
+    {
+      "question_id": "q-el-secondary-hpt-ckd",
+      "source_group_id": "g-917354a47451d20f7dbf",
+      "collection": "EL",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "CKD causes secondary hyperparathyroidism through phosphate retention and reduced active vitamin D",
+      "stem": "A man with advanced chronic kidney disease has a high PTH. Which serum pattern and cause best fit?",
+      "options": [
+        "High calcium, low phosphate from an adenoma",
+        "High calcium, high phosphate with high calcitriol",
+        "Low calcium, high phosphate with low calcitriol",
+        "Low calcium, low phosphate from absent PTH"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Failing kidneys retain phosphate. Step 2. They also form less active vitamin D. Step 3. Calcium falls and PTH rises reactively.",
+      "choice_rationales": [
+        "Incorrect: high calcium with low phosphate is primary hyperparathyroidism from an adenoma.",
+        "Incorrect: diseased kidneys form less calcitriol, not more.",
+        "Correct. Retained phosphate and reduced active vitamin D lower calcium and drive PTH upward.",
+        "Incorrect: PTH is high in this man, so it is not absent."
+      ],
+      "citations": [
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 44
+        },
+        {
+          "document": "EL_Lento.pdf",
+          "page": 15
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Dr. Lento review notes, limited to content also found in the cited course lecture slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Secondary hyperparathyroidism",
+      "condition_overview": "A reactive rise in PTH.",
+      "about_images": []
+    },
+    {
+      "question_id": "q-el-phpt-clinical",
+      "source_group_id": "g-ea3f1a852a34224bfcf0",
+      "collection": "EL",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Primary hyperparathyroidism presents with features of hypercalcemia",
+      "stem": "A woman has a PTH-secreting parathyroid adenoma. Which cluster of findings is most consistent with her disorder?",
+      "options": [
+        "Muscle weakness, constipation and kidney stones",
+        "Tetany, muscle cramps and perioral numbness",
+        "Heat intolerance, fine tremor and weight loss",
+        "Cold intolerance, dry skin and weight gain"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. An adenoma raises PTH and calcium. Step 2. High calcium produces bone pain, kidney stones, gastrointestinal and mental changes, and muscle weakness.",
+      "choice_rationales": [
+        "Correct. Hypercalcemia causes muscle weakness and constipation, and raised urinary calcium forms stones.",
+        "Incorrect: tetany, cramps and numbness reflect low calcium.",
+        "Incorrect: heat intolerance and tremor suggest thyroid hormone excess.",
+        "Incorrect: cold intolerance and weight gain suggest thyroid hormone deficiency."
+      ],
+      "citations": [
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 20
+        },
+        {
+          "document": "EL_Lento.pdf",
+          "page": 15
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Dr. Lento review notes, limited to content also found in the cited course lecture slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Primary hyperparathyroidism",
+      "condition_overview": "Findings follow the high calcium.",
+      "about_images": []
+    },
+    {
+      "question_id": "q-el-men2b-features",
+      "source_group_id": "g-6f31931632631476a478",
+      "collection": "EL",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "MEN2B combines medullary carcinoma and pheochromocytoma with mucosal neuromas and marfanoid habitus",
+      "stem": "A tall, long-limbed teenager has small neuromas on his lips and tongue and a medullary thyroid carcinoma. Which additional tumor should be sought?",
+      "options": [
+        "Parathyroid adenoma",
+        "Pituitary adenoma",
+        "Pancreatic islet tumor",
+        "Pheochromocytoma"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Mucosal neuromas and marfanoid habitus mark MEN2B. Step 2. Its tumors are medullary thyroid carcinoma and pheochromocytoma.",
+      "choice_rationales": [
+        "Incorrect: parathyroid adenoma or hyperplasia belongs to MEN1 and MEN2A, not MEN2B.",
+        "Incorrect: pituitary adenoma is part of MEN1.",
+        "Incorrect: pancreatic islet involvement is part of MEN1.",
+        "Correct. These features indicate MEN2B, which includes pheochromocytoma with medullary carcinoma."
+      ],
+      "citations": [
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 16
+        },
+        {
+          "document": "EL_Lento.pdf",
+          "page": 21
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "Dr. Lento review notes, limited to content also found in the cited course lecture slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "MEN syndromes",
+      "condition_overview": "MEN2B lacks parathyroid involvement.",
+      "about_images": []
     }
   ],
   "cases": [],

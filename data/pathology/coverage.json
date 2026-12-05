@@ -123,6 +123,46 @@
         "Add cross-lecture E10+E12+E18 thyroid nodule workup & MEN2 synthesis items"
       ],
       "basis": "12 schema-v2 Pathology items (7 visuals + 5 text) grounded in E18 RLS, Slides, and Transcript."
+    },
+    "E23": {
+      "status": "Reviewed and integrated (Quiz 2)",
+      "tested_summary": [
+        "Severity of hypercalcemia",
+        "Non-PTH hypercalcemia",
+        "Uncommon causes of hypercalcemia",
+        "Hypercalcemia of malignancy",
+        "Calcitriol-mediated malignancy",
+        "Asymptomatic primary hyperparathyroidism",
+        "Imaging in hyperparathyroidism",
+        "T-score and Z-score",
+        "Fragility fracture"
+      ],
+      "gaps": [],
+      "basis": "9 text vignettes from the E23 case session slides."
+    },
+    "EL": {
+      "status": "Reviewed and integrated (Quiz 2)",
+      "tested_summary": [
+        "SIADH",
+        "AVP deficiency and resistance",
+        "Acromegaly and gigantism",
+        "Combined pituitary failure",
+        "Prolactin control",
+        "Hyperthyroid lab patterns",
+        "Eye signs of hyperthyroidism",
+        "Goiter",
+        "Dyshormonogenetic goiter",
+        "Follicular neoplasms",
+        "Follicular carcinoma",
+        "Medullary carcinoma",
+        "Hot and cold nodules",
+        "Anaplastic carcinoma",
+        "Secondary hyperparathyroidism",
+        "Primary hyperparathyroidism",
+        "MEN syndromes"
+      ],
+      "gaps": [],
+      "basis": "17 text vignettes from Dr. Lento's review notes, limited to content also in course lectures."
     }
   }
 }

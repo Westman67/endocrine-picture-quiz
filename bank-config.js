@@ -13,8 +13,8 @@ export const BANKS = Object.fromEntries(BANK_OPTIONS.map(({ id, label, href }) =
     brand: `${label.toUpperCase()} PICTURE QUIZ`,
     eyebrow: `Endocrine · ${label}`,
     description: id === 'physiology'
-        ? 'Practice E1–E4, E7–E10, E13, E14, E16, E20, and E22 lectures plus EX RxBricks (EX.1–EX.5, EX.7, EX.11) covering embryology, histology, hormone physiology, receptor signaling, hypothalamic-pituitary axes, posterior pituitary water balance, thyroid physiology, PTH/calcium/vitamin D/CaSR/FHH, appetite & body weight control, GH/prolactin, energy homeostasis & integration of metabolism, E9 mini-case review, and E13 Quiz 1 review.'
-        : 'Practice E5 pituitary pathology, E12 non-neoplastic thyroid pathology, E17 parathyroid pathology & MEN syndromes, and E18 thyroid neoplasms & molecular genetics plus EX RxBricks (EX.4–EX.6, EX.8, EX.9, EX.12).',
+        ? 'Practice E1–E4, E7–E10, E13, E14, E16, E20, E22, and E23 lectures plus EX RxBricks (EX.1–EX.5, EX.7, EX.11) covering embryology, histology, hormone physiology, receptor signaling, hypothalamic-pituitary axes, posterior pituitary water balance, thyroid physiology, PTH/calcium/vitamin D/CaSR/FHH, appetite & body weight control, GH/prolactin, energy homeostasis & integration of metabolism, E9 mini-case review, and E13 Quiz 1 review.'
+        : 'Practice E5 pituitary pathology, E12 non-neoplastic thyroid pathology, E17 parathyroid pathology & MEN syndromes, E18 thyroid neoplasms & molecular genetics, E23, and Dr. Lento review (EL) plus EX RxBricks (EX.4–EX.6, EX.8, EX.9, EX.12).',
     footer: `Endocrine · ${label} · Local picture quiz`,
     homeUrl: href,
 }]));
@@ -42,7 +42,7 @@ export const PHARMACOLOGY = {
     title: 'Endocrine · Pharmacology Quiz',
     brand: 'PHARMACOLOGY QUIZ',
     eyebrow: 'Endocrine · Pharmacology',
-    description: 'Practice E6 pituitary pharmacology, E15 thyroid pharmacology, and E19 metabolic bone disease pharmacology (bisphosphonates, denosumab, estrogens, raloxifene, calcitonin, teriparatide/abaloparatide, romosozumab, Paget disease) plus EX RxBricks (EX.4, EX.5, EX.10).',
+    description: 'Practice E6 pituitary pharmacology, E15 thyroid pharmacology, and E19 metabolic bone disease pharmacology (bisphosphonates, denosumab, estrogens, raloxifene, calcitonin, teriparatide/abaloparatide, romosozumab, Paget disease) and E23 plus EX RxBricks (EX.4, EX.5, EX.10).',
     footer: 'Endocrine · Pharmacology · Local quiz',
     homeUrl: '?bank=pharmacology',
 };
@@ -68,7 +68,7 @@ export const EXAM_SCOPE_KEY = 'endocrine-exam-scope-v1';
 export const DEFAULT_EXAM_SCOPE = 'quiz2';
 export const EXAM_SCOPES = [
     { id: 'quiz1', label: 'Quiz 1', detail: 'E1–E9 · EX.1–EX.5 · Q1' },
-    { id: 'quiz2', label: 'Quiz 2', detail: 'E10+ · EX.6–EX.12' },
+    { id: 'quiz2', label: 'Quiz 2', detail: 'E10+ · EL · EX.6–EX.12' },
     { id: 'all', label: 'All', detail: 'Cumulative' },
 ];
 

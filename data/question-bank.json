@@ -14217,6 +14217,228 @@
           "source": "Endo Pictures · E15"
         }
       ]
+    },
+    {
+      "question_id": "q-e23-vitd-vs-pth-phosphate",
+      "source_group_id": "g-ce3e877efb4e7b565f0a",
+      "collection": "E23",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "PTH raises serum calcium while lowering or not changing phosphate, whereas calcitriol raises both",
+      "stem": "A researcher infuses calcitriol into one healthy volunteer and PTH into another. Both show a rise in serum calcium. Which finding best separates the calcitriol response from the PTH response?",
+      "options": [
+        "Urinary phosphate excretion rises sharply",
+        "Bone resorption falls below its baseline",
+        "Serum phosphate rises along with serum calcium",
+        "Renal calcium excretion rises markedly"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. PTH releases calcium and phosphate from bone but also increases renal phosphate excretion, so serum phosphate is unchanged or falls. Step 2. Calcitriol increases intestinal absorption and bone resorption and decreases renal excretion, so both ions rise.",
+      "choice_rationales": [
+        "Incorrect: a sharp rise in urinary phosphate excretion is the renal signature of PTH, not of calcitriol.",
+        "Incorrect: bone resorption does not fall. Both calcitriol and PTH increase resorption.",
+        "Correct. Calcitriol raises intestinal absorption and lowers renal excretion of phosphate, so phosphate climbs with calcium.",
+        "Incorrect: calcitriol lowers renal calcium excretion and PTH raises calcium reabsorption, so neither does this."
+      ],
+      "citations": [
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 3
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 4
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "E23 case session slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "PTH versus calcitriol",
+      "condition_overview": "Both raise calcium. They differ in what happens to phosphate.",
+      "about_images": [
+        {
+          "image": "assets/display/slide-5b757b9a9c0d66a6d1ad.webp",
+          "slide_image": "assets/display/slide-5b757b9a9c0d66a6d1ad.webp",
+          "caption": "PTH effects on calcium and phosphate",
+          "source": "E23 slides, p. 3"
+        },
+        {
+          "image": "assets/display/slide-815db6afdb193ae7e504.webp",
+          "slide_image": "assets/display/slide-815db6afdb193ae7e504.webp",
+          "caption": "Vitamin D activation and effects",
+          "source": "E23 slides, p. 4"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e23-acute-hypercalcemia-polyuria",
+      "source_group_id": "g-0a0da8fefbd28aed5faf",
+      "collection": "E23",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Moderate to severe acute hypercalcemia causes nephrogenic diabetes insipidus, constipation, neurologic slowing and a short QT",
+      "stem": "A 66-year-old man has 4 days of thirst, large urine volumes, constipation and confusion. Serum total calcium is 13.4 mg/dL. Which additional finding is most expected?",
+      "options": [
+        "Short QT interval on electrocardiogram",
+        "Carpopedal spasm during cuff inflation",
+        "Brisk reflexes with perioral tingling",
+        "Prolonged QT interval on electrocardiogram"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. A calcium of 13.4 mg/dL is moderate hypercalcemia. Step 2. Features include polyuria from nephrogenic diabetes insipidus, constipation, confusion, hyporeflexia, a short QT and a prolonged PR interval.",
+      "choice_rationales": [
+        "Correct. Moderate to severe hypercalcemia shortens the QT interval alongside the renal, gut and neurologic features he has.",
+        "Incorrect: carpopedal spasm with cuff inflation is the Trousseau sign of low calcium, not high calcium.",
+        "Incorrect: brisk reflexes and perioral tingling reflect neuromuscular irritability. High calcium causes hyporeflexia.",
+        "Incorrect: a prolonged QT interval belongs to hypocalcemia, the opposite disturbance."
+      ],
+      "citations": [
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 6
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 9
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "E23 case session slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Acute hypercalcemia",
+      "condition_overview": "Renal, gut, neurologic and cardiac findings appear together.",
+      "about_images": [
+        {
+          "image": "assets/display/slide-2cfdda6b3821e1e56e96.webp",
+          "slide_image": "assets/display/slide-2cfdda6b3821e1e56e96.webp",
+          "caption": "Presentation of acute hypercalcemia",
+          "source": "E23 slides, p. 6"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e23-corrected-calcium-high",
+      "source_group_id": "g-fa85e97b4078fbf8f0da",
+      "collection": "E23",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Albumin correction can show that a normal total calcium hides hypercalcemia",
+      "stem": "A malnourished 70-year-old man with cancer is confused. Total calcium is 10.2 mg/dL (8.5 to 10.5) and albumin is 2.0 g/dL. What is his corrected calcium and its meaning?",
+      "options": [
+        "11.8 mg/dL, indicating hypercalcemia",
+        "8.6 mg/dL, indicating a normal level",
+        "10.2 mg/dL, indicating a normal level",
+        "12.2 mg/dL, indicating hypercalcemia"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Corrected calcium equals measured calcium plus 0.8 times (4.0 minus albumin). Step 2. 10.2 plus 0.8 times 2.0 equals 11.8 mg/dL. Step 3. The normal-looking total value hid hypercalcemia.",
+      "choice_rationales": [
+        "Correct. 10.2 plus 0.8 times 2.0 gives 11.8, which is above the reference range.",
+        "Incorrect: 8.6 mg/dL, indicating a normal level, comes from subtracting the 1.6 correction instead of adding it.",
+        "Incorrect: 10.2 mg/dL is the uncorrected value, so indicating a normal level ignores the low albumin.",
+        "Incorrect: 12.2 mg/dL overshoots, indicating hypercalcemia by adding more than 0.8 times the albumin deficit of 2.0."
+      ],
+      "citations": [
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 13
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 14
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "E23 case session slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Albumin-corrected calcium",
+      "condition_overview": "Low albumin lowers total calcium without necessarily lowering the ionized fraction.",
+      "about_images": [
+        {
+          "image": "assets/display/slide-c5d763adc50088f6c4f1.webp",
+          "slide_image": "assets/display/slide-c5d763adc50088f6c4f1.webp",
+          "caption": "Albumin correction",
+          "source": "E23 slides, p. 13"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e23-hypocalcemia-low-pth",
+      "source_group_id": "g-7e82f6f13af02fbaa9d6",
+      "collection": "E23",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Vignette",
+      "tested_concept": "Primary hypoparathyroidism gives low PTH, while calcium loss, vitamin D deficiency and PTH resistance give high PTH",
+      "stem": "Four patients have true hypocalcemia. In which patient would PTH be expected to be low?",
+      "options": [
+        "A man with acute pancreatitis",
+        "A child with severe vitamin D deficiency",
+        "A teen with pseudohypoparathyroidism",
+        "A woman with APS type 1 and candidiasis"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. PTH is the first test in hypocalcemia. Step 2. Low PTH means the glands failed, from autoimmunity, surgery or genetic causes. The other groups keep high PTH.",
+      "choice_rationales": [
+        "Incorrect: pancreatitis removes calcium from the circulation and healthy parathyroids respond with high PTH.",
+        "Incorrect: vitamin D deficiency lowers absorption and drives a compensatory rise in PTH.",
+        "Incorrect: pseudohypoparathyroidism is resistance to PTH, so circulating PTH is high.",
+        "Correct. Autoimmune destruction in APS type 1 is primary hypoparathyroidism, so PTH is low."
+      ],
+      "citations": [
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 26
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "E23 case session slides.",
+      "accepted_synonyms": [],
+      "review_status": "verified",
+      "case_context": "",
+      "condition_name": "Causes of hypocalcemia",
+      "condition_overview": "Sort by the PTH level.",
+      "about_images": [
+        {
+          "image": "assets/display/slide-0ec034376b3bc9daa2dc.webp",
+          "slide_image": "assets/display/slide-0ec034376b3bc9daa2dc.webp",
+          "caption": "Causes of hypocalcemia",
+          "source": "E23 slides, p. 18"
+        }
+      ]
     }
   ],
   "cases": [],

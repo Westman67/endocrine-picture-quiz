@@ -15,7 +15,7 @@ let examScope=resolveExamScope(window.location.search,(()=>{try{return localStor
 const KEY=CONFIG.progressKey, PREF_KEY=CONFIG.preferencesKey, $=s=>document.querySelector(s), esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let bank=[],bankVersion,manifest,manifestRequest,coverageRequest,remediation=null,coverage={lectures:{}},p=empty(),screen='home',zoom=1,original=false,imageTone='normal',settings=defaultSettings();
 let storageLocked=false,lecturesOpen=false,exLecturesOpen=false,sectionFiltersOpen=false,reviewFilter='all',triageMode=false,triageIndex=0;
-const EX_TITLES={'EX.1':'Development','EX.2':'Histology','EX.3':'Receptors','EX.4':'Hypothal-Pit','EX.5':'AVP & SIADH','EX.6':'Thyroid','EX.7':'Ca²⁺ & PO₄³⁻','EX.8':'Adrenal & CAH','EX.9':'MEN & NETs','EX.10':'Meds & Labs','EX.11':'Appetite','EX.12':'Diabetes','Q1':'Group Quiz 1'};let byId={};const root=$('#app');let timer;
+const EX_TITLES={'EL':'Lento review','EX.1':'Development','EX.2':'Histology','EX.3':'Receptors','EX.4':'Hypothal-Pit','EX.5':'AVP & SIADH','EX.6':'Thyroid','EX.7':'Ca²⁺ & PO₄³⁻','EX.8':'Adrenal & CAH','EX.9':'MEN & NETs','EX.10':'Meds & Labs','EX.11':'Appetite','EX.12':'Diabetes','Q1':'Group Quiz 1'};let byId={};const root=$('#app');let timer;
 
 const IMAGE_TONES=[['normal','Tone: Normal'],['contrast','Tone: High Contrast'],['brighten','Tone: Brighten']];
 const THEME_KEY='endo-quiz-color-scheme';
@@ -473,7 +473,7 @@ function combinedHome() {
                 <div class="lecture-boxes mt">${lectures.map(id=>{const tot=sectionPool.filter(q=>q.collection===id).length;const n=lectureFiltered?combinedPool({...settings,collection:[id]}).filter(q=>!selected.size||selected.has(q.studySection)).length:tot;const sub=EX_TITLES[id]?`${EX_TITLES[id]} · `:'';return `<label class="select-box"><input type="checkbox" name="lecture" value="${esc(id)}" aria-label="${esc(id)}" ${chosenLectures.includes(id)?'checked':''}><span class="box-face"><strong>${esc(id)}</strong><small>${esc(sub)}${lectureFiltered?`${n}/${tot}`:`${tot} ${tot===1?'Q':'Qs'}`}</small></span></label>`;}).join('')}</div>
                 <div class="row mt">
                     <button id="all-lectures" class="quiet" ${settings.collection==='all'||chosenLectures.length===lectures.length?'disabled':''}>Select all</button>
-                    ${(()=>{const core=lectures.filter(id=>!id.startsWith('EX.')&&id!=='Q1');if(!core.length)return '';const label=core.length===1?`Core ${core[0]} only`:`Core ${core[0]}–${core[core.length-1]} only`;return `<button id="core-only-lectures" class="quiet">${esc(label)}</button>`;})()}
+                    ${(()=>{const core=lectures.filter(id=>!id.startsWith('EX.')&&id!=='Q1'&&id!=='EL');if(!core.length)return '';const label=core.length===1?`Core ${core[0]} only`:`Core ${core[0]}–${core[core.length-1]} only`;return `<button id="core-only-lectures" class="quiet">${esc(label)}</button>`;})()}
                     ${lectures.includes('Q1')?'<button id="q1-only-lectures" class="quiet">Group Quiz 1 only</button>':''}
                     ${lectures.some(id=>id.startsWith('EX.'))?'<button id="ex-only-lectures" class="quiet">EX RxBricks only</button>':''}
                     <button id="clear-lectures" class="quiet" ${!chosenLectures.length?'disabled':''}>Clear</button>
@@ -557,7 +557,7 @@ function combinedHome() {
         combinedHome();
         root.querySelectorAll('input[name=lecture]')[index].focus({preventScroll:true});
     });
-    bind('core-only-lectures',()=>{settings.collection=lectures.filter(id=>!id.startsWith('EX.')&&id!=='Q1');saveSettings();combinedHome();$('#combined-lectures summary').focus({preventScroll:true});});
+    bind('core-only-lectures',()=>{settings.collection=lectures.filter(id=>!id.startsWith('EX.')&&id!=='Q1'&&id!=='EL');saveSettings();combinedHome();$('#combined-lectures summary').focus({preventScroll:true});});
     bind('q1-only-lectures',()=>{settings.collection=['Q1'];saveSettings();combinedHome();$('#combined-lectures summary').focus({preventScroll:true});});
     bind('ex-only-lectures',()=>{settings.collection=lectures.filter(id=>id.startsWith('EX.'));saveSettings();combinedHome();$('#combined-lectures summary').focus({preventScroll:true});});
     bind('all-lectures',()=>{

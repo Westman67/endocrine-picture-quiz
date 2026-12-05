@@ -74,6 +74,16 @@
         "Add cross-lecture E14+E17+E19 bone remodeling & osteoporosis drug-selection synthesis items"
       ],
       "basis": "12 schema-v2 Pharmacology items (3 visuals + 9 text) grounded in E19 RLS, Slides, and Transcript."
+    },
+    "E23": {
+      "status": "Reviewed and integrated (Quiz 2)",
+      "tested_summary": [
+        "Pseudohypoparathyroidism",
+        "Who needs treatment",
+        "Osteoporosis drugs"
+      ],
+      "gaps": [],
+      "basis": "3 text vignettes from the E23 case session slides."
     }
   }
 }
