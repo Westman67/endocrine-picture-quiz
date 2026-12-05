@@ -712,7 +712,7 @@ function applyTone(frame){
 }
 function imageMarkup(q,reveal){
     const toneLabel=IMAGE_TONES.find(([id])=>id===imageTone)?.[1]||'Tone: Normal';
-    return `<div class="visual${q.case_id&&q.joint_panels?' case-paired':''}">${imagePanel('frame','quiz-image','Quiz source image','high')}<div class="image-toolbar"><div class="row"><button id="zoom-out" aria-label="Zoom out">−</button><button id="zoom-in" aria-label="Zoom in">+</button><button id="fit">Fit image</button></div><span class="fine" id="zoom-label">100%</span></div><div class="image-toolbar">${reveal?`<button id="original" class="${q.image!==q.original_image?'original-hint':''}">Show teaching original</button>`:'<span class="fine">Quiz image only</span>'}<div class="row"><button id="image-tone" class="pill-btn">${toneLabel}</button><button id="fullscreen">Full image</button></div></div></div>`;
+    return `<div class="visual${q.case_id&&q.joint_panels?' case-paired':''}">${imagePanel('frame','quiz-image','Quiz source image','high')}<div class="image-toolbar"><div class="row"><button id="zoom-out" aria-label="Zoom out">−</button><button id="zoom-in" aria-label="Zoom in">+</button><button id="fit">Fit image</button></div><span class="fine" id="zoom-label">100%</span></div><div class="image-toolbar">${reveal?`<button id="original" class="${q.slide_image||q.image!==q.original_image?'original-hint':''}">Show teaching original</button>`:'<span class="fine">Quiz image only</span>'}<div class="row"><button id="image-tone" class="pill-btn">${toneLabel}</button><button id="fullscreen">Full image</button></div></div></div>`;
 }
 function setZoom(frame,scale){
     frame.classList.toggle('zoomed',scale>1);
@@ -724,7 +724,7 @@ function applyZoom(q){
     if(!frame)return;
     setZoom(frame,zoom);
     applyTone(frame);
-    const source=original?q.original_image:zoom>1?q.zoom_image:q.image;
+    const source=original?q.slide_image||q.original_image:zoom>1?q.zoom_image:q.image;
     frame.querySelector('img').alt=original?'Teaching original':'Quiz source image';
     loadImage(frame,source);
     $('#zoom-label').textContent=`${Math.round(zoom*100)}%`;
@@ -776,7 +776,7 @@ function wireImage(q,reveal){
         dialog.querySelector('#full-fit').onclick=()=>{scale=1;apply();};
         enablePan(frame,()=>scale>1);
         dialog.onclose=()=>dialog.remove();
-        loadImage(frame,showOriginal?q.original_image:q.zoom_image);
+        loadImage(frame,showOriginal?q.slide_image||q.original_image:q.zoom_image);
     });
     if(!$('#frame'))return;
     enablePan($('#frame'),()=>zoom>1);
