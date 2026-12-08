@@ -232,13 +232,13 @@
       "basis": "12 schema-v2 Physiology items (5 visuals + 7 text) grounded in E14 RLS, Slides, Notes, and Transcript."
     },
     "E22": {
-      "status": "Reviewed and integrated (Quiz 2)",
+      "status": "Reviewed and integrated (Post Quiz)",
       "tested_summary": [
         "Body weight regulation, energy expenditure (RMR/proton leak), set-point adaptation, visceral MRI fat, substrate oxidation",
         "Appetite-regulating hormones and peptides: orexigenic (NPY, galanin, MCH, ghrelin) vs. anorexigenic (PYY, CCK, serotonin 5-HT2C, central insulin, leptin resistance, inverse adiponectin, GLP-1R)"
       ],
       "gaps": [],
-      "basis": "17 schema-v2 Physiology items (5 visuals + 12 text) grounded in E22 Body Weight Control RLS and Notes."
+      "basis": "21 schema-v2 Physiology items (5 visuals + 16 text) grounded in E22 Body Weight Control RLS."
     },
     "E23": {
       "status": "Reviewed and integrated (Quiz 2)",
@@ -261,12 +261,12 @@
       "basis": "20 schema-v2 Physiology items (10 visuals including both E24 histology micrographs + 10 text) grounded in E24 Physiology of the Adrenal Glands RLS, Notes, Tran 1-2, and Detailed Notes."
     },
     "E21": {
-      "status": "Reviewed and integrated (Quiz 2)",
+      "status": "Reviewed and integrated (Post Quiz)",
       "tested_summary": [
         "Obesity medicine physical exam (acanthosis nigricans/insulin resistance), BMI screening vs preclinical/clinical obesity staging, and neurohormonal weight-regain biology / adaptive thermogenesis"
       ],
       "gaps": [],
-      "basis": "3 schema-v2 Physiology items (1 visual + 2 text) grounded in E21 Obesity Medicine RLS."
+      "basis": "7 schema-v2 Physiology items (2 visuals + 5 text) grounded in E21 Obesity Medicine RLS."
     }
   }
 }

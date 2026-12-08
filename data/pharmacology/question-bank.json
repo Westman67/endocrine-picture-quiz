@@ -4324,7 +4324,7 @@
       "question_id": "q-e21-weight-promoting-medications",
       "source_group_id": "g-551d0b9493276d9fc713",
       "collection": "E21",
-      "exam_block": "quiz2",
+      "exam_block": "postquiz",
       "source_origin": "lecture",
       "category": "Questions",
       "visual_kind": "text",
@@ -4365,7 +4365,7 @@
       "question_id": "q-e21-orlistat-pancreatic-lipase",
       "source_group_id": "g-8459fcc801a754aed5e6",
       "collection": "E21",
-      "exam_block": "quiz2",
+      "exam_block": "postquiz",
       "source_origin": "lecture",
       "category": "Questions",
       "visual_kind": "text",
@@ -4402,7 +4402,7 @@
       "question_id": "q-e21-naltrexone-bupropion-pomc-contraindications",
       "source_group_id": "g-780cac2c586ebbc182a7",
       "collection": "E21",
-      "exam_block": "quiz2",
+      "exam_block": "postquiz",
       "source_origin": "lecture",
       "category": "Questions",
       "visual_kind": "text",
@@ -4443,7 +4443,7 @@
       "question_id": "q-e21-phentermine-topiramate-teratogenicity-acidosis",
       "source_group_id": "g-03d25d91bb1fd5877494",
       "collection": "E21",
-      "exam_block": "quiz2",
+      "exam_block": "postquiz",
       "source_origin": "lecture",
       "category": "Questions",
       "visual_kind": "text",
@@ -4480,7 +4480,7 @@
       "question_id": "q-e21-incretins-semaglutide-tirzepatide-setmelanotide",
       "source_group_id": "g-562af2b1e98eace4b8a0",
       "collection": "E21",
-      "exam_block": "quiz2",
+      "exam_block": "postquiz",
       "source_origin": "lecture",
       "category": "Questions",
       "visual_kind": "text",
@@ -4522,6 +4522,178 @@
         {
           "document": "E21 Obesity Medicine RLS.pdf",
           "page": 48
+        }
+      ]
+    },
+    {
+      "question_id": "q-e21-naltrexone-bupropion-pomc-diagram",
+      "source_id": "s-4d0c2128bfde160941cd",
+      "source_group_id": "g-4d0c2128bfde160941cd",
+      "variant_id": "v-4d0c2128bfde160941cd",
+      "collection": "E21",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Hypothalamic Pharmacology Diagram",
+      "tested_concept": "Naltrexone–bupropion targets the green hypothalamic POMC neuron: bupropion stimulates POMC firing while naltrexone antagonizes the inhibitory μ-opioid receptor (μ-OR) to prevent β-endorphin autoinhibition",
+      "visual_target": "Green POMC neuron bearing the blue inhibitory μ-OR receptor vs yellow NPY/AgRP neuron",
+      "image": "assets/display/e21-c99ea65bcbc714d3.webp",
+      "original_image": "assets/originals/c99ea65bcbc714d3.png",
+      "zoom_image": "assets/zoom/e21-c99ea65bcbc714d3.webp",
+      "slide_image": "assets/display/slide-c8b995a7ed3e7613.webp",
+      "original_filename": "Naltrexone Bupropion Action on POMC Neurons - Diagram.png",
+      "stem": "Which FDA-approved weight-loss combination stimulates the green hypothalamic neuron shown while simultaneously blocking its blue μ-OR receptor to prevent autoinhibitory feedback?",
+      "options": [
+        "Naltrexone–bupropion",
+        "Phentermine–topiramate",
+        "Orlistat monotherapy",
+        "Tirzepatide monotherapy"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The green neuron is an anorexigenic hypothalamic POMC neuron expressing inhibitory μ-opioid receptors (μ-OR) that normally mediate negative autoinhibition by β-endorphin. Step 2. Naltrexone–bupropion combines bupropion (which stimulates POMC neurons to suppress appetite and cravings) with naltrexone (a μ-opioid receptor antagonist that blocks μ-OR autoinhibition, sustaining POMC firing).",
+      "choice_rationales": [
+        "Correct: Bupropion activates hypothalamic POMC neurons while naltrexone blocks the μ-opioid receptor (μ-OR) shown on the green neuron to remove β-endorphin autoinhibition.",
+        "Incorrect: Phentermine raises hypothalamic norepinephrine and topiramate modulates GABA, glutamate, and carbonic anhydrase rather than antagonizing POMC μ-opioid receptors.",
+        "Incorrect: Orlistat acts exclusively in the gastrointestinal lumen to inhibit pancreatic lipase rather than targeting hypothalamic POMC μ-OR signaling.",
+        "Incorrect: Tirzepatide is a dual GIP/GLP-1 receptor agonist rather than a μ-opioid receptor antagonist combination."
+      ],
+      "condition_name": "Naltrexone–Bupropion Action on POMC Neurons",
+      "condition_overview": "Bupropion stimulates hypothalamic POMC neurons while naltrexone blocks inhibitory μ-opioid receptors (μ-OR), removing β-endorphin autoinhibition to sustain appetite and craving suppression.",
+      "visual_clues": [
+        "Green POMC neuron opposes the yellow orexigenic NPY/AgRP neuron at the target site",
+        "Blue μ-OR receptor sits on the POMC cell body, mediating β-endorphin autoinhibition blocked by naltrexone"
+      ],
+      "citations": [
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 39
+        }
+      ]
+    },
+    {
+      "question_id": "q-e21-sympathomimetics-schedule-iv-3mo",
+      "source_group_id": "g-97802ba1b78794c92378",
+      "collection": "E21",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Sympathomimetic Obesity Drugs",
+      "tested_concept": "Sympathomimetic appetite suppressants (e.g., phentermine) raise central norepinephrine, are Schedule IV controlled substances FDA-approved for short-term (3-month) use, and cause insomnia, dry mouth, constipation, euphoria, palpitations, and hypertension",
+      "stem": "A patient asks about phentermine monotherapy as an inexpensive oral weight-loss option. Which regulatory classification, approved duration, and adverse-effect profile accurately describe sympathomimetic monotherapy?",
+      "options": [
+        "Schedule IV agent approved for 3 months; raises norepinephrine causing insomnia, dry mouth, and hypertension",
+        "Over-the-counter lipase inhibitor approved indefinitely; causes oily spotting and fat-soluble vitamin deficiency",
+        "Non-controlled daily peptide approved for 5 years; causes transient nausea and slows gastric emptying",
+        "Schedule II opioid antagonist approved for 12 months; precipitates withdrawal and non-anion gap acidosis"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Sympathomimetic agents (such as phentermine) suppress appetite by increasing central norepinephrine release and are classified as Schedule IV controlled substances with FDA approval for short-term (3-month) monotherapy. Step 2. Adrenergic stimulation produces predictable adverse effects including insomnia, dry mouth, constipation, euphoria, palpitations, and elevated blood pressure.",
+      "choice_rationales": [
+        "Correct: Sympathomimetic monotherapy is Schedule IV, FDA-approved for 3 months, and acts via norepinephrine (causing insomnia, dry mouth, constipation, palpitations, and hypertension).",
+        "Incorrect: Over-the-counter pancreatic lipase inhibition with oily GI symptoms describes orlistat, not sympathomimetics.",
+        "Incorrect: Non-controlled peptide therapy slowing gastric emptying describes GLP-1 receptor agonists (liraglutide/semaglutide), not phentermine.",
+        "Incorrect: Opioid antagonism describes naltrexone, and carbonic anhydrase-related non-anion gap acidosis describes topiramate."
+      ],
+      "condition_name": "Sympathomimetic Appetite Suppressants (Phentermine)",
+      "condition_overview": "Sympathomimetics raise norepinephrine, are Schedule IV controlled substances approved for 3 months, and cause insomnia, dry mouth, constipation, euphoria, palpitations, and hypertension.",
+      "citations": [
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 36
+        },
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 37
+        }
+      ]
+    },
+    {
+      "question_id": "q-e21-pipeline-dual-triple-incretin-amylin",
+      "source_group_id": "g-d4881824ea768e3b0bc6",
+      "collection": "E21",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "matching",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Emerging Obesity Pharmacotherapy",
+      "tested_concept": "Emerging obesity pipeline classes include retatrutide (GLP-1/GIP/glucagon triple agonist), CagriSema (GLP-1 + amylin dual), survodutide/mazdutide/pemvidutide (GLP-1/glucagon dual), petrelintide/eloralintide (amylin agonists), and orforglipron/danuglipron (oral nonpeptide GLP-1 agonists)",
+      "stem": "Several next-generation incretin and amylin agents are advancing through clinical trials for obesity. Which agent-to-receptor-class pairing is accurate?",
+      "options": [
+        "Retatrutide: GLP-1/GIP/glucagon triple agonist; CagriSema: GLP-1 plus amylin agonist",
+        "Survodutide: pancreatic lipase inhibitor; petrelintide: Schedule IV sympathomimetic",
+        "Retatrutide: pure amylin antagonist; danuglipron: injectable MC4R agonist",
+        "CagriSema: GLP-1/GIP/glucagon triple agonist; pemvidutide: μ-opioid antagonist"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Emerging obesity therapies combine complementary satiety and energy-expenditure pathways: retatrutide activates GLP-1, GIP, and glucagon receptors (triple agonist), while CagriSema pairs a GLP-1 agonist with an amylin agonist. Step 2. Other pipeline classes include GLP-1/glucagon dual agonists (survodutide, mazdutide, pemvidutide), selective amylin agonists (petrelintide, eloralintide), and oral nonpeptide GLP-1 agonists (orforglipron, danuglipron).",
+      "choice_rationales": [
+        "Correct: Retatrutide is a GLP-1/GIP/glucagon triple receptor agonist and CagriSema combines a GLP-1 receptor agonist with an amylin receptor agonist.",
+        "Incorrect: Survodutide is a GLP-1/glucagon dual agonist (not a lipase inhibitor) and petrelintide is an amylin agonist (not a sympathomimetic).",
+        "Incorrect: Retatrutide is a triple GLP-1/GIP/glucagon agonist and danuglipron is an oral nonpeptide GLP-1 agonist (setmelanotide is the MC4R agonist).",
+        "Incorrect: CagriSema is a GLP-1/amylin combination (not a triple agonist) and pemvidutide is a GLP-1/glucagon dual agonist (naltrexone is the μ-opioid antagonist)."
+      ],
+      "condition_name": "Emerging Multi-Receptor Obesity Pipeline (Retatrutide, CagriSema, Amylin, Oral GLP-1)",
+      "condition_overview": "Pipeline classes: retatrutide (GLP-1/GIP/glucagon triple), CagriSema (GLP-1 + amylin), survodutide/mazdutide/pemvidutide (GLP-1/glucagon dual), petrelintide/eloralintide (amylin), and orforglipron/danuglipron (oral nonpeptide GLP-1).",
+      "citations": [
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 48
+        },
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 49
+        }
+      ]
+    },
+    {
+      "question_id": "q-e21-treatment-escalation-case-plan",
+      "source_group_id": "g-e930ff73cecef6cd495a",
+      "collection": "E21",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Comprehensive Obesity Case Management",
+      "tested_concept": "In a patient with class II obesity (BMI 39.3), type 2 diabetes on weight-promoting insulin/sulfonylurea, depression, and smoking, optimal medical escalation starts a GLP-1 or dual GIP/GLP-1 agonist and SGLT2 inhibitor, retries ER metformin, reduces insulin/sulfonylurea, considers bupropion/naltrexone-bupropion, and discusses bariatric surgery",
+      "stem": "A patient with class II obesity (BMI 39.3 kg/m²), type 2 diabetes treated with insulin and a sulfonylurea, depression, and cigarette smoking has plateaued despite lifestyle counseling. Which medication adjustment best aligns with obesity medicine principles?",
+      "options": [
+        "Start a GLP-1 or dual GIP/GLP-1 agonist plus an SGLT2 inhibitor, reduce insulin/sulfonylurea, and consider bupropion",
+        "Increase the sulfonylurea and insulin doses while adding olanzapine for mood stabilization",
+        "Replace all diabetes therapy with 3 months of phentermine monotherapy and discontinue follow-up",
+        "Start setmelanotide monotherapy because it is first-line for common polygenic obesity with diabetes"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Comprehensive obesity management replaces or reduces weight-promoting medications (insulin, sulfonylureas) while initiating weight-reducing, cardiometabolically protective agents (GLP-1 or dual GIP/GLP-1 agonist, SGLT2 inhibitor, and extended-release metformin). Step 2. Bupropion (or naltrexone–bupropion) can simultaneously address depression, smoking cessation, and weight, and metabolic/bariatric surgery is also considered for class II obesity with comorbidities.",
+      "choice_rationales": [
+        "Correct: Adding a GLP-1/dual agonist and SGLT2 inhibitor while tapering weight-promoting insulin/sulfonylurea—and using bupropion for depression/smoking/weight—directly targets both adiposity and comorbidities.",
+        "Incorrect: Escalating insulin, sulfonylureas, and olanzapine compounds medication-induced weight gain rather than treating obesity.",
+        "Incorrect: Short-term phentermine does not address diabetes or depression and cannot replace chronic multidisciplinary obesity care.",
+        "Incorrect: Setmelanotide is an MC4R agonist reserved for rare monogenic/syndromic obesity (POMC, PCSK1, LEPR deficiency, Bardet-Biedl), not common polygenic obesity."
+      ],
+      "condition_name": "Integrated Obesity Pharmacotherapy Escalation",
+      "condition_overview": "In class II obesity with T2DM and depression/smoking, escalate to GLP-1/dual agonist + SGLT2 inhibitor (+ ER metformin), taper insulin/sulfonylurea, consider bupropion/naltrexone-bupropion, and discuss bariatric surgery.",
+      "citations": [
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 53
+        },
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 54
         }
       ]
     }

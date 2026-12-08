@@ -540,6 +540,38 @@
           }
         }
       ]
+    },
+    {
+      "asset_id": "a-c99ea65bcbc714d3fd21a363adc1cbb04eee6dd7923c9287d79f7055655cc32e",
+      "source_id": "s-4d0c2128bfde160941cd",
+      "source_group_id": "g-4d0c2128bfde160941cd",
+      "lecture_id": "E21",
+      "relative_path": "E21/Naltrexone Bupropion Action on POMC Neurons - Diagram.png",
+      "sha256": "c99ea65bcbc714d3fd21a363adc1cbb04eee6dd7923c9287d79f7055655cc32e",
+      "dimensions": [
+        1359,
+        783
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E21 POMC/μ-OR neuron diagram (RLS p. 39, drug-name-free).",
+      "tested_concept": "Naltrexone–bupropion targets the green hypothalamic POMC neuron: bupropion stimulates POMC firing while naltrexone antagonizes the inhibitory μ-opioid receptor (μ-OR) to prevent β-endorphin autoinhibition",
+      "original_asset": "assets/originals/c99ea65bcbc714d3.png",
+      "display_asset": "assets/display/e21-c99ea65bcbc714d3.webp",
+      "zoom_asset": "assets/zoom/e21-c99ea65bcbc714d3.webp",
+      "slide_asset": "assets/display/slide-c8b995a7ed3e7613.webp",
+      "source_document": "E21 Obesity Medicine RLS.pdf",
+      "page": 39,
+      "source_origin": "lecture",
+      "collection": "E21",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-4d0c2128bfde160941cd",
+          "display_asset": "assets/display/e21-c99ea65bcbc714d3.webp",
+          "zoom_asset": "assets/zoom/e21-c99ea65bcbc714d3.webp",
+          "transform": "none"
+        }
+      ]
     }
   ]
 }

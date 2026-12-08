@@ -275,6 +275,9 @@ test('Quiz 1 (E1-E9 + EX.1-EX.5), Quiz 2 (E10-E23 + EX.6-EX.12), and Post Quiz (
     assert.equal(inferExamBlock('E9'), 'quiz1');
     assert.equal(inferExamBlock('Q1'), 'quiz1');
     assert.equal(inferExamBlock('E10'), 'quiz2');
+    assert.equal(inferExamBlock('E20'), 'quiz2');
+    assert.equal(inferExamBlock('E21'), 'postquiz');
+    assert.equal(inferExamBlock('E22'), 'postquiz');
     assert.equal(inferExamBlock('E23'), 'quiz2');
     assert.equal(inferExamBlock('E24'), 'postquiz');
     assert.equal(inferExamBlock('EX.5'), 'quiz1');
@@ -304,8 +307,8 @@ test('Quiz 1 (E1-E9 + EX.1-EX.5), Quiz 2 (E10-E23 + EX.6-EX.12), and Post Quiz (
         ['E18', 17, 'quiz2'],
         ['E19', 17, 'quiz2'],
         ['E20', 14, 'quiz2'],
-        ['E21', 8, 'quiz2'],
-        ['E22', 17, 'quiz2'],
+        ['E21', 16, 'postquiz'],
+        ['E22', 21, 'postquiz'],
         ['E24', 26, 'postquiz'],
     ]) {
         const qs = allCore.filter(q => q.collection === lec);

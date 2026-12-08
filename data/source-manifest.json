@@ -5119,7 +5119,8 @@
             "reason": "Quiz-safe derivative replacing Visceral/Subcutaneous adipose tissue and Obese woman/man labels with Depot A/B and Subject 1/2."
           }
         }
-      ]
+      ],
+      "exam_block": "postquiz"
     },
     {
       "asset_id": "a-fb6e8dba6f2b5d2378d97e520aef0b2aa51d2415ed6f4afdf48cd21a426c01a7",
@@ -5168,7 +5169,8 @@
             "reason": "Quiz-safe derivative replacing Weight Gain, Weight Loss, and Normal Weight labels with State A, State B, and Point X."
           }
         }
-      ]
+      ],
+      "exam_block": "postquiz"
     },
     {
       "asset_id": "a-9790327255d34ac0ca91c8d523ddaf1c6b5e943a0b4b942a9a8e4f6e286678d8",
@@ -5217,7 +5219,8 @@
             "reason": "Quiz-safe derivative replacing Fat/Non-Fat intake and diet arrow labels with Nutrient X and Nutrient Y."
           }
         }
-      ]
+      ],
+      "exam_block": "postquiz"
     },
     {
       "asset_id": "a-59aa81450e4b93e8bb48afe4c82b6936feab7509f52a32ee41402c8bcebdddd0",
@@ -5266,7 +5269,8 @@
             "reason": "Quiz-safe derivative replacing Panel B age cohort legend labels with Group 1–4."
           }
         }
-      ]
+      ],
+      "exam_block": "postquiz"
     },
     {
       "asset_id": "a-4ce4da3b599cdc65bf2b871c750963a1f279873ee6211d415228355f69fbbac4",
@@ -5315,7 +5319,8 @@
             "reason": "Quiz-safe derivative replacing GLP-1R and GLP-1R agonist labels with Receptor X and Agonist X."
           }
         }
-      ]
+      ],
+      "exam_block": "postquiz"
     },
     {
       "asset_id": "a-d9636e1d7d7580fb0e085bd8b25247a636ccca3ed876b5b17296da1231a67781",
@@ -5814,13 +5819,45 @@
       "page": 17,
       "source_origin": "lecture",
       "collection": "E21",
-      "exam_block": "quiz2",
+      "exam_block": "postquiz",
       "variants": [
         {
           "variant_id": "v-348ef8ea519778546101",
           "display_asset": "assets/display/e21-4c785446b4415fbe.webp",
           "zoom_asset": "assets/zoom/e21-4c785446b4415fbe.webp",
           "transform": "none"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-aafc83a343ccfc07d52451c3e7c9d3e9d18c054c224f0550a0ecbd072cfe5e09",
+      "source_id": "s-a2fc330969acfd98798e",
+      "source_group_id": "g-a2fc330969acfd98798e",
+      "lecture_id": "E21",
+      "relative_path": "E21/Neurohormonal Changes with Diet-Induced Weight Loss - Diagram.png",
+      "sha256": "aafc83a343ccfc07d52451c3e7c9d3e9d18c054c224f0550a0ecbd072cfe5e09",
+      "dimensions": [
+        2664,
+        1398
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected and masked E21 neurohormonal weight-loss adaptation diagram (RLS p. 32).",
+      "tested_concept": "Diet-induced fat loss raises gastric ghrelin (Signal A) and lowers adipose leptin (Signal B), reducing PVN MC4R signaling (Target C) and TRH while raising NPY/AgRP and MCH to lower expenditure and raise food intake",
+      "original_asset": "assets/originals/aafc83a343ccfc07.png",
+      "display_asset": "assets/display/e21-f8609ee2e120a5a4.webp",
+      "zoom_asset": "assets/zoom/e21-f8609ee2e120a5a4.webp",
+      "slide_asset": "assets/display/slide-d3efb50b7d72e37f.webp",
+      "source_document": "E21 Obesity Medicine RLS.pdf",
+      "page": 32,
+      "source_origin": "lecture",
+      "collection": "E21",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-a2fc330969acfd98798e",
+          "display_asset": "assets/display/e21-f8609ee2e120a5a4.webp",
+          "zoom_asset": "assets/zoom/e21-f8609ee2e120a5a4.webp",
+          "transform": "callout-mask"
         }
       ]
     }

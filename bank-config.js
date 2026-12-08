@@ -68,8 +68,8 @@ export const EXAM_SCOPE_KEY = 'endocrine-exam-scope-v1';
 export const DEFAULT_EXAM_SCOPE = 'postquiz';
 export const EXAM_SCOPES = [
     { id: 'quiz1', label: 'Quiz 1', detail: 'E1–E9 · EX.1–EX.5 · Q1' },
-    { id: 'quiz2', label: 'Quiz 2', detail: 'E10–E23 · EL · EX.6–EX.12' },
-    { id: 'postquiz', label: 'Post Quiz', detail: 'E24+' },
+    { id: 'quiz2', label: 'Quiz 2', detail: 'E10–E20 · E23 · EL · EX.6–EX.12' },
+    { id: 'postquiz', label: 'Post Quiz', detail: 'E21–E22 · E24+' },
     { id: 'all', label: 'All', detail: 'Cumulative' },
 ];
 
@@ -85,7 +85,7 @@ export function inferExamBlock(itemOrCollection) {
     if (lec) {
         const n = Number(lec[1]);
         if (n <= 9) return 'quiz1';
-        if (n <= 23) return 'quiz2';
+        if (n <= 20 || n === 23) return 'quiz2';
         return 'postquiz';
     }
     if (col.includes('EE1') || col.includes('E1')) return 'quiz1';
