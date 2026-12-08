@@ -138,6 +138,47 @@ def main() -> int:
         print(f"  {lec:4s}: {hits:2d}/{len(drugs):2d} drugs directly tested")
     print(f"  UNCOVERED POWERS DRUGS: {len(uncov_d)} {uncov_d}")
 
+    # 5. Emphasized Practice Question Topic Inventory audit (local Systems Vault)
+    notes_dir = pathlib.Path("/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Endo/Lecture")
+    if notes_dir.exists():
+        stop = {
+            "the", "and", "for", "with", "that", "from", "this", "are", "was", "were", "has", "have",
+            "not", "but", "into", "over", "than", "when", "what", "which", "who", "how", "why",
+            "can", "may", "also", "more", "most", "less", "very", "only", "both", "each", "all",
+            "one", "two", "three", "four", "high", "low", "causes", "cause", "caused", "shows",
+            "show", "does", "use", "used", "using", "main", "major", "primary", "key", "normal",
+            "level", "levels", "cells", "cell", "gland", "hormone", "hormones", "disease", "syndrome",
+            "patient", "patients", "clinical", "lecture", "slide", "emphasized", "standard", "versus",
+        }
+        all_blob = " ".join(
+            " ".join([
+                q.get("tested_concept", ""), q.get("stem", ""), q.get("explanation", ""),
+                " ".join(q.get("options", [])), " ".join(q.get("choice_rationales", [])),
+            ]).lower()
+            for _, q in all_qs
+        )
+        tot_e, hit_e = 0, 0
+        for f in sorted(notes_dir.glob("E*.md")):
+            if not re.match(r"^E[1-9]\d*\b", f.name):
+                continue
+            txt = f.read_text(encoding="utf-8", errors="ignore")
+            idx = txt.find("## Practice Question Topic Inventory")
+            if idx == -1:
+                continue
+            inv = txt[idx:]
+            end = inv.find("\n## ", 10)
+            if end != -1:
+                inv = inv[:end]
+            for l in inv.splitlines():
+                if "**Emphasized**" not in l:
+                    continue
+                tot_e += 1
+                item = re.sub(r"^.*?\*\*Emphasized\*\*\s*", "", l).strip()
+                toks = [w.lower() for w in re.findall(r"[A-Za-z0-9αβγμ₁₂₃₄]+", item) if len(w) >= 4 and w.lower() not in stop]
+                if not toks or (sum(1 for t in toks if t in all_blob) / len(toks)) >= 0.45:
+                    hit_e += 1
+        print(f"\n[5] Emphasized Practice Question Topic Inventory (E1–E24): {hit_e}/{tot_e} ({(100*hit_e/tot_e) if tot_e else 100:.1f}%) matched across bank")
+
     return 1 if (missing_slide or uncov_h or uncov_d) else 0
 
 if __name__ == "__main__":

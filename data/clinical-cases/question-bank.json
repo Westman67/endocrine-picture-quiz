@@ -1495,6 +1495,182 @@
       "case_id": "case-e24-patient-c-cushing",
       "scenario": "A 45-year-old man (Patient C) presents with 30 lb of weight gain over 2 years concentrated in his face and torso, thin arms and legs, progressive proximal weakness, and wide purple abdominal striae. Blood pressure is 165/105 mmHg. Laboratory studies show Na⁺ 140 mEq/L, K⁺ 3.0 mEq/L, fasting glucose 155 mg/dL, normal aldosterone, high cortisol, high adrenal androgens, and high ACTH.",
       "lead_in": "Which metabolic actions connect his fasting hyperglycemia to his proximal muscle weakness?"
+    },
+    {
+      "question_id": "q-e23-c9-case2c-pseudohypocalcemia",
+      "source_group_id": "g-8eb773f1b739de8bb1fe",
+      "collection": "E23",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Case — Albumin Correction",
+      "tested_concept": "Case 2C (Ca 7.2, Alb 1.8, normal PO₄ 3.2, normal PTH 32) has albumin-corrected calcium ~9.0 mg/dL (7.2 + 0.8 × 2.2), representing pseudohypocalcemia from hypoalbuminemia with no calcium replacement needed",
+      "stem": "Which patient in this cohort has pseudohypocalcemia due to severe hypoalbuminemia rather than true ionized hypocalcemia, requiring nutritional evaluation rather than calcium/calcitriol replacement?",
+      "options": [
+        "Case 2C (corrected Ca²⁺ ≈ 9.0 mg/dL with normal PO₄³⁻ and PTH)",
+        "Case 2B (corrected Ca²⁺ ≈ 7.2 mg/dL with low PO₄³⁻ and high PTH)",
+        "Case 2A (corrected Ca²⁺ = 5.5 mg/dL with high PO₄³⁻ and undetectable PTH)",
+        "Case 2D (corrected Ca²⁺ ≈ 5.9 mg/dL with high PO₄³⁻ and markedly high PTH)"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Using the standard albumin correction formula, Corrected Ca²⁺ = measured Ca + 0.8 × (4.0 − albumin). Step 2. For Case 2C, 7.2 + 0.8 × (4.0 − 1.8) = 8.96 mg/dL (normal), corroborated by her completely normal serum phosphate (3.2) and normal PTH (32)—confirming pseudohypocalcemia from malnutrition/hypoalbuminemia.",
+      "choice_rationales": [
+        "Correct: Case 2C's albumin-corrected calcium is ~9.0 mg/dL (normal) with normal phosphate and PTH, confirming pseudohypocalcemia rather than true hypocalcemia.",
+        "Incorrect: Even after correcting Case 2B's albumin (6.0 + 0.8 × 1.5 = 7.2 mg/dL), she remains genuinely hypocalcemic with secondary hyperparathyroidism (PTH 77) and hypophosphatemia.",
+        "Incorrect: Case 2A has normal albumin (4.0 g/dL) and severe true hypocalcemia (5.5 mg/dL) with undetectable PTH after thyroidectomy.",
+        "Incorrect: Case 2D has true severe hypocalcemia (corrected ~5.9 mg/dL) with hyperphosphatemia and massive secondary hyperparathyroidism from end-stage kidney disease."
+      ],
+      "condition_name": "Pseudohypocalcemia from Hypoalbuminemia (Case 2C)",
+      "condition_overview": "Albumin-corrected Ca²⁺ = measured Ca + 0.8 × (4.0 − albumin). Normal corrected calcium with normal PO₄³⁻ and PTH distinguishes pseudohypocalcemia from true hypocalcemia.",
+      "citations": [
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Blank CS.docx",
+          "page": 1
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 5
+        }
+      ],
+      "case_id": "case-e23-hypocalcemia-lab-differential",
+      "scenario": "Five 25-year-old women (Cases 2A–2E) present with low total serum calcium (normal 8.5–10.4 mg/dL; albumin 3.5–5.0 g/dL; phosphorus 2.5–4.5 mg/dL; PTH 10–65 pg/mL):\n• 2A (post-total thyroidectomy): Ca 5.5, Alb 4.0, PO₄ 5.6, PTH <1\n• 2B (celiac steatorrhea off gluten-free diet): Ca 6.0, Alb 2.5, PO₄ 2.0, PTH 77\n• 2C (25-lb weight loss over 2 years): Ca 7.2, Alb 1.8, PO₄ 3.2, PTH 32\n• 2D (listed for kidney transplant): Ca 5.5, Alb 3.5, PO₄ 5.6, PTH 483\n• 2E (short stature, round face, learning disabilities, 4th-knuckle dimple): Ca 5.5, Alb 3.5, PO₄ 5.6, PTH 483",
+      "lead_in": "Which patient has pseudohypocalcemia rather than true ionized hypocalcemia?"
+    },
+    {
+      "question_id": "q-e23-c9-case2b-vs-2d-phosphate-pth",
+      "source_group_id": "g-a29f32d2f699d94caccc",
+      "collection": "E23",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Case — Secondary Hyperparathyroidism",
+      "tested_concept": "Both Case 2B (celiac/vitamin D malabsorption) and Case 2D (ESRD) have hypocalcemia with secondary hyperparathyroidism, but Case 2B has LOW phosphate (2.0) because intact kidneys respond to elevated PTH with phosphaturia, whereas Case 2D has HIGH phosphate (5.6) from impaired renal excretion",
+      "stem": "Both Case 2B (celiac steatorrhea) and Case 2D (ESRD) have true hypocalcemia and elevated PTH. Why is serum phosphorus low (2.0 mg/dL) in Case 2B yet elevated (5.6 mg/dL) in Case 2D?",
+      "options": [
+        "Intact kidneys in Case 2B excrete phosphate in response to high PTH, whereas failing kidneys in Case 2D retain phosphate",
+        "Celiac disease blocks renal phosphate reabsorption directly, whereas ESRD enhances gut phosphate absorption",
+        "Elevated PTH inhibits renal phosphate excretion in Case 2B but stimulates phosphaturia in Case 2D",
+        "Hypoalbuminemia lowers serum phosphate in Case 2B while normal albumin raises phosphate in Case 2D"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. In Case 2B, malabsorption of fat-soluble vitamin D reduces gut Ca²⁺ and PO₄³⁻ uptake and triggers secondary hyperparathyroidism (PTH 77); because her kidneys function normally, elevated PTH drives proximal tubular phosphaturia, lowering PO₄³⁻ to 2.0 mg/dL. Step 2. In Case 2D (ESRD), impaired GFR prevents renal phosphate excretion (raising PO₄³⁻ to 5.6 mg/dL) and eliminates renal 1α-hydroxylase activation of vitamin D, driving severe secondary hyperparathyroidism (PTH 483).",
+      "choice_rationales": [
+        "Correct: Working kidneys in vitamin D deficiency/celiac disease (Case 2B) respond to elevated PTH with phosphaturia (low PO₄³⁻), whereas failing kidneys in ESRD (Case 2D) cannot excrete phosphate (high PO₄³⁻).",
+        "Incorrect: Celiac disease impairs intestinal fat/vitamin D absorption rather than directly damaging renal tubules, and ESRD reduces calcitriol-driven gut absorption rather than enhancing it.",
+        "Incorrect: PTH promotes renal phosphate excretion (inhibiting proximal Na⁺–PO₄³⁻ cotransport) rather than inhibiting phosphate excretion.",
+        "Incorrect: Serum albumin binds calcium rather than dictating the opposite phosphate directions between vitamin D deficiency and ESRD."
+      ],
+      "condition_name": "Phosphate Divergence in Secondary Hyperparathyroidism (Cases 2B vs. 2D)",
+      "condition_overview": "Vitamin D deficiency with intact kidneys yields low Ca²⁺, low PO₄³⁻, and high PTH (phosphaturia); CKD/ESRD yields low Ca²⁺, high PO₄³⁻, and very high PTH (impaired renal excretion and 1α-hydroxylation).",
+      "citations": [
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Blank CS.docx",
+          "page": 1
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 19
+        }
+      ],
+      "case_id": "case-e23-hypocalcemia-lab-differential",
+      "scenario": "Five 25-year-old women (Cases 2A–2E) present with low total serum calcium (normal 8.5–10.4 mg/dL; albumin 3.5–5.0 g/dL; phosphorus 2.5–4.5 mg/dL; PTH 10–65 pg/mL):\n• 2A (post-total thyroidectomy): Ca 5.5, Alb 4.0, PO₄ 5.6, PTH <1\n• 2B (celiac steatorrhea off gluten-free diet): Ca 6.0, Alb 2.5, PO₄ 2.0, PTH 77\n• 2C (25-lb weight loss over 2 years): Ca 7.2, Alb 1.8, PO₄ 3.2, PTH 32\n• 2D (listed for kidney transplant): Ca 5.5, Alb 3.5, PO₄ 5.6, PTH 483\n• 2E (short stature, round face, learning disabilities, 4th-knuckle dimple): Ca 5.5, Alb 3.5, PO₄ 5.6, PTH 483",
+      "lead_in": "Why does serum phosphorus move in opposite directions in Case 2B versus Case 2D?"
+    },
+    {
+      "question_id": "q-e23-c9-case2a-postthyroidectomy-hypopara",
+      "source_group_id": "g-9869d1af7696e0b92a63",
+      "collection": "E23",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Clinical Case — Primary Hypoparathyroidism",
+      "tested_concept": "Case 2A (post-total thyroidectomy: Ca 5.5, PO₄ 5.6, PTH <1) represents post-surgical primary hypoparathyroidism, treated with oral calcium plus activated vitamin D (calcitriol) because absent PTH impairs renal 1α-hydroxylation",
+      "stem": "Why does Case 2A require activated vitamin D (calcitriol) alongside oral calcium supplementation rather than relying solely on native vitamin D (cholecalciferol) or calcium alone?",
+      "options": [
+        "Absent PTH (<1 pg/mL) impairs renal 1α-hydroxylase activation of 25(OH)D to calcitriol",
+        "Thyroidectomy eliminates hepatic 25-hydroxylase required to store dietary vitamin D",
+        "Elevated serum phosphorus directly destroys oral calcium carbonate in the stomach",
+        "Calcitriol stimulates residual parathyroid glands to resume autonomous PTH synthesis"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Case 2A has severe hypocalcemia (5.5 mg/dL), hyperphosphatemia (5.6 mg/dL), and undetectable PTH (<1 pg/mL) following total thyroidectomy—classic post-surgical hypoparathyroidism. Step 2. Because PTH is a primary stimulator of renal 1α-hydroxylase (and hyperphosphatemia further suppresses 1α-hydroxylase), endogenous calcitriol synthesis fails; supplying calcitriol plus oral calcium restores intestinal Ca²⁺ absorption.",
+      "choice_rationales": [
+        "Correct: Without PTH to stimulate renal 1α-hydroxylase (compounded by high PO₄³⁻), 25(OH)D cannot be efficiently converted to active 1,25(OH)₂D, so calcitriol is paired with calcium.",
+        "Incorrect: Total thyroidectomy removes or devascularizes the parathyroid glands rather than affecting hepatic 25-hydroxylase.",
+        "Incorrect: Hyperphosphatemia reflects lost PTH-mediated phosphaturia rather than gastric destruction of oral calcium.",
+        "Incorrect: Calcitriol suppresses rather than stimulates PTH synthesis and acts by driving intestinal Ca²⁺ absorption."
+      ],
+      "condition_name": "Post-Surgical Hypoparathyroidism Management (Case 2A)",
+      "condition_overview": "Post-thyroidectomy hypoparathyroidism (low Ca²⁺, high PO₄³⁻, low PTH) is managed with oral calcium plus calcitriol to bypass impaired PTH-dependent renal 1α-hydroxylation.",
+      "citations": [
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Blank CS.docx",
+          "page": 1
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 19
+        }
+      ],
+      "case_id": "case-e23-hypocalcemia-lab-differential",
+      "scenario": "Five 25-year-old women (Cases 2A–2E) present with low total serum calcium (normal 8.5–10.4 mg/dL; albumin 3.5–5.0 g/dL; phosphorus 2.5–4.5 mg/dL; PTH 10–65 pg/mL):\n• 2A (post-total thyroidectomy): Ca 5.5, Alb 4.0, PO₄ 5.6, PTH <1\n• 2B (celiac steatorrhea off gluten-free diet): Ca 6.0, Alb 2.5, PO₄ 2.0, PTH 77\n• 2C (25-lb weight loss over 2 years): Ca 7.2, Alb 1.8, PO₄ 3.2, PTH 32\n• 2D (listed for kidney transplant): Ca 5.5, Alb 3.5, PO₄ 5.6, PTH 483\n• 2E (short stature, round face, learning disabilities, 4th-knuckle dimple): Ca 5.5, Alb 3.5, PO₄ 5.6, PTH 483",
+      "lead_in": "Why is calcitriol paired with oral calcium in Case 2A?"
+    },
+    {
+      "question_id": "q-e23-c9-case2d-vs-2e-identical-labs",
+      "source_group_id": "g-aa6030bd28b24e70d99c",
+      "collection": "E23",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Case — CKD-MBD vs. Pseudohypoparathyroidism",
+      "tested_concept": "Case 2D (ESRD) and Case 2E (Albright hereditary osteodystrophy: short stature, round face, brachydactyly/4th-knuckle dimple) share identical biochemistry (low Ca 5.5, high PO₄ 5.6, high PTH 483), distinguished by renal failure vs end-organ PTH resistance (GNAS defect)",
+      "stem": "Case 2D and Case 2E have identical laboratory values (Ca²⁺ 5.5 mg/dL, Alb 3.5 g/dL, PO₄³⁻ 5.6 mg/dL, PTH 483 pg/mL). What underlying mechanism in Case 2E reproduces the exact biochemical signature of renal failure despite normal kidney function?",
+      "options": [
+        "End-organ resistance to PTH signaling at target receptors (pseudohypoparathyroidism with AHO)",
+        "Autonomous secretion of biologically inactive PTH fragments by a parathyroid carcinoma",
+        "Autoimmune destruction of all four parathyroid glands paired with excess calcitriol intake",
+        "Activating mutation of the calcium-sensing receptor lowering the set-point for PTH release"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Case 2E displays the classic Albright hereditary osteodystrophy (AHO) phenotype—short stature, round face, learning disabilities, and a dimple over the 4th knuckle (shortened 4th metacarpal)—identifying pseudohypoparathyroidism. Step 2. Because renal proximal tubules resist PTH signaling, neither phosphaturia nor 1α-hydroxylation occurs, yielding the exact same low Ca²⁺, high PO₄³⁻, and very high PTH pattern seen in ESRD (Case 2D).",
+      "choice_rationales": [
+        "Correct: Pseudohypoparathyroidism (PTH resistance with AHO) blocks renal PTH action, producing hypocalcemia, hyperphosphatemia, and markedly elevated PTH identical to ESRD.",
+        "Incorrect: Parathyroid carcinoma causes severe hypercalcemia and hypophosphatemia from excessive active PTH, not hypocalcemia.",
+        "Incorrect: Parathyroid destruction causes undetectable PTH (Case 2A), not PTH 483 pg/mL.",
+        "Incorrect: Activating CaSR mutations suppress PTH (autosomal dominant hypocalcemia) rather than raising PTH to 483 pg/mL."
+      ],
+      "condition_name": "ESRD (Case 2D) vs. Pseudohypoparathyroidism (Case 2E)",
+      "condition_overview": "Both ESRD and pseudohypoparathyroidism produce low Ca²⁺, high PO₄³⁻, and markedly high PTH; clinical history (renal failure vs. AHO skeletal phenotype with 4th-metacarpal dimple) distinguishes them.",
+      "citations": [
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Blank CS.docx",
+          "page": 1
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 19
+        }
+      ],
+      "case_id": "case-e23-hypocalcemia-lab-differential",
+      "scenario": "Five 25-year-old women (Cases 2A–2E) present with low total serum calcium (normal 8.5–10.4 mg/dL; albumin 3.5–5.0 g/dL; phosphorus 2.5–4.5 mg/dL; PTH 10–65 pg/mL):\n• 2A (post-total thyroidectomy): Ca 5.5, Alb 4.0, PO₄ 5.6, PTH <1\n• 2B (celiac steatorrhea off gluten-free diet): Ca 6.0, Alb 2.5, PO₄ 2.0, PTH 77\n• 2C (25-lb weight loss over 2 years): Ca 7.2, Alb 1.8, PO₄ 3.2, PTH 32\n• 2D (listed for kidney transplant): Ca 5.5, Alb 3.5, PO₄ 5.6, PTH 483\n• 2E (short stature, round face, learning disabilities, 4th-knuckle dimple): Ca 5.5, Alb 3.5, PO₄ 5.6, PTH 483",
+      "lead_in": "What mechanism in Case 2E reproduces Case 2D's exact laboratory profile?"
     }
   ],
   "cases": [
@@ -1577,6 +1753,17 @@
         "q-e24-c8-cushing-localization",
         "q-e24-c8-cushing-hypokalemia-aldosterone",
         "q-e24-c8-cushing-hyperglycemia-weakness"
+      ]
+    },
+    {
+      "case_id": "case-e23-hypocalcemia-lab-differential",
+      "lecture": "E23",
+      "title": "Case 9: Five-Patient Hypocalcemia Lab Differential (E23 Cases 2A–2E)",
+      "question_ids": [
+        "q-e23-c9-case2c-pseudohypocalcemia",
+        "q-e23-c9-case2b-vs-2d-phosphate-pth",
+        "q-e23-c9-case2a-postthyroidectomy-hypopara",
+        "q-e23-c9-case2d-vs-2e-identical-labs"
       ]
     }
   ],

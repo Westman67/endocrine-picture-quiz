@@ -8071,6 +8071,129 @@
           "page": 17
         }
       ]
+    },
+    {
+      "question_id": "q-e23-case3-dxa-lowest-tscore-vs-zscore",
+      "source_group_id": "g-7c526257a171be2feb2a",
+      "collection": "E23",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "DXA Interpretation (T-Score vs. Z-Score)",
+      "tested_concept": "In postmenopausal women and men ≥50, osteoporosis is diagnosed by a DXA T-score ≤ −2.5 at the LOWEST measured site (e.g., hip −3.1 overrides spine −2.3) or by a fragility fracture; T-scores compare to young healthy adult peak bone mass whereas Z-scores compare to age- and sex-matched peers",
+      "stem": "A 68-year-old postmenopausal woman with a prior wrist fracture after slipping on ice undergoes DXA scanning: lumbar spine T-score −2.3 (Z-score −1.7) and left hip T-score −3.1 (Z-score −1.9). Which diagnosis and score definition are accurate?",
+      "options": [
+        "Osteoporosis (lowest T-score ≤ −2.5 at hip and prior fragility fracture); T-score compares to young adult peak bone mass, Z-score to age-matched peers",
+        "Osteopenia (average T-score > −2.5 across sites); T-score compares to age-matched peers, Z-score to young adult peak bone mass",
+        "Normal bone density (both Z-scores > −2.0); Z-scores always replace T-scores in women older than 65",
+        "Osteomalacia (discordant spine and hip T-scores); T-scores measure serum vitamin D and Z-scores measure cortical thickness"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. DXA diagnosis in postmenopausal women uses the lowest T-score across standard sites: her left hip T-score of −3.1 (≤ −2.5) establishes osteoporosis even though her lumbar spine is −2.3 (osteopenic range), and her prior low-trauma wrist fracture independently confirms clinical osteoporosis. Step 2. A T-score expresses standard deviations from young healthy adult peak bone mass, whereas a Z-score compares bone density to age-, sex-, and ethnicity-matched peers.",
+      "choice_rationales": [
+        "Correct: Osteoporosis is established by the lowest T-score (hip −3.1 ≤ −2.5) and her fragility fracture; T-scores reference young adult peak bone mass while Z-scores reference age-matched peers.",
+        "Incorrect: Clinicians use the lowest site T-score (not an average across sites), and this reverses the definitions of T-score and Z-score.",
+        "Incorrect: Z-scores (not T-scores) are preferred in premenopausal women and men under 50; in a 68-year-old postmenopausal woman, T-scores determine the osteoporosis diagnosis.",
+        "Incorrect: T-scores and Z-scores are statistical SD comparisons of DXA bone mineral density, not measurements of serum vitamin D."
+      ],
+      "condition_name": "DXA T-Score vs. Z-Score Interpretation (E23 Case 3)",
+      "condition_overview": "In postmenopausal women and men ≥50, T-score ≤ −2.5 at the lowest site (or a fragility fracture) diagnoses osteoporosis. T-score compares to young adult peak bone mass; Z-score compares to age/sex-matched peers.",
+      "citations": [
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Blank CS.docx",
+          "page": 2
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 22
+        }
+      ]
+    },
+    {
+      "question_id": "q-e12-iodine-deficiency-himalayan-salt-cretinism",
+      "source_group_id": "g-e42f201287e387f502d4",
+      "collection": "E12",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Iodine Deficiency & Congenital Hypothyroidism",
+      "tested_concept": "Using exclusively non-iodized salt (such as Himalayan pink salt) can precipitate iodine deficiency goiter, and maternal iodine deficiency causes congenital hypothyroidism (cretinism), the most preventable cause of intellectual disability worldwide",
+      "stem": "A pregnant woman who cooks exclusively with non-iodized Himalayan pink salt develops a diffuse nontoxic goiter and biochemical hypothyroidism. What major fetal consequence can result from untreated maternal iodine deficiency?",
+      "options": [
+        "Congenital hypothyroidism (cretinism), the most preventable cause of intellectual disability worldwide",
+        "Fetal hyperthyroidism driven by transplacental maternal TSH-receptor stimulating antibodies",
+        "Congenital medullary thyroid carcinoma caused by germline RET proto-oncogene activation",
+        "Neonatal primary hyperparathyroidism caused by fetal parathyroid gland hyperplasia"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Diets relying exclusively on non-iodized salts (such as Himalayan or sea salt) without adequate iodine intake impair thyroid hormone synthesis, triggering compensatory TSH elevation and diffuse goiter. Step 2. During pregnancy, maternal and fetal iodine deficiency impairs fetal neurodevelopment and causes congenital hypothyroidism (cretinism)—emphasized as the single most preventable cause of intellectual disability worldwide.",
+      "choice_rationales": [
+        "Correct: Maternal iodine deficiency (including from exclusive use of non-iodized salts like Himalayan salt) causes congenital hypothyroidism, the most preventable cause of intellectual disability globally.",
+        "Incorrect: Transplacental TRAb causes neonatal Graves hyperthyroidism, not maternal iodine-deficiency hypothyroidism.",
+        "Incorrect: Medullary thyroid carcinoma is linked to RET mutations (MEN2), not dietary iodine deficiency.",
+        "Incorrect: Iodine is required for thyroid hormone synthesis rather than fetal parathyroid regulation."
+      ],
+      "condition_name": "Iodine Deficiency, Non-Iodized Salt & Congenital Hypothyroidism",
+      "condition_overview": "Exclusive use of non-iodized salt (e.g., Himalayan salt) can cause iodine deficiency; maternal iodine deficiency causes congenital hypothyroidism, the most preventable cause of intellectual disability worldwide.",
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 48
+        },
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 50
+        }
+      ]
+    },
+    {
+      "question_id": "q-e12-reactive-nuclei-fna-pitfall-tpo-trab",
+      "source_group_id": "g-0b95a3489d3693b5e349",
+      "collection": "E12",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Autoimmune Thyroiditis Diagnostics & Cytology Pitfall",
+      "tested_concept": "Anti-TPO and TSH-receptor antibodies (TRAb) are the most useful discriminating autoimmune thyroid markers (whereas anti-thyroglobulin is reserved mainly for post-cancer surveillance), and enlarged or spindled reactive follicular nuclei in autoimmune thyroiditis must not be misread as malignancy on FNA",
+      "stem": "A patient with autoimmune thyroiditis undergoes fine-needle aspiration (FNA) of a prominent nodule that shows scattered enlarged, slightly spindled follicular nuclei alongside abundant lymphocytes. Which diagnostic pitfall and serologic marker pairing are emphasized?",
+      "options": [
+        "Enlarged/spindled nuclei can be reactive and should not be overcalled as cancer; anti-TPO and TRAb are the discriminating autoimmune markers",
+        "Enlarged follicular nuclei prove anaplastic carcinoma; anti-thyroglobulin antibody is the primary diagnostic marker of Graves disease",
+        "Reactive lymphocytes confirm medullary carcinoma; serum calcitonin replaces anti-TPO for diagnosing Hashimoto thyroiditis",
+        "Spindled nuclei prove follicular carcinoma on FNA alone; anti-thyroglobulin distinguishes Hashimoto from Graves reliably"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Chronic inflammation and stimulation in autoimmune thyroiditis or Graves disease can produce enlarged or spindled reactive follicular nuclei on FNA that mimic nuclear atypia; pathologists must avoid overcalling reactive nuclear change as thyroid cancer. Step 2. Serologically, anti-TPO and TSH-receptor antibodies (TRAb) are the discriminating autoimmune markers, whereas anti-thyroglobulin antibodies are primarily used for post-cancer surveillance.",
+      "choice_rationales": [
+        "Correct: Reactive enlarged/spindled follicular nuclei in thyroiditis must not be misdiagnosed as cancer on FNA, and anti-TPO plus TRAb are the key discriminating autoimmune antibodies.",
+        "Incorrect: Reactive nuclear enlargement does not prove anaplastic carcinoma, and anti-thyroglobulin is not the primary diagnostic marker for Graves disease.",
+        "Incorrect: Abundant lymphocytes point toward Hashimoto thyroiditis (or rarely lymphoma), not medullary carcinoma, and anti-TPO—not calcitonin—marks Hashimoto thyroiditis.",
+        "Incorrect: Follicular carcinoma requires capsular/vascular invasion on surgical resection (cannot be proven by FNA alone), and anti-TPO/TRAb outperform anti-thyroglobulin."
+      ],
+      "condition_name": "Autoimmune Thyroiditis FNA Pitfall & Antibody Selection",
+      "condition_overview": "Reactive enlarged/spindled nuclei in autoimmune thyroiditis must not be misread as cancer on FNA. Anti-TPO and TRAb are the key discriminating autoimmune markers (anti-Tg is mainly for post-cancer surveillance).",
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 28
+        },
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 38
+        }
+      ]
     }
   ],
   "cases": [],

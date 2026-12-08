@@ -298,16 +298,16 @@ test('Quiz 1 (E1-E9 + EX.1-EX.5), Quiz 2 (E10-E23 + EX.6-EX.12), and Post Quiz (
     for (const [lec, expectedCount, expectedBlock] of [
         ['E10', 14, 'quiz2'],
         ['E11', 13, 'quiz2'],
-        ['E12', 17, 'quiz2'],
+        ['E12', 19, 'quiz2'],
         ['E13', 6, 'quiz1'],
-        ['E14', 13, 'quiz2'],
+        ['E14', 14, 'quiz2'],
         ['E15', 26, 'quiz2'],
-        ['E16', 20, 'quiz2'],
+        ['E16', 21, 'quiz2'],
         ['E17', 23, 'quiz2'],
         ['E18', 17, 'quiz2'],
         ['E19', 17, 'quiz2'],
-        ['E20', 14, 'quiz2'],
-        ['E21', 16, 'postquiz'],
+        ['E20', 15, 'quiz2'],
+        ['E21', 17, 'postquiz'],
         ['E22', 21, 'postquiz'],
         ['E24', 26, 'postquiz'],
     ]) {
@@ -315,7 +315,7 @@ test('Quiz 1 (E1-E9 + EX.1-EX.5), Quiz 2 (E10-E23 + EX.6-EX.12), and Post Quiz (
         assert.equal(qs.length, expectedCount, `expected ${expectedCount} ${lec} questions, got ${qs.length}`);
         assert.ok(qs.every(q => q.exam_block === expectedBlock), `every ${lec} question must be tagged ${expectedBlock}`);
     }
-    assert.equal(casesList.length, 8, `expected 8 clinical cases (4 E11 + 2 Quiz 2 cross-lecture + 2 E24 Post Quiz), got ${casesList.length}`);
+    assert.equal(casesList.length, 9, `expected 9 clinical cases (4 E11 + 2 Quiz 2 cross-lecture + 2 E24 Post Quiz + 1 E23 hypocalcemia lab differential), got ${casesList.length}`);
     const crossLectureQs = allCore.filter(q => /Cross-Lecture/i.test(q.question_type || ''));
     assert.ok(crossLectureQs.length >= 36, `expected at least 36 integrated cross-lecture items across Physio/Patho/Pharm, got ${crossLectureQs.length}`);
     assert.equal(allCore.filter(q => matchesExamScope(q, 'all')).length, allCore.length);

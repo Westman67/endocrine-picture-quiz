@@ -16153,6 +16153,289 @@
           "page": 47
         }
       ]
+    },
+    {
+      "question_id": "q-e2-peptide-vs-steroid-kinetics-cosecretion",
+      "source_group_id": "g-21c1ea3fa609824756b3",
+      "collection": "E2",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Hormone Synthesis & Kinetics",
+      "tested_concept": "Peptide hormones are synthesized as prohormones, stored in vesicles (co-secreted with inactive cleavage products like C-peptide), and act rapidly and briefly via surface receptors, whereas steroid hormones are synthesized on demand from cholesterol and act slowly for longer durations via nuclear transcription",
+      "stem": "How do peptide hormones and steroid hormones differ in their secretion of cleavage byproducts and their typical time course of physiological action?",
+      "options": [
+        "Peptides co-secrete inactive cleavage products and act rapidly/briefly; steroids are made on demand and act slowly/longer",
+        "Peptides are made on demand without cleavage products and act slowly; steroids are stored in vesicles and act rapidly",
+        "Both classes are stored in secretory granules and act within seconds exclusively through nuclear receptors",
+        "Peptides act slowly via gene transcription alone; steroids act briefly via membrane GPCRs with C-peptide release"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Peptide hormones are synthesized as preprohormones/prohormones cleaved in the Golgi and secretory granules, so active hormone and inactive cleavage fragments (such as insulin and C-peptide) are co-secreted into blood; they bind plasma-membrane receptors for rapid, brief effects. Step 2. Steroid hormones are synthesized on demand from cholesterol (not stored in vesicles), circulate protein-bound, and regulate nuclear gene transcription—producing slower-onset, longer-lasting effects.",
+      "choice_rationales": [
+        "Correct: Peptide hormones co-secrete inactive cleavage products from secretory vesicles and act rapidly/briefly, whereas steroids are synthesized on demand and act slowly for longer durations.",
+        "Incorrect: This reverses both classes; peptides are stored in vesicles and act rapidly, whereas steroids are synthesized on demand and act slowly.",
+        "Incorrect: Steroid hormones are not stored in secretory granules, and nuclear transcription takes hours rather than seconds.",
+        "Incorrect: Peptides act rapidly via surface receptors (not slow nuclear transcription alone), and C-peptide is a cleavage byproduct of proinsulin, not steroids."
+      ],
+      "condition_name": "Peptide vs. Steroid Hormone Secretion & Kinetics",
+      "condition_overview": "Peptides: prohormone cleavage in Golgi/vesicles, co-secretion of active hormone + inactive cleavage fragments, rapid/brief surface-receptor action. Steroids: synthesized on demand from cholesterol, slow/prolonged nuclear-receptor action.",
+      "citations": [
+        {
+          "document": "E2 Introduction to Endocrine Physiology RLS.pdf",
+          "page": 14
+        },
+        {
+          "document": "E2 Introduction to Endocrine Physiology RLS.pdf",
+          "page": 22
+        }
+      ]
+    },
+    {
+      "question_id": "q-e2-insulin-beyond-glucose-anabolic",
+      "source_group_id": "g-51db7445542ea9100d12",
+      "collection": "E2",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Anabolic Hormone Actions",
+      "tested_concept": "Insulin has major anabolic actions beyond lowering blood glucose, including stimulating cellular amino acid uptake, protein synthesis, lipogenesis, and somatic growth",
+      "stem": "In addition to promoting cellular glucose uptake and lowering plasma glucose, which broader set of physiological actions reflects insulin's role as a primary anabolic hormone?",
+      "options": [
+        "Stimulating amino acid uptake, protein synthesis, and cellular growth",
+        "Accelerating skeletal muscle proteolysis, lipolysis, and hepatic ketogenesis",
+        "Increasing renal phosphate excretion and osteoclastic bone resorption",
+        "Upregulating vascular α₁ receptors and suppressing lymphocyte counts"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Although insulin is best known for GLUT4-mediated glucose uptake and glycogen synthesis, the lecture emphasizes that insulin is a broad anabolic and growth-promoting hormone. Step 2. Insulin stimulates amino acid transport into muscle, drives protein synthesis, inhibits lipolysis/proteolysis, and supports tissue growth.",
+      "choice_rationales": [
+        "Correct: Beyond glucose regulation, insulin strongly promotes amino acid uptake, protein synthesis, lipid storage, and cellular growth.",
+        "Incorrect: Proteolysis, lipolysis, and ketogenesis are catabolic fasting/counterregulatory processes (glucagon, cortisol, epinephrine) that insulin actively suppresses.",
+        "Incorrect: Renal phosphate excretion and bone resorption are actions of parathyroid hormone (PTH), not insulin.",
+        "Incorrect: Vascular α₁-receptor upregulation and lymphopenia are hallmark actions of cortisol, not insulin."
+      ],
+      "condition_name": "Non-Glucose Anabolic Actions of Insulin",
+      "condition_overview": "Insulin acts beyond glucose uptake to stimulate amino acid transport, protein synthesis, lipid storage, and growth while suppressing proteolysis and lipolysis.",
+      "citations": [
+        {
+          "document": "E2 Introduction to Endocrine Physiology RLS.pdf",
+          "page": 10
+        },
+        {
+          "document": "E2 Introduction to Endocrine Physiology Notes.pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "question_id": "q-e9-incretin-glp1-gip-counterregulatory-synergism",
+      "source_group_id": "g-230c9afe159b0836a78e",
+      "collection": "E9",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Incretins & Counterregulatory Synergism",
+      "tested_concept": "Oral glucose produces greater insulin secretion than isoglycemic IV glucose via gut incretins (GLP-1 and GIP), while during hypoglycemia counterregulatory hormones (glucagon, epinephrine, cortisol, GH) act synergistically to raise hepatic glucose output far beyond their individual additive effects",
+      "stem": "Two physiological experiments are reviewed: (1) oral glucose elicits a much larger insulin surge than an identical IV glucose load, and (2) combining glucagon, epinephrine, and cortisol raises plasma glucose far more than summing each hormone's individual effect. Which mechanisms explain findings (1) and (2)?",
+      "options": [
+        "Gut incretins (GLP-1/GIP) amplify β-cell insulin release; counterregulatory synergism boosts hepatic glucose output",
+        "Gastric ghrelin suppresses β-cell insulin release; cortisol blocks glucagon and epinephrine during hypoglycemia",
+        "Portal somatostatin stimulates insulin secretion; aldosterone and ADH synergize to drive hepatic gluconeogenesis",
+        "IV glucose destroys pancreatic β cells; insulin and glucagon act synergistically to raise fasting blood glucose"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Oral nutrient transit stimulates intestinal enteroendocrine cells to secrete the incretins GLP-1 and GIP, which amplify glucose-dependent β-cell insulin secretion compared with IV glucose. Step 2. Conversely, during hypoglycemia, glucagon, epinephrine, cortisol, and growth hormone exhibit marked synergism (a combined glycemic rise far exceeding the sum of individual hormone infusions).",
+      "choice_rationales": [
+        "Correct: The incretin effect (GLP-1 and GIP) explains the amplified oral-glucose insulin response, and counterregulatory hormone synergism explains the supra-additive glucose rise during hypoglycemia.",
+        "Incorrect: Ghrelin is an orexigenic hormone rather than the insulin-amplifying incretin, and cortisol acts permissively/synergistically with (rather than blocking) glucagon and epinephrine.",
+        "Incorrect: Somatostatin inhibits insulin release, and aldosterone/ADH regulate salt and water balance rather than hepatic glucose output.",
+        "Incorrect: IV glucose does not destroy β cells, and insulin opposes rather than synergizes with glucagon on blood glucose."
+      ],
+      "condition_name": "Incretin Effect (GLP-1/GIP) & Counterregulatory Synergism",
+      "condition_overview": "Gut incretins (GLP-1, GIP) potentiate insulin secretion after oral glucose; glucagon, epinephrine, cortisol, and GH act synergistically to defend against hypoglycemia.",
+      "citations": [
+        {
+          "document": "E9 Physiologist and Clinician Mini-Case Study Review RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "E9 Physiologist and Clinician Mini-Case Study Review RLS.pdf",
+          "page": 22
+        }
+      ]
+    },
+    {
+      "question_id": "q-e14-postthyroidectomy-parathyroid-stunning",
+      "source_group_id": "g-8b5da1ef99158fe43b15",
+      "collection": "E14",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Postoperative Calcium Physiology",
+      "tested_concept": "Even when all four parathyroid glands are visually preserved during thyroidectomy, surgical manipulation or transient ischemia can 'stun' the glands for weeks, necessitating postoperative serum calcium monitoring for transient hypocalcemia",
+      "stem": "A patient undergoes total thyroidectomy in which all four parathyroid glands are carefully identified and left intact in situ. Why is serial postoperative serum calcium monitoring still required over the ensuing days to weeks?",
+      "options": [
+        "Parathyroid glands can be transiently stunned by surgical manipulation or ischemia for weeks, causing temporary hypocalcemia",
+        "Intact thyroidectomy scars stimulate excessive calcitonin release from remaining strap muscles for 6 weeks",
+        "Preserved parathyroid glands immediately hypersecrete PTH, causing severe rebound hypercalcemic crisis",
+        "Thyroid hormone withdrawal directly binds ionized calcium in plasma within 24 hours of surgery"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Because the parathyroid glands share delicate arterial branches with the thyroid, surgical manipulation or transient vascular compromise during thyroidectomy can 'stun' the glands even when they are not excised. Step 2. Transient hypoparathyroidism and symptomatic hypocalcemia can persist for weeks until blood supply recovers, requiring vigilant postoperative calcium monitoring and temporary supplementation if needed.",
+      "choice_rationales": [
+        "Correct: Surgical manipulation or transient ischemia can stun preserved parathyroid glands for weeks, causing temporary hypoparathyroidism and hypocalcemia requiring calcium monitoring.",
+        "Incorrect: Calcitonin comes from thyroid parafollicular C cells (removed during total thyroidectomy), not cervical strap muscles.",
+        "Incorrect: Post-thyroidectomy parathyroid injury causes hypoparathyroidism (hypocalcemia), not acute PTH hypersecretion.",
+        "Incorrect: Thyroid hormone withdrawal does not chelate ionized plasma calcium."
+      ],
+      "condition_name": "Post-Thyroidectomy Parathyroid Stunning",
+      "condition_overview": "Preserved parathyroid glands can be transiently stunned by ischemia/manipulation after thyroidectomy for weeks, requiring postoperative serum calcium monitoring.",
+      "citations": [
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+          "page": 40
+        },
+        {
+          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D Tran.pdf",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "question_id": "q-e16-hypercalcemia-outpatient-phpt-vs-inpatient-malignancy",
+      "source_group_id": "g-ec7a0d893f36028a436a",
+      "collection": "E16",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Hypercalcemia Epidemiology & Triage",
+      "tested_concept": "Primary hyperparathyroidism is the most common cause of hypercalcemia in outpatient clinic settings, whereas malignancy is the most common cause of hypercalcemia in hospitalized inpatients",
+      "stem": "Which pairing accurately identifies the single most common cause of hypercalcemia encountered in the outpatient clinic versus the hospitalized inpatient setting?",
+      "options": [
+        "Outpatient: primary hyperparathyroidism; Inpatient: malignancy",
+        "Outpatient: malignancy; Inpatient: familial hypocalciuric hypercalcemia",
+        "Outpatient: sarcoidosis; Inpatient: primary hyperparathyroidism",
+        "Outpatient: vitamin D toxicity; Inpatient: milk-alkali syndrome"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Together, primary hyperparathyroidism and malignancy account for ~90% of all hypercalcemia cases, but their relative frequency flips sharply by clinical setting. Step 2. Primary hyperparathyroidism (usually mild, chronic, and often asymptomatic) leads outpatient hypercalcemia, whereas malignancy (typically more acute and severe via PTHrP, osteolysis, or calcitriol) leads inpatient hypercalcemia.",
+      "choice_rationales": [
+        "Correct: Primary hyperparathyroidism is the leading cause of outpatient hypercalcemia, while malignancy is the leading cause in hospitalized inpatients.",
+        "Incorrect: This reverses the outpatient predominance of primary hyperparathyroidism, and FHH is a rare benign outpatient finding rather than the leading inpatient cause.",
+        "Incorrect: Granulomatous disease (sarcoidosis) is a much less common cause than primary hyperparathyroidism in outpatients.",
+        "Incorrect: Vitamin D toxicity and milk-alkali syndrome are uncommon etiologies compared with primary hyperparathyroidism and malignancy."
+      ],
+      "condition_name": "Hypercalcemia Etiology by Clinical Setting",
+      "condition_overview": "Primary hyperparathyroidism leads outpatient hypercalcemia (often mild/chronic); malignancy leads inpatient hypercalcemia (often acute/severe).",
+      "citations": [
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "question_id": "q-e20-marathon-runner-hypoglycemia-vs-hyponatremia",
+      "source_group_id": "g-efeaa9ce0bb2cc8e7ebc",
+      "collection": "E20",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Exercise Metabolism & Fluid Balance",
+      "tested_concept": "A collapsed marathon runner with confusion or altered mental status may have either exercise-induced hypoglycemia (hepatic glycogen depletion) or dilutional hyponatremia from excessive hypotonic water intake, which present with overlapping neurologic symptoms",
+      "stem": "A marathon runner collapses near the finish line with confusion, headache, and nausea after drinking large volumes of plain water at every aid station. Why must clinicians check both point-of-care glucose and serum sodium before assuming a single metabolic cause?",
+      "options": [
+        "Exercise-induced hypoglycemia and dilutional hyponatremia from excess water share overlapping neurologic symptoms",
+        "Endurance running exclusively causes hypernatremia and severe hyperglycemia from insulin resistance",
+        "Excess plain water rapidly triggers diabetic ketoacidosis and hypercalcemic coma in healthy runners",
+        "Muscle glycogen depletion directly raises serum sodium above 160 mEq/L within minutes of collapsing"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Prolonged endurance exercise can deplete hepatic glycogen stores and precipitate neuroglycopenia (hypoglycemia), while overconsumption of plain water coupled with exercise-induced ADH release causes dilutional hyponatremia and cerebral edema. Step 2. Because both hypoglycemia and hyponatremia produce nearly identical neurologic signs (confusion, nausea, collapse, seizures), rapid measurement of both glucose and Na⁺ guides safe emergency treatment.",
+      "choice_rationales": [
+        "Correct: Both hypoglycemia (from glycogen depletion) and dilutional hyponatremia (from excessive hypotonic water intake) cause overlapping confusion and collapse in marathon runners.",
+        "Incorrect: Prolonged marathon running risks hypoglycemia and dilutional hyponatremia from excess water rather than hypernatremia and severe hyperglycemia.",
+        "Incorrect: Plain water intake does not trigger diabetic ketoacidosis or hypercalcemic coma in healthy athletes.",
+        "Incorrect: Glycogen depletion lowers blood glucose rather than raising serum sodium to 160 mEq/L."
+      ],
+      "condition_name": "Collapsed Marathon Runner: Hypoglycemia vs. Hyponatremia",
+      "condition_overview": "A collapsed endurance athlete with confusion may have hypoglycemia (glycogen depletion) or dilutional hyponatremia (excess plain water intake); both share overlapping neurologic symptoms.",
+      "citations": [
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 32
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism Tran.pdf",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "question_id": "q-e21-person-first-language-shared-decision-longitudinal",
+      "source_group_id": "g-f2d5b5370435f4435a34",
+      "collection": "E21",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Patient-Centered Obesity Care",
+      "tested_concept": "Effective obesity medicine care asks permission before discussing weight, uses person-first language ('patient with obesity'), employs shared decision-making, and provides individualized longitudinal treatment matched to severity, complications, preferences, and access",
+      "stem": "A primary care clinician prepares to initiate a weight-management conversation with a new patient who has class II obesity and hypertension. Which communication and care-planning approach is emphasized in obesity medicine?",
+      "options": [
+        "Ask permission, use person-first language, share decisions, and tailor longitudinal care to severity, complications, and access",
+        "Begin immediately with weight-focused counseling without asking permission, using firm directive plans for every patient",
+        "Offer a single short-term lifestyle handout and discharge the patient from follow-up once BMI falls below 30",
+        "Focus strictly on BMI cutoffs without assessing patient preferences, comorbidities, or medication access"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Weight stigma reduces healthcare engagement; obesity medicine emphasizes asking permission before discussing weight, using non-stigmatizing person-first language ('person with obesity' rather than 'obese patient'), and engaging in shared decision-making. Step 2. Because obesity is a chronic relapsing disease, treatment must be individualized and longitudinal—matched to disease severity, organ complications, patient preferences, and real-world access.",
+      "choice_rationales": [
+        "Correct: Asking permission, using person-first language, sharing decisions, and delivering individualized longitudinal care tailored to severity, complications, preferences, and access are emphasized cornerstones.",
+        "Incorrect: Unsolicited directive weight counseling without permission undermines therapeutic alliance and shared decision-making.",
+        "Incorrect: Obesity requires ongoing chronic longitudinal care rather than a one-time handout or discharge upon hitting an arbitrary BMI.",
+        "Incorrect: BMI alone is an insufficient screening metric; care plans must integrate comorbidities, patient preferences, and treatment access."
+      ],
+      "condition_name": "Person-First Communication & Longitudinal Obesity Care",
+      "condition_overview": "Ask permission before discussing weight, use person-first language, practice shared decision-making, and tailor longitudinal treatment to severity, complications, preferences, and access.",
+      "citations": [
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 57
+        },
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 58
+        }
+      ]
     }
   ],
   "cases": [],
