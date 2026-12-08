@@ -27,6 +27,14 @@
       ],
       "gaps": [],
       "basis": "3 linked clinical case questions in case-e17-hypercalcemia-bone."
+    },
+    "E24": {
+      "status": "Reviewed and integrated (Post Quiz)",
+      "tested_summary": [
+        "2 linked E24 adrenal clinical cases: Patient A (Addison disease: mucosal hyperpigmentation, dual hypotension & low epinephrine mechanism, hydrocortisone + fludrocortisone replacement) and Patient C (ACTH-dependent Cushing syndrome: localization, 11beta-HSD2 mineralocorticoid spillover hypokalemia, catabolic hyperglycemia & proximal weakness)"
+      ],
+      "gaps": [],
+      "basis": "6 schema-v2 Clinical Case items (1 visual + 5 text) across 2 linked cases grounded in E24 Physiology of the Adrenal Glands RLS pp. 4-5, 76-81."
     }
   }
 }

@@ -197,6 +197,39 @@
           }
         }
       ]
+    },
+    {
+      "asset_id": "a-e0d6cbdd75751d66faa1996cfda17610530ff9954d27040c5e42ca2e645b0957",
+      "source_id": "s-2b7f313d9fe02f11c1d7",
+      "source_group_id": "g-2b7f313d9fe02f11c1d7",
+      "lecture_id": "E24",
+      "relative_path": "E24/Addison Disease Tongue and Lip Pigmentation - Clinical Photo.png",
+      "sha256": "e0d6cbdd75751d66faa1996cfda17610530ff9954d27040c5e42ca2e645b0957",
+      "dimensions": [
+        2783,
+        991
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E24 visual (RLS p. 78).",
+      "tested_concept": "Patient A (orthostatic hypotension, hyponatremia, hyperkalemia, hypoglycemia, pan-cortical hormone deficiency, extremely high ACTH, and mucosal hyperpigmentation) represents primary adrenal insufficiency (Addison disease)",
+      "original_asset": "assets/originals/e0d6cbdd75751d66.png",
+      "display_asset": "assets/display/e24-5f134a4784a8794e.webp",
+      "zoom_asset": "assets/zoom/e24-5f134a4784a8794e.webp",
+      "slide_asset": "assets/display/slide-cbf50fdfaee79c8e.webp",
+      "source_document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+      "source_document_sha256": "27f533c8817cfb660ddb5e2ca165c46f8149ca1b1271f634af4c3aacc57f15e2",
+      "page": 78,
+      "source_origin": "lecture",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-2b7f313d9fe02f11c1d7",
+          "display_asset": "assets/display/e24-5f134a4784a8794e.webp",
+          "zoom_asset": "assets/zoom/e24-5f134a4784a8794e.webp",
+          "transform": "callout-mask"
+        }
+      ]
     }
   ]
 }

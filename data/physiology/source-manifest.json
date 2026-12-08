@@ -5365,6 +5365,464 @@
           }
         }
       ]
+    },
+    {
+      "asset_id": "a-aabe1ee173427859dd021d850e82fc80966b7a5c92b85c317d8333eb13828c8b",
+      "source_id": "s-bd58aa07293f555c0ed0",
+      "source_group_id": "g-bd58aa07293f555c0ed0",
+      "lecture_id": "E24",
+      "relative_path": "E24/Adrenal Gland Capsule Cortex and Medulla - Histology.png",
+      "sha256": "aabe1ee173427859dd021d850e82fc80966b7a5c92b85c317d8333eb13828c8b",
+      "dimensions": [
+        3563,
+        2333
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E24 visual (RLS p. 10).",
+      "tested_concept": "Adrenal gland trichrome histology: outer blue collagen capsule, cortex (80–90% of gland, epithelial steroid-producing cells), and central medulla (10–20%, chromaffin cells derived from specialized postganglionic sympathetic neurons surrounding a central medullary vein)",
+      "original_asset": "assets/originals/aabe1ee173427859.png",
+      "display_asset": "assets/display/e24-30f936ad74ed6a87.webp",
+      "zoom_asset": "assets/zoom/e24-30f936ad74ed6a87.webp",
+      "slide_asset": "assets/display/slide-371dcae9dbae011b.webp",
+      "source_document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+      "source_document_sha256": "27f533c8817cfb660ddb5e2ca165c46f8149ca1b1271f634af4c3aacc57f15e2",
+      "page": 10,
+      "source_origin": "lecture",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-bd58aa07293f555c0ed0",
+          "display_asset": "assets/display/e24-30f936ad74ed6a87.webp",
+          "zoom_asset": "assets/zoom/e24-30f936ad74ed6a87.webp",
+          "transform": "callout-mask"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-a78c449c23d126ee254f8293fe897c87616d16252bf33dc8d7a7ba67f0f9dac1",
+      "source_id": "s-896e457bc0d379b271c5",
+      "source_group_id": "g-896e457bc0d379b271c5",
+      "lecture_id": "E24",
+      "relative_path": "E24/Adrenal Zonation GFR - Histology.png",
+      "sha256": "a78c449c23d126ee254f8293fe897c87616d16252bf33dc8d7a7ba67f0f9dac1",
+      "dimensions": [
+        1965,
+        3158
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E24 visual (RLS p. 12).",
+      "tested_concept": "Zona fasciculata (middle cortical layer) forms long straight cords of pale, lipid-rich epithelial cells (lipid droplets wash out during histologic processing) and produces 95% of glucocorticoid activity (cortisol)",
+      "original_asset": "assets/originals/a78c449c23d126ee.png",
+      "display_asset": "assets/display/e24-1afb02d0b9b8b68b.webp",
+      "zoom_asset": "assets/zoom/e24-1afb02d0b9b8b68b.webp",
+      "slide_asset": "assets/display/slide-e142c54a18cf2b32.webp",
+      "source_document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+      "source_document_sha256": "27f533c8817cfb660ddb5e2ca165c46f8149ca1b1271f634af4c3aacc57f15e2",
+      "page": 12,
+      "source_origin": "lecture",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-896e457bc0d379b271c5",
+          "display_asset": "assets/display/e24-1afb02d0b9b8b68b.webp",
+          "zoom_asset": "assets/zoom/e24-1afb02d0b9b8b68b.webp",
+          "transform": "callout-mask"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-9e625e50ce98385539d4c7459942e1817cf84b1669b51fcb79a412447f2c39da",
+      "source_id": "s-b166b41d93f7b63a3363",
+      "source_group_id": "g-b166b41d93f7b63a3363",
+      "lecture_id": "E24",
+      "relative_path": "E24/Adrenal Glands Cadaver Dissection Numbered - Gross.png",
+      "sha256": "9e625e50ce98385539d4c7459942e1817cf84b1669b51fcb79a412447f2c39da",
+      "dimensions": [
+        3360,
+        2288
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E24 visual (RLS p. 7).",
+      "tested_concept": "Gross retroperitoneal identification of right adrenal (#1), left adrenal (#2), right kidney (#3), and inferior vena cava (#4), with right suprarenal vein draining directly into the IVC while left drains via left renal vein",
+      "original_asset": "assets/originals/9e625e50ce983855.png",
+      "display_asset": "assets/display/e24-778c54b8f38a1f10.webp",
+      "zoom_asset": "assets/zoom/e24-778c54b8f38a1f10.webp",
+      "slide_asset": "assets/display/slide-b4201a5f236b6981.webp",
+      "source_document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+      "source_document_sha256": "27f533c8817cfb660ddb5e2ca165c46f8149ca1b1271f634af4c3aacc57f15e2",
+      "page": 7,
+      "source_origin": "lecture",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-b166b41d93f7b63a3363",
+          "display_asset": "assets/display/e24-778c54b8f38a1f10.webp",
+          "zoom_asset": "assets/zoom/e24-778c54b8f38a1f10.webp",
+          "transform": "callout-mask"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-34f77f78537dc20fc9cce31b44262b780e4a9c01717662c525917153a3fef85b",
+      "source_id": "s-783fbc3a3027826147b6",
+      "source_group_id": "g-783fbc3a3027826147b6",
+      "lecture_id": "E24",
+      "relative_path": "E24/Blood Flow Within the Adrenal Gland - Diagram.png",
+      "sha256": "34f77f78537dc20fc9cce31b44262b780e4a9c01717662c525917153a3fef85b",
+      "dimensions": [
+        3047,
+        2174
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E24 visual (RLS p. 15).",
+      "tested_concept": "Cortex-to-medulla blood flow through fenestrated cortical sinusoidal capillaries delivers high-concentration cortisol from zona fasciculata to medullary chromaffin cells to induce PNMT",
+      "original_asset": "assets/originals/34f77f78537dc20f.png",
+      "display_asset": "assets/display/e24-33e4c70cf4a757de.webp",
+      "zoom_asset": "assets/zoom/e24-33e4c70cf4a757de.webp",
+      "slide_asset": "assets/display/slide-abbb9f0c8fd4e363.webp",
+      "source_document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+      "source_document_sha256": "27f533c8817cfb660ddb5e2ca165c46f8149ca1b1271f634af4c3aacc57f15e2",
+      "page": 15,
+      "source_origin": "lecture",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-783fbc3a3027826147b6",
+          "display_asset": "assets/display/e24-33e4c70cf4a757de.webp",
+          "zoom_asset": "assets/zoom/e24-33e4c70cf4a757de.webp",
+          "transform": "callout-mask"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-54e5afd7757624028491e94a7423c6d00dfa201e6d360792d18a8405e308c57d",
+      "source_id": "s-3e161ac97878b69664b4",
+      "source_group_id": "g-3e161ac97878b69664b4",
+      "lecture_id": "E24",
+      "relative_path": "E24/ACTH Signaling in Adrenocortical Cell - Diagram.png",
+      "sha256": "54e5afd7757624028491e94a7423c6d00dfa201e6d360792d18a8405e308c57d",
+      "dimensions": [
+        3094,
+        1974
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E24 visual (RLS p. 18).",
+      "tested_concept": "ACTH binds MC2R (Gs-coupled GPCR) → adenylyl cyclase → cAMP → PKA, which phosphorylates and induces StAR (steroidogenic acute regulatory protein) to transport free cholesterol from the outer to inner mitochondrial membrane",
+      "original_asset": "assets/originals/54e5afd775762402.png",
+      "display_asset": "assets/display/e24-a8a81a6f34bef0e2.webp",
+      "zoom_asset": "assets/zoom/e24-a8a81a6f34bef0e2.webp",
+      "slide_asset": "assets/display/slide-010a4d79639ef6c6.webp",
+      "source_document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+      "source_document_sha256": "27f533c8817cfb660ddb5e2ca165c46f8149ca1b1271f634af4c3aacc57f15e2",
+      "page": 18,
+      "source_origin": "lecture",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-3e161ac97878b69664b4",
+          "display_asset": "assets/display/e24-a8a81a6f34bef0e2.webp",
+          "zoom_asset": "assets/zoom/e24-a8a81a6f34bef0e2.webp",
+          "transform": "callout-mask"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-c6f3c37d743b3022c1136101dd29a053aa2bac67a758936574f4fb89c5088b37",
+      "source_id": "s-0445e2d211e0cb26540a",
+      "source_group_id": "g-0445e2d211e0cb26540a",
+      "lecture_id": "E24",
+      "relative_path": "E24/Circadian Rhythm of Cortisol and ACTH - Diagram.png",
+      "sha256": "c6f3c37d743b3022c1136101dd29a053aa2bac67a758936574f4fb89c5088b37",
+      "dimensions": [
+        3421,
+        1347
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E24 visual (RLS p. 33).",
+      "tested_concept": "ACTH (red curve, Hormone B) is secreted in pulsatile bursts that peak just before waking and drive the early-morning peak and late-evening nadir of cortisol (blue curve, Hormone A); the diurnal clock is abolished by blindness, coma, or constant light/dark",
+      "original_asset": "assets/originals/c6f3c37d743b3022.png",
+      "display_asset": "assets/display/e24-e111618cc0d388f5.webp",
+      "zoom_asset": "assets/zoom/e24-e111618cc0d388f5.webp",
+      "slide_asset": "assets/display/slide-5e395606e54be192.webp",
+      "source_document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+      "source_document_sha256": "27f533c8817cfb660ddb5e2ca165c46f8149ca1b1271f634af4c3aacc57f15e2",
+      "page": 33,
+      "source_origin": "lecture",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-0445e2d211e0cb26540a",
+          "display_asset": "assets/display/e24-e111618cc0d388f5.webp",
+          "zoom_asset": "assets/zoom/e24-e111618cc0d388f5.webp",
+          "transform": "callout-mask"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-fc3db2acf7b42c2f1d1fa7c48af9e1d2af9a398677438bab12e6bc49bd308011",
+      "source_id": "s-cd599c68c480d9e6dc69",
+      "source_group_id": "g-cd599c68c480d9e6dc69",
+      "lecture_id": "E24",
+      "relative_path": "E24/Catecholamine Synthesis Pathway - Diagram.png",
+      "sha256": "fc3db2acf7b42c2f1d1fa7c48af9e1d2af9a398677438bab12e6bc49bd308011",
+      "dimensions": [
+        2794,
+        2454
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E24 visual (RLS p. 49).",
+      "tested_concept": "PNMT (phenylethanolamine N-methyltransferase) resides in the chromaffin cell cytoplasm, is induced by high local cortisol from the cortex, and methylates norepinephrine to epinephrine; cortisol deficiency lowers epinephrine while preserving norepinephrine",
+      "original_asset": "assets/originals/fc3db2acf7b42c2f.png",
+      "display_asset": "assets/display/e24-56b4bf3820057596.webp",
+      "zoom_asset": "assets/zoom/e24-56b4bf3820057596.webp",
+      "slide_asset": "assets/display/slide-0f546d47e078647f.webp",
+      "source_document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+      "source_document_sha256": "27f533c8817cfb660ddb5e2ca165c46f8149ca1b1271f634af4c3aacc57f15e2",
+      "page": 49,
+      "source_origin": "lecture",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-cd599c68c480d9e6dc69",
+          "display_asset": "assets/display/e24-56b4bf3820057596.webp",
+          "zoom_asset": "assets/zoom/e24-56b4bf3820057596.webp",
+          "transform": "callout-mask"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-dee142f15757cce127581a47c1cc851f00ebe78563230d46441ac900de7ab9d1",
+      "source_id": "s-da433a14deeaa47365e0",
+      "source_group_id": "g-da433a14deeaa47365e0",
+      "lecture_id": "E24",
+      "relative_path": "E24/11 Beta HSD2 Cortisol to Cortisone Conversion - Diagram.png",
+      "sha256": "dee142f15757cce127581a47c1cc851f00ebe78563230d46441ac900de7ab9d1",
+      "dimensions": [
+        1927,
+        687
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E24 visual (RLS p. 31).",
+      "tested_concept": "Mineralocorticoid receptor binds cortisol and aldosterone with equal affinity; renal 11β-HSD2 converts cortisol to inactive cortisone; inhibition by black licorice or genetic deficiency causes apparent mineralocorticoid excess (hypertension, hypokalemia, metabolic alkalosis, suppressed renin and aldosterone)",
+      "original_asset": "assets/originals/dee142f15757cce1.png",
+      "display_asset": "assets/display/e24-5bc3de4c02d88920.webp",
+      "zoom_asset": "assets/zoom/e24-5bc3de4c02d88920.webp",
+      "slide_asset": "assets/display/slide-15659cacbd74c23b.webp",
+      "source_document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+      "source_document_sha256": "27f533c8817cfb660ddb5e2ca165c46f8149ca1b1271f634af4c3aacc57f15e2",
+      "page": 31,
+      "source_origin": "lecture",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-da433a14deeaa47365e0",
+          "display_asset": "assets/display/e24-5bc3de4c02d88920.webp",
+          "zoom_asset": "assets/zoom/e24-5bc3de4c02d88920.webp",
+          "transform": "callout-mask"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-e303e1f4a8e53f9e526ba6373c4000eaada408e4fd7a5642ee5351206f8fef1e",
+      "source_id": "s-f8fc848e4dc9d3e7ae2a",
+      "source_group_id": "g-f8fc848e4dc9d3e7ae2a",
+      "lecture_id": "E24",
+      "relative_path": "E24/Addison Disease Skin Crease Pigmentation - Clinical Photo.png",
+      "sha256": "e303e1f4a8e53f9e526ba6373c4000eaada408e4fd7a5642ee5351206f8fef1e",
+      "dimensions": [
+        3136,
+        983
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E24 visual (RLS p. 78).",
+      "tested_concept": "Primary adrenal insufficiency (Addison disease) removes cortisol negative feedback, elevating POMC cleavage into ACTH and α-MSH and causing hyperpigmentation of palmar creases and knuckles",
+      "original_asset": "assets/originals/e303e1f4a8e53f9e.png",
+      "display_asset": "assets/display/e24-3f8cf4e4141c058d.webp",
+      "zoom_asset": "assets/zoom/e24-3f8cf4e4141c058d.webp",
+      "slide_asset": "assets/display/slide-cbf50fdfaee79c8e.webp",
+      "source_document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+      "source_document_sha256": "27f533c8817cfb660ddb5e2ca165c46f8149ca1b1271f634af4c3aacc57f15e2",
+      "page": 78,
+      "source_origin": "lecture",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-f8fc848e4dc9d3e7ae2a",
+          "display_asset": "assets/display/e24-3f8cf4e4141c058d.webp",
+          "zoom_asset": "assets/zoom/e24-3f8cf4e4141c058d.webp",
+          "transform": "callout-mask"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-2a651b18fb94cf3411baede4c052753b501b3138b7fa54fbf6a2f603d0695172",
+      "source_id": "s-088ffd8378b39cd491fe",
+      "source_group_id": "g-088ffd8378b39cd491fe",
+      "lecture_id": "E24",
+      "relative_path": "E24/Cushing Syndrome Purple Striae - Clinical Photo.png",
+      "sha256": "2a651b18fb94cf3411baede4c052753b501b3138b7fa54fbf6a2f603d0695172",
+      "dimensions": [
+        555,
+        563
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E24 visual (RLS p. 80).",
+      "tested_concept": "Chronic glucocorticoid excess in Cushing syndrome inhibits dermal fibroblast collagen synthesis and thins skin, producing wide violaceous (purple) abdominal striae",
+      "original_asset": "assets/originals/2a651b18fb94cf34.png",
+      "display_asset": "assets/display/e24-a647f71f844a4d6a.webp",
+      "zoom_asset": "assets/zoom/e24-a647f71f844a4d6a.webp",
+      "slide_asset": "assets/display/slide-677032dcd81dba2c.webp",
+      "source_document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+      "source_document_sha256": "27f533c8817cfb660ddb5e2ca165c46f8149ca1b1271f634af4c3aacc57f15e2",
+      "page": 80,
+      "source_origin": "lecture",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-088ffd8378b39cd491fe",
+          "display_asset": "assets/display/e24-a647f71f844a4d6a.webp",
+          "zoom_asset": "assets/zoom/e24-a647f71f844a4d6a.webp",
+          "transform": "callout-mask"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-81014c2587cdf80b1b12170aeff35e5c8a13402308d26656601f767c0c8effe3",
+      "source_id": "s-7f83f4f52e2d07bc637f",
+      "source_group_id": "g-7f83f4f52e2d07bc637f",
+      "lecture_id": "E1",
+      "relative_path": "E1/Parathyroid gland H&E - Histology.png",
+      "sha256": "81014c2587cdf80b1b12170aeff35e5c8a13402308d26656601f767c0c8effe3",
+      "dimensions": [
+        1488,
+        655
+      ],
+      "status": "USABLE",
+      "review_reason": "Histology completeness gate composite/micrograph for E1 (RLS p. 37).",
+      "tested_concept": "Adult parathyroid gland H&E (low-power abundant stromal adipocytes and cords; high-power small polygonal chief cells synthesizing PTH)",
+      "original_asset": "assets/originals/81014c2587cdf80b.png",
+      "display_asset": "assets/display/e1-cb511e6340e67616.webp",
+      "zoom_asset": "assets/zoom/e1-cb511e6340e67616.webp",
+      "slide_asset": "assets/display/slide-703d284c35eb94e2.webp",
+      "source_document": "E1 Endocrine Histology RLS.pdf",
+      "page": 37,
+      "source_origin": "lecture",
+      "collection": "E1",
+      "exam_block": "quiz1",
+      "variants": [
+        {
+          "variant_id": "v-7f83f4f52e2d07bc637f",
+          "display_asset": "assets/display/e1-cb511e6340e67616.webp",
+          "zoom_asset": "assets/zoom/e1-cb511e6340e67616.webp",
+          "transform": "multi-panel-composite"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-38495b5a4bfea24a42dab11b90797f246b20bad5545a0d9c36c2c6bf2935e039",
+      "source_id": "s-54ea70053dbced9cd781",
+      "source_group_id": "g-54ea70053dbced9cd781",
+      "lecture_id": "E1",
+      "relative_path": "E1/Thyroid follicle H&E and 3D model - Histology.png",
+      "sha256": "38495b5a4bfea24a42dab11b90797f246b20bad5545a0d9c36c2c6bf2935e039",
+      "dimensions": [
+        1488,
+        651
+      ],
+      "status": "USABLE",
+      "review_reason": "Histology completeness gate composite/micrograph for E1 (RLS p. 28).",
+      "tested_concept": "Thyroid follicles are spherical structures lined by simple cuboidal epithelium surrounding extracellular colloid and encased by a dense network of fenestrated perifollicular capillaries",
+      "original_asset": "assets/originals/38495b5a4bfea24a.png",
+      "display_asset": "assets/display/e1-a9c3846a7d22d48f.webp",
+      "zoom_asset": "assets/zoom/e1-a9c3846a7d22d48f.webp",
+      "slide_asset": "assets/display/slide-bbf93dcc922a3896.webp",
+      "source_document": "E1 Endocrine Histology RLS.pdf",
+      "page": 28,
+      "source_origin": "lecture",
+      "collection": "E1",
+      "exam_block": "quiz1",
+      "variants": [
+        {
+          "variant_id": "v-54ea70053dbced9cd781",
+          "display_asset": "assets/display/e1-a9c3846a7d22d48f.webp",
+          "zoom_asset": "assets/zoom/e1-a9c3846a7d22d48f.webp",
+          "transform": "multi-panel-composite"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-56bb7e29ad24419932321777f750d7a024be40e79f7069b555494a9934b27a90",
+      "source_id": "s-a73e63659d10b693faa8",
+      "source_group_id": "g-a73e63659d10b693faa8",
+      "lecture_id": "E10",
+      "relative_path": "E10/Thyroid Follicle and Colloid - Histology.png",
+      "sha256": "56bb7e29ad24419932321777f750d7a024be40e79f7069b555494a9934b27a90",
+      "dimensions": [
+        1737,
+        2704
+      ],
+      "status": "USABLE",
+      "review_reason": "Histology completeness gate composite/micrograph for E10 (RLS p. 5).",
+      "tested_concept": "Thyroid follicular epithelial cells secrete thyroglobulin into the extracellular colloid lumen (Matrix B), where thyroid peroxidase iodinates tyrosine residues to form MIT, DIT, T₃, and T₄",
+      "original_asset": "assets/originals/56bb7e29ad244199.png",
+      "display_asset": "assets/display/e10-9c14e63be6b8ccb6.webp",
+      "zoom_asset": "assets/zoom/e10-9c14e63be6b8ccb6.webp",
+      "slide_asset": "assets/display/slide-78d8e857ee633a6a.webp",
+      "source_document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+      "page": 5,
+      "source_origin": "lecture",
+      "collection": "E10",
+      "exam_block": "quiz2",
+      "variants": [
+        {
+          "variant_id": "v-a73e63659d10b693faa8",
+          "display_asset": "assets/display/e10-9c14e63be6b8ccb6.webp",
+          "zoom_asset": "assets/zoom/e10-9c14e63be6b8ccb6.webp",
+          "transform": "callout-mask"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-4c785446b4415fbe8984409b6b7e77f3ace1e05c575e7c5ee1bf2bc8d8dca090",
+      "source_id": "s-348ef8ea519778546101",
+      "source_group_id": "g-348ef8ea519778546101",
+      "lecture_id": "E21",
+      "relative_path": "E21/Acanthosis Nigricans of the Neck - Clinical Photo.png",
+      "sha256": "4c785446b4415fbe8984409b6b7e77f3ace1e05c575e7c5ee1bf2bc8d8dca090",
+      "dimensions": [
+        1023,
+        771
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E21 acanthosis nigricans clinical photo (RLS p. 17).",
+      "tested_concept": "Velvety hyperpigmented plaques on the posterior neck (acanthosis nigricans), alongside skin tags and central adiposity, are physical exam markers of insulin resistance in obesity",
+      "original_asset": "assets/originals/4c785446b4415fbe.png",
+      "display_asset": "assets/display/e21-4c785446b4415fbe.webp",
+      "zoom_asset": "assets/zoom/e21-4c785446b4415fbe.webp",
+      "slide_asset": "assets/display/slide-f707369a3172e65e.webp",
+      "source_document": "E21 Obesity Medicine RLS.pdf",
+      "page": 17,
+      "source_origin": "lecture",
+      "collection": "E21",
+      "exam_block": "quiz2",
+      "variants": [
+        {
+          "variant_id": "v-348ef8ea519778546101",
+          "display_asset": "assets/display/e21-4c785446b4415fbe.webp",
+          "zoom_asset": "assets/zoom/e21-4c785446b4415fbe.webp",
+          "transform": "none"
+        }
+      ]
     }
   ]
 }

@@ -13309,7 +13309,8 @@
       ],
       "case_context": "",
       "condition_name": "Visceral vs. Subcutaneous Abdominal Adiposity",
-      "condition_overview": "Android (intra-abdominal visceral) fat accumulation is greater in obese men than women and confers markedly higher metabolic risk than subcutaneous fat."
+      "condition_overview": "Android (intra-abdominal visceral) fat accumulation is greater in obese men than women and confers markedly higher metabolic risk than subcutaneous fat.",
+      "slide_image": "assets/display/slide-6ba4e738c0ea35ac.webp"
     },
     {
       "question_id": "q-e22-set-point-tee-weight-loss",
@@ -13358,7 +13359,8 @@
       ],
       "case_context": "",
       "condition_name": "Lipostatic Set-Point Defense",
-      "condition_overview": "Forced weight loss depresses total energy expenditure disproportionately below mass-predicted levels, favoring weight regain back to the hypothalamic set point."
+      "condition_overview": "Forced weight loss depresses total energy expenditure disproportionately below mass-predicted levels, favoring weight regain back to the hypothalamic set point.",
+      "slide_image": "assets/display/slide-735d3e3524a52e89.webp"
     },
     {
       "question_id": "q-e22-substrate-oxidation-carb-restriction",
@@ -13403,7 +13405,8 @@
       ],
       "case_context": "",
       "condition_name": "Macronutrient-Specific Oxidation Adaptation",
-      "condition_overview": "Restricting dietary carbohydrate (non-fat) intake robustly increases fat oxidation, whereas restricting dietary fat causes minimal acute change in fat oxidation."
+      "condition_overview": "Restricting dietary carbohydrate (non-fat) intake robustly increases fat oxidation, whereas restricting dietary fat causes minimal acute change in fat oxidation.",
+      "slide_image": "assets/display/slide-41e5ffdefba190c0.webp"
     },
     {
       "question_id": "q-e22-bmi-mortality-elderly-curve",
@@ -13448,7 +13451,8 @@
       ],
       "case_context": "",
       "condition_name": "Age Modification of BMI–Mortality Risk",
-      "condition_overview": "BMI and all-cause mortality follow a J-shaped curve that progressively flattens with advancing age, peaking in steepness in adults <50 years and flattening most in those ≥80 years."
+      "condition_overview": "BMI and all-cause mortality follow a J-shaped curve that progressively flattens with advancing age, peaking in steepness in adults <50 years and flattening most in those ≥80 years.",
+      "slide_image": "assets/display/slide-8dd461c0cce52103.webp"
     },
     {
       "question_id": "q-e22-glp1r-signaling-identification",
@@ -13497,7 +13501,8 @@
       ],
       "case_context": "",
       "condition_name": "GLP-1 Receptor Agonist Signaling",
-      "condition_overview": "GLP-1 receptor agonists lower body weight and glycemia by decreasing hypothalamic food intake, slowing gastric emptying, stimulating insulin, and suppressing glucagon."
+      "condition_overview": "GLP-1 receptor agonists lower body weight and glycemia by decreasing hypothalamic food intake, slowing gastric emptying, stimulating insulin, and suppressing glucagon.",
+      "slide_image": "assets/display/slide-9e3f289df4119227.webp"
     },
     {
       "question_id": "q-e22-energy-expenditure-proton-leak",
@@ -14437,6 +14442,1374 @@
           "slide_image": "assets/display/slide-0ec034376b3bc9daa2dc.webp",
           "caption": "Causes of hypocalcemia",
           "source": "E23 slides, p. 18"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e24-histology-capsule-cortex-medulla",
+      "source_id": "s-bd58aa07293f555c0ed0",
+      "source_group_id": "g-bd58aa07293f555c0ed0",
+      "variant_id": "v-bd58aa07293f555c0ed0",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Adrenal Gland Histology",
+      "tested_concept": "Adrenal gland trichrome histology: outer blue collagen capsule, cortex (80–90% of gland, epithelial steroid-producing cells), and central medulla (10–20%, chromaffin cells derived from specialized postganglionic sympathetic neurons surrounding a central medullary vein)",
+      "visual_target": "Region C (adrenal medulla) vs Layer A (capsule) and Region B (cortex) on trichrome cross-section",
+      "image": "assets/display/e24-30f936ad74ed6a87.webp",
+      "original_image": "assets/originals/aabe1ee173427859.png",
+      "zoom_image": "assets/zoom/e24-30f936ad74ed6a87.webp",
+      "slide_image": "assets/display/slide-371dcae9dbae011b.webp",
+      "original_filename": "Adrenal Gland Capsule Cortex and Medulla - Histology.png",
+      "stem": "A trichrome-stained cross-section of the adrenal gland is shown. Which labeled compartment houses clusters of specialized postganglionic sympathetic neurons that synthesize hormones from tyrosine rather than cholesterol?",
+      "options": [
+        "Region C",
+        "Layer A",
+        "Region B",
+        "The central lumen marked by the red arrowhead"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. On this trichrome cross-section, Layer A is the dark blue collagen-rich capsule, Region B is the broad steroid-secreting cortex (80–90% of gland mass), and Region C is the central medulla (10–20%) surrounding the central medullary vein (red arrowhead). Step 2. Medullary chromaffin cells (pheochromocytes) are specialized postganglionic sympathetic neurons that synthesize epinephrine (80%) and norepinephrine (20%) from tyrosine and secrete them directly into blood.",
+      "choice_rationales": [
+        "Correct: Region C is the inner adrenal medulla, where chromaffin cells derived from specialized postganglionic sympathetic neurons synthesize catecholamines from tyrosine.",
+        "Incorrect: Layer A is the fibrous collagen capsule (stained dark blue on trichrome) that carries capsular arteries; it is connective tissue rather than endocrine parenchyma.",
+        "Incorrect: Region B is the adrenal cortex, composed of epithelial cells organized into three zones that synthesize steroid hormones from cholesterol rather than tyrosine.",
+        "Incorrect: The red arrowhead indicates the central medullary vein that collects cortical and medullary blood into the suprarenal vein, not a hormone-synthesizing cell layer."
+      ],
+      "condition_name": "Adrenal Gland Architecture (Cortex vs. Medulla)",
+      "condition_overview": "The adrenal gland consists of an outer collagen capsule, an epithelial cortex (80–90% of gland weight) making cholesterol-derived steroids, and an inner medulla (10–20%) of chromaffin cells making tyrosine-derived catecholamines (80% epinephrine, 20% norepinephrine) around a central medullary vein.",
+      "visual_clues": [
+        "Dark blue outer fibrous rim on trichrome marks the collagen capsule (Layer A)",
+        "Broad pink-purple outer parenchyma on both sides marks the adrenal cortex (Region B)",
+        "Pale central core surrounding the large central vein (red arrowhead) marks the medulla (Region C)"
+      ],
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 10
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "question_id": "q-e24-histology-zonation-gfr",
+      "source_id": "s-896e457bc0d379b271c5",
+      "source_group_id": "g-896e457bc0d379b271c5",
+      "variant_id": "v-896e457bc0d379b271c5",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Adrenal Cortical Zonation Histology",
+      "tested_concept": "Zona fasciculata (middle cortical layer) forms long straight cords of pale, lipid-rich epithelial cells (lipid droplets wash out during histologic processing) and produces 95% of glucocorticoid activity (cortisol)",
+      "visual_target": "Zone 2 (zona fasciculata) pale lipid-rich straight cords vs Zone 1 (glomerulosa) and Zone 3 (reticularis)",
+      "image": "assets/display/e24-1afb02d0b9b8b68b.webp",
+      "original_image": "assets/originals/a78c449c23d126ee.png",
+      "zoom_image": "assets/zoom/e24-1afb02d0b9b8b68b.webp",
+      "slide_image": "assets/display/slide-e142c54a18cf2b32.webp",
+      "original_filename": "Adrenal Zonation GFR - Histology.png",
+      "stem": "A higher-magnification histologic section spanning from the outer layer to the inner region of an endocrine gland is shown. Which cellular feature explains the cytoplasmic appearance of Zone 2?",
+      "options": [
+        "Dense collagen deposition staining pale blue between epithelial cords",
+        "Intracellular cholesterol-ester lipid droplets washed out during processing",
+        "Abundant tyrosine-rich secretory granules awaiting sympathetic exocytosis",
+        "Fenestrated sinusoidal edema produced by chronic angiotensin II excess"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. From outside to inside beneath the capsule (Outer Layer), the three cortical zones spell GFR: Zone 1 is zona glomerulosa (compact rounded clusters), Zone 2 is zona fasciculata (long straight pale cords), and Zone 3 is zona reticularis (branching compact cords). Step 2. Zona fasciculata cells store abundant cholesterol esters in cytoplasmic lipid droplets to fuel cortisol synthesis; routine histologic processing dissolves these lipids, leaving pale, foamy cytoplasm.",
+      "choice_rationales": [
+        "Incorrect: Dense collagen staining dark blue characterizes the outer fibrous capsule, not the pale cytoplasmic appearance inside zona fasciculata cells.",
+        "Correct: Zone 2 is the zona fasciculata, whose straight cords of steroidogenic cells appear pale because abundant intracellular lipid droplets dissolve during tissue preparation.",
+        "Incorrect: Catecholamine secretory granules derived from tyrosine belong to medullary chromaffin cells in the Inner Region, not the cortical cords of Zone 2.",
+        "Incorrect: Angiotensin II primarily stimulates Zone 1 (zona glomerulosa) rather than causing pale cytoplasmic vacuolation in Zone 2."
+      ],
+      "condition_name": "Adrenal Cortical Zonation (GFR)",
+      "condition_overview": "From capsule inward, the adrenal cortex comprises zona glomerulosa (rounded clusters; aldosterone), zona fasciculata (long straight pale lipid-rich cords; cortisol), and zona reticularis (branching compact cords; DHEA and androstenedione), overlying the chromaffin cell medulla.",
+      "visual_clues": [
+        "Zone 1 directly beneath the capsule shows compact rounded clusters (zona glomerulosa)",
+        "Zone 2 forms thick, long straight cords with markedly pale foamy cytoplasm (zona fasciculata)",
+        "Zone 3 forms a denser, darker branching network bordering the medulla (zona reticularis)"
+      ],
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 12
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "question_id": "q-e24-gross-cadaver-adrenal-ivc",
+      "source_id": "s-b166b41d93f7b63a3363",
+      "source_group_id": "g-b166b41d93f7b63a3363",
+      "variant_id": "v-b166b41d93f7b63a3363",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Retroperitoneal Gross Anatomy",
+      "tested_concept": "Gross retroperitoneal identification of right adrenal (#1), left adrenal (#2), right kidney (#3), and inferior vena cava (#4), with right suprarenal vein draining directly into the IVC while left drains via left renal vein",
+      "visual_target": "Numbered retroperitoneal structures #1–#4 on cadaver dissection",
+      "image": "assets/display/e24-778c54b8f38a1f10.webp",
+      "original_image": "assets/originals/9e625e50ce983855.png",
+      "zoom_image": "assets/zoom/e24-778c54b8f38a1f10.webp",
+      "slide_image": "assets/display/slide-b4201a5f236b6981.webp",
+      "original_filename": "Adrenal Glands Cadaver Dissection Numbered - Gross.png",
+      "stem": "In this retroperitoneal cadaver dissection, venous effluent from structure #1 drains directly into which numbered vessel without first passing through a renal vein?",
+      "options": [
+        "Structure #4",
+        "Structure #2",
+        "Structure #3",
+        "The vessel crossing anteriorly from the left kidney to structure #3"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. In standard anatomic orientation, #1 is the right adrenal gland perched on the superior pole of the right kidney (#3), #2 is the left adrenal gland, and #4 is the inferior vena cava (IVC). Step 2. Because the right adrenal gland sits directly adjacent to the IVC, the right suprarenal vein drains straight into structure #4 (IVC), whereas the left suprarenal vein drains into the left renal vein before reaching the IVC.",
+      "choice_rationales": [
+        "Correct: Structure #4 is the inferior vena cava, which directly receives the short right suprarenal vein from the right adrenal gland (#1).",
+        "Incorrect: Structure #2 is the left adrenal gland, whose venous blood drains via the left suprarenal vein into the left renal vein rather than receiving right adrenal drainage.",
+        "Incorrect: Structure #3 is the right kidney sitting inferior to the right adrenal gland; the right suprarenal vein bypasses the right renal vein and enters the IVC directly.",
+        "Incorrect: The left renal vein runs from the left kidney across the midline to the IVC (#4) and receives the left suprarenal vein (#2), not the right suprarenal vein (#1)."
+      ],
+      "condition_name": "Adrenal Gross Anatomy and Venous Drainage",
+      "condition_overview": "The two pyramid-shaped retroperitoneal adrenal glands (~4 g each) sit atop the superior poles of the kidneys. Arterial supply comes from superior, middle, and inferior suprarenal arteries; venous drainage is asymmetric (right suprarenal vein directly to IVC; left suprarenal vein to left renal vein).",
+      "visual_clues": [
+        "#1 sits atop the superior pole of the right kidney (#3) as the right adrenal gland",
+        "#2 lies medial and superior to the left kidney as the left adrenal gland",
+        "#4 is the large central retroperitoneal venous trunk (inferior vena cava) receiving the renal veins"
+      ],
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 7
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 9
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 14
+        }
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-6279fcafd2574949.webp",
+          "slide_image": "assets/display/slide-6279fcafd2574949.webp",
+          "caption": "Adrenal arterial supply and asymmetric suprarenal venous drainage",
+          "source": "E24 RLS slide p. 14"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e24-blood-flow-cortex-to-medulla",
+      "source_id": "s-783fbc3a3027826147b6",
+      "source_group_id": "g-783fbc3a3027826147b6",
+      "variant_id": "v-783fbc3a3027826147b6",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Microvascular Physiology Diagram",
+      "tested_concept": "Cortex-to-medulla blood flow through fenestrated cortical sinusoidal capillaries delivers high-concentration cortisol from zona fasciculata to medullary chromaffin cells to induce PNMT",
+      "visual_target": "Vessel C (fenestrated cortical sinusoidal capillaries) vs Vessel A (capsular artery), Vessel B (medullary arteriole), Vessel D (medullary capillaries), Vessel E (medullary vein)",
+      "image": "assets/display/e24-33e4c70cf4a757de.webp",
+      "original_image": "assets/originals/34f77f78537dc20f.png",
+      "zoom_image": "assets/zoom/e24-33e4c70cf4a757de.webp",
+      "slide_image": "assets/display/slide-abbb9f0c8fd4e363.webp",
+      "original_filename": "Blood Flow Within the Adrenal Gland - Diagram.png",
+      "stem": "In this diagram of intra-adrenal blood flow, which labeled vascular network picks up high concentrations of cortisol while coursing through the cortex and delivers it downstream to induce epinephrine synthesis in the medulla?",
+      "options": [
+        "Vessel A",
+        "Vessel B",
+        "Vessel C",
+        "Vessel E"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Blood enters via the capsular artery (Vessel A) and splits into two parallel routes: medullary arterioles (Vessel B) that travel straight through the cortex to supply oxygen to chromaffin cells, and fenestrated cortical sinusoidal capillaries (Vessel C) that bathe the cortical zones before emptying into the medullary plexus. Step 2. Because cortical hormones enter Vessel C, blood arriving in the medulla carries high cortisol concentrations that induce PNMT (phenylethanolamine N-methyltransferase) to convert norepinephrine into epinephrine.",
+      "choice_rationales": [
+        "Incorrect: Vessel A is the capsular artery carrying systemic arterial inflow before it enters the cortical zones, so it does not yet carry high local cortisol.",
+        "Incorrect: Vessel B is a medullary arteriole that passes straight through the cortex to deliver oxygen and nutrients to chromaffin cells without picking up cortical steroid hormones.",
+        "Correct: Vessel C represents the numerous fenestrated cortical sinusoidal capillaries that collect cortisol from the zona fasciculata and perfuse the medulla to induce PNMT.",
+        "Incorrect: Vessel E is the central medullary vein that drains combined cortical and medullary venous blood out of the gland into the suprarenal vein."
+      ],
+      "condition_name": "Intra-Adrenal Cortex-to-Medulla Vascular Link",
+      "condition_overview": "Blood enters the adrenal via capsular arteries and flows centripetally through fenestrated cortical sinusoids into the medulla, bathing chromaffin cells in high cortisol that induces PNMT. Separate medullary arterioles supply oxygen directly to the medulla.",
+      "visual_clues": [
+        "Vessel A runs horizontally within the fibrous capsule as the capsular artery",
+        "Vessel B descends straight past cortical cords without branching into them (medullary arteriole)",
+        "Vessel C forms the fenestrated capillary meshwork directly bathing zona glomerulosa, fasciculata, and reticularis cords"
+      ],
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 15
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands Notes.pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "question_id": "q-e24-acth-signaling-star-mc2r",
+      "source_id": "s-3e161ac97878b69664b4",
+      "source_group_id": "g-3e161ac97878b69664b4",
+      "variant_id": "v-3e161ac97878b69664b4",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Cellular Signaling Diagram",
+      "tested_concept": "ACTH binds MC2R (Gs-coupled GPCR) → adenylyl cyclase → cAMP → PKA, which phosphorylates and induces StAR (steroidogenic acute regulatory protein) to transport free cholesterol from the outer to inner mitochondrial membrane",
+      "visual_target": "Protein X (StAR) at the mitochondrial membrane and Receptor Y (MC2R) on the plasma membrane",
+      "image": "assets/display/e24-a8a81a6f34bef0e2.webp",
+      "original_image": "assets/originals/54e5afd775762402.png",
+      "zoom_image": "assets/zoom/e24-a8a81a6f34bef0e2.webp",
+      "slide_image": "assets/display/slide-010a4d79639ef6c6.webp",
+      "original_filename": "ACTH Signaling in Adrenocortical Cell - Diagram.png",
+      "stem": "In this adrenocortical signaling diagram, activation of Receptor Y by ACTH stimulates PKA to rapidly phosphorylate Protein X. What exact molecular step does Protein X mediate?",
+      "options": [
+        "Hydrolysis of stored cholesterol esters inside cytoplasmic lipid droplets",
+        "Transport of free cholesterol across the mitochondrial membranes into the matrix",
+        "Side-chain cleavage of cholesterol to form pregnenolone in the smooth ER",
+        "Endocytosis of circulating LDL particles across the plasma membrane"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Receptor Y is the melanocortin 2 receptor (MC2R), which signals via adenylyl cyclase, cAMP, and PKA to mobilize free cholesterol and activate Protein X at the mitochondrial membrane. Step 2. Protein X is StAR (steroidogenic acute regulatory protein), which transports free cholesterol from the outer to the inner mitochondrial membrane—the acute rate-limiting transport step of steroidogenesis.",
+      "choice_rationales": [
+        "Incorrect: Hydrolysis of cholesterol esters in lipid droplets is catalyzed by cholesterol esterase (hormone-sensitive lipase), upstream of mitochondrial entry.",
+        "Correct: Protein X is StAR, which moves free cholesterol from the outer to the inner mitochondrial membrane so steroidogenesis can begin; loss of StAR causes congenital lipoid adrenal hyperplasia.",
+        "Incorrect: Conversion of cholesterol to pregnenolone is catalyzed by cholesterol desmolase (CYP11A1) inside the mitochondria, not the smooth ER, and occurs immediately after StAR-mediated transport.",
+        "Incorrect: LDL uptake is mediated by the LDL receptor shown on the lower left of the plasma membrane, rather than by mitochondrial Protein X."
+      ],
+      "condition_name": "ACTH–MC2R–cAMP–PKA–StAR Steroidogenesis Cascade",
+      "condition_overview": "ACTH binds MC2R on cortical cells to activate adenylyl cyclase, cAMP, and PKA. PKA increases LDL receptor uptake, cholesterol ester hydrolysis, de novo synthesis (HMG-CoA reductase), steroidogenic enzyme transcription, and acute phosphorylation/induction of StAR for mitochondrial cholesterol import.",
+      "visual_clues": [
+        "Receptor Y sits in the plasma membrane coupled to adenylyl cyclase → cAMP → PKA (MC2R)",
+        "Protein X sits directly on the mitochondrial membrane receiving free cholesterol (StAR)",
+        "LDL receptor, endolysosome, de novo synthesis, and lipid droplets all feed the central free cholesterol pool"
+      ],
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands Notes.pdf",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "question_id": "q-e24-circadian-rhythm-cortisol-acth",
+      "source_id": "s-0445e2d211e0cb26540a",
+      "source_group_id": "g-0445e2d211e0cb26540a",
+      "variant_id": "v-0445e2d211e0cb26540a",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Endocrine Rhythm Graph",
+      "tested_concept": "ACTH (red curve, Hormone B) is secreted in pulsatile bursts that peak just before waking and drive the early-morning peak and late-evening nadir of cortisol (blue curve, Hormone A); the diurnal clock is abolished by blindness, coma, or constant light/dark",
+      "visual_target": "Blue curve (Hormone A, cortisol) vs red curve (Hormone B, ACTH) over 24-hour sleep-wake cycle",
+      "image": "assets/display/e24-e111618cc0d388f5.webp",
+      "original_image": "assets/originals/c6f3c37d743b3022.png",
+      "zoom_image": "assets/zoom/e24-e111618cc0d388f5.webp",
+      "slide_image": "assets/display/slide-5e395606e54be192.webp",
+      "original_filename": "Circadian Rhythm of Cortisol and ACTH - Diagram.png",
+      "stem": "This 24-hour hormone profile shows pulsatile secretion across a normal sleep–wake cycle. Which clinical scenario would abolish the diurnal pattern shown by Hormone A and Hormone B?",
+      "options": [
+        "Switching from daytime shifts to a regular night-shift schedule",
+        "Complete blindness or prolonged exposure to constant light",
+        "Consuming a low-sodium diet that activates renin secretion",
+        "Acute emotional stress during mid-afternoon waking hours"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Hormone B (red curve, ACTH) fires pulsatile bursts (~10 per day) that surge late in sleep, driving Hormone A (blue curve, cortisol) to peak shortly after waking (~8 AM) and reach its nadir near midnight. Step 2. Higher brain centers synchronize this circadian CRH–ACTH clock to light–dark cues; blindness, coma, or constant light/dark abolishes the diurnal rhythm.",
+      "choice_rationales": [
+        "Incorrect: Shifting the sleep–wake cycle (such as night-shift work) shifts the timing of the internal clock rather than abolishing the diurnal rhythm.",
+        "Correct: Blindness, coma, or constant light or darkness eliminates light–dark entrainment of higher brain centers and abolishes the circadian cortisol–ACTH rhythm.",
+        "Incorrect: Low sodium intake stimulates the renin–angiotensin–aldosterone axis to raise aldosterone while leaving cortisol and its circadian rhythm normal.",
+        "Incorrect: Acute stress increases the amplitude of CRH and ACTH bursts superimposed on the axis rather than abolishing the underlying circadian clock."
+      ],
+      "condition_name": "Circadian and Pulsatile CRH–ACTH–Cortisol Rhythm",
+      "condition_overview": "Cortisol (Hormone A) and ACTH (Hormone B) follow a pulsatile circadian rhythm with roughly 10 bursts per day, half of daily output occurring before waking, a morning peak, and an evening nadir. Coma, blindness, or constant light/dark abolishes the diurnal pattern.",
+      "visual_clues": [
+        "Red pulsatile spikes (Hormone B, ACTH) immediately precede each blue surge (Hormone A, cortisol)",
+        "Blue curve (cortisol) climbs sharply during late sleep, peaks shortly after 8 AM waking, and falls near 0 at midnight"
+      ],
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 17
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 33
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands Notes.pdf",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "question_id": "q-e24-catecholamine-pnmt-cortisol",
+      "source_id": "s-cd599c68c480d9e6dc69",
+      "source_group_id": "g-cd599c68c480d9e6dc69",
+      "variant_id": "v-cd599c68c480d9e6dc69",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Biochemical Pathway Diagram",
+      "tested_concept": "PNMT (phenylethanolamine N-methyltransferase) resides in the chromaffin cell cytoplasm, is induced by high local cortisol from the cortex, and methylates norepinephrine to epinephrine; cortisol deficiency lowers epinephrine while preserving norepinephrine",
+      "visual_target": "Enzyme X (PNMT) and Hormone Y (cortisol stimulation) converting norepinephrine to epinephrine",
+      "image": "assets/display/e24-56b4bf3820057596.webp",
+      "original_image": "assets/originals/fc3db2acf7b42c2f.png",
+      "zoom_image": "assets/zoom/e24-56b4bf3820057596.webp",
+      "slide_image": "assets/display/slide-0f546d47e078647f.webp",
+      "original_filename": "Catecholamine Synthesis Pathway - Diagram.png",
+      "stem": "In this adrenal biosynthetic pathway, which hormonal pattern develops in a patient with severe deficiency of Hormone Y?",
+      "options": [
+        "Decreased epinephrine with relatively preserved norepinephrine",
+        "Decreased norepinephrine with elevated circulating epinephrine",
+        "Complete absence of dopamine and norepinephrine with normal epinephrine",
+        "Elevated epinephrine and norepinephrine due to loss of negative feedback"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Enzyme X is cytoplasmic phenylethanolamine N-methyltransferase (PNMT), which converts norepinephrine to epinephrine, and Hormone Y is cortisol delivered from the adrenal cortex via sinusoidal blood. Step 2. Because cortisol specifically induces PNMT while sympathetic stimulation drives the upstream enzymes (tyrosine hydroxylase, amino acid decarboxylase, dopamine β-hydroxylase), cortisol deficiency selectively impairs epinephrine synthesis while norepinephrine remains relatively normal.",
+      "choice_rationales": [
+        "Correct: Without cortical cortisol (Hormone Y) to induce cytoplasmic PNMT (Enzyme X), methylation of norepinephrine to epinephrine falls, producing low epinephrine with preserved norepinephrine (supported by sympathetic nerves and upstream enzymes).",
+        "Incorrect: Loss of Hormone Y reduces PNMT activity rather than blocking dopamine β-hydroxylase, so epinephrine decreases rather than rises.",
+        "Incorrect: Upstream synthesis of L-DOPA, dopamine, and norepinephrine is driven by sympathetic stimulation rather than Hormone Y, and epinephrine cannot be made without norepinephrine.",
+        "Incorrect: Cortisol stimulates rather than inhibits PNMT, so cortisol deficiency reduces epinephrine output instead of elevating both catecholamines."
+      ],
+      "condition_name": "Adrenal Medullary Catecholamine Synthesis & PNMT",
+      "condition_overview": "Chromaffin cells synthesize catecholamines from tyrosine: tyrosine hydroxylase (cytoplasm) → L-DOPA → amino acid decarboxylase (cytoplasm) → dopamine → dopamine β-hydroxylase (granule) → norepinephrine → PNMT (cytoplasm, induced by cortical cortisol) → epinephrine, followed by granule uptake and Ca²⁺-triggered exocytosis.",
+      "visual_clues": [
+        "Tyrosine → L-DOPA → Dopamine → Norepinephrine are driven by sympathetic stimulation (green dashed bracket)",
+        "The final norepinephrine → epinephrine conversion requires cytoplasmic Enzyme X (PNMT) stimulated by Hormone Y (cortisol)"
+      ],
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 49
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 73
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands Notes.pdf",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "question_id": "q-e24-hsd2-cortisol-cortisone-licorice",
+      "source_id": "s-da433a14deeaa47365e0",
+      "source_group_id": "g-da433a14deeaa47365e0",
+      "variant_id": "v-da433a14deeaa47365e0",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Renal Steroid Metabolism Diagram",
+      "tested_concept": "Mineralocorticoid receptor binds cortisol and aldosterone with equal affinity; renal 11β-HSD2 converts cortisol to inactive cortisone; inhibition by black licorice or genetic deficiency causes apparent mineralocorticoid excess (hypertension, hypokalemia, metabolic alkalosis, suppressed renin and aldosterone)",
+      "visual_target": "Enzyme X (11β-HSD type 2) inhibited by Inhibitor Y (black licorice compound) converting cortisol to cortisone",
+      "image": "assets/display/e24-5bc3de4c02d88920.webp",
+      "original_image": "assets/originals/dee142f15757cce1.png",
+      "zoom_image": "assets/zoom/e24-5bc3de4c02d88920.webp",
+      "slide_image": "assets/display/slide-15659cacbd74c23b.webp",
+      "original_filename": "11 Beta HSD2 Cortisol to Cortisone Conversion - Diagram.png",
+      "stem": "In renal principal cells, the mineralocorticoid receptor binds cortisol and aldosterone with equal affinity. If Inhibitor Y blocks Enzyme X as shown, which laboratory profile is expected?",
+      "options": [
+        "Hypertension, hypokalemia, and suppressed plasma renin and aldosterone",
+        "Hypertension, hyperkalemia, and markedly elevated plasma aldosterone",
+        "Hypotension, hyperkalemia, and elevated plasma renin and ACTH",
+        "Hypotension, hypokalemia, and normal plasma renin and aldosterone"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Enzyme X is 11β-hydroxysteroid dehydrogenase type 2 (11β-HSD2), which protects renal mineralocorticoid receptors by converting active cortisol into inactive cortisone. Step 2. When black licorice (Inhibitor Y) blocks 11β-HSD2, abundant circulating cortisol binds and activates mineralocorticoid receptors, causing Na⁺ retention, hypertension, K⁺ wasting (hypokalemia), and metabolic alkalosis; the resulting volume expansion suppresses renin and endogenous aldosterone.",
+      "choice_rationales": [
+        "Correct: Inhibiting 11β-HSD2 allows cortisol to activate renal mineralocorticoid receptors, producing volume-expanded hypertension and hypokalemia that feedback-suppress renin and aldosterone.",
+        "Incorrect: Mineralocorticoid receptor activation promotes renal K⁺ excretion (hypokalemia, not hyperkalemia) and volume expansion suppresses rather than elevates endogenous aldosterone.",
+        "Incorrect: Hypotension with hyperkalemia and high renin/ACTH is the pattern of mineralocorticoid deficiency (such as Addison disease), the opposite of 11β-HSD2 blockade.",
+        "Incorrect: Unopposed mineralocorticoid signaling raises blood pressure via Na⁺ and water retention and suppresses renin/aldosterone rather than causing hypotension."
+      ],
+      "condition_name": "11β-HSD2 Protection of the Mineralocorticoid Receptor",
+      "condition_overview": "Because cortisol circulates at much higher levels than aldosterone and binds the mineralocorticoid receptor with equal affinity, renal 11β-HSD2 converts cortisol to inactive cortisone. Licorice ingestion or genetic 11β-HSD2 deficiency causes apparent mineralocorticoid excess with hypertension, hypokalemia, and suppressed renin/aldosterone.",
+      "visual_clues": [
+        "Forward red arrow converts active Cortisol to inactive Cortisone via Enzyme X (11β-HSD type 2)",
+        "Inhibitor Y blocks Enzyme X, allowing intact cortisol to stimulate the renal mineralocorticoid receptor"
+      ],
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 31
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands Notes.pdf",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "question_id": "q-e24-addison-skin-crease-pigmentation",
+      "source_id": "s-f8fc848e4dc9d3e7ae2a",
+      "source_group_id": "g-f8fc848e4dc9d3e7ae2a",
+      "variant_id": "v-f8fc848e4dc9d3e7ae2a",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Dermatology Photo",
+      "tested_concept": "Primary adrenal insufficiency (Addison disease) removes cortisol negative feedback, elevating POMC cleavage into ACTH and α-MSH and causing hyperpigmentation of palmar creases and knuckles",
+      "visual_target": "Palmar flexion crease and dorsal knuckle hyperpigmentation in primary adrenal insufficiency",
+      "image": "assets/display/e24-3f8cf4e4141c058d.webp",
+      "original_image": "assets/originals/e303e1f4a8e53f9e.png",
+      "zoom_image": "assets/zoom/e24-3f8cf4e4141c058d.webp",
+      "slide_image": "assets/display/slide-cbf50fdfaee79c8e.webp",
+      "original_filename": "Addison Disease Skin Crease Pigmentation - Clinical Photo.png",
+      "stem": "Given the hand findings shown, what endocrine mechanism directly explains this cutaneous change?",
+      "options": [
+        "Elevated POMC cleavage producing excess ACTH and α-MSH from lost cortisol feedback",
+        "Excess aldosterone stimulating melanocyte proliferation in pressure-bearing creases",
+        "Direct cortisol binding to dermal melanocortin receptors during chronic stress",
+        "Accumulation of unconverted tyrosine precursors from medullary catecholamine failure"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The photograph shows classic hyperpigmentation of the palmar creases and dorsal interphalangeal knuckles, a hallmark of primary adrenal insufficiency (Addison disease). Step 2. Destruction of the adrenal cortex eliminates cortisol negative feedback on the hypothalamus and anterior pituitary, driving high POMC synthesis and cleavage into excess ACTH and α-MSH (melanocyte-stimulating hormone), which stimulates melanin production in skin creases, scars, and mucosa.",
+      "choice_rationales": [
+        "Correct: Primary adrenal cortical failure removes cortisol negative feedback, elevating POMC cleavage into ACTH and α-MSH, which stimulate cutaneous and mucosal melanocytes; secondary (pituitary) insufficiency lacks this pigmentation because ACTH is low.",
+        "Incorrect: Aldosterone is low—not elevated—in primary adrenal insufficiency and does not stimulate melanocytes.",
+        "Incorrect: Cortisol is deficient in this disorder; excess cortisol causes Cushing syndrome (purple striae and skin thinning) rather than palmar crease hyperpigmentation.",
+        "Incorrect: Medullary tyrosine metabolism does not cause POMC-driven palmar crease hyperpigmentation."
+      ],
+      "condition_name": "Primary Adrenal Insufficiency (Addison Disease) Hyperpigmentation",
+      "condition_overview": "In primary adrenal insufficiency, low cortisol removes negative feedback on pituitary corticotropes, elevating POMC-derived ACTH and α-MSH and causing hyperpigmentation of palmar creases, knuckles, tongue, lips, and buccal mucosa.",
+      "visual_clues": [
+        "Dark bronze-brown hyperpigmentation accentuated along the palmar flexion creases",
+        "Hyperpigmentation over the dorsal interphalangeal joints and nail beds"
+      ],
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 76
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 78
+        }
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-cbf50fdfaee79c8e.webp",
+          "slide_image": "assets/display/slide-cbf50fdfaee79c8e.webp",
+          "caption": "Addison disease clinical features and mucocutaneous hyperpigmentation",
+          "source": "E24 RLS slide p. 78"
+        }
+      ],
+      "case_context": "A 43-year-old man presents with progressive fatigue and weight loss."
+    },
+    {
+      "question_id": "q-e24-cushing-purple-striae-clinical",
+      "source_id": "s-088ffd8378b39cd491fe",
+      "source_group_id": "g-088ffd8378b39cd491fe",
+      "variant_id": "v-088ffd8378b39cd491fe",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Dermatology Photo",
+      "tested_concept": "Chronic glucocorticoid excess in Cushing syndrome inhibits dermal fibroblast collagen synthesis and thins skin, producing wide violaceous (purple) abdominal striae",
+      "visual_target": "Wide violaceous (purple) abdominal striae characteristic of Cushing syndrome",
+      "image": "assets/display/e24-a647f71f844a4d6a.webp",
+      "original_image": "assets/originals/2a651b18fb94cf34.png",
+      "zoom_image": "assets/zoom/e24-a647f71f844a4d6a.webp",
+      "slide_image": "assets/display/slide-677032dcd81dba2c.webp",
+      "original_filename": "Cushing Syndrome Purple Striae - Clinical Photo.png",
+      "stem": "Which direct cellular action of the excess hormone responsible for this abdominal skin finding explains its appearance?",
+      "options": [
+        "Inhibition of dermal collagen synthesis with loss of subcutaneous support",
+        "Autoimmune destruction of elastic fibers mediated by excess α-MSH",
+        "Aldosterone-induced dermal capillary proliferation and salt deposition",
+        "Excess adrenal androgen stimulation of sebaceous gland hypertrophy"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The photograph shows wide purple (violaceous) abdominal striae characteristic of Cushing syndrome (chronic glucocorticoid excess), a key sign that distinguishes Cushing syndrome from simple obesity. Step 2. Excess cortisol inhibits dermal fibroblasts, impairs collagen synthesis, and thins the skin and subcutaneous connective tissue, allowing underlying blood vessels to show through as wide purplish stretch marks.",
+      "choice_rationales": [
+        "Correct: Cortisol's catabolic effect inhibits fibroblast collagen synthesis and thins skin and vascular support, creating fragile skin, easy bruising, and wide violaceous striae.",
+        "Incorrect: Excess α-MSH causes diffuse and crease hyperpigmentation in primary adrenal insufficiency (Addison disease), not violaceous striae.",
+        "Incorrect: Primary hyperaldosteronism causes hypertension and hypokalemia without catabolic dermal thinning or purple striae.",
+        "Incorrect: Adrenal androgen excess causes acne and hirsutism rather than wide violaceous abdominal striae."
+      ],
+      "condition_name": "Cushing Syndrome Violaceous Striae",
+      "condition_overview": "Chronic glucocorticoid excess inhibits collagen synthesis and weakens skin and connective tissue, causing thin skin, easy bruising, poor wound healing, and wide violaceous striae that help distinguish Cushing syndrome from simple obesity.",
+      "visual_clues": [
+        "Wide, deep purple-red (violaceous) striae distributed across the abdomen and flanks",
+        "Distinct from narrow pale-silvery stretch marks of simple weight gain"
+      ],
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 80
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 81
+        }
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-a0f326890094522f.webp",
+          "slide_image": "assets/display/slide-a0f326890094522f.webp",
+          "caption": "Cushing syndrome clinical features and approximate symptom frequencies",
+          "source": "E24 RLS slide p. 81"
+        }
+      ],
+      "case_context": "A 45-year-old man presents with progressive weight gain and elevated blood pressure."
+    },
+    {
+      "question_id": "q-e24-aldosterone-raas-hyperkalemia-regulators",
+      "source_group_id": "g-50ed82ddff14f2984d37",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Aldosterone Regulation",
+      "tested_concept": "Zona glomerulosa aldosterone secretion is regulated primarily by angiotensin II (AT1 → Gq → PLC → IP3/Ca²⁺) and hyperkalemia (depolarization → Ca²⁺ influx → CaMK, independent of ACTH), while ACTH is a minor acute regulator; ACE inhibitors lower aldosterone without lowering cortisol",
+      "stem": "A patient with hypertension starts an ACE inhibitor, which decreases circulating angiotensin II. Compared with baseline, how do plasma aldosterone and plasma cortisol respond, and what intracellular pathway was directly reduced in the zona glomerulosa?",
+      "options": [
+        "Aldosterone decreases, cortisol stays normal; AT1–Gq–PLC–IP3/Ca²⁺ signaling falls",
+        "Both aldosterone and cortisol decrease; MC2R–Gs–cAMP–PKA signaling falls",
+        "Aldosterone stays normal, cortisol decreases; depolarization-gated Ca²⁺ influx falls",
+        "Both aldosterone and cortisol increase; angiotensinogen cleavage by renin rises"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Angiotensin II is the principal regulator of zona glomerulosa aldosterone synthesis, acting via AT1 receptors coupled to Gq, phospholipase C, IP3, and intracellular Ca²⁺ to upregulate StAR and steroidogenic enzymes. Step 2. Blocking ACE reduces angiotensin II and therefore lowers aldosterone, whereas zona fasciculata cortisol is controlled by pituitary ACTH (MC2R–cAMP–PKA) and remains normal.",
+      "choice_rationales": [
+        "Correct: ACE inhibition lowers angiotensin II, blunting AT1–Gq–PLC–IP3/Ca²⁺ stimulation of zona glomerulosa aldosterone synthesis while leaving ACTH-driven cortisol unaffected.",
+        "Incorrect: Cortisol is driven by ACTH via MC2R–cAMP–PKA rather than angiotensin II, so an ACE inhibitor does not lower cortisol.",
+        "Incorrect: Depolarization-mediated Ca²⁺ entry via voltage-gated channels is the mechanism by which hyperkalemia directly stimulates zona glomerulosa cells, and cortisol does not drop with ACE blockade.",
+        "Incorrect: Although renin may rise reflexively when angiotensin II falls, ACE inhibition blocks angiotensin II formation and therefore decreases rather than increases aldosterone."
+      ],
+      "condition_name": "Aldosterone Regulation (Angiotensin II, Potassium, ACTH)",
+      "condition_overview": "Zona glomerulosa aldosterone release is driven mainly by angiotensin II (AT1 → Gq → PLC → IP3/Ca²⁺) and hyperkalemia (membrane depolarization → voltage-gated Ca²⁺ channels → CaMK, independent of ACTH). ACTH has only a minor, acute synergistic role.",
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 25
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 26
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands Notes.pdf",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "question_id": "q-e24-aldosterone-nephron-channels",
+      "source_group_id": "g-10feb416eaa33e7b5b99",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Renal Mineralocorticoid Physiology",
+      "tested_concept": "Aldosterone upregulates ENaC, basolateral Na⁺/K⁺-ATPase, and ROMK in collecting duct principal cells, H⁺-ATPase in α-intercalated cells, and NCC in the distal tubule; aldosterone escape prevents progressive edema via pressure natriuresis, ANP, and suppressed Ang II",
+      "stem": "A patient with an aldosterone-producing adrenal adenoma has sustained hypertension and hypokalemia (K⁺ 2.9 mEq/L) yet displays no peripheral edema on physical examination. Which combination of renal transport actions and compensatory mechanisms explains this presentation?",
+      "options": [
+        "Upregulated ENaC/ROMK/Na⁺–K⁺-ATPase causing K⁺ loss; pressure natriuresis and ANP restore Na⁺ balance",
+        "Downregulated NCC and ENaC causing salt wasting; elevated ADH prevents volume expansion",
+        "Inhibited α-intercalated H⁺-ATPase causing acidosis; rising angiotensin II limits fluid retention",
+        "Activated proximal tubule Na⁺–glucose cotransporters; reduced GFR prevents interstitial edema"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Aldosterone acts on distal tubule (NCC) and collecting duct principal cells (apical ENaC and ROMK, basolateral Na⁺/K⁺-ATPase) to drive Na⁺ reabsorption and K⁺ excretion, and on α-intercalated cells (H⁺-ATPase) to promote H⁺ excretion. Step 2. In primary aldosteronism, initial volume expansion triggers aldosterone escape—increased renal perfusion pressure (pressure natriuresis), atrial natriuretic peptide (ANP) release, and suppressed angiotensin II—which restores Na⁺ excretion and prevents overt edema while K⁺ wasting persists.",
+      "choice_rationales": [
+        "Correct: ENaC, ROMK, and Na⁺/K⁺-ATPase upregulation drives K⁺ wasting and initial Na⁺ retention, while pressure natriuresis, ANP, and suppressed angiotensin II produce aldosterone escape so edema does not accumulate.",
+        "Incorrect: Aldosterone upregulates rather than downregulates NCC and ENaC, and ADH promotes free-water retention rather than preventing volume expansion.",
+        "Incorrect: Aldosterone stimulates α-intercalated cell H⁺-ATPase (causing metabolic alkalosis, not acidosis), and volume expansion suppresses rather than elevates angiotensin II.",
+        "Incorrect: Aldosterone targets the distal convoluted tubule and collecting duct rather than proximal SGLT transporters, and escape involves increased natriuresis rather than reduced GFR."
+      ],
+      "condition_name": "Aldosterone Nephron Actions and Aldosterone Escape",
+      "condition_overview": "Aldosterone increases NCC (distal tubule), ENaC, ROMK, and Na⁺/K⁺-ATPase (principal cells), and H⁺-ATPase (α-intercalated cells), causing Na⁺ retention, K⁺ loss, and H⁺ loss. Chronic excess triggers aldosterone escape via pressure natriuresis, ANP, and low Ang II, preventing progressive edema.",
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 29
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 30
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands Notes.pdf",
+          "page": 28
+        }
+      ]
+    },
+    {
+      "question_id": "q-e24-steroidogenesis-zonal-enzymes-compartments",
+      "source_group_id": "g-f1107184bafda1114465",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Adrenal Steroidogenesis",
+      "tested_concept": "Zonal enzyme expression determines steroid output: zona glomerulosa lacks 17α-hydroxylase (CYP17A1) so it cannot synthesize cortisol or androgens, while zona fasciculata lacks aldosterone synthase (CYP11B2); mitochondrial enzymes are CYP11A1, CYP11B1, CYP11B2 and smooth ER enzymes are HSD3B2, CYP21A2, CYP17A1",
+      "stem": "Why is the zona glomerulosa unable to synthesize cortisol even during intense ACTH stimulation, and in which cellular compartment does the missing enzyme normally reside?",
+      "options": [
+        "It lacks 17α-hydroxylase (CYP17A1), which resides in the smooth endoplasmic reticulum",
+        "It lacks aldosterone synthase (CYP11B2), which resides in the mitochondria",
+        "It lacks 21-hydroxylase (CYP21A2), which resides in the smooth endoplasmic reticulum",
+        "It lacks cholesterol desmolase (CYP11A1), which resides in the mitochondria"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. All three cortical zones share cholesterol desmolase (CYP11A1, mitochondria) and 3β-HSD (HSD3B2, smooth ER) to reach progesterone, but zonal enzyme expression dictates the final hormone. Step 2. Zona glomerulosa does not express smooth-ER 17α-hydroxylase (CYP17A1), blocking conversion of pregnenolone/progesterone to 17-hydroxylated cortisol and androgen precursors, whereas it uniquely expresses mitochondrial aldosterone synthase (CYP11B2).",
+      "choice_rationales": [
+        "Correct: Zona glomerulosa lacks smooth-ER 17α-hydroxylase (CYP17A1), preventing entry into the glucocorticoid (cortisol) and androgen branches.",
+        "Incorrect: Aldosterone synthase (CYP11B2) is uniquely present in the zona glomerulosa and absent in zona fasciculata—the reverse of why glomerulosa cannot make cortisol.",
+        "Incorrect: 21-hydroxylase (CYP21A2, smooth ER) is expressed in both zona glomerulosa and zona fasciculata because both aldosterone and cortisol synthesis require 21-hydroxylation.",
+        "Incorrect: Cholesterol desmolase (CYP11A1, mitochondria) is present in all three cortical zones to convert cholesterol to pregnenolone."
+      ],
+      "condition_name": "Zonal Steroidogenesis Enzymes and Compartments",
+      "condition_overview": "Steroid output is determined by zone-specific enzyme expression. Mitochondrial enzymes: CYP11A1 (desmolase), CYP11B1 (11β-hydroxylase), CYP11B2 (aldosterone synthase, glomerulosa only). Smooth ER enzymes: HSD3B2 (3β-HSD), CYP21A2 (21-hydroxylase), CYP17A1 (17α-hydroxylase/17,20-lyase, absent in glomerulosa).",
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 21
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 22
+        }
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-e7a8bdc8385cb500.webp",
+          "slide_image": "assets/display/slide-e7a8bdc8385cb500.webp",
+          "caption": "Adrenal cortex steroidogenesis pathway across zones",
+          "source": "E24 RLS slide p. 21"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e24-cortisol-metabolic-immune-vascular-bone",
+      "source_group_id": "g-2de828085b966f669fdf",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Glucocorticoid Physiology",
+      "tested_concept": "Cortisol raises glucose (hepatic gluconeogenesis, GLUT4 inhibition/insulin resistance, muscle proteolysis), suppresses immunity (NF-κB inhibition, annexin A1 → PLA₂ inhibition, lymphopenia/eosinopenia), raises vascular tone (α1-receptor upregulation), and weakens bone (inhibits osteoblasts, increases bone resorption)",
+      "stem": "A patient started on high-dose systemic glucocorticoid therapy develops fasting hyperglycemia, elevated blood pressure, and reduced circulating lymphocytes and eosinophils. Which set of molecular actions directly mediates these effects?",
+      "options": [
+        "GLUT4 inhibition, vascular α1-receptor upregulation, and NF-κB inhibition",
+        "Enhanced GLUT4 translocation, α1-receptor downregulation, and IL-10 blockade",
+        "Suppression of hepatic gluconeogenesis, β2-vasodilation, and PLA₂ activation",
+        "Increased osteoblast formation, direct aldosterone secretion, and NF-κB activation"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Cortisol acts via intracellular glucocorticoid receptors to raise blood glucose by stimulating hepatic gluconeogenesis, mobilizing muscle amino acids, and inhibiting GLUT4 translocation (insulin resistance). Step 2. Simultaneously, cortisol upregulates vascular α1-adrenergic receptors to enhance catecholamine-mediated vasoconstriction and inhibits NF-κB (while inducing annexin A1 to block phospholipase A₂), producing potent anti-inflammatory effects, lymphopenia, and eosinopenia.",
+      "choice_rationales": [
+        "Correct: Cortisol causes insulin resistance via GLUT4 inhibition (plus gluconeogenesis), raises vascular tone by upregulating α1 receptors, and suppresses inflammatory cytokines/lymphocytes via NF-κB inhibition.",
+        "Incorrect: Cortisol inhibits rather than enhances GLUT4 translocation, upregulates rather than downregulates α1 receptors, and induces (not blocks) anti-inflammatory IL-10.",
+        "Incorrect: Cortisol stimulates hepatic gluconeogenesis and inhibits (not activates) phospholipase A₂ via annexin A1.",
+        "Incorrect: Cortisol inhibits osteoblasts (causing bone loss) and inhibits rather than activates NF-κB."
+      ],
+      "condition_name": "Multi-Organ Physiological Actions of Cortisol",
+      "condition_overview": "Cortisol increases hepatic gluconeogenesis, inhibits GLUT4 (insulin resistance), promotes muscle proteolysis and lipolysis, suppresses immunity via NF-κB inhibition and annexin A1/PLA₂ blockade (lymphopenia, eosinopenia), upregulates vascular α1 receptors, and inhibits osteoblasts.",
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 35
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 37
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 38
+        }
+      ]
+    },
+    {
+      "question_id": "q-e24-synthetic-corticosteroids-potency",
+      "source_group_id": "g-e8952f1eed87089cac02",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Corticosteroid Pharmacology",
+      "tested_concept": "Synthetic corticosteroids differ in glucocorticoid vs mineralocorticoid potency: fludrocortisone provides potent mineralocorticoid replacement, dexamethasone provides potent glucocorticoid action with zero mineralocorticoid activity, hydrocortisone is pharmaceutical cortisol, and prednisone is a common anti-inflammatory glucocorticoid",
+      "stem": "A patient with primary adrenal insufficiency requires targeted mineralocorticoid replacement to restore renal Na⁺ retention and K⁺ excretion without adding excessive glucocorticoid potency. Which corticosteroid agent best fits this role?",
+      "options": [
+        "Fludrocortisone",
+        "Dexamethasone",
+        "Prednisone",
+        "Hydrocortisone"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Synthetic corticosteroids are engineered with distinct glucocorticoid-to-mineralocorticoid activity ratios so clinicians can separate anti-inflammatory/metabolic effects from renal salt-retaining effects. Step 2. Fludrocortisone has extremely high mineralocorticoid receptor potency relative to its glucocorticoid activity, making it the dedicated oral mineralocorticoid replacement to activate renal ENaC and Na⁺/K⁺-ATPase in primary adrenal insufficiency.",
+      "choice_rationales": [
+        "Correct: Fludrocortisone strongly activates renal mineralocorticoid receptors to drive Na⁺ reabsorption and K⁺ excretion, making it the standard mineralocorticoid replacement in primary adrenal insufficiency.",
+        "Incorrect: Dexamethasone is a very potent synthetic glucocorticoid receptor agonist with negligible mineralocorticoid activity, so it suppresses inflammation and ACTH without replacing aldosterone's salt-retaining action.",
+        "Incorrect: Prednisone is an anti-inflammatory glucocorticoid agonist with much higher glucocorticoid than mineralocorticoid activity, making it unsuitable as dedicated mineralocorticoid replacement.",
+        "Incorrect: Hydrocortisone (pharmaceutical cortisol) provides balanced physiologic glucocorticoid replacement with modest mineralocorticoid activity, but it is paired with fludrocortisone when dedicated mineralocorticoid replacement is needed."
+      ],
+      "condition_name": "Synthetic Corticosteroids and Relative Potency",
+      "condition_overview": "Hydrocortisone is pharmaceutical cortisol (1:1 reference); prednisone is a widely used anti-inflammatory glucocorticoid; dexamethasone has very high glucocorticoid potency and negligible mineralocorticoid activity; fludrocortisone has intense mineralocorticoid activity for salt-retaining replacement.",
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 38
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands Notes.pdf",
+          "page": 19
+        }
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-217463ffef6b20e5.webp",
+          "slide_image": "assets/display/slide-217463ffef6b20e5.webp",
+          "caption": "Synthetic corticosteroid relative glucocorticoid and mineralocorticoid potencies",
+          "source": "E24 RLS slide p. 38"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e24-adrenal-androgens-dheas-menopause",
+      "source_group_id": "g-e7b8b7c1b1a0e7e6a54d",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Adrenal Androgen Physiology",
+      "tested_concept": "Zona reticularis favors DHEA via low 3β-HSD and high 17,20-lyase; DHEA-S is abundant, tightly albumin-bound with a long half-life and no diurnal rhythm; after menopause, peripheral adipose aromatization of adrenal androgens becomes the main source of circulating estrogen in women",
+      "stem": "A 62-year-old postmenopausal woman undergoes evaluation of circulating sex steroids. Which source now supplies the majority of her circulating estrogens, and why is serum DHEA-S preferred over free DHEA when assessing adrenal androgen output?",
+      "options": [
+        "Adipose aromatization of adrenal androgens; DHEA-S has a long half-life and no diurnal rhythm",
+        "Ovarian follicular synthesis; DHEA-S has a short half-life and sharp morning peak",
+        "Direct zona reticularis estradiol secretion; DHEA-S is unbound and cleared in minutes",
+        "Pituitary conversion of testosterone; DHEA-S is regulated strictly by angiotensin II"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Before menopause, the ovaries produce most circulating estrogen in females, whereas after menopause, peripheral aromatization of adrenal androgen precursors (DHEA, DHEA-S, androstenedione) in adipose tissue becomes the primary estrogen source. Step 2. Sulfotransferase converts DHEA to DHEA-S, which circulates tightly bound to albumin with a long half-life and lacks a circadian rhythm, making it a stable marker of zona reticularis output.",
+      "choice_rationales": [
+        "Correct: Postmenopausal circulating estrogen comes mainly from adipose aromatization of adrenal androgens, and DHEA-S provides a stable clinical measurement because albumin binding gives it a long half-life without diurnal swings.",
+        "Incorrect: Ovarian estrogen synthesis predominates pre-menopause rather than post-menopause, and DHEA-S has a long half-life without a sharp diurnal peak.",
+        "Incorrect: Zona reticularis secretes weak androgen precursors (DHEA, androstenedione) rather than direct estradiol, and DHEA-S is tightly protein-bound with a long half-life.",
+        "Incorrect: Peripheral adipose tissue (not the pituitary) aromatizes adrenal androgens, and zona reticularis is driven by ACTH rather than angiotensin II."
+      ],
+      "condition_name": "Adrenal Androgens (DHEA / DHEA-S) and Sex Steroid Sources",
+      "condition_overview": "Zona reticularis (low 3β-HSD, high 17,20-lyase) secretes DHEA, DHEA-S, and androstenedione. DHEA-S is albumin-bound with a long half-life and no diurnal rhythm. In women, circulating estrogen shifts from ovaries pre-menopause to adipose aromatization of adrenal androgens post-menopause.",
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 42
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 44
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands Notes.pdf",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "question_id": "q-e24-cah-21-hydroxylase-salt-wasting",
+      "source_group_id": "g-2ad720f0c8c457f2a6dc",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Congenital Adrenal Hyperplasia",
+      "tested_concept": "21-hydroxylase deficiency (95% of CAH) blocks aldosterone and cortisol synthesis → salt wasting (hypotension, hyponatremia, hyperkalemia), elevated 17-hydroxyprogesterone (newborn screen), high ACTH-driven adrenal hyperplasia, and shunting into excess androgens (virilization); glucocorticoid replacement restores negative feedback",
+      "stem": "A 10-day-old 46,XX newborn presents with vomiting, hypotension, serum Na⁺ 124 mEq/L, K⁺ 6.4 mEq/L, ambiguous genitalia, and markedly elevated serum 17-hydroxyprogesterone. How does hydrocortisone replacement reduce the infant's excess adrenal androgen production?",
+      "options": [
+        "Restores negative feedback on CRH and ACTH, reducing precursor shunting into androgens",
+        "Directly inhibits 17,20-lyase activity in the zona reticularis to block DHEA formation",
+        "Binds renal mineralocorticoid receptors to normalize serum potassium and blood pressure",
+        "Induces hepatic conversion of testosterone into inactive cortisone metabolites"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Salt-wasting hypotension, hyponatremia, hyperkalemia, virilization, and high 17-hydroxyprogesterone identify 21-hydroxylase deficiency (95% of CAH), where low cortisol removes pituitary negative feedback and high ACTH drives bilateral adrenal hyperplasia and shunting into androgens. Step 2. Giving glucocorticoid replacement (hydrocortisone) restores hypothalamic–pituitary negative feedback, lowering ACTH and halting excess adrenal precursor shunting into androgens (paired with fludrocortisone for mineralocorticoid replacement).",
+      "choice_rationales": [
+        "Correct: Hydrocortisone replaces missing cortisol to restore CRH/ACTH negative feedback, which lowers ACTH drive, shrinks adrenal hyperplasia, and reduces precursor shunting into excess androgens.",
+        "Incorrect: Hydrocortisone lowers androgen output indirectly by suppressing pituitary ACTH via negative feedback rather than directly inhibiting zona reticularis 17,20-lyase.",
+        "Incorrect: Although fludrocortisone is also needed to replace aldosterone and correct salt wasting, mineralocorticoid receptor binding does not suppress pituitary ACTH or excess androgen production.",
+        "Incorrect: Hydrocortisone does not convert testosterone into cortisone; cortisone is the 11β-HSD2 metabolite of cortisol."
+      ],
+      "condition_name": "21-Hydroxylase Deficiency (Classic CAH)",
+      "condition_overview": "21-hydroxylase (CYP21A2) deficiency accounts for ~95% of CAH, causing low cortisol, low aldosterone (salt wasting, hypotension, hyponatremia, hyperkalemia), high 17-hydroxyprogesterone (newborn screen), high ACTH (hyperplasia), and shunting into excess androgens (virilization). Treatment replaces cortisol (restoring ACTH feedback) and mineralocorticoid.",
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 63
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 68
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 74
+        }
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-095f3f659761005e.webp",
+          "slide_image": "assets/display/slide-095f3f659761005e.webp",
+          "caption": "21-hydroxylase deficiency steroidogenesis block and hormone shifts",
+          "source": "E24 RLS slide p. 63"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e24-cah-11beta-vs-17alpha-hydroxylase",
+      "source_group_id": "g-927cc84e0c144c4104ab",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "CAH Differential Diagnosis",
+      "tested_concept": "Both 11β-hydroxylase and 17α-hydroxylase deficiencies cause low cortisol and DOC-driven hypertension with hypokalemia, but 11β-hydroxylase deficiency produces HIGH androgens (virilization, high 11-deoxycortisol) whereas 17α-hydroxylase deficiency produces LOW androgens (delayed puberty, undervirilized 46,XY)",
+      "stem": "Two adolescents with congenital adrenal hyperplasia both present with hypertension, hypokalemia, and low cortisol. Patient 1 has virilization and elevated 11-deoxycortisol, whereas Patient 2 has primary amenorrhea, absent secondary sexual characteristics, and low DHEA. Which enzyme deficiencies correspond to Patient 1 and Patient 2?",
+      "options": [
+        "Patient 1: 11β-hydroxylase; Patient 2: 17α-hydroxylase",
+        "Patient 1: 17α-hydroxylase; Patient 2: 11β-hydroxylase",
+        "Patient 1: 21-hydroxylase; Patient 2: 11β-hydroxylase",
+        "Patient 1: 11β-hydroxylase; Patient 2: 21-hydroxylase"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Using the blood-pressure-then-androgen CAH algorithm, hypertension with hypokalemia rules out salt-wasting 21-hydroxylase deficiency and points to accumulation of 11-deoxycorticosterone (DOC) with mineralocorticoid activity. Step 2. In 11β-hydroxylase deficiency (Patient 1), precursors still enter the androgen pathway (causing virilization) and accumulate as 11-deoxycortisol; in 17α-hydroxylase deficiency (Patient 2), both cortisol and androgen branches are blocked, yielding hypertension with low androgens and delayed puberty.",
+      "choice_rationales": [
+        "Correct: 11β-hydroxylase deficiency (CYP11B1) raises DOC (hypertension/hypokalemia), 11-deoxycortisol, and androgens (virilization), whereas 17α-hydroxylase deficiency (CYP17A1) raises DOC (hypertension/hypokalemia) while blocking androgen synthesis.",
+        "Incorrect: This reverses the two defects; 17α-hydroxylase deficiency cannot produce virilization or elevated 11-deoxycortisol because 17-hydroxylation is blocked upstream.",
+        "Incorrect: 21-hydroxylase deficiency causes hypotension and hyperkalemia (salt wasting) rather than hypertension and hypokalemia.",
+        "Incorrect: Patient 2 has hypertension and low androgens (17α-hydroxylase deficiency), whereas 21-hydroxylase deficiency causes hypotension and high androgens."
+      ],
+      "condition_name": "Hypertensive CAH: 11β-Hydroxylase vs. 17α-Hydroxylase Deficiency",
+      "condition_overview": "Both 11β-hydroxylase (~5% of CAH) and 17α-hydroxylase (<1% of CAH) deficiencies accumulate mineralocorticoid-active DOC, causing hypertension and hypokalemia alongside low cortisol. They separate cleanly by androgens: high (virilization) in 11β-hydroxylase deficiency vs. low (undervirilization/delayed puberty) in 17α-hydroxylase deficiency.",
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 64
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 66
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands Notes.pdf",
+          "page": 29
+        }
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-71162a664213f1ec.webp",
+          "slide_image": "assets/display/slide-71162a664213f1ec.webp",
+          "caption": "11β-hydroxylase deficiency pathway (compare with 17α-hydroxylase deficiency)",
+          "source": "E24 RLS slide p. 64"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e24-lipoid-cah-star-desmolase",
+      "source_group_id": "g-baf62a9ffef5985075ef",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Lipoid CAH Pathophysiology",
+      "tested_concept": "StAR or cholesterol desmolase (CYP11A1) deficiency causes congenital lipoid adrenal hyperplasia: all three cortical steroid classes are low, ACTH is markedly high, massive intracellular lipid-droplet accumulation damages cortical cells, and epinephrine falls while norepinephrine stays relatively preserved",
+      "stem": "A neonate with severe salt-wasting crisis has undetectable aldosterone, cortisol, and adrenal androgens, markedly elevated ACTH, and enlarged adrenal glands packed with intracellular cholesterol-ester lipid droplets. What defect explains both the lipid-laden cellular injury and the markedly reduced plasma epinephrine?",
+      "options": [
+        "StAR or cholesterol desmolase deficiency blocking all steroidogenesis and cortisol-driven PNMT",
+        "Aldosterone synthase deficiency blocking zona glomerulosa output and sympathetic innervation",
+        "Autoimmune cortical destruction eliminating MC2R signaling and medullary chromaffin cells",
+        "11β-HSD2 deficiency trapping active cortisol inside adrenocortical lipid droplets"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Deficiency of StAR (mitochondrial cholesterol import) or cholesterol desmolase/CYP11A1 (cholesterol → pregnenolone) blocks all three cortical steroid classes at the very first step, triggering massive ACTH elevation that drives cholesterol uptake and toxic lipid-droplet engorgement (congenital lipoid adrenal hyperplasia). Step 2. Because cortisol is absent, medullary PNMT is not induced, lowering epinephrine synthesis while norepinephrine remains relatively preserved.",
+      "choice_rationales": [
+        "Correct: Blocking cholesterol entry (StAR) or side-chain cleavage (desmolase) eliminates aldosterone, cortisol, and androgens, causes ACTH-driven lipid-droplet overload, and deprives the medulla of cortisol needed for PNMT.",
+        "Incorrect: Aldosterone synthase (CYP11B2) deficiency affects aldosterone selectively without eliminating cortisol, androgens, or causing pan-cortical lipid engorgement.",
+        "Incorrect: Autoimmune destruction (Addison disease) causes cortical atrophy rather than ACTH-driven adrenal hyperplasia packed with lipid droplets.",
+        "Incorrect: 11β-HSD2 acts in renal target tissues to inactivate cortisol to cortisone and does not block adrenal steroidogenesis."
+      ],
+      "condition_name": "Congenital Lipoid Adrenal Hyperplasia (StAR / Desmolase Deficiency)",
+      "condition_overview": "Defects in StAR or CYP11A1 halt steroidogenesis before pregnenolone, causing deficiency of aldosterone, cortisol, and androgens, severe ACTH elevation, progressive lipid-droplet cellular injury, and low epinephrine from absent cortisol induction of PNMT.",
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 70
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 71
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 73
+        }
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-0dcc6c1f63310a28.webp",
+          "slide_image": "assets/display/slide-0dcc6c1f63310a28.webp",
+          "caption": "Lipid-laden adrenocortical cell in StAR or cholesterol desmolase deficiency",
+          "source": "E24 RLS slide p. 71"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e24-addison-vs-cushing-diagnostic-workup",
+      "source_group_id": "g-f4794092a4ccbe709485",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Adrenal Diagnostic Testing",
+      "tested_concept": "Paired cortisol and ACTH separate primary adrenal from pituitary/hypothalamic disease; ACTH stimulation tests suspected adrenal insufficiency; dexamethasone suppression tests suspected Cushing syndrome; chronic exogenous glucocorticoids suppress ACTH and cause atrophy of zona fasciculata and reticularis while sparing zona glomerulosa",
+      "stem": "A patient taking high-dose oral prednisone for 9 months for an autoimmune disorder abruptly stops the medication and develops severe fatigue, hypotension, and hypoglycemia. Which adrenal zones have atrophied during therapy, and which diagnostic test evaluates suspected adrenal insufficiency?",
+      "options": [
+        "Zona fasciculata and zona reticularis; ACTH stimulation test",
+        "Zona glomerulosa and adrenal medulla; dexamethasone suppression test",
+        "All three cortical zones equally; dexamethasone suppression test",
+        "Zona glomerulosa and zona fasciculata; plasma renin-to-aldosterone ratio"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Prolonged exogenous glucocorticoid therapy exerts strong negative feedback on hypothalamic CRH and pituitary ACTH, causing disuse atrophy of the ACTH-dependent zona fasciculata and zona reticularis while leaving the angiotensin II/K⁺-regulated zona glomerulosa intact. Step 2. When adrenal insufficiency is suspected, an ACTH stimulation test assesses whether the adrenal cortex can mount a cortisol response, whereas a dexamethasone suppression test is used to evaluate suspected Cushing syndrome.",
+      "choice_rationales": [
+        "Correct: Chronic exogenous glucocorticoids suppress ACTH, causing atrophy of ACTH-dependent zona fasciculata and reticularis (sparing glomerulosa), and suspected adrenal insufficiency is evaluated with an ACTH stimulation test.",
+        "Incorrect: Zona glomerulosa is primarily controlled by angiotensin II and K⁺ (so it is spared), and the dexamethasone suppression test evaluates cortisol excess (Cushing syndrome), not insufficiency.",
+        "Incorrect: Zona glomerulosa does not undergo disuse atrophy from ACTH suppression, and dexamethasone suppression tests for Cushing syndrome rather than adrenal insufficiency.",
+        "Incorrect: Zona glomerulosa is spared during exogenous steroid suppression, and the renin-to-aldosterone ratio evaluates primary hyperaldosteronism rather than glucocorticoid-axis suppression."
+      ],
+      "condition_name": "Adrenal Axis Testing & Exogenous Glucocorticoid Suppression",
+      "condition_overview": "ACTH stimulation tests evaluate suspected adrenal insufficiency; dexamethasone suppression tests evaluate suspected Cushing syndrome. Chronic exogenous glucocorticoids suppress CRH/ACTH and cause atrophy of zona fasciculata and reticularis while sparing zona glomerulosa.",
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 74
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 79
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands Notes.pdf",
+          "page": 30
+        }
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-16480508330e6ac3.webp",
+          "slide_image": "assets/display/slide-16480508330e6ac3.webp",
+          "caption": "Summary of hormone patterns across adrenal disorders",
+          "source": "E24 RLS slide p. 73"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e1-parathyroid-gland-chief-cells-comp",
+      "source_id": "s-7f83f4f52e2d07bc637f",
+      "source_group_id": "g-7f83f4f52e2d07bc637f",
+      "variant_id": "v-7f83f4f52e2d07bc637f",
+      "collection": "E1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Endocrine Gland Histology",
+      "tested_concept": "Adult parathyroid gland H&E (low-power abundant stromal adipocytes and cords; high-power small polygonal chief cells synthesizing PTH)",
+      "visual_target": "Panel A low-power parathyroid gland with stromal fat and Panel B high-power chief cell cords",
+      "image": "assets/display/e1-cb511e6340e67616.webp",
+      "original_image": "assets/originals/81014c2587cdf80b.png",
+      "zoom_image": "assets/zoom/e1-cb511e6340e67616.webp",
+      "slide_image": "assets/display/slide-703d284c35eb94e2.webp",
+      "original_filename": "Parathyroid gland H&E - Histology.png + Parathyroid chief cells H&E - Histology.png",
+      "stem": "Low-power (Panel A) and high-power (Panel B) H&E sections of an endocrine gland are shown. Which principal cell type predominates in Panel B?",
+      "options": [
+        "Parathyroid chief cells",
+        "Thyroid parafollicular C cells",
+        "Zona glomerulosa epithelial cells",
+        "Pancreatic islet beta cells"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Panel A shows an encapsulated endocrine gland infiltrated by abundant stromal adipose tissue (classic for the adult parathyroid gland), and Panel B shows dense cords of small polygonal cells with central round nuclei. Step 2. These predominant parathyroid chief cells sense ionized Ca²⁺ via CaSR and synthesize and secrete parathyroid hormone (PTH) to raise serum Ca²⁺.",
+      "choice_rationales": [
+        "Correct: Parathyroid chief cells are the small, abundant polygonal parenchymal cells in cords interspersed with adult stromal adipocytes that synthesize and secrete PTH.",
+        "Incorrect: Parafollicular C cells reside in the thyroid alongside colloid-filled follicles and secrete calcitonin rather than PTH.",
+        "Incorrect: Zona glomerulosa forms rounded subcapsular clusters in the adrenal cortex without extensive adult parenchymal adipose infiltration.",
+        "Incorrect: Pancreatic islets are pale endocrine clusters embedded within darker exocrine pancreatic acini rather than adipose-rich parathyroid cords."
+      ],
+      "condition_name": "Parathyroid Gland & Chief Cell Histology",
+      "condition_overview": "Adult parathyroid glands contain abundant stromal fat (~50%) interspersed with cords of small PTH-secreting chief cells and scattered larger eosinophilic mitochondria-rich oxyphil cells.",
+      "visual_clues": [
+        "Panel A shows lobules of endocrine cords admixed with abundant clear stromal adipocytes",
+        "Panel B shows densely packed small polygonal chief cells with round central nuclei"
+      ],
+      "citations": [
+        {
+          "document": "E1 Endocrine Histology RLS.pdf",
+          "page": 37
+        },
+        {
+          "document": "E1 Endocrine Histology RLS.pdf",
+          "page": 40
+        }
+      ],
+      "joint_panels": true
+    },
+    {
+      "question_id": "q-e1-thyroid-follicle-3d-vasculature-comp",
+      "source_id": "s-54ea70053dbced9cd781",
+      "source_group_id": "g-54ea70053dbced9cd781",
+      "variant_id": "v-54ea70053dbced9cd781",
+      "collection": "E1",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Thyroid Microanatomy & Vasculature",
+      "tested_concept": "Thyroid follicles are spherical structures lined by simple cuboidal epithelium surrounding extracellular colloid and encased by a dense network of fenestrated perifollicular capillaries",
+      "visual_target": "Panel A spherical follicle H&E + 3D model and Panel B variable follicle sizes with dense perifollicular capillary bed",
+      "image": "assets/display/e1-a9c3846a7d22d48f.webp",
+      "original_image": "assets/originals/38495b5a4bfea24a.png",
+      "zoom_image": "assets/zoom/e1-a9c3846a7d22d48f.webp",
+      "slide_image": "assets/display/slide-bbf93dcc922a3896.webp",
+      "original_filename": "Thyroid follicle H&E and 3D model - Histology.png + Thyroid follicle size and vasculature - Histology.png",
+      "stem": "Histologic and 3D views of an endocrine gland (Panel A) and its microvascular network (Panel B) are shown. What structural feature makes this gland unique among human endocrine organs?",
+      "options": [
+        "Extracellular hormone storage inside colloid-filled lumens surrounded by fenestrated capillaries",
+        "Intracellular storage of catecholamines inside chromaffin granules next to a central vein",
+        "Direct axonal transport of neurosecretory peptides from hypothalamic magnocellular neurons",
+        "Lipid-droplet cholesterol storage arranged in long straight cords beneath a collagen capsule"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Panel A illustrates spherical thyroid follicles lined by simple cuboidal follicular cells enclosing central pink colloid, and Panel B highlights the dense perifollicular capillary network wrapping each follicle. Step 2. The thyroid is unique among endocrine glands because it stores weeks of preformed hormone extracellularly as iodinated thyroglobulin within the follicular colloid lumen.",
+      "choice_rationales": [
+        "Correct: Thyroid follicles uniquely store large reserves of hormone extracellularly in colloid (thyroglobulin) surrounded by dense fenestrated capillaries for rapid endocrine export.",
+        "Incorrect: Chromaffin granules surrounding a central vein describe the adrenal medulla, not colloid-filled follicles.",
+        "Incorrect: Hypothalamic axonal peptide transport describes the posterior pituitary (neurohypophysis), not thyroid follicles.",
+        "Incorrect: Straight cords of lipid-rich cells beneath a capsule describe the adrenal zona fasciculata."
+      ],
+      "condition_name": "Thyroid Follicular Architecture & Perifollicular Vasculature",
+      "condition_overview": "Thyroid follicles are spherical units of simple cuboidal epithelium storing iodinated thyroglobulin extracellularly as colloid, tightly wrapped by fenestrated perifollicular capillaries.",
+      "visual_clues": [
+        "Panel A pairs a 2D H&E follicle cross-section with a 3D sphere of simple cuboidal epithelium",
+        "Panel B shows variable follicle sizes wrapped by an extensive perifollicular capillary network"
+      ],
+      "citations": [
+        {
+          "document": "E1 Endocrine Histology RLS.pdf",
+          "page": 28
+        },
+        {
+          "document": "E1 Endocrine Histology RLS.pdf",
+          "page": 29
+        }
+      ],
+      "joint_panels": true
+    },
+    {
+      "question_id": "q-e10-thyroid-follicle-colloid-histology",
+      "source_id": "s-a73e63659d10b693faa8",
+      "source_group_id": "g-a73e63659d10b693faa8",
+      "variant_id": "v-a73e63659d10b693faa8",
+      "collection": "E10",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Thyroid Follicle Histology",
+      "tested_concept": "Thyroid follicular epithelial cells secrete thyroglobulin into the extracellular colloid lumen (Matrix B), where thyroid peroxidase iodinates tyrosine residues to form MIT, DIT, T₃, and T₄",
+      "visual_target": "Unit A (thyroid follicle) and Matrix B (extracellular colloid lumen) on low- and high-power H&E",
+      "image": "assets/display/e10-9c14e63be6b8ccb6.webp",
+      "original_image": "assets/originals/56bb7e29ad244199.png",
+      "zoom_image": "assets/zoom/e10-9c14e63be6b8ccb6.webp",
+      "slide_image": "assets/display/slide-78d8e857ee633a6a.webp",
+      "original_filename": "Thyroid Follicle and Colloid - Histology.png",
+      "stem": "Low-power (A) and high-power (B) micrographs of an endocrine organ are shown. Which macromolecule is the primary constituent of Matrix B?",
+      "options": [
+        "Thyroglobulin",
+        "Preprovasopressin",
+        "Pro-opiomelanocortin",
+        "Cholesterol ester"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Unit A identifies thyroid follicles lined by simple cuboidal follicular epithelium, and Matrix B identifies the homogeneous pink extracellular colloid filling each follicular lumen. Step 2. Colloid consists primarily of thyroglobulin—a large tyrosine-rich glycoprotein secreted across the apical membrane where thyroid peroxidase catalyzes iodide organification and coupling into T₃ and T₄.",
+      "choice_rationales": [
+        "Correct: Matrix B is follicular colloid, composed predominantly of thyroglobulin, which serves as the scaffold for apical TPO-mediated iodination and extracellular thyroid hormone storage.",
+        "Incorrect: Preprovasopressin is synthesized in hypothalamic magnocellular neurons and transported down axons to the posterior pituitary.",
+        "Incorrect: Pro-opiomelanocortin (POMC) is processed inside anterior pituitary corticotropes into ACTH and α-MSH.",
+        "Incorrect: Cholesterol esters are stored in cytoplasmic lipid droplets of adrenal cortical cells rather than extracellular thyroid colloid."
+      ],
+      "condition_name": "Thyroid Follicle & Colloid (Thyroglobulin)",
+      "condition_overview": "Thyroid follicular cells line spherical follicles (Unit A) and secrete thyroglobulin into the extracellular colloid lumen (Matrix B) for TPO-catalyzed iodination and hormone storage.",
+      "visual_clues": [
+        "Panel A shows tightly packed spherical follicles (Unit A) filled with eosinophilic matrix",
+        "Panel B shows a single layer of cuboidal follicular cells ringing homogeneous pink colloid (Matrix B)"
+      ],
+      "citations": [
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 5
+        },
+        {
+          "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "question_id": "q-e21-acanthosis-nigricans-insulin-resistance",
+      "source_id": "s-348ef8ea519778546101",
+      "source_group_id": "g-348ef8ea519778546101",
+      "variant_id": "v-348ef8ea519778546101",
+      "collection": "E21",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Obesity Physical Examination",
+      "tested_concept": "Velvety hyperpigmented plaques on the posterior neck (acanthosis nigricans), alongside skin tags and central adiposity, are physical exam markers of insulin resistance in obesity",
+      "visual_target": "Velvety, thickened, hyperpigmented plaques across the posterior neck folds (acanthosis nigricans)",
+      "image": "assets/display/e21-4c785446b4415fbe.webp",
+      "original_image": "assets/originals/4c785446b4415fbe.png",
+      "zoom_image": "assets/zoom/e21-4c785446b4415fbe.webp",
+      "slide_image": "assets/display/slide-f707369a3172e65e.webp",
+      "original_filename": "Acanthosis Nigricans of the Neck - Clinical Photo.png",
+      "case_context": "A 38-year-old man is evaluated during a routine clinic visit.",
+      "stem": "Which underlying metabolic abnormality is most strongly indicated by the posterior neck finding shown?",
+      "options": [
+        "Insulin resistance",
+        "Primary adrenal insufficiency",
+        "Primary hypothyroidism",
+        "Central diabetes insipidus"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The photograph shows dark, thickened, velvety plaques along the posterior neck folds—classic acanthosis nigricans. Step 2. Alongside skin tags and central adiposity, acanthosis nigricans is a key physical examination marker of hyperinsulinemia and insulin resistance, prompting baseline screening with HbA1c, CMP, and lipids.",
+      "choice_rationales": [
+        "Correct: Acanthosis nigricans (velvety hyperpigmented plaques on the neck or axillae) together with skin tags strongly signals underlying insulin resistance.",
+        "Incorrect: Primary adrenal insufficiency causes diffuse bronzing and palmar/mucosal hyperpigmentation via POMC/α-MSH rather than velvety neck plaques.",
+        "Incorrect: Hypothyroidism presents on exam with goiter, dry skin, and delayed deep tendon reflex relaxation rather than velvety acanthosis nigricans.",
+        "Incorrect: Central diabetes insipidus presents with polyuria and polydipsia from AVP deficiency without cutaneous insulin-resistance markers."
+      ],
+      "condition_name": "Acanthosis Nigricans (Insulin Resistance)",
+      "condition_overview": "Acanthosis nigricans (velvety hyperpigmented plaques in skin folds), skin tags, and central adiposity indicate insulin resistance during the obesity medicine physical exam.",
+      "visual_clues": [
+        "Velvety, thickened, dark-brown hyperpigmented plaques across the posterior neck creases",
+        "Distinct from smooth diffuse hyperpigmentation or purple abdominal striae"
+      ],
+      "citations": [
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 17
+        },
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "question_id": "q-e21-clinical-vs-preclinical-obesity-bmi",
+      "source_group_id": "g-63aefe4156b87fca85bd",
+      "collection": "E21",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Obesity Classification & Staging",
+      "tested_concept": "BMI screens for obesity (class I 30–34.9, class II 35–39.9, class III ≥40) but does not diagnose it alone; preclinical obesity has excess adiposity with preserved organ function, whereas clinical obesity adds altered organ function, symptoms, or end-organ damage",
+      "stem": "Two adults both have a BMI of 36 kg/m² with confirmed excess central adiposity. Patient A has normal labs, normal blood pressure, and no functional limitations, whereas Patient B has obstructive sleep apnea, MASLD, and knee osteoarthritis limiting walking. How are these two presentations classified?",
+      "options": [
+        "Patient A: preclinical obesity; Patient B: clinical obesity (both class II BMI)",
+        "Patient A: normal weight; Patient B: preclinical obesity (class I BMI)",
+        "Patient A: clinical obesity; Patient B: metabolic syndrome without obesity",
+        "Patient A: class III obesity; Patient B: class I obesity without organ dysfunction"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. BMI 35–39.9 kg/m² falls in class II obesity, though BMI is a screening tool that must be paired with adiposity confirmation (e.g., iliac-crest waist circumference) and clinical assessment. Step 2. Preclinical obesity denotes excess adiposity with substantially preserved organ function (Patient A), whereas clinical obesity denotes excess adiposity causing altered organ function, activity limits, or end-organ complications such as sleep apnea, MASLD, and osteoarthritis (Patient B).",
+      "choice_rationales": [
+        "Correct: Both have class II BMI (35–39.9 kg/m²), with Patient A meeting preclinical obesity (preserved organ function) and Patient B meeting clinical obesity (end-organ dysfunction and functional limits).",
+        "Incorrect: BMI 36 kg/m² with confirmed excess adiposity is class II obesity (not normal weight or class I), and end-organ complications define clinical—not preclinical—obesity.",
+        "Incorrect: Patient B has clinical obesity due to organ complications, whereas Patient A has preserved organ function (preclinical obesity).",
+        "Incorrect: Class III obesity begins at BMI ≥40 kg/m², and Patient B clearly has end-organ dysfunction."
+      ],
+      "condition_name": "Clinical vs. Preclinical Obesity & BMI Screening",
+      "condition_overview": "BMI screens (overweight 25–29.9, class I 30–34.9, class II 35–39.9, class III ≥40) but does not diagnose alone. Preclinical obesity has excess adiposity with preserved organ function; clinical obesity adds altered organ function, symptoms, or end-organ damage.",
+      "citations": [
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 14
+        },
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 16
+        },
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 57
+        }
+      ]
+    },
+    {
+      "question_id": "q-e21-weight-regain-neurohormonal-adaptation",
+      "source_group_id": "g-6242834caf8796f0ca8c",
+      "collection": "E21",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Metabolic Adaptation & Regain Biology",
+      "tested_concept": "Diet-induced weight loss triggers physiological regain defenses: ghrelin, NPY/AgRP, and MCH rise while leptin, insulin, α-MSH/MC4R signaling, TRH, and energy expenditure fall (adaptive thermogenesis), requiring chronic medical reassessment rather than patient blame",
+      "stem": "A patient loses 12% of body weight on a calorie-restricted diet but experiences intense hunger and gradual weight regain over the next year. Which coordinated neurohormonal and metabolic shift physiologically drives this weight regain?",
+      "options": [
+        "Rising ghrelin and NPY/AgRP with falling leptin, MC4R signaling, and resting energy expenditure",
+        "Falling ghrelin and NPY/AgRP with rising leptin, α-MSH signaling, and adaptive thermogenesis",
+        "Rising leptin and TRH with suppressed MCH and increased resting metabolic rate",
+        "Unchanged appetite hormones paired with irreversible loss of adipose storage capacity"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Diet-induced weight loss activates homeostatic weight-defense mechanisms: circulating ghrelin rises while leptin and insulin fall, driving hypothalamic NPY/AgRP and MCH up while α-MSH/MC4R signaling and TRH fall. Step 2. Simultaneously, resting energy expenditure drops beyond what body-composition loss predicts (adaptive thermogenesis), explaining why weight regain is physiological and warrants chronic reassessment and intensified treatment rather than blame.",
+      "choice_rationales": [
+        "Correct: Weight loss elevates orexigenic ghrelin and NPY/AgRP while lowering anorexigenic leptin, MC4R tone, and resting expenditure (adaptive thermogenesis), promoting regain.",
+        "Incorrect: Diet-induced weight loss raises (not lowers) ghrelin and NPY/AgRP and lowers (not raises) leptin and α-MSH.",
+        "Incorrect: TRH and resting metabolic rate fall rather than rise after calorie restriction.",
+        "Incorrect: Weight regain is actively driven by measurable neurohormonal and metabolic adaptations rather than unchanged hormones."
+      ],
+      "condition_name": "Neurohormonal Weight-Regain Biology & Adaptive Thermogenesis",
+      "condition_overview": "Weight loss increases ghrelin, NPY/AgRP, and MCH while decreasing leptin, insulin, α-MSH/MC4R signaling, TRH, and resting energy expenditure (adaptive thermogenesis), making obesity a chronic relapsing condition.",
+      "citations": [
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 31
+        },
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 32
+        },
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 58
         }
       ]
     }

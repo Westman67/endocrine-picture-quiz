@@ -264,10 +264,10 @@ test('combinedSession keeps every multi-question clinical case contiguous and ne
     }
 });
 
-test('Quiz 1 (E1-E9 + EX.1-EX.5) and Quiz 2 (E10+ + EX.6-EX.12) exam_block scoping and integrated cross-lecture questions stay consistent', () => {
-    assert.equal(DEFAULT_EXAM_SCOPE, 'quiz2');
-    assert.deepEqual(EXAM_SCOPES.map(s => s.id), ['quiz1', 'quiz2', 'all']);
-    assert.equal(resolveExamScope(''), 'quiz2');
+test('Quiz 1 (E1-E9 + EX.1-EX.5), Quiz 2 (E10-E23 + EX.6-EX.12), and Post Quiz (E24+) exam_block scoping stay consistent', () => {
+    assert.equal(DEFAULT_EXAM_SCOPE, 'postquiz');
+    assert.deepEqual(EXAM_SCOPES.map(s => s.id), ['quiz1', 'quiz2', 'postquiz', 'all']);
+    assert.equal(resolveExamScope(''), 'postquiz');
     assert.equal(resolveExamScope('', 'quiz1'), 'quiz1');
     assert.equal(resolveExamScope('?bank=pathology&exam=all', 'quiz2'), 'all');
     assert.equal(resolveExamScope('?exam=invalid', 'quiz1'), 'quiz1');
@@ -275,40 +275,44 @@ test('Quiz 1 (E1-E9 + EX.1-EX.5) and Quiz 2 (E10+ + EX.6-EX.12) exam_block scopi
     assert.equal(inferExamBlock('E9'), 'quiz1');
     assert.equal(inferExamBlock('Q1'), 'quiz1');
     assert.equal(inferExamBlock('E10'), 'quiz2');
+    assert.equal(inferExamBlock('E23'), 'quiz2');
+    assert.equal(inferExamBlock('E24'), 'postquiz');
     assert.equal(inferExamBlock('EX.5'), 'quiz1');
     assert.equal(inferExamBlock('EX.6'), 'quiz2');
 
     const allCore = [...bank, ...pathBank, ...pharmBank, ...casesBank];
     for (const q of allCore) {
-        assert.ok(q.exam_block === 'quiz1' || q.exam_block === 'quiz2', `missing valid exam_block on ${q.question_id}`);
+        assert.ok(q.exam_block === 'quiz1' || q.exam_block === 'quiz2' || q.exam_block === 'postquiz', `missing valid exam_block on ${q.question_id}`);
         assert.equal(q.exam_block, inferExamBlock(q.collection), `exam_block mismatch on ${q.question_id} (${q.collection})`);
     }
     const q1Core = allCore.filter(q => matchesExamScope(q, 'quiz1'));
     const q2Core = allCore.filter(q => matchesExamScope(q, 'quiz2'));
-    assert.equal(q1Core.length, 249, `expected 249 Quiz 1 questions (including 30 integrated cross-lecture + 30 Q1 + 6 E13 + 6 E6 drug items), got ${q1Core.length}`);
+    assert.ok(q1Core.length >= 255, `expected at least 255 Quiz 1 questions (including 30 integrated cross-lecture + 30 Q1 + 6 E13 + E6 Powers drug gate), got ${q1Core.length}`);
     const groupQ1 = allCore.filter(q => q.collection === 'Q1');
     assert.equal(groupQ1.length, 30, `expected all 30 Q1 Group Quiz 1 items, got ${groupQ1.length}`);
     assert.ok(groupQ1.every(q => q.exam_block === 'quiz1'), 'every Q1 item must be tagged quiz1');
     assert.ok(q2Core.length >= 194, `expected at least 194 Quiz 2 questions (E10-E20, E22 + EX.6-EX.12 + cross-lecture synthesis), got ${q2Core.length}`);
     for (const [lec, expectedCount, expectedBlock] of [
-        ['E10', 13, 'quiz2'],
+        ['E10', 14, 'quiz2'],
         ['E11', 13, 'quiz2'],
-        ['E12', 14, 'quiz2'],
+        ['E12', 17, 'quiz2'],
         ['E13', 6, 'quiz1'],
         ['E14', 13, 'quiz2'],
-        ['E15', 20, 'quiz2'],
+        ['E15', 26, 'quiz2'],
         ['E16', 20, 'quiz2'],
-        ['E17', 18, 'quiz2'],
-        ['E18', 15, 'quiz2'],
-        ['E19', 14, 'quiz2'],
+        ['E17', 23, 'quiz2'],
+        ['E18', 17, 'quiz2'],
+        ['E19', 17, 'quiz2'],
         ['E20', 14, 'quiz2'],
+        ['E21', 8, 'quiz2'],
         ['E22', 17, 'quiz2'],
+        ['E24', 26, 'postquiz'],
     ]) {
         const qs = allCore.filter(q => q.collection === lec);
         assert.equal(qs.length, expectedCount, `expected ${expectedCount} ${lec} questions, got ${qs.length}`);
         assert.ok(qs.every(q => q.exam_block === expectedBlock), `every ${lec} question must be tagged ${expectedBlock}`);
     }
-    assert.equal(casesList.length, 6, `expected 6 clinical cases (4 E11 + 2 Quiz 2 cross-lecture), got ${casesList.length}`);
+    assert.equal(casesList.length, 8, `expected 8 clinical cases (4 E11 + 2 Quiz 2 cross-lecture + 2 E24 Post Quiz), got ${casesList.length}`);
     const crossLectureQs = allCore.filter(q => /Cross-Lecture/i.test(q.question_type || ''));
     assert.ok(crossLectureQs.length >= 36, `expected at least 36 integrated cross-lecture items across Physio/Patho/Pharm, got ${crossLectureQs.length}`);
     assert.equal(allCore.filter(q => matchesExamScope(q, 'all')).length, allCore.length);

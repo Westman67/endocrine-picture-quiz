@@ -1199,6 +1199,302 @@
           "slide_image": "assets/display/slide-b3b542396497628eddef.webp"
         }
       ]
+    },
+    {
+      "question_id": "q-e24-c7-addison-diagnosis",
+      "source_id": "s-2b7f313d9fe02f11c1d7",
+      "source_group_id": "g-2b7f313d9fe02f11c1d7",
+      "variant_id": "v-2b7f313d9fe02f11c1d7",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Case — Adrenal Insufficiency",
+      "tested_concept": "Patient A (orthostatic hypotension, hyponatremia, hyperkalemia, hypoglycemia, pan-cortical hormone deficiency, extremely high ACTH, and mucosal hyperpigmentation) represents primary adrenal insufficiency (Addison disease)",
+      "visual_target": "Patchy dark mucosal hyperpigmentation of tongue and inner lip in primary adrenal insufficiency",
+      "image": "assets/display/e24-5f134a4784a8794e.webp",
+      "original_image": "assets/originals/e0d6cbdd75751d66.png",
+      "zoom_image": "assets/zoom/e24-5f134a4784a8794e.webp",
+      "slide_image": "assets/display/slide-cbf50fdfaee79c8e.webp",
+      "original_filename": "Addison Disease Tongue and Lip Pigmentation - Clinical Photo.png",
+      "stem": "Oral examination reveals the mucosal findings shown. Based on his clinical presentation, examination, and hormone profile, which diagnosis best accounts for his disorder?",
+      "options": [
+        "Primary adrenal insufficiency (Addison disease)",
+        "Secondary adrenal insufficiency from pituitary adenoma",
+        "Salt-wasting 21-hydroxylase deficiency",
+        "ACTH-independent Cushing syndrome"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The oral photo demonstrates patchy dark hyperpigmentation of the tongue and inner lip, reflecting markedly elevated POMC-derived ACTH and α-MSH. Step 2. Combined deficiency of aldosterone (hyponatremia, hyperkalemia), cortisol (hypoglycemia, loss of feedback driving extreme ACTH), and adrenal androgens (loss of axillary/pubic hair) establishes primary adrenal cortical destruction (Addison disease).",
+      "choice_rationales": [
+        "Correct: Primary adrenal cortical destruction (Addison disease) lowers aldosterone, cortisol, and adrenal androgens together while removing negative feedback, producing extreme ACTH and POMC-driven mucosal hyperpigmentation.",
+        "Incorrect: Secondary (pituitary) adrenal insufficiency has low ACTH (no hyperpigmentation) and typically spares aldosterone because zona glomerulosa is driven mainly by angiotensin II and K⁺.",
+        "Incorrect: Classic 21-hydroxylase deficiency causes elevated rather than low adrenal androgens and presents with adrenal hyperplasia rather than pan-cortical loss of androgens.",
+        "Incorrect: Cushing syndrome reflects cortisol excess (hyperglycemia, hypertension, hypokalemia), the opposite of Patient A's cortisol deficiency."
+      ],
+      "condition_name": "Addison Disease (Primary Adrenal Insufficiency)",
+      "condition_overview": "Primary adrenal insufficiency (most commonly autoimmune or infectious destruction of the cortex) produces low aldosterone, cortisol, and adrenal androgens with markedly elevated ACTH and POMC-driven hyperpigmentation.",
+      "visual_clues": [
+        "Patchy brown-black hyperpigmentation along the lateral tongue borders and inner labial mucosa",
+        "Paired with hyponatremia, hyperkalemia, hypoglycemia, and extremely high ACTH"
+      ],
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 4
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 76
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 78
+        }
+      ],
+      "case_id": "case-e24-patient-a-addison",
+      "scenario": "A 43-year-old man (Patient A) presents with a 15-lb weight loss, extreme fatigue, loss of axillary and pubic hair, and progressive darkening of his skin without sun exposure. Supine blood pressure is 90/60 mmHg and drops to 70/35 mmHg on standing. Laboratory studies show Na⁺ 126 mEq/L, K⁺ 5.7 mEq/L, fasting glucose 50 mg/dL, low aldosterone, low cortisol, low adrenal androgens, and extremely high ACTH.",
+      "lead_in": "Oral examination reveals the mucosal findings shown. Which diagnosis best explains his presentation?"
+    },
+    {
+      "question_id": "q-e24-c7-addison-hypotension-epinephrine",
+      "source_group_id": "g-610d020313912dccb8b4",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Case — Adrenal Physiology",
+      "tested_concept": "In Addison disease, severe orthostatic hypotension results from both aldosterone deficiency (renal Na⁺/volume loss) and cortisol deficiency (reduced vascular α1-adrenergic receptor responsiveness), and plasma epinephrine falls while norepinephrine stays relatively preserved because cortisol is absent to induce PNMT",
+      "stem": "Which dual physiologic mechanism explains Patient A's severe orthostatic hypotension (90/60 → 70/35 mmHg), and what medullary catecholamine shift accompanies his cortical failure?",
+      "options": [
+        "Aldosterone-loss volume depletion plus blunted vascular α1 tone; low epinephrine with preserved norepinephrine",
+        "Excess ANP natriuresis plus α1-receptor upregulation; high epinephrine with low norepinephrine",
+        "Cortisol-driven vasodilation alone; complete loss of both epinephrine and norepinephrine",
+        "Excess renal potassium retention alone; high epinephrine and high norepinephrine"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Two independent hormonal deficits drive hypotension in primary adrenal insufficiency: low aldosterone impairs renal Na⁺ reabsorption (causing hypovolemia and hyponatremia), and low cortisol reduces vascular α1-adrenergic receptor upregulation and catecholamine responsiveness. Step 2. In addition, loss of high-concentration cortical cortisol reaching the medulla lowers PNMT induction, reducing epinephrine while norepinephrine stays relatively preserved.",
+      "choice_rationales": [
+        "Correct: Both hypovolemia from aldosterone deficiency and impaired α1-mediated vasoconstriction from cortisol deficiency produce severe orthostatic hypotension, while absent cortisol reduces medullary PNMT and lowers epinephrine relative to norepinephrine.",
+        "Incorrect: Cortisol deficiency reduces rather than upregulates α1 receptors, and epinephrine falls rather than rises when cortisol is absent.",
+        "Incorrect: Hypotension involves both aldosterone loss and cortisol loss (not cortisol alone), and sympathetic nerves plus upstream medullary enzymes preserve norepinephrine.",
+        "Incorrect: Hyperkalemia itself is not the sole cause of orthostatic hypotension, and epinephrine decreases rather than increases in cortisol deficiency."
+      ],
+      "condition_name": "Hemodynamic & Medullary Consequences of Addison Disease",
+      "condition_overview": "Severe hypotension in Addison disease reflects both volume depletion (aldosterone loss) and impaired vascular α1-adrenergic responsiveness (cortisol loss). Absent cortical cortisol also lowers medullary PNMT, decreasing epinephrine while preserving norepinephrine.",
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 73
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 76
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 77
+        }
+      ],
+      "case_id": "case-e24-patient-a-addison",
+      "scenario": "A 43-year-old man (Patient A) presents with a 15-lb weight loss, extreme fatigue, loss of axillary and pubic hair, and progressive darkening of his skin without sun exposure. Supine blood pressure is 90/60 mmHg and drops to 70/35 mmHg on standing. Laboratory studies show Na⁺ 126 mEq/L, K⁺ 5.7 mEq/L, fasting glucose 50 mg/dL, low aldosterone, low cortisol, low adrenal androgens, and extremely high ACTH.",
+      "lead_in": "What dual mechanism explains his orthostatic hypotension, and how do his catecholamines shift?"
+    },
+    {
+      "question_id": "q-e24-c7-addison-replacement",
+      "source_group_id": "g-f26cde1de110149742ed",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Clinical Case — Adrenal Replacement Therapy",
+      "tested_concept": "Primary adrenal insufficiency requires both glucocorticoid replacement (hydrocortisone) and mineralocorticoid replacement (fludrocortisone); spironolactone blocks MR and worsens salt wasting; dexamethasone lacks mineralocorticoid activity",
+      "stem": "Which chronic pharmacologic regimen directly replaces both the deficient glucocorticoid and deficient mineralocorticoid axes in Patient A?",
+      "options": [
+        "Hydrocortisone plus fludrocortisone",
+        "Dexamethasone monotherapy",
+        "Spironolactone plus hydrocortisone",
+        "Metyrapone plus fludrocortisone"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Primary adrenal cortical destruction abolishes both cortisol and aldosterone production, so lifelong therapy must replace both pathways. Step 2. Hydrocortisone (pharmaceutical cortisol) restores glucocorticoid receptor signaling (correcting hypoglycemia, vascular α1 responsiveness, and ACTH feedback), while fludrocortisone provides potent mineralocorticoid receptor activation in renal principal cells (restoring ENaC-mediated Na⁺ retention and K⁺ excretion).",
+      "choice_rationales": [
+        "Correct: Hydrocortisone replaces physiologic glucocorticoid activity to restore glucose homeostasis and suppress excess ACTH, while fludrocortisone activates renal mineralocorticoid receptors to correct hyponatremia, hyperkalemia, and hypovolemia.",
+        "Incorrect: Dexamethasone is a potent glucocorticoid receptor agonist with negligible mineralocorticoid activity, so monotherapy would leave aldosterone deficiency, salt wasting, and hyperkalemia uncorrected.",
+        "Incorrect: Spironolactone is a mineralocorticoid receptor antagonist that blocks aldosterone action in the collecting duct, which would dangerously worsen Patient A's hyponatremia, hyperkalemia, and hypotension.",
+        "Incorrect: Fludrocortisone replaces mineralocorticoid activity, but blocking cortisol synthesis (rather than replacing glucocorticoids) would worsen Patient A's severe cortisol deficiency and hypoglycemia."
+      ],
+      "condition_name": "Replacement Therapy in Primary Adrenal Insufficiency",
+      "condition_overview": "Addison disease is managed with physiologic glucocorticoid replacement (hydrocortisone) plus mineralocorticoid replacement (fludrocortisone) to restore volume, electrolytes, glycemia, and hypothalamic–pituitary feedback.",
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 38
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 74
+        }
+      ],
+      "case_id": "case-e24-patient-a-addison",
+      "scenario": "A 43-year-old man (Patient A) presents with a 15-lb weight loss, extreme fatigue, loss of axillary and pubic hair, and progressive darkening of his skin without sun exposure. Supine blood pressure is 90/60 mmHg and drops to 70/35 mmHg on standing. Laboratory studies show Na⁺ 126 mEq/L, K⁺ 5.7 mEq/L, fasting glucose 50 mg/dL, low aldosterone, low cortisol, low adrenal androgens, and extremely high ACTH.",
+      "lead_in": "Which chronic replacement regimen addresses both deficient cortical axes?"
+    },
+    {
+      "question_id": "q-e24-c8-cushing-localization",
+      "source_group_id": "g-ac35eac3867f78260d09",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Case — Cushing Syndrome",
+      "tested_concept": "Patient C has high cortisol with high ACTH and high adrenal androgens, identifying ACTH-dependent Cushing syndrome (pituitary corticotrope adenoma / Cushing disease or ectopic ACTH) and excluding primary adrenal tumor or exogenous glucocorticoids (which suppress ACTH)",
+      "stem": "Which etiologic classification is established by Patient C's combination of elevated cortisol, elevated adrenal androgens, and elevated plasma ACTH?",
+      "options": [
+        "ACTH-dependent Cushing syndrome",
+        "Primary cortisol-secreting adrenal adenoma",
+        "Exogenous glucocorticoid-induced Cushing syndrome",
+        "Primary hyperaldosteronism (Conn syndrome)"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Central adiposity, thin limbs, purple striae, hypertension, hypokalemia, and fasting hyperglycemia with high cortisol establish Cushing syndrome. Step 2. Because plasma ACTH is high rather than suppressed (and adrenal androgens are also elevated), the cortisol excess is driven by ACTH—identifying ACTH-dependent Cushing syndrome (such as a pituitary corticotrope adenoma or ectopic ACTH source).",
+      "choice_rationales": [
+        "Correct: High cortisol alongside high ACTH proves ACTH-dependent Cushing syndrome, where excess ACTH stimulates both zona fasciculata (cortisol) and zona reticularis (androgens).",
+        "Incorrect: A primary cortisol-secreting adrenal adenoma exerts negative feedback on the pituitary and therefore suppresses plasma ACTH to low levels.",
+        "Incorrect: Exogenous glucocorticoid therapy suppresses hypothalamic CRH and pituitary ACTH, causing low ACTH and atrophy of the zona fasciculata and reticularis.",
+        "Incorrect: Primary hyperaldosteronism (Conn syndrome) presents with elevated aldosterone and suppressed renin, whereas Patient C has normal aldosterone and markedly elevated cortisol and ACTH."
+      ],
+      "condition_name": "ACTH-Dependent vs. ACTH-Independent Cushing Syndrome",
+      "condition_overview": "Pairing cortisol with ACTH separates ACTH-dependent Cushing syndrome (high ACTH from pituitary Cushing disease or ectopic ACTH) from ACTH-independent causes (primary adrenal tumor or exogenous steroids, where ACTH is suppressed).",
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 5
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 79
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 80
+        }
+      ],
+      "case_id": "case-e24-patient-c-cushing",
+      "scenario": "A 45-year-old man (Patient C) presents with 30 lb of weight gain over 2 years concentrated in his face and torso, thin arms and legs, progressive proximal weakness, and wide purple abdominal striae. Blood pressure is 165/105 mmHg. Laboratory studies show Na⁺ 140 mEq/L, K⁺ 3.0 mEq/L, fasting glucose 155 mg/dL, normal aldosterone, high cortisol, high adrenal androgens, and high ACTH.",
+      "lead_in": "Which etiologic classification is established by his cortisol and ACTH pairing?"
+    },
+    {
+      "question_id": "q-e24-c8-cushing-hypokalemia-aldosterone",
+      "source_group_id": "g-47ea03498609fe69240e",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Case — Mineralocorticoid Spillover",
+      "tested_concept": "In Cushing syndrome, aldosterone stays near normal because zona glomerulosa is regulated mainly by Ang II/K⁺, yet high cortisol overwhelms renal 11β-HSD2 and directly activates mineralocorticoid receptors (causing hypokalemia and Na⁺ retention) while also upregulating vascular α1 receptors",
+      "stem": "Why does Patient C have hypertension (165/105 mmHg) and hypokalemia (K⁺ 3.0 mEq/L) even though his serum aldosterone is normal?",
+      "options": [
+        "Excess cortisol overwhelms renal 11β-HSD2 to activate mineralocorticoid receptors and upregulates vascular α1 receptors",
+        "High ACTH directly activates collecting duct ENaC channels without binding mineralocorticoid receptors",
+        "High adrenal androgens block renal Na⁺/K⁺-ATPase and force potassium into skeletal muscle",
+        "Normal aldosterone acquires tenfold higher affinity for the mineralocorticoid receptor during hyperglycemia"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Aldosterone remains near normal in ACTH-dependent Cushing syndrome because zona glomerulosa is regulated primarily by angiotensin II and K⁺ rather than ACTH. Step 2. However, cortisol binds the renal mineralocorticoid receptor with the same affinity as aldosterone; at very high cortisol concentrations, renal 11β-HSD2 is overwhelmed, allowing cortisol to stimulate collecting duct Na⁺ retention and K⁺ excretion (hypokalemia), while cortisol's upregulation of vascular α1 receptors further elevates blood pressure.",
+      "choice_rationales": [
+        "Correct: High cortisol saturates renal 11β-HSD2 and directly activates mineralocorticoid receptors (driving hypokalemia and volume expansion), compounded by cortisol-mediated α1-receptor upregulation.",
+        "Incorrect: ACTH acts on adrenal cortical MC2R receptors rather than directly opening renal collecting duct ENaC channels.",
+        "Incorrect: Adrenal androgens do not block renal Na⁺/K⁺-ATPase to produce hypokalemic hypertension.",
+        "Incorrect: Hyperglycemia does not increase aldosterone's binding affinity for the mineralocorticoid receptor."
+      ],
+      "condition_name": "Cortisol-Mediated Mineralocorticoid Excess in Cushing Syndrome",
+      "condition_overview": "In Cushing syndrome, high cortisol overwhelms renal 11β-HSD2 and activates mineralocorticoid receptors (causing hypokalemia and Na⁺ retention) while upregulating vascular α1 receptors, producing hypertension and hypokalemia despite normal aldosterone.",
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 31
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 37
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 80
+        }
+      ],
+      "case_id": "case-e24-patient-c-cushing",
+      "scenario": "A 45-year-old man (Patient C) presents with 30 lb of weight gain over 2 years concentrated in his face and torso, thin arms and legs, progressive proximal weakness, and wide purple abdominal striae. Blood pressure is 165/105 mmHg. Laboratory studies show Na⁺ 140 mEq/L, K⁺ 3.0 mEq/L, fasting glucose 155 mg/dL, normal aldosterone, high cortisol, high adrenal androgens, and high ACTH.",
+      "lead_in": "Why do hypertension and hypokalemia occur despite a normal serum aldosterone?"
+    },
+    {
+      "question_id": "q-e24-c8-cushing-hyperglycemia-weakness",
+      "source_group_id": "g-e2c6a1d1795b4a67c7d1",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Case — Catabolic Glucocorticoid Effects",
+      "tested_concept": "In Cushing syndrome, excess cortisol induces fasting hyperglycemia via hepatic gluconeogenesis and GLUT4 inhibition (insulin resistance), while skeletal muscle proteolysis causes thin extremities and proximal muscle weakness and supplies amino acid substrates for gluconeogenesis",
+      "stem": "Which combined metabolic actions of chronic cortisol excess explain Patient C's fasting hyperglycemia (155 mg/dL) together with his thin extremities and proximal muscle weakness?",
+      "options": [
+        "Skeletal muscle proteolysis, hepatic gluconeogenesis, and GLUT4-mediated insulin resistance",
+        "Inhibition of pancreatic glucagon release, muscle hypertrophy, and increased GLUT4 uptake",
+        "Direct β-cell destruction, hepatic glycogen storage, and reduced amino acid mobilization",
+        "Accelerated peripheral glycolysis, suppressed lipolysis, and enhanced muscle protein synthesis"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Cortisol stimulates skeletal muscle protein breakdown (proteolysis), causing proximal muscle wasting and thin arms and legs while releasing amino acids into the circulation. Step 2. Those amino acids fuel cortisol-stimulated hepatic gluconeogenesis, and concurrent cortisol inhibition of peripheral GLUT4 glucose uptake creates insulin resistance and fasting hyperglycemia.",
+      "choice_rationales": [
+        "Correct: Cortisol breaks down skeletal muscle protein (weakness and thin limbs) to supply amino acids for hepatic gluconeogenesis while inhibiting GLUT4 translocation (insulin resistance and hyperglycemia).",
+        "Incorrect: Cortisol has a permissive effect on glucagon, causes muscle wasting rather than hypertrophy, and decreases rather than increases GLUT4-mediated glucose uptake.",
+        "Incorrect: Cortisol increases circulating glucose via gluconeogenesis and insulin resistance (initially with compensatory hyperinsulinemia) rather than direct β-cell destruction.",
+        "Incorrect: Cortisol stimulates lipolysis and muscle catabolism rather than suppressing lipolysis or enhancing muscle protein synthesis."
+      ],
+      "condition_name": "Metabolic & Catabolic Manifestations of Cushing Syndrome",
+      "condition_overview": "Chronic cortisol excess promotes skeletal muscle proteolysis (thin limbs, proximal weakness), hepatic gluconeogenesis, and GLUT4 inhibition (insulin resistance, fasting hyperglycemia), paired with central fat redistribution.",
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 37
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 80
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 81
+        }
+      ],
+      "case_id": "case-e24-patient-c-cushing",
+      "scenario": "A 45-year-old man (Patient C) presents with 30 lb of weight gain over 2 years concentrated in his face and torso, thin arms and legs, progressive proximal weakness, and wide purple abdominal striae. Blood pressure is 165/105 mmHg. Laboratory studies show Na⁺ 140 mEq/L, K⁺ 3.0 mEq/L, fasting glucose 155 mg/dL, normal aldosterone, high cortisol, high adrenal androgens, and high ACTH.",
+      "lead_in": "Which metabolic actions connect his fasting hyperglycemia to his proximal muscle weakness?"
     }
   ],
   "cases": [
@@ -1261,6 +1557,26 @@
         "q-e17-c6-albumin-corrected-ca",
         "q-e17-c6-fhh-vs-phpt-feca",
         "q-e17-c6-osteoporosis-anabolic-agent"
+      ]
+    },
+    {
+      "case_id": "case-e24-patient-a-addison",
+      "lecture": "E24",
+      "title": "Case 7: Patient A — Fatigue, Orthostatic Hypotension & Hyperpigmentation (E24)",
+      "question_ids": [
+        "q-e24-c7-addison-diagnosis",
+        "q-e24-c7-addison-hypotension-epinephrine",
+        "q-e24-c7-addison-replacement"
+      ]
+    },
+    {
+      "case_id": "case-e24-patient-c-cushing",
+      "lecture": "E24",
+      "title": "Case 8: Patient C — Central Weight Gain, Hypertension & Hypokalemia (E24)",
+      "question_ids": [
+        "q-e24-c8-cushing-localization",
+        "q-e24-c8-cushing-hypokalemia-aldosterone",
+        "q-e24-c8-cushing-hyperglycemia-weakness"
       ]
     }
   ],

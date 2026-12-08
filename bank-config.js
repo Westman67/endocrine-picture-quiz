@@ -13,7 +13,7 @@ export const BANKS = Object.fromEntries(BANK_OPTIONS.map(({ id, label, href }) =
     brand: `${label.toUpperCase()} PICTURE QUIZ`,
     eyebrow: `Endocrine · ${label}`,
     description: id === 'physiology'
-        ? 'Practice E1–E4, E7–E10, E13, E14, E16, E20, E22, and E23 lectures plus EX RxBricks (EX.1–EX.5, EX.7, EX.11) covering embryology, histology, hormone physiology, receptor signaling, hypothalamic-pituitary axes, posterior pituitary water balance, thyroid physiology, PTH/calcium/vitamin D/CaSR/FHH, appetite & body weight control, GH/prolactin, energy homeostasis & integration of metabolism, E9 mini-case review, and E13 Quiz 1 review.'
+        ? 'Practice E1–E4, E7–E10, E13, E14, E16, E20, E22–E24 lectures plus EX RxBricks (EX.1–EX.5, EX.7, EX.11) covering embryology, histology, hormone physiology, receptor signaling, hypothalamic-pituitary axes, posterior pituitary water balance, thyroid physiology, PTH/calcium/vitamin D/CaSR/FHH, appetite & body weight control, GH/prolactin, energy homeostasis & integration of metabolism, adrenal gland physiology, E9 mini-case review, and E13 Quiz 1 review.'
         : 'Practice E5 pituitary pathology, E12 non-neoplastic thyroid pathology, E17 parathyroid pathology & MEN syndromes, E18 thyroid neoplasms & molecular genetics, E23, and Dr. Lento review (EL) plus EX RxBricks (EX.4–EX.6, EX.8, EX.9, EX.12).',
     footer: `Endocrine · ${label} · Local picture quiz`,
     homeUrl: href,
@@ -28,7 +28,7 @@ export const CLINICAL_CASES = {
     title: 'Endocrine · Clinical Cases',
     brand: 'CLINICAL CASES',
     eyebrow: 'Endocrine · Clinical Cases',
-    description: 'Practice linked multi-question clinical cases covering E11 pituitary diseases (Sheehan syndrome, nonfunctioning macroadenoma & post-op AVP-D, prolactinoma, acromegaly) plus cross-lecture Quiz 2 cases on Graves thyroid storm (E10/E12/E15) and hypercalcemia/metabolic bone therapy (E14/E16/E17/E19).',
+    description: 'Practice linked multi-question clinical cases covering E11 pituitary diseases (Sheehan syndrome, nonfunctioning macroadenoma & post-op AVP-D, prolactinoma, acromegaly), cross-lecture Quiz 2 cases on Graves thyroid storm (E10/E12/E15) and hypercalcemia/metabolic bone therapy (E14/E16/E17/E19), and Post Quiz E24 adrenal cases (Patient A Addison disease & Patient C Cushing syndrome).',
     footer: 'Endocrine · Clinical Cases',
     homeUrl: '?bank=clinical-cases',
 };
@@ -65,23 +65,29 @@ export const COMBINED = {
 };
 
 export const EXAM_SCOPE_KEY = 'endocrine-exam-scope-v1';
-export const DEFAULT_EXAM_SCOPE = 'quiz2';
+export const DEFAULT_EXAM_SCOPE = 'postquiz';
 export const EXAM_SCOPES = [
     { id: 'quiz1', label: 'Quiz 1', detail: 'E1–E9 · EX.1–EX.5 · Q1' },
-    { id: 'quiz2', label: 'Quiz 2', detail: 'E10+ · EL · EX.6–EX.12' },
+    { id: 'quiz2', label: 'Quiz 2', detail: 'E10–E23 · EL · EX.6–EX.12' },
+    { id: 'postquiz', label: 'Post Quiz', detail: 'E24+' },
     { id: 'all', label: 'All', detail: 'Cumulative' },
 ];
 
 export function inferExamBlock(itemOrCollection) {
     const explicit = typeof itemOrCollection === 'object' ? itemOrCollection?.exam_block : null;
-    if (explicit === 'quiz1' || explicit === 'quiz2') return explicit;
+    if (explicit === 'quiz1' || explicit === 'quiz2' || explicit === 'postquiz') return explicit;
     const col = String(typeof itemOrCollection === 'object' ? (itemOrCollection?.collection ?? '') : (itemOrCollection ?? '')).trim().toUpperCase();
     if (col === 'Q1' || col === 'E13') return 'quiz1';
     if (col === 'Q2') return 'quiz2';
     const ex = col.match(/^EX\.(\d+)$/);
     if (ex) return Number(ex[1]) <= 5 ? 'quiz1' : 'quiz2';
     const lec = col.match(/^E(\d+)$/);
-    if (lec) return Number(lec[1]) <= 9 ? 'quiz1' : 'quiz2';
+    if (lec) {
+        const n = Number(lec[1]);
+        if (n <= 9) return 'quiz1';
+        if (n <= 23) return 'quiz2';
+        return 'postquiz';
+    }
     if (col.includes('EE1') || col.includes('E1')) return 'quiz1';
     return 'quiz2';
 }

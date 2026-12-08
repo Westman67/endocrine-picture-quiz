@@ -307,7 +307,8 @@
       "case_context": null,
       "condition_name": "PitNET Radiologic Size Classification",
       "condition_overview": "Microadenomas most often come to attention because of hormone hypersecretion (e.g., hyperprolactinemia or Cushing disease), whereas nonfunctioning PitNETs typically grow silently until they become macroadenomas causing visual field loss or hypopituitarism.",
-      "exam_block": "quiz1"
+      "exam_block": "quiz1",
+      "slide_image": "assets/display/slide-f8b3ba0658e3a631.webp"
     },
     {
       "question_id": "q-e5-craniopharyngioma-ab-histology",
@@ -7366,6 +7367,708 @@
           "slide_image": "assets/display/slide-db572fb9fa7e23cc7213.webp",
           "caption": "MEN2A and MEN2B",
           "source": "E18 slides, p. 16"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e5-ant-vs-post-pituitary-histology",
+      "source_id": "s-4fdbd6d76a08f255368f",
+      "source_group_id": "g-4fdbd6d76a08f255368f",
+      "variant_id": "v-4fdbd6d76a08f255368f",
+      "collection": "E5",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Pituitary Histology Comparison",
+      "tested_concept": "Anterior pituitary (adenohypophysis) shows nested epithelial cords of acidophils, basophils, and chromophobes, whereas posterior pituitary (neurohypophysis) shows pale fibrillar unmyelinated hypothalamic axons, pituicytes, and Herring bodies",
+      "visual_target": "Panel A anterior pituitary epithelial nests vs Panel B posterior pituitary fibrillar neural tissue",
+      "image": "assets/display/e5-c2e08c3662c41fb6.webp",
+      "original_image": "assets/originals/c75cbc2c24741b95.png",
+      "zoom_image": "assets/zoom/e5-c2e08c3662c41fb6.webp",
+      "slide_image": "assets/display/slide-1ec4cc02bf43a908.webp",
+      "original_filename": "Anterior Pituitary Histology Acidophils Basophils Chromophobes - Histology.png + Posterior Pituitary Histology - Histology.png",
+      "stem": "Histologic sections of the two lobes of the normal pituitary gland are shown in Panel A and Panel B. Which clinical deficiency arises specifically from loss of the tissue shown in Panel B?",
+      "options": [
+        "Central diabetes insipidus (AVP deficiency)",
+        "Secondary adrenal insufficiency from ACTH loss",
+        "Pituitary dwarfism from growth hormone loss",
+        "Central hypothyroidism from TSH loss"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Panel A shows the adenohypophysis (nested cords of deeply staining acidophils, basophils, and pale chromophobes), whereas Panel B shows the pale fibrillar neurohypophysis composed of unmyelinated axons, glial pituicytes, and neurosecretory Herring bodies. Step 2. Because the posterior pituitary releases vasopressin (AVP/ADH) and oxytocin synthesized by hypothalamic supraoptic and paraventricular neurons, damage to this pathway causes central diabetes insipidus (AVP deficiency).",
+      "choice_rationales": [
+        "Correct: Panel B is the posterior pituitary (neurohypophysis), which stores and releases hypothalamic AVP (ADH) and oxytocin; losing this tract causes central diabetes insipidus.",
+        "Incorrect: ACTH is synthesized by basophilic corticotropes inside the anterior pituitary (Panel A), not the posterior pituitary (Panel B).",
+        "Incorrect: Growth hormone is secreted by acidophilic somatotropes inside the anterior pituitary (Panel A).",
+        "Incorrect: TSH is secreted by basophilic thyrotropes inside the anterior pituitary (Panel A)."
+      ],
+      "condition_name": "Normal Anterior vs. Posterior Pituitary Histology",
+      "condition_overview": "The adenohypophysis (Panel A) contains nested epithelial cords of acidophils, basophils, and chromophobes; the neurohypophysis (Panel B) contains unmyelinated hypothalamic axons, pituicytes, and Herring bodies storing AVP and oxytocin.",
+      "visual_clues": [
+        "Panel A shows lobular epithelial nests with mixed pink acidophils, purple basophils, and pale chromophobes",
+        "Panel B shows pale pink fibrillar axonal tissue resembling neural parenchyma with scattered glial nuclei (pituicytes)"
+      ],
+      "citations": [
+        {
+          "document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+          "page": 5
+        }
+      ],
+      "joint_panels": true
+    },
+    {
+      "question_id": "q-e5-pitnet-histology-sheets",
+      "source_id": "s-617a65446a608ffd36b4",
+      "source_group_id": "g-617a65446a608ffd36b4",
+      "variant_id": "v-617a65446a608ffd36b4",
+      "collection": "E5",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Pituitary Tumor Histopathology",
+      "tested_concept": "Pituitary neuroendocrine tumors (PitNETs / pituitary adenomas) replace normal polymorphous nested acini with uniform sheets of monomorphic round cells lacking a reticulin network",
+      "visual_target": "Monomorphic cellular sheets replacing normal anterior pituitary acinar architecture",
+      "image": "assets/display/e5-69d9d8e8d9a25ba5.webp",
+      "original_image": "assets/originals/f934a25854209c34.png",
+      "zoom_image": "assets/zoom/e5-69d9d8e8d9a25ba5.webp",
+      "slide_image": "assets/display/slide-b717eb65d02318dd.webp",
+      "original_filename": "Pituitary Neuroendocrine Tumor Histology - Histology.png",
+      "stem": "A transsphenoidal biopsy from a sellar mass in a patient with visual field loss is shown. Which histologic feature visible here confirms a clonal neoplasm rather than reactive hyperplasia?",
+      "options": [
+        "Loss of normal acinar architecture replaced by uniform sheets of monomorphic cells",
+        "Preserved reticulin-bound acini containing mixed acidophils, basophils, and chromophobes",
+        "Wet keratin nodules bordered by palisading basal epithelium and stellate reticulum",
+        "Dense lymphoplasmacytic infiltrate with germinal centers destroying pituitary cords"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The H&E section displays diffuse, uniform sheets of monomorphic round-to-polygonal neuroendocrine cells with uniform round nuclei and loss of the normal nested acinar pattern. Step 2. In contrast to normal pituitary or hyperplasia (which preserves reticulin-outlined acini and mixed cell lineages), a pituitary neuroendocrine tumor (PitNET) forms monomorphic sheets with disrupted reticulin.",
+      "choice_rationales": [
+        "Correct: PitNETs (pituitary adenomas) efface normal acini and reticulin framing, forming uniform sheets of monomorphic cells of a single lineage.",
+        "Incorrect: Preserved reticulin-bound acini with mixed cell types characterize normal anterior pituitary or reactive hyperplasia, not a PitNET.",
+        "Incorrect: Wet keratin, peripheral palisading, and stellate reticulum are hallmarks of adamantinomatous craniopharyngioma.",
+        "Incorrect: A dense lymphoplasmacytic infiltrate destroying pituitary parenchyma characterizes lymphocytic hypophysitis."
+      ],
+      "condition_name": "Pituitary Neuroendocrine Tumor (PitNET) Histology",
+      "condition_overview": "PitNETs replace the normal nested, reticulin-bound mixed cell architecture of the anterior pituitary with monomorphic sheets of a single clonal cell population.",
+      "visual_clues": [
+        "Diffuse sheets of uniform monomorphic cells with monotonous round nuclei",
+        "Complete absence of normal polymorphous acinar nesting"
+      ],
+      "citations": [
+        {
+          "document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+          "page": 36
+        },
+        {
+          "document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+          "page": 37
+        }
+      ]
+    },
+    {
+      "question_id": "q-e5-pitnet-ihc-subtypes-panel",
+      "source_id": "s-848f7905089908bf06f2",
+      "source_group_id": "g-848f7905089908bf06f2",
+      "variant_id": "v-848f7905089908bf06f2",
+      "collection": "E5",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "matching",
+      "reasoning_order": 3,
+      "study_skill": "stain",
+      "question_type": "PitNET Immunohistochemistry Panel",
+      "tested_concept": "WHO PitNET classification uses lineage-specific transcription factors (PIT1 for somatotroph/lactotroph/thyrotroph, TPIT for corticotroph, SF1 for gonadotroph) plus hormone IHC and cytokeratin (CAM5.2) patterns, including rare double PitNETs",
+      "visual_target": "Four PitNET IHC panels: A (PIT1+/GH+/CAM5.2 perinuclear), B (PIT1+/PRL Golgi dot), C (PIT1+/TSH), D (dual lineage Double PitNET)",
+      "image": "assets/display/e5-e2d01b2f5693206a.webp",
+      "original_image": "assets/originals/a6363790112e9a8d.png",
+      "zoom_image": "assets/zoom/e5-e2d01b2f5693206a.webp",
+      "slide_image": "assets/display/slide-c400a72b14b36e35.webp",
+      "original_filename": "Densely Granulated Somatotroph Tumor Histology and IHC - Histology.png + Sparsely Granulated Lactotroph Tumor Histology and IHC - Histology.png + Thyrotroph Tumor Histology and IHC - Histology.png + Double PitNET Histology and IHC - Histology.png",
+      "stem": "Four pituitary neuroendocrine tumors classified by WHO transcription-factor and hormone immunohistochemistry are shown (Panels A–D). Which transcription factor unites the pituitary cell lineages seen in Panels A, B, and C?",
+      "options": [
+        "PIT1 (somatotroph, lactotroph, and thyrotroph lineages)",
+        "TPIT (corticotroph and melanotroph ACTH-secreting lineages)",
+        "SF1 (gonadotroph FSH- and LH-secreting pituitary lineages)",
+        "TTF1 (neurohypophyseal pituicyte and thyroid cell lineages)"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Panels A, B, and C each show strong nuclear PIT1 positivity paired respectively with GH + diffuse perinuclear CAM5.2 (densely granulated somatotroph tumor), paranuclear dot-like PRL (sparsely granulated lactotroph tumor), and TSH (thyrotroph tumor), while Panel D illustrates a double PitNET expressing two distinct lineages. Step 2. In WHO PitNET classification, PIT1 governs the somatotroph, lactotroph, and thyrotroph lineages, whereas TPIT marks corticotrophs and SF1 marks gonadotrophs.",
+      "choice_rationales": [
+        "Correct: Nuclear PIT1 expression defines the shared pituitary lineage of somatotroph (GH), lactotroph (PRL), and thyrotroph (TSH) tumors shown in Panels A–C.",
+        "Incorrect: TPIT is the lineage transcription factor for ACTH-producing corticotroph PitNETs rather than GH/PRL/TSH tumors.",
+        "Incorrect: SF1 is the lineage transcription factor for FSH/LH gonadotroph PitNETs rather than PIT1-positive tumors.",
+        "Incorrect: TTF1 marks posterior pituitary/neurohypophyseal pituicytes and thyroid follicular cells, not anterior pituitary GH/PRL/TSH tumors."
+      ],
+      "condition_name": "WHO Transcription-Factor & IHC Classification of PitNETs",
+      "condition_overview": "PitNETs are classified by nuclear transcription factors—PIT1 (GH, PRL, TSH), TPIT (ACTH), SF1 (FSH/LH)—alongside hormone and CAM5.2 cytokeratin stains; rarely two distinct clonal PitNETs coexist (double PitNET).",
+      "visual_clues": [
+        "Panel A shows PIT1+, diffuse GH+, and perinuclear CAM5.2+ (densely granulated somatotroph PitNET)",
+        "Panel B shows PIT1+ with characteristic Golgi/paranuclear dot PRL staining (sparsely granulated lactotroph PitNET)",
+        "Panel C shows PIT1+ and TSH+ (thyrotroph PitNET); Panel D demonstrates dual-lineage staining (double PitNET)"
+      ],
+      "citations": [
+        {
+          "document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+          "page": 38
+        }
+      ],
+      "joint_panels": true
+    },
+    {
+      "question_id": "q-e12-graves-vs-hashimoto-micro-comp",
+      "source_id": "s-ea698244a012fd9bff36",
+      "source_group_id": "g-ea698244a012fd9bff36",
+      "variant_id": "v-ea698244a012fd9bff36",
+      "collection": "E12",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Autoimmune Thyroiditis Histology Comparison",
+      "tested_concept": "Graves disease shows tall hyperplastic follicular epithelium with papillary infoldings and peripheral colloid scalloping (TRAb stimulation), whereas Hashimoto thyroiditis shows dense lymphoplasmacytic infiltration with lymphoid follicles and Hürthle cell change (autoimmune destruction)",
+      "visual_target": "Panel A Graves hyperplastic papillary infoldings/scalloped colloid vs Panel B Hashimoto dense lymphocytic infiltrate",
+      "image": "assets/display/e12-76d04dd8a7bbebd5.webp",
+      "original_image": "assets/originals/2d16180efb2fe495.png",
+      "zoom_image": "assets/zoom/e12-76d04dd8a7bbebd5.webp",
+      "slide_image": "assets/display/slide-2eb90c986a399333.webp",
+      "original_filename": "Graves Disease Microscopic Panel 2 - Histology.png + Hashimoto Thyroiditis Microscopic 1 - Histology.png",
+      "stem": "Thyroid biopsy sections from two patients with autoimmune thyroid disease are compared in Panel A and Panel B. Which antibody-and-clinical pairing correctly matches Panel A and Panel B?",
+      "options": [
+        "Panel A: TSH-receptor stimulating IgG (hyperthyroidism); Panel B: anti-TPO antibodies (progressive hypothyroidism)",
+        "Panel A: anti-TPO antibodies (hypothyroidism); Panel B: TSH-receptor stimulating IgG (hyperthyroidism)",
+        "Panel A: post-viral granulomatous inflammation (painful); Panel B: IgG4-related storiform fibrosis (rock-hard)",
+        "Panel A: iodine-deficiency colloid distension (euthyroid); Panel B: RET-driven medullary amyloid (diarrhea)"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Panel A shows tall, crowded follicular cells forming non-branching papillary infoldings with pale, peripherally scalloped colloid from rapid resorption—classic Graves disease. Step 2. Panel B shows diffuse lymphoplasmacytic infiltration with lymphoid follicles effacing thyroid parenchyma—classic Hashimoto thyroiditis, driven by cell-mediated injury and anti-TPO antibodies leading to hypothyroidism.",
+      "choice_rationales": [
+        "Correct: Panel A is Graves disease (TRAb/TSI stimulating follicular hyperplasia and hyperthyroidism), while Panel B is Hashimoto thyroiditis (anti-TPO antibodies and lymphocytic destruction causing hypothyroidism).",
+        "Incorrect: This swaps the two autoimmune diseases; hyperplastic scalloped follicles belong to Graves disease, while dense lymphocytic infiltration belongs to Hashimoto thyroiditis.",
+        "Incorrect: Neither panel shows multinucleated giant-cell granulomas (De Quervain) nor dense keloid-like extrathyroidal fibrosis (Riedel).",
+        "Incorrect: Panel A shows active hyperplastic epithelium with depleted scalloped colloid (not flattened colloid-distended goiter follicles), and Panel B shows lymphocytes rather than amyloid."
+      ],
+      "condition_name": "Graves Disease vs. Hashimoto Thyroiditis Histology",
+      "condition_overview": "Graves disease features follicular hyperplasia, papillary projections, and scalloped colloid from TRAb stimulation; Hashimoto thyroiditis features dense lymphoplasmacytic infiltrates, germinal centers, and oncocytic Hürthle cells.",
+      "visual_clues": [
+        "Panel A shows crowded tall follicular epithelium projecting into pale, scalloped colloid",
+        "Panel B shows dense sheets of dark-blue lymphocytes and lymphoid aggregates replacing follicles"
+      ],
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 33
+        },
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 36
+        }
+      ],
+      "joint_panels": true
+    },
+    {
+      "question_id": "q-e12-mng-microscopic-cystic-comp",
+      "source_id": "s-973946fd238398aea98c",
+      "source_group_id": "g-973946fd238398aea98c",
+      "variant_id": "v-973946fd238398aea98c",
+      "collection": "E12",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Multinodular Goiter Histopathology",
+      "tested_concept": "Multinodular goiter shows heterogeneous colloid-distended large follicles alongside small follicles, flattened epithelium, fibrosis, hemorrhage, and cystic degeneration from recurrent hyperplasia and involution",
+      "visual_target": "Panel A variable large/small follicles with fibrosis/cystic change and Panel B colloid-rich nodules with hemorrhage",
+      "image": "assets/display/e12-ff26106e352209f1.webp",
+      "original_image": "assets/originals/683be2fc99ee5079.png",
+      "zoom_image": "assets/zoom/e12-ff26106e352209f1.webp",
+      "slide_image": "assets/display/slide-992dd168a96e7969.webp",
+      "original_filename": "Multinodular Goiter Microscopic Labeled - Histology.png + Multinodular Goiter Microscopic Inset - Histology.png",
+      "stem": "Sections from an enlarged thyroid gland are shown in Panel A and Panel B. Which pathogenetic sequence produces the histologic pattern shown?",
+      "options": [
+        "Recurrent episodes of follicular hyperplasia and involution over years",
+        "Diffuse monoclonal B-cell infiltration arising from chronic Hashimoto thyroiditis",
+        "Persistent TSH-receptor autoantibody stimulation causing uniform papillary hyperplasia",
+        "Dense IgG4-related storiform fibrosis invading into surrounding cervical strap muscles"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Both panels display classic multinodular goiter (MNG): markedly heterogeneous follicles (huge colloid-distended follicles with flattened epithelium adjacent to small follicles), stromal fibrosis, hemorrhage, and cystic degeneration. Step 2. MNG evolves from long-standing simple/diffuse goiter via repeated cycles of TSH-driven hyperplasia and involution combined with differing clonal responsiveness among follicular cells.",
+      "choice_rationales": [
+        "Correct: Recurrent cycles of hyperplasia and involution produce the classic MNG triad of variably sized colloid-rich nodules, fibrosis, and hemorrhagic/cystic degeneration.",
+        "Incorrect: Diffuse sheets of atypical lymphocytes effacing follicles describe primary thyroid lymphoma, not colloid-distended MNG.",
+        "Incorrect: Uniform diffuse hyperplasia with tall epithelium and scalloped colloid describes Graves disease rather than heterogeneous colloid-distended MNG.",
+        "Incorrect: Dense keloid-like fibrosis invading adjacent neck structures describes Riedel thyroiditis."
+      ],
+      "condition_name": "Multinodular Goiter Microscopic Pathology",
+      "condition_overview": "Multinodular goiter results from recurrent cycles of follicular hyperplasia and involution, producing colloid-rich nodules of widely varying follicle sizes accompanied by fibrosis, hemorrhage, calcification, and cystic change.",
+      "visual_clues": [
+        "Panel A highlights adjacent large colloid-distended follicles, small follicles, fibrosis, and cystic change",
+        "Panel B demonstrates heterogeneous colloid-filled follicles with focal hemorrhage and thin fibrous septa"
+      ],
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 56
+        },
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 57
+        }
+      ],
+      "joint_panels": true
+    },
+    {
+      "question_id": "q-e12-riedel-vs-normal-thyroid-comp",
+      "source_id": "s-732502497134ac283153",
+      "source_group_id": "g-732502497134ac283153",
+      "variant_id": "v-732502497134ac283153",
+      "collection": "E12",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Fibrosing Thyroiditis vs. Normal Histology",
+      "tested_concept": "Riedel thyroiditis (IgG4-related disease) replaces normal uniform thyroid follicles (Panels A–B) with dense keloid-like fibrosis, obliterative phlebitis, and extrathyroidal extension into adjacent neck structures (Panels C–D), mimicking anaplastic carcinoma clinically",
+      "visual_target": "Panels A–B normal thyroid follicles vs Panels C–D Riedel thyroiditis dense fibrosis destroying parenchyma",
+      "image": "assets/display/e12-dc9a3330c429d3ac.webp",
+      "original_image": "assets/originals/3cf53bda07bbb05a.png",
+      "zoom_image": "assets/zoom/e12-dc9a3330c429d3ac.webp",
+      "slide_image": "assets/display/slide-480b8358511e5f09.webp",
+      "original_filename": "Normal Thyroid Histology - Histology.png + Thyroid Histology Follicles - Histology.png + Riedel Thyroiditis Microscopic Panel B - Histology.png + Riedel Thyroiditis Microscopic High Power - Histology.png",
+      "stem": "Normal thyroid architecture (Panels A and B) is contrasted with a biopsy from a patient with an anterior neck mass (Panels C and D). Which diagnosis explains Panels C and D?",
+      "options": [
+        "Riedel thyroiditis (IgG4-related fibrosing thyroiditis)",
+        "Subacute granulomatous (De Quervain) thyroiditis",
+        "Diffuse toxic hyperplasia (Graves disease)",
+        "Follicular thyroid adenoma with intact fibrous capsule"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Compared with normal uniform colloid-filled follicles (Panels A–B), Panels C–D show extensive dense, hyalinized keloid-like fibrosis with chronic inflammatory cells obliterating thyroid follicles and extending beyond the capsule. Step 2. This is Riedel thyroiditis (an IgG4-related fibrosing disorder), which presents as a stony-hard, fixed neck mass that mimics anaplastic thyroid carcinoma or lymphoma clinically and requires biopsy to exclude malignancy.",
+      "choice_rationales": [
+        "Correct: Riedel thyroiditis replaces thyroid parenchyma with dense keloid-like fibrosis and obliterative phlebitis extending into extrathyroidal soft tissue, producing a rock-hard fixed mass.",
+        "Incorrect: De Quervain thyroiditis presents with a painful, tender thyroid and shows disrupted follicles with multinucleated giant-cell granulomas rather than dense keloid-like fibrosis.",
+        "Incorrect: Graves disease shows crowded hyperplastic follicles with papillary infoldings and scalloped colloid, not dense fibrotic replacement.",
+        "Incorrect: A follicular adenoma is a solitary well-circumscribed encapsulated neoplasm without destructive extrathyroidal fibrosis."
+      ],
+      "condition_name": "Riedel Thyroiditis (IgG4-Related Disease) vs. Normal Thyroid",
+      "condition_overview": "Riedel thyroiditis is a rare IgG4-related fibroinflammatory disease replacing normal thyroid follicles with dense, woody fibrosis and obliterative phlebitis that extends into surrounding neck structures, clinically mimicking malignancy.",
+      "visual_clues": [
+        "Panels A–B show normal, evenly spaced colloid-filled follicles lined by uniform cuboidal cells",
+        "Panels C–D show broad sheets of dense pink hyalinized collagen fibrosis entrapping atrophic follicles and chronic inflammatory cells"
+      ],
+      "citations": [
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 4
+        },
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 46
+        },
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 47
+        }
+      ],
+      "joint_panels": true
+    },
+    {
+      "question_id": "q-e17-normal-parathyroid-low-high-chief-oxyphil",
+      "source_id": "s-d1312f4a0dd79b63a6c8",
+      "source_group_id": "g-d1312f4a0dd79b63a6c8",
+      "variant_id": "v-d1312f4a0dd79b63a6c8",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Normal Parathyroid Histology",
+      "tested_concept": "Normal adult parathyroid contains ~50% stromal adipose tissue (Panels A–B) interspersed with small dark PTH-secreting chief cells (Panel C) and larger eosinophilic mitochondria-rich oxyphil cells (Panel D)",
+      "visual_target": "Normal parathyroid low/high power (Panels A–B), chief cells (Panel C), and oxyphil cells (Panel D)",
+      "image": "assets/display/e17-6a7fff327d404fb3.webp",
+      "original_image": "assets/originals/a130db80289a7eda.png",
+      "zoom_image": "assets/zoom/e17-6a7fff327d404fb3.webp",
+      "slide_image": "assets/display/slide-9a92043d7bba47e2.webp",
+      "original_filename": "Parathyroid Gland Low Power - Histology.png + Parathyroid Gland High Power - Histology.png + Parathyroid Chief Cells - Histology.png + Parathyroid Oxyphil Cells - Histology.png",
+      "stem": "Sections of a normal adult endocrine gland are shown at low power (Panel A), high power (Panel B), and focused cellular views (Panels C and D). Which ultrastructural organelle accounts for the characteristic cytoplasmic appearance of the cells in Panel D?",
+      "options": [
+        "Densely packed mitochondria",
+        "Stored thyroglobulin colloid droplets",
+        "Abundant cholesterol-ester lipid vacuoles",
+        "Dense neurosecretory catecholamine granules"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Panels A–B show normal adult parathyroid architecture with prominent stromal fat (~50%), Panel C shows small polygonal chief cells (the primary PTH-secreting cells), and Panel D shows larger oxyphil (oncocytic) cells with abundant granular pink cytoplasm. Step 2. Oxyphil cells appear brightly eosinophilic because their cytoplasm is packed with abundant mitochondria (and they increase in number with age).",
+      "choice_rationales": [
+        "Correct: Parathyroid oxyphil cells (Panel D) are filled with densely packed mitochondria, giving them abundant bright eosinophilic granular cytoplasm.",
+        "Incorrect: Thyroglobulin colloid is stored extracellularly in thyroid follicles, not inside parathyroid oxyphil cytoplasm.",
+        "Incorrect: Cholesterol-ester lipid droplets create pale foamy cytoplasm (as in adrenal zona fasciculata), the opposite of bright pink oxyphil cytoplasm.",
+        "Incorrect: Catecholamine secretory granules belong to adrenal medullary chromaffin cells, not parathyroid oxyphil cells."
+      ],
+      "condition_name": "Normal Parathyroid Histology (Chief Cells, Oxyphil Cells & Stromal Fat)",
+      "condition_overview": "Adult parathyroid parenchyma comprises ~50% stromal adipocytes, abundant small dark PTH-secreting chief cells, and scattered larger eosinophilic mitochondria-rich oxyphil cells.",
+      "visual_clues": [
+        "Panels A–B show abundant clear stromal fat cells partitioning normal parathyroid cords",
+        "Panel C shows small dark-staining chief cells; Panel D shows larger bright pink granular oxyphil cells"
+      ],
+      "citations": [
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 4
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 5
+        }
+      ],
+      "joint_panels": true
+    },
+    {
+      "question_id": "q-e17-hyperplasia-diffuse-vs-nodular-comp",
+      "source_id": "s-8015c71097b2aaa36df9",
+      "source_group_id": "g-8015c71097b2aaa36df9",
+      "variant_id": "v-8015c71097b2aaa36df9",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Parathyroid Hyperplasia Patterns",
+      "tested_concept": "Parathyroid hyperplasia causes multiglandular enlargement with marked reduction of stromal adipose tissue in either diffuse (Panel A) or nodular/focal (Panel B) patterns (high power Panel C), contrasting with normal fat-rich parathyroid (Panel D)",
+      "visual_target": "Panel A diffuse hyperplasia, Panel B nodular hyperplasia, Panel C hypercellular high power vs Panel D normal fat-rich gland",
+      "image": "assets/display/e17-13b4e7968fc69c36.webp",
+      "original_image": "assets/originals/a5e691f5ad021767.png",
+      "zoom_image": "assets/zoom/e17-13b4e7968fc69c36.webp",
+      "slide_image": "assets/display/slide-860daa0d47e7a5e5.webp",
+      "original_filename": "Diffuse Hyperplasia - Histology.png + Nodular Focal Hyperplasia - Histology.png + Parathyroid Hyperplasia High Power - Histology.png + Parathyroid Chief and Oxyphil Cells Circled - Histology.png",
+      "stem": "Three hypercellular endocrine biopsies (Panels A–C) are compared with normal parenchyma (Panel D). Which intraoperative finding distinguishes the process in Panels A–C from a solitary adenoma?",
+      "options": [
+        "Enlargement of multiple parathyroid glands without a compressed rim of normal tissue",
+        "A single enlarged gland surrounded by a fibrous capsule and three atrophic glands",
+        "Invasion through the capsule into adjacent skeletal muscle and perineural spaces",
+        "Preservation of >50% stromal adipose tissue across enlarged glands"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Panels A (diffuse hyperplasia), B (nodular hyperplasia), and C (high-power hypercellular chief cells) show marked parenchymal expansion with sharply reduced stromal fat compared with normal parathyroid (Panel D). Step 2. Because single-gland histology can overlap between hyperplasia and adenoma, definitive separation relies on multiglandular involvement (all four glands enlarged, lacking a compressed rim of normal parathyroid tissue).",
+      "choice_rationales": [
+        "Correct: Parathyroid hyperplasia classically involves all four glands (diffusely or nodularly) with loss of stromal fat and no compressed rim of normal residual gland.",
+        "Incorrect: A single enlarged encapsulated gland with a compressed normal rim and three suppressed/atrophic glands defines a solitary parathyroid adenoma.",
+        "Incorrect: Invasion into adjacent skeletal muscle, nerves, or vessels defines parathyroid carcinoma, not benign hyperplasia.",
+        "Incorrect: Hyperplasia expands parenchymal cells at the expense of stromal fat, sharply reducing adipose content rather than preserving >50% fat."
+      ],
+      "condition_name": "Parathyroid Hyperplasia (Diffuse & Nodular Patterns)",
+      "condition_overview": "Parathyroid hyperplasia (primary sporadic/MEN or secondary/tertiary in CKD) produces multiglandular chief-cell proliferation in diffuse or nodular patterns with marked loss of stromal fat.",
+      "visual_clues": [
+        "Panel A shows uniform diffuse parenchymal expansion effacing stromal fat",
+        "Panel B shows coalescing hypercellular nodules; Panel C shows densely packed chief cells at high power",
+        "Panel D provides normal reference architecture with abundant stromal fat and circled chief/oxyphil clusters"
+      ],
+      "citations": [
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 4
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 9
+        }
+      ],
+      "joint_panels": true
+    },
+    {
+      "question_id": "q-e17-adenoma-vs-chief-oxyphil-cell-types",
+      "source_id": "s-a913127420acaa677dcc",
+      "source_group_id": "g-a913127420acaa677dcc",
+      "variant_id": "v-a913127420acaa677dcc",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Parathyroid Adenoma Cell Subtypes",
+      "tested_concept": "Solitary parathyroid adenomas (most common cause of primary hyperparathyroidism) are encapsulated, fat-depleted neoplasms with a compressed rim of normal gland (Panel A), composed predominantly of chief cells (Panel B) or oncocytic/oxyphil cells (Panel C)",
+      "visual_target": "Panel A encapsulated adenoma with compressed normal rim; Panel B chief-cell adenoma; Panel C oxyphil-cell adenoma",
+      "image": "assets/display/e17-e4870bad12b32a0d.webp",
+      "original_image": "assets/originals/51e092d910d1f99c.png",
+      "zoom_image": "assets/zoom/e17-e4870bad12b32a0d.webp",
+      "slide_image": "assets/display/slide-7f18b079a63a3edc.webp",
+      "original_filename": "Parathyroid Adenoma Pathology 2 - Histology.png + Parathyroid Chief Cell Type - Histology.png + Parathyroid Oxyphil Cell Type - Histology.png",
+      "stem": "A resected endocrine lesion (Panel A) and its two main cellular variants (Panels B and C) are shown. Which genetic alteration is classically linked to sporadic cases of this neoplasm?",
+      "options": [
+        "Cyclin D1 (PRAD1) overexpression driven by PTH promoter rearrangement",
+        "Germline RET proto-oncogene gain-of-function mutation",
+        "BRAF V600E activating mutation causing papillary nuclear clearing",
+        "TSH-receptor activating mutation driving autonomous colloid resorption"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Panel A shows a well-circumscribed, fat-depleted solitary parathyroid adenoma compressing an adjacent rim of fat-containing normal parathyroid tissue; Panel B shows a chief-cell adenoma (most common) and Panel C shows an oxyphil-cell adenoma. Step 2. Sporadic parathyroid adenomas frequently feature cyclin D1 (CCND1/PRAD1) overexpression (often via inversion placing CCND1 under the PTH gene promoter) or somatic MEN1 inactivation.",
+      "choice_rationales": [
+        "Correct: Cyclin D1 (PRAD1) upregulation—juxtaposed to the active PTH promoter—drives clonal chief/oxyphil cell proliferation in sporadic parathyroid adenomas.",
+        "Incorrect: Germline RET mutations cause hereditary MEN2A rather than sporadic solitary parathyroid adenomas.",
+        "Incorrect: BRAF V600E is the signature molecular driver of papillary thyroid carcinoma, not parathyroid adenoma.",
+        "Incorrect: TSH-receptor mutations cause autonomous toxic thyroid nodules, not parathyroid adenomas."
+      ],
+      "condition_name": "Parathyroid Adenoma & Chief vs. Oxyphil Variants",
+      "condition_overview": "Solitary parathyroid adenoma (~85% of primary hyperparathyroidism) is a well-circumscribed, fat-depleted neoplasm compressing a normal rim, composed of chief cells (most common) or oxyphil cells, commonly driven by cyclin D1 overexpression.",
+      "visual_clues": [
+        "Panel A shows a sharp boundary between densely cellular fat-poor adenoma and compressed fat-rich normal parathyroid",
+        "Panel B shows monotonous small chief cells; Panel C shows sheets of large eosinophilic oxyphil cells"
+      ],
+      "citations": [
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 13
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 14
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 15
+        }
+      ],
+      "joint_panels": true
+    },
+    {
+      "question_id": "q-e17-carcinoma-invasion-metastasis-panel",
+      "source_id": "s-795bdaf03d966a0be63d",
+      "source_group_id": "g-795bdaf03d966a0be63d",
+      "variant_id": "v-795bdaf03d966a0be63d",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "morphology",
+      "question_type": "Parathyroid Carcinoma Diagnostic Criteria",
+      "tested_concept": "Definitive diagnosis of parathyroid carcinoma requires invasive growth (perineural invasion, skeletal muscle/adjacent organ invasion, vascular invasion) or distant metastasis (e.g., lung), often accompanied by thick fibrous bands; nuclear pleomorphism alone does not prove malignancy",
+      "visual_target": "Panel A thick fibrous bands, Panel B perineural invasion, Panel C skeletal muscle invasion, Panel D lung metastasis",
+      "image": "assets/display/e17-da8a018caea72284.webp",
+      "original_image": "assets/originals/0d9b252f41c5a71d.png",
+      "zoom_image": "assets/zoom/e17-da8a018caea72284.webp",
+      "slide_image": "assets/display/slide-196af6831a3dee2b.webp",
+      "original_filename": "Parathyroid Carcinoma Histopathology - Histology.png + Parathyroid Carcinoma Nerve Invasion - Histology.png + Parathyroid Carcinoma Skeletal Muscle Invasion - Histology.png + Parathyroid Carcinoma Lung Metastasis - Histology.png",
+      "stem": "Histologic sections from a resected endocrine tumor are shown (Panels A–D). Which finding visible here definitively establishes malignancy rather than merely suggesting it?",
+      "options": [
+        "Direct invasion of nerves, skeletal muscle, or distant metastasis to the lung",
+        "Isolated enlarged pleomorphic nuclei within an encapsulated gland",
+        "Absence of stromal adipocytes inside a solitary enlarged gland",
+        "Increased proportion of eosinophilic oxyphil cells on H&E"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Panel A shows dense broad fibrous bands traversing a trabecular parathyroid tumor, Panel B shows perineural invasion, Panel C shows direct infiltration into skeletal muscle, and Panel D shows a distant metastasis in lung parenchyma. Step 2. Because benign parathyroid adenomas can display bizarre pleomorphic nuclei ('endocrine atypia'), definitive diagnosis of parathyroid carcinoma requires unequivocal invasion (vascular, perineural, or adjacent soft tissue/thyroid/muscle) or distant metastasis.",
+      "choice_rationales": [
+        "Correct: Unequivocal invasion into adjacent structures (nerve in Panel B, skeletal muscle in Panel C), blood vessels, or distant metastasis (lung in Panel D) definitively proves parathyroid carcinoma.",
+        "Incorrect: Nuclear pleomorphism ('endocrine atypia') occurs commonly in benign parathyroid adenomas and cannot establish malignancy alone.",
+        "Incorrect: Loss of stromal fat occurs in both benign parathyroid hyperplasia and benign parathyroid adenomas.",
+        "Incorrect: Oxyphil cell predominance occurs in benign oxyphil parathyroid adenomas and does not indicate carcinoma."
+      ],
+      "condition_name": "Parathyroid Carcinoma: Definitive Invasive & Metastatic Criteria",
+      "condition_overview": "Parathyroid carcinoma (<1% of primary hyperparathyroidism; strongly linked to CDC73/parafibromin loss) causes severe hypercalcemia and is definitively diagnosed by unequivocal vascular, perineural, or adjacent tissue invasion or distant metastasis.",
+      "visual_clues": [
+        "Panel A shows thick acellular fibrous bands dividing tumor lobules",
+        "Panel B demonstrates tumor wrapping around a peripheral nerve (perineural invasion)",
+        "Panel C shows tumor infiltrating pink skeletal muscle fibers; Panel D shows metastatic tumor within lung alveoli"
+      ],
+      "citations": [
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 17
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 19
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 20
+        }
+      ],
+      "joint_panels": true
+    },
+    {
+      "question_id": "q-e17-hereditary-hptjt-men2a-men4-panel",
+      "source_id": "s-89d5d6406ee41b115be7",
+      "source_group_id": "g-89d5d6406ee41b115be7",
+      "variant_id": "v-89d5d6406ee41b115be7",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "matching",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Hereditary Hyperparathyroidism Syndromes",
+      "tested_concept": "Hereditary hyperparathyroidism syndromes include HPT-JT (CDC73/HRPT2 loss of parafibromin, cystic/atypical parathyroid tumors with high carcinoma risk and jaw ossifying fibromas, Panels A–B), MEN2A (RET mutation, Panel C), and MEN4 (CDKN1B/p27 mutation, Panel D)",
+      "visual_target": "Panels A–B HPT-JT cystic/parathyroid lesions, Panel C MEN2A parathyroid lesion, Panel D MEN4 parathyroid lesion",
+      "image": "assets/display/e17-cb08e7fe542b1f09.webp",
+      "original_image": "assets/originals/db28b9a2a788e526.png",
+      "zoom_image": "assets/zoom/e17-cb08e7fe542b1f09.webp",
+      "slide_image": "assets/display/slide-c87a7d0e1ec5cdd2.webp",
+      "original_filename": "HPT-JT Parathyroid Histology 1 - Histology.png + HPT-JT Parathyroid Histology 2 - Histology.png + MEN2A Parathyroid Lesion - Histology.png + MEN4 Parathyroid Lesion - Histology.png",
+      "stem": "Parathyroid lesions from three hereditary hyperparathyroidism syndromes are shown (Panels A–B, Panel C, and Panel D). Which syndrome-and-gene pair corresponds to the lesion in Panels A–B, which carries the highest hereditary risk of carcinoma?",
+      "options": [
+        "HPT-JT syndrome (Panels A–B); CDC73 (parafibromin) loss",
+        "MEN2A syndrome (Panel C); MEN1 (nuclear menin) mutation",
+        "MEN4 syndrome (Panel D); BRAF (serine kinase) mutation",
+        "MEN2A syndrome (Panel C); VHL (ubiquitin ligase) mutation"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Panels A–B illustrate parathyroid lesions of Hyperparathyroidism–Jaw Tumor (HPT-JT) syndrome (often cystic or atypical adenomas/carcinomas), Panel C shows MEN2A (driven by RET), and Panel D shows MEN4 (driven by CDKN1B/p27). Step 2. HPT-JT is caused by germline inactivating mutations in CDC73 (HRPT2), resulting in loss of nuclear parafibromin and conferring a markedly elevated (~15%) lifetime risk of parathyroid carcinoma alongside fibro-osseous jaw tumors.",
+      "choice_rationales": [
+        "Correct: HPT-JT (Panels A–B) stems from germline CDC73 (HRPT2) mutation with parafibromin loss and carries the highest hereditary risk of parathyroid carcinoma.",
+        "Incorrect: MEN2A (Panel C) is caused by activating RET proto-oncogene mutations (not MEN1) and causes medullary thyroid carcinoma, pheochromocytoma, and benign parathyroid hyperplasia/adenoma.",
+        "Incorrect: MEN4 (Panel D) is caused by germline CDKN1B (p27) mutations (mimicking MEN1), not BRAF mutations.",
+        "Incorrect: VHL mutations cause von Hippel–Lindau disease (hemangioblastomas, RCC, pheochromocytoma), not MEN2A."
+      ],
+      "condition_name": "Hereditary Hyperparathyroidism (HPT-JT, MEN2A, MEN4)",
+      "condition_overview": "Germline parathyroid syndromes include MEN1 (MEN1/menin), MEN2A (RET), MEN4 (CDKN1B/p27), and HPT-JT (CDC73/parafibromin), with HPT-JT carrying the highest risk of parathyroid carcinoma.",
+      "visual_clues": [
+        "Panels A–B show HPT-JT parathyroid pathology (cystic/cellular lesions associated with CDC73 loss)",
+        "Panel C shows MEN2A (RET-associated) parathyroid proliferation; Panel D shows MEN4 (CDKN1B-associated) parathyroid lesion"
+      ],
+      "citations": [
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 31
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 34
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 37
+        }
+      ],
+      "joint_panels": true
+    },
+    {
+      "question_id": "q-e18-ptc-histology-panels-nuclear",
+      "source_id": "s-e7ca079587c212d67da4",
+      "source_group_id": "g-e7ca079587c212d67da4",
+      "variant_id": "v-e7ca079587c212d67da4",
+      "collection": "E18",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Thyroid Carcinoma Histopathology",
+      "tested_concept": "Papillary thyroid carcinoma (most common thyroid malignancy) is diagnosed primarily by characteristic nuclear features (enlarged overlapping optically clear 'Orphan Annie eye' nuclei, longitudinal nuclear grooves, intranuclear pseudoinclusions) alongside branching papillae and psammoma bodies",
+      "visual_target": "Papillary thyroid carcinoma multi-panel histology showing papillae, optically clear nuclei, grooves, and psammoma bodies",
+      "image": "assets/display/e18-a9c8d4f1f006cae3.webp",
+      "original_image": "assets/originals/0568b79ae79fc40e.png",
+      "zoom_image": "assets/zoom/e18-a9c8d4f1f006cae3.webp",
+      "slide_image": "assets/display/slide-b2257050f3cd3eea.webp",
+      "original_filename": "Papillary Thyroid Carcinoma Histology Panels - Histology.png",
+      "stem": "Low- and high-power histologic panels from a solitary thyroid nodule are shown. Which finding visible here is the primary diagnostic criterion for this malignancy?",
+      "options": [
+        "Optically clear overlapping nuclei with longitudinal grooves and intranuclear pseudoinclusions",
+        "Capsular or vascular invasion through a thick fibrous capsule on surgical resection",
+        "Extracellular Congo red-positive amyloid deposits between nests of neuroendocrine cells",
+        "Sheets of pleomorphic spindle and giant cells with extensive coagulative necrosis"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The histologic panels display classic papillary thyroid carcinoma (PTC): branching fibrovascular papillae, concentric calcified psammoma bodies, and enlarged, overlapping, optically clear ('Orphan Annie eye') nuclei with grooves and intranuclear pseudoinclusions. Step 2. Because PTC is defined by its nuclear cytology (rather than capsular invasion), it can be reliably diagnosed on fine-needle aspiration (FNA) and even in the follicular variant lacking true papillae.",
+      "choice_rationales": [
+        "Correct: PTC is diagnosed primarily by its distinctive nuclear features (optically clear chromatin, overlapping nuclei, grooves, and intranuclear pseudoinclusions), making FNA highly effective.",
+        "Incorrect: Capsular or vascular invasion on excised tissue is required to distinguish follicular thyroid carcinoma from follicular adenoma, whereas PTC is defined by nuclear features.",
+        "Incorrect: Extracellular amyloid derived from calcitonin characterizes medullary thyroid carcinoma (MTC), not PTC.",
+        "Incorrect: Pleomorphic giant/spindle cells with necrosis characterize undifferentiated anaplastic thyroid carcinoma (ATC)."
+      ],
+      "condition_name": "Papillary Thyroid Carcinoma (PTC) Nuclear & Architectural Features",
+      "condition_overview": "PTC (~85% of thyroid cancers; linked to ionizing radiation and BRAF V600E/RET rearrangements) spreads lymphatically and is diagnosed by Orphan Annie eye optically clear nuclei, grooves, pseudoinclusions, papillae, and psammoma bodies.",
+      "visual_clues": [
+        "Branching papillae with fibrovascular cores and concentric purple calcified psammoma bodies",
+        "Enlarged, crowded, optically clear ('Orphan Annie eye') nuclei with grooves and pseudoinclusions"
+      ],
+      "citations": [
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "question_id": "q-e18-primary-thyroid-lymphoma-histology",
+      "source_id": "s-548a7d06b8b279c96ae3",
+      "source_group_id": "g-548a7d06b8b279c96ae3",
+      "variant_id": "v-548a7d06b8b279c96ae3",
+      "collection": "E18",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Thyroid Hematolymphoid Pathology",
+      "tested_concept": "Primary thyroid lymphoma (usually B-cell, MALT or DLBCL) shows diffuse sheets of atypical lymphoid cells effacing thyroid follicles and arises predominantly in patients with long-standing Hashimoto thyroiditis",
+      "visual_target": "Diffuse sheets of monotonous lymphoid cells infiltrating and effacing thyroid follicles",
+      "image": "assets/display/e18-6e47476e95ffc531.webp",
+      "original_image": "assets/originals/04205687f31babbc.png",
+      "zoom_image": "assets/zoom/e18-6e47476e95ffc531.webp",
+      "slide_image": "assets/display/slide-83873b0e1dee3ca6.webp",
+      "original_filename": "Primary Thyroid Lymphoma Lymphocytic Infiltration - Histology.png",
+      "stem": "A biopsy from a rapidly enlarging thyroid mass in a 66-year-old woman is shown. Which preexisting thyroid disorder is the strongest risk factor for this neoplasm?",
+      "options": [
+        "Hashimoto thyroiditis (chronic lymphocytic thyroiditis)",
+        "Graves disease treated with methimazole",
+        "Sporadic multinodular colloid goiter",
+        "Subacute granulomatous (De Quervain) thyroiditis"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The biopsy shows dense, diffuse sheets of atypical lymphoid cells completely effacing native thyroid follicles, diagnostic of primary thyroid lymphoma (typically extranodal marginal zone/MALT lymphoma or diffuse large B-cell lymphoma). Step 2. Chronic antigenic stimulation in long-standing Hashimoto thyroiditis is the major predisposing risk factor for primary thyroid B-cell lymphoma.",
+      "choice_rationales": [
+        "Correct: Long-standing Hashimoto thyroiditis creates chronic lymphoid proliferation and germinal centers in the thyroid, dramatically raising the risk of primary thyroid B-cell lymphoma.",
+        "Incorrect: Graves disease causes follicular hyperplasia rather than chronic destructive lymphocytic follicles that transform into MALT/DLBCL lymphoma.",
+        "Incorrect: Multinodular colloid goiter reflects recurrent hyperplasia/involution and is not the classic precursor to primary thyroid lymphoma.",
+        "Incorrect: De Quervain thyroiditis is a self-limited post-viral granulomatous thyroiditis rather than a risk factor for thyroid lymphoma."
+      ],
+      "condition_name": "Primary Thyroid Lymphoma",
+      "condition_overview": "Primary thyroid lymphoma (usually MALT or DLBCL) presents as a rapidly enlarging thyroid mass with compressive symptoms, shows diffuse sheets of lymphoid cells effacing follicles, and arises strongly on a background of Hashimoto thyroiditis.",
+      "visual_clues": [
+        "Dense, monotonous sheets of dark-blue lymphoid cells obliterating normal thyroid follicular architecture",
+        "Rapidly enlarging neck mass on a background of chronic autoimmune hypothyroidism"
+      ],
+      "citations": [
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 17
         }
       ]
     }

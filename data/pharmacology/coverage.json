@@ -27,7 +27,7 @@
       "gaps": [
         "Strictly excluded Not Required topics: ACTH vial cost, recombinant vs. urinary gonadotropin origin, and granular IVF day-by-day protocols."
       ],
-      "basis": "E6 RLS (33p), E6 Transcripts 1–2, E6 Obsidian Detailed Notes, and reviewed PNGs."
+      "basis": "29 schema-v2 Pharmacology items covering every named drug in Dr. Powers's E6 RLS/slides (including felypressin, somatropin/somatrem, lanreotide, urinary/recombinant gonadotropins, all GnRH superagonists & -relix antagonists)."
     },
     "EX.4": {
       "status": "Reviewed and integrated (pharmacology RxBrick practice questions)",
@@ -63,7 +63,7 @@
       "gaps": [
         "Add cross-lecture E10+E12+E15 thyroid storm/pregnancy/orbitopathy synthesis items"
       ],
-      "basis": "15 schema-v2 Pharmacology items (2 visuals + 13 text) grounded in E15 RLS, Slides, and Transcript."
+      "basis": "23 schema-v2 Pharmacology items (+3 E15 Clinical Case items = 26) covering every named drug in Dr. Powers's E15 RLS/slides (including carbimazole, amiodarone, CYP3A4 inducers, GI absorption blockers, TBG modifiers, hydrocortisone/dexamethasone/Lugol)."
     },
     "E19": {
       "status": "Reviewed and integrated (Quiz 2)",
@@ -73,7 +73,7 @@
       "gaps": [
         "Add cross-lecture E14+E17+E19 bone remodeling & osteoporosis drug-selection synthesis items"
       ],
-      "basis": "12 schema-v2 Pharmacology items (3 visuals + 9 text) grounded in E19 RLS, Slides, and Transcript."
+      "basis": "17 schema-v2 Pharmacology items covering every named drug in Dr. Powers's E19 RLS/slides (including pamidronate, tamoxifen, sirolimus ONJ risk, and vitamin D mineralization)."
     },
     "E23": {
       "status": "Reviewed and integrated (Quiz 2)",
@@ -84,6 +84,14 @@
       ],
       "gaps": [],
       "basis": "3 text vignettes from the E23 case session slides."
+    },
+    "E21": {
+      "status": "Reviewed and integrated (Quiz 2)",
+      "tested_summary": [
+        "Weight-promoting medications, orlistat (pancreatic lipase), naltrexone-bupropion (POMC synergy & contraindications), phentermine-topiramate (carbonic anhydrase & cleft palate), and incretin/MC4R agents (semaglutide, tirzepatide, orforglipron, setmelanotide)"
+      ],
+      "gaps": [],
+      "basis": "5 schema-v2 Pharmacology items grounded in E21 Obesity Medicine RLS."
     }
   }
 }

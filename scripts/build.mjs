@@ -5,7 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import {promisify} from 'node:util';
 
-import {inferExamBlock} from '../bank-config.js';
+import {EXAM_SCOPES, matchesExamScope} from '../bank-config.js';
 
 const root = path.resolve(import.meta.dirname, '..');
 const out = path.resolve(process.env.DIST_DIR || path.join(root, 'dist'));
@@ -60,11 +60,7 @@ async function writeImage({input, output, convert}, staging) {
 }
 
 const data = new Map();
-const byScope = {
-    quiz1: {total: 0},
-    quiz2: {total: 0},
-    all: {total: 0},
-};
+const byScope = Object.fromEntries(EXAM_SCOPES.map(sc => [sc.id, {total: 0}]));
 for (const folder of ['data', ...fs.readdirSync(path.join(root, 'data'), {withFileTypes: true})
     .filter(entry => entry.isDirectory()).map(entry => `data/${entry.name}`).sort()]) {
     for (const name of dataNames) {
@@ -77,14 +73,11 @@ for (const folder of ['data', ...fs.readdirSync(path.join(root, 'data'), {withFi
             const sec = folder.startsWith('data/') ? folder.slice(5) : null;
             if (sec && sectionIds.includes(sec)) {
                 const qs = Array.isArray(raw.questions) ? raw.questions : [];
-                const q1 = qs.filter(q => inferExamBlock(q) === 'quiz1').length;
-                const q2 = qs.length - q1;
-                byScope.quiz1[sec] = q1;
-                byScope.quiz2[sec] = q2;
-                byScope.all[sec] = qs.length;
-                byScope.quiz1.total += q1;
-                byScope.quiz2.total += q2;
-                byScope.all.total += qs.length;
+                for (const sc of EXAM_SCOPES) {
+                    const n = sc.id === 'all' ? qs.length : qs.filter(q => matchesExamScope(q, sc.id)).length;
+                    byScope[sc.id][sec] = n;
+                    byScope[sc.id].total += n;
+                }
             }
         }
         const published = JSON.parse(JSON.stringify(raw, (_key, value) => typeof value === 'string' ? publishPath(value) : value));

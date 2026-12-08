@@ -3740,6 +3740,790 @@
           "source": "E23 slides, p. 25"
         }
       ]
+    },
+    {
+      "question_id": "q-e6-felypressin-v1-selectivity",
+      "source_group_id": "g-aec9aa0cfb9d9fe7d331",
+      "collection": "E6",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Posterior Pituitary Pharmacology",
+      "tested_concept": "Felypressin (Phe at position 3, Lys at position 8) is a V₁-selective vasopressin analog with >100-fold selectivity for vasoconstriction over V₂ antidiuresis, contrasting with V₂-selective desmopressin",
+      "stem": "Amino acid substitutions in vasopressin shift its V₁ versus V₂ receptor selectivity. Which vasopressin analog displays over 100-fold selectivity for V₁-mediated vasoconstriction relative to V₂-mediated antidiuresis?",
+      "options": [
+        "Felypressin",
+        "Desmopressin",
+        "Arginine vasopressin",
+        "Tolvaptan"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Replacing amino acids at positions 3 (Phe) and 8 (Lys) of vasopressin creates felypressin, which preferentially activates vascular V₁ receptors (>100-fold V₁/V₂ ratio) to produce vasoconstriction with minimal antidiuretic activity. Step 2. By contrast, desmopressin selectively activates renal V₂ receptors, native arginine vasopressin activates V₁ and V₂ equally, and tolvaptan antagonizes V₂ receptors.",
+      "choice_rationales": [
+        "Correct: Felypressin carries Phe3 and Lys8 substitutions that confer >100-fold V₁ vasoconstrictor selectivity over V₂ antidiuretic activity.",
+        "Incorrect: Desmopressin (DDAVP) is modified with a D-arginine at position 8 to confer strong V₂ antidiuretic selectivity with minimal V₁ vasoconstriction.",
+        "Incorrect: Native arginine vasopressin activates V₁ vasoconstrictor and V₂ antidiuretic receptors equally rather than showing V₁ selectivity.",
+        "Incorrect: Tolvaptan is an oral selective V₂ receptor antagonist used for hyponatremia rather than a V₁ receptor agonist."
+      ],
+      "condition_name": "Vasopressin Analog Receptor Selectivity (Felypressin)",
+      "condition_overview": "Vasopressin activates V₁ and V₂ equally; desmopressin is V₂-selective (antidiuresis, pro-coagulant); felypressin (Phe3, Lys8) is >100-fold V₁-selective (vasoconstriction).",
+      "citations": [
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "question_id": "q-e6-somatropin-somatrem-pk-epiphyses",
+      "source_group_id": "g-ae14818466b2a6a4c16f",
+      "collection": "E6",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Growth Hormone Pharmacology",
+      "tested_concept": "Recombinant human GH preparations (somatropin and somatrem) have a 30-minute circulating half-life, are injected subcutaneously for slow absorption (~12 hours of active levels), and stimulate linear growth only while epiphyseal growth plates remain open",
+      "stem": "A 12-year-old child with isolated growth hormone deficiency is started on subcutaneous somatropin (or somatrem). Why does a single subcutaneous injection provide roughly 12 hours of active drug levels despite a 30-minute circulating half-life, and when is therapy effective for linear height?",
+      "options": [
+        "Slow subcutaneous absorption; effective while epiphyseal growth plates remain open",
+        "Tight hepatic albumin binding; effective even after epiphyseal closure",
+        "Renal tubular reabsorption; effective regardless of epiphyseal fusion",
+        "Direct pituitary storage; effective primarily in Laron GH-receptor deficiency"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Recombinant human GH (somatropin, somatrem) has a circulating half-life of only ~30 minutes, so subcutaneous administration is used because slow absorption from tissue sustains active blood levels for ~12 hours. Step 2. Linear skeletal growth requires IGF-1 action on open epiphyseal growth plates; once epiphyses fuse, GH cannot increase linear height.",
+      "choice_rationales": [
+        "Correct: Somatropin and somatrem rely on slow subcutaneous absorption to maintain active levels for ~12 hours and promote linear growth only before epiphyseal plate closure.",
+        "Incorrect: Recombinant GH does not rely on tight albumin binding for its 12-hour profile, and linear growth cannot occur after epiphyseal closure.",
+        "Incorrect: Subcutaneous depot absorption—not renal tubular reabsorption—extends duration, and fused epiphyses cannot elongate.",
+        "Incorrect: Laron syndrome involves defective GH receptors, so somatropin/somatrem fails and recombinant IGF-1 (mecasermin) is required instead."
+      ],
+      "condition_name": "Recombinant Human Growth Hormone (Somatropin, Somatrem)",
+      "condition_overview": "Somatropin and somatrem are recombinant human GH preparations (30-min plasma half-life; slow subcutaneous absorption gives ~12-hr active levels) that stimulate IGF-1-dependent linear growth while growth plates remain open.",
+      "citations": [
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "question_id": "q-e6-lanreotide-somatostatin-analog",
+      "source_group_id": "g-c6183860b06e3a24d46a",
+      "collection": "E6",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Somatostatin Analog Pharmacology",
+      "tested_concept": "Lanreotide is a long-acting somatostatin receptor agonist similar to octreotide that suppresses GH and neuroendocrine hormone secretion in acromegaly and carcinoid syndrome",
+      "stem": "A patient with a GH-secreting pituitary adenoma requires long-acting medical suppression of pituitary GH release using a peptide that mimics endogenous somatostatin. Which agent shares this somatostatin-agonist mechanism with octreotide?",
+      "options": [
+        "Lanreotide",
+        "Pegvisomant",
+        "Mecasermin",
+        "Cabergoline"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Endogenous somatostatin inhibits pituitary GH secretion and gut neuroendocrine peptides via GPCR signaling, but its ultra-short half-life limits clinical use. Step 2. Lanreotide, like octreotide, is a long-acting somatostatin receptor agonist that suppresses pituitary GH secretion in acromegaly as well as hormone release in carcinoid tumors.",
+      "choice_rationales": [
+        "Correct: Lanreotide is a long-acting somatostatin analog with a mechanism and clinical profile similar to octreotide, activating somatostatin receptors to suppress GH release.",
+        "Incorrect: Pegvisomant is a peripheral GH receptor antagonist that blocks IGF-1 production without activating somatostatin receptors or lowering pituitary GH release.",
+        "Incorrect: Mecasermin is recombinant IGF-1 used to replace IGF-1 in Laron syndrome (GH resistance), not to suppress GH excess.",
+        "Incorrect: Cabergoline is a dopamine D₂ receptor agonist whose primary use is prolactinomas (helping acromegaly only when tumors co-secrete prolactin), not a somatostatin agonist."
+      ],
+      "condition_name": "Somatostatin Analogs (Octreotide & Lanreotide)",
+      "condition_overview": "Lanreotide and octreotide are long-acting somatostatin receptor agonists that inhibit GH secretion in acromegaly and suppress hormone release in carcinoid, WDHA, and insulin-secreting states.",
+      "citations": [
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "question_id": "q-e6-gonadotropin-preparations-hmg-follitropin-lutropin",
+      "source_group_id": "g-8ee8b4d8dbd0d145a4f3",
+      "collection": "E6",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "matching",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Gonadotropin Preparations",
+      "tested_concept": "Gonadotropin preparations include urinary hMG (1:1 FSH/LH from postmenopausal urine), urinary urofollitropin (purified FSH), recombinant follitropin alfa/beta (human FSH), recombinant lutropin beta (human LH), and recombinant choriogonadotropin (human hCG)",
+      "stem": "A reproductive endocrinologist compares urinary and recombinant gonadotropin preparations for ovulation induction. Which pairing accurately matches each preparation to its source and primary gonadotropin activity?",
+      "options": [
+        "hMG: postmenopausal urine 1:1 FSH/LH; urofollitropin: urinary FSH; follitropin: recombinant FSH; lutropin/choriogonadotropin: recombinant LH/hCG",
+        "hMG: recombinant FSH; urofollitropin: pregnant urine hCG; follitropin: urinary LH; lutropin/choriogonadotropin: hypothalamic GnRH analogs",
+        "hMG: pregnant urine pure hCG; urofollitropin: recombinant LH; follitropin: postmenopausal urine 1:1 FSH/LH; lutropin: dopamine agonist",
+        "hMG: pituitary extract GH; urofollitropin: synthetic vasopressin; follitropin: recombinant IGF-1; choriogonadotropin: GnRH antagonist"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Postmenopausal women lack ovarian negative feedback and excrete high urinary FSH and LH, providing the source for hMG (1:1 FSH/LH mix used for FSH effects) and purified urinary FSH (urofollitropin). Step 2. Recombinant DNA technology produces pure human FSH (follitropin alfa and beta), human LH (lutropin beta), and human hCG (choriogonadotropin) to stimulate follicular growth and trigger ovulation.",
+      "choice_rationales": [
+        "Correct: hMG is a 1:1 urinary FSH/LH mixture from postmenopausal women, urofollitropin is purified urinary FSH, follitropin alfa/beta is recombinant FSH, and lutropin beta/choriogonadotropin are recombinant LH and hCG.",
+        "Incorrect: hMG is derived from postmenopausal urine rather than recombinant DNA, and lutropin/choriogonadotropin are recombinant glycoprotein hormones rather than GnRH analogs.",
+        "Incorrect: Pregnant urine is the source of urinary hCG (pure LH bioactivity), not hMG, and lutropin is recombinant LH rather than a dopamine agonist.",
+        "Incorrect: None of these gonadotropin preparations are GH, vasopressin, IGF-1, or GnRH antagonists; all act on gonadal FSH or LH/hCG GPCRs."
+      ],
+      "condition_name": "Urinary and Recombinant Gonadotropin Preparations",
+      "condition_overview": "Urinary preparations: hMG (1:1 FSH/LH from postmenopausal urine), urofollitropin (purified urinary FSH), and urinary hCG (pregnant urine, pure LH activity). Recombinant preparations: follitropin alfa/beta (FSH), lutropin beta (LH), and choriogonadotropin (hCG).",
+      "citations": [
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "question_id": "q-e6-gnrh-superagonists-class-members",
+      "source_group_id": "g-e2f035e9d72baed90cbe",
+      "collection": "E6",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "GnRH Superagonist Pharmacology",
+      "tested_concept": "GnRH superagonist analogs (leuprolide, goserelin, nafarelin, histrelin, triptorelin) provide continuous GnRH receptor stimulation that initially flares LH/FSH/sex steroids before desensitizing gonadotropes to induce chemical castration",
+      "stem": "Goserelin, nafarelin, histrelin, and triptorelin belong to the same pharmacologic class as leuprolide. How do these agents suppress sex steroid production in prostate cancer, endometriosis, and central precocious puberty?",
+      "options": [
+        "Continuous GnRH receptor agonism causes an initial hormone flare followed by pituitary receptor desensitization",
+        "Competitive GnRH receptor antagonism immediately lowers LH and FSH without any initial hormone surge",
+        "Direct inhibition of adrenal CYP17A1 blocks synthesis of testosterone and androstenedione",
+        "Selective D₂ receptor stimulation suppresses pituitary gonadotrope transcription without changing LH"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Goserelin, nafarelin, histrelin, triptorelin, and leuprolide are long-acting GnRH superagonists (`-relin` / leuprolide) that replace pulsatile endogenous GnRH with continuous receptor stimulation. Step 2. Continuous agonism initially triggers a transient LH/FSH and sex-steroid flare, then downregulates/desensitizes pituitary GnRH receptors to achieve chemical castration.",
+      "choice_rationales": [
+        "Correct: Goserelin, nafarelin, histrelin, and triptorelin are GnRH superagonists that desensitize pituitary GnRH receptors after an initial LH/sex-steroid flare.",
+        "Incorrect: Immediate LH suppression without a flare is the mechanism of `-relix` GnRH antagonists (ganirelix, cetrorelix, abarelix, degarelix), not `-relin` superagonists.",
+        "Incorrect: Direct CYP17A1 inhibition is the mechanism of abiraterone in castration-resistant prostate cancer, not GnRH superagonists.",
+        "Incorrect: Dopamine D₂ agonists (cabergoline, bromocriptine) inhibit lactotropes rather than desensitizing GnRH receptors on gonadotropes."
+      ],
+      "condition_name": "GnRH Superagonist Analogs (Goserelin, Nafarelin, Histrelin, Triptorelin)",
+      "condition_overview": "Leuprolide, goserelin, nafarelin, histrelin, and triptorelin are GnRH superagonists whose continuous receptor activation causes an initial LH/FSH flare followed by receptor desensitization and chemical castration.",
+      "citations": [
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 20
+        },
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "question_id": "q-e6-gnrh-antagonists-relix-members",
+      "source_group_id": "g-e1f48b524f0d6cb79fea",
+      "collection": "E6",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "GnRH Antagonist Pharmacology",
+      "tested_concept": "GnRH receptor antagonists (ganirelix, cetrorelix, abarelix, degarelix) competitively block pituitary GnRH receptors with zero LH/FSH releasing activity, producing faster chemical castration and preventing premature LH surges in IVF without a hormone flare",
+      "stem": "Ganirelix, cetrorelix, and abarelix share the `-relix` suffix and pharmacologic class with degarelix. What mechanistic advantage distinguishes these agents from GnRH superagonists when inducing chemical castration or preventing premature ovulation in IVF?",
+      "options": [
+        "Competitive GnRH receptor blockade lowers LH and FSH immediately without an initial hormone surge",
+        "Pulsatile GnRH receptor stimulation restores physiological follicular maturation without desensitization",
+        "Irreversible inhibition of testicular 5α-reductase lowers dihydrotestosterone without changing LH",
+        "Direct stimulation of ovarian FSH receptors recruits multiple follicles with minimal risk of hyperstimulation"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Ganirelix, cetrorelix, abarelix, and degarelix are potent, long-acting competitive GnRH receptor antagonists with no intrinsic LH- or FSH-releasing activity. Step 2. Because they block the receptor immediately, they avoid the initial testosterone or estradiol flare seen with GnRH superagonists and achieve faster suppression for prostate cancer or IVF.",
+      "choice_rationales": [
+        "Correct: Ganirelix, cetrorelix, abarelix, and degarelix competitively antagonize pituitary GnRH receptors, suppressing LH/FSH rapidly without an initial hormone flare.",
+        "Incorrect: Pulsatile GnRH stimulation describes native gonadorelin given via infusion pump to treat hypothalamic infertility, not `-relix` antagonists.",
+        "Incorrect: `-relix` drugs act on pituitary GnRH receptors to block LH/FSH release rather than inhibiting peripheral 5α-reductase.",
+        "Incorrect: Direct FSH receptor stimulation is the action of follitropin or hMG; `-relix` antagonists block endogenous LH surges during IVF."
+      ],
+      "condition_name": "GnRH Receptor Antagonists (Ganirelix, Cetrorelix, Abarelix, Degarelix)",
+      "condition_overview": "Ganirelix, cetrorelix, abarelix, and degarelix are competitive GnRH antagonists that rapidly suppress LH and FSH with no initial sex-steroid flare.",
+      "citations": [
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 22
+        }
+      ]
+    },
+    {
+      "question_id": "q-e15-carbimazole-thioamide-class",
+      "source_group_id": "g-7f3cf7267865306b8cfc",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Antithyroid Drug Pharmacology",
+      "tested_concept": "Carbimazole is a thioamide antithyroid drug (alongside methimazole and PTU) that inhibits thyroid peroxidase (TPO) and has a 3–4 week onset while preformed colloid thyroglobulin stores deplete",
+      "stem": "Carbimazole is classified in the same antithyroid drug group as methimazole and propylthiouracil. What enzymatic step does carbimazole inhibit to reduce thyroid hormone synthesis?",
+      "options": [
+        "Thyroid peroxidase-mediated iodide oxidation and organification",
+        "Sodium-iodide symporter uptake across the basolateral membrane",
+        "Peripheral 5'-deiodinase conversion of T₄ to active T₃",
+        "TSH receptor binding by circulating Graves autoantibodies"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Methimazole, propylthiouracil (PTU), and carbimazole are the three thioamide antithyroid drugs, though carbimazole is rarely used clinically today. Step 2. Like other thioamides, carbimazole inhibits thyroid peroxidase (blocking iodide organification and iodotyrosine coupling) and requires 3–4 weeks for full clinical effect as preformed colloid hormone stores deplete.",
+      "choice_rationales": [
+        "Correct: Carbimazole is a thioamide that inhibits thyroid peroxidase, blocking new thyroid hormone synthesis inside thyroid follicles.",
+        "Incorrect: Thioamides do not block the basolateral sodium-iodide symporter (NIS); perchlorate or saturating iodide targets uptake/release rather than TPO organification.",
+        "Incorrect: Among thioamides, PTU—not carbimazole or methimazole—additionally inhibits peripheral 5'-deiodinase (D1).",
+        "Incorrect: Carbimazole blocks intracellular thyroid peroxidase rather than directly neutralizing TSH-receptor antibodies."
+      ],
+      "condition_name": "Thioamide Antithyroid Drugs (Carbimazole)",
+      "condition_overview": "Carbimazole is a thioamide alongside methimazole and PTU that inhibits thyroid peroxidase (TPO) with a 3–4 week clinical onset while preformed thyroglobulin stores empty.",
+      "citations": [
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "question_id": "q-e15-amiodarone-thyroid-effects",
+      "source_group_id": "g-91e4184213591e610145",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Drug-Induced Thyroid Dysfunction",
+      "tested_concept": "Amiodarone contains a heavy iodine load and inhibits peripheral 5'-deiodinase conversion of T₄ to T₃, capable of producing either hypothyroidism or hyperthyroidism",
+      "stem": "A patient treated for refractory arrhythmia with amiodarone develops abnormal thyroid function tests. Which pharmacologic properties of amiodarone disrupt thyroid hormone homeostasis?",
+      "options": [
+        "Inhibition of peripheral T₄-to-T₃ deiodination alongside a high iodine load causing hypo- or hyperthyroidism",
+        "Irreversible destruction of thyroid follicular cells via β-particle radiation emission",
+        "Selective TRβ receptor agonism that lowers hepatic lipids without altering thyroid hormone synthesis",
+        "Competitive blockade of pituitary TSH receptors preventing endogenous thyroid stimulation"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Amiodarone is a heavily iodinated antiarrhythmic that inhibits peripheral 5'-deiodinase conversion of T₄ to active T₃ (raising serum T₄ and lowering T₃). Step 2. Depending on baseline thyroid status and gland response to its large iodine load or direct follicular injury, amiodarone can precipitate either hypothyroidism or hyperthyroidism.",
+      "choice_rationales": [
+        "Correct: Amiodarone inhibits peripheral T₄-to-T₃ deiodination and delivers a massive iodine load that can trigger either hypothyroidism or hyperthyroidism.",
+        "Incorrect: Follicular ablation via β-particle emission is the mechanism of radioactive iodine (¹³¹I), not amiodarone.",
+        "Incorrect: Selective TRβ agonism is the mechanism of resmetirom (for MASH), not amiodarone.",
+        "Incorrect: Amiodarone does not act as a competitive pituitary TSH receptor antagonist."
+      ],
+      "condition_name": "Amiodarone Effects on Thyroid Function",
+      "condition_overview": "Amiodarone inhibits peripheral 5'-deiodinase (T₄ → T₃) and carries a high iodine content that can induce either hypothyroidism or hyperthyroidism.",
+      "citations": [
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 10
+        },
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "question_id": "q-e15-cyp3a4-inducers-phenytoin-rifampin",
+      "source_group_id": "g-fa750e7a6a844ddb57f9",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Levothyroxine Drug Interactions",
+      "tested_concept": "Hepatic CYP3A4 inducers—phenytoin, rifampin, and carbamazepine—accelerate hepatic metabolism of levothyroxine (T₄), raising TSH and requiring higher T₄ doses in hypothyroid patients lacking endogenous HPT buffering",
+      "stem": "A hypothyroid patient well controlled on oral levothyroxine starts phenytoin for seizures (or rifampin for tuberculosis) and develops a rising serum TSH. By what mechanism do phenytoin and rifampin lower circulating T₄ levels?",
+      "options": [
+        "Induction of hepatic CYP3A4 enzymes that accelerate T₄ metabolic clearance",
+        "Chelation of levothyroxine in the gut lumen preventing intestinal absorption",
+        "Direct inhibition of thyroid peroxidase blocking endogenous hormone synthesis",
+        "Stimulation of hepatic TBG synthesis lowering free hormone without increasing clearance"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Patients on exogenous levothyroxine lack endogenous hypothalamic–pituitary–thyroid buffering, so drugs that speed T₄ elimination rapidly cause biochemical hypothyroidism (rising TSH). Step 2. Phenytoin and rifampin (like carbamazepine) induce hepatic CYP3A4 enzymes, accelerating T₄ metabolism and necessitating an upward levothyroxine dose adjustment.",
+      "choice_rationales": [
+        "Correct: Phenytoin and rifampin induce hepatic CYP3A4, speeding hepatic T₄ clearance and raising TSH in patients reliant on fixed exogenous levothyroxine.",
+        "Incorrect: Gut-lumen binding that blocks GI T₄ absorption is caused by aluminum antacids, cholestyramine, sucralfate, iron, and calcium—not phenytoin or rifampin.",
+        "Incorrect: Thyroid peroxidase inhibition is the mechanism of thioamides (methimazole, PTU), and this patient is already dependent on exogenous levothyroxine.",
+        "Incorrect: Estrogens (not phenytoin or rifampin) raise hepatic TBG synthesis; phenytoin actually decreases TBG binding while accelerating hepatic T₄ metabolism."
+      ],
+      "condition_name": "Hepatic Enzyme Inducers & Levothyroxine (Phenytoin, Rifampin)",
+      "condition_overview": "CYP3A4 inducers including phenytoin, rifampin, and carbamazepine accelerate hepatic metabolism of T₄, increasing levothyroxine dose requirements in hypothyroid patients.",
+      "citations": [
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "question_id": "q-e15-t4-gi-absorption-blockers",
+      "source_group_id": "g-9991196f79173e46ae20",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Levothyroxine Absorption Interactions",
+      "tested_concept": "Cholestyramine (bile acid sequestrants), sucralfate, iron supplements, calcium carbonate, and aluminum antacids impair GI absorption of oral levothyroxine and must be separated from T₄ dosing",
+      "stem": "A hypothyroid patient takes oral levothyroxine each morning together with cholestyramine, sucralfate, iron, and calcium carbonate, resulting in persistently elevated TSH despite full dosing. How do these agents interfere with levothyroxine therapy?",
+      "options": [
+        "Bind or sequester levothyroxine in the GI tract and impair its intestinal absorption",
+        "Inhibit peripheral 5'-deiodinase (D1/D2) and block conversion of T₄ to active T₃",
+        "Induce hepatic CYP3A4 enzymes to accelerate biliary excretion of T₄",
+        "Block pituitary TRβ receptors and prevent TSH suppression by normal T₄ levels"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Oral levothyroxine has variable GI absorption and should be taken on an empty stomach separated from interfering cations and binding resins. Step 2. Bile acid sequestrants (cholestyramine), sucralfate, iron supplements, calcium carbonate, and aluminum-containing antacids directly impair intestinal T₄ absorption, causing undertreatment and elevated TSH.",
+      "choice_rationales": [
+        "Correct: Cholestyramine, sucralfate, iron, calcium carbonate, and aluminum antacids bind or impede levothyroxine in the gut lumen, reducing intestinal absorption.",
+        "Incorrect: Peripheral 5'-deiodinase inhibition is mediated by PTU, propranolol, corticosteroids, ipodate, and amiodarone—not GI-binding agents.",
+        "Incorrect: Hepatic CYP3A4 induction is the mechanism of carbamazepine, phenytoin, and rifampin rather than cholestyramine or iron.",
+        "Incorrect: These oral GI-interfering agents act locally in the gut lumen and do not block pituitary nuclear TRβ receptors."
+      ],
+      "condition_name": "GI Absorption Blockers of Levothyroxine (Cholestyramine, Sucralfate, Iron, Calcium)",
+      "condition_overview": "Cholestyramine, sucralfate, iron, calcium carbonate, and aluminum antacids impair GI absorption of levothyroxine and should be taken separately from T₄.",
+      "citations": [
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 10
+        },
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "question_id": "q-e15-tbg-estrogens-androgens-furosemide-salicylates",
+      "source_group_id": "g-c34e64e82e761dd57a9c",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Thyroid Hormone Binding Interactions",
+      "tested_concept": "Estrogens increase hepatic TBG (raising total T₄ and increasing levothyroxine dose need in hypothyroid patients), whereas androgens, glucocorticoids, furosemide, and salicylates decrease TBG binding or displace T₄ from binding proteins",
+      "stem": "Two patients have drug-induced changes in thyroid hormone binding to thyroxine-binding globulin (TBG). Patient 1 starts oral estrogens, whereas Patient 2 receives high-dose salicylates, furosemide, or androgens. How do these drugs alter TBG binding?",
+      "options": [
+        "Estrogens increase TBG binding; androgens, furosemide, and salicylates decrease TBG binding",
+        "Estrogens decrease TBG binding; androgens, furosemide, and salicylates increase TBG binding",
+        "Both drug groups permanently destroy thyroid peroxidase and block T₄ synthesis",
+        "Both drug groups inhibit hepatic CYP3A4 and double the plasma half-life of T₄"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Most circulating T₄ is bound to TBG, so drugs that alter TBG concentration or displace T₄ change total hormone levels and—in patients on fixed exogenous T₄—can alter free T₄ availability. Step 2. Estrogens increase hepatic TBG synthesis (raising levothyroxine requirements in hypothyroid patients), whereas androgens, glucocorticoids, furosemide, and salicylates decrease TBG levels or displace T₄ from binding sites.",
+      "choice_rationales": [
+        "Correct: Estrogens raise TBG binding (requiring more exogenous T₄ to keep free T₄ normal), whereas androgens, furosemide, and salicylates decrease TBG binding or displace T₄.",
+        "Incorrect: This reverses the direction of TBG modulation; estrogens raise TBG whereas androgens, furosemide, and salicylates reduce TBG binding.",
+        "Incorrect: Neither estrogens nor furosemide/salicylates inhibit thyroid peroxidase.",
+        "Incorrect: These interactions occur at plasma TBG binding sites rather than through CYP3A4 inhibition."
+      ],
+      "condition_name": "TBG Drug Interactions (Estrogens, Androgens, Furosemide, Salicylates)",
+      "condition_overview": "Estrogens increase TBG (increasing levothyroxine dose needs in hypothyroid patients); androgens, glucocorticoids, furosemide, and salicylates decrease TBG levels or displace T₄ from TBG.",
+      "citations": [
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "question_id": "q-e15-storm-hydrocortisone-dexamethasone-lugol",
+      "source_group_id": "g-b90457156c53a8a7954a",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Thyroid Storm Pharmacotherapy",
+      "tested_concept": "In thyroid storm, intravenous hydrocortisone (or dexamethasone) inhibits peripheral T₄-to-T₃ conversion and protects against relative adrenal insufficiency, while Lugol solution / SSKI is given ≥1 hour after thioamides to block hormone release",
+      "stem": "In addition to a thioamide, β-blocker, and Lugol solution (given 1 hour after the thioamide), a patient in thyroid storm receives intravenous hydrocortisone (or dexamethasone). What dual physiologic benefit do hydrocortisone and dexamethasone provide in thyroid storm?",
+      "options": [
+        "Inhibit peripheral T₄-to-T₃ conversion and cover potential relative adrenal insufficiency",
+        "Directly destroy thyroid follicular cells and permanently cure Graves disease",
+        "Stimulate renal iodide excretion and neutralize circulating TSH-receptor antibodies",
+        "Activate cardiac β₁ receptors to maintain heart rate during propranolol infusion"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Thyroid storm requires multi-site blockade: a thioamide (PTU) to block TPO and D1, Lugol/SSKI iodide (given at least 1 hour later) to rapidly block thyroglobulin proteolysis/release, and a β-blocker for adrenergic symptoms. Step 2. Intravenous hydrocortisone (300 mg load, then 100 mg q8h) or dexamethasone adds two critical actions: blocking peripheral T₄-to-T₃ deiodination and protecting against relative adrenal insufficiency during severe hypermetabolic stress.",
+      "choice_rationales": [
+        "Correct: Hydrocortisone and dexamethasone block peripheral conversion of T₄ to active T₃ while treating possible relative adrenal insufficiency in thyroid storm.",
+        "Incorrect: Corticosteroids do not ablate thyroid follicles (that is ¹³¹I) or cure Graves disease permanently.",
+        "Incorrect: Corticosteroids act on peripheral deiodination and adrenal stress reserve rather than neutralizing TRAb or accelerating iodide excretion.",
+        "Incorrect: Corticosteroids do not act as cardiac β₁ agonists to counteract propranolol; propranolol is intentionally given to slow heart rate."
+      ],
+      "condition_name": "Corticosteroids & Lugol Iodide in Thyroid Storm (Hydrocortisone, Dexamethasone)",
+      "condition_overview": "In thyroid storm, IV hydrocortisone or dexamethasone inhibits peripheral T₄-to-T₃ conversion and covers relative adrenal insufficiency, complementing PTU, β-blockers, and Lugol/SSKI iodide (delayed ≥1 hr after thioamide).",
+      "citations": [
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 19
+        },
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "question_id": "q-e19-pamidronate-nitrogen-bisphosphonate",
+      "source_group_id": "g-173f224452cfb839b93c",
+      "collection": "E19",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Bisphosphonate Pharmacology",
+      "tested_concept": "Pamidronate is a second-generation nitrogen-containing bisphosphonate that inhibits osteoclast farnesyl pyrophosphate synthase (FPPS) without impairing bone mineralization (unlike first-generation etidronate), though unlike alendronate it is not given orally",
+      "stem": "How does pamidronate differ mechanistically and clinically from first-generation etidronate, and why did alendronate later represent a major clinical advance over pamidronate?",
+      "options": [
+        "Pamidronate carries a nitrogen side chain that inhibits osteoclast FPPS without causing osteomalacia; alendronate enabled oral dosing",
+        "Pamidronate stimulates osteoblast bone formation via PTH1R; alendronate enabled once-yearly subcutaneous dosing",
+        "Pamidronate blocks osteocyte sclerostin; alendronate eliminated the risk of osteonecrosis of the jaw",
+        "Pamidronate is a non-nitrogen pyrophosphate analog causing osteomalacia; alendronate is cleared hepatically"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. First-generation etidronate lacks a nitrogen side chain and impairs mineralization, risking osteomalacia; second-generation nitrogen-containing bisphosphonates such as pamidronate and alendronate inhibit osteoclast farnesyl pyrophosphate synthase (FPPS) without causing osteomalacia. Step 2. Alendronate marked a major practical advance over pamidronate because it could be administered orally for routine osteoporosis therapy.",
+      "choice_rationales": [
+        "Correct: Pamidronate is a nitrogen-containing bisphosphonate that inhibits osteoclast FPPS without inducing osteomalacia, and alendronate advanced the class by allowing oral administration.",
+        "Incorrect: Bisphosphonates are antiresorptives inhibiting osteoclast FPPS rather than PTH1R osteoanabolics (teriparatide/abaloparatide).",
+        "Incorrect: Sclerostin blockade is the mechanism of romosozumab, and all potent antiresorptive bisphosphonates still carry rare ONJ risk.",
+        "Incorrect: Pamidronate is nitrogen-containing (not non-nitrogen), and bisphosphonates are excreted renally rather than metabolized hepatically."
+      ],
+      "condition_name": "Nitrogen-Containing Bisphosphonates (Pamidronate vs. Etidronate & Alendronate)",
+      "condition_overview": "Pamidronate and alendronate are nitrogen-containing bisphosphonates that inhibit osteoclast FPPS without causing osteomalacia (unlike obsolete etidronate); alendronate expanded clinical use via oral dosing.",
+      "citations": [
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 12
+        },
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "question_id": "q-e19-tamoxifen-serm-bone-history",
+      "source_group_id": "g-a1df8bfd1ccc3f1918a2",
+      "collection": "E19",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "SERM Pharmacology",
+      "tested_concept": "Clinical studies of women taking tamoxifen for breast cancer revealed that this antiestrogen protected against bone loss nearly as well as estrogen, motivating development of the bone-targeted SERM raloxifene",
+      "stem": "Which clinical observation in breast cancer patients prompted development of selective estrogen receptor modulators (SERMs) such as raloxifene for postmenopausal osteoporosis?",
+      "options": [
+        "Tamoxifen acted as an antiestrogen in breast tissue while protecting bone mass nearly as well as estrogen",
+        "Tamoxifen stimulated osteocyte sclerostin secretion and doubled cortical bone thickness in the hip",
+        "Tamoxifen eliminated venous thromboembolism while increasing vertebral bone resorption",
+        "Tamoxifen blocked osteoclast FPPS and cured Paget disease of bone"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Studies of women receiving tamoxifen as an antiestrogen for breast cancer unexpectedly demonstrated that tamoxifen preserved bone mineral density with efficacy approaching estrogen. Step 2. This tissue-selective estrogen-agonist effect in bone (raising osteoprotegerin to restrain osteoclasts) paired with breast antagonism led to development of raloxifene for osteoporosis prevention.",
+      "choice_rationales": [
+        "Correct: Tamoxifen's dual profile—breast antiestrogen yet bone-preserving agonist—demonstrated tissue-selective estrogen modulation and led to raloxifene.",
+        "Incorrect: Sclerostin inhibits osteoblasts (romosozumab blocks sclerostin); tamoxifen does not work by stimulating sclerostin.",
+        "Incorrect: SERMs such as tamoxifen and raloxifene increase rather than eliminate venous thromboembolism risk and reduce rather than increase bone resorption.",
+        "Incorrect: FPPS inhibition and Paget disease therapy belong to nitrogen-containing bisphosphonates, not tamoxifen."
+      ],
+      "condition_name": "SERMs in Bone (Tamoxifen & Raloxifene)",
+      "condition_overview": "Observations that tamoxifen protected bone while antagonizing breast estrogen receptors prompted development of raloxifene for postmenopausal osteoporosis.",
+      "citations": [
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "question_id": "q-e19-sirolimus-onj-immunosuppressant-vitamin-d",
+      "source_group_id": "g-c8970f5599ed8e3568e4",
+      "collection": "E19",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Metabolic Bone Adverse Effects & Mineralization",
+      "tested_concept": "Osteonecrosis of the jaw (ONJ) risk rises with bisphosphonates, denosumab, anti-angiogenic cancer drugs, and immunosuppressants such as steroids and sirolimus, whereas adequate vitamin D is required for bone mineralization (deficiency softens and bows bone)",
+      "stem": "A transplant recipient taking sirolimus and chronic glucocorticoids is also receiving high-dose antiresorptive therapy for bone metastases and has severe vitamin D deficiency. Which paired bone complications are specifically promoted by sirolimus/steroids with antiresorptives and by vitamin D deficiency?",
+      "options": [
+        "Osteonecrosis of the jaw (ONJ) and impaired bone mineralization (osteomalacia)",
+        "Osteosarcoma and excessive lamellar cortical thickening",
+        "Acute hypocalcemic tetany and permanent suppression of osteoclast FPPS",
+        "Paget disease of bone and irreversible osteoblast hyperplasia"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The risk of osteonecrosis of the jaw (ONJ) increases with bisphosphonates, denosumab, anti-angiogenic cancer therapies, and immunosuppressive agents including glucocorticoids and sirolimus—especially at high oncology doses or around tooth extractions. Step 2. Independently, vitamin D is essential for intestinal Ca²⁺/PO₄³⁻ absorption and bone mineralization; deficiency softens and bows bone (rickets/osteomalacia).",
+      "choice_rationales": [
+        "Correct: Sirolimus and steroids compound antiresorptive ONJ risk, while vitamin D deficiency impairs mineralization and softens bone.",
+        "Incorrect: Rat osteosarcoma is the 2-year boxed-warning concern for teriparatide/abaloparatide, not sirolimus or vitamin D deficiency.",
+        "Incorrect: Sirolimus and vitamin D deficiency do not inhibit osteoclast FPPS (the target of nitrogen bisphosphonates).",
+        "Incorrect: Paget disease is focal excessive disorganized remodeling in older adults rather than a complication of sirolimus or vitamin D deficiency."
+      ],
+      "condition_name": "ONJ Risk Factors (Sirolimus, Steroids) & Vitamin D Mineralization",
+      "condition_overview": "ONJ risk rises with bisphosphonates, denosumab, anti-angiogenic cancer drugs, steroids, and sirolimus (highest in oncology dosing). Vitamin D drives Ca²⁺/PO₄³⁻ absorption and bone mineralization.",
+      "citations": [
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 9
+        },
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 22
+        }
+      ]
+    },
+    {
+      "question_id": "q-e21-weight-promoting-medications",
+      "source_group_id": "g-551d0b9493276d9fc713",
+      "collection": "E21",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "except",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Drug-Induced Weight Gain",
+      "tested_concept": "Common weight-promoting medications include atypical antipsychotics (olanzapine, clozapine, quetiapine, risperidone), mirtazapine, valproic acid/gabapentin, insulin/sulfonylureas/TZDs, corticosteroids, and medroxyprogesterone; GLP-1 agonists and SGLT2 inhibitors promote weight loss",
+      "stem": "During an obesity medicine medication review, all of the following drug classes are recognized contributors to medication-induced weight gain EXCEPT:",
+      "options": [
+        "SGLT2 inhibitors and GLP-1 receptor agonists",
+        "Atypical antipsychotics such as olanzapine and clozapine",
+        "Antidiabetic agents such as insulin, sulfonylureas, and thiazolidinediones",
+        "Antiepileptics such as valproic acid, gabapentin, and pregabalin"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Reviewing weight-promoting drugs is a foundational step in obesity medicine: olanzapine/clozapine, mirtazapine/paroxetine/TCAs, valproic acid/gabapentin/pregabalin, insulin/sulfonylureas/TZDs, corticosteroids, and medroxyprogesterone all promote weight gain. Step 2. By contrast, GLP-1 receptor agonists (suppressing appetite and slowing gastric emptying) and SGLT2 inhibitors (promoting urinary glucose excretion) promote weight loss and are favored substitutes in patients with diabetes and obesity.",
+      "choice_rationales": [
+        "Correct: SGLT2 inhibitors promote caloric loss via glucosuria and GLP-1 receptor agonists suppress appetite, making both weight-reducing rather than weight-promoting therapies.",
+        "Incorrect: Atypical antipsychotics such as olanzapine and clozapine strongly promote weight gain through central metabolic and appetite effects.",
+        "Incorrect: Insulin, sulfonylureas, and thiazolidinediones are classic weight-promoting diabetes drugs (which clinicians try to reduce when initiating GLP-1/SGLT2 therapy).",
+        "Incorrect: Valproic acid, gabapentin, pregabalin, and carbamazepine are recognized weight-promoting antiepileptic agents."
+      ],
+      "condition_name": "Weight-Promoting vs. Weight-Reducing Medications",
+      "condition_overview": "Weight-promoting drugs include clozapine/olanzapine/risperidone, lithium, mirtazapine/paroxetine/TCAs, valproic acid/gabapentin/pregabalin, insulin/sulfonylureas/TZDs, corticosteroids, and medroxyprogesterone. GLP-1 agonists and SGLT2 inhibitors promote weight loss.",
+      "citations": [
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 53
+        }
+      ]
+    },
+    {
+      "question_id": "q-e21-orlistat-pancreatic-lipase",
+      "source_group_id": "g-8459fcc801a754aed5e6",
+      "collection": "E21",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Obesity Pharmacotherapy",
+      "tested_concept": "Orlistat inhibits gastrointestinal pancreatic lipase, leaving ~30% of dietary fat unabsorbed, causing oily GI adverse effects and reducing absorption of fat-soluble vitamins (A, D, E, K) and certain lipophilic medications",
+      "stem": "A patient taking an oral weight-loss medication reports oily spotting, fecal urgency, and flatulence after high-fat meals and is advised to take a daily multivitamin separated from dosing. Which drug and mechanism explain these effects?",
+      "options": [
+        "Orlistat; inhibits pancreatic lipase to block ~30% of dietary fat absorption",
+        "Phentermine; increases hypothalamic norepinephrine to suppress appetite",
+        "Naltrexone–bupropion; activates POMC neurons while blocking β-endorphin autoinhibition",
+        "Semaglutide; activates central GLP-1 receptors and slows gastric emptying"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Oily GI stools/spotting after fatty meals and reduced fat-soluble vitamin absorption uniquely identify gastrointestinal fat malabsorption. Step 2. Orlistat inhibits gastric and pancreatic lipases in the gut lumen, preventing hydrolysis and absorption of ~30% of dietary triglycerides and reducing uptake of fat-soluble vitamins (A, D, E, K).",
+      "choice_rationales": [
+        "Correct: Orlistat inhibits pancreatic lipase in the GI lumen so ~30% of dietary fat passes unabsorbed, causing oily GI symptoms and lowering fat-soluble vitamin absorption.",
+        "Incorrect: Phentermine is a Schedule IV sympathomimetic that raises central norepinephrine (causing dry mouth, insomnia, palpitations, and hypertension, not oily fat malabsorption).",
+        "Incorrect: Naltrexone–bupropion acts centrally on hypothalamic POMC neurons rather than inhibiting intestinal lipases.",
+        "Incorrect: Semaglutide is a GLP-1 receptor agonist that causes transient nausea/slowed gastric emptying rather than pancreatic lipase inhibition and oily steatorrhea."
+      ],
+      "condition_name": "Orlistat (Pancreatic Lipase Inhibitor)",
+      "condition_overview": "Orlistat blocks pancreatic lipase, preventing absorption of ~30% of dietary fat; adverse effects include oily GI symptoms and reduced absorption of fat-soluble vitamins and some oral drugs.",
+      "citations": [
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 38
+        }
+      ]
+    },
+    {
+      "question_id": "q-e21-naltrexone-bupropion-pomc-contraindications",
+      "source_group_id": "g-780cac2c586ebbc182a7",
+      "collection": "E21",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Obesity Pharmacotherapy",
+      "tested_concept": "Naltrexone–bupropion pairs bupropion (stimulates hypothalamic POMC neurons) with naltrexone (blocks β-endorphin autoinhibition of POMC); it can raise BP/HR and is contraindicated in uncontrolled hypertension or chronic opioid therapy",
+      "stem": "A 48-year-old patient with obesity (BMI 34 kg/m²), depression, and chronic opioid use for severe back pain asks about starting naltrexone–bupropion. Why is this combination contraindicated here, and how do its two components normally work together?",
+      "options": [
+        "Precipitates opioid withdrawal; bupropion activates POMC and naltrexone blocks autoinhibition",
+        "Inhibits pancreatic lipase; bupropion blocks fat digestion and naltrexone raises ghrelin",
+        "Causes fetal cleft palate; bupropion blocks carbonic anhydrase and naltrexone causes stones",
+        "Activates GIP/GLP-1 receptors; bupropion raises insulin and naltrexone slows emptying"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Bupropion stimulates hypothalamic POMC neurons to release α-MSH (reducing appetite), while naltrexone antagonizes μ-opioid receptors to prevent β-endorphin autoinhibition of those POMC neurons. Step 2. Because naltrexone is an opioid receptor antagonist, it is strictly contraindicated in patients taking chronic opioids (precipitating acute withdrawal) as well as in uncontrolled hypertension (since the combination can raise BP and HR).",
+      "choice_rationales": [
+        "Correct: Bupropion stimulates POMC neurons and naltrexone removes β-endorphin autoinhibition, but naltrexone's opioid antagonism contraindicates use with chronic opioids (and it is avoided in uncontrolled hypertension).",
+        "Incorrect: Pancreatic lipase inhibition is the mechanism of orlistat, not bupropion, and naltrexone does not act by stimulating ghrelin.",
+        "Incorrect: Cleft lip/palate and carbonic anhydrase-mediated non-anion gap acidosis are adverse effects of topiramate (in phentermine–topiramate), not naltrexone–bupropion.",
+        "Incorrect: Dual GIP/GLP-1 receptor agonism is the mechanism of tirzepatide, not naltrexone–bupropion."
+      ],
+      "condition_name": "Naltrexone–Bupropion (POMC Synergy & Contraindications)",
+      "condition_overview": "Bupropion stimulates POMC neurons and naltrexone blocks β-endorphin autoinhibition; it can modestly raise BP/HR and is contraindicated in uncontrolled hypertension or chronic opioid use.",
+      "citations": [
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 39
+        },
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 40
+        }
+      ]
+    },
+    {
+      "question_id": "q-e21-phentermine-topiramate-teratogenicity-acidosis",
+      "source_group_id": "g-03d25d91bb1fd5877494",
+      "collection": "E21",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Obesity Pharmacotherapy",
+      "tested_concept": "Phentermine–topiramate combines norepinephrine-mediated appetite suppression (phentermine) with GABA/glutamate/carbonic anhydrase actions (topiramate); topiramate carries risks of cleft lip/palate (teratogenicity), paresthesias, dysgeusia, cognitive effects, kidney stones, glaucoma, and non-anion gap metabolic acidosis",
+      "stem": "A 29-year-old woman of reproductive age starts phentermine–topiramate for class II obesity. Which adverse-effect profile specifically reflects topiramate's carbonic anhydrase inhibition and teratogenic risk?",
+      "options": [
+        "Paresthesias, kidney stones, non-anion gap metabolic acidosis, and fetal cleft lip/palate",
+        "Oily steatorrhea, fat-soluble vitamin deficiency, and reduced levothyroxine absorption",
+        "Acute opioid withdrawal, uncontrolled hypertension, and angle-closure glaucoma alone",
+        "Severe hypoglycemia, fluid retention, and osteonecrosis of the jaw"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Phentermine–topiramate pairs sympathomimetic norepinephrine-mediated appetite suppression (phentermine) with topiramate's modulation of GABA, glutamate, and carbonic anhydrase. Step 2. Carbonic anhydrase inhibition by topiramate produces paresthesias, dysgeusia, nephrolithiasis, and non-anion gap metabolic acidosis, and topiramate causes fetal cleft lip and palate—requiring contraception counseling in reproductive-age patients.",
+      "choice_rationales": [
+        "Correct: Topiramate inhibits carbonic anhydrase (causing paresthesias, kidney stones, and non-anion gap metabolic acidosis) and increases the risk of cleft lip and palate during pregnancy.",
+        "Incorrect: Oily steatorrhea and fat-soluble vitamin malabsorption are GI adverse effects of orlistat (pancreatic lipase inhibitor).",
+        "Incorrect: Acute opioid withdrawal is a contraindication of naltrexone–bupropion, not phentermine–topiramate.",
+        "Incorrect: Osteonecrosis of the jaw is associated with antiresorptive bone drugs (bisphosphonates/denosumab), not phentermine–topiramate."
+      ],
+      "condition_name": "Phentermine–Topiramate Mechanism & Adverse Effects",
+      "condition_overview": "Phentermine raises norepinephrine to suppress appetite; topiramate modulates GABA, glutamate, and carbonic anhydrase, causing paresthesias, taste change, cognitive effects, stones, glaucoma, non-anion gap acidosis, and cleft lip/palate.",
+      "citations": [
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 41
+        }
+      ]
+    },
+    {
+      "question_id": "q-e21-incretins-semaglutide-tirzepatide-setmelanotide",
+      "source_group_id": "g-562af2b1e98eace4b8a0",
+      "collection": "E21",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "matching",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Incretin & Targeted Obesity Pharmacotherapy",
+      "tested_concept": "Semaglutide (weekly GLP-1 agonist with CV/kidney/MASH benefits), tirzepatide (dual GIP/GLP-1 agonist with sleep-apnea benefit), orforglipron (oral nonpeptide GLP-1 agonist without food/water restrictions), and setmelanotide (MC4R agonist for POMC/PCSK1/LEPR deficiency and Bardet-Biedl syndrome)",
+      "stem": "An obesity specialist selects targeted pharmacotherapy based on receptor mechanism and comorbidities. Which drug–mechanism–indication pairing is accurate?",
+      "options": [
+        "Tirzepatide: dual GIP/GLP-1 agonist (sleep apnea benefit); setmelanotide: MC4R agonist (POMC/PCSK1/LEPR deficiency)",
+        "Semaglutide: pancreatic lipase inhibitor (MASH benefit); orforglipron: daily injectable amylin agonist",
+        "Setmelanotide: dual GIP/GLP-1 agonist (common polygenic obesity); tirzepatide: oral nonpeptide GLP-1 agonist",
+        "Orforglipron: Schedule IV sympathomimetic (3-month limit); liraglutide: weekly triple GLP-1/GIP/glucagon agonist"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Incretin therapies suppress appetite, slow gastric emptying, raise glucose-dependent insulin, and lower glucagon: semaglutide is a GLP-1 agonist (CV, kidney, MASH benefits), tirzepatide is a dual GIP/GLP-1 agonist (sleep-apnea benefit), and orforglipron is an oral nonpeptide GLP-1 agonist without food/water restrictions. Step 2. Setmelanotide is a targeted MC4R agonist specifically indicated for monogenic POMC, PCSK1, or LEPR deficiency and Bardet-Biedl syndrome.",
+      "choice_rationales": [
+        "Correct: Tirzepatide activates both GIP and GLP-1 receptors (with sleep-apnea benefit), and setmelanotide activates MC4R downstream of POMC/PCSK1/LEPR defects.",
+        "Incorrect: Semaglutide is a GLP-1 receptor agonist (not a pancreatic lipase inhibitor), and orforglipron is an oral nonpeptide GLP-1 agonist (not an injectable amylin agonist).",
+        "Incorrect: Setmelanotide is an MC4R agonist for rare monogenic/syndromic obesity (not a dual GIP/GLP-1 agonist), and tirzepatide is an injectable dual agonist.",
+        "Incorrect: Sympathomimetics like phentermine are Schedule IV 3-month agents (not orforglipron), and liraglutide is a daily GLP-1 agonist (retatrutide is the triple agonist)."
+      ],
+      "condition_name": "Incretin & MC4R-Targeted Obesity Medications",
+      "condition_overview": "Liraglutide (daily GLP-1), semaglutide (weekly GLP-1; CV/kidney/MASH benefits), tirzepatide (dual GIP/GLP-1; sleep-apnea benefit), orforglipron (oral nonpeptide GLP-1), and setmelanotide (MC4R agonist for POMC/PCSK1/LEPR/Bardet-Biedl).",
+      "citations": [
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 35
+        },
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 43
+        },
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 45
+        },
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 48
+        }
+      ]
     }
   ],
   "cases": [],

@@ -990,7 +990,7 @@ function sessionHistory(){
     return `<section class="mt"><h3>Session history</h3><ol class="history-list">${view([0,10])}</ol>
         ${recent.length>10?`<details><summary>Earlier sessions (${recent.length-10})</summary><ol class="history-list">${view([10,recent.length-10])}</ol></details>`:''}</section>`;
 }
-function progress(){screen='progress';setPageTitle('Your progress');const scopedIds=new Set(bank.map(q=>q.question_id));const stats=Object.entries(p.questions).filter(([qid])=>scopedIds.has(qid)).map(([,s])=>s),n=stats.reduce((a,s)=>a+s.times_answered,0),c=stats.reduce((a,s)=>a+s.correct_count,0),scopeLabel=EXAM_SCOPES.find(s=>s.id===examScope)?.label||'All';root.innerHTML=`<section class="summary"><p class="eyebrow">Your local record · ${esc(scopeLabel)}</p><h1>Keep your progress.</h1><p class="muted">${n} answered attempts in ${esc(scopeLabel)} · ${n?Math.round(100*c/n):0}% correct. Export includes all Quiz 1 &amp; Quiz 2 history; browser data does not sync across devices.</p><div class="card"><div class="row"><button id="export">Export progress</button>${localStorage.getItem(LEGACY_KEY)?'<button id="legacy-export">Export previous combined progress</button>':''}<label class="file-label">Import progress<input id="import" type="file" accept=".json,application/json"></label><button id="reset">Reset progress</button></div><p class="fine mt">Export before changing browsers, moving to a hosted URL, or clearing browser storage. Import replaces this browser’s progress only after confirmation.</p>${skillReport(studySkillStats(bank,q=>{
+function progress(){screen='progress';setPageTitle('Your progress');const scopedIds=new Set(bank.map(q=>q.question_id));const stats=Object.entries(p.questions).filter(([qid])=>scopedIds.has(qid)).map(([,s])=>s),n=stats.reduce((a,s)=>a+s.times_answered,0),c=stats.reduce((a,s)=>a+s.correct_count,0),scopeLabel=EXAM_SCOPES.find(s=>s.id===examScope)?.label||'All';root.innerHTML=`<section class="summary"><p class="eyebrow">Your local record · ${esc(scopeLabel)}</p><h1>Keep your progress.</h1><p class="muted">${n} answered attempts in ${esc(scopeLabel)} · ${n?Math.round(100*c/n):0}% correct. Export includes all Quiz 1, Quiz 2 &amp; Post Quiz history; browser data does not sync across devices.</p><div class="card"><div class="row"><button id="export">Export progress</button>${localStorage.getItem(LEGACY_KEY)?'<button id="legacy-export">Export previous combined progress</button>':''}<label class="file-label">Import progress<input id="import" type="file" accept=".json,application/json"></label><button id="reset">Reset progress</button></div><p class="fine mt">Export before changing browsers, moving to a hosted URL, or clearing browser storage. Import replaces this browser’s progress only after confirmation.</p>${skillReport(studySkillStats(bank,q=>{
     const row=p.questions[q.question_id];
     return row?{correct:row.correct_count,answered:row.times_answered}:null;
 }))}${lectureReport()}${sessionHistory()}<h3 class="mt">Concept practice</h3>${Object.entries(p.concepts).map(([k,v])=>`<p class="fine">${esc(k)} · ${v.correct} correct / ${v.correct+v.incorrect} answered</p>`).join('')||'<p class="fine">Your first session will appear here.</p>'}</div></section>`;
@@ -1289,13 +1289,14 @@ try{
  }catch{storageLocked=true;toast('Saved data could not be loaded. Export or reset it before saving new progress.');}
  applyExamScope(examScope,{reRender:false,updateUrl:false});
  const buildCountsFromBanks=sectionQuestionsMap=>{
-    const byScope={quiz1:{total:0},quiz2:{total:0},all:{total:0}};
+    const byScope=Object.fromEntries(EXAM_SCOPES.map(sc=>[sc.id,{total:0}]));
     for(const sec of STUDY_SECTIONS){
         const qs=sectionQuestionsMap[sec.id]||[];
-        const q1=qs.filter(q=>inferExamBlock(q)==='quiz1').length;
-        const q2=qs.length-q1;
-        byScope.quiz1[sec.id]=q1;byScope.quiz2[sec.id]=q2;byScope.all[sec.id]=qs.length;
-        byScope.quiz1.total+=q1;byScope.quiz2.total+=q2;byScope.all.total+=qs.length;
+        for(const sc of EXAM_SCOPES){
+            const n=sc.id==='all'?qs.length:qs.filter(q=>matchesExamScope(q,sc.id)).length;
+            byScope[sc.id][sec.id]=n;
+            byScope[sc.id].total+=n;
+        }
     }
     return {...byScope.all,by_scope:byScope};
  };

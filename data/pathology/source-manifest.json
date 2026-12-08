@@ -2856,6 +2856,422 @@
           }
         }
       ]
+    },
+    {
+      "asset_id": "a-c75cbc2c24741b9538d5ba7e9993fdb46164e50c55401f875599050bdc7851b1",
+      "source_id": "s-4fdbd6d76a08f255368f",
+      "source_group_id": "g-4fdbd6d76a08f255368f",
+      "lecture_id": "E5",
+      "relative_path": "E5/Anterior Pituitary Histology Acidophils Basophils Chromophobes - Histology.png",
+      "sha256": "c75cbc2c24741b9538d5ba7e9993fdb46164e50c55401f875599050bdc7851b1",
+      "dimensions": [
+        1488,
+        568
+      ],
+      "status": "USABLE",
+      "review_reason": "Histology completeness gate composite/micrograph for E5 (RLS p. 5).",
+      "tested_concept": "Anterior pituitary (adenohypophysis) shows nested epithelial cords of acidophils, basophils, and chromophobes, whereas posterior pituitary (neurohypophysis) shows pale fibrillar unmyelinated hypothalamic axons, pituicytes, and Herring bodies",
+      "original_asset": "assets/originals/c75cbc2c24741b95.png",
+      "display_asset": "assets/display/e5-c2e08c3662c41fb6.webp",
+      "zoom_asset": "assets/zoom/e5-c2e08c3662c41fb6.webp",
+      "slide_asset": "assets/display/slide-1ec4cc02bf43a908.webp",
+      "source_document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+      "page": 5,
+      "source_origin": "lecture",
+      "collection": "E5",
+      "exam_block": "quiz1",
+      "variants": [
+        {
+          "variant_id": "v-4fdbd6d76a08f255368f",
+          "display_asset": "assets/display/e5-c2e08c3662c41fb6.webp",
+          "zoom_asset": "assets/zoom/e5-c2e08c3662c41fb6.webp",
+          "transform": "multi-panel-composite"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-f934a25854209c3466e1edd64b888d40d38b091080f63a28045e77e334facab7",
+      "source_id": "s-617a65446a608ffd36b4",
+      "source_group_id": "g-617a65446a608ffd36b4",
+      "lecture_id": "E5",
+      "relative_path": "E5/Pituitary Neuroendocrine Tumor Histology - Histology.png",
+      "sha256": "f934a25854209c3466e1edd64b888d40d38b091080f63a28045e77e334facab7",
+      "dimensions": [
+        1493,
+        951
+      ],
+      "status": "USABLE",
+      "review_reason": "Histology completeness gate composite/micrograph for E5 (RLS p. 36).",
+      "tested_concept": "Pituitary neuroendocrine tumors (PitNETs / pituitary adenomas) replace normal polymorphous nested acini with uniform sheets of monomorphic round cells lacking a reticulin network",
+      "original_asset": "assets/originals/f934a25854209c34.png",
+      "display_asset": "assets/display/e5-69d9d8e8d9a25ba5.webp",
+      "zoom_asset": "assets/zoom/e5-69d9d8e8d9a25ba5.webp",
+      "slide_asset": "assets/display/slide-b717eb65d02318dd.webp",
+      "source_document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+      "page": 36,
+      "source_origin": "lecture",
+      "collection": "E5",
+      "exam_block": "quiz1",
+      "variants": [
+        {
+          "variant_id": "v-617a65446a608ffd36b4",
+          "display_asset": "assets/display/e5-69d9d8e8d9a25ba5.webp",
+          "zoom_asset": "assets/zoom/e5-69d9d8e8d9a25ba5.webp",
+          "transform": "none"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-a6363790112e9a8da25971ce8dc924ee1b419362a2d3e22e3866689f11d5154d",
+      "source_id": "s-848f7905089908bf06f2",
+      "source_group_id": "g-848f7905089908bf06f2",
+      "lecture_id": "E5",
+      "relative_path": "E5/Densely Granulated Somatotroph Tumor Histology and IHC - Histology.png",
+      "sha256": "a6363790112e9a8da25971ce8dc924ee1b419362a2d3e22e3866689f11d5154d",
+      "dimensions": [
+        1488,
+        1347
+      ],
+      "status": "USABLE",
+      "review_reason": "Histology completeness gate composite/micrograph for E5 (RLS p. 38).",
+      "tested_concept": "WHO PitNET classification uses lineage-specific transcription factors (PIT1 for somatotroph/lactotroph/thyrotroph, TPIT for corticotroph, SF1 for gonadotroph) plus hormone IHC and cytokeratin (CAM5.2) patterns, including rare double PitNETs",
+      "original_asset": "assets/originals/a6363790112e9a8d.png",
+      "display_asset": "assets/display/e5-e2d01b2f5693206a.webp",
+      "zoom_asset": "assets/zoom/e5-e2d01b2f5693206a.webp",
+      "slide_asset": "assets/display/slide-c400a72b14b36e35.webp",
+      "source_document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+      "page": 38,
+      "source_origin": "lecture",
+      "collection": "E5",
+      "exam_block": "quiz1",
+      "variants": [
+        {
+          "variant_id": "v-848f7905089908bf06f2",
+          "display_asset": "assets/display/e5-e2d01b2f5693206a.webp",
+          "zoom_asset": "assets/zoom/e5-e2d01b2f5693206a.webp",
+          "transform": "multi-panel-composite"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-2d16180efb2fe495f01f079090e1f50435cb834d584ed985ba6740f29eb7e18b",
+      "source_id": "s-ea698244a012fd9bff36",
+      "source_group_id": "g-ea698244a012fd9bff36",
+      "lecture_id": "E12",
+      "relative_path": "E12/Graves Disease Microscopic Panel 2 - Histology.png",
+      "sha256": "2d16180efb2fe495f01f079090e1f50435cb834d584ed985ba6740f29eb7e18b",
+      "dimensions": [
+        1488,
+        710
+      ],
+      "status": "USABLE",
+      "review_reason": "Histology completeness gate composite/micrograph for E12 (RLS p. 33).",
+      "tested_concept": "Graves disease shows tall hyperplastic follicular epithelium with papillary infoldings and peripheral colloid scalloping (TRAb stimulation), whereas Hashimoto thyroiditis shows dense lymphoplasmacytic infiltration with lymphoid follicles and Hürthle cell change (autoimmune destruction)",
+      "original_asset": "assets/originals/2d16180efb2fe495.png",
+      "display_asset": "assets/display/e12-76d04dd8a7bbebd5.webp",
+      "zoom_asset": "assets/zoom/e12-76d04dd8a7bbebd5.webp",
+      "slide_asset": "assets/display/slide-2eb90c986a399333.webp",
+      "source_document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+      "page": 33,
+      "source_origin": "lecture",
+      "collection": "E12",
+      "exam_block": "quiz2",
+      "variants": [
+        {
+          "variant_id": "v-ea698244a012fd9bff36",
+          "display_asset": "assets/display/e12-76d04dd8a7bbebd5.webp",
+          "zoom_asset": "assets/zoom/e12-76d04dd8a7bbebd5.webp",
+          "transform": "multi-panel-composite"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-683be2fc99ee5079667e56ab3685925797fc7d3eb8885b9d652b009a8c7f966d",
+      "source_id": "s-973946fd238398aea98c",
+      "source_group_id": "g-973946fd238398aea98c",
+      "lecture_id": "E12",
+      "relative_path": "E12/Multinodular Goiter Microscopic Labeled - Histology.png",
+      "sha256": "683be2fc99ee5079667e56ab3685925797fc7d3eb8885b9d652b009a8c7f966d",
+      "dimensions": [
+        1488,
+        710
+      ],
+      "status": "USABLE",
+      "review_reason": "Histology completeness gate composite/micrograph for E12 (RLS p. 57).",
+      "tested_concept": "Multinodular goiter shows heterogeneous colloid-distended large follicles alongside small follicles, flattened epithelium, fibrosis, hemorrhage, and cystic degeneration from recurrent hyperplasia and involution",
+      "original_asset": "assets/originals/683be2fc99ee5079.png",
+      "display_asset": "assets/display/e12-ff26106e352209f1.webp",
+      "zoom_asset": "assets/zoom/e12-ff26106e352209f1.webp",
+      "slide_asset": "assets/display/slide-992dd168a96e7969.webp",
+      "source_document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+      "page": 57,
+      "source_origin": "lecture",
+      "collection": "E12",
+      "exam_block": "quiz2",
+      "variants": [
+        {
+          "variant_id": "v-973946fd238398aea98c",
+          "display_asset": "assets/display/e12-ff26106e352209f1.webp",
+          "zoom_asset": "assets/zoom/e12-ff26106e352209f1.webp",
+          "transform": "multi-panel-composite"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-3cf53bda07bbb05a11de3fda736f0c2e5153f40382bfed9a2ebb5aff2af97222",
+      "source_id": "s-732502497134ac283153",
+      "source_group_id": "g-732502497134ac283153",
+      "lecture_id": "E12",
+      "relative_path": "E12/Normal Thyroid Histology - Histology.png",
+      "sha256": "3cf53bda07bbb05a11de3fda736f0c2e5153f40382bfed9a2ebb5aff2af97222",
+      "dimensions": [
+        1488,
+        1260
+      ],
+      "status": "USABLE",
+      "review_reason": "Histology completeness gate composite/micrograph for E12 (RLS p. 46).",
+      "tested_concept": "Riedel thyroiditis (IgG4-related disease) replaces normal uniform thyroid follicles (Panels A–B) with dense keloid-like fibrosis, obliterative phlebitis, and extrathyroidal extension into adjacent neck structures (Panels C–D), mimicking anaplastic carcinoma clinically",
+      "original_asset": "assets/originals/3cf53bda07bbb05a.png",
+      "display_asset": "assets/display/e12-dc9a3330c429d3ac.webp",
+      "zoom_asset": "assets/zoom/e12-dc9a3330c429d3ac.webp",
+      "slide_asset": "assets/display/slide-480b8358511e5f09.webp",
+      "source_document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+      "page": 46,
+      "source_origin": "lecture",
+      "collection": "E12",
+      "exam_block": "quiz2",
+      "variants": [
+        {
+          "variant_id": "v-732502497134ac283153",
+          "display_asset": "assets/display/e12-dc9a3330c429d3ac.webp",
+          "zoom_asset": "assets/zoom/e12-dc9a3330c429d3ac.webp",
+          "transform": "multi-panel-composite"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-a130db80289a7eda527c359d8a43907133bbfdb0379bf49b54bde85c6d03ef10",
+      "source_id": "s-d1312f4a0dd79b63a6c8",
+      "source_group_id": "g-d1312f4a0dd79b63a6c8",
+      "lecture_id": "E17",
+      "relative_path": "E17/Parathyroid Gland Low Power - Histology.png",
+      "sha256": "a130db80289a7eda527c359d8a43907133bbfdb0379bf49b54bde85c6d03ef10",
+      "dimensions": [
+        1488,
+        1182
+      ],
+      "status": "USABLE",
+      "review_reason": "Histology completeness gate composite/micrograph for E17 (RLS p. 4).",
+      "tested_concept": "Normal adult parathyroid contains ~50% stromal adipose tissue (Panels A–B) interspersed with small dark PTH-secreting chief cells (Panel C) and larger eosinophilic mitochondria-rich oxyphil cells (Panel D)",
+      "original_asset": "assets/originals/a130db80289a7eda.png",
+      "display_asset": "assets/display/e17-6a7fff327d404fb3.webp",
+      "zoom_asset": "assets/zoom/e17-6a7fff327d404fb3.webp",
+      "slide_asset": "assets/display/slide-9a92043d7bba47e2.webp",
+      "source_document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+      "page": 4,
+      "source_origin": "lecture",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "variants": [
+        {
+          "variant_id": "v-d1312f4a0dd79b63a6c8",
+          "display_asset": "assets/display/e17-6a7fff327d404fb3.webp",
+          "zoom_asset": "assets/zoom/e17-6a7fff327d404fb3.webp",
+          "transform": "multi-panel-composite"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-a5e691f5ad0217675d314548db4ec196b18fe2b262da1c2d14e32c49e121bee9",
+      "source_id": "s-8015c71097b2aaa36df9",
+      "source_group_id": "g-8015c71097b2aaa36df9",
+      "lecture_id": "E17",
+      "relative_path": "E17/Diffuse Hyperplasia - Histology.png",
+      "sha256": "a5e691f5ad0217675d314548db4ec196b18fe2b262da1c2d14e32c49e121bee9",
+      "dimensions": [
+        1488,
+        995
+      ],
+      "status": "USABLE",
+      "review_reason": "Histology completeness gate composite/micrograph for E17 (RLS p. 9).",
+      "tested_concept": "Parathyroid hyperplasia causes multiglandular enlargement with marked reduction of stromal adipose tissue in either diffuse (Panel A) or nodular/focal (Panel B) patterns (high power Panel C), contrasting with normal fat-rich parathyroid (Panel D)",
+      "original_asset": "assets/originals/a5e691f5ad021767.png",
+      "display_asset": "assets/display/e17-13b4e7968fc69c36.webp",
+      "zoom_asset": "assets/zoom/e17-13b4e7968fc69c36.webp",
+      "slide_asset": "assets/display/slide-860daa0d47e7a5e5.webp",
+      "source_document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+      "page": 9,
+      "source_origin": "lecture",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "variants": [
+        {
+          "variant_id": "v-8015c71097b2aaa36df9",
+          "display_asset": "assets/display/e17-13b4e7968fc69c36.webp",
+          "zoom_asset": "assets/zoom/e17-13b4e7968fc69c36.webp",
+          "transform": "multi-panel-composite"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-51e092d910d1f99c623c723725c69d4bfffc9b5bfdbca0c22c39790c5a234dee",
+      "source_id": "s-a913127420acaa677dcc",
+      "source_group_id": "g-a913127420acaa677dcc",
+      "lecture_id": "E17",
+      "relative_path": "E17/Parathyroid Adenoma Pathology 2 - Histology.png",
+      "sha256": "51e092d910d1f99c623c723725c69d4bfffc9b5bfdbca0c22c39790c5a234dee",
+      "dimensions": [
+        2224,
+        710
+      ],
+      "status": "USABLE",
+      "review_reason": "Histology completeness gate composite/micrograph for E17 (RLS p. 13).",
+      "tested_concept": "Solitary parathyroid adenomas (most common cause of primary hyperparathyroidism) are encapsulated, fat-depleted neoplasms with a compressed rim of normal gland (Panel A), composed predominantly of chief cells (Panel B) or oncocytic/oxyphil cells (Panel C)",
+      "original_asset": "assets/originals/51e092d910d1f99c.png",
+      "display_asset": "assets/display/e17-e4870bad12b32a0d.webp",
+      "zoom_asset": "assets/zoom/e17-e4870bad12b32a0d.webp",
+      "slide_asset": "assets/display/slide-7f18b079a63a3edc.webp",
+      "source_document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+      "page": 13,
+      "source_origin": "lecture",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "variants": [
+        {
+          "variant_id": "v-a913127420acaa677dcc",
+          "display_asset": "assets/display/e17-e4870bad12b32a0d.webp",
+          "zoom_asset": "assets/zoom/e17-e4870bad12b32a0d.webp",
+          "transform": "multi-panel-composite"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-0d9b252f41c5a71de594707a4792543d934bd0e813ddb2b394a8d9169f6741dc",
+      "source_id": "s-795bdaf03d966a0be63d",
+      "source_group_id": "g-795bdaf03d966a0be63d",
+      "lecture_id": "E17",
+      "relative_path": "E17/Parathyroid Carcinoma Histopathology - Histology.png",
+      "sha256": "0d9b252f41c5a71de594707a4792543d934bd0e813ddb2b394a8d9169f6741dc",
+      "dimensions": [
+        1488,
+        1340
+      ],
+      "status": "USABLE",
+      "review_reason": "Histology completeness gate composite/micrograph for E17 (RLS p. 19).",
+      "tested_concept": "Definitive diagnosis of parathyroid carcinoma requires invasive growth (perineural invasion, skeletal muscle/adjacent organ invasion, vascular invasion) or distant metastasis (e.g., lung), often accompanied by thick fibrous bands; nuclear pleomorphism alone does not prove malignancy",
+      "original_asset": "assets/originals/0d9b252f41c5a71d.png",
+      "display_asset": "assets/display/e17-da8a018caea72284.webp",
+      "zoom_asset": "assets/zoom/e17-da8a018caea72284.webp",
+      "slide_asset": "assets/display/slide-196af6831a3dee2b.webp",
+      "source_document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+      "page": 19,
+      "source_origin": "lecture",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "variants": [
+        {
+          "variant_id": "v-795bdaf03d966a0be63d",
+          "display_asset": "assets/display/e17-da8a018caea72284.webp",
+          "zoom_asset": "assets/zoom/e17-da8a018caea72284.webp",
+          "transform": "multi-panel-composite"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-db28b9a2a788e526ff8e151d3a456f943f5df775cff2377a63b7a256c680eddf",
+      "source_id": "s-89d5d6406ee41b115be7",
+      "source_group_id": "g-89d5d6406ee41b115be7",
+      "lecture_id": "E17",
+      "relative_path": "E17/HPT-JT Parathyroid Histology 1 - Histology.png",
+      "sha256": "db28b9a2a788e526ff8e151d3a456f943f5df775cff2377a63b7a256c680eddf",
+      "dimensions": [
+        1488,
+        1117
+      ],
+      "status": "USABLE",
+      "review_reason": "Histology completeness gate composite/micrograph for E17 (RLS p. 37).",
+      "tested_concept": "Hereditary hyperparathyroidism syndromes include HPT-JT (CDC73/HRPT2 loss of parafibromin, cystic/atypical parathyroid tumors with high carcinoma risk and jaw ossifying fibromas, Panels A–B), MEN2A (RET mutation, Panel C), and MEN4 (CDKN1B/p27 mutation, Panel D)",
+      "original_asset": "assets/originals/db28b9a2a788e526.png",
+      "display_asset": "assets/display/e17-cb08e7fe542b1f09.webp",
+      "zoom_asset": "assets/zoom/e17-cb08e7fe542b1f09.webp",
+      "slide_asset": "assets/display/slide-c87a7d0e1ec5cdd2.webp",
+      "source_document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+      "page": 37,
+      "source_origin": "lecture",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "variants": [
+        {
+          "variant_id": "v-89d5d6406ee41b115be7",
+          "display_asset": "assets/display/e17-cb08e7fe542b1f09.webp",
+          "zoom_asset": "assets/zoom/e17-cb08e7fe542b1f09.webp",
+          "transform": "multi-panel-composite"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-0568b79ae79fc40ecfd78002b6f6c77484d07ddb0842071c818b6767280ecea9",
+      "source_id": "s-e7ca079587c212d67da4",
+      "source_group_id": "g-e7ca079587c212d67da4",
+      "lecture_id": "E18",
+      "relative_path": "E18/Papillary Thyroid Carcinoma Histology Panels - Histology.png",
+      "sha256": "0568b79ae79fc40ecfd78002b6f6c77484d07ddb0842071c818b6767280ecea9",
+      "dimensions": [
+        1236,
+        960
+      ],
+      "status": "USABLE",
+      "review_reason": "Histology completeness gate composite/micrograph for E18 (RLS p. 9).",
+      "tested_concept": "Papillary thyroid carcinoma (most common thyroid malignancy) is diagnosed primarily by characteristic nuclear features (enlarged overlapping optically clear 'Orphan Annie eye' nuclei, longitudinal nuclear grooves, intranuclear pseudoinclusions) alongside branching papillae and psammoma bodies",
+      "original_asset": "assets/originals/0568b79ae79fc40e.png",
+      "display_asset": "assets/display/e18-a9c8d4f1f006cae3.webp",
+      "zoom_asset": "assets/zoom/e18-a9c8d4f1f006cae3.webp",
+      "slide_asset": "assets/display/slide-b2257050f3cd3eea.webp",
+      "source_document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+      "page": 9,
+      "source_origin": "lecture",
+      "collection": "E18",
+      "exam_block": "quiz2",
+      "variants": [
+        {
+          "variant_id": "v-e7ca079587c212d67da4",
+          "display_asset": "assets/display/e18-a9c8d4f1f006cae3.webp",
+          "zoom_asset": "assets/zoom/e18-a9c8d4f1f006cae3.webp",
+          "transform": "none"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-04205687f31babbceefe4993a38c6d5fa42bc751a79665d3690626174f64cf3d",
+      "source_id": "s-548a7d06b8b279c96ae3",
+      "source_group_id": "g-548a7d06b8b279c96ae3",
+      "lecture_id": "E18",
+      "relative_path": "E18/Primary Thyroid Lymphoma Lymphocytic Infiltration - Histology.png",
+      "sha256": "04205687f31babbceefe4993a38c6d5fa42bc751a79665d3690626174f64cf3d",
+      "dimensions": [
+        716,
+        617
+      ],
+      "status": "USABLE",
+      "review_reason": "Histology completeness gate composite/micrograph for E18 (RLS p. 17).",
+      "tested_concept": "Primary thyroid lymphoma (usually B-cell, MALT or DLBCL) shows diffuse sheets of atypical lymphoid cells effacing thyroid follicles and arises predominantly in patients with long-standing Hashimoto thyroiditis",
+      "original_asset": "assets/originals/04205687f31babbc.png",
+      "display_asset": "assets/display/e18-6e47476e95ffc531.webp",
+      "zoom_asset": "assets/zoom/e18-6e47476e95ffc531.webp",
+      "slide_asset": "assets/display/slide-83873b0e1dee3ca6.webp",
+      "source_document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+      "page": 17,
+      "source_origin": "lecture",
+      "collection": "E18",
+      "exam_block": "quiz2",
+      "variants": [
+        {
+          "variant_id": "v-548a7d06b8b279c96ae3",
+          "display_asset": "assets/display/e18-6e47476e95ffc531.webp",
+          "zoom_asset": "assets/zoom/e18-6e47476e95ffc531.webp",
+          "transform": "none"
+        }
+      ]
     }
   ]
 }
