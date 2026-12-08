@@ -9,7 +9,8 @@
     "start": "python3 scripts/serve.py",
     "validate": "python3 scripts/validate_bank.py --all",
     "audit": "python3 scripts/audit_question_quality.py",
-    "prebuild": "npm test && npm run validate",
+    "audit:gates": "python3 scripts/audit_gates.py",
+    "prebuild": "npm test && npm run validate && npm run audit:gates",
     "test:ui": "node scripts/smoke.mjs"
   }
 }
