@@ -58,59 +58,6 @@
       "condition_overview": ""
     },
     {
-      "question_id": "q-xlec-comprehensive-8",
-      "source_group_id": "g-65111d5a77f5f84221b7",
-      "collection": "E6",
-      "exam_block": "quiz1",
-      "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
-      "format_type": "vignette",
-      "reasoning_order": 2,
-      "study_skill": "management",
-      "question_type": "Cross-Lecture Synthesis (E6 + E7)",
-      "tested_concept": "Postoperative triphasic DI/SIADH response and DDAVP safety",
-      "stem": "Two days after transsphenoidal resection of a craniopharyngioma, a boy develops dilute polyuria and rising serum Na⁺ (150 mmol/L). Why should clinicians avoid giving long-acting desmopressin (DDAVP) during this early postoperative phase?",
-      "options": [
-        "Long-acting DDAVP causes severe V₁a-mediated coronary and cerebral vasospasm",
-        "Intraoperative corticosteroids block renal aquaporin-2 channels so DDAVP has zero antidiuretic effect",
-        "Long-acting DDAVP permanently prevents hypothalamic magnocellular regeneration in Phase 3",
-        "Abrupt Phase 2 SIADH from necrotic neuron AVP leak risks severe hyponatremia"
-      ],
-      "correct_index": 3,
-      "explanation": "Step 1. Pituitary stalk injury can produce a triphasic course, with early diabetes insipidus, then SIADH from uncontrolled AVP release by degenerating neurons, then permanent diabetes insipidus if enough neurons are lost. Step 2. Desmopressin treats the first phase because it activates collecting-duct V₂ receptors and restores water reabsorption. Step 3. A long-acting dose that is still active when the SIADH phase begins adds to the leaked AVP and risks dilutional hyponatremia.",
-      "choice_rationales": [
-        "Incorrect: desmopressin is V₂ selective, so it has little V₁-mediated vasoconstriction. Vasospasm is not the reason to wait.",
-        "Incorrect: intraoperative corticosteroids do not stop desmopressin acting on collecting-duct V₂ receptors. The danger is that it works while another source of AVP appears.",
-        "Incorrect: desmopressin acts on renal V₂ receptors to retain free water. It does not decide whether the hypothalamic neurons survive.",
-        "Correct: desmopressin holds water in the collecting duct for as long as it lasts. If dying neurons then dump stored AVP (the SIADH phase), the two effects add and serum Na⁺ can fall dangerously, so a long-acting dose that cannot be withdrawn is avoided early."
-      ],
-      "visual_clues": [],
-      "visual_target": "Text-only cross-lecture synthesis item",
-      "joint_panels": [],
-      "image": null,
-      "zoom_image": null,
-      "original_image": null,
-      "original_filename": null,
-      "citations": [
-        {
-          "document": "E7 Posterior Pituitary Hormones RLS.pdf",
-          "page": 18
-        },
-        {
-          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
-          "page": 25
-        }
-      ],
-      "ground_truth_confidence": "high",
-      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
-      "accepted_synonyms": [],
-      "review_status": "approved",
-      "case_context": null,
-      "condition_name": "Postoperative triphasic DI/SIADH response and DDAVP safety",
-      "condition_overview": ""
-    },
-    {
       "question_id": "q-xlec-comprehensive-9",
       "source_group_id": "g-033fdaa2c5c156fe7293",
       "collection": "E6",
@@ -374,223 +321,6 @@
       "case_context": null,
       "condition_name": "Octreotide palliative mechanism in carcinoid syndrome",
       "condition_overview": ""
-    },
-    {
-      "question_id": "q-ex10-biotin-immunoassay-interference",
-      "source_group_id": "g-b8ae52e5aaf975ec04e7",
-      "collection": "EX.10",
-      "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
-      "format_type": "vignette",
-      "reasoning_order": 2,
-      "study_skill": "interpretation",
-      "question_type": "Lab Assay Interference",
-      "tested_concept": "High-dose biotin (vitamin B7) interference with streptavidin-biotin thyroid assays",
-      "stem": "A clinically euthyroid 35-year-old woman taking an over-the-counter high-dose hair-and-nail supplement has routine labs showing markedly suppressed TSH and markedly elevated free T₄, mimicking Graves disease. Her heart rate, weight, and thyroid exam are completely normal. Which supplement and mechanism best explain these discordant labs?",
-      "options": [
-        "High-dose biotin interfering with streptavidin-biotin assays (false-low TSH, false-high free T₄)",
-        "Dietary seaweed iodine triggering the Wolff-Chaikoff effect (false-high TSH, false-low free T₄)",
-        "Over-the-counter calcium carbonate blocking levothyroxine absorption in the jejunum",
-        "St. John's wort inducing hepatic CYP3A4 clearance of endogenous pituitary TSH"
-      ],
-      "correct_index": 0,
-      "explanation": "Step 1. A clinically euthyroid patient with severe apparent biochemical hyperthyroidism (low TSH + high free T₄) should immediately prompt a medication/supplement history for assay interference. Step 2. High-dose biotin (vitamin B₇) competes with biotinylated reagents in streptavidin-biotin immunoassays, causing false-low results on sandwich assays (like TSH) and false-high results on competitive assays (like free T₄/T₃).",
-      "choice_rationales": [
-        "Correct: the supplement biotin competes with the biotin-labelled reagents in streptavidin-based assays. Sandwich assays such as TSH read falsely low and competitive assays such as free T₄ read falsely high, although thyroid function is normal.",
-        "Incorrect: a large iodine load blocks hormone synthesis through the Wolff-Chaikoff effect, which would raise TSH and lower T₄, the opposite pattern.",
-        "Incorrect: calcium reduces gut absorption of levothyroxine. She takes no thyroid hormone, and the result would be a higher TSH.",
-        "Incorrect: enzyme induction speeds drug and steroid clearance. It does not produce a falsely low TSH with a falsely high free T₄ on immunoassay."
-      ],
-      "visual_clues": [],
-      "visual_target": "Text-only conceptual reasoning item",
-      "joint_panels": [],
-      "image": null,
-      "zoom_image": null,
-      "original_image": null,
-      "original_filename": null,
-      "citations": [
-        {
-          "document": "EX.10 Unintended Effects of Medications & Supplements on Endocrine Function (Scholar Rx Brick)",
-          "page": 1
-        }
-      ],
-      "ground_truth_confidence": "high",
-      "ground_truth_basis": "Verified directly against Scholar Rx Brick EX Detailed Notes.",
-      "accepted_synonyms": [],
-      "review_status": "approved",
-      "case_context": null,
-      "condition_name": "Biotin Immunoassay Interference",
-      "condition_overview": "Always take a complete supplement history before treating unexpected endocrine lab abnormalities; pausing high-dose biotin for 2–3 days and retesting prevents misdiagnosis and unnecessary antithyroid drugs.",
-      "exam_block": "quiz2"
-    },
-    {
-      "question_id": "q-ex10-amiodarone-lithium-thyroid",
-      "source_group_id": "g-094c58e10860e400b794",
-      "collection": "EX.10",
-      "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
-      "format_type": "vignette",
-      "reasoning_order": 3,
-      "study_skill": "mechanism",
-      "question_type": "Drug-Induced Endocrinopathy",
-      "tested_concept": "Amiodarone and lithium mechanisms of thyroid and renal endocrine disruption",
-      "stem": "A 64-year-old man started on amiodarone for atrial fibrillation develops thyroid dysfunction, while a 41-year-old woman on chronic lithium develops goiter and hypothyroidism. Which mechanistic pairing accurately describes how lithium and amiodarone disrupt thyroid physiology?",
-      "options": [
-        "Lithium directly stimulates TSH receptors causing Graves disease; amiodarone selectively destroys parathyroid chief cells",
-        "Lithium inhibits thyroid hormone synthesis/release; amiodarone causes iodine excess and blocks 5'-deiodinase",
-        "Lithium blocks hepatic TBG synthesis causing low total T₄; amiodarone triggers biotin-like immunoassay interference",
-        "Lithium stimulates renal aquaporin-2 insertion causing SIADH; amiodarone accelerates peripheral T₄-to-T₃ conversion"
-      ],
-      "correct_index": 1,
-      "explanation": "Step 1. Lithium concentrates in the thyroid gland and directly inhibits iodine uptake, thyroglobulin processing, and thyroid hormone release (causing hypothyroidism/goiter, alongside nephrogenic DI in the kidney). Step 2. Amiodarone is ~37% iodine by weight and inhibits 5'-deiodinase; it can cause hypothyroidism (Wolff-Chaikoff) or hyperthyroidism via Type 1 (Jod-Basedow iodine excess) or Type 2 (direct destructive thyroiditis).",
-      "choice_rationales": [
-        "Incorrect: lithium lowers thyroid hormone output rather than stimulating the TSH receptor, and amiodarone's harm is to the thyroid, not parathyroid chief cells.",
-        "Correct: lithium suppresses TSH-driven synthesis and release, so hormone falls and TSH-driven goiter can follow. Amiodarone delivers a large iodine load and blocks 5′-deiodinase, so it can disturb thyroid function in either direction.",
-        "Incorrect: neither drug's main thyroid effect is a loss of TBG or an assay artifact. Both change hormone production or conversion.",
-        "Incorrect: lithium impairs the kidney's response to AVP rather than causing SIADH, and amiodarone slows T₄ to T₃ conversion rather than speeding it."
-      ],
-      "visual_clues": [],
-      "visual_target": "Text-only conceptual reasoning item",
-      "joint_panels": [],
-      "image": null,
-      "zoom_image": null,
-      "original_image": null,
-      "original_filename": null,
-      "citations": [
-        {
-          "document": "EX.10 Unintended Effects of Medications & Supplements on Endocrine Function (Scholar Rx Brick)",
-          "page": 1
-        }
-      ],
-      "ground_truth_confidence": "high",
-      "ground_truth_basis": "Verified directly against Scholar Rx Brick EX Detailed Notes.",
-      "accepted_synonyms": [],
-      "review_status": "approved",
-      "case_context": null,
-      "condition_name": "Lithium & Amiodarone Endocrine Effects",
-      "condition_overview": "Distinguishing drug-induced thyroid disease from primary thyroid disease relies on timing after drug initiation, dose-response relationship, and reversibility on drug modification.",
-      "exam_block": "quiz2",
-      "about_images": [
-        {
-          "image": "assets/display/teach-amiodarone-thyroid-89a1f081a7ae2e40.webp",
-          "caption": "Amiodarone-induced thyroid dysfunction mechanisms",
-          "source": "Endo Pictures · E15"
-        }
-      ]
-    },
-    {
-      "question_id": "q-ex10-steroids-hpa-megestrol",
-      "source_group_id": "g-facba3ea239a327975f8",
-      "collection": "EX.10",
-      "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
-      "format_type": "vignette",
-      "reasoning_order": 2,
-      "study_skill": "mechanism",
-      "question_type": "Feedback Loop Disruption",
-      "tested_concept": "Exogenous glucocorticoid (including inhaled & megestrol) HPA axis suppression",
-      "stem": "A 58-year-old man with severe COPD using high-dose inhaled fluticasone plus oral megestrol acetate for appetite stimulation develops fatigue, hypotension, and hyponatremia after abruptly stopping both agents. Morning cortisol and ACTH are both markedly low. What mechanism explains this presentation?",
-      "options": [
-        "Megestrol acetate blocked peripheral glucocorticoid receptors, triggering compensatory ACTH elevation and hyperpigmentation",
-        "Inhaled corticosteroids directly destroyed the adrenal zona glomerulosa, causing primary Addison disease with high ACTH",
-        "Exogenous glucocorticoid activity suppressed HPA negative feedback, causing secondary adrenal insufficiency",
-        "Abrupt cessation triggered acute pituitary apoplexy with cavernous sinus ophthalmoplegia"
-      ],
-      "correct_index": 2,
-      "explanation": "Step 1. Systemic absorption of high-dose inhaled glucocorticoids—as well as progestins with intrinsic glucocorticoid activity like megestrol acetate—exerts chronic negative feedback on hypothalamic CRH and pituitary ACTH. Step 2. Prolonged ACTH suppression causes adrenal fasciculata atrophy, so abrupt withdrawal precipitates iatrogenic secondary adrenal insufficiency (low cortisol + low ACTH), requiring gradual tapering.",
-      "choice_rationales": [
-        "Incorrect: megestrol has glucocorticoid activity, so it suppresses ACTH. Receptor blockade would raise ACTH, and her ACTH is low.",
-        "Incorrect: destroying the adrenal cortex would give high ACTH. Inhaled steroid acts mainly by feedback, not by destroying the gland.",
-        "Correct: both drugs act on glucocorticoid receptors and suppress CRH and ACTH. The unstimulated adrenal cannot make enough cortisol when they stop suddenly, which is why such therapy is tapered.",
-        "Incorrect: apoplexy is sudden hemorrhage with headache and eye findings. Her picture follows drug withdrawal."
-      ],
-      "visual_clues": [],
-      "visual_target": "Text-only conceptual reasoning item",
-      "joint_panels": [],
-      "image": null,
-      "zoom_image": null,
-      "original_image": null,
-      "original_filename": null,
-      "citations": [
-        {
-          "document": "EX.10 Unintended Effects of Medications & Supplements on Endocrine Function (Scholar Rx Brick)",
-          "page": 1
-        }
-      ],
-      "ground_truth_confidence": "high",
-      "ground_truth_basis": "Verified directly against Scholar Rx Brick EX Detailed Notes.",
-      "accepted_synonyms": [],
-      "review_status": "approved",
-      "case_context": null,
-      "condition_name": "Iatrogenic HPA Axis Suppression",
-      "condition_overview": "Remember that non-oral steroids (inhaled, intra-articular, topical) and megestrol acetate can all suppress the HPA axis; abrupt withdrawal without a taper risks adrenal crisis.",
-      "exam_block": "quiz2",
-      "about_images": [
-        {
-          "image": "assets/display/teach-cortisol-reg-3375428708bea742.webp",
-          "caption": "HPA axis cortisol regulation and exogenous steroid feedback suppression",
-          "source": "Endo Pictures · E20"
-        }
-      ]
-    },
-    {
-      "question_id": "q-ex10-estrogen-tbg-and-checkpoint",
-      "source_group_id": "g-1449a41f2e422b3a3a05",
-      "collection": "EX.10",
-      "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
-      "format_type": "vignette",
-      "reasoning_order": 2,
-      "study_skill": "interpretation",
-      "question_type": "Pharmacology",
-      "tested_concept": "Estrogen-induced TBG elevation vs immune checkpoint inhibitor endocrinopathies",
-      "stem": "A clinically euthyroid 27-year-old woman begins an oral estrogen-containing contraceptive pill. Three months later, routine laboratory testing shows elevated total serum T₄ with normal free T₄ and normal TSH. Which mechanism best explains these results?",
-      "options": [
-        "Immune checkpoint blockade triggering autoimmune destructive thyroiditis with transient hormone release",
-        "Direct estrogen stimulation of pituitary thyrotrophs increasing TSH-driven follicular T₄ synthesis",
-        "Inhibition of peripheral 5'-deiodinase preventing conversion of circulating T₄ into active T₃",
-        "Estrogen-stimulated hepatic TBG synthesis raising bound total T₄ with normal free T₄"
-      ],
-      "correct_index": 3,
-      "explanation": "Step 1. Oral estrogens stimulate hepatic synthesis of hormone-binding globulins (TBG, CBG, SHBG), increasing protein-bound total serum T₄ while an intact hypothalamic-pituitary-thyroid axis maintains normal biologically active free T₄ and normal TSH. Step 2. By contrast, immune checkpoint inhibitors (CTLA-4 and PD-1 blockers) cause genuine autoimmune endocrinopathies—such as lymphocytic hypophysitis, destructive thyroiditis, and autoimmune diabetes—with abnormal free hormone and TSH values.",
-      "choice_rationales": [
-        "Incorrect: checkpoint inhibitors release T cells to attack endocrine tissue, which disturbs free hormone and TSH. She takes an estrogen pill and both are normal.",
-        "Incorrect: if estrogen drove thyrotrophs, TSH and free T₄ would change. They are normal.",
-        "Incorrect: blocking 5′-deiodinase would slow T₄ to T₃ conversion. It would not explain a rise confined to protein-bound T₄ in a woman who just started estrogen.",
-        "Correct: oral estrogen makes the liver produce more TBG, which binds more T₄ and raises the total. Feedback restores the free fraction, so free T₄, TSH and her clinical state stay normal and no treatment is needed."
-      ],
-      "visual_clues": [],
-      "visual_target": "Text-only conceptual reasoning item",
-      "joint_panels": [],
-      "image": null,
-      "zoom_image": null,
-      "original_image": null,
-      "original_filename": null,
-      "citations": [
-        {
-          "document": "EX.10 Unintended Effects of Medications & Supplements on Endocrine Function (Scholar Rx Brick)",
-          "page": 1
-        }
-      ],
-      "ground_truth_confidence": "high",
-      "ground_truth_basis": "Verified directly against Scholar Rx Brick EX Detailed Notes.",
-      "accepted_synonyms": [],
-      "review_status": "approved",
-      "case_context": null,
-      "condition_name": "Transport Protein Interference & Checkpoint Endocrinopathies",
-      "condition_overview": "Because women taking oral estrogens or during pregnancy have higher TBG, patients with preexisting hypothyroidism who cannot up-regulate endogenous T₄ often require an upward adjustment of their levothyroxine dose.",
-      "exam_block": "quiz2",
-      "about_images": [
-        {
-          "image": "assets/display/teach-tbg-response-269dcde0f0a53a47.webp",
-          "caption": "TBG elevation raising total T₄ while free T₄ stays normal",
-          "source": "Endo Pictures · E10"
-        }
-      ]
     },
     {
       "question_id": "q-e6-degarelix-vs-leuprolide",
@@ -5104,7 +4834,7 @@
       "options": [
         "Anti-CD3 on T lymphocytes; delays progression to overt Stage 3 T1D without permanent prevention",
         "Anti-RANKL on osteoblasts; permanently cures autoimmune β-cell destruction in Stage 1 T1D",
-        "Agonist at β-cell K_ATP channels; stimulates acute insulin release during diabetic ketoacidosis",
+        "Agonist at β-cell KATP channels; stimulates acute insulin release during diabetic ketoacidosis",
         "Anti-IGF-1R on orbital fibroblasts; reverses insulin resistance in obese adolescents with T2D"
       ],
       "correct_index": 0,
@@ -5112,7 +4842,7 @@
       "choice_rationales": [
         "Correct: Teplizumab targets CD3 on T lymphocytes to blunt autoimmune β-cell destruction, delaying Stage 3 T1D onset without permanently preventing disease.",
         "Incorrect: Denosumab (not teplizumab) targets RANKL, and teplizumab delays—rather than permanently cures—type 1 diabetes.",
-        "Incorrect: Sulfonylureas/meglitinides modulate K_ATP channels; teplizumab is an immunomodulatory anti-CD3 antibody.",
+        "Incorrect: Sulfonylureas/meglitinides modulate KATP channels; teplizumab is an immunomodulatory anti-CD3 antibody.",
         "Incorrect: Teprotumumab (not teplizumab) targets IGF-1R for Graves orbitopathy."
       ],
       "condition_name": "Teplizumab (Anti-CD3 mAb in Early Type 1 Diabetes)",
@@ -5231,7 +4961,7 @@
       "options": [
         "Pumps lack a basal depot, whereas glargine, degludec, and detemir maintain steady basal levels",
         "Insulin pumps infuse NPH suspension that precipitates inside the catheter and blocks glucagon release",
-        "Insulin glargine and degludec have a 3-hour duration that prevents ketoacidosis only during meals",
+        "Insulin glargine and degludec have a 3-hour duration covering brief postprandial glucose spikes",
         "Insulin detemir stimulates endogenous β-cell insulin secretion even when the pump disconnects"
       ],
       "correct_index": 0,
@@ -5275,7 +5005,7 @@
       "stem": "A patient with type 1 diabetes is found unconscious at home from severe insulin-induced hypoglycemia with no IV access available. Caregivers administer intranasal glucagon powder (Baqsimi 3 mg) or IM glucagon (1 mg). Why can glucagon rescue fail in a severely malnourished or alcohol-intoxicated patient?",
       "options": [
         "Glucagon relies on hepatic glycogenolysis/gluconeogenesis, failing if glycogen is depleted",
-        "Glucagon acts exclusively by mobilizing skeletal muscle glycogen directly into the systemic bloodstream",
+        "Glucagon raises glucose primarily by mobilizing skeletal muscle glycogen directly into systemic blood",
         "Intranasal glucagon requires concurrent IV potassium infusion to activate hepatic glucagon receptors",
         "Glucagon works by blocking renal SGLT2 transporters to prevent urinary glucose loss"
       ],
@@ -5320,7 +5050,7 @@
       "stem": "A patient with insulin-dependent type 1 diabetes has persistent postprandial glucose spikes despite mealtime rapid-acting insulin and starts subcutaneous pramlintide immediately before meals. How does pramlintide blunt postprandial hyperglycemia?",
       "options": [
         "Slows gastric emptying, suppresses postprandial glucagon, and increases satiety",
-        "Closes pancreatic β-cell K_ATP channels to trigger rapid endogenous insulin exocytosis",
+        "Closes pancreatic β-cell KATP channels to trigger rapid endogenous insulin exocytosis",
         "Blocks proximal tubular SGLT2 transporters to excrete excess postprandial glucose in urine",
         "Activates nuclear PPARγ receptors in adipose tissue over 8–12 weeks to reduce insulin resistance"
       ],
@@ -5328,7 +5058,7 @@
       "explanation": "Step 1. Pramlintide is a synthetic analog of amylin (islet amyloid polypeptide), a peptide normally co-secreted with insulin by pancreatic β cells. Step 2. Given s.c. immediately before meals (150-min duration) in insulin-treated T1D or T2D, pramlintide strongly reduces postprandial glucose and promotes weight loss by slowing gastric emptying, suppressing glucagon, and increasing hypothalamic satiety—with GI discomfort and insulin-associated hypoglycemia as main toxicities.",
       "choice_rationales": [
         "Correct: Pramlintide mimics β-cell amylin to slow gastric emptying, inhibit glucagon, and increase satiety without directly stimulating insulin release.",
-        "Incorrect: Closing β-cell K_ATP channels describes sulfonylureas and meglitinides, which are ineffective in type 1 diabetes.",
+        "Incorrect: Closing β-cell KATP channels describes sulfonylureas and meglitinides, which are ineffective in type 1 diabetes.",
         "Incorrect: Blocking proximal tubular SGLT2 describes `-gliflozin` agents, not pramlintide.",
         "Incorrect: Slow nuclear PPARγ activation describes thiazolidinediones (pioglitazone/rosiglitazone), not pramlintide."
       ],
@@ -5358,7 +5088,7 @@
       "options": [
         "Euglycemic alone, weight-neutral/loss, lowers hepatic glucose output, CV benefit, PCOS use",
         "High risk of severe hypoglycemia alone, causes marked weight gain, and worsens myocardial infarction risk",
-        "Stimulates β-cell insulin release via K_ATP closure, raises LDL cholesterol, and is restricted to type 1 diabetes",
+        "Stimulates β-cell insulin release via KATP closure, raises LDL cholesterol, and is restricted to type 1 diabetes",
         "Blocks proximal tubular SGLT2, causes Fournier gangrene, and requires subcutaneous weekly injection"
       ],
       "correct_index": 0,
@@ -5366,7 +5096,7 @@
       "choice_rationales": [
         "Correct: Metformin is euglycemic alone, weight-neutral/weight-loss, lowers hepatic glucose production, cuts macrovascular/microvascular mortality (UKPDS), and treats PCOS off-label.",
         "Incorrect: Severe hypoglycemia and weight gain characterize sulfonylureas and insulin, not metformin monotherapy.",
-        "Incorrect: K_ATP closure describes sulfonylureas/glinides, and metformin lowers (not raises) triglycerides/LDL.",
+        "Incorrect: KATP closure describes sulfonylureas/glinides, and metformin lowers (not raises) triglycerides/LDL.",
         "Incorrect: SGLT2 blockade and Fournier gangrene belong to `-gliflozin` drugs, and metformin is an oral agent."
       ],
       "condition_name": "Metformin (First-Line Biguanide, UKPDS & PCOS)",
@@ -5404,7 +5134,7 @@
         "Lactic acidosis; contraindicated at eGFR < 30; treat with sodium bicarbonate (or dialysis)",
         "Euglycemic ketoacidosis; contraindicated at eGFR < 60 mL/min/1.73 m²; treat with thiamine alone",
         "Severe prolonged hypoglycemia; contraindicated at eGFR < 90 mL/min/1.73 m²; treat with 5% dextrose alone",
-        "Acute necrotizing pancreatitis; contraindicated only in Stage 5 ESRD; treat with intravenous NAD"
+        "Acute necrotizing pancreatitis; contraindicated in Stage 5 ESRD; treat with intravenous NAD"
       ],
       "correct_index": 0,
       "explanation": "Step 1. Metformin is excreted unchanged renally and carries a Black Box Warning for metformin-associated lactic acidosis (MALA): do not use when eGFR < 30 mL/min/1.73 m² (halve dose and do not initiate at eGFR 30–44; also avoid in hepatic failure, alcohol abuse, or cardiopulmonary insufficiency). Step 2. Preferred therapy to raise plasma pH in lactic acidosis is sodium bicarbonate (with hemodialysis in severe cases). On the CKD chart, metformin, SUs (glyburide/glibenclamide, gliclazide, gliquidone), and acarbose/miglitol stop at advanced CKD, whereas insulin, pioglitazone, repaglinide, and DPP-4 inhibitors (including vildagliptin/linagliptin) can still be used.",
@@ -5449,7 +5179,7 @@
         "Lowers CV mortality and promotes weight loss; boxed warning for thyroid C-cell tumors (MTC/MEN2)",
         "Increases heart failure hospitalizations and causes marked weight gain; boxed warning for lactic acidosis",
         "Weight-neutral with less HbA1c efficacy than DPP-4 inhibitors; boxed warning for Fournier gangrene",
-        "Stimulates glucose-independent insulin release via K_ATP closure; boxed warning for bladder cancer"
+        "Stimulates glucose-independent insulin release via KATP closure; boxed warning for bladder cancer"
       ],
       "correct_index": 0,
       "explanation": "Step 1. `-tide` incretin peptide analogs (exenatide/Bydureon, liraglutide, lixisenatide, albiglutide, dulaglutide, semaglutide, and dual GLP-1/GIP agonist tirzepatide) enhance glucose-dependent insulin secretion, suppress glucagon, slow gastric emptying, and curb hypothalamic appetite—delivering strong postprandial lowering, weight loss, and proven cardiovascular mortality reduction. Step 2. Key safety warnings include GI discomfort, rare pancreatitis, and a boxed warning for rodent thyroid C-cell tumors (contraindicated in personal/family history of medullary thyroid carcinoma or MEN2).",
@@ -5457,7 +5187,7 @@
         "Correct: GLP-1/incretin `-tide` analogs reduce cardiovascular morbidity/mortality and cause weight loss, while carrying a boxed warning for thyroid C-cell tumors (avoid in MTC/MEN2) and rare pancreatitis.",
         "Incorrect: Weight gain and heart failure belong to TZDs, and lactic acidosis is metformin's boxed warning.",
         "Incorrect: Weight-neutrality with lower efficacy describes DPP-4 inhibitors (`-gliptin`), and Fournier gangrene belongs to SGLT2 inhibitors.",
-        "Incorrect: K_ATP closure describes sulfonylureas, and bladder cancer is a rare pioglitazone concern."
+        "Incorrect: KATP closure describes sulfonylureas, and bladder cancer is a rare pioglitazone concern."
       ],
       "condition_name": "Incretin Peptide Analogs (-tide: Exenatide, Semaglutide, Tirzepatide, Liraglutide, Dulaglutide, Albiglutide, Lixisenatide)",
       "condition_overview": "Incretin `-tide` analogs (exenatide/Bydureon, semaglutide, tirzepatide, liraglutide, albiglutide, dulaglutide, lixisenatide): ↑ glucose-dependent insulin, ↓ glucagon, slow gastric emptying, weight loss, CV benefit; boxed warning for thyroid C-cell tumors (MTC/MEN2) and rare pancreatitis.",
@@ -5525,7 +5255,7 @@
       "reasoning_order": 3,
       "study_skill": "management",
       "question_type": "Sulfonylureas & Overdose Rescue",
-      "tested_concept": "Second-generation sulfonylureas (gl-: glyburide, glipizide, glimepiride) and obsolete first-generation tolbutamide bind SUR on β-cell K_ATP channels to trigger glucose-independent insulin release (third-line add-ons); major risks are weight gain and severe prolonged hypoglycemia (especially in elderly/renal impairment), rescued with glucose plus octreotide",
+      "tested_concept": "Second-generation sulfonylureas (gl-: glyburide, glipizide, glimepiride) and obsolete first-generation tolbutamide bind SUR on β-cell KATP channels to trigger glucose-independent insulin release (third-line add-ons); major risks are weight gain and severe prolonged hypoglycemia (especially in elderly/renal impairment), rescued with glucose plus octreotide",
       "stem": "An 81-year-old patient with type 2 diabetes and worsening renal function takes a second-generation `gl-` sulfonylurea (glyburide, glipizide, or glimepiride; compared with obsolete first-generation tolbutamide) and presents with recurrent severe prolonged hypoglycemia despite IV dextrose boluses. Which pharmacologic antidote directly suppresses continued β-cell insulin release in severe sulfonylurea overdose?",
       "options": [
         "Octreotide (somatostatin analog suppressing β-cell insulin release)",
@@ -5534,7 +5264,7 @@
         "Teplizumab (anti-CD3 antibody blocking T-cell β-cell destruction)"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Sulfonylureas (2nd-gen glyburide, glipizide, glimepiride; obsolete 1st-gen tolbutamide, which also carried ischemic-preconditioning CV concern) bind the SUR subunit of β-cell K_ATP channels to trigger glucose-independent insulin release—causing weight gain and dangerous, prolonged hypoglycemia (especially in elderly patients or renal/hepatic impairment). Step 2. In severe sulfonylurea overdose, dextrose alone can trigger rebound insulin release; **octreotide** (a somatostatin analog) directly inhibits pancreatic insulin secretion alongside glucose support.",
+      "explanation": "Step 1. Sulfonylureas (2nd-gen glyburide, glipizide, glimepiride; obsolete 1st-gen tolbutamide, which also carried ischemic-preconditioning CV concern) bind the SUR subunit of β-cell KATP channels to trigger glucose-independent insulin release—causing weight gain and dangerous, prolonged hypoglycemia (especially in elderly patients or renal/hepatic impairment). Step 2. In severe sulfonylurea overdose, dextrose alone can trigger rebound insulin release; **octreotide** (a somatostatin analog) directly inhibits pancreatic insulin secretion alongside glucose support.",
       "choice_rationales": [
         "Correct: Octreotide activates β-cell somatostatin receptors to directly suppress ongoing sulfonylurea-driven insulin secretion in severe overdose.",
         "Incorrect: Sodium bicarbonate treats metformin-associated lactic acidosis, not sulfonylurea hypoglycemia.",
@@ -5566,8 +5296,8 @@
       "reasoning_order": 2,
       "study_skill": "management",
       "question_type": "Non-Sulfonylurea K_ATP Modulators (-glinide)",
-      "tested_concept": "Repaglinide (peak 1 hr, duration 4–5 hr; usable in CKD Stages 4–5) and nateglinide (peak 1 hr, duration <4 hr) are non-sulfonylurea `-glinide` K_ATP channel blockers taken immediately before meals primarily to control postprandial hyperglycemia, with hypoglycemia as main toxicity",
-      "stem": "A patient with type 2 diabetes and irregular meal schedules needs a short-acting oral K_ATP channel blocker taken right before each meal to target postprandial hyperglycemia without prolonged overnight insulin secretion. Which drug class and agents fit this profile?",
+      "tested_concept": "Repaglinide (peak 1 hr, duration 4–5 hr; usable in CKD Stages 4–5) and nateglinide (peak 1 hr, duration <4 hr) are non-sulfonylurea `-glinide` KATP channel blockers taken immediately before meals primarily to control postprandial hyperglycemia, with hypoglycemia as main toxicity",
+      "stem": "A patient with type 2 diabetes and irregular meal schedules needs a short-acting oral KATP channel blocker taken right before each meal to target postprandial hyperglycemia without prolonged overnight insulin secretion. Which drug class and agents fit this profile?",
       "options": [
         "Non-sulfonylurea glinides: repaglinide (4–5 hr) and nateglinide (<4 hr)",
         "Biguanides: metformin immediate-release taken once weekly before bed",
@@ -5575,12 +5305,12 @@
         "Long-acting basal insulins: insulin glargine and insulin degludec taken before meals"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Repaglinide (duration 4–5 hr; also usable in advanced CKD) and nateglinide (duration <4 hr) are non-sulfonylurea K_ATP channel modulators (`-glinide` suffix) that peak within ~1 hour. Step 2. Taken immediately before meals, they stimulate rapid, brief insulin secretion targeting postprandial hyperglycemia (skipping a dose if a meal is skipped), with hypoglycemia as their primary adverse effect.",
+      "explanation": "Step 1. Repaglinide (duration 4–5 hr; also usable in advanced CKD) and nateglinide (duration <4 hr) are non-sulfonylurea KATP channel modulators (`-glinide` suffix) that peak within ~1 hour. Step 2. Taken immediately before meals, they stimulate rapid, brief insulin secretion targeting postprandial hyperglycemia (skipping a dose if a meal is skipped), with hypoglycemia as their primary adverse effect.",
       "choice_rationales": [
-        "Correct: Repaglinide and nateglinide (`-glinide`) are rapid-onset, short-duration K_ATP modulators taken immediately before meals for postprandial hyperglycemia.",
-        "Incorrect: Metformin is a biguanide that lowers fasting hepatic glucose output rather than acting as a rapid pre-meal K_ATP secretagogue.",
+        "Correct: Repaglinide and nateglinide (`-glinide`) are rapid-onset, short-duration KATP modulators taken immediately before meals for postprandial hyperglycemia.",
+        "Incorrect: Metformin is a biguanide that lowers fasting hepatic glucose output rather than acting as a rapid pre-meal KATP secretagogue.",
         "Incorrect: TZDs act via nuclear PPARγ with a slow onset over weeks to months, not a 1-hour pre-meal peak.",
-        "Incorrect: Glargine and degludec are >24-hour peakless basal insulins, not oral pre-meal K_ATP blockers."
+        "Incorrect: Glargine and degludec are >24-hour peakless basal insulins, not oral pre-meal KATP blockers."
       ],
       "condition_name": "Meglitinides (-glinide: Repaglinide, Nateglinide)",
       "condition_overview": "Repaglinide (peak 1 hr, duration 4–5 hr; CKD-usable) and nateglinide (peak 1 hr, duration <4 hr) are oral pre-meal K_ATP blockers targeting postprandial hyperglycemia; main toxicity is hypoglycemia.",
@@ -5612,7 +5342,7 @@
       "options": [
         "PPARγ/RXRα transcriptional remodeling takes weeks; reduce with gemfibrozil, raise with rifampin (CYP2C8)",
         "Slow renal SGLT2 saturation takes weeks to months; double dose with gemfibrozil and stop with rifampin",
-        "Gradual β-cell K_ATP channel synthesis takes weeks to months; metabolized exclusively by renal excretion without CYP interactions",
+        "Gradual β-cell KATP channel synthesis takes weeks to months; cleared via renal excretion without CYP interactions",
         "Delayed DPP-4 enzyme regeneration takes weeks to months; inhibited by rifampin and induced by gemfibrozil"
       ],
       "correct_index": 0,
@@ -5620,7 +5350,7 @@
       "choice_rationales": [
         "Correct: PPARγ/RXRα nuclear gene remodeling causes slow onset (weeks–months) and visceral-to-subcutaneous fat redistribution; hepatic CYP2C8 metabolism requires dose reduction with gemfibrozil and dose increase with rifampin.",
         "Incorrect: TZDs do not target renal SGLT2, and gemfibrozil inhibits (raises levels of)—rather than induces—CYP2C8.",
-        "Incorrect: TZDs are euglycemic insulin sensitizers metabolized by hepatic CYP2C8, not renally cleared K_ATP blockers.",
+        "Incorrect: TZDs are euglycemic insulin sensitizers metabolized by hepatic CYP2C8, not renally cleared KATP blockers.",
         "Incorrect: This reverses the CYP2C8 roles of gemfibrozil (inhibitor) and rifampin (inducer) and misstates the PPARγ target."
       ],
       "condition_name": "Thiazolidinediones (PPARγ, Fat Redistribution & CYP2C8 Interactions)",
@@ -5690,7 +5420,7 @@
       "options": [
         "Blocks proximal SGLT2 (threshold ~180 → ~90 mg/dL); genital mycosis, euglycemic DKA, Fournier gangrene",
         "Blocks collecting duct ENaC channels (raising serum K⁺); warns of thyroid C-cell tumors and lactic acidosis",
-        "Stimulates β-cell K_ATP closure (raising insulin); warns of congestive heart failure and bladder cancer",
+        "Stimulates β-cell KATP closure (raising insulin); warns of congestive heart failure and bladder cancer",
         "Inhibits intestinal α-glucosidase (delaying starch digestion); warns of severe hepatotoxicity and pancreatitis"
       ],
       "correct_index": 0,
@@ -5698,7 +5428,7 @@
       "choice_rationales": [
         "Correct: SGLT2 inhibitors block proximal tubular SGLT2 (threshold ~180 → ~90 mg/dL) and carry warnings for genital mycotic infections, euglycemic DKA, and rare Fournier gangrene.",
         "Incorrect: ENaC blockade is amiloride/triamterene (not SGLT2i), and thyroid C-cell tumors/lactic acidosis belong to GLP-1 analogs and metformin.",
-        "Incorrect: K_ATP closure is sulfonylureas, and CHF/bladder cancer belong to TZDs (SGLT2 inhibitors actually prevent HF hospitalization).",
+        "Incorrect: KATP closure is sulfonylureas, and CHF/bladder cancer belong to TZDs (SGLT2 inhibitors actually prevent HF hospitalization).",
         "Incorrect: Intestinal α-glucosidase inhibition describes acarbose and miglitol, not `-gliflozin` drugs."
       ],
       "condition_name": "SGLT2 Inhibitors (-gliflozin: Mechanism, Euglycemic DKA & Fournier Gangrene)",
@@ -5772,7 +5502,7 @@
       "options": [
         "Acarbose/miglitol block intestinal α-glucosidase (GI gas); colesevelam binds bile acids (mild glucose + LDL drop)",
         "Acarbose and miglitol sequester bile acids (lowering LDL); colesevelam inhibits pancreatic lipase (causing oily spotting)",
-        "Acarbose and miglitol close β-cell K_ATP channels; colesevelam blocks renal SGLT2 to cause glucosuria",
+        "Acarbose and miglitol close β-cell KATP channels; colesevelam blocks renal SGLT2 to cause glucosuria",
         "Both classes activate nuclear PPARγ in adipocytes and carry a boxed warning for congestive heart failure"
       ],
       "correct_index": 0,
@@ -5780,7 +5510,7 @@
       "choice_rationales": [
         "Correct: Acarbose and miglitol inhibit intestinal α-glucosidase (causing flatulence/diarrhea from undigested carbs), while colesevelam is a bile-acid sequestrant that mildly lowers glucose and reduces LDL.",
         "Incorrect: This swaps colesevelam's bile-acid sequestration with acarbose/miglitol, and orlistat (not colesevelam) inhibits pancreatic lipase.",
-        "Incorrect: Neither class closes β-cell K_ATP channels nor blocks renal SGLT2.",
+        "Incorrect: Neither class closes β-cell KATP channels nor blocks renal SGLT2.",
         "Incorrect: PPARγ activation and CHF contraindication belong to thiazolidinediones, not gut-acting acarbose/miglitol or colesevelam."
       ],
       "condition_name": "α-Glucosidase Inhibitors (Acarbose, Miglitol) & Colesevelam",
@@ -5828,6 +5558,732 @@
           "page": 42
         }
       ]
+    },
+    {
+      "question_id": "q-ex4-rq-07-setmelanotide-mc4r-hyperpigmentation",
+      "collection": "EX.4",
+      "exam_block": "quiz1",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.4 Q7: Setmelanotide (MC4R agonist) causes skin hyperpigmentation via melanocortin signaling",
+      "stem": "A 9-year-old girl with severe early-onset hyperphagia and obesity due to biallelic POMC deficiency starts setmelanotide, a melanocortin-4 receptor (MC4R) agonist. Which adverse effect is most directly predicted by melanocortin pathway activation?",
+      "options": [
+        "Diffuse skin hyperpigmentation",
+        "Severe orthostatic hypotension",
+        "Thyroid follicular hyperplasia",
+        "Osteoclastic bone resorption"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Setmelanotide activates melanocortin receptors, stimulating melanocyte melanin synthesis and causing skin darkening/hyperpigmentation.",
+        "Incorrect: Orthostatic hypotension reflects adrenal insufficiency or autonomic failure, not melanocortin-4 receptor agonism.",
+        "Incorrect: Thyroid follicular hyperplasia is driven by TSH stimulation, not hypothalamic MC4R activation.",
+        "Incorrect: Osteoclastic bone resorption is driven by continuous PTH elevation, not melanocortin receptor agonists."
+      ],
+      "explanation": "POMC cleaves into ACTH, α-MSH, and β-endorphin; setmelanotide restores hypothalamic MC4R satiety signaling while cross-stimulating melanocortin receptors on melanocytes to darken skin.",
+      "teaching_takeaway": "Setmelanotide treats POMC/LEPR deficiency obesity via MC4R agonism and causes skin hyperpigmentation.",
+      "citations": [
+        "EX.4 Hypothalamic-Pituitary Axis (Q7)"
+      ],
+      "source_group_id": "q-ex4-rq-07-setmelanotide-mc4r-hyperpigmentation",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex6-rq-12-ptu-methimazole-tpo-inhibition",
+      "collection": "EX.6",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.6 Q12: PTU and methimazole inhibit thyroid peroxidase (TPO) to reduce T₃/T₄ synthesis",
+      "stem": "A 35-year-old woman with newly diagnosed Graves hyperthyroidism starts a thionamide (methimazole or propylthiouracil). What is the primary shared mechanism of both agents?",
+      "options": [
+        "Inhibit thyroid peroxidase to cut T₃/T₄ synthesis",
+        "Block sodium-iodide symporter iodide uptake",
+        "Prevent endocytosis of colloid thyroglobulin",
+        "Accelerate hepatic glucuronidation of T₄"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Both methimazole and PTU inhibit thyroid peroxidase (TPO), blocking iodide organification and iodotyrosine coupling to decrease T₃/T₄ synthesis.",
+        "Incorrect: Perchlorate and thiocyanate competitively block NIS iodide uptake, whereas thionamides target TPO.",
+        "Incorrect: High-dose iodide (Lugol/KI) rapidly blocks colloid endocytosis and hormone release, not thionamides.",
+        "Incorrect: Phenytoin, carbamazepine, and rifampin accelerate hepatic T₄ clearance, whereas thionamides inhibit synthesis."
+      ],
+      "explanation": "Thionamides (methimazole and PTU) block TPO-catalyzed organification and coupling; PTU additionally inhibits peripheral 5'-deiodinase conversion of T₄ to T₃.",
+      "teaching_takeaway": "Methimazole & PTU both inhibit TPO (synthesis); PTU also blocks peripheral T₄ → T₃ conversion.",
+      "citations": [
+        "EX.6 All About the Thyroid (Q12, verified via E15)"
+      ],
+      "source_group_id": "q-ex6-rq-12-ptu-methimazole-tpo-inhibition",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex6-rq-13-potassium-iodide-thyroid-storm-release",
+      "collection": "EX.6",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.6 Q13: High-dose potassium iodide rapidly blocks proteolytic release of T₃/T₄ in thyroid storm",
+      "stem": "A patient with Graves disease is admitted in thyroid storm and receives non-radioactive potassium iodide (Lugol solution) one hour after PTU. Which step is most rapidly inhibited by high-dose iodide to blunt acute hormone surge?",
+      "options": [
+        "Peripheral 5'-deiodination of T₄ to T₃",
+        "Proteolytic release of T₃/T₄ from thyroglobulin",
+        "Active iodide trapping by the NIS symporter",
+        "Pituitary transcription of TSH beta subunits"
+      ],
+      "correct_index": 1,
+      "choice_rationales": [
+        "Incorrect: Peripheral T₄ → T₃ deiodination is inhibited by PTU, propranolol, glucocorticoids, and iodinated radiocontrast, not primarily KI.",
+        "Correct: Pharmacologic iodide rapidly halts thyroglobulin endocytosis and proteolysis, sharply lowering release of preformed T₃/T₄ (while also causing Wolff-Chaikoff organification block).",
+        "Incorrect: NIS trapping is bypassed/downregulated over time, whereas the acute emergency action in storm is blocking hormone release.",
+        "Incorrect: Pituitary TSH is already suppressed in Graves storm and is not the target of potassium iodide."
+      ],
+      "explanation": "High-dose potassium iodide is given after a thionamide in thyroid storm because it rapidly inhibits thyroglobulin proteolysis and hormone release from the gland.",
+      "teaching_takeaway": "KI / Lugol solution in thyroid storm: give AFTER thionamide; rapidly blocks proteolytic T₃/T₄ release.",
+      "citations": [
+        "EX.6 All About the Thyroid (Q13, verified via E15)"
+      ],
+      "source_group_id": "q-ex6-rq-13-potassium-iodide-thyroid-storm-release",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex6-rq-14-thyroid-storm-drug-sequence",
+      "collection": "EX.6",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "tested_concept": "EX.6 Q14: Thyroid storm sequence gives beta-blocker/thionamide before iodide, plus steroid",
+      "stem": "A 42-year-old woman with Graves disease presents with fever 39.8 °C, HR 158/min, agitation, and delirium (thyroid storm). Which pharmacologic sequence properly protects against worsening hormone synthesis from an iodine load?",
+      "options": [
+        "Beta-blocker → Thionamide → Iodide → Steroid",
+        "Iodide → Thionamide → Beta-blocker → Steroid",
+        "Beta-blocker → Iodide → Thionamide → Steroid",
+        "Steroid → Iodide → Beta-blocker → Thionamide"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Immediate beta-blockade stabilizes adrenergic storm, thionamide (PTU) blocks new synthesis first, iodide follows (≥1 hr later) to block release without Jod-Basedow fuel, and steroids cut T₄ → T₃ conversion.",
+        "Incorrect: Giving iodide before a thionamide supplies substrate for rapid new thyroid hormone synthesis (Jod-Basedow exacerbation).",
+        "Incorrect: Administering iodide prior to a thionamide risks fueling additional T₃/T₄ synthesis before TPO is blocked.",
+        "Incorrect: Giving iodide before thionamide and delaying beta-blockade leaves adrenergic storm uncontrolled and risks worsening hormone synthesis."
+      ],
+      "explanation": "In thyroid storm, control adrenergic toxicity (propranolol) and block synthesis (PTU) BEFORE giving iodide (≥1 hour later), and add hydrocortisone/dexamethasone to curb peripheral T₄ → T₃ conversion.",
+      "teaching_takeaway": "Thyroid storm rule: Thionamide (PTU) ALWAYS precedes iodide by ≥1 hour; pair with propranolol and glucocorticoid.",
+      "citations": [
+        "EX.6 All About the Thyroid (Q14, verified via E15)"
+      ],
+      "source_group_id": "q-ex6-rq-14-thyroid-storm-drug-sequence",
+      "skill_focus": "management"
+    },
+    {
+      "question_id": "q-ex6-rq-15-propranolol-thyrotoxicosis-rationale",
+      "collection": "EX.6",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.6 Q15: Propranolol controls adrenergic symptoms and reduces peripheral T₄ to T₃ conversion",
+      "stem": "While awaiting thyroid antibody and uptake results in a markedly tachycardic, tremulous patient with elevated free T₄ and suppressed TSH, the clinician starts propranolol. What is the primary dual benefit of propranolol?",
+      "options": [
+        "Controls adrenergic signs and cuts T₄ → T₃ conversion",
+        "Inhibits thyroid peroxidase hormone synthesis",
+        "Blocks proteolytic release of stored colloid",
+        "Accelerates renal clearance of free T₄"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Propranolol rapidly blunts β-adrenergic tachycardia/tremor and (at high doses) inhibits peripheral 5'-deiodinase conversion of T₄ to T₃.",
+        "Incorrect: Thyroid peroxidase inhibition is the mechanism of thionamides (methimazole, PTU), not beta-blockers.",
+        "Incorrect: Blocking stored hormone release is the mechanism of high-dose potassium iodide, not propranolol.",
+        "Incorrect: Propranolol does not increase renal elimination of thyroid hormone."
+      ],
+      "explanation": "Propranolol provides immediate symptomatic relief of hyperthyroid adrenergic excess while decreasing peripheral conversion of T₄ to active T₃.",
+      "teaching_takeaway": "Propranolol in thyrotoxicosis = β-blockade for symptoms + ↓ peripheral T₄ → T₃ conversion.",
+      "citations": [
+        "EX.6 All About the Thyroid (Q15, verified via E15)"
+      ],
+      "source_group_id": "q-ex6-rq-15-propranolol-thyrotoxicosis-rationale",
+      "skill_focus": "management"
+    },
+    {
+      "question_id": "q-ex8-rq-04-spironolactone-aldosterone-antagonist",
+      "collection": "EX.8",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.8 Q4: Spironolactone competitively antagonizes aldosterone receptors, causing hyperkalemia and acidosis",
+      "stem": "A 64-year-old man with heart failure with reduced ejection fraction starts a potassium-sparing diuretic and develops serum K⁺ 5.9 mEq/L and non-anion-gap metabolic acidosis. What is the drug's mechanism of action?",
+      "options": [
+        "Inhibition of distal tubule Na⁺-Cl⁻ cotransporter",
+        "Inhibition of thick ascending limb NKCC2",
+        "Competitive aldosterone receptor antagonism",
+        "Inhibition of proximal carbonic anhydrase"
+      ],
+      "correct_index": 2,
+      "choice_rationales": [
+        "Incorrect: Thiazide diuretics block DCT NaCl reabsorption and cause hypokalemia and metabolic alkalosis.",
+        "Incorrect: Loop diuretics block NKCC2 and cause hypokalemia and metabolic alkalosis.",
+        "Correct: Spironolactone competitively blocks mineralocorticoid (aldosterone) receptors in collecting ducts, impairing K⁺ and H⁺ excretion to cause hyperkalemia and metabolic acidosis.",
+        "Incorrect: Carbonic anhydrase inhibitors (acetazolamide) cause metabolic acidosis paired with hypokalemia, not hyperkalemia."
+      ],
+      "explanation": "Spironolactone improves mortality in HFrEF by competitively blocking aldosterone receptors, with key toxicities of hyperkalemia and metabolic acidosis.",
+      "teaching_takeaway": "Spironolactone = competitive aldosterone receptor antagonist → hyperkalemia + metabolic acidosis.",
+      "citations": [
+        "EX.8 Adrenal Cortex and Medullary Disorders (Q4)"
+      ],
+      "source_group_id": "q-ex8-rq-04-spironolactone-aldosterone-antagonist",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex8-rq-06-corticosteroid-neutrophil-demargination",
+      "collection": "EX.8",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.8 Q6: Corticosteroids raise circulating WBC count via neutrophil demargination from vessel walls",
+      "stem": "Two days after starting high-dose IV methylprednisolone for an asthma exacerbation, an afebrile patient's WBC count rises from 7,800 to 16,500/µL with 88% mature neutrophils and no bands. What causes this leukocytosis?",
+      "options": [
+        "Inhibition of splenic neutrophil clearance",
+        "Accelerated marrow myeloblast proliferation",
+        "Demargination of neutrophils from vessel walls",
+        "Complement-mediated bone marrow release"
+      ],
+      "correct_index": 2,
+      "choice_rationales": [
+        "Incorrect: Splenic clearance inhibition is not the primary mechanism of corticosteroid-induced neutrophilia.",
+        "Incorrect: Steroid leukocytosis occurs rapidly from demargination and prolonged survival, not acute marrow blast proliferation.",
+        "Correct: Glucocorticoids downregulate adhesion molecules, releasing marginated neutrophils from vascular endothelium into the circulating pool (mature neutrophilia without left shift).",
+        "Incorrect: Corticosteroids suppress inflammatory/complement cascades rather than triggering complement-driven marrow release."
+      ],
+      "explanation": "Glucocorticoids cause benign, band-negative neutrophilic leukocytosis primarily by demarginating neutrophils from blood vessel walls into circulation.",
+      "teaching_takeaway": "Steroid leukocytosis = neutrophil demargination from vessel walls (mature PMNs, no fever/bands).",
+      "citations": [
+        "EX.8 Adrenal Cortex and Medullary Disorders (Q6)"
+      ],
+      "source_group_id": "q-ex8-rq-06-corticosteroid-neutrophil-demargination",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex8-rq-07-abrupt-prednisone-withdrawal-hpa",
+      "collection": "EX.8",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.8 Q7: Abrupt cessation of chronic prednisone causes secondary adrenal insufficiency via HPA suppression",
+      "stem": "A 49-year-old man who took oral prednisone 20 mg/day for 6 months for severe asthma abruptly stops the drug and presents 4 days later with vomiting, weakness, BP 82/50 mmHg, and normal serum potassium. What caused this crisis?",
+      "options": [
+        "Suppression of the hypothalamic-pituitary-adrenal axis",
+        "Autoimmune destruction of the zona glomerulosa",
+        "Rebound hypersecretion of pituitary ACTH",
+        "Acute adrenal medullary catecholamine depletion"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Prolonged exogenous prednisone suppresses CRH and ACTH, causing adrenal fasciculata atrophy; abrupt withdrawal triggers secondary adrenal crisis while RAAS-driven aldosterone preserves K⁺.",
+        "Incorrect: Autoimmune destruction of the cortex (Addison disease) impairs aldosterone as well, causing hyperkalemia and hyperpigmentation.",
+        "Incorrect: Pituitary ACTH remains suppressed rather than rebounding immediately after chronic steroid cessation.",
+        "Incorrect: Exogenous glucocorticoids suppress the HPA cortical axis, not adrenal medullary catecholamine stores."
+      ],
+      "explanation": "Chronic supraphysiologic glucocorticoids suppress CRH/ACTH and atrophy the adrenal cortex; abrupt cessation precipitates secondary adrenal insufficiency (aldosterone usually preserved), so always taper.",
+      "teaching_takeaway": "Abrupt chronic steroid stop → HPA axis suppression & cortical atrophy → secondary AI (normal K⁺).",
+      "citations": [
+        "EX.8 Adrenal Cortex and Medullary Disorders (Q7)"
+      ],
+      "source_group_id": "q-ex8-rq-07-abrupt-prednisone-withdrawal-hpa",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex8-rq-09-dexamethasone-potent-gc-minimal-mc",
+      "collection": "EX.8",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.8 Q9: Dexamethasone provides ~25x glucocorticoid potency with negligible mineralocorticoid activity",
+      "stem": "A neuro-oncologist needs a potent systemic glucocorticoid to reduce cerebral vasogenic edema while minimizing sodium retention and hypokalemia. Which corticosteroid is most appropriate?",
+      "options": [
+        "Dexamethasone",
+        "Hydrocortisone",
+        "Fludrocortisone",
+        "Prednisone"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Dexamethasone has ~25× the glucocorticoid potency of hydrocortisone with negligible mineralocorticoid activity, avoiding fluid overload and hypokalemia.",
+        "Incorrect: Hydrocortisone (1× reference) has balanced glucocorticoid and mineralocorticoid activity, promoting Na⁺ retention.",
+        "Incorrect: Fludrocortisone is selected specifically for potent mineralocorticoid replacement in primary adrenal insufficiency.",
+        "Incorrect: Prednisone (~4× GC potency) retains moderate mineralocorticoid activity compared with dexamethasone."
+      ],
+      "explanation": "When potent anti-inflammatory/anti-edema glucocorticoid action is needed without fluid retention, dexamethasone (~25× GC, negligible MC) is the drug of choice.",
+      "teaching_takeaway": "Dexamethasone = ~25× GC potency, negligible MC activity (ideal for cerebral edema / DST).",
+      "citations": [
+        "EX.8 Adrenal Cortex and Medullary Disorders (Q9)"
+      ],
+      "source_group_id": "q-ex8-rq-09-dexamethasone-potent-gc-minimal-mc",
+      "skill_focus": "management"
+    },
+    {
+      "question_id": "q-ex8-rq-10-aromatase-inhibitor-postmenopausal-bc",
+      "collection": "EX.8",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.8 Q10: Aromatase inhibitors block conversion of adrenal androgens to estrogens in postmenopausal breast cancer",
+      "stem": "A 63-year-old postmenopausal woman with ER+/PR+/HER2− breast cancer starts anastrozole. Which enzymatic conversion of adrenal-derived precursors is blocked by this agent?",
+      "options": [
+        "Conversion of 11-deoxycortisol to cortisol",
+        "Conversion of cholesterol to pregnenolone",
+        "Conversion of testosterone to dihydrotestosterone",
+        "Conversion of testosterone to estradiol"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: 11-deoxycortisol → cortisol is catalyzed by 11β-hydroxylase (inhibited by metyrapone/osilodrostat).",
+        "Incorrect: Cholesterol → pregnenolone is catalyzed by cholesterol side-chain cleavage enzyme (CYP11A1), not aromatase.",
+        "Incorrect: Testosterone → DHT is catalyzed by 5α-reductase (inhibited by finasteride), not aromatase.",
+        "Correct: Aromatase inhibitors (anastrozole, letrozole, exemestane) block peripheral aromatase conversion of adrenal-derived testosterone → estradiol and androstenedione → estrone."
+      ],
+      "explanation": "After menopause, circulating estrogens arise mainly from peripheral aromatase conversion of adrenal androgens; anastrozole, letrozole, and exemestane block this step in ER+/PR+ breast cancer.",
+      "teaching_takeaway": "Postmenopausal ER+/PR+ breast cancer: aromatase inhibitors block adrenal androgen → estrogen conversion.",
+      "citations": [
+        "EX.8 Adrenal Cortex and Medullary Disorders (Q10)"
+      ],
+      "source_group_id": "q-ex8-rq-10-aromatase-inhibitor-postmenopausal-bc",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex10-rq-01-four-endocrine-disruption-pathways",
+      "collection": "EX.10",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.10 Q1: Medications disturb endocrine function via gland, receptor, transport, and feedback pathways",
+      "stem": "A clinician reviews how non-endocrine drugs and supplements unintentionally disrupt endocrine homeostasis. Which set of pathways encompasses the four major mechanisms of drug-induced endocrine disturbance?",
+      "options": [
+        "Hepatic CYP450 induction without hormone binding change",
+        "Isolated assay artifact without physiologic change",
+        "Direct autoimmune gland destruction without feedback",
+        "Direct gland, receptor, transport, and feedback effects"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: Altered hepatic metabolism is part of clearance, but does not capture direct gland, receptor, transport, and feedback effects.",
+        "Incorrect: While supplements like biotin cause assay artifacts, many drugs alter true physiology at glands, receptors, binding proteins, and feedback loops.",
+        "Incorrect: Direct gland toxicity is one mechanism, not the full spectrum of receptor, transport, and feedback disruptions.",
+        "Correct: Medications disturb endocrine systems across four mechanisms: direct gland effects, receptor interactions, transport protein interference, and feedback loop disruption."
+      ],
+      "explanation": "Evaluate unintended endocrine drug effects across four pillars: direct gland toxicity, receptor interference, binding/transport protein shifts, and feedback-loop disruption.",
+      "teaching_takeaway": "Four drug endocrine disruption pathways: direct gland, receptor, transport protein, and feedback loop.",
+      "citations": [
+        "EX.10 Unintended Medication/Supplement Effects (Q1)"
+      ],
+      "source_group_id": "q-ex10-rq-01-four-endocrine-disruption-pathways",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex10-rq-02-lithium-thyroid-synthesis-inhibition",
+      "collection": "EX.10",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.10 Q2: Lithium causes hypothyroidism by inhibiting thyroid hormone synthesis and release",
+      "stem": "A 44-year-old man with bipolar disorder maintained on lithium develops fatigue, cold intolerance, and elevated TSH. What is lithium's primary mechanism on thyroid function?",
+      "options": [
+        "Enhances active NIS iodide trapping",
+        "Stimulates follicular TSH receptors directly",
+        "Inhibits hormone synthesis and release",
+        "Accelerates peripheral T₄ to T₃ conversion"
+      ],
+      "correct_index": 2,
+      "choice_rationales": [
+        "Incorrect: Lithium impairs rather than enhances thyroidal iodine uptake and organification.",
+        "Incorrect: Lithium does not stimulate TSH receptors; TSH rises compensatorily in response to falling T₄/T₃.",
+        "Correct: Lithium inhibits thyroid hormone synthesis and release by interfering with iodine organification and thyroglobulin processing (TSH rises secondarily).",
+        "Incorrect: Lithium inhibits hormone release and synthesis rather than accelerating T₄ → T₃ activation."
+      ],
+      "explanation": "Lithium causes hypothyroidism (and goiter) by impairing iodine organification, thyroglobulin processing, and hormone release, prompting compensatory TSH elevation.",
+      "teaching_takeaway": "Lithium hypothyroidism = inhibits thyroid hormone synthesis & release (impaired organification/Tg processing).",
+      "citations": [
+        "EX.10 Unintended Medication/Supplement Effects (Q2)"
+      ],
+      "source_group_id": "q-ex10-rq-02-lithium-thyroid-synthesis-inhibition",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex10-rq-03-nonendocrine-drugs-levels-and-assays",
+      "collection": "EX.10",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.10 Q3: Non-endocrine drugs frequently alter both true hormone levels and laboratory assays",
+      "stem": "An internist evaluates an asymptomatic patient with discordant endocrine labs who takes several psychiatric and cardiovascular medications plus OTC supplements. How do non-endocrine agents most commonly affect hormone test interpretation?",
+      "options": [
+        "Prevent all hormone binding to plasma proteins",
+        "Cause irreversible necrosis of target endocrine glands",
+        "Eliminate negative feedback across pituitary axes",
+        "Alter circulating hormone levels and lab assays"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: Some drugs (e.g., estrogens, salicylates) shift binding proteins, rather than eliminating plasma protein binding.",
+        "Incorrect: Most drug-induced endocrine lab shifts are functional, reversible, or analytical rather than irreversible gland necrosis.",
+        "Incorrect: Drugs may modulate specific axes, not abolish feedback across all pituitary systems.",
+        "Correct: Non-endocrine drugs and supplements frequently alter true hormone concentrations (synthesis, transport, feedback) AND interfere with immunoassay readouts, risking misdiagnosis."
+      ],
+      "explanation": "Non-endocrine medications and supplements can shift both true physiology and immunoassay accuracy, so medication reconciliation is mandatory before diagnosing endocrine disease.",
+      "teaching_takeaway": "Non-endocrine drugs and supplements alter both true hormone levels AND lab immunoassays.",
+      "citations": [
+        "EX.10 Unintended Medication/Supplement Effects (Q3)"
+      ],
+      "source_group_id": "q-ex10-rq-03-nonendocrine-drugs-levels-and-assays",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex10-rq-04-biotin-immunoassay-stop-retest",
+      "collection": "EX.10",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.10 Q4: High-dose biotin interferes with streptavidin-biotin thyroid assays; stop and retest in 2-3 days",
+      "stem": "An asymptomatic 31-year-old woman taking high-dose over-the-counter biotin (vitamin B7) for hair and nail growth has labs mimicking Graves disease (suppressed TSH, high free T₄) despite a normal heart rate and exam. What is the best next step?",
+      "options": [
+        "Measure serum reverse T₃ immediately",
+        "Initiate methimazole and propranolol",
+        "Order a thyroid ultrasound and RAIU scan",
+        "Discontinue biotin and retest in 2–3 days"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: Reverse T₃ does not resolve streptavidin-biotin assay interference in an asymptomatic patient.",
+        "Incorrect: Starting antithyroid drugs for an analytical artifact risks iatrogenic hypothyroidism and drug toxicity.",
+        "Incorrect: Imaging and nuclear uptake scans are unnecessary before ruling out biotin assay interference.",
+        "Correct: High-dose biotin interferes with streptavidin-biotin immunoassays (falsely low TSH, falsely high free T₄); stopping biotin and retesting after 2–3 days reveals true euthyroid status."
+      ],
+      "explanation": "High-dose biotin distorts streptavidin-biotin immunoassays to mimic Graves thyrotoxicosis; simply stop biotin and repeat TFTs after 2–3 days.",
+      "teaching_takeaway": "High-dose biotin + asymptomatic 'Graves' labs → stop biotin and retest TFTs in 2–3 days.",
+      "citations": [
+        "EX.10 Unintended Medication/Supplement Effects (Q4)"
+      ],
+      "source_group_id": "q-ex10-rq-04-biotin-immunoassay-stop-retest",
+      "skill_focus": "management"
+    },
+    {
+      "question_id": "q-ex10-rq-05-evaluate-drug-endocrine-history-timing",
+      "collection": "EX.10",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.10 Q5: Evaluate suspected drug-induced endocrine abnormalities via history, timing, dose, and patterns",
+      "stem": "A patient on multiple chronic medications develops an unexpected pituitary-adrenal lab abnormality without classic clinical stigmata. What is the best strategy to distinguish a drug effect from primary endocrine disease?",
+      "options": [
+        "Initiate empiric hormone replacement before history review",
+        "Abruptly stop all chronic medications before repeating labs",
+        "Rely on physical examination symptoms without reviewing labs",
+        "Review medication history, timing, dose, and hormone pattern"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: Empiric hormone replacement before evaluating drug etiology risks masking or worsening the underlying state.",
+        "Incorrect: Abruptly discontinuing chronic medications (such as glucocorticoids or psychiatric drugs) can precipitate adrenal crisis or severe relapse.",
+        "Incorrect: Symptoms alone cannot distinguish subtle drug effects from early primary endocrine disease without hormone pattern correlation.",
+        "Correct: Integrating medication/supplement history, temporal onset, dose-response relationships, and full hormone patterns cleanly separates drug effects from primary disease."
+      ],
+      "explanation": "Always correlate suspected drug-induced endocrine lab shifts with complete medication/supplement history, start timing, dosing, and axis hormone patterns before altering therapy.",
+      "teaching_takeaway": "Drug-induced endocrine workup = medication history + timing + dose-response + hormone pattern.",
+      "citations": [
+        "EX.10 Unintended Medication/Supplement Effects (Q5)"
+      ],
+      "source_group_id": "q-ex10-rq-05-evaluate-drug-endocrine-history-timing",
+      "skill_focus": "management"
+    },
+    {
+      "question_id": "q-ex10-rq-06-chronic-prednisone-secondary-hpa-suppression",
+      "collection": "EX.10",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.10 Q6: Chronic prednisone suppresses the HPA axis (AM cortisol 2 µg/dL, blunted ACTH stim)",
+      "stem": "A 55-year-old woman with rheumatoid arthritis taking oral prednisone 10 mg/day for 8 months has an 8 AM serum cortisol of 2 µg/dL and a blunted cortisol rise on cosyntropin stimulation. What explains these findings?",
+      "options": [
+        "Elevated corticosteroid-binding globulin",
+        "Autoimmune primary adrenal destruction",
+        "Medication-induced HPA axis suppression",
+        "Autonomous cortisol-secreting adrenal adenoma"
+      ],
+      "correct_index": 2,
+      "choice_rationales": [
+        "Incorrect: Elevated CBG raises total measured cortisol rather than dropping morning cortisol to 2 µg/dL.",
+        "Incorrect: Primary adrenal insufficiency (Addison disease) arises from intrinsic adrenal destruction with elevated ACTH and hyperpigmentation, not chronic prednisone suppression.",
+        "Correct: Prolonged exogenous prednisone suppresses hypothalamic CRH and pituitary ACTH via negative feedback, causing secondary adrenal cortical atrophy and a blunted cosyntropin response; manage with stress dosing and gradual taper.",
+        "Incorrect: A cortisol-secreting adenoma produces elevated (not suppressed) serum cortisol with Cushing features."
+      ],
+      "explanation": "Chronic oral prednisone suppresses the HPA axis through negative feedback (low AM cortisol, blunted ACTH stim); patients require stress-dose steroids during illness and gradual tapering to prevent adrenal crisis.",
+      "teaching_takeaway": "Chronic prednisone → HPA negative feedback suppression (↓ AM cortisol, blunted ACTH stim) → stress dose & taper.",
+      "citations": [
+        "EX.10 Unintended Medication/Supplement Effects (Q6)"
+      ],
+      "source_group_id": "q-ex10-rq-06-chronic-prednisone-secondary-hpa-suppression",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex10-rq-07-amiodarone-inflammatory-thyroiditis",
+      "collection": "EX.10",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.10 Q7: Amiodarone causes thyrotoxicosis via cellular toxicity and inflammatory thyroiditis",
+      "stem": "A 68-year-old man taking amiodarone for refractory ventricular arrhythmias develops weight loss, tremor, elevated free T₄, and suppressed TSH. Which mechanism explains this destructive form of amiodarone-induced thyrotoxicosis?",
+      "options": [
+        "Stimulating TSH-receptor autoantibody production",
+        "Inflammatory thyroiditis from cellular toxicity",
+        "Increased iodine trapping causing Wolff-Chaikoff block",
+        "Accelerated pituitary TSH hypersecretion"
+      ],
+      "correct_index": 1,
+      "choice_rationales": [
+        "Incorrect: TSH-receptor stimulating IgG drives Graves disease rather than amiodarone-induced destructive thyroiditis.",
+        "Correct: Amiodarone exerts direct follicular cellular toxicity, inducing inflammatory destructive thyroiditis that leaks preformed thyroid hormone (↑ T₄, ↓ TSH).",
+        "Incorrect: The Wolff-Chaikoff effect from amiodarone's iodine load causes hypothyroidism rather than thyrotoxicosis.",
+        "Incorrect: Serum TSH is suppressed (not elevated) by excess circulating T₄."
+      ],
+      "explanation": "Amiodarone can cause destructive thyrotoxicosis via direct cellular toxicity and inflammatory thyroiditis releasing stored T₄/T₃ (suppressing TSH).",
+      "teaching_takeaway": "Amiodarone thyrotoxicosis (destructive) = direct cellular toxicity → inflammatory thyroiditis (↑ T₄, ↓ TSH).",
+      "citations": [
+        "EX.10 Unintended Medication/Supplement Effects (Q7)"
+      ],
+      "source_group_id": "q-ex10-rq-07-amiodarone-inflammatory-thyroiditis",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex11-rq-04-t2dm-initial-step-avoid-insulin",
+      "collection": "EX.11",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "except",
+      "reasoning_order": 2,
+      "tested_concept": "EX.11 Q4: Initial T2DM (HbA1c 7%, obesity, high LDL) starts lifestyle + statin (+ metformin), NOT insulin",
+      "stem": "A 50-year-old man with obesity, hypertension, and high LDL cholesterol is newly diagnosed with asymptomatic type 2 diabetes (HbA1c 7.0%). Which initial management step is LEAST appropriate right now?",
+      "options": [
+        "Recommend structured weight loss and exercise",
+        "Initiate a moderate-to-high-intensity statin",
+        "Begin basal-bolus insulin therapy",
+        "Start metformin if lifestyle fails to reach goal"
+      ],
+      "correct_index": 2,
+      "choice_rationales": [
+        "Incorrect: Balanced low-fat diet, exercise, and weight loss are cornerstone first-line interventions in T2DM.",
+        "Incorrect: Statin therapy is strongly indicated in patients with diabetes and high LDL to cut cardiovascular mortality.",
+        "Correct: Starting insulin first in mild, asymptomatic T2DM (HbA1c 7.0%) is inappropriate; insulin is reserved for oral-agent failure or severe symptomatic hyperglycemia.",
+        "Incorrect: Metformin is the preferred initial oral pharmacotherapy when lifestyle measures alone do not keep HbA1c <7%."
+      ],
+      "explanation": "Initial management of newly diagnosed T2DM with HbA1c 7% prioritizes diet, exercise, weight loss, statin for CV risk, and metformin — reserving insulin for later failure or severe hyperglycemia.",
+      "teaching_takeaway": "Newly diagnosed mild T2DM (HbA1c 7%): lifestyle + statin + metformin first; do NOT start insulin immediately.",
+      "citations": [
+        "EX.11 Diabetes Mellitus (Q4)"
+      ],
+      "source_group_id": "q-ex11-rq-04-t2dm-initial-step-avoid-insulin",
+      "skill_focus": "management"
+    },
+    {
+      "question_id": "q-ex11-rq-06-propranolol-masks-glyburide-hypoglycemia",
+      "collection": "EX.11",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.11 Q6: Propranolol masks adrenergic tachycardia and tremor during glyburide-induced hypoglycemia",
+      "stem": "A 48-year-old woman with type 2 diabetes on glyburide and chronic migraine prophylaxis misses dinner and arrives confused with glucose 45 mg/dL, yet her heart rate is 62/min without tremor. Which migraine medication masked her warning signs?",
+      "options": [
+        "Propranolol",
+        "Sumatriptan",
+        "Topiramate",
+        "Amitriptyline"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Nonselective β-blockers like propranolol blunt catecholamine-driven tachycardia and tremor during sulfonylurea hypoglycemia (sweating remains cholinergic), delaying recognition.",
+        "Incorrect: Sumatriptan is a 5-HT1B/1D agonist for acute migraine and does not mask sympathetic hypoglycemia signs.",
+        "Incorrect: Topiramate is an anticonvulsant migraine prophylactic that does not block β-adrenergic tachycardia or tremor.",
+        "Incorrect: Amitriptyline has anticholinergic/antidepressant effects and tends to cause tachycardia rather than masking it."
+      ],
+      "explanation": "Propranolol blocks β-adrenergic neurogenic warning symptoms (tachycardia, tremor) of glyburide-induced hypoglycemia, allowing patients to progress silently to neuroglycopenia.",
+      "teaching_takeaway": "Propranolol masks glyburide/insulin hypoglycemia warning signs (tachycardia & tremor).",
+      "citations": [
+        "EX.11 Diabetes Mellitus (Q6)"
+      ],
+      "source_group_id": "q-ex11-rq-06-propranolol-masks-glyburide-hypoglycemia",
+      "skill_focus": "management"
+    },
+    {
+      "question_id": "q-ex11-rq-08-semaglutide-weight-mace-stroke",
+      "collection": "EX.11",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.11 Q8: Semaglutide provides ~11% weight loss plus MACE and kidney risk reduction in T2DM/obesity/stroke",
+      "stem": "A 62-year-old woman with obesity (BMI 36), type 2 diabetes, and prior nonhemorrhagic ischemic stroke wants a medication that provides substantial weight loss (~11%) while lowering recurrent MACE and kidney risk. Which agent is best?",
+      "options": [
+        "Semaglutide",
+        "Orlistat",
+        "Phentermine",
+        "Naltrexone-bupropion"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Semaglutide (GLP-1 receptor agonist) lowers HbA1c, produces ~11% weight loss, and has proven reduction in MACE and renal progression in high-risk T2DM.",
+        "Incorrect: Orlistat inhibits pancreatic lipase for modest weight loss without proven MACE or renal protection.",
+        "Incorrect: Phentermine is a sympathomimetic contraindicated in patients with established cardiovascular/cerebrovascular disease.",
+        "Incorrect: Naltrexone-bupropion lacks proven cardiovascular event reduction and raises blood pressure/seizure risk."
+      ],
+      "explanation": "Semaglutide is uniquely favored in patients with obesity, T2DM, and established ASCVD (such as prior ischemic stroke) because it combines ~11% weight loss with MACE and kidney risk reduction.",
+      "teaching_takeaway": "Obesity + T2DM + prior stroke → semaglutide (~11% weight loss + ↓ MACE + renal protection).",
+      "citations": [
+        "EX.11 Diabetes Mellitus (Q8)"
+      ],
+      "source_group_id": "q-ex11-rq-08-semaglutide-weight-mace-stroke",
+      "skill_focus": "management"
+    },
+    {
+      "question_id": "q-ex11-rq-11-six-antihyperglycemic-classes-matching",
+      "collection": "EX.11",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "matching",
+      "reasoning_order": 2,
+      "tested_concept": "EX.11 Q11: Six-class antihyperglycemic mechanism matching (biguanides, SUs, TZDs, GLP-1, DPP-4, SGLT2)",
+      "stem": "A student matches antihyperglycemic drug classes to their defining mechanisms and clinical pearls. Which pairing correctly matches all four listed classes?",
+      "options": [
+        "Biguanide: ↓ hepatic glucose; SU: close KATP; TZD: PPARγ (HF/fracture); DPP-4i: block incretin breakdown",
+        "Biguanide: close KATP; SU: PPARγ; TZD: block renal SGLT2; DPP-4i: direct GLP-1 receptor agonist",
+        "Biguanide: block renal SGLT2; SU: ↓ hepatic glucose; TZD: block DPP-4; DPP-4i: close β-cell KATP",
+        "Biguanide: PPARγ (HF/fracture); SU: block incretin breakdown; TZD: close KATP; DPP-4i: ↓ hepatic glucose"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Biguanides boost sensitivity/cut hepatic glucose output; SUs close β-cell KATP (Ca²⁺ influx); TZDs activate PPARγ (HF/fracture risk); gliptins inhibit DPP-4; GLP-1 analogs slow gastric emptying/satiety; SGLT2i block proximal glucose reabsorption.",
+        "Incorrect: Sulfonylureas (not biguanides) close KATP channels, TZDs activate PPARγ (not SGLT2), and DPP-4 inhibitors prevent incretin degradation rather than directly binding GLP-1 receptors.",
+        "Incorrect: SGLT2 inhibitors (-flozins) block proximal tubular glucose reabsorption, whereas biguanides decrease hepatic glucose production.",
+        "Incorrect: TZDs (not biguanides) act via PPARγ with heart failure and fracture risks."
+      ],
+      "explanation": "Master the 6-class diabetes grid: Biguanides (↓ hepatic glucose), SUs (close KATP → Ca²⁺ influx), TZDs (PPARγ, HF/fracture), GLP-1 analogs (glucose-dependent insulin, ↓ gastric emptying/appetite), DPP-4i (block incretin breakdown), SGLT2i (block renal glucose reabsorption).",
+      "teaching_takeaway": "6-class diabetes grid: Biguanide ↓HGO | SU KATP | TZD PPARγ | GLP-1 satiety | DPP-4i incretin | SGLT2i glycosuria.",
+      "citations": [
+        "EX.11 Diabetes Mellitus (Q11)"
+      ],
+      "source_group_id": "q-ex11-rq-11-six-antihyperglycemic-classes-matching",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex12-rq-04-glp1-not-sympathomimetic",
+      "collection": "EX.12",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "except",
+      "reasoning_order": 2,
+      "tested_concept": "EX.12 Q4: GLP-1 agonists act via GPCR/cAMP (not sympathomimetic norepinephrine reuptake blockade)",
+      "stem": "A pharmacology student reviews incretin-based obesity and diabetes therapy. Which statement about GLP-1 receptor agonists is FALSE?",
+      "options": [
+        "Signal hypothalamic satiety and suppress glucagon",
+        "Delay gastric emptying to blunt postprandial spikes",
+        "Stimulate glucose-dependent β-cell insulin release",
+        "Act as sympathomimetics blocking norepinephrine reuptake"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: GLP-1 agonists promote hypothalamic satiety and suppress postprandial glucagon secretion.",
+        "Incorrect: Delaying gastric emptying is a core therapeutic action of GLP-1 receptor agonists.",
+        "Incorrect: GLP-1 agonists augment β-cell insulin release in a glucose-dependent manner, minimizing monotherapy hypoglycemia.",
+        "Correct: GLP-1 agonists act via cAMP-coupled GPCRs and do NOT act as sympathomimetics; sympathomimetic norepinephrine release describes phentermine."
+      ],
+      "explanation": "GLP-1 agonists signal through cAMP-coupled GPCRs to slow gastric emptying, cut appetite, boost glucose-dependent insulin, and suppress glucagon — unlike sympathomimetic phentermine.",
+      "teaching_takeaway": "GLP-1 agonists = GPCR/cAMP incretin actions (NOT sympathomimetic norepinephrine agents like phentermine).",
+      "citations": [
+        "EX.12 Energy Homeostasis & Appetite (Q4)"
+      ],
+      "source_group_id": "q-ex12-rq-04-glp1-not-sympathomimetic",
+      "skill_focus": "mechanism"
     }
   ],
   "cases": [],

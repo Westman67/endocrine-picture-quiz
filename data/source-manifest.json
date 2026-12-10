@@ -2644,55 +2644,6 @@
       ]
     },
     {
-      "asset_id": "a-dbf2c906c2d92bb2a48ae6926dca294f64cb0dc54afdca50f7a64c2e8645a1c0",
-      "source_id": "s-de908793da2c9fb3d3b7",
-      "source_group_id": "g-de908793da2c9fb3d3b7",
-      "lecture_id": "EX.11",
-      "relative_path": "EX.11 - Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite/Leptin signaling in the arcuate nucleus.png",
-      "sha256": "dbf2c906c2d92bb2a48ae6926dca294f64cb0dc54afdca50f7a64c2e8645a1c0",
-      "dimensions": [
-        1969,
-        1737
-      ],
-      "status": "USABLE",
-      "review_reason": "Individually inspected Scholar Rx Brick original and quiz-safe derivative.",
-      "tested_concept": "Leptin dual action on POMC (anorexigenic) and NPY/AgRP (orexigenic) arcuate neurons",
-      "original_asset": "assets/originals/dbf2c906c2d92bb2.png",
-      "display_asset": "assets/display/ex11-leptin-arcuate-9032b2e18f0e5069.webp",
-      "source_origin": "lecture",
-      "source_collection": "EX.11 Scholar Rx Brick",
-      "source_citation": {
-        "document": "EX.11 Energy Homeostasis, Endocrine Pancreas & Appetite Regulation (Scholar Rx Brick)",
-        "page": 1
-      },
-      "source_document_sha256": "ad316dd0dab5f30d1c7c48ca571d1cd713f6b9917cb7fed83316f2c07f20aa07",
-      "current_document_sha256": "ad316dd0dab5f30d1c7c48ca571d1cd713f6b9917cb7fed83316f2c07f20aa07",
-      "document_hash_matches": true,
-      "document_available": true,
-      "ground_truth_basis": "Verified directly against Scholar Rx Brick EX Detailed Notes and visual inspection.",
-      "rights_status": "Underlying image rights retained by original owners; local study use only.",
-      "variants": [
-        {
-          "variant_id": "v-5741567386a611f7c7d1",
-          "asset": "assets/display/ex11-leptin-arcuate-9032b2e18f0e5069.webp",
-          "zoom_asset": "assets/zoom/ex11-leptin-arcuate-9032b2e18f0e5069.webp",
-          "transform": {
-            "type": "quiz_safe_derivative",
-            "coordinate_basis": "immutable teaching original",
-            "input_dimensions": [
-              1969,
-              1737
-            ],
-            "output_dimensions": [
-              1969,
-              1737
-            ],
-            "reason": "Cropped/masked quiz-safe derivative removing embedded teaching text."
-          }
-        }
-      ]
-    },
-    {
       "asset_id": "a-edf38c1b9df9c7b14c867bb8086a0f4091205f2141e5b519ea38cf3063b1278f",
       "source_id": "s-83826a19dd84c769ff38",
       "source_group_id": "g-83826a19dd84c769ff38",

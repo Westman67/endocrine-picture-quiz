@@ -192,7 +192,24 @@ def main() -> int:
                     hit_e += 1
         print(f"\n[5] Emphasized Practice Question Topic Inventory (E1–E31): {hit_e}/{tot_e} ({(100*hit_e/tot_e) if tot_e else 100:.1f}%) matched across bank")
 
-    return 1 if (missing_slide or uncov_h or uncov_d) else 0
+    # 6. Scholar Rx Bricks practice problem completeness gate (EX.1..EX.12)
+    BRICK_TARGETS = {
+        "EX.1": 10, "EX.2": 5, "EX.3": 12, "EX.4": 11, "EX.5": 9,
+        "EX.6": 17, "EX.7": 12, "EX.8": 10, "EX.9": 14, "EX.10": 7,
+        "EX.11": 11, "EX.12": 14,
+    }
+    print("\n[6] Scholar Rx Bricks practice problem ledger (EX.1–EX.12):")
+    missing_bricks = []
+    tot_rq = 0
+    for ex_id, expected in BRICK_TARGETS.items():
+        actual = sum(1 for _, q in all_qs if q.get("collection") == ex_id and "-rq-" in q["question_id"])
+        tot_rq += actual
+        if actual < expected:
+            missing_bricks.append((ex_id, actual, expected))
+        print(f"  {ex_id:5s}: {actual:2d}/{expected:2d} practice problems")
+    print(f"  TOTAL RX BRICKS PRACTICE PROBLEMS: {tot_rq}/{sum(BRICK_TARGETS.values())} (missing={len(missing_bricks)})")
+
+    return 1 if (missing_slide or uncov_h or uncov_d or missing_bricks) else 0
 
 if __name__ == "__main__":
     raise SystemExit(main())

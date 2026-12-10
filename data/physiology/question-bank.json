@@ -4208,7 +4208,7 @@
         "Pump insulin is bound to plasma albumin with a 7-day half-life, triggering delayed rebound glucagon surges",
         "Interrupted insulin shuts down insulin-dependent GLUT1 transporters in the brain, driving cerebral ketogenesis",
         "Pump delivers short-acting insulin without a basal depot, unleashing glucagon and HSL",
-        "Kinked tubing stimulates pancreatic β-cell K_ATP channels to dump unopposed proinsulin into portal blood"
+        "Kinked tubing stimulates pancreatic β-cell KATP channels to dump unopposed proinsulin into portal blood"
       ],
       "correct_index": 2,
       "explanation": "Step 1. Continuous insulin pumps infuse small basal pulses of rapid-acting insulin without any long-acting subcutaneous depot (unlike glargine or detemir, which last ~24 hours). Step 2. When tubing kinks or dislodges, circulating insulin disappears rapidly, disinhibiting α-cell glucagon and adipose hormone-sensitive lipase so free fatty acids flood hepatic β-oxidation into ketoacids within hours.",
@@ -4347,59 +4347,6 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Neonatal AVP deficiency liquid-nutrition dilemma and thiazides",
-      "condition_overview": ""
-    },
-    {
-      "question_id": "q-xlec-clinical-vignettes-7",
-      "source_group_id": "g-50e4fb7f9fa11bb8b0e9",
-      "collection": "E4",
-      "exam_block": "quiz1",
-      "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
-      "format_type": "vignette",
-      "reasoning_order": 2,
-      "study_skill": "mechanism",
-      "question_type": "Cross-Lecture Synthesis (E2 + E4 + E8)",
-      "tested_concept": "GH plasma binding proteins and hepatic/renal clearance",
-      "stem": "A 38-year-old man with severe hepatic cirrhosis and stage 4 chronic kidney disease receives an identical standard dose of recombinant growth hormone as a healthy control. How is his circulating GH half-life altered, and how does GH normally travel in plasma?",
-      "options": [
-        "Shortened half-life because GH circulates 100% unbound and clears via skeletal muscle",
-        "Unchanged 20-hour half-life because GH binds thyroxine-binding globulin and avoids hepatic clearance",
-        "Prolonged half-life from impaired hepatic metabolism and renal GH clearance",
-        "Shortened half-life because cirrhosis accelerates hepatic IGF-1 feedback onto hypothalamic somatostatin"
-      ],
-      "correct_index": 2,
-      "explanation": "Step 1. Unlike most free short peptides, roughly 50% of circulating GH travels bound to specific plasma GH-binding proteins and normally has a 20–30 minute half-life maintained by active hepatic metabolism plus glomerular filtration and renal tubular degradation. Step 2. Consequently, combined hepatic and renal failure impairs clearance and prolongs circulating GH half-life.",
-      "choice_rationales": [
-        "Incorrect: GH circulates ~50% protein-bound (not 100% free) and relies on hepatic and renal clearance rather than skeletal muscle degradation.",
-        "Incorrect: ~20 hours is the half-life of IGF-1 (bound to IGFBP-3), not GH (20–30 min), and GH does not bind TBG.",
-        "Correct: hepatic and renal dysfunction impair both active liver metabolism and renal clearance of GH (~50% protein-bound), prolonging its half-life.",
-        "Incorrect: liver dysfunction reduces hepatic clearance (prolonging half-life) and impairs rather than accelerates hepatic IGF-1 production."
-      ],
-      "visual_clues": [],
-      "visual_target": "Text-only cross-lecture synthesis item",
-      "joint_panels": [],
-      "image": null,
-      "zoom_image": null,
-      "original_image": null,
-      "original_filename": null,
-      "citations": [
-        {
-          "document": "E4 Physiology of the Hypothalamus and Pituitary RLS.pdf",
-          "page": 15
-        },
-        {
-          "document": "E8 Physiology of Growth Hormone and Prolactin RLS.pdf",
-          "page": 5
-        }
-      ],
-      "ground_truth_confidence": "high",
-      "ground_truth_basis": "Verified directly against supplied lecture RLS PDFs, spoken transcripts, and reconciled Obsidian Detailed Notes.",
-      "accepted_synonyms": [],
-      "review_status": "approved",
-      "case_context": null,
-      "condition_name": "GH plasma binding proteins and hepatic/renal clearance",
       "condition_overview": ""
     },
     {
@@ -5588,67 +5535,11 @@
       "slide_image": "assets/display/slide-22486daab65d7951d9da.webp"
     },
     {
-      "question_id": "q-ex11-leptin-arcuate-signaling",
-      "source_id": "s-de908793da2c9fb3d3b7",
-      "source_group_id": "g-de908793da2c9fb3d3b7",
-      "variant_id": "v-5741567386a611f7c7d1",
-      "collection": "EX.11",
-      "source_origin": "lecture",
-      "category": "Diagrams/Graphs/Tables",
-      "visual_kind": "image",
-      "format_type": "vignette",
-      "reasoning_order": 2,
-      "study_skill": "mechanism",
-      "question_type": "Neuroendocrine Signaling Diagram",
-      "tested_concept": "Leptin dual action on POMC (anorexigenic) and NPY/AgRP (orexigenic) arcuate neurons",
-      "stem": "In this hypothalamic appetite circuit, adipose-derived leptin sends a stimulatory (+) signal to neuronal population A (anorexigenic) and an inhibitory (−) signal to population B (orexigenic). Which neuropeptides correspond to A and B?",
-      "options": [
-        "A: POMC/CART (α-MSH, decreases appetite); B: NPY/AgRP (increases appetite)",
-        "A: NPY/AgRP (increases appetite); B: POMC/CART (decreases appetite)",
-        "A: Ghrelin (increases appetite); B: GLP-1 (decreases appetite)",
-        "A: Somatostatin (inhibits GH); B: Dopamine (inhibits prolactin)"
-      ],
-      "correct_index": 0,
-      "explanation": "Step 1. Adipocytes secrete leptin in proportion to fat stores to signal satiety and raise energy expenditure. Step 2. Within the hypothalamic arcuate nucleus, leptin activates anorexigenic POMC/CART neurons (A, releasing α-MSH onto melanocortin receptors) while inhibiting orexigenic NPY/AgRP neurons (B, which otherwise stimulate feeding and inhibit POMC via GABA).",
-      "choice_rationales": [
-        "Leptin stimulates appetite-suppressing POMC/CART neurons (A) and inhibits appetite-stimulating NPY/AgRP neurons (B), tilting net melanocortin signaling toward satiety.",
-        "This reverses the two arcuate populations: POMC/CART is anorexigenic (A) and NPY/AgRP is orexigenic (B).",
-        "Ghrelin is secreted by gastric fundus cells during fasting and GLP-1 by intestinal L cells, rather than being the two arcuate neuron classes.",
-        "Somatostatin and dopamine regulate pituitary GH and prolactin rather than the POMC vs. NPY/AgRP appetite circuit."
-      ],
-      "visual_clues": [
-        "Top yellow Leptin oval with a (+) arrow to left circle A (Anorexigenic) and a (−) line to right circle B (Orexigenic)",
-        "Inhibitory GABA bridge from B suppressing A inside the arcuate nucleus",
-        "Downstream melanocortin receptor (MCR) target in the lateral hypothalamic area"
-      ],
-      "visual_target": "Leptin regulation of arcuate POMC (A) and NPY/AgRP (B) neurons",
-      "joint_panels": [],
-      "image": "assets/display/ex11-leptin-arcuate-9032b2e18f0e5069.webp",
-      "zoom_image": "assets/zoom/ex11-leptin-arcuate-9032b2e18f0e5069.webp",
-      "original_image": "assets/originals/dbf2c906c2d92bb2.png",
-      "original_filename": "Leptin signaling in the arcuate nucleus.png",
-      "citations": [
-        {
-          "document": "EX.11 Energy Homeostasis, Endocrine Pancreas & Appetite Regulation (Scholar Rx Brick)",
-          "page": 1
-        }
-      ],
-      "ground_truth_confidence": "high",
-      "ground_truth_basis": "Verified directly against Scholar Rx Brick EX Detailed Notes and full-size visual inspection.",
-      "accepted_synonyms": [],
-      "review_status": "approved",
-      "case_context": null,
-      "condition_name": "Arcuate Nucleus Appetite Circuit",
-      "condition_overview": "Ghrelin (secreted by the empty stomach) exerts the exact opposite effect on this circuit—activating NPY/AgRP neurons and stimulating hunger. Loss-of-function mutations in leptin or the MC4R melanocortin receptor cause severe early-onset monogenic obesity.",
-      "exam_block": "quiz2",
-      "slide_image": "assets/display/slide-5f25c26f4ce5761935cb.webp"
-    },
-    {
       "question_id": "q-ex11-hypothalamic-feeding-lesions",
       "source_id": "s-83826a19dd84c769ff38",
       "source_group_id": "g-83826a19dd84c769ff38",
       "variant_id": "v-1a20be064b03680d5219",
-      "collection": "EX.11",
+      "collection": "EX.12",
       "source_origin": "lecture",
       "category": "Diagrams/Graphs/Tables",
       "visual_kind": "image",
@@ -5684,10 +5575,7 @@
       "original_image": "assets/originals/edf38c1b9df9c7b1.png",
       "original_filename": "Hypothalamic lesion syndromes.png",
       "citations": [
-        {
-          "document": "EX.11 Energy Homeostasis, Endocrine Pancreas & Appetite Regulation (Scholar Rx Brick)",
-          "page": 1
-        }
+        "EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite (Q2 hypothalamic nuclei)"
       ],
       "ground_truth_confidence": "high",
       "ground_truth_basis": "Verified directly against Scholar Rx Brick EX Detailed Notes and full-size visual inspection.",
@@ -5696,64 +5584,8 @@
       "case_context": null,
       "condition_name": "Hypothalamic Hunger & Satiety Centers",
       "condition_overview": "Clinically, suprasellar tumors (such as craniopharyngioma) or hypothalamic surgery that damage the ventromedial hypothalamus can trigger refractory hypothalamic obesity.",
-      "exam_block": "quiz2",
+      "exam_block": "postquiz",
       "slide_image": "assets/display/slide-8a865e470bd6ca295415.webp"
-    },
-    {
-      "question_id": "q-ex11-incretin-appetite-hormones",
-      "source_group_id": "g-065cfa4af45414542131",
-      "collection": "EX.11",
-      "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
-      "format_type": "vignette",
-      "reasoning_order": 2,
-      "study_skill": "mechanism",
-      "question_type": "Mechanism",
-      "tested_concept": "Ghrelin, GLP-1, PYY, and CCK appetite and incretin physiology",
-      "stem": "A 54-year-old man with obesity and type 2 diabetes starts a GLP-1 receptor agonist and experiences marked early satiety and improved postprandial glycemia. Which combined physiological mechanism accounts for these effects?",
-      "options": [
-        "Stimulating gastric ghrelin release, accelerating gastric emptying, and raising α-cell glucagon",
-        "Enhancing glucose-dependent insulin release, lowering glucagon, slowing gastric emptying, and reducing appetite",
-        "Triggering glucose-independent insulin surges, increasing hepatic gluconeogenesis, and blocking vagal satiety",
-        "Inhibiting intestinal PYY and CCK secretion while promoting pre-meal hypothalamic hunger signaling"
-      ],
-      "correct_index": 1,
-      "explanation": "Step 1. In normal gut-brain appetite physiology, gastric ghrelin rises before meals to stimulate hunger, whereas postprandial intestinal peptides (PYY, CCK, and GLP-1) signal satiety to the hypothalamus and brainstem. Step 2. GLP-1 receptor agonists replicate and extend both pancreatic incretin actions (glucose-dependent insulin secretion and glucagon suppression) and gastrointestinal/central actions (delayed gastric emptying and central appetite reduction).",
-      "choice_rationales": [
-        "Incorrect: a GLP-1 agonist does not release ghrelin. Faster emptying and more glucagon would raise post-meal glucose and hunger.",
-        "Correct: GLP-1 receptor activation boosts insulin only when glucose is raised and lowers glucagon, which improves glycemia. Slower gastric emptying and central satiety signaling explain the early fullness.",
-        "Incorrect: the insulin effect is glucose dependent, hepatic glucose output falls with lower glucagon and satiety signaling increases rather than being blocked.",
-        "Incorrect: PYY and CCK are satiety signals, and the drug does not act by suppressing them or promoting hunger."
-      ],
-      "visual_clues": [],
-      "visual_target": "Text-only conceptual reasoning item",
-      "joint_panels": [],
-      "image": null,
-      "zoom_image": null,
-      "original_image": null,
-      "original_filename": null,
-      "citations": [
-        {
-          "document": "EX.11 Energy Homeostasis, Endocrine Pancreas & Appetite Regulation (Scholar Rx Brick)",
-          "page": 1
-        }
-      ],
-      "ground_truth_confidence": "high",
-      "ground_truth_basis": "Verified directly against Scholar Rx Brick EX Detailed Notes.",
-      "accepted_synonyms": [],
-      "review_status": "approved",
-      "case_context": null,
-      "condition_name": "Gut-Brain Appetite Hormones & GLP-1 Agonists",
-      "condition_overview": "Because GLP-1 stimulates insulin secretion in a glucose-dependent manner, GLP-1 receptor agonists carry a low intrinsic risk of hypoglycemia when used alone, unlike sulfonylureas or exogenous insulin.",
-      "exam_block": "quiz2",
-      "about_images": [
-        {
-          "image": "assets/display/teach-incretin-effects-24e479b3671ea5f3.webp",
-          "caption": "Gut incretin and satiety peptide actions on metabolism and appetite",
-          "source": "Endo Pictures · E22"
-        }
-      ]
     },
     {
       "question_id": "q-e7-osmolar-vs-hemodynamic-avp",
@@ -6653,11 +6485,11 @@
       "category": "Diagrams/Graphs/Tables",
       "visual_kind": "image",
       "format_type": "vignette",
-      "reasoning_order": 1,
+      "reasoning_order": 2,
       "study_skill": "morphology",
       "question_type": "Alveolar Cell Anatomy",
       "tested_concept": "Mammary alveolus secretory epithelial cells (prolactin target) vs. contractile myoepithelial cells (oxytocin target)",
-      "stem": "This cross-section of a mammary alveolus highlights inner lumen-lining cells (Cell A) and outer surrounding cells (Cell B). Which pairing correctly matches each cell type to its primary hormone target and physiological function?",
+      "stem": "During breastfeeding, infant suckling triggers two distinct pituitary hormones acting on the highlighted inner lumen-lining cells (Cell A) and outer surrounding cells (Cell B) of this mammary alveolus. Which pairing correctly matches each cell type to its hormone target and action?",
       "options": [
         "Cell A: myoepithelial cells (oxytocin target, milk ejection); Cell B: secretory epithelial cells (prolactin target, milk synthesis)",
         "Cell A: secretory epithelial cells (oxytocin target, milk synthesis); Cell B: myoepithelial cells (prolactin target, milk ejection)",
@@ -7290,10 +7122,10 @@
         "Ketoacidosis destroys skeletal muscle GLUT4 receptors"
       ],
       "correct_index": 1,
-      "explanation": "Step 1. GLUT1 (brain, RBCs, placenta) and GLUT2 (pancreas, liver, kidney) transport glucose independently of insulin, whereas GLUT4 (skeletal muscle and adipose tissue) requires insulin for membrane translocation. Step 2. Sulfonylureas (binding K_ATP SUR subunits) and GLP-1 agonists stimulate endogenous β-cell insulin release and therefore fail in β-cell-depleted type 1 diabetes, which requires exogenous insulin (such as 24-hour basal glargine/detemir plus mealtime boluses).",
+      "explanation": "Step 1. GLUT1 (brain, RBCs, placenta) and GLUT2 (pancreas, liver, kidney) transport glucose independently of insulin, whereas GLUT4 (skeletal muscle and adipose tissue) requires insulin for membrane translocation. Step 2. Sulfonylureas (binding KATP SUR subunits) and GLP-1 agonists stimulate endogenous β-cell insulin release and therefore fail in β-cell-depleted type 1 diabetes, which requires exogenous insulin (such as 24-hour basal glargine/detemir plus mealtime boluses).",
       "choice_rationales": [
-        "Incorrect: sulfonylureas act on β-cell K_ATP channels, so brain glucose transporters are irrelevant.",
-        "Correct: sulfonylureas close K_ATP channels to make β cells release stored insulin. With β cells destroyed there is little to release, so insulin itself must be given.",
+        "Incorrect: sulfonylureas act on β-cell KATP channels, so brain glucose transporters are irrelevant.",
+        "Correct: sulfonylureas close KATP channels to make β cells release stored insulin. With β cells destroyed there is little to release, so insulin itself must be given.",
         "Incorrect: their action is on β cells to release insulin, not on α cells to release glucagon.",
         "Incorrect: the problem is absent insulin signaling, not destruction of GLUT4 by ketoacids."
       ],
@@ -15963,7 +15795,7 @@
         "Relapse prevention: reframe lapses as useful information and counter all-or-nothing thinking",
         "Strict calorie elimination: double daily exercise targets to punish missed sessions",
         "Discontinue self-monitoring: avoid food logs and small specific goals to reduce stress",
-        "Attribute regain to weak willpower and defer medical reassessment until BMI exceeds 40"
+        "Defer metabolic and behavioral reassessment until BMI rises above 40 kg/m²"
       ],
       "correct_index": 0,
       "explanation": "Step 1. Core behavioral therapy pillars in obesity medicine are self-monitoring, problem-solving, specific small goal-setting, and relapse prevention (alongside screening for loss-of-control or night eating). Step 2. Effective relapse prevention plans for high-risk situations, reframes lapses as actionable information, and directly counters all-or-nothing thinking so patients stay engaged in chronic care.",
@@ -16171,7 +16003,7 @@
       "options": [
         "Peptides co-secrete inactive cleavage products and act rapidly/briefly; steroids are made on demand and act slowly/longer",
         "Peptides are made on demand without cleavage products and act slowly; steroids are stored in vesicles and act rapidly",
-        "Both classes are stored in secretory granules and act within seconds exclusively through nuclear receptors",
+        "Both classes are stored in secretory granules and act within seconds via nuclear receptors",
         "Peptides act slowly via gene transcription alone; steroids act briefly via membrane GPCRs with C-peptide release"
       ],
       "correct_index": 0,
@@ -16371,7 +16203,7 @@
       "stem": "A marathon runner collapses near the finish line with confusion, headache, and nausea after drinking large volumes of plain water at every aid station. Why must clinicians check both point-of-care glucose and serum sodium before assuming a single metabolic cause?",
       "options": [
         "Exercise-induced hypoglycemia and dilutional hyponatremia from excess water share overlapping neurologic symptoms",
-        "Endurance running exclusively causes hypernatremia and severe hyperglycemia from insulin resistance",
+        "Endurance running primarily causes hypernatremia and severe hyperglycemia from insulin resistance",
         "Excess plain water rapidly triggers diabetic ketoacidosis and hypercalcemic coma in healthy runners",
         "Muscle glycogen depletion directly raises serum sodium above 160 mEq/L within minutes of collapsing"
       ],
@@ -16559,7 +16391,7 @@
       "stem": "A patient presents with recurrent symptomatic hypoglycemia and markedly elevated serum insulin, but serum C-peptide is undetectable. Why is C-peptide emphasized as a superior index of endogenous β-cell insulin secretion compared with peripheral insulin alone?",
       "options": [
         "Equimolar co-secretion with insulin, negligible hepatic first-pass clearance, and longer half-life",
-        "C-peptide is produced by hepatocytes only when exogenous pharmaceutical insulin is injected",
+        "C-peptide is synthesized by hepatocytes in response to exogenous pharmaceutical insulin injection",
         "C-peptide has a shorter half-life than insulin and is 95% cleared on its first pass through the liver",
         "C-peptide is the biologically active A-chain required for insulin receptor tyrosine kinase activation"
       ],
@@ -16596,19 +16428,19 @@
       "reasoning_order": 2,
       "study_skill": "mechanism",
       "question_type": "Glucose-Stimulated Insulin Secretion",
-      "tested_concept": "Glucose is the primary regulator of insulin secretion: GLUT2 uptake → glucokinase (glucose sensor) → ↑ ATP/ADP → closure of K_ATP channels → membrane depolarization → voltage-gated Ca²⁺ influx → insulin exocytosis; sulfonylureas close K_ATP channels directly",
+      "tested_concept": "Glucose is the primary regulator of insulin secretion: GLUT2 uptake → glucokinase (glucose sensor) → ↑ ATP/ADP → closure of KATP channels → membrane depolarization → voltage-gated Ca²⁺ influx → insulin exocytosis; sulfonylureas close KATP channels directly",
       "stem": "In pancreatic β cells, rising postprandial blood glucose enters via GLUT2 and is phosphorylated by glucokinase. Which intracellular sequence directly triggers insulin granule exocytosis, and where do sulfonylureas act along this pathway?",
       "options": [
-        "Rising ATP/ADP closes K_ATP channels → depolarization → voltage-gated Ca²⁺ influx; sulfonylureas bind and close K_ATP directly",
-        "Falling ATP/ADP opens K_ATP channels → hyperpolarization → Ca²⁺ efflux; sulfonylureas activate GLUT2",
+        "Rising ATP/ADP closes KATP channels → depolarization → voltage-gated Ca²⁺ influx; sulfonylureas bind and close KATP directly",
+        "Falling ATP/ADP opens KATP channels → hyperpolarization → Ca²⁺ efflux; sulfonylureas activate GLUT2",
         "Glucokinase activates nuclear receptors → gene transcription → slow release; sulfonylureas inhibit glucokinase",
         "Rising cAMP closes Ca²⁺ channels → membrane hyperpolarization; sulfonylureas block GLP-1 receptors"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Glucose enters β cells via insulin-independent GLUT2 and is phosphorylated by glucokinase (the β-cell glucose sensor); oxidative metabolism raises the ATP/ADP ratio, closing ATP-sensitive K⁺ (K_ATP) channels. Step 2. K_ATP closure depolarizes the β-cell membrane, opening voltage-gated Ca²⁺ channels so Ca²⁺ influx triggers insulin exocytosis; sulfonylureas bind the SUR1 subunit of K_ATP channels to close them directly even at low glucose.",
+      "explanation": "Step 1. Glucose enters β cells via insulin-independent GLUT2 and is phosphorylated by glucokinase (the β-cell glucose sensor); oxidative metabolism raises the ATP/ADP ratio, closing ATP-sensitive K⁺ (KATP) channels. Step 2. KATP closure depolarizes the β-cell membrane, opening voltage-gated Ca²⁺ channels so Ca²⁺ influx triggers insulin exocytosis; sulfonylureas bind the SUR1 subunit of KATP channels to close them directly even at low glucose.",
       "choice_rationales": [
-        "Correct: High ATP/ADP closes K_ATP channels, depolarizing the membrane and opening voltage-gated Ca²⁺ channels for exocytosis; sulfonylureas directly close K_ATP channels.",
-        "Incorrect: Opening K_ATP channels hyperpolarizes β cells and inhibits (not triggers) insulin release.",
+        "Correct: High ATP/ADP closes KATP channels, depolarizing the membrane and opening voltage-gated Ca²⁺ channels for exocytosis; sulfonylureas directly close KATP channels.",
+        "Incorrect: Opening KATP channels hyperpolarizes β cells and inhibits (not triggers) insulin release.",
         "Incorrect: Acute glucose-stimulated insulin secretion is rapid Ca²⁺-triggered exocytosis of stored granules, not slow nuclear transcription.",
         "Incorrect: cAMP (via incretins) potentiates Ca²⁺-triggered exocytosis rather than closing Ca²⁺ channels."
       ],
@@ -16641,7 +16473,7 @@
       "stem": "During an acute fight-or-flight sympathetic surge, plasma epinephrine rises sharply while blood glucose climbs. Why does endogenous catecholamine release suppress—rather than stimulate—pancreatic β-cell insulin secretion?",
       "options": [
         "Sympathetic α₂-adrenergic activation on β cells inhibits insulin release (dominating β₂)",
-        "Sympathetic M₃ muscarinic activation destroys β-cell K_ATP channels during stress",
+        "Sympathetic M₃ muscarinic activation destroys β-cell KATP channels during stress",
         "Epinephrine activates DPP-4 to immediately degrade all circulating insulin in the portal vein",
         "Sympathetic stimulation raises GLP-1 secretion tenfold, shutting down β-cell glucokinase"
       ],
@@ -16855,7 +16687,7 @@
       "options": [
         "Insulin-independent GLUT4 uptake; low insulin and high glucagon/epinephrine match hepatic output",
         "Rising insulin drives muscle GLUT4 uptake while hepatic glycogenolysis shuts down completely",
-        "Pancreatic somatostatin blocks muscle glucose uptake so blood glucose never changes",
+        "Pancreatic somatostatin blocks muscle glucose uptake so blood glucose remains fixed",
         "Adipocytes convert free fatty acids directly into blood glucose to replace muscle glycogen"
       ],
       "correct_index": 0,
@@ -16957,7 +16789,7 @@
       "stem": "A patient with poorly controlled diabetes mellitus for 18 years presents with progressive severe vision loss; fundoscopy is shown. What sight-threatening complication of proliferative diabetic retinopathy is depicted?",
       "options": [
         "Traction retinal detachment caused by contracting fibrovascular neovascular membranes",
-        "Early background microaneurysms requiring only routine annual observation",
+        "Early background microaneurysms managed with routine annual dilated exams",
         "Acute optic neuritis caused by autoimmune demyelination",
         "Benign drusen deposition characteristic of early dry macular degeneration"
       ],
@@ -17040,7 +16872,7 @@
         "At the time of diagnosis in type 2 diabetes; 5 years after diagnosis in type 1 diabetes",
         "5 years after diagnosis in type 2 diabetes; at the time of diagnosis in type 1 diabetes",
         "10 years after diagnosis in both type 1 and type 2 diabetes",
-        "Only after visual blurring or painful foot paresthesias develop"
+        "After visual blurring or painful distal foot paresthesias first develop"
       ],
       "correct_index": 0,
       "explanation": "Step 1. Type 1 diabetes usually presents acutely with osmotic symptoms and DKA shortly after autoimmune β-cell collapse, so microvascular complications take several years to emerge (screen starting 5 years after diagnosis). Step 2. By contrast, type 2 diabetes often progresses silently for years before clinical detection, so microvascular damage may already be present—mandating screening **immediately at diagnosis**.",
@@ -17165,7 +16997,7 @@
       "explanation": "Step 1. Spot urine albumin-to-creatinine ratio (UACR) is the practical screening test for early diabetic kidney disease (alongside eGFR). Step 2. Standard albuminuria thresholds are **<30 mg/g** (normal to mildly increased), **30–299 mg/g** (moderately increased albuminuria), and **≥300 mg/g** (severely increased albuminuria), prompting renal-protective therapy (ACEi/ARB, SGLT2i, glycemic/BP control).",
       "choice_rationales": [
         "Correct: A confirmed UACR of 145 mg/g falls in the moderately increased albuminuria range (30–299 mg/g).",
-        "Incorrect: Normal UACR is strictly <30 mg/g.",
+        "Incorrect: Normal UACR is strictly <30 mg/g; normal UACR is strictly below 30 mg/g on repeat spot testing.",
         "Incorrect: Severely increased albuminuria begins at ≥300 mg/g.",
         "Incorrect: Spot UACR is a standard validated screening test and does not require a 72-hour fast."
       ],
@@ -17280,7 +17112,7 @@
       "stem": "Why do clinical guidelines emphasize achieving intensive glycemic control early in the course of diabetes, and how does a 'hybrid closed-loop' diabetes technology system operate?",
       "options": [
         "Early intensive control durably lowers complications; hybrid closed-loop automates basal delivery while users announce meals",
-        "Intensive control only benefits patients after 20 years of hyperglycemia; hybrid closed-loop injects fixed NPH twice daily without CGM input",
+        "Intensive control takes 20 years to show benefit; hybrid closed-loop injects fixed NPH twice daily without CGM input",
         "Early control eliminates the need for any future monitoring; hybrid closed-loop infuses oral metformin automatically",
         "Intensive control worsens microvascular retinopathy permanently; hybrid closed-loop replaces the pancreas with zero meal input needed"
       ],
@@ -17308,6 +17140,1128 @@
           "page": 91
         }
       ]
+    },
+    {
+      "question_id": "q-ex1-rq-02-adrenal-medulla-neural-crest",
+      "collection": "EX.1",
+      "exam_block": "quiz1",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.1 Q2: Adrenal medulla chromaffin cells derive from neural crest",
+      "stem": "A 2-year-old boy is evaluated for an abdominal mass producing elevated urinary VMA and HVA that arises from adrenal medullary chromaffin cells. Which embryonic tissue gives rise to these catecholamine-secreting cells?",
+      "options": [
+        "Neural crest",
+        "Intermediate mesoderm",
+        "Foregut endoderm",
+        "Surface ectoderm"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Neural crest cells migrate into the developing adrenal gland to form sympathetic chromaffin cells of the adrenal medulla.",
+        "Incorrect: Intermediate (coelomic) mesoderm forms the steroid-producing adrenal cortex, not the catecholamine-secreting medulla.",
+        "Incorrect: Foregut endoderm forms the thyroid follicular cells, parathyroid glands, and pancreatic islets, not chromaffin cells.",
+        "Incorrect: Surface ectoderm (Rathke pouch) forms the anterior pituitary (adenohypophysis), not adrenal medullary cells."
+      ],
+      "explanation": "Adrenal medullary chromaffin cells are modified postganglionic sympathetic neurons derived from neural crest, explaining why neural-crest tumors (neuroblastoma, pheochromocytoma) arise there.",
+      "teaching_takeaway": "Adrenal cortex = mesoderm; adrenal medulla (chromaffin cells) = neural crest.",
+      "citations": [
+        "EX.1 Development of the Endocrine System (Q2)"
+      ],
+      "source_group_id": "q-ex1-rq-02-adrenal-medulla-neural-crest",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex1-rq-04-not-neural-crest-anterior-pituitary",
+      "collection": "EX.1",
+      "exam_block": "quiz1",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "except",
+      "reasoning_order": 2,
+      "tested_concept": "EX.1 Q4: Anterior pituitary derives from oral ectoderm (Rathke pouch), not neural crest",
+      "stem": "During embryology review, a student groups endocrine structures derived from neural crest cells. Which of the following structures does NOT originate from neural crest?",
+      "options": [
+        "Anterior pituitary gland",
+        "Adrenal medulla chromaffin cells",
+        "Parafollicular C cells of the thyroid",
+        "Enteric and sympathetic ganglia"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: The anterior pituitary (adenohypophysis) derives from oral surface ectoderm (Rathke pouch), not neural crest.",
+        "Incorrect: Adrenal medullary chromaffin cells are classic neural crest derivatives functioning as modified sympathetic postganglionic neurons.",
+        "Incorrect: Thyroid parafollicular C cells migrate from the ultimobranchial body populated by neural crest cells.",
+        "Incorrect: Enteric and sympathetic ganglia arise directly from migrating neural crest cells."
+      ],
+      "explanation": "Rathke pouch (oral surface ectoderm) forms the anterior pituitary, whereas chromaffin cells, C cells, and autonomic ganglia are neural crest derivatives.",
+      "teaching_takeaway": "Anterior pituitary = oral ectoderm (Rathke pouch); posterior pituitary = neuroectoderm; adrenal medulla & C cells = neural crest.",
+      "citations": [
+        "EX.1 Development of the Endocrine System (Q4)"
+      ],
+      "source_group_id": "q-ex1-rq-04-not-neural-crest-anterior-pituitary",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex2-rq-02-parathyroid-chief-cells-pth",
+      "collection": "EX.2",
+      "exam_block": "quiz1",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.2 Q2: Parathyroid chief (principal) cells synthesize and secrete PTH",
+      "stem": "A 54-year-old woman with nephrolithiasis and serum calcium 11.6 mg/dL undergoes resection of a hyperfunctioning parathyroid adenoma. Which parathyroid cell population is responsible for synthesizing and secreting PTH?",
+      "options": [
+        "Oxyphil cells",
+        "Chief (principal) cells",
+        "Parafollicular C cells",
+        "Chromophobe cells"
+      ],
+      "correct_index": 1,
+      "choice_rationales": [
+        "Incorrect: Oxyphil cells are eosinophilic, mitochondria-rich parathyroid cells that increase with age and have no primary PTH-secretory role.",
+        "Correct: Parathyroid chief (principal) cells sense extracellular calcium via CaSR and synthesize and secrete PTH.",
+        "Incorrect: Parafollicular C cells reside in the thyroid gland and secrete calcitonin, not PTH.",
+        "Incorrect: Chromophobe cells are pale-staining anterior pituitary cells with depleted or unknown hormone content."
+      ],
+      "explanation": "Parathyroid chief cells are the active endocrine cells that produce PTH in response to hypocalcemia; oxyphil cells are mitochondria-rich cells of unclear function.",
+      "teaching_takeaway": "Parathyroid chief cells secrete PTH; oxyphil cells are mitochondria-rich bystanders.",
+      "citations": [
+        "EX.2 Histology of the Endocrine System (Q2)"
+      ],
+      "source_group_id": "q-ex2-rq-02-parathyroid-chief-cells-pth",
+      "skill_focus": "morphology"
+    },
+    {
+      "question_id": "q-ex6-rq-04-hypothyroidism-carpal-tunnel",
+      "collection": "EX.6",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.6 Q4: Carpal tunnel syndrome is associated with hypothyroidism rather than hyperthyroidism",
+      "stem": "A 51-year-old woman is being evaluated for suspected thyroid dysfunction. Which clinical finding most strongly favors hypothyroidism over hyperthyroidism?",
+      "options": [
+        "Carpal tunnel syndrome",
+        "Atrial fibrillation",
+        "Upper eyelid lag",
+        "Fine resting hand tremor"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Glycosaminoglycan (mucopolysaccharide) deposition in soft tissues compresses the median nerve, causing carpal tunnel syndrome in hypothyroidism.",
+        "Incorrect: Atrial fibrillation is a classic cardiovascular manifestation of hyperthyroidism via β-adrenergic sensitization.",
+        "Incorrect: Lid lag (von Graefe sign) reflects increased sympathetic tone to the levator palpebrae superioris in hyperthyroidism.",
+        "Incorrect: Fine tremor results from heightened β-adrenergic activity in hyperthyroidism, not hypothyroidism."
+      ],
+      "explanation": "Hypothyroidism causes myxedematous soft-tissue swelling leading to carpal tunnel syndrome, whereas hyperthyroidism drives AFib, lid lag, osteopenia, and tremor.",
+      "teaching_takeaway": "Carpal tunnel syndrome = hypothyroidism; AFib, lid lag, osteopenia, tremor = hyperthyroidism.",
+      "citations": [
+        "EX.6 All About the Thyroid (Q4)"
+      ],
+      "source_group_id": "q-ex6-rq-04-hypothyroidism-carpal-tunnel",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex6-rq-05-exogenous-hamburger-thyrotoxicosis",
+      "collection": "EX.6",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.6 Q5: Exogenous thyroid hormone / hamburger thyrotoxicosis raises T₃/T₄ and suppresses TSH",
+      "stem": "Several residents of a town develop palpitations, weight loss, and an atrophic non-tender thyroid after eating ground beef contaminated with bovine thyroid tissue ('hamburger thyrotoxicosis'). Which thyroid panel is expected?",
+      "options": [
+        "Elevated T₃ and T₄ with suppressed TSH",
+        "Elevated T₃ and T₄ with elevated TSH",
+        "Decreased T₃ and T₄ with elevated TSH",
+        "Decreased T₃ and T₄ with suppressed TSH"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Exogenous thyroid hormone raises serum T₃ and T₄, triggering pituitary negative feedback that suppresses TSH and atrophies the gland.",
+        "Incorrect: Elevated TSH alongside high T₃/T₄ indicates central hyperthyroidism (TSH-secreting adenoma or thyroid hormone resistance), not exogenous intake.",
+        "Incorrect: Low T₃/T₄ with high TSH reflects primary hypothyroidism, not thyrotoxicosis.",
+        "Incorrect: Low T₃/T₄ with low TSH reflects central (secondary) hypothyroidism from pituitary or hypothalamic failure."
+      ],
+      "explanation": "Ingested thyroid hormone (factitious levothyroxine or contaminated meat) elevates serum T₃/T₄, suppresses TSH via negative feedback, and produces low RAIU with an atrophic gland.",
+      "teaching_takeaway": "Exogenous / hamburger thyrotoxicosis: ↑ T₃/T₄, ↓ TSH, low RAIU, atrophic thyroid.",
+      "citations": [
+        "EX.6 All About the Thyroid (Q5)"
+      ],
+      "source_group_id": "q-ex6-rq-05-exogenous-hamburger-thyrotoxicosis",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex6-rq-09-autonomous-nodule-suppressed-tsh",
+      "collection": "EX.6",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.6 Q9: Autonomous thyroid nodule suppresses TSH via elevated T₃/T₄ negative feedback",
+      "stem": "A 60-year-old man has a palpable right thyroid nodule and a serum TSH of 0.04 mIU/L. Which hormonal change directly causes his suppressed TSH?",
+      "options": [
+        "Elevated serum calcitonin",
+        "Elevated hypothalamic TRH secretion",
+        "Increased thyroid-binding globulin",
+        "Increased circulating T₃ and T₄"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: Calcitonin regulates osteoclast activity and does not exert negative feedback on pituitary TSH.",
+        "Incorrect: Elevated TRH stimulates TSH release rather than suppressing it.",
+        "Incorrect: High TBG raises total T₄ while free T₄ and TSH remain normal in euthyroid individuals.",
+        "Correct: Autonomous T₃ and T₄ production by the hot nodule exerts negative feedback on pituitary thyrotrophs, suppressing TSH."
+      ],
+      "explanation": "Autonomously hyperfunctioning thyroid nodules secrete excess T₃/T₄ independent of TSH, suppressing pituitary TSH through classic negative feedback.",
+      "teaching_takeaway": "Hot autonomous thyroid nodule → ↑ T₃/T₄ → negative feedback suppresses TSH.",
+      "citations": [
+        "EX.6 All About the Thyroid (Q9)"
+      ],
+      "source_group_id": "q-ex6-rq-09-autonomous-nodule-suppressed-tsh",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex6-rq-10-iodine-deficiency-colloid-goiter",
+      "collection": "EX.6",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.6 Q10: Non-iodized salt restriction causes iodine-deficiency colloid goiter via high TSH",
+      "stem": "A 16-year-old vegan adolescent following a restrictive diet using non-iodized Himalayan salt develops fatigue, hair thinning, and progressive anterior neck fullness. Which thyroid finding is most likely?",
+      "options": [
+        "Subacute painful thyroiditis",
+        "Toxic multinodular goiter",
+        "Colloid goiter from iodine deficiency",
+        "Graves ophthalmopathy"
+      ],
+      "correct_index": 2,
+      "choice_rationales": [
+        "Incorrect: Subacute thyroiditis causes an acutely tender thyroid after viral infection, not gradual dietary neck fullness.",
+        "Incorrect: Toxic multinodular goiter causes autonomous hyperthyroidism in older adults rather than adolescent hypothyroid fatigue.",
+        "Correct: Inadequate dietary iodine impairs T₃/T₄ synthesis, removing negative feedback so elevated TSH drives follicular hypertrophy and colloid goiter.",
+        "Incorrect: Graves ophthalmopathy is mediated by stimulating TRAb in hyperthyroidism, not nutritional iodine deficiency."
+      ],
+      "explanation": "Without sufficient iodide for tyrosine iodination on thyroglobulin, falling T₃/T₄ raises TSH and causes compensatory colloid goiter.",
+      "teaching_takeaway": "Non-iodized salt / iodine deficiency → ↓ T₃/T₄ → ↑ TSH → painless colloid goiter.",
+      "citations": [
+        "EX.6 All About the Thyroid (Q10)"
+      ],
+      "source_group_id": "q-ex6-rq-10-iodine-deficiency-colloid-goiter",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex6-rq-16-hyperthyroidism-warm-skin-na-k-atpase",
+      "collection": "EX.6",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.6 Q16: Thyroid hormone induces Na+/K+-ATPase transcription, raising heat production and sweating",
+      "stem": "A 28-year-old woman with elevated free T₄ and suppressed TSH reports constant heat intolerance and has warm, moist, flushed skin. Which cellular action of thyroid hormone best explains her increased thermogenesis and sweating?",
+      "options": [
+        "Direct muscarinic activation of eccrine sweat glands",
+        "Upregulated Na⁺/K⁺-ATPase transcription raising BMR",
+        "TSH-receptor activation of hepatic gluconeogenesis",
+        "Inhibition of brown adipose uncoupling proteins"
+      ],
+      "correct_index": 1,
+      "choice_rationales": [
+        "Incorrect: Sweat glands are stimulated reflexively by hypothalamic thermoregulation in response to excess metabolic heat, not directly by T₃.",
+        "Correct: T₃ increases nuclear transcription of Na⁺/K⁺-ATPase across tissues, elevating ATP turnover, oxygen consumption, basal metabolic rate, heat generation, and cutaneous vasodilation/sweating.",
+        "Incorrect: TSH is suppressed in hyperthyroidism and does not drive hepatic gluconeogenesis.",
+        "Incorrect: Thyroid hormone increases (rather than inhibits) mitochondrial uncoupling and thermogenesis."
+      ],
+      "explanation": "Thyroid hormone boosts basal metabolic rate and heat production primarily by inducing Na⁺/K⁺-ATPase expression and oxygen consumption, triggering compensatory vasodilation and sweating.",
+      "teaching_takeaway": "Hyperthyroid heat intolerance and warm moist skin stem from T₃-driven Na⁺/K⁺-ATPase calorigenesis.",
+      "citations": [
+        "EX.6 All About the Thyroid (Q16, verified via E10)"
+      ],
+      "source_group_id": "q-ex6-rq-16-hyperthyroidism-warm-skin-na-k-atpase",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex7-rq-01-citrate-transfusion-pth-surge",
+      "collection": "EX.7",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.7 Q1: Citrate in blood transfusions chelates free ionized calcium, triggering a sharp PTH rise",
+      "stem": "A 62-year-old man with heart failure receives multiple packed RBC transfusions during surgery and develops perioral paresthesias and muscle cramps. Total serum calcium is normal, but ionized calcium is low. Which hormone rises most sharply in response?",
+      "options": [
+        "Fibroblast growth factor 23",
+        "Calcitonin",
+        "25-hydroxyvitamin D",
+        "Parathyroid hormone (PTH)"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: FGF23 rises in hyperphosphatemia and suppresses calcitriol, rather than correcting acute hypocalcemia.",
+        "Incorrect: Calcitonin lowers serum calcium by inhibiting osteoclasts and would worsen hypocalcemia.",
+        "Incorrect: Hepatic 25(OH)D reflects vitamin D stores and does not surge acutely in response to citrate chelation.",
+        "Correct: Citrate preservative chelates free ionized Ca²⁺; parathyroid CaSR detects the drop and rapidly releases PTH to restore ionized calcium."
+      ],
+      "explanation": "Massive blood transfusion delivers citrate that binds free Ca²⁺ (leaving total Ca normal), provoking acute symptomatic hypocalcemia and a rapid compensatory PTH surge.",
+      "teaching_takeaway": "Citrate transfusion → ↓ ionized Ca²⁺ (normal total Ca) → rapid PTH surge.",
+      "citations": [
+        "EX.7 Calcium and Phosphate Metabolism (Q1)"
+      ],
+      "source_group_id": "q-ex7-rq-01-citrate-transfusion-pth-surge",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex7-rq-02-hypoalbuminemia-low-total-normal-free",
+      "collection": "EX.7",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.7 Q2: Hypoalbuminemia lowers measured total serum calcium while free ionized calcium stays normal",
+      "stem": "A 58-year-old man with decompensated cirrhosis has a total serum calcium of 7.6 mg/dL, normal ionized calcium, and no neuromuscular symptoms. Which abnormality best explains this discordance?",
+      "options": [
+        "Severe hypokalemia",
+        "Respiratory alkalosis",
+        "Acute metabolic acidosis",
+        "Hypoalbuminemia"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: Hypokalemia does not alter protein binding or total serum calcium measurements.",
+        "Incorrect: Respiratory alkalosis lowers ionized calcium while total serum calcium remains normal.",
+        "Incorrect: Metabolic acidosis raises ionized calcium by displacing Ca²⁺ from albumin while total calcium remains normal.",
+        "Correct: Roughly 40–50% of serum calcium is protein-bound (mostly to albumin); low albumin lowers measured total calcium without altering active ionized Ca²⁺."
+      ],
+      "explanation": "Always interpret total serum calcium alongside serum albumin; hypoalbuminemia causes pseudohypocalcemia with normal physiologically active ionized Ca²⁺.",
+      "teaching_takeaway": "Hypoalbuminemia = low total Ca, normal ionized Ca, asymptomatic.",
+      "citations": [
+        "EX.7 Calcium and Phosphate Metabolism (Q2)"
+      ],
+      "source_group_id": "q-ex7-rq-02-hypoalbuminemia-low-total-normal-free",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex7-rq-03-altitude-hyperventilation-alkalemia-ca",
+      "collection": "EX.7",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.7 Q3: High-altitude hyperventilation (alkalemia) lowers ionized Ca²⁺ while total Ca stays normal",
+      "stem": "A healthy hiker ascends rapidly to high altitude, hyperventilates (RR 30/min), and develops fingertip tingling and carpopedal spasm. Which serum calcium pattern is expected?",
+      "options": [
+        "Normal total calcium, high ionized calcium",
+        "Low total calcium, normal ionized calcium",
+        "Normal total calcium, low ionized calcium",
+        "Low total calcium, low ionized calcium"
+      ],
+      "correct_index": 2,
+      "choice_rationales": [
+        "Incorrect: Acidemia (not alkalemia) displaces Ca²⁺ from albumin to raise ionized calcium.",
+        "Incorrect: Low total calcium with normal ionized calcium occurs in hypoalbuminemia, not acute alkalemia.",
+        "Correct: Respiratory alkalosis reduces H⁺ on albumin, freeing negatively charged binding sites that bind more Ca²⁺ — lowering free ionized calcium while total calcium is unchanged.",
+        "Incorrect: Total serum calcium does not drop acutely during hyperventilation because calcium shifts onto albumin within the same blood compartment."
+      ],
+      "explanation": "Alkalemia increases albumin's negative charge, pulling free Ca²⁺ onto albumin and causing symptomatic hypocalcemia despite a normal total serum calcium.",
+      "teaching_takeaway": "Alkalemia/hyperventilation → normal total Ca, ↓ ionized Ca²⁺ → tetany/paresthesias.",
+      "citations": [
+        "EX.7 Calcium and Phosphate Metabolism (Q3)"
+      ],
+      "source_group_id": "q-ex7-rq-03-altitude-hyperventilation-alkalemia-ca",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex7-rq-04-calcitonin-inhibits-osteoclasts",
+      "collection": "EX.7",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.7 Q4: Calcitonin inhibits osteoclast activity to reduce bone resorption",
+      "stem": "Following a high-calcium meal, thyroid parafollicular C cells release calcitonin. What is the direct effect of calcitonin on bone tissue?",
+      "options": [
+        "Inhibits osteoclast activity, cutting resorption",
+        "Stimulates osteoblast RANKL expression",
+        "Activates osteoclast ruffled-border H⁺ pumps",
+        "Promotes renal 1α-hydroxylase activation"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Calcitonin binds osteoclast receptors to directly inhibit osteoclast motility and bone resorption ('tones calcium into bone').",
+        "Incorrect: Continuous PTH (not calcitonin) stimulates osteoblast RANKL to recruit osteoclasts.",
+        "Incorrect: Calcitonin suppresses rather than activates osteoclast bone-resorbing activity.",
+        "Incorrect: PTH (not calcitonin) stimulates renal 1α-hydroxylase to synthesize calcitriol."
+      ],
+      "explanation": "Calcitonin opposes PTH on bone by directly inhibiting osteoclasts, reducing bone resorption and lowering serum calcium.",
+      "teaching_takeaway": "Calcitonin directly inhibits osteoclasts to decrease bone resorption.",
+      "citations": [
+        "EX.7 Calcium and Phosphate Metabolism (Q4)"
+      ],
+      "source_group_id": "q-ex7-rq-04-calcitonin-inhibits-osteoclasts",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex7-rq-05-ckd-hypocalcemia-renal-pth",
+      "collection": "EX.7",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.7 Q5: PTH increases renal calcium reabsorption and calcitriol synthesis in CKD hypocalcemia",
+      "stem": "A patient with early chronic kidney disease develops mild hypocalcemia, triggering compensatory PTH release. Which pair of renal actions does PTH attempt to stimulate?",
+      "options": [
+        "↓ Ca²⁺ reabsorption and ↓ calcitriol synthesis",
+        "↓ Ca²⁺ reabsorption and ↑ PO₄³⁻ reabsorption",
+        "↑ PO₄³⁻ reabsorption and ↓ 1α-hydroxylase",
+        "↑ Ca²⁺ reabsorption and ↑ calcitriol synthesis"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: Both distal Ca²⁺ reabsorption and 1α-hydroxylase are upregulated by PTH.",
+        "Incorrect: PTH increases Ca²⁺ reabsorption and decreases (not increases) phosphate reabsorption.",
+        "Incorrect: PTH inhibits proximal phosphate reabsorption and stimulates (not inhibits) 1α-hydroxylase.",
+        "Correct: PTH acts on the kidney to increase distal tubular Ca²⁺ reabsorption and upregulate proximal tubular 1α-hydroxylase for calcitriol synthesis (while wasting phosphate)."
+      ],
+      "explanation": "PTH defends serum calcium at the kidney by increasing distal Ca²⁺ reabsorption, inhibiting proximal PO₄³⁻ reabsorption, and stimulating 1α-hydroxylase.",
+      "teaching_takeaway": "Renal PTH effects: ↑ distal Ca²⁺ reabsorption, ↓ proximal PO₄³⁻ reabsorption, ↑ 1α-hydroxylase (calcitriol).",
+      "citations": [
+        "EX.7 Calcium and Phosphate Metabolism (Q5)"
+      ],
+      "source_group_id": "q-ex7-rq-05-ckd-hypocalcemia-renal-pth",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex7-rq-06-acidosis-raises-ionized-calcium",
+      "collection": "EX.7",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.7 Q6: Acidosis increases the proportion of free ionized calcium by displacing Ca²⁺ from albumin",
+      "stem": "A hospitalized patient has stable total serum calcium and normal albumin. Which physiologic disturbance most strongly increases the free ionized fraction of serum calcium?",
+      "options": [
+        "Acidosis",
+        "Alkalosis",
+        "Hyperalbuminemia",
+        "Citrate infusion"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Excess H⁺ ions in acidosis protonate negatively charged sites on albumin, displacing bound Ca²⁺ into the free ionized pool.",
+        "Incorrect: Alkalosis removes H⁺ from albumin, increasing Ca²⁺ binding and lowering free ionized calcium.",
+        "Incorrect: Hyperalbuminemia increases total bound calcium while leaving free ionized calcium normal.",
+        "Incorrect: Citrate chelates free ionized calcium, sharply lowering the ionized fraction."
+      ],
+      "explanation": "H⁺ and Ca²⁺ compete for negatively charged albumin binding sites: acidosis raises ionized Ca²⁺, whereas alkalosis lowers it.",
+      "teaching_takeaway": "Acidosis → ↑ ionized Ca²⁺ (H⁺ kicks Ca²⁺ off albumin); alkalosis → ↓ ionized Ca²⁺.",
+      "citations": [
+        "EX.7 Calcium and Phosphate Metabolism (Q6)"
+      ],
+      "source_group_id": "q-ex7-rq-06-acidosis-raises-ionized-calcium",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex7-rq-08-phpt-renal-ca-calcitriol",
+      "collection": "EX.7",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.7 Q8: Primary hyperparathyroidism raises renal calcium reabsorption and calcitriol synthesis",
+      "stem": "A 59-year-old woman with a parathyroid adenoma has serum calcium 11.8 mg/dL and elevated PTH. Which pair of renal responses is directly driven by her excess PTH?",
+      "options": [
+        "↑ distal Ca²⁺ reabsorption and ↑ calcitriol synthesis",
+        "↑ proximal PO₄³⁻ reabsorption and ↓ calcitriol",
+        "↓ distal Ca²⁺ reabsorption and ↑ 24-hydroxylase",
+        "↓ calcitriol synthesis and ↑ urinary citrate"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Excess PTH stimulates distal renal Ca²⁺ reabsorption and proximal 1α-hydroxylase (raising calcitriol), even though the high filtered Ca²⁺ load still produces hypercalciuria and stones.",
+        "Incorrect: PTH inhibits proximal phosphate reabsorption (causing hypophosphatemia) and raises calcitriol.",
+        "Incorrect: PTH increases distal Ca²⁺ reabsorption and stimulates 1α-hydroxylase rather than 24-hydroxylase.",
+        "Incorrect: Calcitriol synthesis rises in PHPT under continuous PTH stimulation."
+      ],
+      "explanation": "In PHPT, autonomous PTH drives distal tubular Ca²⁺ reabsorption and 1α-hydroxylase calcitriol production (further enhancing gut Ca²⁺ absorption), while wasting phosphate.",
+      "teaching_takeaway": "PHPT renal profile: ↑ distal Ca²⁺ reabsorption, ↑ calcitriol, ↓ proximal PO₄³⁻ reabsorption.",
+      "citations": [
+        "EX.7 Calcium and Phosphate Metabolism (Q8)"
+      ],
+      "source_group_id": "q-ex7-rq-08-phpt-renal-ca-calcitriol",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex7-rq-12-phpt-hypophosphatemia-napo4",
+      "collection": "EX.7",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.7 Q12: PTH causes hypophosphatemia by inhibiting proximal tubular Na-PO4 cotransporters",
+      "stem": "A 52-year-old woman with primary hyperparathyroidism has serum calcium 11.9 mg/dL, high PTH, and serum phosphate 2.1 mg/dL. Which renal mechanism directly produces her hypophosphatemia?",
+      "options": [
+        "Stimulation of loop of Henle NKCC2 cotransporters",
+        "Inhibition of distal tubule TRPV5 channels",
+        "Activation of proximal tubule 24-hydroxylase",
+        "Inhibition of proximal tubule Na-PO₄ cotransporters"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: NKCC2 mediates Na⁺/K⁺/2Cl⁻ reabsorption in the thick ascending limb rather than proximal phosphate transport.",
+        "Incorrect: PTH stimulates (not inhibits) distal tubular calcium reabsorption via TRPV5.",
+        "Incorrect: PTH activates 1α-hydroxylase and inhibits 24-hydroxylase; neither directly wastes tubular phosphate.",
+        "Correct: PTH internalizes and inhibits apical Na⁺-PO₄³⁻ cotransporters in the proximal convoluted tubule, inducing phosphaturia and hypophosphatemia."
+      ],
+      "explanation": "PTH is a phosphaturic hormone: by downregulating proximal tubular Na⁺-PO₄³⁻ cotransporters, it lowers serum phosphate so mobilized bone calcium stays ionized rather than precipitating.",
+      "teaching_takeaway": "PTH inhibits proximal tubule Na-PO₄ cotransporters → phosphaturia → hypophosphatemia.",
+      "citations": [
+        "EX.7 Calcium and Phosphate Metabolism (Q12)"
+      ],
+      "source_group_id": "q-ex7-rq-12-phpt-hypophosphatemia-napo4",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex8-rq-01-adrenal-cortex-hormone-triad",
+      "collection": "EX.8",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.8 Q1: Adrenal cortex produces cortisol, aldosterone, and androgens (medulla makes catecholamines)",
+      "stem": "During adrenal physiology review, a student contrasts secretions of the mesoderm-derived adrenal cortex with the neural-crest-derived medulla. Which triad of hormones is synthesized by the adrenal cortex?",
+      "options": [
+        "Epinephrine, norepinephrine, and dopamine",
+        "Cortisol, aldosterone, and androgens",
+        "Cortisol, epinephrine, and renin",
+        "Aldosterone, ADH, and ACTH"
+      ],
+      "correct_index": 1,
+      "choice_rationales": [
+        "Incorrect: Epinephrine and norepinephrine are catecholamines synthesized by chromaffin cells of the adrenal medulla.",
+        "Correct: The three cortical zones synthesize aldosterone (glomerulosa), cortisol (fasciculata), and weak androgens (reticularis).",
+        "Incorrect: Epinephrine is medullary and renin is secreted by renal juxtaglomerular cells, not the adrenal cortex.",
+        "Incorrect: ADH is hypothalamic/posterior pituitary and ACTH is secreted by anterior pituitary corticotrophs."
+      ],
+      "explanation": "The adrenal cortex secretes mineralocorticoids (aldosterone), glucocorticoids (cortisol), and androgens, whereas the adrenal medulla secretes catecholamines (epinephrine, norepinephrine).",
+      "teaching_takeaway": "Adrenal cortex = aldosterone, cortisol, androgens; adrenal medulla = epinephrine & norepinephrine.",
+      "citations": [
+        "EX.8 Adrenal Cortex and Medullary Disorders (Q1)"
+      ],
+      "source_group_id": "q-ex8-rq-01-adrenal-cortex-hormone-triad",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex11-rq-01-hba1c-longterm-glycemic-control",
+      "collection": "EX.11",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.11 Q1: Hemoglobin A1c is the most accurate measure of long-term (~3-month) glycemic control",
+      "stem": "A 54-year-old man with type 2 diabetes returns for a 3-month follow-up visit. Which laboratory test provides the most accurate assessment of his long-term glycemic control over the preceding months?",
+      "options": [
+        "2-hour oral glucose tolerance test",
+        "Single fasting plasma glucose",
+        "Urine dipstick glucose",
+        "Hemoglobin A1c (HbA1c)"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: OGTT is cumbersome and used for diagnosis (e.g., GDM), not routine long-term treatment monitoring.",
+        "Incorrect: A single fasting plasma glucose reflects one morning snapshot and can fluctuate with recent diet or stress.",
+        "Incorrect: Urine glucose spills only when blood glucose exceeds ~240 mg/dL, missing mild-to-moderate chronic hyperglycemia.",
+        "Correct: HbA1c reflects non-enzymatic hemoglobin glycation over the ~3-month RBC lifespan and correlates linearly with average glycemic control."
+      ],
+      "explanation": "HbA1c is the gold-standard marker of 3-month glycemic control; urine dipstick misses hyperglycemia below ~240 mg/dL, and fasting/fingerstick values capture only single timepoints.",
+      "teaching_takeaway": "HbA1c = best ~3-month glycemic control index (urine glucose appears only >240 mg/dL).",
+      "citations": [
+        "EX.11 Diabetes Mellitus (Q1)"
+      ],
+      "source_group_id": "q-ex11-rq-01-hba1c-longterm-glycemic-control",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex11-rq-05-diabetes-diagnosis-random-glucose-208",
+      "collection": "EX.11",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.11 Q5: Random plasma glucose ≥200 mg/dL with classic hyperglycemic symptoms confirms diabetes",
+      "stem": "A 57-year-old man presents with nocturia, polydipsia, and decreased bilateral pinprick and vibration sensation in his feet. Which single laboratory result confirms a diagnosis of diabetes mellitus?",
+      "options": [
+        "Hemoglobin A1c 6.1%",
+        "Single fasting plasma glucose 118 mg/dL",
+        "Random plasma glucose 208 mg/dL",
+        "Urine dipstick trace protein"
+      ],
+      "correct_index": 2,
+      "choice_rationales": [
+        "Incorrect: HbA1c 6.1% indicates prediabetes (5.7–6.4%), below the ≥6.5% diabetes threshold.",
+        "Incorrect: Fasting glucose 118 mg/dL falls in the impaired fasting glucose (prediabetes, 100–125 mg/dL) range; diabetes requires ≥126 mg/dL on >1 occasion.",
+        "Correct: A random plasma glucose ≥200 mg/dL (208 mg/dL) accompanied by classic hyperglycemic symptoms (polydipsia, nocturia/polyuria) confirms diabetes mellitus.",
+        "Incorrect: Trace urine protein is nonspecific and does not establish a diagnosis of diabetes."
+      ],
+      "explanation": "Diabetes is diagnosed by random glucose ≥200 mg/dL with classic symptoms, fasting glucose ≥126 mg/dL (confirmed), or HbA1c ≥6.5%.",
+      "teaching_takeaway": "Random glucose ≥200 mg/dL + classic symptoms (polydipsia/polyuria) confirms diabetes immediately.",
+      "citations": [
+        "EX.11 Diabetes Mellitus (Q5)"
+      ],
+      "source_group_id": "q-ex11-rq-05-diabetes-diagnosis-random-glucose-208",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex11-rq-07-t2dm-cv-mortality-exercise-weight-loss",
+      "collection": "EX.11",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.11 Q7: Aerobic exercise and weight loss paired with high-intensity statin cut CV mortality in T2DM",
+      "stem": "A 59-year-old man with type 2 diabetes, obesity, and dyslipidemia already takes a high-intensity statin with controlled LDL. Which additional intervention provides the strongest proven reduction in cardiovascular mortality?",
+      "options": [
+        "Adding a bile acid-binding resin",
+        "Aerobic exercise and structured weight loss",
+        "Adding over-the-counter omega-3 capsules",
+        "Adding extended-release niacin"
+      ],
+      "correct_index": 1,
+      "choice_rationales": [
+        "Incorrect: Bile acid sequestrants modestly lower LDL/glucose but lack the broad cardiovascular mortality impact of structured exercise and weight loss.",
+        "Correct: Regular aerobic exercise and weight loss improve insulin sensitivity, BP, lipids, and endothelial function, delivering proven cardiovascular and mortality benefit alongside statins.",
+        "Incorrect: Standard OTC omega-3 supplements have not consistently lowered CV mortality on top of statin therapy.",
+        "Incorrect: Adding niacin to statin therapy fails to reduce cardiovascular events and can worsen glycemic control."
+      ],
+      "explanation": "In T2DM already on high-intensity statin therapy, aerobic exercise and sustained weight loss remain foundational for reducing cardiovascular events and mortality.",
+      "teaching_takeaway": "T2DM + high-intensity statin: add aerobic exercise & weight loss for proven CV mortality reduction.",
+      "citations": [
+        "EX.11 Diabetes Mellitus (Q7)"
+      ],
+      "source_group_id": "q-ex11-rq-07-t2dm-cv-mortality-exercise-weight-loss",
+      "skill_focus": "management"
+    },
+    {
+      "question_id": "q-ex11-rq-09-insulin-inhibits-alpha-cell-glucagon",
+      "collection": "EX.11",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.11 Q9: Insulin suppresses glucagon directly via α-cell insulin receptors (PI3K/Akt) and indirectly",
+      "stem": "Following a carbohydrate-rich meal, pancreatic β cells release insulin into the islet microcirculation. How does insulin directly regulate neighboring pancreatic α cells?",
+      "options": [
+        "Activates α-cell insulin receptors to inhibit glucagon",
+        "Closes α-cell KATP channels to stimulate glucagon",
+        "Stimulates α-cell Gs-coupled receptors raising cAMP",
+        "Induces α-cell apoptosis during postprandial states"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Insulin binds α-cell receptor tyrosine kinases (PI3K/Akt signaling) to reduce α-cell excitability and directly suppress glucagon secretion (while also lowering glucose/FFAs indirectly).",
+        "Incorrect: Insulin suppresses rather than stimulates glucagon release from α cells.",
+        "Incorrect: Insulin acts through a receptor tyrosine kinase (PI3K/Akt), not a Gs-coupled cAMP receptor, and inhibits glucagon.",
+        "Incorrect: Postprandial insulin physiologically inhibits glucagon release without causing α-cell apoptosis."
+      ],
+      "explanation": "Intra-islet insulin suppresses α-cell glucagon secretion directly via α-cell insulin receptors (RTK → PI3K/Akt) and indirectly by lowering blood glucose and free fatty acids.",
+      "teaching_takeaway": "Insulin binds α-cell insulin receptors (PI3K/Akt) → directly inhibits glucagon secretion.",
+      "citations": [
+        "EX.11 Diabetes Mellitus (Q9)"
+      ],
+      "source_group_id": "q-ex11-rq-09-insulin-inhibits-alpha-cell-glucagon",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex11-rq-10-insulin-stimulates-delta-cell-somatostatin",
+      "collection": "EX.11",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.11 Q10: Insulin activates δ-cell insulin receptors (PI3K/Akt) to stimulate paracrine somatostatin",
+      "stem": "During intra-islet signaling in the fed state, rising insulin acts on pancreatic δ cells to fine-tune islet hormone output. What is insulin's direct effect on δ cells?",
+      "options": [
+        "Activates δ-cell insulin receptors to stimulate somatostatin",
+        "Inhibits δ-cell somatostatin via Gi-coupled signaling",
+        "Blocks δ-cell glucose uptake via GLUT4 internalization",
+        "Converts δ cells into glucagon-secreting α cells"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Insulin binds δ-cell receptor tyrosine kinases (PI3K/Akt) to stimulate somatostatin secretion, creating a paracrine feedback brake on both α and β cells.",
+        "Incorrect: Insulin stimulates (rather than inhibits) δ-cell somatostatin release via receptor tyrosine kinase signaling.",
+        "Incorrect: Pancreatic islet cells do not rely on insulin-dependent GLUT4 internalization to suppress somatostatin.",
+        "Incorrect: Insulin modulates δ-cell hormone secretion physiologically without transdifferentiating cell lineages."
+      ],
+      "explanation": "Insulin stimulates δ-cell somatostatin secretion via δ-cell insulin receptors (PI3K/Akt); somatostatin then acts locally in a paracrine loop to temper both α- and β-cell release.",
+      "teaching_takeaway": "Insulin binds δ-cell insulin receptors (PI3K/Akt) → stimulates paracrine somatostatin.",
+      "citations": [
+        "EX.11 Diabetes Mellitus (Q10)"
+      ],
+      "source_group_id": "q-ex11-rq-10-insulin-stimulates-delta-cell-somatostatin",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex12-rq-01-ghrelin-main-hunger-stimulus",
+      "collection": "EX.12",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.12 Q1: Ghrelin is the main orexigenic hunger stimulus (rises after weight loss and in Prader-Willi)",
+      "stem": "A 30-year-old man who recently lost 15 kg through dieting reports intense pre-meal hunger pangs. Which gut-derived hormone is the primary physiologic stimulus of hunger and rises after weight loss?",
+      "options": [
+        "Cholecystokinin (CCK)",
+        "Leptin",
+        "Peptide YY (PYY)",
+        "Ghrelin"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: CCK promotes satiety, gallbladder contraction, and pancreatic enzyme secretion rather than stimulating hunger.",
+        "Incorrect: Leptin is a long-term anorexigenic (satiety) adipokine that falls during weight loss.",
+        "Incorrect: Peptide YY (PYY) is a postprandial satiety hormone that inhibits ghrelin and decreases appetite.",
+        "Correct: Ghrelin is the principal orexigenic (hunger-stimulating) hormone, surging before meals, after weight loss, and in Prader-Willi syndrome."
+      ],
+      "explanation": "Ghrelin is the primary hunger hormone (opposed by anorexigenic leptin, insulin, PYY, and CCK), rising during fasting, after weight loss, and in Prader-Willi syndrome.",
+      "teaching_takeaway": "Ghrelin = main hunger (orexigenic) hormone; rises after weight loss and in Prader-Willi syndrome.",
+      "citations": [
+        "EX.12 Energy Homeostasis & Appetite (Q1)"
+      ],
+      "source_group_id": "q-ex12-rq-01-ghrelin-main-hunger-stimulus",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex12-rq-02-ventromedial-nucleus-stroke-hyperphagia",
+      "collection": "EX.12",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.12 Q2: Ventromedial hypothalamic nucleus injury causes insatiable appetite and hyperphagia",
+      "stem": "After a small focal hypothalamic stroke, a 61-year-old man develops relentless, insatiable hyperphagia and rapid weight gain. Damage to which hypothalamic nucleus explains this syndrome?",
+      "options": [
+        "Suprachiasmatic nucleus",
+        "Lateral hypothalamic nucleus",
+        "Ventromedial nucleus",
+        "Anterior hypothalamic nucleus"
+      ],
+      "correct_index": 2,
+      "choice_rationales": [
+        "Incorrect: The suprachiasmatic nucleus regulates circadian sleep-wake rhythms rather than satiety.",
+        "Incorrect: The lateral hypothalamic nucleus is the hunger center; injury causes anorexia and weight loss.",
+        "Correct: The ventromedial nucleus is the hypothalamic satiety center; destruction causes hyperphagia and obesity ('ventromedial = very massive').",
+        "Incorrect: The anterior hypothalamic nucleus governs cooling and parasympathetic thermoregulation."
+      ],
+      "explanation": "Hypothalamic nucleus map: ventromedial = satiety (lesion → hyperphagia); lateral = hunger (lesion → anorexia); anterior = cooling; posterior = heating; suprachiasmatic = circadian rhythm.",
+      "teaching_takeaway": "Ventromedial nucleus lesion = hyperphagia; lateral nucleus lesion = anorexia.",
+      "citations": [
+        "EX.12 Energy Homeostasis & Appetite (Q2)"
+      ],
+      "source_group_id": "q-ex12-rq-02-ventromedial-nucleus-stroke-hyperphagia",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex12-rq-05-adiponectin-ampk-insulin-sensitivity",
+      "collection": "EX.12",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.12 Q5: Adiponectin activates AMPK to boost insulin sensitivity and cut inflammation (inversely tracks fat)",
+      "stem": "Which adipocyte-secreted hormone activates AMPK to increase muscle/liver glucose uptake and fatty acid oxidation, improves insulin sensitivity, exerts anti-inflammatory effects, and inversely correlates with body fat?",
+      "options": [
+        "Ghrelin",
+        "Leptin",
+        "Adiponectin",
+        "Resistin"
+      ],
+      "correct_index": 2,
+      "choice_rationales": [
+        "Incorrect: Ghrelin is secreted by gastric fundus cells to stimulate hunger, not an insulin-sensitizing adipokine.",
+        "Incorrect: Leptin correlates positively (not inversely) with adipose mass and is elevated in typical obesity with leptin resistance.",
+        "Correct: Adiponectin activates AMPK to enhance insulin sensitivity and suppress inflammation; levels fall as adipose mass rises in obesity and T2DM.",
+        "Incorrect: Resistin is linked to insulin resistance rather than AMPK-mediated insulin sensitization."
+      ],
+      "explanation": "Adiponectin is the 'good' adipokine: inversely correlated with fat mass, it activates AMPK to boost glucose uptake, fatty acid oxidation, and insulin sensitivity while suppressing inflammation.",
+      "teaching_takeaway": "Adiponectin = ↓ in obesity; activates AMPK → ↑ insulin sensitivity + anti-inflammatory.",
+      "citations": [
+        "EX.12 Energy Homeostasis & Appetite (Q5)"
+      ],
+      "source_group_id": "q-ex12-rq-05-adiponectin-ampk-insulin-sensitivity",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex12-rq-06-sprint-first-seconds-muscle-glycogen",
+      "collection": "EX.12",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.12 Q6: Skeletal muscle glycogen provides rapid anaerobic fuel during the first seconds of a sprint",
+      "stem": "A track athlete explodes out of the starting blocks for an all-out 100-meter sprint. Which energy reservoir supplies the primary glucose substrate during the first seconds of high-intensity sprinting?",
+      "options": [
+        "Hepatic ketone bodies",
+        "Adipose tissue triglycerides",
+        "Glycogen stored in skeletal muscle",
+        "Skeletal muscle structural proteins"
+      ],
+      "correct_index": 2,
+      "choice_rationales": [
+        "Incorrect: Hepatic ketone bodies become major fuels during multi-day fasting (2–3 days), not acute sprinting.",
+        "Incorrect: Adipose triglycerides are the largest long-term reservoir (weeks) but mobilize too slowly for peak anaerobic sprint onset.",
+        "Correct: Local skeletal muscle glycogen undergoes rapid glycogenolysis and anaerobic glycolysis to supply immediate ATP during the first seconds of intense sprinting.",
+        "Incorrect: Muscle protein catabolism is a metabolically costly last resort during prolonged starvation (>18–24 hours)."
+      ],
+      "explanation": "Body fuel reservoirs: glycogen (<1 day; muscle glycogen powers immediate anaerobic sprinting), adipose triglycerides (weeks), and muscle protein (last resort in prolonged fasting).",
+      "teaching_takeaway": "First seconds of a sprint = local skeletal muscle glycogen (anaerobic glycolysis).",
+      "citations": [
+        "EX.12 Energy Homeostasis & Appetite (Q6)"
+      ],
+      "source_group_id": "q-ex12-rq-06-sprint-first-seconds-muscle-glycogen",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex12-rq-07-epinephrine-muscle-glycogenolysis",
+      "collection": "EX.12",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.12 Q7: Epinephrine (not glucagon) drives skeletal muscle glycogenolysis via β-adrenergic cAMP",
+      "stem": "During intense sprinting, rapid breakdown of skeletal muscle glycogen is hormonally accelerated via β-adrenergic receptor activation of cAMP and glycogen phosphorylase. Which hormone mediates this muscle effect?",
+      "options": [
+        "Epinephrine",
+        "Glucagon",
+        "Cortisol",
+        "Growth hormone"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Epinephrine binds skeletal muscle β-adrenergic receptors → ↑ cAMP → activates glycogen phosphorylase; glucagon does NOT act on skeletal muscle.",
+        "Incorrect: Skeletal muscle lacks glucagon receptors; glucagon stimulates glycogenolysis in the liver, not muscle.",
+        "Incorrect: Cortisol acts slowly via nuclear gene transcription over hours rather than driving immediate sprint glycogenolysis.",
+        "Incorrect: Growth hormone mobilizes lipids over hours and does not rapidly trigger skeletal muscle glycogen phosphorylase."
+      ],
+      "explanation": "Skeletal muscle lacks glucagon receptors, so epinephrine (via β-adrenergic → cAMP → glycogen phosphorylase) is the hormone that drives acute muscle glycogenolysis during exercise.",
+      "teaching_takeaway": "Epinephrine (β-adrenergic cAMP) drives skeletal muscle glycogenolysis; glucagon acts on liver, NOT muscle.",
+      "citations": [
+        "EX.12 Energy Homeostasis & Appetite (Q7)"
+      ],
+      "source_group_id": "q-ex12-rq-07-epinephrine-muscle-glycogenolysis",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex12-rq-08-alpha-cells-secrete-glucagon",
+      "collection": "EX.12",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.12 Q8: Pancreatic islet alpha cells secrete glucagon (beta=insulin, delta=somatostatin, PP=PP, G=gastrin)",
+      "stem": "During overnight fasting, blood glucose begins to fall, stimulating counter-regulatory release of glucagon to activate hepatic glycogenolysis. Which endocrine cell population secretes glucagon?",
+      "options": [
+        "Gastric antral G cells",
+        "Pancreatic islet β cells",
+        "Pancreatic islet δ cells",
+        "Pancreatic islet α cells"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: Gastric antral G cells secrete gastrin to stimulate parietal cell HCl release, not glucagon.",
+        "Incorrect: Pancreatic β cells secrete insulin and amylin in response to rising glucose.",
+        "Incorrect: Pancreatic δ cells secrete somatostatin, a paracrine inhibitor of α and β cells.",
+        "Correct: Pancreatic islet α cells synthesize and secrete glucagon to defend fasting blood glucose via hepatic glycogenolysis, gluconeogenesis, and ketogenesis."
+      ],
+      "explanation": "Islet cell map: α cells = glucagon; β cells = insulin; δ cells = somatostatin; PP cells = pancreatic polypeptide; stomach G cells = gastrin.",
+      "teaching_takeaway": "α cells = glucagon | β cells = insulin | δ cells = somatostatin | PP = pancreatic polypeptide | G cells = gastrin.",
+      "citations": [
+        "EX.12 Energy Homeostasis & Appetite (Q8)"
+      ],
+      "source_group_id": "q-ex12-rq-08-alpha-cells-secrete-glucagon",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex12-rq-09-leptin-normal-role-obesity-resistance",
+      "collection": "EX.12",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.12 Q9: Leptin normally signals hypothalamic satiety; obesity features hyperleptinemia with resistance",
+      "stem": "A 39-year-old man with BMI 38 has markedly elevated serum leptin yet continues to feel hungry and gain weight due to leptin resistance. What is leptin's normal physiologic role?",
+      "options": [
+        "Signals hypothalamic satiety and lowers food intake",
+        "Stimulates gastric acid and pre-meal hunger pangs",
+        "Activates muscle GLUT4 translocation postprandially",
+        "Triggers hepatic ketogenesis during prolonged fasting"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Adipocyte-derived leptin acts on the hypothalamus as a long-term satiety signal that reduces food intake and raises energy expenditure; obesity impairs this signaling (leptin resistance).",
+        "Incorrect: Pre-meal hunger stimulation is the role of gastric ghrelin, not adipocyte leptin.",
+        "Incorrect: Insulin (not leptin) recruits GLUT4 transporters to skeletal muscle and adipocyte membranes.",
+        "Incorrect: Glucagon (not leptin) drives hepatic fatty acid oxidation and ketogenesis during fasting."
+      ],
+      "explanation": "Leptin is a long-term anorexigenic adipokine signaling satiety and energy expenditure via the hypothalamus; typical obesity shows high leptin with hypothalamic leptin resistance.",
+      "teaching_takeaway": "Normal leptin = hypothalamic satiety & ↑ energy expenditure; obesity = high leptin + leptin resistance.",
+      "citations": [
+        "EX.12 Energy Homeostasis & Appetite (Q9)"
+      ],
+      "source_group_id": "q-ex12-rq-09-leptin-normal-role-obesity-resistance",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex12-rq-10-post-carb-meal-hepatic-glycogenesis",
+      "collection": "EX.12",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.12 Q10: Immediately after a carbohydrate meal, rising insulin drives hepatic glycogenesis",
+      "stem": "Thirty minutes after a healthy adult eats a high-carbohydrate pasta meal, portal insulin rises sharply while glucagon falls. Which hepatic metabolic pathway is most strongly activated?",
+      "options": [
+        "Glycogenesis",
+        "Glycogenolysis",
+        "Gluconeogenesis",
+        "Ketogenesis"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: High postprandial insulin activates glycogen synthase to promote hepatic (and muscle) glycogenesis while suppressing glycogenolysis, gluconeogenesis, and ketogenesis.",
+        "Incorrect: Glycogenolysis is inhibited by high insulin and activated during early fasting (12–18 hours) by glucagon.",
+        "Incorrect: Hepatic gluconeogenesis is suppressed by postprandial insulin and ramps up during prolonged fasting.",
+        "Incorrect: Ketogenesis is strongly inhibited by insulin and becomes prominent after 2–3 days of fasting."
+      ],
+      "explanation": "In the immediate post-carbohydrate fed state, elevated insulin channels excess glucose into storage via hepatic glycogenesis and halts catabolic fasting pathways.",
+      "teaching_takeaway": "Immediately after a carb meal → ↑ insulin → hepatic glycogenesis (suppresses glycogenolysis/gluconeogenesis/ketogenesis).",
+      "citations": [
+        "EX.12 Energy Homeostasis & Appetite (Q10)"
+      ],
+      "source_group_id": "q-ex12-rq-10-post-carb-meal-hepatic-glycogenesis",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex12-rq-11-first-12h-fast-liver-glycogen",
+      "collection": "EX.12",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.12 Q11: Liver glycogenolysis is the primary blood-glucose source during the first 12 hours of fasting",
+      "stem": "A healthy adult finishes dinner at 7 PM and skips breakfast the next morning (12 hours into a fast). Which fuel reservoir is the primary source maintaining euglycemia during these first 12 hours?",
+      "options": [
+        "Skeletal muscle glycogen",
+        "Skeletal muscle protein",
+        "Hepatic ketone bodies",
+        "Liver glycogen"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: Skeletal muscle lacks glucose-6-phosphatase and cannot export its glycogen to maintain systemic blood glucose.",
+        "Incorrect: Muscle protein breakdown supplies gluconeogenic amino acids primarily after >18–24 hours of fasting.",
+        "Incorrect: Ketone bodies become a major systemic fuel after 2–3 days of fasting.",
+        "Correct: Hepatic glycogenolysis maintains blood glucose for the first 12–18 hours of fasting because liver expresses glucose-6-phosphatase to export free glucose."
+      ],
+      "explanation": "Fasting timeline: 0–12/18 hr = liver glycogenolysis; >18–24 hr = gluconeogenesis (including muscle amino acids); 2–3 days = hepatic ketogenesis.",
+      "teaching_takeaway": "First 12–18 hr fast = liver glycogen; >18–24 hr = gluconeogenesis; 2–3 days = ketones.",
+      "citations": [
+        "EX.12 Energy Homeostasis & Appetite (Q11)"
+      ],
+      "source_group_id": "q-ex12-rq-11-first-12h-fast-liver-glycogen",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex12-rq-12-prolonged-exercise-hormonal-shift",
+      "collection": "EX.12",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.12 Q12: Prolonged exercise lowers insulin and raises glucagon and catecholamines (plus cortisol)",
+      "stem": "A distance runner is 90 minutes into a marathon, sustaining steady glucose delivery and adipose lipolysis. Which systemic hormonal profile characterizes prolonged aerobic exercise?",
+      "options": [
+        "↓ Insulin, ↓ glucagon, and ↓ cortisol",
+        "↑ Insulin, ↓ glucagon, and ↓ catecholamines",
+        "↓ Insulin, ↑ glucagon, and ↑ catecholamines",
+        "↑ Insulin, ↑ glucagon, and ↓ catecholamines"
+      ],
+      "correct_index": 2,
+      "choice_rationales": [
+        "Incorrect: Glucagon and cortisol both rise (rather than fall) during prolonged endurance exercise.",
+        "Incorrect: Rising insulin would block lipolysis and hepatic glucose export, precipitating exercise-induced hypoglycemia.",
+        "Correct: Prolonged exercise mimics fasting: falling insulin paired with rising glucagon, catecholamines (epinephrine/NE), and cortisol sustains hepatic glucose output and lipolysis.",
+        "Incorrect: Insulin falls and catecholamines rise during prolonged aerobic exercise."
+      ],
+      "explanation": "Prolonged exercise lowers insulin while elevating glucagon, catecholamines, and cortisol so hepatic glucose export and adipose lipolysis match working-muscle demand.",
+      "teaching_takeaway": "Prolonged exercise hormonal shift = ↓ insulin, ↑ glucagon, ↑ catecholamines (+ ↑ cortisol).",
+      "citations": [
+        "EX.12 Energy Homeostasis & Appetite (Q12)"
+      ],
+      "source_group_id": "q-ex12-rq-12-prolonged-exercise-hormonal-shift",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex12-rq-13-glut4-adipocytes-and-skeletal-muscle",
+      "collection": "EX.12",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.12 Q13: Adipocytes and skeletal muscle express insulin-dependent GLUT4 transporters",
+      "stem": "Insulin rapidly increases cellular glucose uptake in skeletal muscle by recruiting GLUT4 vesicles to the plasma membrane. Which other cell type shares this insulin-dependent GLUT4 glucose uptake mechanism?",
+      "options": [
+        "Adipocytes",
+        "Cortical neurons",
+        "Erythrocytes",
+        "Hepatocytes"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Adipocytes and striated (skeletal/cardiac) muscle are the classic insulin-dependent GLUT4 tissues that rapidly upregulate glucose uptake after meals.",
+        "Incorrect: Cortical neurons use insulin-independent GLUT1/GLUT3 transporters to ensure continuous glucose supply.",
+        "Incorrect: Erythrocytes rely on insulin-independent GLUT1 glucose transport.",
+        "Incorrect: Hepatocytes and pancreatic β cells use bidirectional, insulin-independent GLUT2 transporters."
+      ],
+      "explanation": "Insulin-dependent GLUT4 translocation is confined to adipocytes and skeletal/cardiac muscle; brain, RBCs, liver, and β cells take up glucose via insulin-independent GLUTs.",
+      "teaching_takeaway": "Insulin-dependent GLUT4 = adipocytes and skeletal (and cardiac) muscle.",
+      "citations": [
+        "EX.12 Energy Homeostasis & Appetite (Q13)"
+      ],
+      "source_group_id": "q-ex12-rq-13-glut4-adipocytes-and-skeletal-muscle",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex12-rq-14-48h-fast-glucagon-ketogenesis-acc",
+      "collection": "EX.12",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "tested_concept": "EX.12 Q14: In a 48-hour fast, glucagon inhibits ACC (↓ malonyl-CoA), driving hepatic FA oxidation & ketogenesis",
+      "stem": "Forty-eight hours into a water-only fast, hepatic glycogen is depleted and plasma glucagon is high. How does glucagon directly promote ketone body formation in hepatocytes?",
+      "options": [
+        "Inhibits ACC (↓ malonyl-CoA) to drive FA oxidation",
+        "Activates glycogen synthase to store glucose",
+        "Stimulates β-cell insulin to fuel lipogenesis",
+        "Inhibits adipose HSL to trap fatty acids"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Glucagon inhibits hepatic acetyl-CoA carboxylase (ACC), lowering malonyl-CoA so long-chain fatty acids enter mitochondria for β-oxidation, diverting excess acetyl-CoA into ketogenesis.",
+        "Incorrect: Glucagon inhibits (not activates) glycogen synthase during fasting.",
+        "Incorrect: During a 48-hour fast, insulin is suppressed and lipogenesis is turned off.",
+        "Incorrect: Low insulin and high glucagon/catecholamines activate (not inhibit) adipose hormone-sensitive lipase."
+      ],
+      "explanation": "At 48 hours of fasting, glucagon phosphorylates/inhibits ACC → ↓ malonyl-CoA → removes CPT-1 brake → accelerates hepatic mitochondrial fatty acid β-oxidation and ketone body synthesis.",
+      "teaching_takeaway": "48-hr fast: ↑ glucagon → inhibits ACC → ↓ malonyl-CoA → ↑ hepatic FA oxidation → ketogenesis.",
+      "citations": [
+        "EX.12 Energy Homeostasis & Appetite (Q14)"
+      ],
+      "source_group_id": "q-ex12-rq-14-48h-fast-glucagon-ketogenesis-acc",
+      "skill_focus": "mechanism"
     }
   ],
   "cases": [],

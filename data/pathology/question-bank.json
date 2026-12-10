@@ -1514,59 +1514,6 @@
       "exam_block": "quiz1"
     },
     {
-      "question_id": "q-e5-water-deprivation-incorrect",
-      "source_group_id": "g-bf839ce5917c6f7a04f4",
-      "collection": "E5",
-      "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
-      "format_type": "comparison",
-      "reasoning_order": 3,
-      "study_skill": "interpretation",
-      "question_type": "Comparison",
-      "tested_concept": "Water deprivation and desmopressin test distinguishing primary polydipsia, central DI, and nephrogenic DI",
-      "stem": "A patient with chronic polyuria (>3 L/day) undergoes a formal water deprivation test followed by desmopressin (DDAVP). Urine stays dilute (<200 mOsm/kg) throughout water restriction, then urine osmolality rises by >50% after DDAVP. Which diagnosis explains this response?",
-      "options": [
-        "Primary (psychogenic) polydipsia with intact ADH release",
-        "Complete central diabetes insipidus (AVP deficiency)",
-        "Complete nephrogenic diabetes insipidus (AVP resistance)",
-        "Syndrome of inappropriate antidiuretic hormone (SIAD)"
-      ],
-      "correct_index": 1,
-      "explanation": "Step 1. Water deprivation tests endogenous ADH release and renal responsiveness: patients with primary (psychogenic) polydipsia have intact ADH and renal V₂ receptors so urine concentrates during water restriction alone, whereas both complete central and nephrogenic DI remain dilute. Step 2. Adding exogenous desmopressin (DDAVP, a V₂ agonist) separates complete central DI (urine osmolality rises >50% because kidneys are responsive) from complete nephrogenic DI (urine remains dilute because renal collecting ducts are resistant to ADH/DDAVP).",
-      "choice_rationales": [
-        "Primary polydipsia concentrates urine during water deprivation itself because endogenous ADH secretion and renal V₂ receptors are intact.",
-        "Correct. In complete central diabetes insipidus, absent endogenous ADH prevents concentration during water deprivation, but intact renal V₂ receptors respond to exogenous DDAVP with a >50% jump in urine osmolality.",
-        "Complete nephrogenic diabetes insipidus stays dilute after both water deprivation and exogenous DDAVP because renal collecting ducts resist ADH/V₂ stimulation.",
-        "SIAD causes inappropriate water retention with concentrated urine and euvolemic hyponatremia rather than polyuria with persistently dilute urine."
-      ],
-      "visual_clues": [],
-      "visual_target": "Text-only conceptual reasoning item",
-      "joint_panels": [],
-      "image": null,
-      "zoom_image": null,
-      "original_image": null,
-      "original_filename": null,
-      "citations": [
-        {
-          "document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
-          "page": 15
-        },
-        {
-          "document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
-          "page": 16
-        }
-      ],
-      "ground_truth_confidence": "high",
-      "ground_truth_basis": "Verified directly against supplied lecture RLS, transcript, and reconciled Obsidian Detailed Notes.",
-      "accepted_synonyms": [],
-      "review_status": "approved",
-      "case_context": null,
-      "condition_name": "Water Deprivation & Desmopressin Test",
-      "condition_overview": "Diabetes insipidus is characterized by polyuria (>3 L/day), dilute urine (<200 mOsm/kg), and hypernatremia (>145 mEq/L) if thirst or water access is impaired. In pregnancy, placental vasopressinase causes gestational DI that responds to vasopressinase-resistant desmopressin.",
-      "exam_block": "quiz1"
-    },
-    {
       "question_id": "q-xlec-comprehensive-3",
       "source_group_id": "g-1039c050a860bd74fa31",
       "collection": "E5",
@@ -2228,69 +2175,6 @@
       "slide_image": "assets/display/slide-a109ad794f1a5b95811d.webp"
     },
     {
-      "question_id": "q-ex6-thyroiditis-antibodies-except",
-      "source_group_id": "g-b408046566135c1142a8",
-      "collection": "EX.6",
-      "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
-      "format_type": "except",
-      "reasoning_order": 2,
-      "study_skill": "interpretation",
-      "question_type": "Concept Discrimination (EXCEPT)",
-      "tested_concept": "Graves, Hashimoto, subacute De Quervain, and Riedel thyroiditis comparison",
-      "stem": "All of the following pairings of thyroid disorders with their classic clinical, histologic, or antibody features are accurate EXCEPT:",
-      "options": [
-        "Graves disease — thyroid-stimulating immunoglobulins (TSI) activating TSH receptors with diffuse goiter",
-        "Hashimoto thyroiditis — anti-TPO/anti-thyroglobulin antibodies, lymphoid follicles, and Hürthle cells",
-        "Subacute (de Quervain) thyroiditis — tender painful thyroid after viral illness with granulomatous inflammation",
-        "Riedel thyroiditis — painful fluctuating hyperthyroidism with markedly elevated radioactive iodine uptake"
-      ],
-      "correct_index": 3,
-      "explanation": "Step 1. Graves (TSI), Hashimoto (anti-TPO, Hürthle cells, germinal centers), and subacute de Quervain thyroiditis (post-viral painful granulomatous inflammation) are all accurately paired. Step 2. Riedel thyroiditis presents as a painless, rock-hard ('woody') fibrosing goiter mimicking anaplastic carcinoma—not painful hyperthyroidism with high RAIU.",
-      "choice_rationales": [
-        "This pairing is accurate: Graves is mediated by stimulatory anti-TSH-receptor antibodies (TSI).",
-        "This pairing is accurate: Hashimoto features anti-TPO antibodies, dense lymphocytic follicles, and eosinophilic Hürthle cell metaplasia.",
-        "This pairing is accurate: de Quervain thyroiditis follows a viral URI with tender jaw/neck pain, elevated ESR, and multinucleated giant cells.",
-        "This pairing is incorrect: Riedel thyroiditis causes painless stony-hard fibrosis (IgG4-related) that compresses the trachea and causes hypothyroidism, not painful high-RAIU hyperthyroidism."
-      ],
-      "visual_clues": [],
-      "visual_target": "Text-only conceptual reasoning item",
-      "joint_panels": [],
-      "image": null,
-      "zoom_image": null,
-      "original_image": null,
-      "original_filename": null,
-      "citations": [
-        {
-          "document": "EX.6 All About the Thyroid (Scholar Rx Brick)",
-          "page": 1
-        }
-      ],
-      "ground_truth_confidence": "high",
-      "ground_truth_basis": "Verified directly against Scholar Rx Brick EX Detailed Notes.",
-      "accepted_synonyms": [],
-      "review_status": "approved",
-      "case_context": null,
-      "condition_name": "Thyroiditis & Autoimmune Thyroid Disease",
-      "condition_overview": "Subacute de Quervain thyroiditis is typically self-limited and biphasic (transient destructive hyperthyroidism with low RAIU → transient hypothyroidism → euthyroidism).",
-      "exam_block": "quiz2",
-      "about_images": [
-        {
-          "image": "assets/originals/333d171981504e33.png",
-          "caption": "Hashimoto thyroiditis lymphoid follicles with germinal centers",
-          "source": "E12 Lecture RLS",
-          "slide_image": "assets/display/slide-e823161d88380db3b708.webp"
-        },
-        {
-          "image": "assets/originals/ed6354b8f9c76eb8.png",
-          "caption": "Graves disease scalloped colloid & hyperplastic papillary infoldings",
-          "source": "E12 Lecture RLS",
-          "slide_image": "assets/display/slide-7e3c6a6f45ea1284be96.webp"
-        }
-      ]
-    },
-    {
       "question_id": "q-ex8-cah-enzyme-deficiencies",
       "source_id": "s-ada9b00d10fb6fc33884",
       "source_group_id": "g-ada9b00d10fb6fc33884",
@@ -2343,288 +2227,15 @@
       "case_context": null,
       "condition_name": "Congenital Adrenal Hyperplasia (CAH)",
       "condition_overview": "Quick board rule for CAH: 21-OH = hypotension + hyperkalemia + ↑17-OHP + virilization; 11β-OH = hypertension + hypokalemia + virilization (↑DOC); 17α-OH = hypertension + hypokalemia + NO virilization (undervirilized XY, primary amenorrhea XX).",
-      "exam_block": "quiz2",
+      "exam_block": "postquiz",
       "slide_image": "assets/display/slide-972a785a98e872e030b1.webp"
-    },
-    {
-      "question_id": "q-ex8-addison-vs-secondary-ai",
-      "source_group_id": "g-68e08f79f0e609a13b2f",
-      "collection": "EX.8",
-      "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
-      "format_type": "vignette",
-      "reasoning_order": 2,
-      "study_skill": "interpretation",
-      "question_type": "Clinical Differential",
-      "tested_concept": "Primary (Addison) vs secondary adrenal insufficiency",
-      "stem": "A 39-year-old woman presents with fatigue, orthostatic hypotension, weight loss, salt craving, and darkening of her palmar creases and buccal mucosa. Labs show Na⁺ 128 mEq/L, K⁺ 5.8 mEq/L, morning cortisol 2 µg/dL, and markedly elevated ACTH. Why are hyperpigmentation and hyperkalemia present in primary adrenal insufficiency but absent in secondary (pituitary) adrenal insufficiency?",
-      "options": [
-        "Low ACTH stimulates melanocytes directly, and intact renin-angiotensin-aldosterone causes potassium retention",
-        "High POMC/ACTH generates α-MSH (hyperpigmentation), and destroyed zona glomerulosa loses aldosterone (hyperkalemia)",
-        "High cortisol cross-activates mineralocorticoid receptors while low CRH triggers dermal melanin synthesis",
-        "Secondary adrenal insufficiency destroys the zona glomerulosa first, sparing pituitary ACTH secretion"
-      ],
-      "correct_index": 1,
-      "explanation": "Step 1. In primary adrenal insufficiency (Addison disease), destruction of all three cortical zones removes cortisol negative feedback—driving high pituitary POMC/ACTH cleavage (co-producing α-MSH, which darkens skin creases and mucosa)—and abolishes aldosterone, causing hyponatremia, volume depletion, and hyperkalemia. Step 2. In secondary adrenal insufficiency, ACTH is low (no α-MSH hyperpigmentation) and the zona glomerulosa remains intact under renin-angiotensin II control (no hyperkalemia).",
-      "choice_rationales": [
-        "Low ACTH does not stimulate melanocytes, and an intact RAAS prevents hyperkalemia in secondary adrenal insufficiency.",
-        "Elevated POMC-derived α-MSH drives hyperpigmentation, and loss of zona glomerulosa aldosterone drives hyperkalemia—both hallmarks of primary (not secondary) adrenal insufficiency.",
-        "Cortisol is low (not high) in Addison disease, and α-MSH (not low CRH) causes hyperpigmentation.",
-        "Secondary adrenal insufficiency originates in the pituitary (low ACTH), leaving the RAAS-regulated zona glomerulosa intact."
-      ],
-      "visual_clues": [],
-      "visual_target": "Text-only conceptual reasoning item",
-      "joint_panels": [],
-      "image": null,
-      "zoom_image": null,
-      "original_image": null,
-      "original_filename": null,
-      "citations": [
-        {
-          "document": "EX.8 Physiology, Pathology & Pharmacology of Adrenal Cortex and Medullary Disorders (Scholar Rx Brick)",
-          "page": 1
-        }
-      ],
-      "ground_truth_confidence": "high",
-      "ground_truth_basis": "Verified directly against Scholar Rx Brick EX Detailed Notes.",
-      "accepted_synonyms": [],
-      "review_status": "approved",
-      "case_context": null,
-      "condition_name": "Primary vs. Secondary Adrenal Insufficiency",
-      "condition_overview": "Autoimmune adrenalitis is the most common cause of primary adrenal insufficiency in developed countries (tuberculosis worldwide); treatment requires both glucocorticoid (hydrocortisone) and mineralocorticoid (fludrocortisone) replacement.",
-      "exam_block": "quiz2",
-      "about_images": [
-        {
-          "image": "assets/display/teach-cortisol-reg-3375428708bea742.webp",
-          "caption": "HPA axis cortisol regulation and exogenous steroid feedback suppression",
-          "source": "Endo Pictures · E20"
-        }
-      ]
-    },
-    {
-      "question_id": "q-ex8-pheochromocytoma-alpha-first",
-      "source_group_id": "g-c1038305680e6c8a3b5f",
-      "collection": "EX.8",
-      "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
-      "format_type": "vignette",
-      "reasoning_order": 3,
-      "study_skill": "management",
-      "question_type": "Clinical Management",
-      "tested_concept": "Pheochromocytoma preoperative α-blockade before β-blockade",
-      "stem": "A 42-year-old man with episodic headaches, diaphoresis, palpitations, and severe hypertension (196/114 mmHg) has markedly elevated plasma free metanephrines and a 4 cm right adrenal mass. Why must α-adrenergic blockade (e.g., phenoxybenzamine) be started before β-adrenergic blockade prior to surgery?",
-      "options": [
-        "β-blockers directly accelerate adrenal catecholamine synthesis via up-regulation of tyrosine hydroxylase",
-        "Starting an α-blocker first prevents hypoglycemia by stimulating pancreatic β-cell insulin secretion",
-        "Starting a β-blocker alone blocks β₂-mediated vasodilation, leaving unopposed α₁-vasoconstriction and hypertensive crisis",
-        "α-blockers shrink the adrenal tumor by inhibiting pituitary ACTH secretion"
-      ],
-      "correct_index": 2,
-      "explanation": "Step 1. Pheochromocytomas secrete high levels of catecholamines that stimulate both vasoconstrictive α₁ receptors and vasodilatory β₂ receptors (as well as cardiac β₁ receptors). Step 2. Why α-blockade (phenoxybenzamine/prazosin) must always precede β-blockade: giving a β-blocker first blocks β₂-mediated skeletal muscle vasodilation while leaving α₁-mediated peripheral vasoconstriction completely unopposed, precipitating severe, potentially fatal hypertensive crisis. Step 3. Once α-blockade establishes vasodilation and volume expansion, a β-blocker can be safely added to control reflex tachycardia.",
-      "choice_rationales": [
-        "Incorrect: the danger is vascular. β-blockers are not given later because they raise catecholamine synthesis.",
-        "Incorrect: α blockade is for blood pressure, not for preventing hypoglycemia.",
-        "Correct: α₁ blockade stops catecholamine vasoconstriction first. If β is blocked first, β₂ vasodilation is lost while α₁ constriction continues, and pressure can surge. After α blockade, β blockade controls heart rate safely.",
-        "Incorrect: α-blockers block receptors. They do not shrink the tumor or act through ACTH."
-      ],
-      "visual_clues": [],
-      "visual_target": "Text-only conceptual reasoning item",
-      "joint_panels": [],
-      "image": null,
-      "zoom_image": null,
-      "original_image": null,
-      "original_filename": null,
-      "citations": [
-        {
-          "document": "EX.8 Physiology, Pathology & Pharmacology of Adrenal Cortex and Medullary Disorders (Scholar Rx Brick)",
-          "page": 1
-        }
-      ],
-      "ground_truth_confidence": "high",
-      "ground_truth_basis": "Verified directly against Scholar Rx Brick EX Detailed Notes.",
-      "accepted_synonyms": [],
-      "review_status": "approved",
-      "case_context": null,
-      "condition_name": "Pheochromocytoma Preoperative Blockade",
-      "condition_overview": "Classic screening uses plasma free metanephrines or 24-hour urinary fractionated metanephrines. Remember to evaluate for familial syndromes (MEN 2A/2B, VHL, NF1) in young or bilateral cases.",
-      "exam_block": "quiz2",
-      "about_images": [
-        {
-          "image": "assets/display/teach-pheo-diagram-a8fa9df19b758a8a.webp",
-          "caption": "Pheochromocytoma catecholamine excess & α-before-β blockade physiology",
-          "source": "Endo Pictures · E17/E18"
-        }
-      ]
-    },
-    {
-      "question_id": "q-ex9-men-syndromes-comparison",
-      "source_group_id": "g-866ba53bad7c704144ae",
-      "collection": "EX.9",
-      "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
-      "format_type": "matching",
-      "reasoning_order": 2,
-      "study_skill": "interpretation",
-      "question_type": "Syndrome Genetics Matching",
-      "tested_concept": "MEN 1 (menin) vs MEN 2A vs MEN 2B (RET) tumor triads",
-      "stem": "A 19-year-old man with a tall marfanoid build and multiple benign mucosal neuromas on his lips and tongue is diagnosed with medullary thyroid carcinoma and pheochromocytoma, with normal serum calcium and PTH. Which syndrome and underlying gene mutation explain this presentation?",
-      "options": [
-        "MEN 2A — autosomal dominant RET mutation presenting with parathyroid hyperplasia and pheochromocytoma",
-        "MEN 2A — autosomal dominant MEN1 (menin) tumor suppressor loss with mucosal neuromas",
-        "MEN 1 — autosomal dominant MEN1 (menin) tumor suppressor loss with pituitary, parathyroid, and pancreatic tumors",
-        "MEN 2B — autosomal dominant RET gain-of-function mutation with mucosal neuromas and marfanoid habitus"
-      ],
-      "correct_index": 3,
-      "explanation": "Step 1. The combination of medullary thyroid carcinoma, pheochromocytoma, mucosal neuromas (present in 100% of patients), and marfanoid habitus—without hyperparathyroidism—defines MEN 2B (1 P + 3 Ms). Step 2. Both MEN 2A and MEN 2B are caused by autosomal dominant gain-of-function mutations in the RET proto-oncogene, whereas MEN 1 (3 Ps: pituitary, parathyroid, pancreas) results from loss of the MEN1 (menin) tumor suppressor.",
-      "choice_rationales": [
-        "Incorrect: MEN 2A shares medullary thyroid carcinoma and pheochromocytoma via RET mutations, but features parathyroid hyperplasia rather than mucosal neuromas and marfanoid habitus.",
-        "Incorrect: MEN 2A is caused by RET proto-oncogene mutations rather than MEN1 (menin) loss, and mucosal neuromas are a hallmark of MEN 2B rather than MEN 2A.",
-        "Incorrect: MEN 1 results from MEN1 (menin) tumor suppressor loss and produces pituitary, parathyroid, and pancreatic tumors (3 Ps) rather than medullary thyroid carcinoma and mucosal neuromas.",
-        "Correct: MEN 2B (RET gain-of-function) uniquely adds mucosal neuromas and marfanoid habitus to medullary thyroid carcinoma and pheochromocytoma while sparing the parathyroids."
-      ],
-      "visual_clues": [],
-      "visual_target": "Text-only conceptual reasoning item",
-      "joint_panels": [],
-      "image": null,
-      "zoom_image": null,
-      "original_image": null,
-      "original_filename": null,
-      "citations": [
-        {
-          "document": "EX.9 Multiple Endocrine Neoplasia Syndromes & Neuroendocrine Tumors (Scholar Rx Brick)",
-          "page": 1
-        }
-      ],
-      "ground_truth_confidence": "high",
-      "ground_truth_basis": "Verified directly against Scholar Rx Brick EX Detailed Notes.",
-      "accepted_synonyms": [],
-      "review_status": "approved",
-      "case_context": null,
-      "condition_name": "MEN 1, MEN 2A, and MEN 2B Syndromes",
-      "condition_overview": "Because RET mutation carriers face an extremely high lifetime risk of aggressive medullary thyroid carcinoma (especially in MEN 2B), genetic testing of family members and prophylactic thyroidectomy in childhood are standard of care.",
-      "exam_block": "quiz2",
-      "about_images": [
-        {
-          "image": "assets/display/teach-men-venn-06a43af3e0b3c711.webp",
-          "caption": "MEN1 vs. MEN2A vs. MEN2B tumor spectrum comparison",
-          "source": "Endo Pictures · E17/E18"
-        }
-      ]
-    },
-    {
-      "question_id": "q-ex9-mtc-pheo-surgical-order",
-      "source_group_id": "g-e325d665b81e65f6b93c",
-      "collection": "EX.9",
-      "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
-      "format_type": "vignette",
-      "reasoning_order": 3,
-      "study_skill": "management",
-      "question_type": "Surgical Sequencing",
-      "tested_concept": "Screening and resecting pheochromocytoma before medullary thyroid carcinoma in MEN 2",
-      "stem": "A 26-year-old woman with a confirmed RET mutation (MEN 2A) is scheduled for thyroidectomy for medullary thyroid carcinoma (elevated calcitonin). Preoperative screening detects elevated plasma metanephrines and a 3 cm adrenal pheochromocytoma. What is the mandatory surgical sequence?",
-      "options": [
-        "Perform α-blockade and resect the pheochromocytoma FIRST, then perform thyroidectomy",
-        "Perform thyroidectomy FIRST to prevent calcitonin-induced intraoperative hypocalcemia",
-        "Start propranolol alone and perform simultaneous neck and adrenal surgery immediately",
-        "Observe the pheochromocytoma until post-thyroidectomy radioiodine ablation is complete"
-      ],
-      "correct_index": 0,
-      "explanation": "Step 1. Both MEN2A and MEN2B (germline RET mutations) pair medullary thyroid carcinoma (MTC) with adrenal pheochromocytoma. Step 2. Why pheochromocytoma must be excluded and resected first: anesthetic induction or surgical manipulation during thyroidectomy can trigger massive catecholamine release from an unrecognized pheochromocytoma, causing catastrophic intraoperative hypertensive crisis and arrhythmia. Step 3. Therefore, plasma/urine metanephrines are checked preoperatively, and any pheochromocytoma is treated with α-blockade followed by adrenalectomy before thyroid surgery.",
-      "choice_rationales": [
-        "Correct: α blockade protects against catecholamine surges, and removing the pheochromocytoma takes away their source, so the later thyroidectomy is not complicated by hypertensive crisis.",
-        "Incorrect: operating on the neck first leaves the pheochromocytoma able to release catecholamines under anesthesia. Calcitonin-driven hypocalcemia is not the priority.",
-        "Incorrect: a β-blocker alone removes vasodilation and leaves unopposed α constriction.",
-        "Incorrect: waiting leaves the catecholamine source in place through surgery, and radioiodine does not treat medullary carcinoma."
-      ],
-      "visual_clues": [],
-      "visual_target": "Text-only conceptual reasoning item",
-      "joint_panels": [],
-      "image": null,
-      "zoom_image": null,
-      "original_image": null,
-      "original_filename": null,
-      "citations": [
-        {
-          "document": "EX.9 Multiple Endocrine Neoplasia Syndromes & Neuroendocrine Tumors (Scholar Rx Brick)",
-          "page": 1
-        }
-      ],
-      "ground_truth_confidence": "high",
-      "ground_truth_basis": "Verified directly against Scholar Rx Brick EX Detailed Notes.",
-      "accepted_synonyms": [],
-      "review_status": "approved",
-      "case_context": null,
-      "condition_name": "MEN 2 Preoperative Pheochromocytoma Rule",
-      "condition_overview": "Always check plasma/urine metanephrines in any patient with medullary thyroid carcinoma before taking them to the operating room.",
-      "exam_block": "quiz2",
-      "about_images": [
-        {
-          "image": "assets/display/teach-pheo-diagram-a8fa9df19b758a8a.webp",
-          "caption": "Pheochromocytoma catecholamine excess & α-before-β blockade physiology",
-          "source": "Endo Pictures · E17/E18"
-        }
-      ]
-    },
-    {
-      "question_id": "q-ex9-carcinoid-insulinoma-markers",
-      "source_group_id": "g-5bb45c85ec3a752bf6ce",
-      "collection": "EX.9",
-      "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
-      "format_type": "vignette",
-      "reasoning_order": 2,
-      "study_skill": "interpretation",
-      "question_type": "Pathophysiology",
-      "tested_concept": "Carcinoid syndrome (5-HIAA, liver metastases) and C-peptide in insulinoma",
-      "stem": "A 62-year-old man with an ileal neuroendocrine tumor develops episodic facial flushing, watery diarrhea, wheezing, and a tricuspid regurgitation murmur, along with elevated 24-hour urinary 5-HIAA. Which anatomic progression is classically required for this syndrome to appear?",
-      "options": [
-        "Metastasis to the liver, allowing serotonin to bypass hepatic first-pass inactivation into systemic venous blood",
-        "Direct invasion into the left atrium, allowing serotonin to bypass pulmonary endothelial inactivation",
-        "Local submucosal growth in the ileum alone, since portal venous blood bypasses hepatic monoamine oxidase",
-        "Concomitant pancreatic islet hyperplasia releasing equimolar serotonin and C-peptide into the portal vein"
-      ],
-      "correct_index": 0,
-      "explanation": "Step 1. Portal serotonin released by primary gastrointestinal carcinoid tumors is normally inactivated by hepatic monoamine oxidase; classic carcinoid syndrome (flushing, secretory diarrhea, wheezing, right-sided tricuspid/pulmonic valve fibrosis, elevated 24-hour urinary 5-HIAA) classically emerges once hepatic metastases release serotonin directly into systemic venous blood (while pulmonary inactivation protects left-sided heart valves). Step 2. By comparison, in fasting hypoglycemia from a pancreatic insulinoma, elevated C-peptide (co-secreted equimolarly with endogenous insulin) distinguishes endogenous hyperinsulinemia from exogenous insulin injection.",
-      "choice_rationales": [
-        "Correct: hepatic metastases allow serotonin from GI carcinoid tumors to bypass hepatic first-pass inactivation into systemic veins, causing carcinoid syndrome, right-sided valvular fibrosis, and high urinary 5-HIAA.",
-        "Incorrect: left-sided heart valves are typically spared because pulmonary endothelium inactivates serotonin before blood reaches the left atrium; GI carcinoid syndrome requires bypassing hepatic (not pulmonary) inactivation.",
-        "Incorrect: portal venous drainage from localized ileal tumors passes directly through the liver, where hepatic monoamine oxidase normally degrades serotonin before it reaches systemic circulation.",
-        "Incorrect: equimolar insulin and C-peptide co-secretion confirms endogenous hyperinsulinemia (such as insulinoma) rather than exogenous insulin injection, and does not explain GI carcinoid serotonin bypass."
-      ],
-      "visual_clues": [],
-      "visual_target": "Text-only conceptual reasoning item",
-      "joint_panels": [],
-      "image": null,
-      "zoom_image": null,
-      "original_image": null,
-      "original_filename": null,
-      "citations": [
-        {
-          "document": "EX.9 Multiple Endocrine Neoplasia Syndromes & Neuroendocrine Tumors (Scholar Rx Brick)",
-          "page": 1
-        }
-      ],
-      "ground_truth_confidence": "high",
-      "ground_truth_basis": "Verified directly against Scholar Rx Brick EX Detailed Notes.",
-      "accepted_synonyms": [],
-      "review_status": "approved",
-      "case_context": null,
-      "condition_name": "Carcinoid Syndrome & Insulinoma Diagnostics",
-      "condition_overview": "Additional EX.9 neuroendocrine markers: gastrinoma (Zollinger-Ellison recurrent peptic ulcers), VIPoma (WDHA: watery diarrhea, hypokalemia, achlorhydria), glucagonoma (necrolytic migratory erythema + diabetes), and neuroblastoma (urinary VMA/HVA).",
-      "exam_block": "quiz2"
     },
     {
       "question_id": "q-ex12-insulin-resistance-progression",
       "source_id": "s-cd704a8933964670d5ae",
       "source_group_id": "g-cd704a8933964670d5ae",
       "variant_id": "v-7273e6e40907093084b2",
-      "collection": "EX.12",
+      "collection": "EX.11",
       "source_origin": "lecture",
       "category": "Diagrams/Graphs/Tables",
       "visual_kind": "image",
@@ -2660,10 +2271,7 @@
       "original_image": "assets/originals/bba7ab18e26050d7.png",
       "original_filename": "Insulin resistance.png",
       "citations": [
-        {
-          "document": "EX.12 Diabetes Mellitus Pathophysiology, Diagnosis, Management & Complications (Scholar Rx Brick)",
-          "page": 1
-        }
+        "EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications"
       ],
       "ground_truth_confidence": "high",
       "ground_truth_basis": "Verified directly against Scholar Rx Brick EX Detailed Notes and full-size visual inspection.",
@@ -2672,57 +2280,8 @@
       "case_context": null,
       "condition_name": "Type 2 Diabetes Mellitus Pathogenesis",
       "condition_overview": "Because Type 2 DM retains enough residual insulin early on to suppress ketogenesis, acute decompensation in older patients classically produces hyperosmolar hyperglycemic state (HHS) rather than DKA.",
-      "exam_block": "quiz2",
+      "exam_block": "postquiz",
       "slide_image": "assets/display/slide-c8690d3879a6389751a4.webp"
-    },
-    {
-      "question_id": "q-ex12-dka-hhs-and-cutoffs",
-      "source_group_id": "g-88db9348d6796f188b95",
-      "collection": "EX.12",
-      "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
-      "format_type": "vignette",
-      "reasoning_order": 2,
-      "study_skill": "interpretation",
-      "question_type": "Diagnostic Criteria & Acute Complications",
-      "tested_concept": "Diabetes diagnostic thresholds and DKA vs HHS differentiation",
-      "stem": "A 67-year-old man with type 2 diabetes presents obtunded with blood glucose 890 mg/dL, serum osmolality 348 mOsm/kg, arterial pH 7.36, bicarbonate 22 mEq/L, and minimal urine ketones. Which acute diagnosis best explains this presentation?",
-      "options": [
-        "Diabetic ketoacidosis (DKA)",
-        "Hyperosmolar hyperglycemic state (HHS)",
-        "Lactic acidosis from metformin",
-        "Insulinoma-induced neuroglycopenia"
-      ],
-      "correct_index": 1,
-      "explanation": "Step 1. Extreme hyperglycemia (>600 mg/dL) and severe hyperosmolarity (>320 mOsm/kg) with near-normal pH (>7.30), preserved bicarbonate, and minimal ketosis define hyperosmolar hyperglycemic state (HHS), because residual insulin prevents uncontrolled lipolysis/ketogenesis. Step 2. Standard diagnostic thresholds for diabetes mellitus are HbA1c ≥6.5%, fasting plasma glucose ≥126 mg/dL, 2-hour 75 g OGTT ≥200 mg/dL, or random glucose ≥200 mg/dL with classic symptoms.",
-      "choice_rationales": [
-        "DKA presents with high-anion-gap metabolic acidosis (low pH/bicarbonate) and prominent ketonuria rather than pH 7.36 with minimal ketones.",
-        "Correct. Severe hyperglycemia, marked hyperosmolality (>300 mOsm/kg), and absent ketoacidosis (residual insulin suppresses ketogenesis) define HHS (diabetes diagnostic thresholds: HbA1c ≥6.5% or fasting glucose ≥126 mg/dL).",
-        "Metformin lactic acidosis causes severe metabolic acidosis (low pH and bicarbonate), not a near-normal pH of 7.36 with osmolality 348.",
-        "Insulinoma causes hypoglycemia (<55 mg/dL), not severe hyperglycemia of 890 mg/dL."
-      ],
-      "visual_clues": [],
-      "visual_target": "Text-only conceptual reasoning item",
-      "joint_panels": [],
-      "image": null,
-      "zoom_image": null,
-      "original_image": null,
-      "original_filename": null,
-      "citations": [
-        {
-          "document": "EX.12 Diabetes Mellitus Pathophysiology, Diagnosis, Management & Complications (Scholar Rx Brick)",
-          "page": 1
-        }
-      ],
-      "ground_truth_confidence": "high",
-      "ground_truth_basis": "Verified directly against Scholar Rx Brick EX Detailed Notes.",
-      "accepted_synonyms": [],
-      "review_status": "approved",
-      "case_context": null,
-      "condition_name": "DKA vs. HHS & Diabetes Diagnostic Cutoffs",
-      "condition_overview": "Both DKA and HHS require aggressive isotonic IV fluid resuscitation, IV insulin, and close potassium monitoring (as insulin drives K⁺ intracellularly even when initial serum K⁺ looks normal or elevated).",
-      "exam_block": "quiz2"
     },
     {
       "question_id": "q-ex4-rq-sheehan-anterior-pituitary-gh",
@@ -7548,7 +7107,7 @@
       "stem": "Thyroid biopsy sections from two patients with autoimmune thyroid disease are compared in Panel A and Panel B. Which antibody-and-clinical pairing correctly matches Panel A and Panel B?",
       "options": [
         "Panel A: TSH-receptor stimulating IgG (hyperthyroidism); Panel B: anti-TPO antibodies (progressive hypothyroidism)",
-        "Panel A: anti-TPO antibodies (hypothyroidism); Panel B: TSH-receptor stimulating IgG (hyperthyroidism)",
+        "Panel A: anti-TPO thyroiditis (hypothyroidism); Panel B: TSH-receptor stimulating IgG (hyperthyroidism)",
         "Panel A: post-viral granulomatous inflammation (painful); Panel B: IgG4-related storiform fibrosis (rock-hard)",
         "Panel A: iodine-deficiency colloid distension (euthyroid); Panel B: RET-driven medullary amyloid (diarrhea)"
       ],
@@ -8089,7 +7648,7 @@
       "options": [
         "Osteoporosis (lowest T-score ≤ −2.5 at hip and prior fragility fracture); T-score compares to young adult peak bone mass, Z-score to age-matched peers",
         "Osteopenia (average T-score > −2.5 across sites); T-score compares to age-matched peers, Z-score to young adult peak bone mass",
-        "Normal bone density (both Z-scores > −2.0); Z-scores always replace T-scores in women older than 65",
+        "Normal bone density (both Z-scores > −2.0); Z-scores replace T-scores in women older than 65",
         "Osteomalacia (discordant spine and hip T-scores); T-scores measure serum vitamin D and Z-scores measure cortical thickness"
       ],
       "correct_index": 0,
@@ -8428,8 +7987,8 @@
       "options": [
         "Panel B causes contralateral cortical atrophy via low ACTH; Panel A spares cortex; virilization (C) suggests carcinoma",
         "Panel A causes severe contralateral cortical atrophy via suppressed ACTH, whereas Panel B causes bilateral hyperplasia",
-        "Panel C is the most common benign adenoma subtype and never raises suspicion for adrenocortical carcinoma",
-        "Spironolactone bodies develop exclusively inside Panel C after chronic glucocorticoid suppression"
+        "Panel C is the most common benign adenoma subtype and rarely raises suspicion for adrenocortical carcinoma",
+        "Spironolactone bodies develop inside Panel C following chronic glucocorticoid suppression"
       ],
       "correct_index": 0,
       "explanation": "Step 1. A cortisol-producing adenoma (Panel B) suppresses pituitary ACTH via negative feedback, causing atrophy of the adjacent non-tumoral and contralateral zona fasciculata/reticularis; an aldosterone-producing adenoma (Panel A) does not suppress ACTH and therefore causes no adjacent cortical atrophy (and may show eosinophilic spironolactone bodies after spironolactone therapy). Step 2. Androgen-producing (virilizing) or feminizing adrenal tumors (Panel C) are strongly emphasized as a red flag for adrenocortical carcinoma rather than a benign adenoma.",
@@ -8543,9 +8102,9 @@
       "stem": "Histology of an adrenal medullary tumor from a 32-year-old man with episodic headaches, diaphoresis, palpitations, and paroxysmal hypertension is shown. What updated hereditary proportion and classic proto-oncogene are emphasized for this neoplasm?",
       "options": [
         "30–40% hereditary; RET (MEN2A/2B), VHL, NF1, and SDHx",
-        "Fewer than 1% are hereditary; BRAF V600E exclusively",
-        "100% are hereditary; PRKAR1A exclusively",
-        "Exactly 5% are hereditary; CYP21A2 exclusively"
+        "Fewer than 1% are hereditary; driven by BRAF V600E",
+        "Nearly 100% are hereditary; driven by PRKAR1A",
+        "Roughly 5% are hereditary; driven by CYP21A2"
       ],
       "correct_index": 0,
       "explanation": "Step 1. The micrograph demonstrates classic Zellballen (cell nests) of polygonal chromaffin cells with abundant fine granular red-purple cytoplasm, prominent nucleoli, and surrounding sustentacular cells (S100+)—diagnostic of pheochromocytoma. Step 2. Although historically taught by the 'rule of 10s' (10% bilateral, malignant, extra-adrenal, familial), modern genetics shows that 30–40% of pheochromocytomas carry germline mutations, prominently including RET (MEN2A/2B), VHL, NF1, and SDHx.",
@@ -8856,7 +8415,7 @@
       "options": [
         "Rich sinusoidal vascularity; lung, breast, renal cell carcinoma, melanoma, and GI primaries",
         "Direct lymphatic drainage from the thyroid; papillary thyroid and parathyroid carcinomas",
-        "Low blood flow trapping tumor emboli; primary pituitary microadenomas exclusively",
+        "Low blood flow trapping tumor emboli; primarily pituitary microadenomas",
         "High local epinephrine concentration attracting tumors; benign adrenal lipomas"
       ],
       "correct_index": 0,
@@ -8916,6 +8475,1095 @@
           "page": 47
         }
       ]
+    },
+    {
+      "question_id": "q-ex6-rq-01-graves-diffuse-raiu",
+      "collection": "EX.6",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.6 Q1: Graves disease shows increased diffuse 24-hour RAIU scan uptake",
+      "stem": "A 32-year-old woman with heat intolerance, palpitations, and a painless symmetric goiter undergoes a 24-hour radioactive iodine uptake (RAIU) scan showing uniformly increased diffuse uptake throughout the gland. Which diagnosis best matches this scan?",
+      "options": [
+        "Hashimoto thyroiditis",
+        "Graves disease",
+        "Subacute granulomatous thyroiditis",
+        "Atrophic thyroiditis"
+      ],
+      "correct_index": 1,
+      "choice_rationales": [
+        "Incorrect: Hashimoto thyroiditis causes autoimmune follicular destruction and shows decreased/low RAIU.",
+        "Correct: Stimulating TSH-receptor antibodies (TRAb) uniformly drive thyroid iodide uptake and hormone synthesis, producing diffuse high RAIU.",
+        "Incorrect: Subacute granulomatous (De Quervain) thyroiditis leaks preformed hormone from damaged follicles with low RAIU.",
+        "Incorrect: Atrophic thyroiditis causes fibrotic hypothyroidism with low radioactive iodine uptake."
+      ],
+      "explanation": "Diffuse elevated 24-hour RAIU separates Graves disease from focal/patchy hyperfunctioning nodules (toxic adenoma/TMNG) and low-uptake destructive thyroiditis.",
+      "teaching_takeaway": "Diffuse high RAIU = Graves; patchy/focal high = TMNG/toxic adenoma; low RAIU = thyroiditis or exogenous hormone.",
+      "citations": [
+        "EX.6 All About the Thyroid (Q1)"
+      ],
+      "source_group_id": "q-ex6-rq-01-graves-diffuse-raiu",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex6-rq-02-hashimoto-smooth-goiter-edema",
+      "collection": "EX.6",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.6 Q2: Hashimoto thyroiditis presents with smooth nontender goiter and can show pretibial myxedema",
+      "stem": "A 45-year-old woman presents with a smooth, symmetrically enlarged, nontender thyroid gland and nonpitting pretibial leg edema; she has no neck pain and normal-to-low thyroid function. Which condition best explains her presentation?",
+      "options": [
+        "Hashimoto thyroiditis",
+        "Subacute granulomatous thyroiditis",
+        "Iodine-deficiency colloid goiter",
+        "Medullary thyroid carcinoma"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Hashimoto thyroiditis causes a smooth, painless goiter (euthyroid or hypothyroid) and can rarely feature pretibial myxedema.",
+        "Incorrect: Subacute granulomatous thyroiditis classically produces a painful, tender thyroid following a viral illness.",
+        "Incorrect: Iodine-deficiency colloid goiter is painless but lacks antithyroid antibodies and does not cause pretibial myxedema.",
+        "Incorrect: Medullary thyroid carcinoma presents as a firm thyroid nodule/mass with elevated calcitonin rather than a smooth diffuse goiter."
+      ],
+      "explanation": "Hashimoto thyroiditis is the most common autoimmune cause of a painless smooth goiter and shares rare pretibial myxedema with Graves disease.",
+      "teaching_takeaway": "Smooth nontender goiter + pretibial myxedema (without viral tenderness) points to Hashimoto thyroiditis.",
+      "citations": [
+        "EX.6 All About the Thyroid (Q2)"
+      ],
+      "source_group_id": "q-ex6-rq-02-hashimoto-smooth-goiter-edema",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex6-rq-03-subacute-granulomatous-tender-low-raiu",
+      "collection": "EX.6",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.6 Q3: Subacute granulomatous thyroiditis gives a tender goiter with decreased RAIU",
+      "stem": "Two weeks after an upper respiratory viral illness, a 38-year-old man develops anterior neck pain radiating to the jaw, a firm tender thyroid, elevated ESR, high free T₄, suppressed TSH, and decreased 24-hour RAIU. What is the most likely diagnosis?",
+      "options": [
+        "Graves disease",
+        "Subacute granulomatous thyroiditis",
+        "Toxic multinodular goiter",
+        "Autonomous toxic thyroid adenoma"
+      ],
+      "correct_index": 1,
+      "choice_rationales": [
+        "Incorrect: Graves disease causes a painless diffuse goiter with elevated diffuse RAIU.",
+        "Correct: Subacute granulomatous (De Quervain) thyroiditis follows viral illness with a tender goiter, high ESR, and low RAIU from follicle rupture.",
+        "Incorrect: Toxic multinodular goiter produces a painless irregular nodular goiter with patchy elevated RAIU.",
+        "Incorrect: An autonomous toxic adenoma causes focal high RAIU in the hot nodule without thyroid tenderness."
+      ],
+      "explanation": "Subacute granulomatous thyroiditis releases preformed T₃/T₄ from inflamed follicles (low RAIU, tender gland, high ESR) before transitioning through hypothyroidism to recovery.",
+      "teaching_takeaway": "Post-viral tender thyroid + high ESR + low RAIU = subacute granulomatous (De Quervain) thyroiditis.",
+      "citations": [
+        "EX.6 All About the Thyroid (Q3)"
+      ],
+      "source_group_id": "q-ex6-rq-03-subacute-granulomatous-tender-low-raiu",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex6-rq-06-graves-stimulating-trab",
+      "collection": "EX.6",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.6 Q6: Stimulating thyrotropin-receptor antibodies (TRAb) confirm Graves disease without radiation",
+      "stem": "A pregnant 29-year-old woman presents with diffuse goiter, tachycardia, and suppressed TSH. Because radioactive iodine imaging is contraindicated, which antibody test confirms Graves disease?",
+      "options": [
+        "Anti-tissue transglutaminase IgA",
+        "Stimulating TSH-receptor antibodies",
+        "Anti-endomysial IgA antibodies",
+        "Anti-deamidated gliadin antibodies"
+      ],
+      "correct_index": 1,
+      "choice_rationales": [
+        "Incorrect: Anti-tissue transglutaminase IgA is a primary serologic marker for celiac disease, not Graves disease.",
+        "Correct: Stimulating thyrotropin-receptor antibodies (TRAb/TSI) directly activate follicular TSH receptors and diagnose Graves disease without radiation.",
+        "Incorrect: Anti-endomysial antibodies are specific for celiac disease, not autoimmune hyperthyroidism.",
+        "Incorrect: Anti-gliadin antibodies are associated with celiac disease rather than thyroid autoimmunity."
+      ],
+      "explanation": "Measuring stimulating TSH-receptor antibodies (TRAb) confirms Graves disease when RAIU scanning must be avoided (such as during pregnancy or lactation).",
+      "teaching_takeaway": "Graves disease = stimulating TRAb; tTG, endomysial, and gliadin antibodies = celiac disease.",
+      "citations": [
+        "EX.6 All About the Thyroid (Q6)"
+      ],
+      "source_group_id": "q-ex6-rq-06-graves-stimulating-trab",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex6-rq-07-papillary-carcinoma-ret-ptc",
+      "collection": "EX.6",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.6 Q7: Papillary thyroid carcinoma links to childhood radiation, Orphan Annie nuclei, psammoma bodies, RET/PTC",
+      "stem": "A 34-year-old woman with childhood neck irradiation develops a painless thyroid mass and cervical lymphadenopathy with normal TFTs. FNA shows optically clear ('Orphan Annie') nuclei, nuclear grooves, psammoma bodies, and a RET/PTC rearrangement. What is the diagnosis?",
+      "options": [
+        "Primary thyroid lymphoma",
+        "Follicular thyroid carcinoma",
+        "Anaplastic thyroid carcinoma",
+        "Papillary thyroid carcinoma"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: Thyroid lymphoma (~3%) arises in chronic Hashimoto thyroiditis with sheets of atypical lymphocytes, not papillary nuclear clearing.",
+        "Incorrect: Follicular carcinoma spreads hematogenously to lung and bone and lacks Orphan Annie nuclei and psammoma bodies.",
+        "Incorrect: Anaplastic carcinoma (~2%) is an aggressive undifferentiated tumor of older adults, not a papillary lesion with psammoma bodies.",
+        "Correct: Papillary carcinoma (~80% of thyroid cancers) follows childhood irradiation, spreads via lymphatics, and shows Orphan Annie nuclei, grooves, psammoma bodies, and RET/PTC."
+      ],
+      "explanation": "Papillary thyroid carcinoma is the most common (~80%) and least aggressive thyroid cancer, defined by optically clear nuclei, grooves, psammoma bodies, RET/PTC, and lymphatic spread.",
+      "teaching_takeaway": "Childhood radiation + Orphan Annie nuclei + grooves + psammoma bodies + RET/PTC = papillary thyroid carcinoma.",
+      "citations": [
+        "EX.6 All About the Thyroid (Q7)"
+      ],
+      "source_group_id": "q-ex6-rq-07-papillary-carcinoma-ret-ptc",
+      "skill_focus": "morphology"
+    },
+    {
+      "question_id": "q-ex6-rq-08-hashitoxicosis-painless-normal-esr",
+      "collection": "EX.6",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.6 Q8: Hashitoxicosis causes painless thyrotoxic goiter with normal ESR and anti-TPO/Tg antibodies",
+      "stem": "A 36-year-old woman presents with 3 weeks of palpitations and a painless 3×3 cm diffuse goiter without proptosis or preceding viral illness. ESR is normal (20 mm/hr), free T₄ is high, and TSH is suppressed. What is the most likely diagnosis?",
+      "options": [
+        "Subacute granulomatous thyroiditis",
+        "Hashitoxicosis",
+        "Riedel fibrosing thyroiditis",
+        "Iodine-deficiency colloid goiter"
+      ],
+      "correct_index": 1,
+      "choice_rationales": [
+        "Incorrect: Subacute granulomatous thyroiditis presents with a tender thyroid, elevated ESR, and a preceding viral prodrome.",
+        "Correct: Hashitoxicosis is the transient early thyrotoxic phase of Hashimoto thyroiditis, presenting with painless goiter, normal ESR, and positive anti-TPO/Tg antibodies.",
+        "Incorrect: Riedel thyroiditis produces a rock-hard, fixed fibrous thyroid with compressive symptoms rather than acute painless thyrotoxicosis.",
+        "Incorrect: Iodine-deficiency colloid goiter causes euthyroid or hypothyroid goiter with high TSH, not thyrotoxicosis."
+      ],
+      "explanation": "Painless thyrotoxic goiter with normal ESR and no proptosis points to Hashitoxicosis; confirm with anti-TPO and anti-thyroglobulin antibodies alongside TSH and free T₄.",
+      "teaching_takeaway": "Painless thyrotoxic goiter + normal ESR + anti-TPO/Tg = Hashitoxicosis (transient destructive phase of Hashimoto).",
+      "citations": [
+        "EX.6 All About the Thyroid (Q8)"
+      ],
+      "source_group_id": "q-ex6-rq-08-hashitoxicosis-painless-normal-esr",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex6-rq-11-medullary-carcinoma-ret918-congo-red",
+      "collection": "EX.6",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.6 Q11: Medullary thyroid carcinoma shows Congo red-positive amyloid and RET codon 918 mutation",
+      "stem": "A 53-year-old woman with a firm left thyroid mass and normal TFTs undergoes biopsy showing nests of neuroendocrine cells embedded in Congo red-positive apple-green birefringent amyloid with a RET codon 918 mutation. Which thyroid cancer is this?",
+      "options": [
+        "Follicular thyroid carcinoma",
+        "Anaplastic thyroid carcinoma",
+        "Medullary thyroid carcinoma",
+        "Papillary thyroid carcinoma"
+      ],
+      "correct_index": 2,
+      "choice_rationales": [
+        "Incorrect: Follicular carcinoma shows follicular invasion of capsule/vessels and RAS/PAX8-PPARγ alterations without Congo red amyloid.",
+        "Incorrect: Anaplastic carcinoma consists of pleomorphic spindle/giant cells with TP53 mutations and lacks calcitonin amyloid.",
+        "Correct: Medullary thyroid carcinoma arises from parafollicular C cells, deposits calcitonin-derived Congo red-positive amyloid, and harbors RET mutations (codon 918 in MEN 2B).",
+        "Incorrect: Papillary carcinoma shows Orphan Annie nuclei, psammoma bodies, and BRAF/RET-PTC rather than amyloid stroma."
+      ],
+      "explanation": "Medullary thyroid carcinoma is uniquely identified by calcitonin-derived Congo red-positive amyloid stroma and RET proto-oncogene mutations (such as codon 918).",
+      "teaching_takeaway": "Congo red amyloid + RET mutation (codon 918) = medullary thyroid carcinoma (parafollicular C cells).",
+      "citations": [
+        "EX.6 All About the Thyroid (Q11, verified via E18)"
+      ],
+      "source_group_id": "q-ex6-rq-11-medullary-carcinoma-ret918-congo-red",
+      "skill_focus": "morphology"
+    },
+    {
+      "question_id": "q-ex6-rq-17-hashimoto-vs-graves-anti-tpo-tg",
+      "collection": "EX.6",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "tested_concept": "EX.6 Q17: Anti-TPO and anti-thyroglobulin antibodies characterize Hashimoto over Graves ophthalmopathy",
+      "stem": "A 40-year-old woman is evaluated for thyroid enlargement. Which finding is most characteristic of Hashimoto thyroiditis rather than Graves disease?",
+      "options": [
+        "High anti-TPO and anti-thyroglobulin antibodies",
+        "Stimulating TSH-receptor IgG autoantibodies",
+        "Retro-orbital glycosaminoglycan ophthalmopathy",
+        "Diffusely elevated 24-hour RAIU uptake"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Anti-thyroid peroxidase (TPO) and anti-thyroglobulin antibodies are the hallmark serologic markers of Hashimoto thyroiditis.",
+        "Incorrect: Stimulating TSH-receptor antibodies (TRAb) are specific for Graves disease.",
+        "Incorrect: Retro-orbital fibroblast activation and glycosaminoglycan deposition cause Graves ophthalmopathy, not Hashimoto.",
+        "Incorrect: Diffuse high RAIU occurs in Graves disease, whereas Hashimoto shows decreased uptake."
+      ],
+      "explanation": "Hashimoto thyroiditis is defined by anti-TPO and anti-thyroglobulin autoantibodies (and low RAIU), whereas Graves disease features stimulating TRAb, diffuse high RAIU, and ophthalmopathy.",
+      "teaching_takeaway": "Hashimoto = anti-TPO/Tg + low RAIU; Graves = stimulating TRAb + diffuse high RAIU + ophthalmopathy.",
+      "citations": [
+        "EX.6 All About the Thyroid (Q17, verified via E12)"
+      ],
+      "source_group_id": "q-ex6-rq-17-hashimoto-vs-graves-anti-tpo-tg",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex7-rq-07-fhh-casr-loss-of-function",
+      "collection": "EX.7",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.7 Q7: Familial hypocalciuric hypercalcemia (FHH) is caused by AD CaSR loss-of-function mutations",
+      "stem": "An asymptomatic 34-year-old man has serum calcium 11.1 mg/dL, inappropriately normal PTH, and 24-hour urine calcium 65 mg/day (Ca/Cr clearance ratio 0.006); his father has identical labs. Loss-of-function mutation in which receptor explains this benign condition?",
+      "options": [
+        "Fibroblast growth factor receptor 1",
+        "PTH/PTHrP type 1 receptor",
+        "Vitamin D nuclear receptor (VDR)",
+        "Calcium-sensing receptor (CaSR)"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: FGFR1 signaling mediates FGF23 phosphate wasting rather than FHH.",
+        "Incorrect: Activating PTH1R mutations cause Jansen metaphyseal chondrodysplasia, not benign hypocalciuric hypercalcemia.",
+        "Incorrect: Vitamin D receptor defects cause hereditary vitamin D-resistant rickets with hypocalcemia.",
+        "Correct: Autosomal dominant loss-of-function CaSR mutations in FHH raise the parathyroid/renal calcium set-point, causing mild hypercalcemia (<12 mg/dL) with hypocalciuria; avoid parathyroidectomy."
+      ],
+      "explanation": "FHH stems from AD loss-of-function CaSR mutations: mild hypercalcemia, normal/mild PTH, and low urine Ca (<100 mg/day or Ca/Cr <0.01). Recognize it to prevent unnecessary surgery.",
+      "teaching_takeaway": "FHH = AD CaSR loss-of-function → mild ↑ Ca, normal PTH, low urine Ca (Ca/Cr < 0.01) → NO surgery.",
+      "citations": [
+        "EX.7 Calcium and Phosphate Metabolism (Q7)"
+      ],
+      "source_group_id": "q-ex7-rq-07-fhh-casr-loss-of-function",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex7-rq-09-chvostek-sign-hypocalcemia",
+      "collection": "EX.7",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.7 Q9: Chvostek sign is facial muscle spasm elicited by tapping the facial nerve in hypocalcemia",
+      "stem": "Two days after total thyroidectomy, a 46-year-old woman develops ipsilateral facial muscle twitching when the examiner taps anterior to the tragus over the facial nerve. Which physical sign is this?",
+      "options": [
+        "Trousseau sign",
+        "Chvostek sign",
+        "Pemberton sign",
+        "Von Graefe sign"
+      ],
+      "correct_index": 1,
+      "choice_rationales": [
+        "Incorrect: Trousseau sign is carpopedal spasm induced by inflating a blood pressure cuff on the upper arm for 3 minutes.",
+        "Correct: Chvostek sign is ipsilateral facial muscle spasm on tapping the facial nerve, reflecting neuromuscular excitability from hypocalcemia.",
+        "Incorrect: Pemberton sign is facial plethora/cyanosis on raising the arms due to SVC obstruction from a substernal goiter.",
+        "Incorrect: Von Graefe sign is upper eyelid lag on downward gaze in Graves hyperthyroidism."
+      ],
+      "explanation": "Hypocalcemia lowers neuronal depolarization threshold, manifesting on exam as Chvostek sign (facial nerve tap) and Trousseau sign (BP cuff carpopedal spasm).",
+      "teaching_takeaway": "Chvostek = facial tap spasm (hypocalcemia); Trousseau = BP cuff carpal spasm; Pemberton = SVC goiter; Von Graefe = lid lag.",
+      "citations": [
+        "EX.7 Calcium and Phosphate Metabolism (Q9)"
+      ],
+      "source_group_id": "q-ex7-rq-09-chvostek-sign-hypocalcemia",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex7-rq-10-sarcoidosis-1alpha-hydroxylase",
+      "collection": "EX.7",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.7 Q10: Macrophage 1α-hydroxylase converts 25(OH)D to calcitriol in sarcoidosis hypercalcemia",
+      "stem": "A 37-year-old man with bilateral hilar lymphadenopathy and noncaseating granulomas develops serum calcium 12.6 mg/dL, suppressed PTH, and elevated 1,25(OH)₂D. Which enzyme expressed by activated macrophages directly drives this hypercalcemia?",
+      "options": [
+        "Aromatase",
+        "25-hydroxylase",
+        "24-hydroxylase",
+        "1α-hydroxylase"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: Aromatase converts androgens to estrogens and has no role in vitamin D activation.",
+        "Incorrect: Hepatic 25-hydroxylase generates 25(OH)D (the storage form measured for vitamin D status), not active calcitriol.",
+        "Incorrect: Renal 24-hydroxylase inactivates 25(OH)D and 1,25(OH)₂D to prevent hypercalcemia.",
+        "Correct: Extrarenal macrophage 1α-hydroxylase in sarcoid granulomas converts 25(OH)D to active calcitriol (1,25(OH)₂D) independent of PTH feedback."
+      ],
+      "explanation": "Macrophages in granulomatous diseases (sarcoidosis) express unregulated 1α-hydroxylase, generating excess 1,25(OH)₂D that raises serum Ca²⁺ and suppresses PTH.",
+      "teaching_takeaway": "Sarcoidosis hypercalcemia = macrophage 1α-hydroxylase → ↑ 1,25(OH)₂D → ↑ Ca²⁺, ↓ PTH.",
+      "citations": [
+        "EX.7 Calcium and Phosphate Metabolism (Q10)"
+      ],
+      "source_group_id": "q-ex7-rq-10-sarcoidosis-1alpha-hydroxylase",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex7-rq-11-humoral-hypercalcemia-pthrp",
+      "collection": "EX.7",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.7 Q11: Humoral hypercalcemia of malignancy acts via tumor PTHrP activating PTH receptors",
+      "stem": "A 66-year-old smoker with squamous cell carcinoma of the lung presents with confusion, serum calcium 14.0 mg/dL, suppressed PTH, normal 1,25(OH)₂D, and elevated PTHrP. What is the mechanism of his hypercalcemia?",
+      "options": [
+        "Extrarenal macrophage 1α-hydroxylase",
+        "PTHrP activation of PTH receptors",
+        "Autonomous parathyroid adenoma PTH",
+        "Loss-of-function CaSR mutation"
+      ],
+      "correct_index": 1,
+      "choice_rationales": [
+        "Incorrect: Macrophage 1α-hydroxylase elevates 1,25(OH)₂D (as in sarcoidosis or lymphoma), whereas this patient has normal vitamin D and high PTHrP.",
+        "Correct: Tumor-secreted PTHrP binds and activates PTH/PTHrP receptors in bone and kidney, driving resorption and Ca²⁺ retention while suppressing native PTH.",
+        "Incorrect: Primary hyperparathyroidism presents with elevated or inappropriately normal PTH, not suppressed PTH.",
+        "Incorrect: FHH causes mild asymptomatic hypercalcemia (<12 mg/dL) with normal PTH, not severe malignancy-associated hypercalcemia."
+      ],
+      "explanation": "Squamous cell lung and renal cell carcinomas secrete PTHrP, which mimics PTH at PTH1 receptors to cause severe hypercalcemia with suppressed endogenous PTH.",
+      "teaching_takeaway": "Squamous lung / RCC + Ca 14 + ↓ PTH + ↑ PTHrP = humoral hypercalcemia of malignancy.",
+      "citations": [
+        "EX.7 Calcium and Phosphate Metabolism (Q11)"
+      ],
+      "source_group_id": "q-ex7-rq-11-humoral-hypercalcemia-pthrp",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex8-rq-02-cah-21oh-salt-wasting-17ohp",
+      "collection": "EX.8",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.8 Q2: 21-hydroxylase deficiency (90-95% CAH) causes salt-wasting, female virilization, high 17-OHP",
+      "stem": "A 1-week-old 46,XX newborn presents with vomiting, poor feeding, BP 50/38 mmHg, sunken fontanelles, Na⁺ 126 mEq/L, K⁺ 6.2 mEq/L, clitoromegaly, fused labia, and markedly elevated 17-hydroxyprogesterone. Which enzyme is deficient?",
+      "options": [
+        "Aromatase",
+        "11β-hydroxylase",
+        "17α-hydroxylase",
+        "21-hydroxylase"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: Aromatase deficiency impairs conversion of androgens to estrogens without blocking cortisol or aldosterone synthesis.",
+        "Incorrect: 11β-hydroxylase deficiency accumulates 11-deoxycorticosterone, causing hypertension and hypokalemia rather than salt-wasting hypotension.",
+        "Incorrect: 17α-hydroxylase deficiency blocks sex steroids and cortisol, producing hypertension, hypokalemia, and undervirilization/primary amenorrhea.",
+        "Correct: 21-hydroxylase deficiency (90–95% of CAH) blocks cortisol and aldosterone synthesis, causing salt-wasting crisis, shunting to adrenal androgens (virilization), and pathognomonic ↑ 17-OHP."
+      ],
+      "explanation": "21-hydroxylase deficiency is the most common CAH, classically presenting in neonates with salt-wasting hypotension, hyponatremia, hyperkalemia, female virilization, and elevated 17-OHP.",
+      "teaching_takeaway": "21-OH deficiency = salt-wasting (↓ Na⁺, ↑ K⁺, ↓ BP) + virilization + ↑ 17-OHP.",
+      "citations": [
+        "EX.8 Adrenal Cortex and Medullary Disorders (Q2)"
+      ],
+      "source_group_id": "q-ex8-rq-02-cah-21oh-salt-wasting-17ohp",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex8-rq-03-primary-ai-low-cortisol-high-acth",
+      "collection": "EX.8",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.8 Q3: Primary adrenal insufficiency gives morning cortisol <3 µg/dL, high ACTH, MSH hyperpigmentation",
+      "stem": "A 39-year-old woman presents with fatigue, weight loss, orthostatic hypotension, hyperkalemia, and darkening of palmar creases and buccal mucosa. Which morning laboratory pattern confirms primary adrenal insufficiency?",
+      "options": [
+        "High aldosterone, suppressed plasma renin",
+        "Low morning cortisol (<3 µg/dL), low ACTH",
+        "High morning cortisol, suppressed ACTH",
+        "Low morning cortisol (<3 µg/dL), high ACTH"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: High aldosterone with suppressed renin is primary aldosteronism (Conn syndrome), causing hypertension and hypokalemia.",
+        "Incorrect: Low cortisol with low ACTH indicates secondary (pituitary/hypothalamic) adrenal insufficiency, which lacks hyperpigmentation.",
+        "Incorrect: High cortisol with suppressed ACTH describes ACTH-independent Cushing syndrome (e.g., adrenal adenoma).",
+        "Correct: Adrenal cortical destruction drops cortisol (<3 µg/dL) and aldosterone, removing negative feedback so ACTH (and co-cleaved POMC-derived MSH) rises sharply."
+      ],
+      "explanation": "Primary adrenal insufficiency (Addison disease) features low morning cortisol, elevated ACTH/MSH (hyperpigmentation), low aldosterone, high plasma renin, hyponatremia, and hyperkalemia.",
+      "teaching_takeaway": "Addison disease: ↓ cortisol (<3 µg/dL), ↑ ACTH (↑ MSH pigmentation), ↓ aldosterone, ↑ renin.",
+      "citations": [
+        "EX.8 Adrenal Cortex and Medullary Disorders (Q3)"
+      ],
+      "source_group_id": "q-ex8-rq-03-primary-ai-low-cortisol-high-acth",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex8-rq-05-cah-17alpha-oh-htn-hypokalemia-amenorrhea",
+      "collection": "EX.8",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.8 Q5: 17α-hydroxylase deficiency causes HTN, hypokalemia, primary amenorrhea, scant body hair",
+      "stem": "A 16-year-old phenotypically female adolescent presents with primary amenorrhea, Tanner stage 2 breasts, scant axillary and pubic hair, BP 150/90 mmHg, and serum K⁺ 3.1 mEq/L. Which enzyme deficiency is most likely?",
+      "options": [
+        "5α-reductase deficiency",
+        "21-hydroxylase deficiency",
+        "11β-hydroxylase deficiency",
+        "17α-hydroxylase deficiency"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: 5α-reductase deficiency impairs testosterone → DHT conversion with normal blood pressure, cortisol, and potassium.",
+        "Incorrect: 21-hydroxylase deficiency causes salt-wasting hypotension, hyperkalemia, and androgen excess/virilization.",
+        "Incorrect: 11β-hydroxylase deficiency causes hypertension and hypokalemia but with androgen excess (virilization), not scant hair and low sex steroids.",
+        "Correct: 17α-hydroxylase deficiency blocks cortisol and sex-steroid synthesis while shunting precursors to excess mineralocorticoids (DOC/corticosterone), causing HTN, hypokalemia, and primary amenorrhea."
+      ],
+      "explanation": "17α-hydroxylase deficiency is the 'hypertensive, hypokalemic, under-sexed' CAH: excess mineralocorticoids cause HTN/↓K⁺ while low estrogens/androgens cause primary amenorrhea and scant hair.",
+      "teaching_takeaway": "17α-OH deficiency = HTN + hypokalemia + primary amenorrhea + scant hair.",
+      "citations": [
+        "EX.8 Adrenal Cortex and Medullary Disorders (Q5)"
+      ],
+      "source_group_id": "q-ex8-rq-05-cah-17alpha-oh-htn-hypokalemia-amenorrhea",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex8-rq-08-salt-wasting-cah-elevated-17ohp",
+      "collection": "EX.8",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.8 Q8: Salt-wasting virilized neonate shows markedly elevated serum 17-hydroxyprogesterone",
+      "stem": "A 10-day-old full-term 46,XX infant presents with vomiting, lethargy, HR 182/min, BP 68/48 mmHg, depressed fontanelle, clitoral enlargement, fused labia, Na⁺ 129 mEq/L, and K⁺ 5.9 mEq/L. Which laboratory result is expected?",
+      "options": [
+        "Elevated serum 17-hydroxyprogesterone",
+        "Elevated serum cortisol and aldosterone",
+        "Suppressed plasma renin activity",
+        "Decreased serum DHEA-S and androstenedione"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: In 21-hydroxylase deficiency, impaired conversion of 17-OHP to 11-deoxycortisol causes marked buildup of serum 17-hydroxyprogesterone alongside elevated androgens and renin.",
+        "Incorrect: Both cortisol and aldosterone are deficient in salt-wasting 21-hydroxylase deficiency.",
+        "Incorrect: Volume depletion and low aldosterone drive compensatory elevation (not suppression) of plasma renin.",
+        "Incorrect: Blocked cortisol/aldosterone pathways shunt steroid precursors into the androgen pathway, raising DHEA-S and androstenedione."
+      ],
+      "explanation": "Neonatal salt-wasting crisis with ambiguous female genitalia is diagnostic of 21-hydroxylase deficiency, confirmed by markedly elevated serum 17-hydroxyprogesterone.",
+      "teaching_takeaway": "Salt-wasting virilized infant → ↑ 17-OHP, ↑ renin, ↑ adrenal androgens, ↓ cortisol/aldosterone.",
+      "citations": [
+        "EX.8 Adrenal Cortex and Medullary Disorders (Q8, verified via Q2/E25)"
+      ],
+      "source_group_id": "q-ex8-rq-08-salt-wasting-cah-elevated-17ohp",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex9-rq-01-men1-men2a-hypercalcemia-stones",
+      "collection": "EX.9",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "tested_concept": "EX.9 Q1: Hypercalcemia and kidney stones occur in MEN 1 and MEN 2A (not MEN 2B)",
+      "stem": "A 36-year-old man presents with recurrent calcium oxalate nephrolithiasis and hypercalcemia as part of a hereditary multiple endocrine neoplasia syndrome. Which syndromes classically include parathyroid hypercalcemia?",
+      "options": [
+        "MEN 2A and MEN 2B",
+        "MEN 1 and MEN 2A",
+        "MEN 1 and MEN 2B",
+        "MEN 2B and familial MTC"
+      ],
+      "correct_index": 1,
+      "choice_rationales": [
+        "Incorrect: MEN 2B features MTC, pheochromocytoma, mucosal neuromas, and marfanoid habitus with normal serum calcium.",
+        "Correct: Primary hyperparathyroidism (hypercalcemia, nephrolithiasis) is a hallmark of MEN 1 (3 Ps) and MEN 2A, whereas MEN 2B spares the parathyroids.",
+        "Incorrect: MEN 2B does not typically involve the parathyroid glands.",
+        "Incorrect: Neither MEN 2B nor isolated familial MTC includes parathyroid hyperplasia/adenomas."
+      ],
+      "explanation": "Parathyroid hyperplasia/adenomas causing hypercalcemia and kidney stones occur in MEN 1 and MEN 2A, distinguishing them from MEN 2B (normal calcium).",
+      "teaching_takeaway": "Parathyroid hypercalcemia/stones = MEN 1 & MEN 2A; MEN 2B has normal calcium.",
+      "citations": [
+        "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q1)"
+      ],
+      "source_group_id": "q-ex9-rq-01-men1-men2a-hypercalcemia-stones",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex9-rq-02-extra-adrenal-nets-spectrum",
+      "collection": "EX.9",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.9 Q2: Extra-adrenal NETs include carcinoid tumors, paragangliomas, MTC, and pancreatic NETs",
+      "stem": "A pathology conference reviews neuroendocrine tumors (NETs) arising outside the adrenal gland. Which group accurately represents common extra-adrenal NETs?",
+      "options": [
+        "Carcinoid, paraganglioma, MTC, and PNETs",
+        "Pheochromocytoma, cortisol adenoma, and Conn adenoma",
+        "Papillary thyroid, follicular thyroid, and anaplastic carcinoma",
+        "Craniopharyngioma, prolactinoma, and Rathke cyst"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Carcinoid tumors (GI/bronchial), paragangliomas (sympathetic chain), medullary thyroid carcinoma (C cells), and pancreatic NETs are the core extra-adrenal NETs.",
+        "Incorrect: Pheochromocytoma, cortisol-secreting adenomas, and Conn adenomas all arise within the adrenal gland itself.",
+        "Incorrect: Papillary, follicular, and anaplastic thyroid cancers arise from thyroid follicular epithelium rather than neuroendocrine cells.",
+        "Incorrect: Craniopharyngioma and Rathke cleft cyst are sellar developmental lesions, not extra-adrenal NETs."
+      ],
+      "explanation": "Extra-adrenal neuroendocrine tumors span GI/bronchial carcinoids, sympathetic-chain paragangliomas, calcitonin-secreting MTC, and pancreatic islet NETs.",
+      "teaching_takeaway": "Extra-adrenal NETs: carcinoid, paraganglioma, medullary thyroid carcinoma, and pancreatic NETs.",
+      "citations": [
+        "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q2)"
+      ],
+      "source_group_id": "q-ex9-rq-02-extra-adrenal-nets-spectrum",
+      "skill_focus": "morphology"
+    },
+    {
+      "question_id": "q-ex9-rq-03-carcinoid-serotonin-5hiaa",
+      "collection": "EX.9",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.9 Q3: Carcinoid syndrome is driven by serotonin (5-HT), confirmed by 24-hour urinary 5-HIAA",
+      "stem": "A 59-year-old man with liver metastases from an ileal mass presents with episodic facial flushing, watery diarrhea, wheezing, and a holosystolic murmur over the left lower sternal border; 24-hour urinary 5-HIAA is elevated. Which mediator drives this syndrome?",
+      "options": [
+        "Gastrin",
+        "Vasoactive intestinal peptide (VIP)",
+        "Metanephrine and normetanephrine",
+        "Serotonin (5-hydroxytryptamine)"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: Gastrinomas cause refractory peptic ulcers (Zollinger-Ellison syndrome), not right-sided valvular fibrosis or high 5-HIAA.",
+        "Incorrect: VIPomas cause WDHA syndrome (watery diarrhea, hypokalemia, achlorhydria) without flushing, wheezing, or elevated 5-HIAA.",
+        "Incorrect: Metanephrines are catecholamine metabolites elevated in pheochromocytoma and paraganglioma.",
+        "Correct: Carcinoid tumors secrete serotonin (5-HT), which bypasses hepatic metabolism once liver metastases form, causing flushing, diarrhea, bronchospasm, tricuspid regurgitation, and ↑ urinary 5-HIAA."
+      ],
+      "explanation": "Carcinoid syndrome occurs when serotonin (5-HT) from GI/bronchial NETs reaches systemic circulation (usually via liver metastases), diagnosed by 24-hour urinary 5-HIAA.",
+      "teaching_takeaway": "Flushing + diarrhea + wheezing + tricuspid murmur + ↑ 5-HIAA = serotonin-secreting carcinoid tumor.",
+      "citations": [
+        "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q3)"
+      ],
+      "source_group_id": "q-ex9-rq-03-carcinoid-serotonin-5hiaa",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex9-rq-04-men2-ret-gain-of-function-rtk",
+      "collection": "EX.9",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.9 Q4: MEN 2A/2B arise from gain-of-function mutations in the RET receptor tyrosine kinase",
+      "stem": "A 29-year-old man with medullary thyroid carcinoma develops paroxysmal hypertension, palpitations, diaphoresis, and elevated plasma metanephrines. Which molecular defect underlies his hereditary syndrome?",
+      "options": [
+        "Germline loss-of-function TP53 mutation",
+        "Loss of VHL tumor suppressor disinhibiting HIF-1α",
+        "Gain-of-function receptor tyrosine kinase mutation",
+        "Loss-of-function MEN1 menin mutation"
+      ],
+      "correct_index": 2,
+      "choice_rationales": [
+        "Incorrect: Germline TP53 mutations cause Li-Fraumeni syndrome (sarcoma, breast, leukemia, adrenal cortical cancer), not MEN 2.",
+        "Incorrect: VHL tumor suppressor loss disinhibits HIF-1α and causes pheochromocytoma with RCC and hemangioblastomas, not MTC.",
+        "Correct: MEN 2A and MEN 2B are caused by autosomal dominant gain-of-function mutations in the RET proto-oncogene (chromosome 10q11.2), a receptor tyrosine kinase.",
+        "Incorrect: MEN1 (menin, 11q13) loss causes parathyroid, pituitary, and pancreatic NET tumors, not MTC/pheochromocytoma."
+      ],
+      "explanation": "MEN 2A and 2B stem from activating (gain-of-function) mutations in the RET receptor tyrosine kinase proto-oncogene on chromosome 10q11.2.",
+      "teaching_takeaway": "MEN 2A/2B = gain-of-function RET receptor tyrosine kinase mutation (10q11.2).",
+      "citations": [
+        "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q4)"
+      ],
+      "source_group_id": "q-ex9-rq-04-men2-ret-gain-of-function-rtk",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex9-rq-05-neuroblastoma-raccoon-eyes-vma-hva",
+      "collection": "EX.9",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.9 Q5: Pediatric neuroblastoma crosses the midline with raccoon eyes, N-myc, and high urinary VMA/HVA",
+      "stem": "A 3-year-old boy presents with hypertension, periorbital ecchymoses ('raccoon eyes'), a firm irregular abdominal mass crossing the midline, and markedly elevated urinary VMA and HVA. Which tumor is most likely?",
+      "options": [
+        "Neuroblastoma",
+        "Wilms tumor (nephroblastoma)",
+        "Ewing sarcoma",
+        "Retinoblastoma"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Neuroblastoma is a neural-crest tumor of the adrenal medulla/sympathetic chain that crosses the midline, metastasizes to orbits ('raccoon eyes'), amplifies N-myc, and raises urinary VMA/HVA.",
+        "Incorrect: Wilms tumor (WT1) is a smooth renal mass that typically does not cross the midline and does not secrete catecholamines.",
+        "Incorrect: Ewing sarcoma is a malignant bone tumor that rarely presents as an abdominal catecholamine-secreting mass.",
+        "Incorrect: Retinoblastoma (RB1) is an intraocular childhood tumor presenting with leukocoria rather than a midline abdominal mass."
+      ],
+      "explanation": "Neuroblastoma arises from adrenal medulla or sympathetic chain neural crest cells, marked by midline-crossing abdominal mass, orbital ecchymoses, N-myc amplification, and elevated VMA/HVA.",
+      "teaching_takeaway": "Child + midline-crossing mass + raccoon eyes + ↑ VMA/HVA + N-myc = neuroblastoma.",
+      "citations": [
+        "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q5)"
+      ],
+      "source_group_id": "q-ex9-rq-05-neuroblastoma-raccoon-eyes-vma-hva",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex9-rq-06-mtc-calcitonin-pheo-screen",
+      "collection": "EX.9",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.9 Q6: Medullary thyroid carcinoma gives high calcitonin/low Ca and mandates pheochromocytoma screening",
+      "stem": "A 41-year-old man presents with an anterior neck mass that moves on swallowing, hoarseness, mild hypocalcemia, markedly elevated serum calcitonin, and episodic headaches with high urinary metanephrines. What is the thyroid tumor?",
+      "options": [
+        "Medullary thyroid carcinoma",
+        "Papillary thyroid carcinoma",
+        "Follicular thyroid carcinoma",
+        "Primary thyroid B-cell lymphoma"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Medullary thyroid carcinoma arises from parafollicular C cells, secreting calcitonin (lowering Ca²⁺) and associating with MEN 2 pheochromocytoma (↑ urinary metanephrines).",
+        "Incorrect: Papillary carcinoma arises from follicular cells and does not secrete calcitonin or associate with pheochromocytoma.",
+        "Incorrect: Follicular carcinoma lacks calcitonin secretion and MEN 2 catecholamine excess.",
+        "Incorrect: Thyroid lymphoma does not produce calcitonin or urinary metanephrine elevation."
+      ],
+      "explanation": "Medullary thyroid carcinoma secretes calcitonin and strongly warrants screening for MEN 2A/2B and pheochromocytoma (urinary/plasma metanephrines) before thyroid surgery.",
+      "teaching_takeaway": "Thyroid mass + ↑ calcitonin + ↓ Ca²⁺ + ↑ metanephrines = medullary thyroid carcinoma (MEN 2).",
+      "citations": [
+        "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q6)"
+      ],
+      "source_group_id": "q-ex9-rq-06-mtc-calcitonin-pheo-screen",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex9-rq-07-insulinoma-high-cpeptide-neg-su",
+      "collection": "EX.9",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.9 Q7: Insulinoma shows fasting hypoglycemia, high insulin, high C-peptide, negative sulfonylurea screen",
+      "stem": "A 47-year-old woman has recurrent morning diaphoresis and confusion (glucose 42 mg/dL) that resolves promptly after eating. Fasting labs show high insulin, high C-peptide, and a negative sulfonylurea screen. What is the diagnosis?",
+      "options": [
+        "Glucagonoma",
+        "Surreptitious exogenous insulin injection",
+        "Surreptitious sulfonylurea ingestion",
+        "Insulinoma"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: Glucagonoma causes hyperglycemia/new diabetes and necrolytic migratory erythema rather than hypoglycemia.",
+        "Incorrect: Exogenous pharmaceutical insulin lacks C-peptide, producing high insulin with suppressed/low C-peptide.",
+        "Incorrect: Sulfonylureas raise both insulin and C-peptide, but the toxicology/sulfonylurea screen would be positive.",
+        "Correct: Endogenous β-cell tumor secretion cleaves proinsulin into equimolar insulin and C-peptide, giving high insulin, high C-peptide, and a negative sulfonylurea screen."
+      ],
+      "explanation": "Whipple triad plus high insulin, high C-peptide, and a negative sulfonylurea screen confirms endogenous hyperinsulinism from an insulinoma.",
+      "teaching_takeaway": "Hypoglycemia + ↑ insulin + ↑ C-peptide + negative SU screen = insulinoma.",
+      "citations": [
+        "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q7)"
+      ],
+      "source_group_id": "q-ex9-rq-07-insulinoma-high-cpeptide-neg-su",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex9-rq-08-men2b-marfanoid-neuromas-normal-ca",
+      "collection": "EX.9",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.9 Q8: MEN 2B gives MTC, pheochromocytoma, mucosal neuromas, marfanoid habitus, and normal calcium",
+      "stem": "A 24-year-old man with marfanoid body habitus and mucosal neuromas on his lips and tongue presents with a firm thyroid nodule and paroxysmal hypertension. Which laboratory triad is most expected?",
+      "options": [
+        "↓ Calcitonin, ↓ metanephrines, ↑ calcium",
+        "↑ Calcitonin, ↑ metanephrines, ↑ calcium",
+        "Normal calcitonin, ↑ PTH, ↑ gastrin",
+        "↑ Calcitonin, ↑ metanephrines, normal calcium"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: MEN 2B elevates both calcitonin and catecholamine metanephrines without causing hypercalcemia.",
+        "Incorrect: Hypercalcemia from parathyroid hyperplasia characterizes MEN 2A rather than MEN 2B.",
+        "Incorrect: Parathyroid hypercalcemia and gastrinoma (Zollinger-Ellison) define MEN 1, not MEN 2B.",
+        "Correct: MEN 2B combines medullary thyroid carcinoma (↑ calcitonin) and pheochromocytoma (↑ plasma metanephrines) with marfanoid habitus and mucosal neuromas while sparing the parathyroids (normal Ca)."
+      ],
+      "explanation": "MEN 2B (RET mutation) presents with MTC, pheochromocytoma, mucosal neuromas, and marfanoid habitus — critically with NORMAL serum calcium (no parathyroid disease).",
+      "teaching_takeaway": "MEN 2B = MTC (↑ calcitonin) + pheo (↑ metanephrines) + neuromas + marfanoid + NORMAL calcium.",
+      "citations": [
+        "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q8)"
+      ],
+      "source_group_id": "q-ex9-rq-08-men2b-marfanoid-neuromas-normal-ca",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex9-rq-09-glucagonoma-necrolytic-migratory-erythema",
+      "collection": "EX.9",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.9 Q9: Glucagonoma causes necrolytic migratory erythema, new-onset diabetes, and weight loss",
+      "stem": "A 56-year-old woman presents with unintended weight loss, newly diagnosed diabetes mellitus, and a painful erythematous blistering rash with central clearing over her lower abdomen and thighs. Excess of which pancreatic hormone causes this?",
+      "options": [
+        "Gastrin",
+        "Somatostatin",
+        "Vasoactive intestinal peptide",
+        "Glucagon"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: Gastrinoma causes severe refractory peptic ulcer disease and diarrhea (Zollinger-Ellison syndrome).",
+        "Incorrect: Somatostatinoma classically presents with the triad of diabetes, steatorrhea, and gallstones (no necrolytic migratory erythema).",
+        "Incorrect: VIPoma produces profuse watery diarrhea, hypokalemia, and achlorhydria (WDHA syndrome).",
+        "Correct: Glucagonoma (α-cell PNET) causes catabolic weight loss, new-onset hyperglycemia/diabetes, and characteristic necrolytic migratory erythema."
+      ],
+      "explanation": "Necrolytic migratory erythema (painful erythematous rash with central clearing) paired with new-onset diabetes and weight loss is classic for glucagonoma.",
+      "teaching_takeaway": "Necrolytic migratory erythema + new diabetes + weight loss = glucagonoma (α-cell PNET).",
+      "citations": [
+        "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q9)"
+      ],
+      "source_group_id": "q-ex9-rq-09-glucagonoma-necrolytic-migratory-erythema",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex9-rq-10-men1-pancreatic-net-association",
+      "collection": "EX.9",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.9 Q10: Pancreatic neuroendocrine tumors (gastrinoma, insulinoma) are classic components of MEN 1",
+      "stem": "A 33-year-old woman with a confirmed germline MEN1 (menin) mutation on chromosome 11q13 already has primary hyperparathyroidism and a microprolactinoma. Which additional tumor is classically associated with her syndrome?",
+      "options": [
+        "Pancreatic neuroendocrine tumor",
+        "Medullary thyroid carcinoma",
+        "Bilateral pheochromocytoma",
+        "Mucosal ganglioneuroma"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: MEN 1 (Wermer syndrome) comprises the '3 Ps': parathyroid adenomas, pituitary adenomas, and pancreatic neuroendocrine tumors (gastrinoma, insulinoma).",
+        "Incorrect: Medullary thyroid carcinoma is a hallmark of RET-mutated MEN 2A and MEN 2B, not MEN 1.",
+        "Incorrect: Pheochromocytoma is characteristic of MEN 2A/2B, VHL, NF1, and SDHx syndromes rather than MEN 1.",
+        "Incorrect: Mucosal neuromas are specific to MEN 2B."
+      ],
+      "explanation": "MEN 1 (menin, 11q13, AD) unites parathyroid, pituitary, and pancreatic NETs (especially gastrinoma and insulinoma).",
+      "teaching_takeaway": "MEN 1 (Wermer, 11q13 menin) = Parathyroid + Pituitary + Pancreatic NETs.",
+      "citations": [
+        "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q10)"
+      ],
+      "source_group_id": "q-ex9-rq-10-men1-pancreatic-net-association",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex9-rq-11-men1-wermer-family-pedigree",
+      "collection": "EX.9",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.9 Q11: Family history of pituitary tumor, kidney stones, and peptic ulcers points to MEN 1 (Wermer)",
+      "stem": "A 30-year-old man seeks genetic counseling because his brother has a prolactin-secreting pituitary adenoma and his father has recurrent nephrolithiasis and severe refractory duodenal ulcers. Which syndrome fits this pedigree?",
+      "options": [
+        "Familial medullary thyroid carcinoma",
+        "MEN 2A (Sipple syndrome)",
+        "MEN 2B",
+        "MEN 1 (Wermer syndrome)"
+      ],
+      "correct_index": 3,
+      "choice_rationales": [
+        "Incorrect: Familial MTC presents with isolated medullary thyroid carcinoma without pituitary or ulcer disease.",
+        "Incorrect: MEN 2A (Sipple syndrome) combines medullary thyroid carcinoma, pheochromocytoma, and hyperparathyroidism without pituitary tumors or gastrinomas.",
+        "Incorrect: MEN 2B causes MTC, pheochromocytoma, mucosal neuromas, and marfanoid habitus with normal calcium.",
+        "Correct: Pituitary tumor (brother) plus parathyroid kidney stones and pancreatic gastrinoma ulcers (father) map cleanly to autosomal dominant MEN 1 (Wermer syndrome)."
+      ],
+      "explanation": "Recognizing the 3 Ps across family members (pituitary adenoma, parathyroid stones, pancreatic gastrinoma ulcers) identifies autosomal dominant MEN 1 (Wermer syndrome).",
+      "teaching_takeaway": "Pituitary tumor + kidney stones + refractory ulcers across relatives = MEN 1 (Wermer syndrome).",
+      "citations": [
+        "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q11)"
+      ],
+      "source_group_id": "q-ex9-rq-11-men1-wermer-family-pedigree",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex9-rq-12-paraganglioma-extraadrenal-catecholamine",
+      "collection": "EX.9",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.9 Q12: Paraganglioma is an extra-adrenal sympathetic-chain chromaffin tumor secreting catecholamines",
+      "stem": "A 38-year-old man with an SDHB mutation presents with headaches, diaphoresis, and hypertension; MRI reveals a catecholamine-secreting chromaffin mass along the thoracic paravertebral sympathetic chain with normal adrenal glands. What is the tumor?",
+      "options": [
+        "Paraganglioma",
+        "Adrenocortical adenoma",
+        "Pheochromocytoma",
+        "Carcinoid tumor"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Paragangliomas are extra-adrenal chromaffin tumors arising along head, neck, or thoracic sympathetic chains, secreting catecholamines and linking to SDHx mutations.",
+        "Incorrect: Adrenocortical adenomas arise in the adrenal cortex and secrete steroid hormones (cortisol or aldosterone), not catecholamines.",
+        "Incorrect: Pheochromocytomas are intra-adrenal medullary chromaffin tumors; extra-adrenal catecholamine tumors are termed paragangliomas.",
+        "Incorrect: Carcinoid tumors secrete serotonin (5-HIAA) rather than sympathetic catecholamines."
+      ],
+      "explanation": "Extra-adrenal chromaffin tumors of the sympathetic chain are paragangliomas, sharing catecholamine hypersecretion and SDH-mutation genetics with pheochromocytoma.",
+      "teaching_takeaway": "Extra-adrenal sympathetic-chain catecholamine tumor + SDH mutation = paraganglioma.",
+      "citations": [
+        "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q12)"
+      ],
+      "source_group_id": "q-ex9-rq-12-paraganglioma-extraadrenal-catecholamine",
+      "skill_focus": "morphology"
+    },
+    {
+      "question_id": "q-ex9-rq-13-exogenous-insulin-low-cpeptide",
+      "collection": "EX.9",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.9 Q13: Surreptitious exogenous insulin gives high insulin, low C-peptide, negative sulfonylurea screen",
+      "stem": "A 16-year-old girl with Hashimoto thyroiditis whose brother has type 1 diabetes is brought to the ED with glucose 35 mg/dL. Labs show high serum insulin, suppressed C-peptide, and a negative sulfonylurea screen. What is the cause?",
+      "options": [
+        "Pancreatic insulinoma",
+        "Exogenous insulin administration",
+        "Sulfonylurea ingestion",
+        "Autoimmune insulin receptor antibody"
+      ],
+      "correct_index": 1,
+      "choice_rationales": [
+        "Incorrect: An insulinoma secretes endogenous proinsulin-derived insulin plus equimolar C-peptide (high C-peptide).",
+        "Correct: Pharmaceutical insulin contains no C-peptide and suppresses endogenous β-cell release, yielding high insulin, low C-peptide, and a negative sulfonylurea screen.",
+        "Incorrect: Sulfonylureas stimulate endogenous β-cell release (high C-peptide) and yield a positive sulfonylurea screen.",
+        "Incorrect: Insulin-receptor activating antibodies are rare and do not selectively explain access to a sibling's insulin with suppressed C-peptide."
+      ],
+      "explanation": "Compare hypoglycemia workup: high insulin + LOW C-peptide = exogenous insulin; high insulin + HIGH C-peptide = insulinoma (SU−) or sulfonylurea (SU+).",
+      "teaching_takeaway": "Hypoglycemia + ↑ insulin + ↓ C-peptide + negative SU screen = exogenous insulin use.",
+      "citations": [
+        "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q13)"
+      ],
+      "source_group_id": "q-ex9-rq-13-exogenous-insulin-low-cpeptide",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex9-rq-14-vipoma-wdha-syndrome",
+      "collection": "EX.9",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.9 Q14: VIPoma (Verner-Morrison) causes WDHA syndrome: watery diarrhea, hypokalemia, achlorhydria",
+      "stem": "A 53-year-old man with a pancreatic tail mass presents with profuse secretory watery diarrhea (>4 L/day), serum K⁺ 2.7 mEq/L, HCO₃⁻ 18 mEq/L, and gastric achlorhydria. Excess of which peptide causes this syndrome?",
+      "options": [
+        "Pancreatic or antral gastrin",
+        "Vasoactive intestinal peptide",
+        "Pancreatic α-cell glucagon",
+        "Pancreatic δ-cell somatostatin"
+      ],
+      "correct_index": 1,
+      "choice_rationales": [
+        "Incorrect: Gastrinoma causes hyperchlorhydria (excess gastric acid) and refractory peptic ulcers, not achlorhydria.",
+        "Correct: VIPomas (Verner-Morrison syndrome) secrete VIP, driving intestinal fluid/electrolyte secretion and inhibiting gastric acid to produce WDHA (watery diarrhea, hypokalemia, achlorhydria) with low HCO₃⁻.",
+        "Incorrect: Glucagonoma presents with necrolytic migratory erythema, hyperglycemia, and weight loss.",
+        "Incorrect: Somatostatinoma causes diabetes, steatorrhea, and gallstones rather than profuse hypokalemic watery diarrhea."
+      ],
+      "explanation": "VIPoma causes Verner-Morrison (WDHA) syndrome: profuse watery diarrhea, hypokalemia, low bicarbonate (metabolic acidosis), and achlorhydria.",
+      "teaching_takeaway": "Pancreatic mass + watery diarrhea + ↓ K⁺ + ↓ HCO₃⁻ + achlorhydria = VIPoma (WDHA).",
+      "citations": [
+        "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q14)"
+      ],
+      "source_group_id": "q-ex9-rq-14-vipoma-wdha-syndrome",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex11-rq-02-t1dm-hla-dr4-dr3",
+      "collection": "EX.11",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.11 Q2: Type 1 diabetes mellitus is classically associated with HLA-DR4 and HLA-DR3",
+      "stem": "A 12-year-old boy presents with polyuria, weight loss, and GAD65 autoantibodies confirming autoimmune type 1 diabetes mellitus. Which HLA allele is most strongly associated with susceptibility to this condition?",
+      "options": [
+        "HLA-B27",
+        "HLA-A3",
+        "HLA-DR4",
+        "HLA-DR5"
+      ],
+      "correct_index": 2,
+      "choice_rationales": [
+        "Incorrect: HLA-B27 is linked to seronegative spondyloarthropathies (ankylosing spondylitis, reactive arthritis).",
+        "Incorrect: HLA-A3 is associated with hereditary hemochromatosis, not type 1 diabetes.",
+        "Correct: Type 1 diabetes mellitus shows strong genetic linkage to MHC class II alleles HLA-DR4 and HLA-DR3.",
+        "Incorrect: HLA-DR5 is associated with pernicious anemia and Hashimoto thyroiditis rather than T1DM."
+      ],
+      "explanation": "Remember the key endocrine HLA pairings: T1DM = HLA-DR3/DR4; hemochromatosis = HLA-A3; seronegative arthropathies = HLA-B27; MS/SLE/Goodpasture = HLA-DR2; Hashimoto/pernicious anemia = HLA-DR5.",
+      "teaching_takeaway": "Type 1 diabetes mellitus = HLA-DR4 and HLA-DR3.",
+      "citations": [
+        "EX.11 Diabetes Mellitus (Q2)"
+      ],
+      "source_group_id": "q-ex11-rq-02-t1dm-hla-dr4-dr3",
+      "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-ex11-rq-03-dka-vs-hhs-urine-ketones",
+      "collection": "EX.11",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "tested_concept": "EX.11 Q3: High urine ketones and anion-gap metabolic acidosis distinguish DKA from HHS",
+      "stem": "An emergency physician compares a 22-year-old with DKA and a 71-year-old with HHS; both have severe hyperglycemia and glycosuria. Which finding is characteristic of DKA but typically absent in HHS?",
+      "options": [
+        "High urine ketones with anion-gap acidosis",
+        "Markedly elevated serum glucose (>400 mg/dL)",
+        "Elevated serum effective osmolality",
+        "Pronounced glycosuria on urine dipstick"
+      ],
+      "correct_index": 0,
+      "choice_rationales": [
+        "Correct: Near-total insulin deficiency in DKA unleashes ketogenesis (high urine/serum ketones and high anion-gap metabolic acidosis), whereas residual insulin in HHS suppresses ketogenesis.",
+        "Incorrect: Severe hyperglycemia occurs in both DKA and HHS (and is often even higher in HHS).",
+        "Incorrect: Serum osmolality is elevated in both emergencies (typically >320 mOsm/kg in HHS).",
+        "Incorrect: Heavy glycosuria occurs in both conditions once blood glucose exceeds the renal threshold."
+      ],
+      "explanation": "Residual endogenous insulin in T2DM/HHS prevents lipolysis-driven ketogenesis, so high urine ketones and high anion-gap metabolic acidosis separate DKA from HHS.",
+      "teaching_takeaway": "DKA vs HHS separator: high urine/serum ketones + high anion-gap metabolic acidosis (present in DKA, absent in HHS).",
+      "citations": [
+        "EX.11 Diabetes Mellitus (Q3)"
+      ],
+      "source_group_id": "q-ex11-rq-03-dka-vs-hhs-urine-ketones",
+      "skill_focus": "interpretation"
+    },
+    {
+      "question_id": "q-ex12-rq-03-prader-willi-chromosome-15",
+      "collection": "EX.12",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "question_type": "Rx Bricks Practice Problem",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "tested_concept": "EX.12 Q3: Prader-Willi syndrome (paternal chromosome 15 deletion) causes hyperphagia and high ghrelin",
+      "stem": "A 6-year-old boy with childhood obesity, hypotonia in infancy, and elevated plasma ghrelin constantly raids the kitchen pantry with insatiable appetite. Deletion on which chromosome causes this disorder?",
+      "options": [
+        "Chromosome 7",
+        "Chromosome 3",
+        "Chromosome 15",
+        "Chromosome 21"
+      ],
+      "correct_index": 2,
+      "choice_rationales": [
+        "Incorrect: Chromosome 7 abnormalities cause Williams syndrome and cystic fibrosis.",
+        "Incorrect: Chromosome 3 deletions are associated with von Hippel-Lindau disease and renal cell carcinoma.",
+        "Correct: Prader-Willi syndrome stems from paternal chromosome 15 deletion (or maternal UPD), causing marked hyperghrelinemia, hyperphagia, and childhood obesity.",
+        "Incorrect: Chromosome 21 trisomy causes Down syndrome, not Prader-Willi hyperghrelinemic hyperphagia."
+      ],
+      "explanation": "Prader-Willi syndrome is caused by loss of paternal genes on chromosome 15, classically presenting with infantile hypotonia followed by hyperghrelinemia, pantry raiding, and severe obesity.",
+      "teaching_takeaway": "Prader-Willi syndrome (insatiable hyperphagia + ↑ ghrelin) = paternal chromosome 15 deletion.",
+      "citations": [
+        "EX.12 Energy Homeostasis & Appetite (Q3)"
+      ],
+      "source_group_id": "q-ex12-rq-03-prader-willi-chromosome-15",
+      "skill_focus": "mechanism"
     }
   ],
   "cases": [],

@@ -84,7 +84,7 @@ test('all four endocrine banks pass full lineage, asset, and schema v2 checks', 
     assert.ok(pathBank.length >= 44, `expected >= 44 pathology questions, got ${pathBank.length}`);
     assert.ok(pharmBank.length >= 17, `expected >= 17 pharmacology questions, got ${pharmBank.length}`);
     const brickRqs = [...bank, ...pathBank, ...pharmBank].filter(q => q.question_id.includes('-rq-'));
-    assert.equal(brickRqs.length, 43, `expected all 43 EX.1-EX.5 Brick practice questions per E0 scope, got ${brickRqs.length}`);
+    assert.equal(brickRqs.length, 132, `expected all 132 EX.1-EX.12 Brick practice questions per E0 scope, got ${brickRqs.length}`);
     assert.ok(Array.isArray(casesBank) && Array.isArray(casesList), 'clinical-cases ready stub must expose arrays');
     validateBankIntegrity(bank, sources, 'physiology');
     validateBankIntegrity(pathBank, pathSources, 'pathology');
@@ -282,6 +282,9 @@ test('Quiz 1 (E1-E9 + EX.1-EX.5), Quiz 2 (E10-E23 + EX.6-EX.12), and Post Quiz (
     assert.equal(inferExamBlock('E24'), 'postquiz');
     assert.equal(inferExamBlock('EX.5'), 'quiz1');
     assert.equal(inferExamBlock('EX.6'), 'quiz2');
+    assert.equal(inferExamBlock('EX.8'), 'postquiz');
+    assert.equal(inferExamBlock('EX.11'), 'postquiz');
+    assert.equal(inferExamBlock('EX.12'), 'postquiz');
 
     const allCore = [...bank, ...pathBank, ...pharmBank, ...casesBank];
     for (const q of allCore) {
@@ -323,6 +326,6 @@ test('Quiz 1 (E1-E9 + EX.1-EX.5), Quiz 2 (E10-E23 + EX.6-EX.12), and Post Quiz (
     }
     assert.equal(casesList.length, 11, `expected 11 clinical cases (4 E11 + 2 Quiz 2 cross-lecture + 2 E24 Post Quiz + 1 E23 hypocalcemia lab differential + 2 E30 adrenal cases), got ${casesList.length}`);
     const crossLectureQs = allCore.filter(q => /Cross-Lecture/i.test(q.question_type || ''));
-    assert.ok(crossLectureQs.length >= 36, `expected at least 36 integrated cross-lecture items across Physio/Patho/Pharm, got ${crossLectureQs.length}`);
+    assert.ok(crossLectureQs.length >= 34, `expected at least 34 integrated cross-lecture items across Physio/Patho/Pharm, got ${crossLectureQs.length}`);
     assert.equal(allCore.filter(q => matchesExamScope(q, 'all')).length, allCore.length);
 });
