@@ -1671,6 +1671,266 @@
       "case_id": "case-e23-hypocalcemia-lab-differential",
       "scenario": "Five 25-year-old women (Cases 2A–2E) present with low total serum calcium (normal 8.5–10.4 mg/dL; albumin 3.5–5.0 g/dL; phosphorus 2.5–4.5 mg/dL; PTH 10–65 pg/mL):\n• 2A (post-total thyroidectomy): Ca 5.5, Alb 4.0, PO₄ 5.6, PTH <1\n• 2B (celiac steatorrhea off gluten-free diet): Ca 6.0, Alb 2.5, PO₄ 2.0, PTH 77\n• 2C (25-lb weight loss over 2 years): Ca 7.2, Alb 1.8, PO₄ 3.2, PTH 32\n• 2D (listed for kidney transplant): Ca 5.5, Alb 3.5, PO₄ 5.6, PTH 483\n• 2E (short stature, round face, learning disabilities, 4th-knuckle dimple): Ca 5.5, Alb 3.5, PO₄ 5.6, PTH 483",
       "lead_in": "What mechanism in Case 2E reproduces Case 2D's exact laboratory profile?"
+    },
+    {
+      "question_id": "q-e30-c10-cushing-specific-clues",
+      "source_group_id": "g-bed2cb1c6c39a59d4c42",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Case — Cushing Physical Clues",
+      "tested_concept": "Specific physical clues favoring Cushing syndrome over simple obesity include wide (>1 cm) reddish-purple striae, facial plethora, proximal muscle weakness, easy bruising without trauma, and unusually early osteoporosis/hypertension",
+      "stem": "Weight gain, irregular menses, and depression are relatively nonspecific. Which set of physical exam findings most specifically favors true Cushing syndrome over simple obesity?",
+      "options": [
+        "Purple striae >1 cm, facial plethora, proximal myopathy, and easy bruising",
+        "Narrow pale-silvery stretch marks, mild fatigue, and isolated elevated BMI",
+        "Palmar flexion-crease hyperpigmentation, buccal mucosal darkening, and orthostatic hypotension",
+        "Velvety posterior neck plaques (acanthosis nigricans) and axillary skin tags alone"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Weight gain, hypertension, and irregular menses overlap widely with simple obesity and PCOS. Step 2. Discriminating high-specificity clues for Cushing syndrome include wide (>1 cm) reddish-purple striae, facial plethora, proximal myopathy, spontaneous bruising, and premature osteoporosis or hypertension.",
+      "choice_rationales": [
+        "Correct: Wide (>1 cm) violaceous striae, facial plethora, proximal muscle weakness, and spontaneous bruising have high specificity for Cushing syndrome.",
+        "Incorrect: Narrow silvery striae and isolated weight gain are common in simple obesity rather than specific for hypercortisolism.",
+        "Incorrect: Palmar crease and mucosal hyperpigmentation with orthostatic hypotension point to primary adrenal insufficiency (Addison disease).",
+        "Incorrect: Acanthosis nigricans and skin tags reflect insulin resistance rather than specific glucocorticoid-catabolic Cushing signs."
+      ],
+      "condition_name": "Discriminating Clinical Clues for Cushing Syndrome",
+      "condition_overview": "Specific Cushing clues: reddish-purple striae >1 cm, facial plethora, proximal weakness, easy bruising, and unusually early hypertension or osteoporosis.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 6
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 7
+        }
+      ],
+      "case_id": "case-e30-cushing-incidentaloma",
+      "scenario": "A 29-year-old woman presents with a 25-lb weight gain over 1 year despite diet and daily walking, worsening depression, and irregular menstrual cycles. She takes no prescription oral glucocorticoids. During subsequent evaluation, an abdominal CT also identifies an incidental 2.8-cm adrenal mass.",
+      "lead_in": "Which exam findings most specifically distinguish Cushing syndrome from simple obesity?"
+    },
+    {
+      "question_id": "q-e30-c10-cushing-screening-sequence",
+      "source_group_id": "g-665a56df1436aec26bf1",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Clinical Case — Hypercortisolism Screening",
+      "tested_concept": "After ruling out exogenous glucocorticoids (most common cause overall), endogenous Cushing syndrome is screened with 24-hr urine free cortisol, late-night salivary cortisol, or 1-mg overnight dexamethasone suppression before plasma ACTH directs localization",
+      "stem": "After confirming no exogenous glucocorticoid exposure, which initial diagnostic sequence establishes endogenous Cushing syndrome before directing anatomical localization?",
+      "options": [
+        "Confirm hypercortisolism (24-hr UFC, late-night salivary cortisol, or 1-mg DST), then measure ACTH",
+        "Obtain a random afternoon serum cortisol and proceed directly to bilateral adrenalectomy",
+        "Order immediate pituitary MRI before any biochemical confirmation of hypercortisolism",
+        "Perform a cosyntropin stimulation test and measure morning aldosterone-to-renin ratio"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Exogenous glucocorticoids are the most common cause of Cushing syndrome and must always be excluded first. Step 2. Endogenous hypercortisolism is established biochemically via 24-hr urine free cortisol, late-night salivary cortisol, or 1-mg overnight dexamethasone suppression; only after biochemical confirmation does plasma ACTH split ACTH-dependent from ACTH-independent disease to guide imaging.",
+      "choice_rationales": [
+        "Correct: Biochemical confirmation (24-hr UFC, late-night salivary cortisol, or 1-mg DST) must precede ACTH measurement and targeted pituitary or adrenal imaging.",
+        "Incorrect: Random afternoon cortisol fluctuates widely and cannot establish Cushing syndrome or justify adrenalectomy.",
+        "Incorrect: Imaging before biochemical confirmation risks misattributing incidental pituitary or adrenal adenomas.",
+        "Incorrect: Cosyntropin testing evaluates adrenal insufficiency, and ARR screens for primary hyperaldosteronism."
+      ],
+      "condition_name": "Biochemical-First Cushing Screening Sequence",
+      "condition_overview": "Exclude exogenous steroids → confirm endogenous hypercortisolism (24-hr UFC, late-night salivary cortisol, or 1-mg DST) → measure ACTH to direct localization.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 10
+        }
+      ],
+      "case_id": "case-e30-cushing-incidentaloma",
+      "scenario": "A 29-year-old woman presents with a 25-lb weight gain over 1 year despite diet and daily walking, worsening depression, and irregular menstrual cycles. She takes no prescription oral glucocorticoids. During subsequent evaluation, an abdominal CT also identifies an incidental 2.8-cm adrenal mass.",
+      "lead_in": "Which initial diagnostic sequence confirms endogenous hypercortisolism?"
+    },
+    {
+      "question_id": "q-e30-c10-incidentaloma-biopsy-pheo",
+      "source_group_id": "g-a5cd4e7098799d81c634",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Clinical Case — Adrenal Incidentaloma Safety",
+      "tested_concept": "Before any contemplated percutaneous biopsy of an adrenal incidentaloma, pheochromocytoma MUST be excluded biochemically (plasma/urine metanephrines) to avoid precipitating a fatal catecholamine crisis",
+      "stem": "If percutaneous biopsy of an indeterminate adrenal mass is ever contemplated (for example, to evaluate suspected non-adrenal metastasis), which condition MUST be biochemically excluded first?",
+      "options": [
+        "Pheochromocytoma (via plasma free or 24-hour urine fractionated metanephrines)",
+        "Nonclassic 21-hydroxylase deficiency (via baseline serum 17-hydroxyprogesterone)",
+        "Primary hyperaldosteronism (via oral salt-loading suppression test)",
+        "Secondary adrenal insufficiency (via high-dose dexamethasone suppression)"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Adrenal incidentalomas require imaging assessment (benign lipid-rich vs suspicious) and hormonal evaluation (cortisol, pheochromocytoma, and aldosterone if hypertensive/hypokalemic). Step 2. Biopsy is rarely indicated for primary adrenal tumors, and whenever biopsy is contemplated (such as suspected metastasis), **pheochromocytoma must be excluded first** because needle puncture can trigger a life-threatening catecholamine hypertensive crisis.",
+      "choice_rationales": [
+        "Correct: Excluding pheochromocytoma biochemically is mandatory before any adrenal biopsy to prevent a catastrophic catecholamine surge.",
+        "Incorrect: 21-hydroxylase deficiency causes bilateral hyperplasia rather than triggering biopsy-induced catecholamine crisis.",
+        "Incorrect: Primary hyperaldosteronism does not cause fatal catecholamine crisis upon biopsy.",
+        "Incorrect: High-dose dexamethasone tests Cushing syndrome, not adrenal insufficiency or pheochromocytoma."
+      ],
+      "condition_name": "Mandatory Pheochromocytoma Exclusion Before Adrenal Biopsy",
+      "condition_overview": "Evaluate adrenal incidentalomas for imaging features and hormonal function; always exclude pheochromocytoma biochemically before any contemplated biopsy.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 33
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 35
+        }
+      ],
+      "case_id": "case-e30-cushing-incidentaloma",
+      "scenario": "A 29-year-old woman presents with a 25-lb weight gain over 1 year despite diet and daily walking, worsening depression, and irregular menstrual cycles. She takes no prescription oral glucocorticoids. During subsequent evaluation, an abdominal CT also identifies an incidental 2.8-cm adrenal mass.",
+      "lead_in": "Which diagnosis must be excluded before any contemplated adrenal biopsy?"
+    },
+    {
+      "question_id": "q-e30-c11-cah-testicular-adrenal-rest-tumors",
+      "source_group_id": "g-f2e3f182629431c703ba",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Case — CAH Complication (TARTs)",
+      "tested_concept": "In undertreated men with 21-hydroxylase deficiency CAH, chronically elevated ACTH stimulates ectopic adrenal-like cells inside the testes, producing benign bilateral testicular adrenal rest tumors (TARTs) that can impair fertility",
+      "stem": "What explains this patient's bilateral painless testicular masses in the setting of poorly controlled 21-hydroxylase deficiency and markedly elevated ACTH?",
+      "options": [
+        "Testicular adrenal rest tumors (TARTs) stimulated by chronically elevated pituitary ACTH",
+        "Bilateral metastatic adrenocortical carcinoma spreading retrogradely through the spermatic veins",
+        "Autoimmune orchitis triggered by anti-21-hydroxylase antibodies",
+        "Exogenous fludrocortisone deposition inside the seminiferous tubules"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Undertreated 21-hydroxylase deficiency lacks cortisol negative feedback, causing sustained high pituitary ACTH secretion. Step 2. Chronically elevated ACTH drives hypertrophy of ectopic adrenal cortical rest cells within the testes, forming benign bilateral **testicular adrenal rest tumors (TARTs)** that can obstruct seminiferous tubules and impair fertility if untreated.",
+      "choice_rationales": [
+        "Correct: Chronic ACTH excess in undertreated male CAH stimulates intratesticular adrenal rest cells to form bilateral testicular adrenal rest tumors (TARTs).",
+        "Incorrect: Bilateral testicular masses in undertreated CAH are benign ACTH-driven TARTs rather than metastatic adrenocortical carcinoma.",
+        "Incorrect: 21-hydroxylase deficiency is an autosomal recessive enzyme defect (not autoimmune orchitis).",
+        "Incorrect: Fludrocortisone does not deposit in seminiferous tubules."
+      ],
+      "condition_name": "Testicular Adrenal Rest Tumors (TARTs) in Undertreated CAH",
+      "condition_overview": "Undertreated men with 21-hydroxylase deficiency develop high ACTH that stimulates intratesticular adrenal rest cells, forming benign bilateral TARTs that can threaten fertility.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 29
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 30
+        }
+      ],
+      "case_id": "case-e30-cah-tart-adrenal-insufficiency",
+      "scenario": "A 26-year-old man with childhood-onset 21-hydroxylase deficiency (CAH) has been non-adherent to his glucocorticoid regimen for 3 years. He now presents with bilateral painless testicular masses on ultrasound and markedly elevated plasma ACTH and serum 17-hydroxyprogesterone.",
+      "lead_in": "What mechanism explains his bilateral testicular masses?"
+    },
+    {
+      "question_id": "q-e30-c11-cah-glucocorticoid-restoration",
+      "source_group_id": "g-68668b7d65511424fc82",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Clinical Case — CAH Therapy",
+      "tested_concept": "Resuming adequate glucocorticoid replacement in undertreated CAH restores hypothalamic–pituitary negative feedback, lowering ACTH, shrinking TARTs, and reducing 17-hydroxyprogesterone and excess adrenal androgen shunting",
+      "stem": "What is the primary initial management step to shrink this patient's testicular adrenal rest tumors and normalize his elevated 17-hydroxyprogesterone?",
+      "options": [
+        "Resume and optimize glucocorticoid replacement to suppress excess ACTH",
+        "Perform immediate bilateral radical orchiectomy and start systemic chemotherapy",
+        "Administer metyrapone to further inhibit adrenal cortisol synthesis",
+        "Start high-dose spironolactone monotherapy without glucocorticoid replacement"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Because TARTs are ACTH-dependent benign adrenal rest tissue (not malignant germ-cell tumors), restoring physiologic/optimized glucocorticoid therapy re-establishes negative feedback on the pituitary. Step 2. Lowering ACTH shrinks TARTs, reduces 17-hydroxyprogesterone, and stops shunting into excess adrenal androgens.",
+      "choice_rationales": [
+        "Correct: Optimizing glucocorticoid replacement suppresses pituitary ACTH via negative feedback, shrinking ACTH-driven TARTs and lowering 17-OHP.",
+        "Incorrect: TARTs are benign ACTH-responsive lesions; radical orchiectomy is unnecessary and permanently sacrifices fertility.",
+        "Incorrect: Metyrapone inhibits 11β-hydroxylase and would lower cortisol even further, driving ACTH and TART growth higher.",
+        "Incorrect: Spironolactone blocks mineralocorticoid/androgen receptors without replacing cortisol or suppressing ACTH."
+      ],
+      "condition_name": "Glucocorticoid Suppression of ACTH & TARTs in CAH",
+      "condition_overview": "Optimizing glucocorticoid replacement restores negative feedback, suppresses ACTH, shrinks benign TARTs, and lowers 17-OHP and excess adrenal androgens.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 30
+        }
+      ],
+      "case_id": "case-e30-cah-tart-adrenal-insufficiency",
+      "scenario": "A 26-year-old man with childhood-onset 21-hydroxylase deficiency (CAH) has been non-adherent to his glucocorticoid regimen for 3 years. He now presents with bilateral painless testicular masses on ultrasound and markedly elevated plasma ACTH and serum 17-hydroxyprogesterone.",
+      "lead_in": "What is the primary initial management to shrink these masses?"
+    },
+    {
+      "question_id": "q-e30-c11-primary-vs-central-ai-aldosterone",
+      "source_group_id": "g-4b39dcb883bae5fa8acb",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Case — Primary vs. Central Adrenal Insufficiency",
+      "tested_concept": "Primary adrenal insufficiency lowers both cortisol and aldosterone with high ACTH (hyperpigmentation, hyperkalemia, salt wasting), whereas central (secondary/tertiary) adrenal insufficiency has low ACTH and usually preserves aldosterone (no hyperkalemia, no hyperpigmentation)",
+      "stem": "In E30's adrenal insufficiency comparison, how do plasma ACTH, serum potassium, and cutaneous pigmentation distinguish primary adrenal insufficiency from central (pituitary/hypothalamic) adrenal insufficiency?",
+      "options": [
+        "Primary: high ACTH, hyperkalemia, hyperpigmentation; Central: low ACTH, normal K⁺, no hyperpigmentation",
+        "Primary: low ACTH, hypokalemia, and pale skin; Central: high ACTH, hyperkalemia, and palmar hyperpigmentation",
+        "Both primary and central adrenal insufficiency cause severe aldosterone deficiency and hyperkalemia",
+        "Both primary and central adrenal insufficiency suppress ACTH to undetectable levels"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Primary adrenal cortical destruction removes both cortisol and aldosterone, causing high ACTH/α-MSH (hyperpigmentation), hyperkalemia, and salt wasting. Step 2. Central (secondary/tertiary) insufficiency has low ACTH (no hyperpigmentation) and typically preserves zona glomerulosa aldosterone secretion via RAAS/K⁺ (no hyperkalemia).",
+      "choice_rationales": [
+        "Correct: Primary AI features high ACTH, hyperkalemia (aldosterone loss), and hyperpigmentation, whereas central AI features low ACTH, preserved aldosterone (normal K⁺), and no hyperpigmentation.",
+        "Incorrect: This reverses the ACTH, potassium, and pigmentation findings of primary versus central adrenal insufficiency.",
+        "Incorrect: Central adrenal insufficiency usually preserves aldosterone because zona glomerulosa is driven mainly by angiotensin II and K⁺.",
+        "Incorrect: Primary adrenal insufficiency elevates ACTH markedly due to lost cortisol negative feedback."
+      ],
+      "condition_name": "Primary vs. Central Adrenal Insufficiency Comparison",
+      "condition_overview": "Primary AI: low cortisol & aldosterone, high ACTH, hyperpigmentation, hyperkalemia. Central AI: low cortisol & ACTH, preserved aldosterone (no hyperkalemia), no hyperpigmentation.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 22
+        }
+      ],
+      "case_id": "case-e30-cah-tart-adrenal-insufficiency",
+      "scenario": "A 26-year-old man with childhood-onset 21-hydroxylase deficiency (CAH) has been non-adherent to his glucocorticoid regimen for 3 years. He now presents with bilateral painless testicular masses on ultrasound and markedly elevated plasma ACTH and serum 17-hydroxyprogesterone.",
+      "lead_in": "How do ACTH, potassium, and pigmentation separate primary from central adrenal insufficiency?"
     }
   ],
   "cases": [
@@ -1764,6 +2024,26 @@
         "q-e23-c9-case2b-vs-2d-phosphate-pth",
         "q-e23-c9-case2a-postthyroidectomy-hypopara",
         "q-e23-c9-case2d-vs-2e-identical-labs"
+      ]
+    },
+    {
+      "case_id": "case-e30-cushing-incidentaloma",
+      "lecture": "E30",
+      "title": "Case 10: Suspected Cushing Syndrome & Adrenal Incidentaloma Triage (E30)",
+      "question_ids": [
+        "q-e30-c10-cushing-specific-clues",
+        "q-e30-c10-cushing-screening-sequence",
+        "q-e30-c10-incidentaloma-biopsy-pheo"
+      ]
+    },
+    {
+      "case_id": "case-e30-cah-tart-adrenal-insufficiency",
+      "lecture": "E30",
+      "title": "Case 11: Undertreated 21-Hydroxylase CAH, TARTs & Adrenal Insufficiency (E30)",
+      "question_ids": [
+        "q-e30-c11-cah-testicular-adrenal-rest-tumors",
+        "q-e30-c11-cah-glucocorticoid-restoration",
+        "q-e30-c11-primary-vs-central-ai-aldosterone"
       ]
     }
   ],

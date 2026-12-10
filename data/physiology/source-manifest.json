@@ -5860,6 +5860,134 @@
           "transform": "callout-mask"
         }
       ]
+    },
+    {
+      "asset_id": "a-8cc0185f6b94f139629e6f820aa1309b903b2ac31045b8792aa23fe683987678",
+      "source_id": "s-0ebdd43632fb4118496b",
+      "source_group_id": "g-0ebdd43632fb4118496b",
+      "lecture_id": "E28",
+      "relative_path": "E28/Pancreatic Islet HE - Histology.png",
+      "sha256": "8cc0185f6b94f139629e6f820aa1309b903b2ac31045b8792aa23fe683987678",
+      "dimensions": [
+        1488,
+        1270
+      ],
+      "status": "USABLE",
+      "review_reason": "E28 Pancreatic Islet 4-panel histology composite (RLS p. 4).",
+      "tested_concept": "Pancreatic islets contain β cells (insulin, central in rodents), α cells (glucagon, peripheral in rodents), δ cells (somatostatin — local paracrine inhibitor of both insulin and glucagon), and PP cells",
+      "original_asset": "assets/originals/8cc0185f6b94f139.png",
+      "display_asset": "assets/display/e28-2181b76049aa0d92.webp",
+      "zoom_asset": "assets/zoom/e28-2181b76049aa0d92.webp",
+      "slide_asset": "assets/display/slide-41506fd1c26b0500.webp",
+      "source_document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+      "page": 4,
+      "source_origin": "lecture",
+      "collection": "E28",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-0ebdd43632fb4118496b",
+          "display_asset": "assets/display/e28-2181b76049aa0d92.webp",
+          "zoom_asset": "assets/zoom/e28-2181b76049aa0d92.webp",
+          "transform": "multi-panel-composite"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-7575a12ed3115675c4ffb1f844181642884494537a721b1cebd0d9e8b33cebaf",
+      "source_id": "s-35162a02b568409b3a01",
+      "source_group_id": "g-35162a02b568409b3a01",
+      "lecture_id": "E28",
+      "relative_path": "E28/Human Pancreatic Islet - Immunofluorescence.png",
+      "sha256": "7575a12ed3115675c4ffb1f844181642884494537a721b1cebd0d9e8b33cebaf",
+      "dimensions": [
+        1600,
+        1225
+      ],
+      "status": "USABLE",
+      "review_reason": "E28 Human Pancreatic Islet Immunofluorescence (RLS p. 4).",
+      "tested_concept": "Unlike rodent islets (central β core, peripheral α mantle), human islets have interspersed α and β cells that facilitate intimate paracrine crosstalk—allowing insulin to tonically restrain α-cell glucagon secretion",
+      "original_asset": "assets/originals/7575a12ed3115675.png",
+      "display_asset": "assets/display/e28-72f01a55cf044b20.webp",
+      "zoom_asset": "assets/zoom/e28-72f01a55cf044b20.webp",
+      "slide_asset": "assets/display/slide-41506fd1c26b0500.webp",
+      "source_document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+      "page": 4,
+      "source_origin": "lecture",
+      "collection": "E28",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-35162a02b568409b3a01",
+          "display_asset": "assets/display/e28-72f01a55cf044b20.webp",
+          "zoom_asset": "assets/zoom/e28-72f01a55cf044b20.webp",
+          "transform": "none"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-419bd562e8ee1b12d1b30f96cb89528cf19aa2e5dea0d1bf32f91d16012b0235",
+      "source_id": "s-4dd1d72e8b220dcd49c6",
+      "source_group_id": "g-4dd1d72e8b220dcd49c6",
+      "lecture_id": "E31",
+      "relative_path": "E31/Nonproliferative Diabetic Retinopathy Fundus - Clinical Photo.png",
+      "sha256": "419bd562e8ee1b12d1b30f96cb89528cf19aa2e5dea0d1bf32f91d16012b0235",
+      "dimensions": [
+        1488,
+        687
+      ],
+      "status": "USABLE",
+      "review_reason": "E31 NPDR vs PDR fundus comparison (RLS p. 52).",
+      "tested_concept": "Diabetic retinopathy (leading cause of vision loss in adults ages 25–74) progresses from nonproliferative (NPDR: microaneurysms, dot-blot hemorrhages, hard exudates, Panel A) to proliferative (PDR: fragile neovascularization of the disc/retina driven by ischemia/VEGF, Panel B)",
+      "original_asset": "assets/originals/419bd562e8ee1b12.png",
+      "display_asset": "assets/display/e31-f7534db84cd69481.webp",
+      "zoom_asset": "assets/zoom/e31-f7534db84cd69481.webp",
+      "slide_asset": "assets/display/slide-0d55f4f97f61de41.webp",
+      "source_document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+      "page": 52,
+      "source_origin": "lecture",
+      "collection": "E31",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-4dd1d72e8b220dcd49c6",
+          "display_asset": "assets/display/e31-f7534db84cd69481.webp",
+          "zoom_asset": "assets/zoom/e31-f7534db84cd69481.webp",
+          "transform": "multi-panel-composite"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-ece494bbb72c34342fb101dff321699e6fbc267c14a9c76dc982ae8a36c1921a",
+      "source_id": "s-1e3bac1254434292982a",
+      "source_group_id": "g-1e3bac1254434292982a",
+      "lecture_id": "E31",
+      "relative_path": "E31/Diabetic Traction Retinal Detachment Fundus - Clinical Photo.png",
+      "sha256": "ece494bbb72c34342fb101dff321699e6fbc267c14a9c76dc982ae8a36c1921a",
+      "dimensions": [
+        1059,
+        811
+      ],
+      "status": "USABLE",
+      "review_reason": "E31 Diabetic traction retinal detachment fundus (RLS p. 53).",
+      "tested_concept": "In advanced proliferative diabetic retinopathy, contraction of fibrovascular neovascular membranes pulls the neurosensory retina away from the retinal pigment epithelium, causing traction retinal detachment and profound vision loss",
+      "original_asset": "assets/originals/ece494bbb72c3434.png",
+      "display_asset": "assets/display/e31-f0c60aa19700fc47.webp",
+      "zoom_asset": "assets/zoom/e31-f0c60aa19700fc47.webp",
+      "slide_asset": "assets/display/slide-cc226d8a18b4c946.webp",
+      "source_document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+      "page": 53,
+      "source_origin": "lecture",
+      "collection": "E31",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-1e3bac1254434292982a",
+          "display_asset": "assets/display/e31-f0c60aa19700fc47.webp",
+          "zoom_asset": "assets/zoom/e31-f0c60aa19700fc47.webp",
+          "transform": "none"
+        }
+      ]
     }
   ]
 }

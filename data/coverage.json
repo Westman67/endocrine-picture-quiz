@@ -267,6 +267,24 @@
       ],
       "gaps": [],
       "basis": "7 schema-v2 Physiology items (2 visuals + 5 text) grounded in E21 Obesity Medicine RLS."
+    },
+    "E28": {
+      "status": "Reviewed and integrated (Post Quiz)",
+      "tested_summary": [
+        "All 4 E28 pancreatic islet histology micrographs + human islet immunofluorescence (interspersed α/β paracrine crosstalk, somatostatin inhibition)",
+        "Proinsulin/C-peptide kinetics & portal extraction, β-cell GSIS/K_ATP/sulfonylurea, incretin & autonomic α₂/M₃ control, insulin anabolic/ketogenesis brake & DKA, RTK/spare receptors, glucagon cAMP & hepatic I/G ratio, muscle glucose-6-phosphatase, and exercise GLUT4"
+      ],
+      "gaps": [],
+      "basis": "10 schema-v2 Physiology items (2 visuals covering all 5 p.4 micrographs + 8 text) grounded in E28 Physiology of the Endocrine Pancreas RLS, Notes, Tran, and Detailed Notes."
+    },
+    "E31": {
+      "status": "Reviewed and integrated (Post Quiz)",
+      "tested_summary": [
+        "Diabetic retinopathy fundoscopy (NPDR vs PDR NVD, traction retinal detachment), ADA diagnostic & prediabetes cutoffs, T1D (5 yr) vs T2D (at diagnosis) microvascular screening, ADA glycemic & CGM Time in Range targets",
+        "DKA/HHS 3-pillar emergency therapy, spot UACR nephropathy staging, cardiovascular autonomic neuropathy & neuropathic foot ulcers, GDM & T2D prevention, and early intensive control + hybrid closed-loop systems"
+      ],
+      "gaps": [],
+      "basis": "10 schema-v2 Physiology items (2 fundus visuals + 8 text) grounded in E31 Diabetes from a Clinician's Perspective RLS and Tran."
     }
   }
 }

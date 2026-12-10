@@ -4,8 +4,8 @@
 Checks in one pass:
 1. Exam-scope & per-lecture counts across all 4 sections
 2. Lecture-source slide_image parity
-3. Histology completeness ledger across E1..E24+
-4. Dr. C. Andrew Powers drug-gate ledger across E6, E15, E19
+3. Histology completeness ledger across E1..E31+
+4. Dr. C. Andrew Powers drug-gate ledger across E6, E15, E19, E29
 """
 from __future__ import annotations
 import hashlib, json, pathlib, re, sys
@@ -120,6 +120,19 @@ def main() -> int:
             "calcitonin", "teriparatide", "abaloparatide", "romosozumab", "sirolimus",
             "glucocorticoid", "vitamin d",
         ],
+        "E29": [
+            "teplizumab", "lispro", "aspart", "glulisine", "regular", "nph", "npl", "npa",
+            "detemir", "glargine", "degludec", "glucagon", "baqsimi", "diuretics",
+            "pramlintide", "metformin", "sodium bicarbonate", "glibenclamide", "gliquidone",
+            "gliclazide", "vildagliptin", "exenatide", "bydureon", "semaglutide",
+            "tirzepatide", "liraglutide", "albiglutide", "dulaglutide", "lixisenatide",
+            "sitagliptin", "saxagliptin", "linagliptin", "alogliptin", "glyburide",
+            "glipizide", "glimepiride", "tolbutamide", "octreotide", "repaglinide",
+            "nateglinide", "pioglitazone", "rosiglitazone", "troglitazone", "gemfibrozil",
+            "rifampin", "canagliflozin", "dapagliflozin", "empagliflozin", "ertugliflozin",
+            "bexagliflozin", "acarbose", "miglitol", "colesevelam", "bromocriptine",
+            "cabergoline",
+        ],
     }
     print("\n[4] Dr. C. Andrew Powers drug-gate ledger:")
     uncov_d = []
@@ -177,7 +190,7 @@ def main() -> int:
                 toks = [w.lower() for w in re.findall(r"[A-Za-z0-9αβγμ₁₂₃₄]+", item) if len(w) >= 4 and w.lower() not in stop]
                 if not toks or (sum(1 for t in toks if t in all_blob) / len(toks)) >= 0.45:
                     hit_e += 1
-        print(f"\n[5] Emphasized Practice Question Topic Inventory (E1–E24): {hit_e}/{tot_e} ({(100*hit_e/tot_e) if tot_e else 100:.1f}%) matched across bank")
+        print(f"\n[5] Emphasized Practice Question Topic Inventory (E1–E31): {hit_e}/{tot_e} ({(100*hit_e/tot_e) if tot_e else 100:.1f}%) matched across bank")
 
     return 1 if (missing_slide or uncov_h or uncov_d) else 0
 

@@ -92,6 +92,24 @@
       ],
       "gaps": [],
       "basis": "9 schema-v2 Pharmacology items (1 visual + 8 text) grounded in E21 Obesity Medicine RLS."
+    },
+    "E27": {
+      "status": "Reviewed and integrated (Post Quiz)",
+      "tested_summary": [
+        "Corticosteroid duration & relative GC/MC potency (hydrocortisone, prednisone, methylprednisolone, triamcinolone, dexamethasone, betamethasone, fludrocortisone), CBG binding & 60-90 min half-life, adrenal crisis vs chronic monitoring, low/high-dose DST (1.8 mcg/dL cutoff), HPA suppression & taper",
+        "Medical treatment of hypercortisolism: block-and-replace rationale, ketoconazole (CYP17, hepatotoxicity, antiandrogenic), metyrapone (11beta-OH, fast onset, 11-deoxycortisol/DOC/androgens), IV etomidate (ICU emergency), and mifepristone (GR/PR antagonist, rising cortisol, pregnancy contraindication)"
+      ],
+      "gaps": [],
+      "basis": "10 schema-v2 Pharmacology items grounded in E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS, Tran, and Detailed Notes."
+    },
+    "E29": {
+      "status": "Reviewed and integrated (Post Quiz)",
+      "tested_summary": [
+        "Complete Dr. C. Andrew Powers E29 drug-by-drug gate: teplizumab, rapid insulins (lispro, aspart, glulisine), regular insulin (IV DKA), intermediate/premixed (NPH, NPL, NPA, 70/30, 75/25), basal (detemir, glargine, degludec), glucagon/Baqsimi, diuretics, pramlintide",
+        "Metformin (UKPDS, PCOS, lactic acidosis eGFR <30, sodium bicarbonate, CKD chart incl. glibenclamide/gliquidone/gliclazide/vildagliptin), incretins (exenatide/Bydureon, semaglutide, tirzepatide, liraglutide, albiglutide, dulaglutide, lixisenatide), DPP-4i (sitagliptin, saxagliptin, linagliptin, alogliptin, vildagliptin), SUs (glyburide, glipizide, glimepiride, tolbutamide + octreotide rescue), glinides (repaglinide, nateglinide), TZDs (pioglitazone, rosiglitazone, troglitazone + gemfibrozil/rifampin), SGLT2i (canagliflozin, dapagliflozin, empagliflozin, ertugliflozin, bexagliflozin), acarbose, miglitol, colesevelam, and bromocriptine (CYCLOSET)"
+      ],
+      "gaps": [],
+      "basis": "18 schema-v2 Pharmacology items covering 100% of named Dr. Powers E29 drugs and all 17 Emphasized inventory points."
     }
   }
 }

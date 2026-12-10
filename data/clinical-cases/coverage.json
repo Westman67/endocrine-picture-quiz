@@ -43,6 +43,15 @@
       ],
       "gaps": [],
       "basis": "4 schema-v2 Clinical Case items grounded in E23 Blank CS.docx and E23 RLS."
+    },
+    "E30": {
+      "status": "Reviewed and integrated (Post Quiz)",
+      "tested_summary": [
+        "Case 10 (3 items): Cushing syndrome specific physical clues, biochemical-first screening sequence, and mandatory pheochromocytoma exclusion before adrenal biopsy",
+        "Case 11 (3 items): Undertreated 21-hydroxylase CAH testicular adrenal rest tumors (TARTs), glucocorticoid ACTH suppression, and primary vs central adrenal insufficiency comparison"
+      ],
+      "gaps": [],
+      "basis": "6 schema-v2 Clinical Case items across 2 linked cases grounded in E30 Adrenal Disorders Blank Case Studies RLS and Detailed Notes."
     }
   }
 }

@@ -8194,6 +8194,728 @@
           "page": 38
         }
       ]
+    },
+    {
+      "question_id": "q-e25-adrenal-embryology-cortex-medulla-histology",
+      "source_id": "s-bb688eaed7b7a2a9e93f",
+      "source_group_id": "g-bb688eaed7b7a2a9e93f",
+      "variant_id": "v-bb688eaed7b7a2a9e93f",
+      "collection": "E25",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Adrenal Embryology & Histology",
+      "tested_concept": "Adrenal cortex (~90% of gland, mesoderm-derived) secretes salt/sugar/sex steroids from superficial to deep, whereas adrenal medulla (~10%, neural crest-derived chromaffin cells staining brown with chromium salts) secretes catecholamines (stress)",
+      "visual_target": "Panel A full cortex-to-medulla section and Panel B normal cortical zonation (G-F-R)",
+      "image": "assets/display/e25-8675c14e9efa3fe0.webp",
+      "original_image": "assets/originals/c007146902984119.png",
+      "zoom_image": "assets/zoom/e25-8675c14e9efa3fe0.webp",
+      "slide_image": "assets/display/slide-6bf24cd8a1228472.webp",
+      "original_filename": "Adrenal Cortex and Medulla - Histology.png + Normal Adrenal Cortex - Histology.png",
+      "stem": "Histologic sections of an endocrine gland (Panel A) and its outer three-zone parenchyma (Panel B) are shown. Which embryologic origin pairing matches the outer ~90% versus inner ~10% compartments?",
+      "options": [
+        "Outer cortex: mesoderm; inner medulla: neural crest",
+        "Outer cortex: neural crest; inner medulla: mesoderm",
+        "Outer cortex: endoderm; inner medulla: surface ectoderm",
+        "Outer cortex: surface ectoderm; inner medulla: endoderm"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The adrenal gland comprises an outer steroidogenic cortex (~90% of gland weight; glomerulosa, fasciculata, reticularis — 'salt, sugar, sex') and an inner chromaffin medulla (~10% — 'stress'). Step 2. Embryologically, the adrenal cortex derives from mesoderm, whereas medullary chromaffin cells (which stain brown with chromium salts) derive from neural crest.",
+      "choice_rationales": [
+        "Correct: The adrenal cortex arises from mesoderm and the adrenal medulla (chromaffin cells) arises from neural crest.",
+        "Incorrect: This reverses the embryologic origins of the cortex (mesoderm) and medulla (neural crest).",
+        "Incorrect: Neither the adrenal cortex nor the adrenal medulla derives from endoderm or surface ectoderm (anterior pituitary derives from Rathke pouch surface ectoderm).",
+        "Incorrect: The thyroid and parathyroid derive from pharyngeal endoderm, not the adrenal cortex or medulla."
+      ],
+      "condition_name": "Adrenal Cortex vs. Medulla Embryology & Zonation",
+      "condition_overview": "Adrenal cortex (~90%, mesoderm): glomerulosa (salt), fasciculata (sugar), reticularis (sex). Medulla (~10%, neural crest): chromaffin cells (stress; stain with chromium salts).",
+      "visual_clues": [
+        "Panel A spans capsule, broad cortex, and central medulla",
+        "Panel B resolves the three superficial-to-deep cortical zones (G, F, R)"
+      ],
+      "citations": [
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 3
+        },
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 4
+        }
+      ],
+      "joint_panels": true
+    },
+    {
+      "question_id": "q-e25-crooke-hyaline-change-pas",
+      "source_id": "s-0465dba380cf9f6b3595",
+      "source_group_id": "g-0465dba380cf9f6b3595",
+      "variant_id": "v-0465dba380cf9f6b3595",
+      "collection": "E25",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "stain",
+      "question_type": "Pituitary Feedback Histopathology",
+      "tested_concept": "Crooke hyaline change (PAS-positive glassy perinuclear accumulation of keratin filaments replacing basophilic granules in anterior pituitary corticotropes) is a morphologic hallmark of chronic hypercortisolism from any cause",
+      "visual_target": "Glass-like pink-purple perinuclear cytoplasmic rings in anterior pituitary corticotropes on PAS stain (arrows)",
+      "image": "assets/display/e25-4858bf430dc9596d.webp",
+      "original_image": "assets/originals/dc06c191b9941444.png",
+      "zoom_image": "assets/zoom/e25-4858bf430dc9596d.webp",
+      "slide_image": "assets/display/slide-0ee273d2c4c3c2e0.webp",
+      "original_filename": "Crooke Hyaline Change PAS - Histology.png",
+      "stem": "An anterior pituitary section stained with PAS from a patient with chronic endocrine excess is shown (arrows). Which hormonal state induces this intracellular cytokeratin accumulation?",
+      "options": [
+        "Chronic hypercortisolism (Cushing syndrome)",
+        "Primary adrenal insufficiency (Addison disease)",
+        "Primary hyperaldosteronism (Conn syndrome)",
+        "Salt-wasting 21-hydroxylase deficiency (CAH)"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The arrows highlight Crooke hyaline change: pale, glassy, homogeneous perinuclear keratin filament rings displacing normal PAS-positive basophilic granules inside anterior pituitary corticotropes. Step 2. Crooke hyaline change is the classic pituitary morphologic response to chronic glucocorticoid excess (high cortisol negative feedback in Cushing syndrome of any etiology).",
+      "choice_rationales": [
+        "Correct: Chronic hypercortisolism (endogenous or exogenous Cushing syndrome) induces Crooke hyaline change in anterior pituitary corticotropes.",
+        "Incorrect: Addison disease causes low cortisol and loss of negative feedback, leading to corticotrope hyperplasia rather than Crooke hyaline change.",
+        "Incorrect: Primary hyperaldosteronism elevates aldosterone without driving glucocorticoid-induced Crooke hyaline change.",
+        "Incorrect: 21-hydroxylase deficiency causes low cortisol and reactive pituitary corticotrope hyperplasia rather than Crooke hyaline change."
+      ],
+      "condition_name": "Crooke Hyaline Change (Hypercortisolism)",
+      "condition_overview": "Chronic hypercortisolism from any cause induces Crooke hyaline change—homogeneous keratin filament accumulation replacing basophilic granules in anterior pituitary corticotropes.",
+      "visual_clues": [
+        "Black arrows point to glassy perinuclear hyaline rings inside pituitary corticotropes on PAS stain"
+      ],
+      "citations": [
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 14
+        },
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "question_id": "q-e25-waterhouse-friderichsen-gross",
+      "source_id": "s-635019c5d4c587ab5639",
+      "source_group_id": "g-635019c5d4c587ab5639",
+      "variant_id": "v-635019c5d4c587ab5639",
+      "collection": "E25",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Acute Adrenal Insufficiency Gross Pathology",
+      "tested_concept": "Waterhouse-Friderichsen syndrome is catastrophic bilateral hemorrhagic adrenal infarction caused most classically by Neisseria meningitidis septicemia with DIC, producing rapidly progressive hypotension and shock",
+      "visual_target": "Diffusely dark red-black hemorrhagic enlargement of the adrenal gland on gross autopsy section",
+      "image": "assets/display/e25-ddf6de1922a2dd0d.webp",
+      "original_image": "assets/originals/e49afc228a6e0a37.png",
+      "zoom_image": "assets/zoom/e25-ddf6de1922a2dd0d.webp",
+      "slide_image": "assets/display/slide-6804eec1e7ec2867.webp",
+      "original_filename": "Waterhouse-Friderichsen Adrenal Hemorrhage - Gross.png",
+      "stem": "An autopsy specimen from a 19-year-old college student who died rapidly of septic shock, petechial rash, and disseminated intravascular coagulation is shown. Which pathogen is most classically responsible for this bilateral endocrine catastrophe?",
+      "options": [
+        "Neisseria meningitidis",
+        "Mycobacterium tuberculosis",
+        "Histoplasma capsulatum",
+        "Cytomegalovirus"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The gross specimen shows massive hemorrhagic infarction converting the adrenal gland into a dark blood-filled sac—classic Waterhouse-Friderichsen syndrome. Step 2. Fulminant meningococcemia (Neisseria meningitidis) triggers endotoxin-mediated endothelial injury, DIC, and bilateral adrenal hemorrhage causing acute adrenal crisis and refractory shock.",
+      "choice_rationales": [
+        "Correct: Neisseria meningitidis septicemia with DIC is the classic cause of acute bilateral adrenal hemorrhage (Waterhouse-Friderichsen syndrome).",
+        "Incorrect: Mycobacterium tuberculosis causes chronic granulomatous/caseating adrenal destruction (chronic Addison disease), not fulminant hemorrhagic shock.",
+        "Incorrect: Histoplasma capsulatum causes chronic granulomatous adrenal insufficiency in immunocompromised or endemic hosts.",
+        "Incorrect: Cytomegalovirus causes chronic necrotizing adrenalitis in advanced AIDS rather than classic meningococcal Waterhouse-Friderichsen hemorrhage."
+      ],
+      "condition_name": "Waterhouse-Friderichsen Syndrome",
+      "condition_overview": "Catastrophic acute bilateral adrenal hemorrhage classically driven by Neisseria meningitidis sepsis with DIC, petechiae, and rapidly fatal hypotensive shock.",
+      "visual_clues": [
+        "Diffusely hemorrhagic, dark red-black engorged adrenal parenchyma replacing yellow cortex"
+      ],
+      "citations": [
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "question_id": "q-e25-adrenal-hyperplasia-subtypes-panel",
+      "source_id": "s-381277909ed479bae56e",
+      "source_group_id": "g-381277909ed479bae56e",
+      "variant_id": "v-381277909ed479bae56e",
+      "collection": "E25",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Adrenal Cortical Hyperplasia Histopathology",
+      "tested_concept": "Adrenal cortical hyperplasia occurs in diffuse (ACTH-driven, Panel A), bilateral macronodular (ARMC5/GNAS, Panel B), and primary pigmented nodular adrenocortical disease (PPNAD, PRKAR1A/Carney complex with lipofuscin-pigmented micronodules, Panel C) patterns",
+      "visual_target": "Panel A diffuse thickening, Panel B large macronodules, Panel C brown-black pigmented micronodules (PPNAD)",
+      "image": "assets/display/e25-789506ca3e4344c6.webp",
+      "original_image": "assets/originals/39629be8e5141782.png",
+      "zoom_image": "assets/zoom/e25-789506ca3e4344c6.webp",
+      "slide_image": "assets/display/slide-550453a2d4b7a4c4.webp",
+      "original_filename": "Diffuse Adrenal Hyperplasia - Histology.png + Macronodular Adrenal Hyperplasia - Histology.png + Pigmented Micronodular Adrenal Hyperplasia - Histology.png",
+      "stem": "Three histologic patterns of bilateral adrenal cortical hyperplasia are shown (Panels A–C). Which genetic syndrome is classically associated with the pigmented micronodular pattern in Panel C?",
+      "options": [
+        "Carney complex (PRKAR1A mutation)",
+        "MEN2A syndrome (RET mutation)",
+        "Li-Fraumeni syndrome (TP53 mutation)",
+        "Von Hippel-Lindau disease (VHL mutation)"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Panel A shows diffuse cortical hyperplasia (commonly ACTH-driven), Panel B shows bilateral macronodular hyperplasia, and Panel C shows primary pigmented nodular adrenocortical disease (PPNAD) characterized by small dark-brown lipofuscin-rich cortical micronodules. Step 2. PPNAD causes ACTH-independent Cushing syndrome in children/young adults and is classically linked to Carney complex (inactivating PRKAR1A mutations).",
+      "choice_rationales": [
+        "Correct: Pigmented micronodular adrenal hyperplasia (PPNAD, Panel C) is classically caused by PRKAR1A mutations in Carney complex.",
+        "Incorrect: MEN2A (RET) causes medullary thyroid carcinoma, pheochromocytoma, and parathyroid hyperplasia rather than pigmented micronodular cortical hyperplasia.",
+        "Incorrect: Li-Fraumeni syndrome (TP53) predisposes to adrenocortical carcinoma rather than PPNAD.",
+        "Incorrect: VHL mutations predispose to pheochromocytoma, renal cell carcinoma, and hemangioblastomas rather than PPNAD."
+      ],
+      "condition_name": "Adrenal Cortical Hyperplasia Subtypes (Diffuse, Macronodular, PPNAD)",
+      "condition_overview": "Bilateral adrenal hyperplasia presents as diffuse (usually ACTH-dependent), macronodular (e.g., ARMC5), or primary pigmented micronodular (PPNAD, PRKAR1A/Carney complex).",
+      "visual_clues": [
+        "Panel A shows uniform diffuse cortical expansion; Panel B shows large pale lipid-rich macronodules",
+        "Panel C shows small discrete brown lipofuscin-pigmented cortical micronodules"
+      ],
+      "citations": [
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 31
+        },
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 32
+        }
+      ],
+      "joint_panels": true
+    },
+    {
+      "question_id": "q-e25-functional-adrenal-adenomas-panel",
+      "source_id": "s-51cc17da9dd27385243e",
+      "source_group_id": "g-51cc17da9dd27385243e",
+      "variant_id": "v-51cc17da9dd27385243e",
+      "collection": "E25",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "morphology",
+      "question_type": "Functional Adrenocortical Adenoma Histology",
+      "tested_concept": "Functional adrenocortical adenomas include aldosterone-producing (lipid-rich yellow tumor, NO adjacent cortical atrophy, spironolactone bodies if treated, Panel A), cortisol-producing (causes ACTH suppression and atrophy of adjacent/contralateral zona fasciculata/reticularis, Panel B), and androgen-producing (eosinophilic compact cells; virilization is a red flag for carcinoma, Panel C)",
+      "visual_target": "Panel A lipid-rich aldosteronoma, Panel B cortisol adenoma, Panel C eosinophilic androgen adenoma",
+      "image": "assets/display/e25-7478aaf367fb8360.webp",
+      "original_image": "assets/originals/1fa77865973feae2.png",
+      "zoom_image": "assets/zoom/e25-7478aaf367fb8360.webp",
+      "slide_image": "assets/display/slide-2b8dd8e1d19079cf.webp",
+      "original_filename": "Aldosterone-Secreting Adrenal Adenoma - Histology.png + Cortisol-Secreting Adrenal Adenoma - Histology.png + Androgen-Secreting Adrenal Adenoma - Histology.png",
+      "stem": "Histologic sections of three functional adrenocortical adenomas—aldosterone-secreting (Panel A), cortisol-secreting (Panel B), and androgen-secreting (Panel C)—are shown. Which clinical and morphologic distinction is emphasized across these three neoplasms?",
+      "options": [
+        "Panel B causes contralateral cortical atrophy via low ACTH; Panel A spares cortex; virilization (C) suggests carcinoma",
+        "Panel A causes severe contralateral cortical atrophy via suppressed ACTH, whereas Panel B causes bilateral hyperplasia",
+        "Panel C is the most common benign adenoma subtype and never raises suspicion for adrenocortical carcinoma",
+        "Spironolactone bodies develop exclusively inside Panel C after chronic glucocorticoid suppression"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. A cortisol-producing adenoma (Panel B) suppresses pituitary ACTH via negative feedback, causing atrophy of the adjacent non-tumoral and contralateral zona fasciculata/reticularis; an aldosterone-producing adenoma (Panel A) does not suppress ACTH and therefore causes no adjacent cortical atrophy (and may show eosinophilic spironolactone bodies after spironolactone therapy). Step 2. Androgen-producing (virilizing) or feminizing adrenal tumors (Panel C) are strongly emphasized as a red flag for adrenocortical carcinoma rather than a benign adenoma.",
+      "choice_rationales": [
+        "Correct: Cortisol adenomas suppress ACTH (atrophying adjacent/contralateral cortex), aldosteronomas spare adjacent cortex, and virilization/feminization is a red flag for adrenocortical carcinoma.",
+        "Incorrect: Aldosteronomas do not suppress ACTH and do not cause contralateral cortical atrophy; cortisol adenomas suppress ACTH rather than causing hyperplasia.",
+        "Incorrect: Pure androgen-secreting adenomas are rare, and virilization/feminization is an emphasized red flag for malignancy.",
+        "Incorrect: Spironolactone bodies are laminated eosinophilic inclusions seen in aldosterone-producing lesions (Panel A) after spironolactone treatment."
+      ],
+      "condition_name": "Functional Adrenocortical Adenomas (Aldosterone, Cortisol, Androgen)",
+      "condition_overview": "Aldosteronomas are small, bright yellow, and cause no adjacent cortical atrophy (may show spironolactone bodies). Cortisol adenomas suppress ACTH and atrophy adjacent/contralateral cortex. Virilizing/feminizing tumors are a red flag for carcinoma.",
+      "visual_clues": [
+        "Panel A shows pale lipid-rich clear cells (aldosteronoma); Panel B shows mixed clear/compact fasciculata-like cells (cortisol adenoma)",
+        "Panel C shows deeply eosinophilic compact lipid-poor cells (androgen-producing neoplasm)"
+      ],
+      "citations": [
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 11
+        },
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 34
+        },
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 35
+        }
+      ],
+      "joint_panels": true
+    },
+    {
+      "question_id": "q-e25-adrenocortical-carcinoma-histology",
+      "source_id": "s-425d0c884f9375279c5b",
+      "source_group_id": "g-425d0c884f9375279c5b",
+      "variant_id": "v-425d0c884f9375279c5b",
+      "collection": "E25",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "morphology",
+      "question_type": "Adrenocortical Carcinoma Histopathology",
+      "tested_concept": "Adrenocortical carcinoma is a large (>6 cm), invasive, necrotic, pleomorphic malignancy with high mitotic activity, disrupted reticulin, and high Weiss score; local invasion and distant metastasis are definitive criteria for malignancy",
+      "visual_target": "Panel A low-power necrotic sheets/invasive architecture and Panel B high-power nuclear pleomorphism, hyperchromasia, and atypical mitoses",
+      "image": "assets/display/e25-b54e72d762fe624b.webp",
+      "original_image": "assets/originals/3c71168cb6cadfa4.png",
+      "zoom_image": "assets/zoom/e25-b54e72d762fe624b.webp",
+      "slide_image": "assets/display/slide-e09bc5833028a572.webp",
+      "original_filename": "Adrenocortical Carcinoma Low Power - Histology.png + Adrenocortical Carcinoma High Power - Histology.png",
+      "stem": "Low-power (Panel A) and high-power (Panel B) sections of a 9-cm hemorrhagic adrenal mass with virilization are shown. Which criteria are emphasized as definitive proof of malignancy for this neoplasm, and which adrenolytic drug is used in its systemic therapy?",
+      "options": [
+        "Local invasion and distant metastasis; mitotane",
+        "Tumor lipid content and yellow color; fludrocortisone",
+        "Contralateral cortical atrophy alone; spironolactone",
+        "Spironolactone bodies on H&E; cosyntropin"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Panels A and B show classic adrenocortical carcinoma: diffuse sheets with necrosis, marked nuclear pleomorphism, prominent nucleoli, and frequent mitoses (high Weiss score and disrupted reticulin framework). Step 2. Local invasion (vascular/capsular/adjacent organ) and distant metastasis are definitive proof of malignancy; systemic management includes the adrenolytic agent mitotane.",
+      "choice_rationales": [
+        "Correct: Local invasion and distant metastasis definitively prove adrenocortical carcinoma (supported by Weiss score/reticulin disruption), and mitotane is its classic adrenolytic therapy.",
+        "Incorrect: Bright yellow lipid-rich appearance favors benign adenoma, and fludrocortisone is mineralocorticoid replacement rather than carcinoma therapy.",
+        "Incorrect: Contralateral cortical atrophy occurs with benign cortisol-secreting adenomas and does not prove malignancy.",
+        "Incorrect: Spironolactone bodies occur in benign aldosteronomas after spironolactone exposure, and cosyntropin is a diagnostic ACTH analog."
+      ],
+      "condition_name": "Adrenocortical Carcinoma (Criteria, Weiss Score & Mitotane)",
+      "condition_overview": "Adrenocortical carcinoma is typically large, hemorrhagic/necrotic, and pleomorphic with disrupted reticulin and high Weiss score; local invasion and metastasis are definitive malignancy criteria; mitotane is used for adrenolytic therapy.",
+      "visual_clues": [
+        "Panel A shows diffuse sheets with geographic necrosis and hemorrhage",
+        "Panel B shows severe nuclear pleomorphism, hyperchromasia, and atypical mitotic figures"
+      ],
+      "citations": [
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 38
+        },
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 40
+        },
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 41
+        }
+      ],
+      "joint_panels": true
+    },
+    {
+      "question_id": "q-e25-pheochromocytoma-zellballen-genetics",
+      "source_id": "s-3059115abd2569b4cb0d",
+      "source_group_id": "g-3059115abd2569b4cb0d",
+      "variant_id": "v-3059115abd2569b4cb0d",
+      "collection": "E25",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Adrenal Medullary Tumor Histopathology",
+      "tested_concept": "Pheochromocytoma shows polygonal chromaffin cells with fine granular red-purple cytoplasm arranged in 'Zellballen' nests surrounded by S100+ sustentacular cells; 30–40% are hereditary (RET/MEN2, VHL, NF1, SDHx — superseding the classic rule of 10)",
+      "visual_target": "Zellballen nests of granular polygonal chromaffin cells bordered by sustentacular cells",
+      "image": "assets/display/e25-a72c8bfe1d13e7bd.webp",
+      "original_image": "assets/originals/a2c40b44d33d3b2d.png",
+      "zoom_image": "assets/zoom/e25-a72c8bfe1d13e7bd.webp",
+      "slide_image": "assets/display/slide-9aae60c89eab3f44.webp",
+      "original_filename": "Pheochromocytoma Cell Nests Labeled - Histology.png",
+      "stem": "Histology of an adrenal medullary tumor from a 32-year-old man with episodic headaches, diaphoresis, palpitations, and paroxysmal hypertension is shown. What updated hereditary proportion and classic proto-oncogene are emphasized for this neoplasm?",
+      "options": [
+        "30–40% hereditary; RET (MEN2A/2B), VHL, NF1, and SDHx",
+        "Fewer than 1% are hereditary; BRAF V600E exclusively",
+        "100% are hereditary; PRKAR1A exclusively",
+        "Exactly 5% are hereditary; CYP21A2 exclusively"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The micrograph demonstrates classic Zellballen (cell nests) of polygonal chromaffin cells with abundant fine granular red-purple cytoplasm, prominent nucleoli, and surrounding sustentacular cells (S100+)—diagnostic of pheochromocytoma. Step 2. Although historically taught by the 'rule of 10s' (10% bilateral, malignant, extra-adrenal, familial), modern genetics shows that 30–40% of pheochromocytomas carry germline mutations, prominently including RET (MEN2A/2B), VHL, NF1, and SDHx.",
+      "choice_rationales": [
+        "Correct: Roughly 30–40% of pheochromocytomas are hereditary (not just 10%), with RET (MEN2), VHL, NF1, and SDHx as key susceptibility genes.",
+        "Incorrect: Far more than 1% are hereditary, and BRAF V600E drives papillary thyroid carcinoma rather than pheochromocytoma.",
+        "Incorrect: Most pheochromocytomas are still sporadic (~60–70%), and PRKAR1A causes Carney complex/PPNAD.",
+        "Incorrect: CYP21A2 causes 21-hydroxylase deficiency CAH rather than pheochromocytoma."
+      ],
+      "condition_name": "Pheochromocytoma (Zellballen Histology & Hereditary Genetics)",
+      "condition_overview": "Pheochromocytoma displays Zellballen nests of chromaffin cells (chromogranin/synaptophysin+) rimmed by S100+ sustentacular cells; 30–40% are hereditary (RET, VHL, NF1, SDHx).",
+      "visual_clues": [
+        "Polygonal cells with granular red-purple cytoplasm grouped into discrete Zellballen nests",
+        "Spindled sustentacular cells hugging the periphery of each nest"
+      ],
+      "citations": [
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 44
+        },
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 45
+        }
+      ]
+    },
+    {
+      "question_id": "q-e25-neuroblastoma-homer-wright-mycn",
+      "source_id": "s-5b5a93ed552c1d91fe20",
+      "source_group_id": "g-5b5a93ed552c1d91fe20",
+      "variant_id": "v-5b5a93ed552c1d91fe20",
+      "collection": "E25",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Pediatric Adrenal Medullary Tumor",
+      "tested_concept": "Neuroblastoma is a neural-crest small round blue cell tumor of young children (<5 yr) forming Homer-Wright pseudorosettes (neuroblasts ringing pink fibrillary neuropil); MYCN amplification confers poor prognosis and urine HVA/VMA are elevated",
+      "visual_target": "Panel A sheets of small round blue cells and Panel B Homer-Wright pseudorosettes around central pink neuropil",
+      "image": "assets/display/e25-439e6898bb5d4497.webp",
+      "original_image": "assets/originals/b606229dc760decf.png",
+      "zoom_image": "assets/zoom/e25-439e6898bb5d4497.webp",
+      "slide_image": "assets/display/slide-fb932ebf908893a1.webp",
+      "original_filename": "Neuroblastoma Low Power - Histology.png + Neuroblastoma Homer-Wright Pseudorosettes - Histology.png",
+      "stem": "Histologic sections of an abdominal retroperitoneal mass crossing the midline in a 2-year-old child are shown (Panels A and B). Which histologic structure in Panel B and adverse prognostic genetic marker characterize this neoplasm?",
+      "options": [
+        "Homer-Wright pseudorosettes around neuropil; MYCN oncogene amplification",
+        "Zellballen nests with sustentacular cells; RET proto-oncogene mutation",
+        "Psammoma bodies with optically clear nuclei; BRAF V600E mutation",
+        "Call-Exner bodies with grooved nuclei; FOXL2 mutation"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Panel A shows sheets of small round blue neuroblasts, and Panel B highlights Homer-Wright pseudorosettes—rings of dark neuroblast nuclei surrounding a central core of pink fibrillary neuropil. Step 2. Neuroblastoma is the most common extracranial solid tumor of early childhood, secretes catecholamine metabolites (HVA/VMA), and carries a significantly worse prognosis when MYCN is amplified.",
+      "choice_rationales": [
+        "Correct: Neuroblastoma features small round blue cells forming Homer-Wright pseudorosettes around pink neuropil, and MYCN amplification is its classic poor-prognosis molecular marker.",
+        "Incorrect: Zellballen nests and RET mutations characterize adult/hereditary pheochromocytoma rather than pediatric neuroblastoma.",
+        "Incorrect: Psammoma bodies and BRAF V600E characterize papillary thyroid carcinoma.",
+        "Incorrect: Call-Exner bodies and FOXL2 mutations characterize ovarian granulosa cell tumors."
+      ],
+      "condition_name": "Neuroblastoma (Homer-Wright Pseudorosettes & MYCN)",
+      "condition_overview": "Pediatric neural-crest small round blue cell tumor of the adrenal medulla/sympathetic chain showing Homer-Wright pseudorosettes around neuropil, elevated HVA/VMA, and adverse prognosis with MYCN amplification.",
+      "visual_clues": [
+        "Panel A shows densely packed small round blue cells",
+        "Panel B shows neuroblast nuclei arranged radially around central pink fibrillary neuropil (Homer-Wright pseudorosettes)"
+      ],
+      "citations": [
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 48
+        },
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 49
+        }
+      ],
+      "joint_panels": true
+    },
+    {
+      "question_id": "q-e25-primary-hyperaldosteronism-arr-workup",
+      "source_group_id": "g-c2cc917d087b66adc57f",
+      "collection": "E25",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Primary Hyperaldosteronism Diagnostics",
+      "tested_concept": "Primary hyperaldosteronism has high morning aldosterone with suppressed renin (ARR > 30), confirmed by saline/salt loading, captopril, or fludrocortisone suppression; unilateral adenoma is treated with surgery whereas bilateral idiopathic hyperplasia is treated with MRAs (spironolactone/eplerenone)",
+      "stem": "A 44-year-old patient with resistant hypertension and hypokalemia has an elevated morning plasma aldosterone with suppressed plasma renin activity (aldosterone-to-renin ratio > 30). After confirmatory suppression testing establishes primary hyperaldosteronism, how does definitive therapy differ between a unilateral adenoma and bilateral idiopathic hyperplasia?",
+      "options": [
+        "Unilateral adenoma: laparoscopic adrenalectomy; bilateral hyperplasia: MR antagonist (spironolactone/eplerenone)",
+        "Unilateral adenoma: lifelong spironolactone monotherapy; bilateral hyperplasia: bilateral total adrenalectomy",
+        "Unilateral adenoma: oral hydrocortisone plus fludrocortisone; bilateral hyperplasia: mitotane infusion",
+        "Unilateral adenoma: high-dose dexamethasone suppression; bilateral hyperplasia: phenoxybenzamine"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. A morning ARR > 30 (high aldosterone, suppressed renin) screens for primary hyperaldosteronism, followed by confirmatory suppression testing (oral salt/IV saline loading, captopril, or fludrocortisone suppression) and subtype localization. Step 2. Unilateral aldosterone-producing adenomas are treated surgically (adrenalectomy), whereas bilateral idiopathic adrenal hyperplasia is managed medically with mineralocorticoid receptor antagonists (spironolactone or eplerenone).",
+      "choice_rationales": [
+        "Correct: Unilateral aldosteronoma is cured/improved by adrenalectomy, whereas bilateral idiopathic hyperplasia is managed medically with MR antagonists (spironolactone or eplerenone).",
+        "Incorrect: This reverses surgical versus medical management; bilateral adrenalectomy causes lifelong adrenal insufficiency and is avoided for idiopathic hyperplasia.",
+        "Incorrect: Hydrocortisone/fludrocortisone treats adrenal insufficiency and mitotane treats adrenocortical carcinoma.",
+        "Incorrect: High-dose dexamethasone tests Cushing syndrome and phenoxybenzamine is α-blockade for pheochromocytoma."
+      ],
+      "condition_name": "Primary Hyperaldosteronism (ARR > 30 & Subtype Management)",
+      "condition_overview": "Screen with morning aldosterone and ARR > 30; confirm with salt/saline/captopril/fludrocortisone suppression; treat unilateral adenoma with surgery and bilateral hyperplasia with MRAs.",
+      "citations": [
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 11
+        },
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 13
+        },
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "question_id": "q-e25-cushing-workup-dexamethasone-ipss",
+      "source_group_id": "g-d8de348ff0a7a5b5b2c6",
+      "collection": "E25",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Hypercortisolism Diagnostic Algorithm",
+      "tested_concept": "Cushing syndrome is screened by 24-hr urine free cortisol, late-night salivary cortisol, or 1-mg overnight low-dose dexamethasone suppression; plasma ACTH then splits ACTH-independent (low ACTH → adrenal CT) from ACTH-dependent (normal/high ACTH → pituitary MRI, high-dose dexamethasone, CRH test, or inferior petrosal sinus sampling)",
+      "stem": "A patient with confirmed endogenous Cushing syndrome has an elevated plasma ACTH, but pituitary MRI shows no definite adenoma. Which invasive diagnostic test directly distinguishes a pituitary microadenoma (Cushing disease) from an ectopic ACTH-producing tumor?",
+      "options": [
+        "Inferior petrosal sinus sampling (IPSS) measuring the central-to-peripheral ACTH gradient",
+        "Adrenal vein sampling measuring the unilateral aldosterone-to-cortisol ratio",
+        "Cosyntropin (ACTH) stimulation test measuring 60-minute serum cortisol rise",
+        "24-hour urine fractionated metanephrines and catecholamines"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Once screening confirms hypercortisolism (late-night salivary cortisol, 24-hr urine free cortisol, or 1-mg low-dose dexamethasone) and plasma ACTH is elevated (ACTH-dependent), pituitary Cushing disease must be separated from ectopic ACTH secretion. Step 2. When pituitary MRI is equivocal or negative, inferior petrosal sinus sampling (IPSS) demonstrates a high central-to-peripheral ACTH ratio in pituitary Cushing disease versus a flat gradient in ectopic ACTH.",
+      "choice_rationales": [
+        "Correct: Inferior petrosal sinus sampling (IPSS) compares pituitary venous effluent ACTH to peripheral ACTH, definitively separating pituitary Cushing disease from ectopic ACTH.",
+        "Incorrect: Adrenal vein sampling lateralizes unilateral versus bilateral aldosterone secretion in primary hyperaldosteronism, not pituitary vs. ectopic ACTH.",
+        "Incorrect: The cosyntropin stimulation test evaluates suspected adrenal insufficiency, not ACTH-dependent Cushing localization.",
+        "Incorrect: Urine fractionated metanephrines diagnose pheochromocytoma, not Cushing disease."
+      ],
+      "condition_name": "Cushing Syndrome Workup & Inferior Petrosal Sinus Sampling",
+      "condition_overview": "Screen hypercortisolism (24-hr UFC, late-night salivary cortisol, 1-mg DST) → measure ACTH → for ACTH-dependent disease with equivocal MRI, IPSS distinguishes pituitary from ectopic ACTH.",
+      "citations": [
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 17
+        },
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "question_id": "q-e25-adrenal-incidentaloma-management",
+      "source_group_id": "g-fdb125b21321b168c1ce",
+      "collection": "E25",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Adrenal Mass Triage",
+      "tested_concept": "Adrenal incidentaloma management depends on hormonal function, size (>4 cm raises concern for carcinoma), and imaging characteristics (lipid-rich benign vs suspicious); functional tumors and suspicious/large masses (>4 cm) are resected, whereas small (<4 cm) benign nonfunctional adenomas undergo imaging/hormonal follow-up",
+      "stem": "An asymptomatic 55-year-old man has an incidental 2.2-cm homogeneous, lipid-rich left adrenal mass on abdominal CT obtained for flank pain. Hormonal screening for cortisol excess, pheochromocytoma, and hyperaldosteronism is negative. What is the emphasized management approach?",
+      "options": [
+        "Conservative follow-up with repeat imaging and hormonal monitoring",
+        "Immediate open radical adrenalectomy plus adjuvant mitotane chemotherapy",
+        "Percutaneous fine-needle aspiration before ruling out pheochromocytoma",
+        "Lifelong hydrocortisone and fludrocortisone replacement therapy"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Every adrenal incidentaloma is evaluated by hormonal functionality, size (≥4 cm raises carcinoma risk), and imaging phenotype (lipid-rich vs. irregular/necrotic). Step 2. Because this lesion is small (<4 cm), radiographically benign (homogeneous, lipid-rich), and hormonally nonfunctional, surgery is unnecessary; structured imaging and hormonal follow-up is appropriate.",
+      "choice_rationales": [
+        "Correct: Small (<4 cm), homogeneous lipid-rich, nonfunctional adrenal adenomas are managed conservatively with periodic imaging and hormonal follow-up.",
+        "Incorrect: Resection and mitotane are reserved for suspected or confirmed adrenocortical carcinoma (typically large >4–6 cm, irregular, or functional/virilizing).",
+        "Incorrect: Adrenal biopsy cannot reliably separate benign adenoma from carcinoma and is dangerous if pheochromocytoma has not been excluded.",
+        "Incorrect: A small unilateral nonfunctional adenoma does not cause adrenal insufficiency requiring steroid replacement."
+      ],
+      "condition_name": "Adrenal Incidentaloma Management (Size, Function & Imaging)",
+      "condition_overview": "Evaluate every adrenal mass for hormonal secretion, size (>4 cm raises carcinoma suspicion), and benign vs. suspicious imaging features; small nonfunctional benign adenomas are followed conservatively.",
+      "citations": [
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 35
+        },
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 36
+        }
+      ]
+    },
+    {
+      "question_id": "q-e25-primary-vs-secondary-hypoadrenalism-hyponatremia",
+      "source_group_id": "g-0c631c5041290b7cc226",
+      "collection": "E25",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Adrenal Insufficiency Differential",
+      "tested_concept": "Primary adrenal insufficiency (≥90% cortex destruction) causes hyperpigmentation, hyperkalemia, salt wasting, and hyponatremia, whereas secondary/tertiary insufficiency preserves aldosterone (no hyperkalemia, no hyperpigmentation) yet STILL causes hyponatremia because low cortisol removes tonic inhibition of ADH",
+      "stem": "A patient with secondary adrenal insufficiency from a pituitary macroadenoma has normal serum potassium and no skin hyperpigmentation, yet presents with hyponatremia (Na⁺ 128 mEq/L). Why does hyponatremia occur in secondary adrenal insufficiency even though aldosterone secretion is preserved?",
+      "options": [
+        "Cortisol deficiency removes negative feedback on hypothalamic ADH (vasopressin), impairing free-water excretion",
+        "Suppressed ACTH directly destroys renal collecting duct ENaC channels, causing severe salt wasting",
+        "Excess aldosterone in secondary insufficiency forces sodium into skeletal muscle cells",
+        "High circulating POMC peptides cause osmotic dilution of plasma sodium"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. In secondary/tertiary adrenal insufficiency, zona glomerulosa remains functional under angiotensin II/K⁺ control, so aldosterone is preserved (preventing hyperkalemia and salt wasting) and ACTH is low (preventing hyperpigmentation). Step 2. However, hyponatremia occurs in both primary and secondary insufficiency because normal cortisol inhibits hypothalamic ADH release; without cortisol, unsuppressed ADH retains free water and dilutes serum Na⁺.",
+      "choice_rationales": [
+        "Correct: Loss of cortisol removes tonic inhibition of hypothalamic ADH release, leading to impaired free-water clearance and dilutional hyponatremia despite intact aldosterone.",
+        "Incorrect: Secondary insufficiency preserves aldosterone and ENaC activity, so salt wasting and hyperkalemia are absent.",
+        "Incorrect: Aldosterone stays normal (not excessive) and promotes Na⁺ retention rather than cellular Na⁺ sequestration.",
+        "Incorrect: POMC/ACTH levels are low in secondary adrenal insufficiency, not elevated."
+      ],
+      "condition_name": "Primary vs. Secondary Adrenal Insufficiency (Hyponatremia Mechanism)",
+      "condition_overview": "Primary insufficiency (>90% cortex loss): hyperpigmentation, hyperkalemia, salt wasting, hyponatremia. Secondary/tertiary: aldosterone preserved (no hyperkalemia/pigmentation), but hyponatremia still occurs via unsuppressed ADH.",
+      "citations": [
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 26
+        },
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 27
+        },
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 28
+        }
+      ]
+    },
+    {
+      "question_id": "q-e25-isolated-hypoaldosteronism-pha1-type4-rta",
+      "source_group_id": "g-83dbf95020e92ca92545",
+      "collection": "E25",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Mineralocorticoid Deficiency & Resistance",
+      "tested_concept": "Isolated aldosterone deficiency (e.g., hyporeninemic hypoaldosteronism in diabetic nephropathy) causes hyperkalemic non-anion gap metabolic acidosis (Type IV RTA), whereas pseudohypoaldosteronism type 1 results from NR3C2 (MR, PHA1A) or ENaC (PHA1B) mutations with high aldosterone and high renin",
+      "stem": "A 62-year-old man with long-standing diabetic nephropathy presents with persistent hyperkalemia (K⁺ 5.9 mEq/L), normal anion gap metabolic acidosis, normal cortisol, and low plasma renin and aldosterone. Which renal tubular disorder and mechanism explain his acid–base and electrolyte profile?",
+      "options": [
+        "Type IV renal tubular acidosis from hyporeninemic hypoaldosteronism impairing collecting duct K⁺ and H⁺ excretion",
+        "Primary hyperaldosteronism causing collecting duct H⁺-ATPase overactivity and metabolic alkalosis",
+        "Pseudohypoaldosteronism type 1B with markedly elevated renin and aldosterone from ENaC loss of function",
+        "Addison disease with pan-cortical destruction, low cortisol, and elevated ACTH"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Normal cortisol with low renin and low aldosterone identifies isolated hyporeninemic hypoaldosteronism (classically seen in diabetic nephropathy). Step 2. Reduced aldosterone signaling in the collecting duct impairs principal-cell K⁺ secretion and α-intercalated H⁺ excretion (and hyperkalemia suppresses renal ammoniagenesis), producing hyperkalemic normal-anion-gap metabolic acidosis (Type IV RTA).",
+      "choice_rationales": [
+        "Correct: Hyporeninemic hypoaldosteronism reduces collecting duct K⁺ and H⁺ excretion (with hyperkalemia suppressing NH₄⁺ synthesis), producing Type IV RTA.",
+        "Incorrect: Primary hyperaldosteronism causes hypokalemia and metabolic alkalosis with high aldosterone, the opposite of this patient's labs.",
+        "Incorrect: PHA1A (NR3C2/MR) and PHA1B (ENaC) are congenital mineralocorticoid resistance syndromes presenting in infancy with markedly elevated—not low—renin and aldosterone.",
+        "Incorrect: Addison disease involves cortisol deficiency and elevated ACTH/renin, whereas this patient has normal cortisol and low renin."
+      ],
+      "condition_name": "Type IV RTA & Pseudohypoaldosteronism (PHA1A / PHA1B)",
+      "condition_overview": "Hyporeninemic hypoaldosteronism (low renin, low aldosterone, normal cortisol) causes Type IV RTA (hyperkalemia + non-anion gap metabolic acidosis). PHA1A (NR3C2/MR) and PHA1B (ENaC) cause resistance with high renin and aldosterone.",
+      "citations": [
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 30
+        },
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 31
+        }
+      ]
+    },
+    {
+      "question_id": "q-e25-adrenal-metastasis-primaries",
+      "source_group_id": "g-35b54575bc9d8331e6c5",
+      "collection": "E25",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Metastatic Adrenal Disease",
+      "tested_concept": "Because of its rich vascularity, the adrenal gland is a frequent site of metastasis (most commonly from lung, breast, kidney, melanoma, and GI primaries); metastases are often bilateral and must be distinguished from primary adrenal tumors",
+      "stem": "A 67-year-old smoker with a newly diagnosed pulmonary mass undergoes staging CT, which reveals bilateral heterogeneous 3.5-cm adrenal masses. Why is the adrenal gland such a frequent site of hematogenous metastasis, and which primary malignancies most commonly spread there?",
+      "options": [
+        "Rich sinusoidal vascularity; lung, breast, renal cell carcinoma, melanoma, and GI primaries",
+        "Direct lymphatic drainage from the thyroid; papillary thyroid and parathyroid carcinomas",
+        "Low blood flow trapping tumor emboli; primary pituitary microadenomas exclusively",
+        "High local epinephrine concentration attracting tumors; benign adrenal lipomas"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The adrenal glands receive one of the richest blood supplies per gram of tissue in the body, making them a common site for hematogenous metastases (often bilateral). Step 2. The most common primary tumors metastasizing to the adrenal glands are lung cancer, breast cancer, renal cell carcinoma, melanoma, and gastrointestinal malignancies.",
+      "choice_rationales": [
+        "Correct: Rich adrenal vascularity predisposes to frequent (often bilateral) metastases, most commonly from lung, breast, kidney, melanoma, and GI primaries.",
+        "Incorrect: Metastatic spread to the adrenals is predominantly hematogenous from lung/breast/kidney/melanoma rather than thyroid/parathyroid lymphatics.",
+        "Incorrect: The adrenal gland has exceptionally high—not low—vascular perfusion, and pituitary microadenomas do not metastasize to the adrenals.",
+        "Incorrect: Metastases reflect hematogenous seeding from common visceral carcinomas rather than epinephrine chemotaxis or benign lipomas."
+      ],
+      "condition_name": "Adrenal Metastases",
+      "condition_overview": "Rich adrenal vascularity makes the adrenal a common site for (often bilateral) hematogenous metastases, most frequently from lung, breast, kidney, melanoma, and GI primaries.",
+      "citations": [
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 42
+        }
+      ]
+    },
+    {
+      "question_id": "q-e25-pheochromocytoma-biochem-preop-blockade",
+      "source_group_id": "g-c6fcfc606c4b2f446fed",
+      "collection": "E25",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Pheochromocytoma Workup & Preoperative Care",
+      "tested_concept": "Pheochromocytoma is diagnosed biochemically by elevated plasma free or 24-hr urine fractionated metanephrines; preoperative preparation requires α-adrenergic blockade (e.g., phenoxybenzamine) BEFORE β-blockade to prevent unopposed α₁-mediated hypertensive crisis",
+      "stem": "A patient with paroxysmal hypertension, headaches, and diaphoresis has markedly elevated plasma free metanephrines and a 4-cm right adrenal mass on CT. Why must α-adrenergic blockade be initiated before starting a β-blocker prior to surgical resection?",
+      "options": [
+        "Blocking β₂ vasodilation first leaves unopposed α₁ vasoconstriction and hypertensive crisis",
+        "Starting a β-blocker first stimulates pituitary ACTH release and triggers acute adrenal hemorrhage",
+        "α-Blockers directly shrink the tumor by inhibiting tyrosine hydroxylase before surgery",
+        "β-Blockers rapidly deplete aldosterone and cause life-threatening hyperkalemic cardiac arrest"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Plasma free or 24-hour urine fractionated metanephrines are the diagnostic biochemical tests of choice for pheochromocytoma. Step 2. Before surgery, α-adrenergic blockade (such as phenoxybenzamine) must precede β-adrenergic blockade; giving a β-blocker alone eliminates β₂-mediated peripheral vasodilation while leaving α₁-mediated vasoconstriction unopposed, precipitating dangerous hypertensive crisis.",
+      "choice_rationales": [
+        "Correct: Initiating β-blockade without prior α-blockade blocks β₂ vasodilation and leaves catecholamine-driven α₁ vasoconstriction unopposed, precipitating hypertensive crisis.",
+        "Incorrect: β-Blockade does not trigger ACTH-mediated adrenal hemorrhage; the hazard is unopposed peripheral α₁ vasoconstriction.",
+        "Incorrect: Phenoxybenzamine blocks vascular α receptors rather than shrinking the tumor or inhibiting tyrosine hydroxylase (metyrosine inhibits tyrosine hydroxylase).",
+        "Incorrect: The acute surgical hazard of premature β-blockade in pheochromocytoma is unopposed α₁ vasoconstriction, not hyperkalemic arrest."
+      ],
+      "condition_name": "Pheochromocytoma Biochemical Diagnosis & α-Before-β Blockade",
+      "condition_overview": "Diagnose pheochromocytoma with plasma free or 24-hr urine fractionated metanephrines. Always start α-blockade before β-blockade preoperatively to prevent unopposed α₁ hypertensive crisis.",
+      "citations": [
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 46
+        },
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 47
+        }
+      ]
     }
   ],
   "cases": [],

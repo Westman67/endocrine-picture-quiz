@@ -13,8 +13,8 @@ export const BANKS = Object.fromEntries(BANK_OPTIONS.map(({ id, label, href }) =
     brand: `${label.toUpperCase()} PICTURE QUIZ`,
     eyebrow: `Endocrine · ${label}`,
     description: id === 'physiology'
-        ? 'Practice E1–E4, E7–E10, E13, E14, E16, E20, E22–E24 lectures plus EX RxBricks (EX.1–EX.5, EX.7, EX.11) covering embryology, histology, hormone physiology, receptor signaling, hypothalamic-pituitary axes, posterior pituitary water balance, thyroid physiology, PTH/calcium/vitamin D/CaSR/FHH, appetite & body weight control, GH/prolactin, energy homeostasis & integration of metabolism, adrenal gland physiology, E9 mini-case review, and E13 Quiz 1 review.'
-        : 'Practice E5 pituitary pathology, E12 non-neoplastic thyroid pathology, E17 parathyroid pathology & MEN syndromes, E18 thyroid neoplasms & molecular genetics, E23, and Dr. Lento review (EL) plus EX RxBricks (EX.4–EX.6, EX.8, EX.9, EX.12).',
+        ? 'Practice E1–E4, E7–E10, E13, E14, E16, E20–E24, E28, and E31 lectures plus EX RxBricks (EX.1–EX.5, EX.7, EX.11) covering embryology, histology, hormone physiology, receptor signaling, hypothalamic-pituitary axes, posterior pituitary water balance, thyroid physiology, PTH/calcium/vitamin D/CaSR/FHH, appetite & body weight control, GH/prolactin, energy homeostasis & integration of metabolism, adrenal gland physiology, endocrine pancreas physiology, clinical diabetes, E9 mini-case review, and E13 Quiz 1 review.'
+        : 'Practice E5 pituitary pathology, E12 non-neoplastic thyroid pathology, E17 parathyroid pathology & MEN syndromes, E18 thyroid neoplasms & molecular genetics, E23, E25 adrenal pathology, and Dr. Lento review (EL) plus EX RxBricks (EX.4–EX.6, EX.8, EX.9, EX.12).',
     footer: `Endocrine · ${label} · Local picture quiz`,
     homeUrl: href,
 }]));
@@ -28,7 +28,7 @@ export const CLINICAL_CASES = {
     title: 'Endocrine · Clinical Cases',
     brand: 'CLINICAL CASES',
     eyebrow: 'Endocrine · Clinical Cases',
-    description: 'Practice linked multi-question clinical cases covering E11 pituitary diseases (Sheehan syndrome, nonfunctioning macroadenoma & post-op AVP-D, prolactinoma, acromegaly), cross-lecture Quiz 2 cases on Graves thyroid storm (E10/E12/E15) and hypercalcemia/metabolic bone therapy (E14/E16/E17/E19), and Post Quiz E24 adrenal cases (Patient A Addison disease & Patient C Cushing syndrome).',
+    description: 'Practice linked multi-question clinical cases covering E11 pituitary diseases (Sheehan syndrome, nonfunctioning macroadenoma & post-op AVP-D, prolactinoma, acromegaly), cross-lecture Quiz 2 cases on Graves thyroid storm (E10/E12/E15) and hypercalcemia/metabolic bone therapy (E14/E16/E17/E19), E23 hypocalcemia lab differential, Post Quiz E24 adrenal cases (Addison disease & Cushing syndrome), and Post Quiz E30 adrenal disorder cases (primary aldosteronism & pheochromocytoma).',
     footer: 'Endocrine · Clinical Cases',
     homeUrl: '?bank=clinical-cases',
 };
@@ -42,7 +42,7 @@ export const PHARMACOLOGY = {
     title: 'Endocrine · Pharmacology Quiz',
     brand: 'PHARMACOLOGY QUIZ',
     eyebrow: 'Endocrine · Pharmacology',
-    description: 'Practice E6 pituitary pharmacology, E15 thyroid pharmacology, and E19 metabolic bone disease pharmacology (bisphosphonates, denosumab, estrogens, raloxifene, calcitonin, teriparatide/abaloparatide, romosozumab, Paget disease) and E23 plus EX RxBricks (EX.4, EX.5, EX.10).',
+    description: 'Practice E6 pituitary pharmacology, E15 thyroid pharmacology, E19 metabolic bone disease pharmacology, E23, E27 corticosteroids & medical treatment of hypercortisolism, and E29 medical treatment of diabetes plus EX RxBricks (EX.4, EX.5, EX.10).',
     footer: 'Endocrine · Pharmacology · Local quiz',
     homeUrl: '?bank=pharmacology',
 };

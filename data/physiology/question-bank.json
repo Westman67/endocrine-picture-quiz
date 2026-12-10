@@ -16436,6 +16436,878 @@
           "page": 58
         }
       ]
+    },
+    {
+      "question_id": "q-e28-islet-histology-panels-central-peripheral",
+      "source_id": "s-0ebdd43632fb4118496b",
+      "source_group_id": "g-0ebdd43632fb4118496b",
+      "variant_id": "v-0ebdd43632fb4118496b",
+      "collection": "E28",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "joint_panels": true,
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "stain",
+      "question_type": "Pancreatic Islet Histology & IHC",
+      "tested_concept": "Pancreatic islets contain β cells (insulin, central in rodents), α cells (glucagon, peripheral in rodents), δ cells (somatostatin — local paracrine inhibitor of both insulin and glucagon), and PP cells",
+      "visual_target": "Panel A H&E pale islet, Panel B central β-cell immunostain, Panel C peripheral α-cell immunostain, Panel D combined islet panels",
+      "image": "assets/display/e28-2181b76049aa0d92.webp",
+      "original_image": "assets/originals/8cc0185f6b94f139.png",
+      "zoom_image": "assets/zoom/e28-2181b76049aa0d92.webp",
+      "slide_image": "assets/display/slide-41506fd1c26b0500.webp",
+      "original_filename": "Pancreatic Islet HE - Histology.png + Pancreatic Islet Immunostain Central Cells - Histology.png + Pancreatic Islet Immunostain Peripheral Cells - Histology.png + Pancreatic Islet Panels - Histology.png",
+      "stem": "H&E and immunohistochemical stains of pancreatic islets are shown (Panels A–D). Which islet hormone is secreted by the δ (delta) cells alongside the central (Panel B) and peripheral (Panel C) populations, and what is its emphasized local pancreatic role?",
+      "options": [
+        "Somatostatin; acts locally as a paracrine inhibitor of both insulin and glucagon secretion",
+        "Pancreatic polypeptide; acts locally as the primary stimulator of hepatic ketogenesis",
+        "Glucagon; acts locally to suppress hepatic gluconeogenesis after a high-carbohydrate meal",
+        "Amylin; acts locally to destroy surrounding exocrine acinar cells during fasting"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Panel A shows a pale endocrine islet embedded in darker exocrine acini, while Panels B and C localize insulin-producing β cells and glucagon-producing α cells (classic core-mantle layout in rodents). Step 2. Islet δ cells secrete somatostatin, which is emphasized as a potent local paracrine inhibitor suppressing both insulin and glucagon release.",
+      "choice_rationales": [
+        "Correct: Islet δ cells secrete somatostatin, which acts locally via paracrine signaling to inhibit both β-cell insulin and α-cell glucagon secretion.",
+        "Incorrect: Pancreatic polypeptide comes from PP (F) cells rather than δ cells and does not drive hepatic ketogenesis.",
+        "Incorrect: Glucagon is secreted by α cells (Panel C) and stimulates—not suppresses—hepatic gluconeogenesis during fasting.",
+        "Incorrect: Amylin is co-secreted with insulin by β cells rather than δ cells and does not destroy exocrine acini."
+      ],
+      "condition_name": "Pancreatic Islet Cell Types & Paracrine Somatostatin",
+      "condition_overview": "Pancreatic islets contain β cells (insulin), α cells (glucagon), δ cells (somatostatin — local inhibitor of islet hormone release), and PP cells embedded in exocrine acini.",
+      "visual_clues": [
+        "Panel A shows a pale rounded endocrine islet ringed by darker exocrine pancreatic acini",
+        "Panel B highlights predominant central β cells; Panel C highlights peripheral α cells"
+      ],
+      "citations": [
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 4
+        },
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 40
+        }
+      ]
+    },
+    {
+      "question_id": "q-e28-human-islet-immunofluorescence-paracrine",
+      "source_id": "s-35162a02b568409b3a01",
+      "source_group_id": "g-35162a02b568409b3a01",
+      "variant_id": "v-35162a02b568409b3a01",
+      "collection": "E28",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Human Pancreatic Islet Architecture",
+      "tested_concept": "Unlike rodent islets (central β core, peripheral α mantle), human islets have interspersed α and β cells that facilitate intimate paracrine crosstalk—allowing insulin to tonically restrain α-cell glucagon secretion",
+      "visual_target": "Interspersed green/red α and β cells across a human pancreatic islet on immunofluorescence",
+      "image": "assets/display/e28-72f01a55cf044b20.webp",
+      "original_image": "assets/originals/7575a12ed3115675.png",
+      "zoom_image": "assets/zoom/e28-72f01a55cf044b20.webp",
+      "slide_image": "assets/display/slide-41506fd1c26b0500.webp",
+      "original_filename": "Human Pancreatic Islet - Immunofluorescence.png",
+      "stem": "An immunofluorescence micrograph of a human pancreatic islet is shown. What functional advantage is emphasized for this interspersed arrangement of α and β cells compared with the segregated core–mantle layout of rodent islets?",
+      "options": [
+        "Intimate paracrine crosstalk allowing local β-cell insulin to restrain α-cell glucagon release",
+        "Complete physical isolation preventing insulin from ever contacting neighboring α cells",
+        "Direct secretion of insulin into the pancreatic duct rather than into portal capillaries",
+        "Elimination of δ-cell somatostatin signaling within human endocrine islets"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Human pancreatic islets intersperse α and β cells throughout the islet rather than segregating β cells strictly in the core as in rodents. Step 2. This intermingled architecture promotes close paracrine crosstalk so high local insulin concentrations directly restrain α-cell glucagon secretion—a brake that is lost when β cells fail in diabetes.",
+      "choice_rationales": [
+        "Correct: Interspersed human α and β cells facilitate tight paracrine crosstalk so β-cell insulin directly inhibits neighboring α-cell glucagon secretion.",
+        "Incorrect: Intermingling maximizes—rather than prevents—paracrine contact between α and β cells.",
+        "Incorrect: Islet hormones are secreted into fenestrated capillaries draining into the hepatic portal vein, not the exocrine pancreatic duct.",
+        "Incorrect: Human islets retain δ-cell somatostatin paracrine inhibition alongside α/β crosstalk."
+      ],
+      "condition_name": "Human Islet Interspersed Architecture & Paracrine Crosstalk",
+      "condition_overview": "Human islets intersperse α and β cells throughout the islet, enabling intimate paracrine crosstalk (notably insulin inhibition of glucagon secretion).",
+      "visual_clues": [
+        "Fluorescent α and β cells are intermingled throughout the islet rather than segregated into a pure core and rim"
+      ],
+      "citations": [
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 4
+        },
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 20
+        }
+      ]
+    },
+    {
+      "question_id": "q-e28-cpeptide-cosecretion-portal-extraction",
+      "source_group_id": "g-8023fb01c037bea60353",
+      "collection": "E28",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Insulin Synthesis & C-Peptide Kinetics",
+      "tested_concept": "Proinsulin is cleaved in secretory granules into equimolar insulin and C-peptide; because C-peptide escapes first-pass hepatic extraction and has a longer plasma half-life than insulin, serum C-peptide is the preferred index of endogenous β-cell insulin secretion",
+      "stem": "A patient presents with recurrent symptomatic hypoglycemia and markedly elevated serum insulin, but serum C-peptide is undetectable. Why is C-peptide emphasized as a superior index of endogenous β-cell insulin secretion compared with peripheral insulin alone?",
+      "options": [
+        "Equimolar co-secretion with insulin, negligible hepatic first-pass clearance, and longer half-life",
+        "C-peptide is produced by hepatocytes only when exogenous pharmaceutical insulin is injected",
+        "C-peptide has a shorter half-life than insulin and is 95% cleared on its first pass through the liver",
+        "C-peptide is the biologically active A-chain required for insulin receptor tyrosine kinase activation"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Preproinsulin (ER) → proinsulin (Golgi) → mature insulin (A and B chains linked by disulfide bridges) plus C-peptide in secretory granules, which are co-secreted equimolarly into the portal vein. Step 2. Because the liver extracts ~50% of portal insulin on first pass whereas C-peptide has minimal hepatic extraction and a longer half-life—and pharmaceutical insulin lacks C-peptide—undetectable C-peptide with high insulin indicates exogenous insulin administration.",
+      "choice_rationales": [
+        "Correct: Endogenous β-cell secretion releases equimolar insulin and C-peptide; C-peptide avoids hepatic first-pass clearance and has a longer half-life, making it the gold-standard marker of endogenous insulin production.",
+        "Incorrect: C-peptide is cleaved from proinsulin inside pancreatic β cells, not produced by hepatocytes from exogenous insulin.",
+        "Incorrect: Insulin—not C-peptide—undergoes major first-pass hepatic extraction and has a shorter plasma half-life.",
+        "Incorrect: C-peptide is the connecting peptide cleaved out during maturation and does not activate the insulin receptor."
+      ],
+      "condition_name": "Proinsulin Processing, C-Peptide & Portal Extraction",
+      "condition_overview": "Insulin and C-peptide are co-secreted equimolarly; C-peptide escapes first-pass hepatic extraction and has a longer half-life, serving as the index of endogenous β-cell secretion.",
+      "citations": [
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 6
+        },
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "question_id": "q-e28-beta-cell-gsis-katp-sulfonylurea",
+      "source_group_id": "g-a22f50f5bed7317675ed",
+      "collection": "E28",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Glucose-Stimulated Insulin Secretion",
+      "tested_concept": "Glucose is the primary regulator of insulin secretion: GLUT2 uptake → glucokinase (glucose sensor) → ↑ ATP/ADP → closure of K_ATP channels → membrane depolarization → voltage-gated Ca²⁺ influx → insulin exocytosis; sulfonylureas close K_ATP channels directly",
+      "stem": "In pancreatic β cells, rising postprandial blood glucose enters via GLUT2 and is phosphorylated by glucokinase. Which intracellular sequence directly triggers insulin granule exocytosis, and where do sulfonylureas act along this pathway?",
+      "options": [
+        "Rising ATP/ADP closes K_ATP channels → depolarization → voltage-gated Ca²⁺ influx; sulfonylureas bind and close K_ATP directly",
+        "Falling ATP/ADP opens K_ATP channels → hyperpolarization → Ca²⁺ efflux; sulfonylureas activate GLUT2",
+        "Glucokinase activates nuclear receptors → gene transcription → slow release; sulfonylureas inhibit glucokinase",
+        "Rising cAMP closes Ca²⁺ channels → membrane hyperpolarization; sulfonylureas block GLP-1 receptors"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Glucose enters β cells via insulin-independent GLUT2 and is phosphorylated by glucokinase (the β-cell glucose sensor); oxidative metabolism raises the ATP/ADP ratio, closing ATP-sensitive K⁺ (K_ATP) channels. Step 2. K_ATP closure depolarizes the β-cell membrane, opening voltage-gated Ca²⁺ channels so Ca²⁺ influx triggers insulin exocytosis; sulfonylureas bind the SUR1 subunit of K_ATP channels to close them directly even at low glucose.",
+      "choice_rationales": [
+        "Correct: High ATP/ADP closes K_ATP channels, depolarizing the membrane and opening voltage-gated Ca²⁺ channels for exocytosis; sulfonylureas directly close K_ATP channels.",
+        "Incorrect: Opening K_ATP channels hyperpolarizes β cells and inhibits (not triggers) insulin release.",
+        "Incorrect: Acute glucose-stimulated insulin secretion is rapid Ca²⁺-triggered exocytosis of stored granules, not slow nuclear transcription.",
+        "Incorrect: cAMP (via incretins) potentiates Ca²⁺-triggered exocytosis rather than closing Ca²⁺ channels."
+      ],
+      "condition_name": "β-Cell GSIS Cascade & K_ATP Channel",
+      "condition_overview": "GLUT2 → glucokinase → ↑ ATP/ADP → K_ATP closure → depolarization → voltage-gated Ca²⁺ influx → insulin exocytosis (normal fasting glucose sits on the steep portion of the 50–300 mg/dL response curve).",
+      "citations": [
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "question_id": "q-e28-incretin-autonomic-insulin-control",
+      "source_group_id": "g-08d1020e2654f517f0f6",
+      "collection": "E28",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Incretin & Autonomic Control of Insulin",
+      "tested_concept": "Meal-associated stimulators (oral glucose → gut GLP-1/GIP via cAMP/PKA, glucose-dependent; parasympathetic M₃ vagal stimulation; amino acids) amplify insulin release, whereas sympathetic α₂-adrenergic signaling inhibits insulin secretion during stress/exercise",
+      "stem": "During an acute fight-or-flight sympathetic surge, plasma epinephrine rises sharply while blood glucose climbs. Why does endogenous catecholamine release suppress—rather than stimulate—pancreatic β-cell insulin secretion?",
+      "options": [
+        "Sympathetic α₂-adrenergic activation on β cells inhibits insulin release (dominating β₂)",
+        "Sympathetic M₃ muscarinic activation destroys β-cell K_ATP channels during stress",
+        "Epinephrine activates DPP-4 to immediately degrade all circulating insulin in the portal vein",
+        "Sympathetic stimulation raises GLP-1 secretion tenfold, shutting down β-cell glucokinase"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Meal-associated signals (glucose, amino acids, GLP-1/GIP incretins, and parasympathetic vagal M₃ signaling) stimulate insulin release to store nutrients. Step 2. By contrast, during stress or exercise, sympathetic α₂-adrenergic signaling on β cells inhibits insulin secretion (predominating over pharmacologic β₂ stimulation) so blood glucose remains available for brain and working muscle.",
+      "choice_rationales": [
+        "Correct: Sympathetic α₂-adrenergic signaling inhibits β-cell insulin release during stress and exercise, preserving blood glucose for working tissues.",
+        "Incorrect: M₃ muscarinic receptors are parasympathetic (vagal) and stimulate—rather than inhibit—insulin secretion during meals.",
+        "Incorrect: DPP-4 degrades gut incretins (GLP-1/GIP), not insulin itself.",
+        "Incorrect: GLP-1 potentiates (not inhibits) glucose-dependent insulin secretion."
+      ],
+      "condition_name": "Incretin & Autonomic Regulation of Insulin Secretion",
+      "condition_overview": "Stimulators: glucose (primary), amino acids, GLP-1/GIP (glucose-dependent cAMP/PKA; degraded by DPP-4), parasympathetic M₃. Inhibitor: sympathetic α₂-adrenergic signaling.",
+      "citations": [
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 9
+        },
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 11
+        },
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "question_id": "q-e28-insulin-anabolic-ketogenesis-brake",
+      "source_group_id": "g-6d02c024d6a042ea4193",
+      "collection": "E28",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Insulin Metabolic Actions & Ketoacidosis",
+      "tested_concept": "Insulin is an anabolic stimulator and catabolic inhibitor: it inhibits adipose hormone-sensitive lipase (HSL) and hepatic ketogenesis (loss of insulin removes this brake, driving diabetic ketoacidosis), recruits GLUT4 in muscle/fat, and drives cellular K⁺ and PO₄³⁻ uptake",
+      "stem": "Why does absolute insulin deficiency in untreated type 1 diabetes rapidly precipitate diabetic ketoacidosis (DKA) alongside hyperkalemia, even when extracellular glucose is markedly elevated?",
+      "options": [
+        "Unopposed adipose HSL lipolysis, hepatic ketogenesis, and impaired cellular K⁺ uptake",
+        "Loss of insulin blocks hepatic GLUT2 entry, forcing adipocytes to synthesize ketones directly from glycerol",
+        "Excess insulin-dependent GLUT4 translocation depletes serum ketones and traps potassium inside hepatocytes",
+        "High plasma glucose directly stimulates pancreatic δ cells to convert free fatty acids into β-hydroxybutyrate"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Insulin powerfully inhibits adipose hormone-sensitive lipase (HSL) and hepatic ketogenesis while promoting storage (glycogen, triglyceride, protein) and driving K⁺ and PO₄³⁻ into cells via Na⁺/K⁺-ATPase. Step 2. When insulin is absent, unrestrained lipolysis floods the liver with free fatty acids under a high glucagon-to-insulin ratio, driving runaway hepatic ketogenesis (DKA), while loss of insulin-mediated K⁺ uptake (plus acidosis) elevates serum K⁺.",
+      "choice_rationales": [
+        "Correct: Without insulin to inhibit adipose HSL and hepatic ketogenesis (and promote cellular K⁺ uptake), free fatty acid mobilization fuels hepatic DKA alongside extracellular K⁺ shift.",
+        "Incorrect: Hepatic GLUT2 is insulin-independent, and ketone bodies are synthesized in the liver (not adipocytes) from fatty acid β-oxidation.",
+        "Incorrect: Insulin deficiency reduces—not increases—GLUT4 translocation and produces ketoacidosis rather than depleting ketones.",
+        "Incorrect: δ cells secrete somatostatin and do not synthesize ketone bodies."
+      ],
+      "condition_name": "Insulin Suppression of Lipolysis/Ketogenesis & K⁺ Shift",
+      "condition_overview": "Insulin inhibits HSL and hepatic ketogenesis (loss causes DKA), recruits muscle/adipose GLUT4 (hepatic GLUT2 is insulin-independent), and drives K⁺ and PO₄³⁻ uptake into cells.",
+      "citations": [
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 19
+        },
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 23
+        },
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "question_id": "q-e28-insulin-receptor-rtk-spare-resistance",
+      "source_group_id": "g-268441ad8efb62e5eaee",
+      "collection": "E28",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Insulin Receptor Signaling & Resistance",
+      "tested_concept": "The insulin receptor is a preformed α₂β₂ receptor tyrosine kinase (RTK) that autophosphorylates β subunits and phosphorylates IRS proteins to trigger PI3K/Akt (GLUT4/metabolic) and MAPK (growth) cascades; tissues possess spare receptors, and obesity/T2DM involves downregulation and post-receptor resistance",
+      "stem": "Insulin binds a preformed heterotetrameric (α₂β₂) plasma-membrane receptor. What immediate enzymatic event initiates intracellular metabolic signaling, and why can maximal insulin action still occur when only a small fraction of receptors are occupied?",
+      "options": [
+        "Intrinsic β-subunit tyrosine kinase autophosphorylation and IRS phosphorylation; target tissues express abundant spare receptors",
+        "Gs-coupled adenylyl cyclase activation raising intracellular cAMP; target tissues lack receptor downregulation",
+        "Nuclear translocation of the α₂β₂ receptor complex to bind DNA; target tissues require 100% occupancy",
+        "Direct opening of plasma-membrane Ca²⁺ channels; target tissues convert insulin into IGF-1"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Insulin binding to extracellular α subunits activates intrinsic tyrosine kinase domains on the intracellular β subunits, causing autophosphorylation and recruitment/phosphorylation of insulin receptor substrates (IRS) → PI3K/Akt (metabolic/GLUT4) and MAPK (mitogenic). Step 2. Target tissues carry abundant spare receptors, so maximal response occurs at low fractional occupancy; type 2 diabetes reflects both receptor downregulation and post-receptor signaling defects.",
+      "choice_rationales": [
+        "Correct: The α₂β₂ insulin receptor is a tyrosine kinase that autophosphorylates and phosphorylates IRS proteins, and spare receptors allow maximal response well below 100% occupancy.",
+        "Incorrect: The insulin receptor is a receptor tyrosine kinase (not a Gs-coupled GPCR), and insulin actually opposes cAMP-driven catabolic pathways.",
+        "Incorrect: Insulin acts at the plasma membrane rather than translocating its α₂β₂ receptor into the nucleus.",
+        "Incorrect: Insulin does not signal by opening Ca²⁺ channels or converting into IGF-1."
+      ],
+      "condition_name": "Insulin Receptor Tyrosine Kinase & Spare Receptors",
+      "condition_overview": "Preformed α₂β₂ RTK → β-subunit autophosphorylation → IRS → PI3K/Akt (metabolic/GLUT4) and MAPK (growth). Abundant spare receptors; T2DM involves downregulation and post-receptor resistance.",
+      "citations": [
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 24
+        }
+      ]
+    },
+    {
+      "question_id": "q-e28-glucagon-hepatic-insulin-glucagon-ratio",
+      "source_group_id": "g-03c9748d4f9955353ea0",
+      "collection": "E28",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Glucagon & Hepatic Insulin-to-Glucagon Ratio",
+      "tested_concept": "Glucagon acts primarily on the liver via Gs–cAMP–PKA to raise blood glucose (glycogenolysis, gluconeogenesis, lowering fructose-2,6-bisphosphate, ketogenesis); the hepatic insulin-to-glucagon ratio determines fed vs fasting fuel flux; fatty acids cannot become net glucose yet spare glucose for obligate users",
+      "stem": "During a 24-hour fast, portal blood shows a low insulin-to-glucagon ratio. How does hepatic glucagon signaling (via cAMP/PKA) shift glucose metabolism, and why can mobilized fatty acids spare glucose without directly becoming new net glucose?",
+      "options": [
+        "Lowers F-2,6-BP to drive gluconeogenesis/glycogenolysis; β-oxidation acetyl-CoA fuels ketogenesis, not glucose",
+        "Raises fructose-2,6-bisphosphate to accelerate glycolysis; acetyl-CoA is converted directly into glucose via muscle glucose-6-phosphatase",
+        "Activates hepatic GLUT4 translocation to store glycogen; fatty acids inhibit hepatic ketogenesis completely",
+        "Suppresses hepatic PEPCK and glycogen phosphorylase; fatty acids enter the brain directly as its primary fuel"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The hepatic insulin-to-glucagon ratio governs whether the liver stores or exports fuel: glucagon signals via Gs–cAMP–PKA to activate glycogenolysis, lower fructose-2,6-bisphosphate (shifting flux from glycolysis to gluconeogenesis), and promote ketogenesis. Step 2. Fatty acid β-oxidation yields acetyl-CoA (which cannot be converted to net glucose in humans because pyruvate dehydrogenase is irreversible), yet fatty acids and ketones fuel muscle/organs and spare glucose for obligate glucose users (RBCs, brain).",
+      "choice_rationales": [
+        "Correct: Glucagon/cAMP lowers fructose-2,6-bisphosphate to drive gluconeogenesis and glycogenolysis, while fatty acid β-oxidation spares glucose (generating ATP and ketones) despite acetyl-CoA being unable to form net glucose.",
+        "Incorrect: Raising fructose-2,6-bisphosphate stimulates glycolysis (an insulin effect), and skeletal muscle lacks glucose-6-phosphatase.",
+        "Incorrect: Liver uses insulin-independent GLUT2 (not GLUT4), and fasting promotes—not inhibits—ketogenesis.",
+        "Incorrect: Glucagon induces (not suppresses) gluconeogenic enzymes and glycogen phosphorylase, and long-chain fatty acids do not cross the blood–brain barrier well (ketones do)."
+      ],
+      "condition_name": "Glucagon cAMP Signaling & Hepatic Insulin-to-Glucagon Ratio",
+      "condition_overview": "Glucagon raises blood glucose via hepatic cAMP/PKA (glycogenolysis, gluconeogenesis, ↓ F-2,6-BP, ketogenesis). The insulin/glucagon ratio sets hepatic flux; fatty acids spare glucose without forming net glucose.",
+      "citations": [
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 31
+        },
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 33
+        },
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 34
+        }
+      ]
+    },
+    {
+      "question_id": "q-e28-muscle-glycogen-vs-liver-obligate-glucose",
+      "source_group_id": "g-4e1b523c0920abfa7502",
+      "collection": "E28",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Organ Fuel Stores & Obligate Glucose Users",
+      "tested_concept": "Skeletal muscle stores more total glycogen than the liver, yet muscle glycogen cannot directly release free glucose into blood because skeletal muscle lacks glucose-6-phosphatase; obligate glucose users (RBCs, renal medulla) depend on hepatic glucose export",
+      "stem": "Although total skeletal muscle glycogen exceeds hepatic glycogen reserves by weight, why can skeletal muscle glycogen only fuel local myocyte contraction rather than directly releasing free glucose into the bloodstream during fasting?",
+      "options": [
+        "Skeletal muscle lacks glucose-6-phosphatase, trapping glucose-6-phosphate inside myocytes",
+        "Skeletal muscle lacks GLUT4 transporters needed to export free glucose across the sarcolemma",
+        "Skeletal muscle glycogen is stored inside mitochondria that cannot communicate with blood",
+        "Glucagon receptors on skeletal muscle permanently block muscle glycogenolysis during fasting"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Glycogenolysis yields glucose-1-phosphate → glucose-6-phosphate, which is phosphorylated and cannot cross cell membranes without dephosphorylation. Step 2. Unlike liver (and kidney), skeletal muscle lacks glucose-6-phosphatase, so muscle glycogen supplies local glycolysis (and indirectly exports lactate via the Cori cycle) rather than directly releasing free glucose to blood.",
+      "choice_rationales": [
+        "Correct: Skeletal muscle lacks glucose-6-phosphatase, so glucose-6-phosphate derived from muscle glycogen cannot be dephosphorylated for export into blood.",
+        "Incorrect: Skeletal muscle expresses abundant GLUT4 for glucose uptake (stimulated by insulin or contraction), but lack of glucose-6-phosphatase—not GLUT4—prevents free glucose export.",
+        "Incorrect: Glycogen is stored in the cytoplasm (cytosol), not inside mitochondria.",
+        "Incorrect: Skeletal muscle lacks glucagon receptors (epinephrine drives muscle glycogenolysis), and the enzyme barrier is absence of glucose-6-phosphatase."
+      ],
+      "condition_name": "Muscle vs. Liver Glycogen & Glucose-6-Phosphatase",
+      "condition_overview": "Muscle lacks glucose-6-phosphatase and cannot export free glucose from glycogen directly into blood, leaving hepatic glycogenolysis/gluconeogenesis to sustain blood glucose for obligate glucose users (RBCs, brain).",
+      "citations": [
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 2
+        },
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "question_id": "q-e28-exercise-sprint-vs-marathon-hormones",
+      "source_group_id": "g-b1360e0792911b75e243",
+      "collection": "E28",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Endocrine Control During Exercise",
+      "tested_concept": "During moderate aerobic exercise, plasma glucose stays remarkably flat even as plasma insulin falls (via sympathetic α₂ inhibition), because muscle contraction independently recruits GLUT4 while rising glucagon/epinephrine match hepatic glucose output to muscle uptake",
+      "stem": "During 45 minutes of moderate steady-state aerobic running, plasma insulin steadily decreases while muscle glucose uptake increases sharply, yet blood glucose remains nearly flat. Which coordinated mechanism maintains euglycemia?",
+      "options": [
+        "Insulin-independent GLUT4 uptake; low insulin and high glucagon/epinephrine match hepatic output",
+        "Rising insulin drives muscle GLUT4 uptake while hepatic glycogenolysis shuts down completely",
+        "Pancreatic somatostatin blocks muscle glucose uptake so blood glucose never changes",
+        "Adipocytes convert free fatty acids directly into blood glucose to replace muscle glycogen"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. During exercise, sympathetic α₂ signaling lowers plasma insulin while glucagon and epinephrine rise, stimulating hepatic glycogenolysis and gluconeogenesis to export glucose. Step 2. Simultaneously, skeletal muscle contraction recruits GLUT4 to the sarcolemma independently of insulin, matching peripheral glucose uptake to hepatic output so plasma glucose stays flat until glycogen depletes (marathon fatigue).",
+      "choice_rationales": [
+        "Correct: Contraction-induced insulin-independent GLUT4 translocation fuels working muscle while low insulin and rising glucagon/epinephrine balance hepatic glucose production to keep blood glucose flat.",
+        "Incorrect: Plasma insulin falls (not rises) during exercise, and hepatic glycogenolysis accelerates rather than shutting down.",
+        "Incorrect: Working muscle increases glucose uptake markedly via contraction-stimulated GLUT4.",
+        "Incorrect: Adipocytes release free fatty acids and glycerol (they cannot convert fatty acids directly into glucose)."
+      ],
+      "condition_name": "Exercise Endocrinology (Contraction GLUT4 & Hepatic Matching)",
+      "condition_overview": "During aerobic exercise, insulin falls (α₂ inhibition) while contraction recruits muscle GLUT4 insulin-independently and rising glucagon/epinephrine match hepatic glucose export, keeping plasma glucose flat.",
+      "citations": [
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 42
+        },
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 43
+        },
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 44
+        }
+      ]
+    },
+    {
+      "question_id": "q-e31-diabetic-retinopathy-npdr-vs-pdr-fundus",
+      "source_id": "s-4dd1d72e8b220dcd49c6",
+      "source_group_id": "g-4dd1d72e8b220dcd49c6",
+      "variant_id": "v-4dd1d72e8b220dcd49c6",
+      "collection": "E31",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "joint_panels": true,
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Diabetic Retinopathy Fundoscopy",
+      "tested_concept": "Diabetic retinopathy (leading cause of vision loss in adults ages 25–74) progresses from nonproliferative (NPDR: microaneurysms, dot-blot hemorrhages, hard exudates, Panel A) to proliferative (PDR: fragile neovascularization of the disc/retina driven by ischemia/VEGF, Panel B)",
+      "visual_target": "Panel A NPDR microaneurysms/exudates/hemorrhages vs Panel B PDR neovascularization of the optic disc (NVD)",
+      "image": "assets/display/e31-f7534db84cd69481.webp",
+      "original_image": "assets/originals/419bd562e8ee1b12.png",
+      "zoom_image": "assets/zoom/e31-f7534db84cd69481.webp",
+      "slide_image": "assets/display/slide-0d55f4f97f61de41.webp",
+      "original_filename": "Nonproliferative Diabetic Retinopathy Fundus - Clinical Photo.png + Proliferative Diabetic Retinopathy NVD Fundus - Clinical Photo.png",
+      "stem": "Fundoscopic photographs from two adults with long-standing diabetes mellitus are compared (Panel A and Panel B). Which defining vascular hallmark distinguishes Panel B from Panel A?",
+      "options": [
+        "Ischemia-driven neovascularization (PDR) in Panel B versus microaneurysms and exudates (NPDR) in Panel A",
+        "Optic disc pallor from pituitary macroadenoma compression in Panel B versus normal retina in Panel A",
+        "Hypertensive arteriovenous nicking alone in Panel B versus retinal detachment in Panel A",
+        "Cherry-red macular spot from central retinal artery occlusion in Panel B versus normal macula in Panel A"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Diabetic retinopathy is the most common cause of vision loss in adults ages 25–74. Panel A shows nonproliferative diabetic retinopathy (NPDR: microaneurysms, dot-blot hemorrhages, hard lipid exudates), whereas Panel B shows delicate abnormal new vessels growing over the optic disc (neovascularization of the disc, NVD)—defining proliferative diabetic retinopathy (PDR). Step 2. Fragile neovascular vessels bleed readily into the vitreous and fibrose, risking severe vision loss unless treated promptly.",
+      "choice_rationales": [
+        "Correct: Panel B shows proliferative diabetic retinopathy defined by ischemia-driven neovascularization at the optic disc, whereas Panel A shows nonproliferative changes (microaneurysms, hemorrhages, hard exudates).",
+        "Incorrect: Panel B shows neovascular fronds over the disc rather than isolated compressive optic atrophy, and Panel A is abnormal (NPDR).",
+        "Incorrect: Panel B's hallmark is proliferative neovascularization rather than simple AV nicking, and Panel A shows NPDR without detachment.",
+        "Incorrect: Neither fundus shows the pale ischemic retina with cherry-red fovea of central retinal artery occlusion."
+      ],
+      "condition_name": "Nonproliferative (NPDR) vs. Proliferative Diabetic Retinopathy (PDR)",
+      "condition_overview": "Diabetic retinopathy (leading cause of vision loss in ages 25–74) progresses from NPDR (microaneurysms, hemorrhages, exudates) to PDR (fragile ischemia/VEGF-driven neovascularization risking vitreous hemorrhage and detachment).",
+      "visual_clues": [
+        "Panel A shows punctate hemorrhages, microaneurysms, and yellow hard exudates without neovascularization",
+        "Panel B shows dense, fragile lacy new vessels branching directly over the optic disc (NVD)"
+      ],
+      "citations": [
+        {
+          "document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+          "page": 52
+        }
+      ]
+    },
+    {
+      "question_id": "q-e31-diabetic-traction-retinal-detachment-fundus",
+      "source_id": "s-1e3bac1254434292982a",
+      "source_group_id": "g-1e3bac1254434292982a",
+      "variant_id": "v-1e3bac1254434292982a",
+      "collection": "E31",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Imaging",
+      "visual_kind": "image",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Advanced Diabetic Eye Complication",
+      "tested_concept": "In advanced proliferative diabetic retinopathy, contraction of fibrovascular neovascular membranes pulls the neurosensory retina away from the retinal pigment epithelium, causing traction retinal detachment and profound vision loss",
+      "visual_target": "Whitish fibrovascular sheets elevating and pulling the neurosensory retina (traction retinal detachment)",
+      "image": "assets/display/e31-f0c60aa19700fc47.webp",
+      "original_image": "assets/originals/ece494bbb72c3434.png",
+      "zoom_image": "assets/zoom/e31-f0c60aa19700fc47.webp",
+      "slide_image": "assets/display/slide-cc226d8a18b4c946.webp",
+      "original_filename": "Diabetic Traction Retinal Detachment Fundus - Clinical Photo.png",
+      "stem": "A patient with poorly controlled diabetes mellitus for 18 years presents with progressive severe vision loss; fundoscopy is shown. What sight-threatening complication of proliferative diabetic retinopathy is depicted?",
+      "options": [
+        "Traction retinal detachment caused by contracting fibrovascular neovascular membranes",
+        "Early background microaneurysms requiring only routine annual observation",
+        "Acute optic neuritis caused by autoimmune demyelination",
+        "Benign drusen deposition characteristic of early dry macular degeneration"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The fundus photograph shows thick whitish fibrovascular bands elevating and tenting the retina—classic **diabetic traction retinal detachment**. Step 2. In untreated proliferative diabetic retinopathy, fibrous tissue accompanying retinal neovascularization contracts and pulls the neurosensory retina off the underlying pigment epithelium, threatening permanent blindness.",
+      "choice_rationales": [
+        "Correct: Fibrovascular proliferation in advanced PDR contracts to mechanically pull the retina off its bed, causing traction retinal detachment.",
+        "Incorrect: This is advanced sight-threatening fibrovascular detachment, far beyond mild background microaneurysms.",
+        "Incorrect: Optic neuritis presents with disc swelling or normal fundus without dense fibrovascular retinal traction bands.",
+        "Incorrect: Dry macular degeneration shows small yellow subretinal drusen rather than elevated fibrovascular traction membranes."
+      ],
+      "condition_name": "Diabetic Traction Retinal Detachment",
+      "condition_overview": "Contraction of fibrovascular membranes in advanced proliferative diabetic retinopathy causes traction retinal detachment and severe vision loss.",
+      "visual_clues": [
+        "Dense white-gray fibrovascular bands pulling and elevating the retina into tented folds"
+      ],
+      "citations": [
+        {
+          "document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+          "page": 53
+        }
+      ]
+    },
+    {
+      "question_id": "q-e31-diabetes-diagnostic-cutoffs-prediabetes",
+      "source_group_id": "g-663399c9c2535b02dc72",
+      "collection": "E31",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Diabetes Diagnostic Criteria",
+      "tested_concept": "ADA diagnostic thresholds for diabetes: fasting plasma glucose ≥126 mg/dL, 2-hr OGTT ≥200 mg/dL, HbA1c ≥6.5%, or random glucose ≥200 mg/dL with classic symptoms; prediabetes is FPG 100–125 mg/dL, 2-hr OGTT 140–199 mg/dL, or HbA1c 5.7–6.4%",
+      "stem": "An asymptomatic 52-year-old man undergoes routine metabolic screening. Which laboratory finding crosses the diagnostic threshold for diabetes mellitus rather than prediabetes?",
+      "options": [
+        "Fasting plasma glucose 132 mg/dL or HbA1c 6.7%",
+        "Fasting plasma glucose 114 mg/dL and HbA1c 6.1%",
+        "2-hour 75-g OGTT plasma glucose 176 mg/dL and HbA1c 6.0%",
+        "Fasting plasma glucose 96 mg/dL and HbA1c 5.5%"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Standard diabetes diagnostic cutoffs are fasting plasma glucose ≥126 mg/dL, 2-hour 75-g OGTT ≥200 mg/dL, HbA1c ≥6.5%, or random glucose ≥200 mg/dL with classic hyperglycemic symptoms (polyuria, polydipsia, weight loss). Step 2. Prediabetes spans FPG 100–125 mg/dL, 2-hr OGTT 140–199 mg/dL, or HbA1c 5.7–6.4%; thus FPG 132 mg/dL or HbA1c 6.7% meets the diabetes threshold (confirmed by repeat testing if asymptomatic).",
+      "choice_rationales": [
+        "Correct: FPG ≥126 mg/dL (132 mg/dL) and HbA1c ≥6.5% (6.7%) meet the diagnostic criteria for diabetes mellitus.",
+        "Incorrect: FPG 114 mg/dL (100–125) and HbA1c 6.1% (5.7–6.4%) fall in the prediabetes range.",
+        "Incorrect: A 2-hour OGTT of 176 mg/dL (140–199) and HbA1c 6.0% represent impaired glucose tolerance / prediabetes.",
+        "Incorrect: FPG <100 mg/dL and HbA1c <5.7% are completely normal."
+      ],
+      "condition_name": "Diagnostic Criteria for Diabetes vs. Prediabetes",
+      "condition_overview": "Diabetes: FPG ≥126 mg/dL, 2-hr OGTT ≥200 mg/dL, HbA1c ≥6.5%, or random ≥200 with symptoms. Prediabetes: FPG 100–125, OGTT 140–199, HbA1c 5.7–6.4%.",
+      "citations": [
+        {
+          "document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+          "page": 25
+        },
+        {
+          "document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+          "page": 31
+        }
+      ]
+    },
+    {
+      "question_id": "q-e31-microvascular-screening-t1d-vs-t2d",
+      "source_group_id": "g-028cef201bc7dfc04cab",
+      "collection": "E31",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Microvascular Complication Screening",
+      "tested_concept": "Screening for microvascular complications (retinopathy, nephropathy, neuropathy) begins AT DIAGNOSIS in Type 2 DM (because years of asymptomatic hyperglycemia precede diagnosis) versus 5 YEARS after diagnosis in Type 1 DM",
+      "stem": "When should routine screening for diabetic retinopathy, nephropathy, and neuropathy begin in a newly diagnosed patient with type 2 diabetes compared with a newly diagnosed patient with type 1 diabetes?",
+      "options": [
+        "At the time of diagnosis in type 2 diabetes; 5 years after diagnosis in type 1 diabetes",
+        "5 years after diagnosis in type 2 diabetes; at the time of diagnosis in type 1 diabetes",
+        "10 years after diagnosis in both type 1 and type 2 diabetes",
+        "Only after visual blurring or painful foot paresthesias develop"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Type 1 diabetes usually presents acutely with osmotic symptoms and DKA shortly after autoimmune β-cell collapse, so microvascular complications take several years to emerge (screen starting 5 years after diagnosis). Step 2. By contrast, type 2 diabetes often progresses silently for years before clinical detection, so microvascular damage may already be present—mandating screening **immediately at diagnosis**.",
+      "choice_rationales": [
+        "Correct: Screen for microvascular complications at diagnosis in T2DM (due to prior silent hyperglycemia) and 5 years after diagnosis in T1DM.",
+        "Incorrect: This reverses the screening timelines for T2DM (at diagnosis) and T1DM (5 years post-diagnosis).",
+        "Incorrect: Waiting 10 years misses treatable early retinopathy and microalbuminuria.",
+        "Incorrect: Waiting for symptoms allows irreversible vision loss or advanced nephropathy before intervention."
+      ],
+      "condition_name": "Microvascular Screening Timing (Type 1 vs. Type 2 DM)",
+      "condition_overview": "Screen for retinopathy, nephropathy (UACR), and neuropathy immediately at diagnosis in Type 2 DM and starting 5 years after diagnosis in Type 1 DM.",
+      "citations": [
+        {
+          "document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+          "page": 73
+        }
+      ]
+    },
+    {
+      "question_id": "q-e31-glycemic-targets-a1c-capillary-tir",
+      "source_group_id": "g-2c6b3202c805d68249d9",
+      "collection": "E31",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "ADA Glycemic & CGM Targets",
+      "tested_concept": "For most nonpregnant adults with diabetes, recommended ADA glycemic targets are HbA1c <7.0%, preprandial capillary glucose 80–130 mg/dL, peak postprandial glucose <180 mg/dL, and CGM Time in Range (70–180 mg/dL) >70%",
+      "stem": "For most nonpregnant adults with diabetes mellitus without severe hypoglycemia risk or limited life expectancy, which set of ADA glycemic targets is recommended?",
+      "options": [
+        "HbA1c < 7.0%, preprandial glucose 80–130 mg/dL, peak postprandial < 180 mg/dL, CGM Time in Range (70–180) > 70%",
+        "HbA1c < 5.0%, preprandial glucose 50–80 mg/dL, peak postprandial < 100 mg/dL, CGM Time in Range > 95%",
+        "HbA1c < 9.0%, preprandial glucose 150–220 mg/dL, peak postprandial < 300 mg/dL, CGM Time in Range > 30%",
+        "HbA1c < 6.0%, preprandial glucose 130–180 mg/dL, peak postprandial < 250 mg/dL, CGM Time in Range > 40%"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Standard ADA glycemic targets for most nonpregnant adults balance microvascular protection against hypoglycemia risk: **HbA1c < 7.0%**, **preprandial capillary glucose 80–130 mg/dL**, and **peak postprandial glucose < 180 mg/dL**. Step 2. On continuous glucose monitoring (CGM), the corresponding target is **Time in Range (70–180 mg/dL) > 70%** (with minimal time below 70 mg/dL).",
+      "choice_rationales": [
+        "Correct: Standard ADA targets for most nonpregnant adults are HbA1c <7.0%, preprandial 80–130 mg/dL, peak postprandial <180 mg/dL, and CGM TIR (70–180) >70%.",
+        "Incorrect: Targeting HbA1c <5.0% and preprandial 50–80 mg/dL would cause severe, dangerous hypoglycemia.",
+        "Incorrect: HbA1c <9.0% and postprandial <300 mg/dL are far too loose for most nonpregnant adults and accelerate microvascular injury.",
+        "Incorrect: Preprandial 130–180 and postprandial <250 mg/dL are inconsistent with HbA1c <6.0% and standard ADA targets."
+      ],
+      "condition_name": "ADA Glycemic Goals & CGM Time in Range",
+      "condition_overview": "Most nonpregnant adults: HbA1c <7.0%, preprandial 80–130 mg/dL, peak postprandial <180 mg/dL, CGM Time in Range (70–180 mg/dL) >70%.",
+      "citations": [
+        {
+          "document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+          "page": 70
+        },
+        {
+          "document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+          "page": 76
+        },
+        {
+          "document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+          "page": 82
+        }
+      ]
+    },
+    {
+      "question_id": "q-e31-dka-hhs-emergency-management",
+      "source_group_id": "g-880bfb52a8dcb0090772",
+      "collection": "E31",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Hyperglycemic Emergency Management",
+      "tested_concept": "Hyperglycemic emergencies (DKA and HHS) are managed with three core pillars: immediate IV isotonic fluid replacement, careful electrolyte (especially K⁺) replacement, and IV insulin infusion (plus identifying/treating precipitating cause)",
+      "stem": "A patient presents to the emergency department with diabetic ketoacidosis (glucose 480 mg/dL, anion gap 24, pH 7.18, K⁺ 3.6 mEq/L, severe volume depletion). What are the three core pillars of immediate emergency management?",
+      "options": [
+        "IV fluid resuscitation, potassium/electrolyte replacement, and IV insulin",
+        "Oral metformin initiation, subcutaneous insulin glargine, and fluid restriction",
+        "Immediate intramuscular glucagon, oral sulfonylurea, and sodium restriction",
+        "Subcutaneous pramlintide, oral SGLT2 inhibitor, and bicarbonate monotherapy"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Hyperglycemic emergencies (DKA and HHS) cause profound osmotic-diuresis volume depletion and total-body potassium deficits even when initial serum K⁺ appears normal or elevated. Step 2. Immediate treatment rests on three pillars: **IV isotonic fluid replacement** (restoring perfusion and lowering glucose/counterregulatory hormones), **electrolyte/K⁺ replacement** (preventing fatal insulin-induced hypokalemia), and **IV regular insulin infusion** alongside treating any precipitating infection or trigger.",
+      "choice_rationales": [
+        "Correct: IV fluid replacement, careful electrolyte (K⁺) replacement, and IV insulin infusion are the three cornerstones of DKA/HHS management.",
+        "Incorrect: Oral metformin is contraindicated in acute unstable DKA/dehydration, and fluid restriction would worsen hypovolemic shock.",
+        "Incorrect: Glucagon raises glucose and worsens ketogenesis, and sulfonylureas are ineffective in DKA.",
+        "Incorrect: SGLT2 inhibitors can precipitate or worsen ketoacidosis, and bicarbonate alone does not resolve insulin deficiency."
+      ],
+      "condition_name": "Hyperglycemic Crisis Treatment (DKA & HHS)",
+      "condition_overview": "Core pillars of DKA/HHS therapy: IV fluid resuscitation, electrolyte (especially K⁺) replacement, and IV insulin infusion while addressing the underlying precipitant.",
+      "citations": [
+        {
+          "document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+          "page": 49
+        }
+      ]
+    },
+    {
+      "question_id": "q-e31-diabetic-nephropathy-uacr-screening",
+      "source_group_id": "g-dc18f5e0083291eef556",
+      "collection": "E31",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Diabetic Nephropathy Screening",
+      "tested_concept": "Diabetic nephropathy is screened using a spot urine albumin-to-creatinine ratio (UACR): normal <30 mg/g, moderately increased albuminuria 30–299 mg/g, and severely increased albuminuria ≥300 mg/g",
+      "stem": "A 58-year-old patient with type 2 diabetes undergoes annual nephropathy screening with a random spot urine albumin-to-creatinine ratio (UACR), which returns at 145 mg/g (confirmed on repeat testing). How is this result classified?",
+      "options": [
+        "Moderately increased albuminuria (30–299 mg/g)",
+        "Normal to mildly increased albuminuria (<30 mg/g)",
+        "Severely increased albuminuria (≥300 mg/g)",
+        "False-positive test requiring 72-hour fasting before interpretation"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Spot urine albumin-to-creatinine ratio (UACR) is the practical screening test for early diabetic kidney disease (alongside eGFR). Step 2. Standard albuminuria thresholds are **<30 mg/g** (normal to mildly increased), **30–299 mg/g** (moderately increased albuminuria), and **≥300 mg/g** (severely increased albuminuria), prompting renal-protective therapy (ACEi/ARB, SGLT2i, glycemic/BP control).",
+      "choice_rationales": [
+        "Correct: A confirmed UACR of 145 mg/g falls in the moderately increased albuminuria range (30–299 mg/g).",
+        "Incorrect: Normal UACR is strictly <30 mg/g.",
+        "Incorrect: Severely increased albuminuria begins at ≥300 mg/g.",
+        "Incorrect: Spot UACR is a standard validated screening test and does not require a 72-hour fast."
+      ],
+      "condition_name": "Diabetic Nephropathy Screening (Spot UACR Cutoffs)",
+      "condition_overview": "Spot urine albumin-to-creatinine ratio (UACR): normal <30 mg/g, moderately increased 30–299 mg/g, severely increased ≥300 mg/g.",
+      "citations": [
+        {
+          "document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+          "page": 55
+        }
+      ]
+    },
+    {
+      "question_id": "q-e31-diabetic-autonomic-neuropathy-foot-ulcer",
+      "source_group_id": "g-c53624ccfc80602b45fd",
+      "collection": "E31",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Diabetic Neuropathy & Foot Complications",
+      "tested_concept": "Diabetic foot ulcers carry up to a 25% lifetime risk (driven by loss of protective sensation + vascular disease), and cardiovascular autonomic neuropathy manifests with resting sinus tachycardia, orthostatic hypotension, and silent myocardial ischemia",
+      "stem": "A 63-year-old man with 16 years of poorly controlled type 2 diabetes has resting sinus tachycardia (104/min), symptomatic orthostatic hypotension without compensatory heart-rate surge, and a painless plantar ulcer over his first metatarsal head. Which pair of diabetic neuropathic complications explains these findings?",
+      "options": [
+        "Cardiovascular autonomic neuropathy and distal sensorimotor neuropathy",
+        "Acute mononeuropathy of the facial nerve and primary hyperaldosteronism",
+        "Subacute combined degeneration from vitamin B₁₂ excess and venous stasis",
+        "Myasthenia gravis neuromuscular blockade and primary adrenal insufficiency"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Resting sinus tachycardia and orthostatic hypotension (along with reduced heart-rate variability and silent myocardial ischemia) are classic manifestations of **cardiovascular autonomic neuropathy**. Step 2. Painless plantar ulceration reflects **distal sensory neuropathy with loss of protective sensation** (often compounded by peripheral arterial disease), contributing to a lifetime diabetic foot ulcer risk of up to 25%.",
+      "choice_rationales": [
+        "Correct: Resting tachycardia and orthostatic hypotension reflect cardiovascular autonomic neuropathy, while painless plantar ulceration reflects distal sensory neuropathy (loss of protective sensation).",
+        "Incorrect: Facial nerve palsy and hyperaldosteronism do not explain orthostatic hypotension with resting tachycardia and painless plantar foot ulceration.",
+        "Incorrect: Vitamin B₁₂ deficiency (not excess) causes subacute combined degeneration, and painless plantar ulceration in diabetes is classic neuropathic ulceration.",
+        "Incorrect: Neither myasthenia gravis nor primary adrenal insufficiency accounts for this classic diabetic autonomic + sensory neuropathy triad."
+      ],
+      "condition_name": "Diabetic Autonomic Neuropathy & Neuropathic Foot Ulcers",
+      "condition_overview": "Cardiovascular autonomic neuropathy: resting sinus tachycardia, orthostatic hypotension, silent MI. Distal sensory neuropathy (loss of protective sensation) drives diabetic foot ulcers (lifetime risk up to 25%).",
+      "citations": [
+        {
+          "document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+          "page": 58
+        },
+        {
+          "document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+          "page": 61
+        }
+      ]
+    },
+    {
+      "question_id": "q-e31-gdm-pancreatogenic-diabetes-prevention",
+      "source_group_id": "g-8392ad36dd0f743255ab",
+      "collection": "E31",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "GDM, Pancreatogenic Diabetes & T2D Prevention",
+      "tested_concept": "Gestational diabetes mellitus (GDM) occurs when maternal β-cell reserve cannot overcome pregnancy-induced insulin resistance; pancreatic disease/surgery causes pancreatogenic diabetes; and T2D prevention in high-risk prediabetes combines lifestyle intervention with metformin consideration",
+      "stem": "Why does gestational diabetes mellitus (GDM) characteristically emerge in the second half of pregnancy, and which pharmacologic agent is recommended for select high-risk individuals with prediabetes to help prevent progression to type 2 diabetes?",
+      "options": [
+        "Maternal β cells cannot overcome rising placental-hormone insulin resistance; metformin for select high-risk prediabetes",
+        "Placental insulin destruction causes absolute autoimmune β-cell loss; glyburide monotherapy for all prediabetes",
+        "Fetal glucagon crosses the placenta to suppress maternal insulin; pioglitazone for all pregnant women",
+        "Maternal pancreatic exocrine failure blocks glucose absorption; acarbose as first-line prevention in pregnancy"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Pregnancy introduces progressive insulin resistance (driven by placental hormones); GDM develops when maternal pancreatic β-cell function is insufficient to compensate for this resistance. Step 2. In nonpregnant high-risk individuals with prediabetes (including women with prior GDM, higher BMI, or younger age), **metformin** alongside lifestyle modification is recommended to delay or prevent type 2 diabetes.",
+      "choice_rationales": [
+        "Correct: GDM reflects inadequate maternal β-cell compensation for pregnancy insulin resistance, and metformin is recommended for select high-risk prediabetes patients to prevent T2D.",
+        "Incorrect: GDM is driven by insulin resistance exceeding β-cell reserve (not autoimmune destruction), and sulfonylureas are not used for prediabetes prevention.",
+        "Incorrect: Maternal placental hormones (not fetal glucagon) drive pregnancy insulin resistance, and TZDs are not given for pregnancy prevention.",
+        "Incorrect: Pancreatogenic diabetes arises from chronic pancreatitis/pancreatic surgery, not normal pregnancy."
+      ],
+      "condition_name": "Gestational Diabetes Mellitus & Type 2 Diabetes Prevention",
+      "condition_overview": "GDM arises when β-cell secretion cannot overcome pregnancy insulin resistance; pancreatic disease/surgery causes pancreatogenic diabetes; high-risk prediabetes prevention pairs lifestyle with metformin.",
+      "citations": [
+        {
+          "document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+          "page": 19
+        },
+        {
+          "document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+          "page": 22
+        },
+        {
+          "document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+          "page": 37
+        }
+      ]
+    },
+    {
+      "question_id": "q-e31-cgm-hybrid-closed-loop-legacy-effect",
+      "source_group_id": "g-4b528b1a316e5b9b8275",
+      "collection": "E31",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Intensive Control Legacy Effect & Hybrid Closed-Loop",
+      "tested_concept": "Early intensive glycemic control produces durable long-term microvascular and macrovascular protection ('legacy effect' / metabolic memory), and hybrid closed-loop systems pair CGM (Dexcom G7 / FreeStyle Libre 3) with an insulin pump to automatically modulate basal insulin while still requiring user mealtime boluses",
+      "stem": "Why do clinical guidelines emphasize achieving intensive glycemic control early in the course of diabetes, and how does a 'hybrid closed-loop' diabetes technology system operate?",
+      "options": [
+        "Early intensive control durably lowers complications; hybrid closed-loop automates basal delivery while users announce meals",
+        "Intensive control only benefits patients after 20 years of hyperglycemia; hybrid closed-loop injects fixed NPH twice daily without CGM input",
+        "Early control eliminates the need for any future monitoring; hybrid closed-loop infuses oral metformin automatically",
+        "Intensive control worsens microvascular retinopathy permanently; hybrid closed-loop replaces the pancreas with zero meal input needed"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Landmark trials (DCCT/EDIC in T1D, UKPDS in T2D) established that early intensive glycemic control delivers lasting reductions in microvascular and cardiovascular complications years later. Step 2. Modern **hybrid closed-loop** systems pair a continuous glucose monitor (such as Dexcom G7 or FreeStyle Libre 3) with a subcutaneous insulin pump to automatically adjust basal delivery and suspend for predicted lows, while still being 'hybrid' because users announce meals/carbohydrates for prandial boluses.",
+      "choice_rationales": [
+        "Correct: Early intensive control yields durable long-term vascular benefit, and hybrid closed-loop pairs CGM + pump to automate basal modulation while retaining user meal announcements.",
+        "Incorrect: Benefits are greatest when intensive control starts early, and hybrid closed-loop relies on real-time CGM + rapid-acting pump infusion (not NPH).",
+        "Incorrect: Ongoing monitoring remains essential, and insulin pumps infuse rapid-acting insulin (not oral metformin).",
+        "Incorrect: Early intensive control reduces microvascular complications, and 'hybrid' specifically means mealtime user input is still required."
+      ],
+      "condition_name": "Early Intensive Control & Hybrid Closed-Loop CGM/Pump Systems",
+      "condition_overview": "Early intensive glycemic control provides durable vascular protection. Hybrid closed-loop pairs CGM with an insulin pump to automate basal modulation while users still announce meals.",
+      "citations": [
+        {
+          "document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+          "page": 64
+        },
+        {
+          "document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+          "page": 67
+        },
+        {
+          "document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+          "page": 91
+        }
+      ]
     }
   ],
   "cases": [],

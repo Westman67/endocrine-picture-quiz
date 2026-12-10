@@ -4696,6 +4696,1138 @@
           "page": 54
         }
       ]
+    },
+    {
+      "question_id": "q-e27-corticosteroid-gc-mc-duration-table",
+      "source_group_id": "g-d6e6ada25ab5cc85db7a",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "matching",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Corticosteroid Relative Activity & Duration",
+      "tested_concept": "Corticosteroids vary by duration and GC/MC ratio: short-acting hydrocortisone (balanced GC/MC); intermediate-acting prednisone, methylprednisolone, and triamcinolone (predominantly GC); long-acting dexamethasone and betamethasone (potent GC, negligible MC); fludrocortisone (potent MC replacement)",
+      "stem": "A clinician selects a synthetic corticosteroid for an anti-inflammatory indication in a patient with heart failure who must avoid mineralocorticoid-driven fluid retention. Which duration-and-activity pairing accurately characterizes these corticosteroid classes?",
+      "options": [
+        "Dexamethasone and betamethasone: long-acting, potent GC, negligible MC activity",
+        "Fludrocortisone: long-acting with pure glucocorticoid activity and negligible salt retention",
+        "Hydrocortisone: long-acting with zero mineralocorticoid activity and maximal anti-inflammatory potency",
+        "Prednisone and triamcinolone: short-acting pure mineralocorticoids reserved for salt wasting"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Synthetic corticosteroids are categorized by duration of action and relative glucocorticoid (GC) vs. mineralocorticoid (MC) receptor affinity: hydrocortisone is short-acting (1:1 GC/MC), prednisone/methylprednisolone/triamcinolone are intermediate-acting (higher GC, low/minimal MC), and dexamethasone/betamethasone are long-acting with very high GC potency and negligible MC activity. Step 2. Avoiding mineralocorticoid-mediated Na⁺/water retention favors agents with negligible MC activity (such as dexamethasone, betamethasone, or triamcinolone), whereas fludrocortisone provides potent MC replacement.",
+      "choice_rationales": [
+        "Correct: Dexamethasone and betamethasone are long-acting glucocorticoids with high anti-inflammatory potency and negligible mineralocorticoid activity, avoiding fluid retention.",
+        "Incorrect: Fludrocortisone is a potent mineralocorticoid receptor agonist used specifically to promote Na⁺ retention and K⁺ excretion in primary adrenal insufficiency.",
+        "Incorrect: Hydrocortisone (pharmaceutical cortisol) is short-acting with substantial mineralocorticoid activity at higher doses, not long-acting or MC-free.",
+        "Incorrect: Prednisone, methylprednisolone, and triamcinolone are intermediate-acting glucocorticoids (with prednisone retaining modest dual activity and triamcinolone minimal MC activity), not pure mineralocorticoids."
+      ],
+      "condition_name": "Corticosteroid Duration & Relative GC/MC Potency",
+      "condition_overview": "Short-acting: hydrocortisone (1:1 GC/MC). Intermediate: prednisone, methylprednisolone, triamcinolone. Long-acting: dexamethasone, betamethasone (high GC, negligible MC). Mineralocorticoid replacement: fludrocortisone.",
+      "citations": [
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 3
+        },
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "question_id": "q-e27-adrenal-crisis-vs-chronic-monitoring",
+      "source_group_id": "g-e9704ecb380f2be34e26",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Adrenal Crisis & Replacement Monitoring",
+      "tested_concept": "Acute adrenal crisis requires immediate IV isotonic fluids and IV hydrocortisone (which provides sufficient mineralocorticoid activity at stress doses), whereas chronic oral replacement is monitored clinically via blood pressure, edema, salt craving, Na⁺, K⁺, and plasma renin",
+      "stem": "A patient with known Addison disease arrives in the emergency department with fever, vomiting, hypotension (78/42 mmHg), hyponatremia, and hyperkalemia. What is the immediate acute pharmacologic sequence, and which parameters guide chronic outpatient fludrocortisone titration?",
+      "options": [
+        "IV fluids plus IV hydrocortisone; chronic titration via BP, edema, Na⁺, K⁺, and renin",
+        "Immediate oral fludrocortisone alone; chronic titration guided by late-night salivary cortisol",
+        "Immediate IV dexamethasone plus spironolactone; chronic titration guided by serum DHEA-S",
+        "Immediate oral ketoconazole plus saline; chronic titration guided by 24-hour urine free cortisol"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Acute adrenal crisis is a life-threatening emergency requiring immediate IV isotonic fluids and high-dose IV hydrocortisone (at stress doses, hydrocortisone activates both glucocorticoid and mineralocorticoid receptors). Step 2. For chronic outpatient management (oral glucocorticoid + fludrocortisone), adequacy of replacement is monitored clinically and biochemically via blood pressure, postural symptoms, edema, salt craving, serum Na⁺/K⁺, and plasma renin—with dose increases during illness or stress.",
+      "choice_rationales": [
+        "Correct: Acute adrenal crisis is treated immediately with IV fluids and IV hydrocortisone, while chronic fludrocortisone/GC replacement is monitored via BP, edema, salt craving, electrolytes, and renin.",
+        "Incorrect: Oral fludrocortisone acts too slowly and lacks glucocorticoid activity for acute crisis, and late-night salivary cortisol screens for Cushing syndrome.",
+        "Incorrect: Spironolactone blocks mineralocorticoid receptors and would worsen hyperkalemic shock in adrenal crisis.",
+        "Incorrect: Ketoconazole inhibits steroid synthesis (used in Cushing syndrome) and would be fatal in adrenal crisis."
+      ],
+      "condition_name": "Adrenal Crisis Resuscitation & Chronic Replacement Monitoring",
+      "condition_overview": "Adrenal crisis: immediate IV fluids + IV hydrocortisone. Chronic replacement: oral GC + fludrocortisone monitored by BP, edema, salt craving, Na⁺, K⁺, and renin (increase GC during stress).",
+      "citations": [
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 14
+        },
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "question_id": "q-e27-dexamethasone-suppression-cutoffs",
+      "source_group_id": "g-419a9f52b6599a5a5413",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Dexamethasone Suppression Testing",
+      "tested_concept": "Overnight 1-mg low-dose dexamethasone suppression uses a morning cortisol cutoff > 1.8 μg/dL to detect hypercortisolism; high-dose dexamethasone suppresses cortisol in pituitary Cushing disease but NOT in adrenal tumors (low ACTH) or ectopic ACTH tumors (high ACTH)",
+      "stem": "A patient with suspected Cushing syndrome has a morning serum cortisol of 11.4 μg/dL (cutoff > 1.8 μg/dL) after an overnight 1-mg dexamethasone dose. On subsequent high-dose dexamethasone testing, cortisol fails to suppress, and plasma ACTH is markedly elevated. Which etiology is most consistent with this pattern?",
+      "options": [
+        "Ectopic ACTH-secreting tumor (e.g., SCLC)",
+        "Pituitary corticotrope microadenoma (Cushing disease)",
+        "Primary cortisol-secreting adrenocortical adenoma",
+        "Exogenous prednisone-induced iatrogenic Cushing syndrome"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Failure to suppress morning cortisol below 1.8 μg/dL after 1-mg overnight dexamethasone confirms endogenous hypercortisolism. Step 2. When high-dose dexamethasone also fails to suppress cortisol, pituitary Cushing disease (which typically retains partial feedback sensitivity and suppresses) is less likely; markedly elevated plasma ACTH then distinguishes an ectopic ACTH-producing tumor from an autonomous adrenal tumor (which suppresses ACTH).",
+      "choice_rationales": [
+        "Correct: Ectopic ACTH tumors lack pituitary glucocorticoid feedback sensitivity (no suppression on high-dose dexamethasone) and produce markedly elevated plasma ACTH.",
+        "Incorrect: Pituitary Cushing disease typically demonstrates partial cortisol suppression during high-dose dexamethasone testing.",
+        "Incorrect: A primary cortisol-secreting adrenal adenoma fails high-dose suppression but has suppressed (low)—not markedly elevated—plasma ACTH.",
+        "Incorrect: Exogenous prednisone suppresses endogenous pituitary ACTH via negative feedback rather than elevating ACTH."
+      ],
+      "condition_name": "Low-Dose (1.8 μg/dL) & High-Dose Dexamethasone Suppression",
+      "condition_overview": "Overnight 1-mg DST cortisol > 1.8 μg/dL indicates hypercortisolism. High-dose DST suppresses pituitary Cushing disease, whereas non-suppression is split by ACTH into adrenal tumor (low ACTH) vs. ectopic ACTH (high ACTH).",
+      "citations": [
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "question_id": "q-e27-chronic-gc-withdrawal-osteoporosis",
+      "source_group_id": "g-4132da95adc0a64bc275",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Chronic Glucocorticoid Toxicity & Tapering",
+      "tested_concept": "Chronic supraphysiologic glucocorticoid therapy suppresses CRH/ACTH (risking secondary adrenal insufficiency if stopped abruptly, requiring gradual taper) and causes osteoporosis, pediatric growth suppression, hyperglycemia, myopathy, and infection risk",
+      "stem": "A patient taking oral prednisone 40 mg daily for 8 months for vasculitis wants to stop the medication abruptly because of weight gain and bone loss. What endocrine emergency can abrupt discontinuation trigger, and how is it prevented?",
+      "options": [
+        "Secondary adrenal insufficiency from HPA suppression; prevent via gradual taper",
+        "Primary hyperaldosteronism from zona glomerulosa hyperplasia; prevent with spironolactone",
+        "Thyroid storm from rebound TSH elevation; prevent with prophylactic methimazole",
+        "Pheochromocytoma crisis from medullary catecholamine surge; prevent with phenoxybenzamine"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Prolonged supraphysiologic glucocorticoid therapy inhibits hypothalamic CRH and pituitary ACTH, leading to disuse atrophy of the zona fasciculata and reticularis. Step 2. Abrupt cessation precipitates acute secondary adrenal insufficiency (fatigue, hypotension, hypoglycemia, crisis), so chronic glucocorticoids must be tapered gradually to allow HPA axis recovery.",
+      "choice_rationales": [
+        "Correct: Chronic glucocorticoid therapy suppresses CRH/ACTH; abrupt withdrawal precipitates secondary adrenal insufficiency, which is prevented by gradual tapering.",
+        "Incorrect: Zona glomerulosa is primarily governed by angiotensin II/K⁺ and does not develop hyperaldosteronism upon steroid withdrawal.",
+        "Incorrect: Steroid withdrawal causes HPA-axis adrenal insufficiency rather than thyroid storm.",
+        "Incorrect: Stopping chronic glucocorticoids causes adrenal insufficiency, not catecholamine crisis from pheochromocytoma."
+      ],
+      "condition_name": "HPA Axis Suppression & Glucocorticoid Tapering",
+      "condition_overview": "Chronic glucocorticoids cause HPA suppression (secondary adrenal insufficiency on abrupt stop; requires gradual taper), osteoporosis, growth arrest, hyperglycemia, and myopathy.",
+      "citations": [
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 20
+        }
+      ]
+    },
+    {
+      "question_id": "q-e27-block-and-replace-medical-rationale",
+      "source_group_id": "g-87e2d2302f5b8ed4b546",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Medical Management of Hypercortisolism",
+      "tested_concept": "When surgery for Cushing syndrome is delayed, contraindicated, or noncurative, steroidogenesis inhibitors lower cortisol; a 'block-and-replace' regimen combines complete suppression of endogenous cortisol synthesis with fixed physiologic glucocorticoid replacement to avoid iatrogenic adrenal insufficiency",
+      "stem": "A patient with severe, unresectable ectopic ACTH-dependent Cushing syndrome is started on a high-dose adrenal steroidogenesis inhibitor together with a fixed physiologic dose of hydrocortisone ('block-and-replace' therapy). What is the primary clinical rationale for this strategy?",
+      "options": [
+        "Reliable cortisol suppression while preventing iatrogenic adrenal insufficiency",
+        "Stimulate pituitary ACTH secretion to restore normal circadian cortisol pulsatility",
+        "Replace aldosterone selectively while leaving excess cortisol unblocked in circulation",
+        "Eliminate the need for surgical resection in every resectable pituitary microadenoma"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Although surgical resection is first-line when feasible, medical therapy is essential when surgery is delayed, unsuccessful, or unresectable. Step 2. In 'block-and-replace' therapy, endogenous cortisol synthesis is maximally blocked with an enzyme inhibitor while exogenous physiologic glucocorticoid is supplied concurrently, preventing erratic fluctuations and dangerous iatrogenic adrenal insufficiency.",
+      "choice_rationales": [
+        "Correct: Block-and-replace maximizes suppression of endogenous hypercortisolism while exogenous physiologic glucocorticoid prevents iatrogenic adrenal insufficiency.",
+        "Incorrect: Steroidogenesis inhibitors lower cortisol to control toxicity rather than restoring normal pituitary circadian pulsatility.",
+        "Incorrect: The goal is to block excess cortisol (not leave cortisol unblocked) while supplying safe physiologic replacement.",
+        "Incorrect: Surgery remains first-line for resectable Cushing tumors; medical therapy is used when surgery is delayed, contraindicated, or incomplete."
+      ],
+      "condition_name": "Medical Cortisol Suppression & Block-and-Replace Therapy",
+      "condition_overview": "When surgery is delayed, contraindicated, or noncurative, steroidogenesis inhibitors control hypercortisolism; block-and-replace pairs full synthesis blockade with fixed physiologic glucocorticoid replacement to prevent adrenal insufficiency.",
+      "citations": [
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 21
+        },
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 27
+        }
+      ]
+    },
+    {
+      "question_id": "q-e27-ketoconazole-cyp17-hepatotoxicity",
+      "source_group_id": "g-cd50d1efacf756f4795f",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Steroidogenesis Inhibitor Pharmacology",
+      "tested_concept": "Ketoconazole inhibits adrenal CYP17α-hydroxylase and C17,20-lyase (plus CYP11A1), has a slower onset, relatively spares aldosterone, and carries major adverse effects of hepatotoxicity and antiandrogenic effects (gynecomastia, reduced libido/testosterone)",
+      "stem": "A male patient with persistent Cushing disease started on an oral steroidogenesis inhibitor develops elevated liver transaminases and tender gynecomastia while maintaining relatively preserved serum aldosterone. Which agent and enzymatic target explain this profile?",
+      "options": [
+        "Ketoconazole; inhibits CYP17α-hydroxylase/C17,20-lyase (hepatotoxic, antiandrogenic)",
+        "Metyrapone; inhibits 11β-hydroxylase (fast onset, causes hirsutism and hypertension)",
+        "Mifepristone; blocks glucocorticoid receptors (raises serum cortisol and treats hyperglycemia)",
+        "Etomidate; IV anesthetic inhibiting 11β-hydroxylase for acute ICU hypercortisolism"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Ketoconazole is an oral imidazole steroidogenesis inhibitor that blocks CYP17α-hydroxylase and C17,20-lyase (and upstream cholesterol side-chain cleavage), lowering cortisol and adrenal/gonadal androgens while relatively sparing aldosterone. Step 2. Its signature clinical drawbacks are slower onset, risk of serious hepatotoxicity (requiring LFT monitoring), and antiandrogenic side effects such as gynecomastia and hypogonadism in men.",
+      "choice_rationales": [
+        "Correct: Ketoconazole inhibits CYP17α-hydroxylase/C17,20-lyase (relatively sparing aldosterone), causing antiandrogenic effects (gynecomastia) and hepatotoxicity.",
+        "Incorrect: Metyrapone inhibits 11β-hydroxylase, which shunts precursors into androgens (causing hirsutism/acne rather than antiandrogenic gynecomastia) and DOC (hypertension).",
+        "Incorrect: Mifepristone is a glucocorticoid/progesterone receptor antagonist rather than a CYP17 steroidogenesis inhibitor.",
+        "Incorrect: Etomidate is an intravenous anesthetic reserved for rapid emergency hypercortisolism control in hospitalized ICU patients."
+      ],
+      "condition_name": "Ketoconazole in Hypercortisolism",
+      "condition_overview": "Ketoconazole inhibits CYP17α-hydroxylase and C17,20-lyase (relatively sparing aldosterone), with slower onset, hepatotoxicity risk, and antiandrogenic adverse effects.",
+      "citations": [
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 22
+        }
+      ]
+    },
+    {
+      "question_id": "q-e27-metyrapone-11beta-hydroxylase-testing",
+      "source_group_id": "g-812a005524ef04e7e065",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Steroidogenesis Inhibitor Pharmacology",
+      "tested_concept": "Metyrapone potently and rapidly inhibits 11β-hydroxylase (CYP11B1), blocking conversion of 11-deoxycortisol to cortisol; precursor buildup causes androgen excess (hirsutism/acne) and DOC-mediated hypertension/hypokalemia, and in HPA testing raises ACTH and 11-deoxycortisol",
+      "stem": "A woman with Cushing syndrome started on a fast-acting oral steroidogenesis inhibitor achieves rapid cortisol reduction but develops worsening hypertension, hypokalemia, and new facial hirsutism with elevated serum 11-deoxycortisol. Which drug and enzymatic block explain these findings?",
+      "options": [
+        "Metyrapone; inhibits 11β-hydroxylase, shunting precursors into 11-deoxycortisol, DOC, and androgens",
+        "Ketoconazole; inhibits CYP17α-hydroxylase, lowering androgens and sparing mineralocorticoids",
+        "Mifepristone; antagonizes glucocorticoid receptors without blocking any adrenal biosynthetic enzyme",
+        "Fludrocortisone; activates renal mineralocorticoid receptors while suppressing pituitary ACTH"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Metyrapone rapidly inhibits 11β-hydroxylase (the final step converting 11-deoxycortisol → cortisol and 11-deoxycorticosterone → corticosterone). Step 2. Blocking 11β-hydroxylase lowers cortisol (driving compensatory ACTH rise in testing, raising 11-deoxycortisol) while shunting upstream precursors into mineralocorticoid-active DOC (hypertension, hypokalemia) and adrenal androgens (hirsutism, acne).",
+      "choice_rationales": [
+        "Correct: Metyrapone rapidly blocks 11β-hydroxylase, accumulating 11-deoxycortisol, mineralocorticoid-active DOC (hypertension/hypokalemia), and excess androgens (hirsutism).",
+        "Incorrect: Ketoconazole blocks CYP17α-hydroxylase/17,20-lyase, which lowers androgens (antiandrogenic) rather than causing hirsutism.",
+        "Incorrect: Mifepristone blocks glucocorticoid receptors directly rather than inhibiting 11β-hydroxylase or causing 11-deoxycortisol buildup.",
+        "Incorrect: Fludrocortisone is a mineralocorticoid replacement drug, not a cortisol-synthesis inhibitor for Cushing syndrome."
+      ],
+      "condition_name": "Metyrapone (11β-Hydroxylase Inhibitor)",
+      "condition_overview": "Metyrapone rapidly inhibits 11β-hydroxylase (lowering cortisol; raising 11-deoxycortisol and ACTH in reserve testing) and shunts precursors into DOC (hypertension/hypokalemia) and androgens (hirsutism).",
+      "citations": [
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 23
+        },
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 24
+        }
+      ]
+    },
+    {
+      "question_id": "q-e27-etomidate-iv-emergency-hypercortisolism",
+      "source_group_id": "g-92bc3adc7a56e32b0b7e",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Emergency Hypercortisolism Pharmacology",
+      "tested_concept": "Etomidate is an intravenous imidazole anesthetic that potently inhibits 11β-hydroxylase (with dose-dependent blockade of additional steroidogenic steps) and is used in critically ill patients for rapid emergency control of severe hypercortisolism when oral agents cannot be used",
+      "stem": "A hospitalized ICU patient with life-threatening ectopic ACTH-dependent Cushing syndrome (severe psychosis, refractory hypokalemia, and uncontrolled hypertension) cannot take oral medications. Which intravenous agent rapidly suppresses cortisol synthesis via 11β-hydroxylase inhibition?",
+      "options": [
+        "Etomidate",
+        "Ketoconazole",
+        "Mifepristone",
+        "Triamcinolone"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Etomidate is an intravenous anesthetic that potently inhibits adrenal 11β-hydroxylase (and additional steroidogenic enzymes at higher concentrations), lowering plasma cortisol within hours. Step 2. In critically ill patients unable to tolerate oral therapy, low-dose IV etomidate provides rapid emergency control of severe hypercortisolism, requiring close monitoring for sedation and profound adrenal suppression.",
+      "choice_rationales": [
+        "Correct: Intravenous etomidate rapidly inhibits 11β-hydroxylase for emergency ICU control of life-threatening hypercortisolism when oral medications cannot be taken.",
+        "Incorrect: Ketoconazole is an oral CYP17 inhibitor with a slower onset and hepatotoxicity risk, unsuitable for immediate IV ICU rescue.",
+        "Incorrect: Mifepristone is an oral glucocorticoid receptor antagonist rather than an IV 11β-hydroxylase inhibitor.",
+        "Incorrect: Triamcinolone is an intermediate-acting exogenous glucocorticoid agonist, which would worsen hypercortisolism."
+      ],
+      "condition_name": "Etomidate for Emergency Hypercortisolism",
+      "condition_overview": "IV etomidate potently inhibits 11β-hydroxylase (plus dose-dependent broader blockade) for rapid ICU control of severe hypercortisolism when oral therapy is impossible; monitor for adrenal suppression.",
+      "citations": [
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "question_id": "q-e27-mifepristone-gr-antagonist-hyperglycemia",
+      "source_group_id": "g-c4fe913ae910b2a1c54b",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Glucocorticoid Receptor Antagonist Pharmacology",
+      "tested_concept": "Mifepristone is a competitive glucocorticoid (and progesterone) receptor antagonist indicated for hyperglycemia secondary to endogenous Cushing syndrome; because it blocks the receptor rather than synthesis, plasma cortisol and ACTH RISE despite clinical improvement (so cortisol cannot monitor therapy; contraindicated in pregnancy)",
+      "stem": "A patient with endogenous Cushing syndrome and refractory hyperglycemia starts mifepristone. After 4 weeks, fasting glucose and blood pressure improve markedly, yet repeat serum cortisol and plasma ACTH are higher than baseline. What explains these laboratory results, and what critical contraindication must be verified?",
+      "options": [
+        "GR blockade removes feedback so cortisol and ACTH rise; contraindicated in pregnancy (PR antagonism)",
+        "Incomplete inhibition of 11β-hydroxylase causes rebound cortisol synthesis; contraindicated in cirrhosis due to hepatotoxicity",
+        "Direct stimulation of pituitary MC2R elevates cortisol; contraindicated in patients taking spironolactone",
+        "Displacement of cortisol from CBG artificially raises free cortisol; contraindicated in patients with asthma"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Mifepristone competitively blocks intracellular glucocorticoid receptors (improving Cushing-related hyperglycemia without inhibiting adrenal steroidogenesis); blocking pituitary glucocorticoid receptors removes negative feedback, causing ACTH and cortisol to rise even as the patient improves clinically (so serum cortisol cannot be used to monitor response). Step 2. Because mifepristone also potently antagonizes progesterone receptors (inducing abortion), pregnancy must be excluded.",
+      "choice_rationales": [
+        "Correct: Mifepristone blocks glucocorticoid receptors (raising ACTH/cortisol by removing feedback, so clinical/glycemic markers—not cortisol—track efficacy) and blocks progesterone receptors (contraindicated in pregnancy).",
+        "Incorrect: Mifepristone does not inhibit 11β-hydroxylase (metyrapone/etomidate do); it acts at the glucocorticoid receptor.",
+        "Incorrect: Mifepristone does not stimulate MC2R; it removes glucocorticoid negative feedback on the pituitary.",
+        "Incorrect: Mifepristone acts by nuclear receptor antagonism rather than displacing cortisol from plasma CBG."
+      ],
+      "condition_name": "Mifepristone (Glucocorticoid & Progesterone Receptor Antagonist)",
+      "condition_overview": "Mifepristone competitively blocks GR (treating Cushing-related hyperglycemia; cortisol and ACTH rise so clinical endpoints guide dosing) and PR (contraindicated in pregnancy).",
+      "citations": [
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 26
+        }
+      ]
+    },
+    {
+      "question_id": "q-e27-cbg-binding-cortisol-halflife",
+      "source_group_id": "g-33fe266689d72512172d",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Cortisol Pharmacokinetics & Protein Binding",
+      "tested_concept": "Most circulating cortisol is bound to corticosteroid-binding globulin (CBG) and albumin (60–90 min plasma half-life, hepatic conjugation and urinary excretion); elevated CBG (e.g., oral estrogens/pregnancy) raises measured total serum cortisol without necessarily raising biologically active free cortisol",
+      "stem": "A healthy woman taking combined oral estrogen–progestin contraception has an elevated morning total serum cortisol on routine testing, yet she has no Cushingoid features and normal late-night salivary (free) cortisol. What pharmacokinetic mechanism explains this discrepancy?",
+      "options": [
+        "Estrogen raises hepatic CBG, elevating total cortisol while free active cortisol stays normal",
+        "Estrogen inhibits renal 11β-HSD2, doubling biologically active free cortisol without altering total cortisol",
+        "Progestin blocks hepatic conjugation and extends cortisol's 60–90 minute half-life to 7 days",
+        "Estrogen directly stimulates adrenal StAR expression to cause mild ACTH-independent Cushing syndrome"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Cortisol circulates predominantly bound to corticosteroid-binding globulin (CBG) and albumin, with a plasma half-life of 60–90 minutes before hepatic conjugation and urinary excretion. Step 2. Oral estrogens increase hepatic CBG production, elevating measured total serum cortisol while leaving biologically active free cortisol (reflected by salivary cortisol) normal.",
+      "choice_rationales": [
+        "Correct: Estrogens raise hepatic CBG levels, increasing bound/total serum cortisol while free active cortisol stays normal.",
+        "Incorrect: 11β-HSD2 inhibition (e.g., licorice) activates renal mineralocorticoid receptors rather than raising total serum cortisol via binding proteins.",
+        "Incorrect: Oral contraceptives do not extend cortisol's 60–90 minute half-life to 7 days.",
+        "Incorrect: Oral estrogens alter hepatic CBG synthesis rather than causing autonomous adrenal StAR-driven Cushing syndrome."
+      ],
+      "condition_name": "Cortisol Protein Binding (CBG vs. Albumin) & Half-Life",
+      "condition_overview": "Cortisol (plasma t½ ~60–90 min, hepatic conjugation/renal excretion) binds CBG and albumin; conditions that alter CBG (such as estrogens) change total measured cortisol without changing free active cortisol.",
+      "citations": [
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "question_id": "q-e29-teplizumab-cd3-stage2-t1d",
+      "source_group_id": "g-c31d9a7cedca9f38409f",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Type 1 Diabetes Immunotherapy",
+      "tested_concept": "Teplizumab (Tzield) is an anti-CD3 monoclonal antibody targeting T lymphocytes that slows autoimmune β-cell destruction, delaying progression from Stage 2 T1D (autoimmunity with dysglycemia) to Stage 3 T1D (overt hyperglycemia) without permanently preventing it",
+      "stem": "A 10-year-old child with multiple islet autoantibodies and dysglycemia (Stage 2 type 1 diabetes) receives a 14-day intravenous course of teplizumab (Tzield). What is the molecular target of teplizumab, and what clinical outcome does it achieve?",
+      "options": [
+        "Anti-CD3 on T lymphocytes; delays progression to overt Stage 3 T1D without permanent prevention",
+        "Anti-RANKL on osteoblasts; permanently cures autoimmune β-cell destruction in Stage 1 T1D",
+        "Agonist at β-cell K_ATP channels; stimulates acute insulin release during diabetic ketoacidosis",
+        "Anti-IGF-1R on orbital fibroblasts; reverses insulin resistance in obese adolescents with T2D"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Teplizumab (Tzield) is a humanized anti-CD3 monoclonal antibody directed against T lymphocytes that modulates autoimmune β-cell destruction. Step 2. In Stage 2 T1D (autoimmunity plus dysglycemia) and recent-onset Stage 3 T1D in children 8–17 years, teplizumab delays overt hyperglycemia and slows decline in endogenous insulin—especially valuable in young children—though it does not permanently prevent type 1 diabetes.",
+      "choice_rationales": [
+        "Correct: Teplizumab targets CD3 on T lymphocytes to blunt autoimmune β-cell destruction, delaying Stage 3 T1D onset without permanently preventing disease.",
+        "Incorrect: Denosumab (not teplizumab) targets RANKL, and teplizumab delays—rather than permanently cures—type 1 diabetes.",
+        "Incorrect: Sulfonylureas/meglitinides modulate K_ATP channels; teplizumab is an immunomodulatory anti-CD3 antibody.",
+        "Incorrect: Teprotumumab (not teplizumab) targets IGF-1R for Graves orbitopathy."
+      ],
+      "condition_name": "Teplizumab (Anti-CD3 mAb in Early Type 1 Diabetes)",
+      "condition_overview": "Teplizumab (Tzield) binds CD3 on T cells to slow autoimmune β-cell loss, delaying Stage 2 → Stage 3 T1D progression (and slowing insulin decline in recent-onset Stage 3 pediatric T1D) without permanent prevention.",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 4
+        },
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "question_id": "q-e29-rapid-acting-insulins-lispro-aspart-glulisine",
+      "source_group_id": "g-bb6e3a322f38783e5450",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Rapid-Acting Insulin Analogs",
+      "tested_concept": "Insulin lispro (B28 Lys/B29 Pro swap), insulin aspart (B28 Asp), and insulin glulisine (B3 Lys/B29 Glu) are rapid-acting monomeric analogs (onset 5–15 min, peak 1 hr, duration 3–5 hr) given s.c. before meals or via continuous pump, reducing delayed-meal hypoglycemia risk",
+      "stem": "A patient with type 1 diabetes uses insulin lispro, insulin aspart, or insulin glulisine for mealtime boluses and continuous subcutaneous pump infusion. What pharmacokinetic advantage do these structural modifications provide over regular insulin?",
+      "options": [
+        "Rapid monomer dissociation gives 5–15 min onset, 1-hr peak, and 3–5 hr duration",
+        "Precipitating at tissue pH gives a peakless >24-hour basal plateau suitable for once-daily dosing",
+        "Complexing with protamine and zinc creates an intermediate 12–16 hour duration with a 4–8 hour peak",
+        "Covalent binding to plasma albumin eliminates the need for any basal insulin in type 1 diabetes"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Subtle amino acid substitutions in insulin lispro (B28/B29 swap), insulin aspart (B28 Asp), and insulin glulisine (B3 Lys, B29 Glu) weaken hexamer self-association so they dissociate rapidly into absorbable monomers. Step 2. This produces a 5–15 minute onset, ~1-hour peak, and 3–5 hour duration—matching postprandial glucose excursions closely and reducing late post-meal hypoglycemia compared with regular insulin.",
+      "choice_rationales": [
+        "Correct: Rapid monomer dissociation in lispro, aspart, and glulisine yields 5–15 min onset, 1-hr peak, and 3–5 hr duration for mealtime boluses and pumps.",
+        "Incorrect: Microprecipitation creating a peakless >24-hour basal profile describes long-acting insulin glargine, not rapid-acting analogs.",
+        "Incorrect: Protamine plus zinc complexation describes intermediate-acting NPH (and NPL/NPA) insulins.",
+        "Incorrect: Fatty-acid albumin binding describes long-acting insulin detemir (and semaglutide), not rapid-acting mealtime analogs."
+      ],
+      "condition_name": "Rapid-Acting Insulin Analogs (Lispro, Aspart, Glulisine)",
+      "condition_overview": "Insulin lispro, aspart, and glulisine dissociate rapidly into monomers (onset 5–15 min, peak 1 hr, duration 3–5 hr) for pre-meal boluses and s.c. insulin pumps.",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 11
+        },
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "question_id": "q-e29-regular-nph-npl-npa-premixed",
+      "source_group_id": "g-ac92234bee4ff5958312",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Short-Acting, Intermediate & Premixed Insulins",
+      "tested_concept": "Regular insulin (onset 30 min, peak 2–3 hr) is the standard IV insulin for DKA (and available OTC alongside NPH and 70/30 NPH/regular), whereas NPH (protamine + zinc), NPL, and NPA are intermediate-acting (peak 4–8 hr, duration 12–16 hr) used alone or in 70/30 NPH, 75/25 NPL, and 70/30 NPA premixes",
+      "stem": "A patient arrives in the emergency department with severe diabetic ketoacidosis (DKA) requiring intravenous insulin infusion. Which insulin preparation is standard for IV DKA treatment, and how do intermediate-acting protamine suspensions (NPH, NPL, NPA; or 70/30 NPH, 75/25 NPL, 70/30 NPA premixes) differ?",
+      "options": [
+        "Regular insulin goes IV in DKA; NPH/NPL/NPA protamine suspensions peak at 4–8 hr",
+        "NPH insulin is given IV for DKA; regular insulin is a peakless 24-hour subcutaneous depot",
+        "70/30 NPH/regular premix is given IV for DKA; regular insulin cannot be administered intravenously",
+        "Insulin glargine is given IV for DKA; NPL and NPA are inhaled dry-powder insulins"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Regular insulin (onset ~30 min, peak 2–3 hr, duration 5–10 hr) can be given IV or s.c. and is the standard intravenous insulin for DKA (and is available OTC in most US states alongside NPH and 70/30 NPH). Step 2. NPH (Neutral Protamine Hagedorn), NPL (lispro + protamine), and NPA (aspart + protamine)—including premixes 70/30 NPH, 75/25 NPL, and 70/30 NPA—are subcutaneous intermediate-acting suspensions (peak 4–8 hr, duration 12–16 hr) digested gradually by tissue proteases and are never given IV.",
+      "choice_rationales": [
+        "Correct: Regular insulin is the standard IV therapy for DKA, whereas NPH, NPL, and NPA (and their 70/30 or 75/25 premixes) are subcutaneous protamine suspensions with a 4–8 hour peak.",
+        "Incorrect: Protamine suspensions like NPH must never be injected IV, and regular insulin is short-acting rather than a 24-hour peakless depot.",
+        "Incorrect: Premixed protamine suspensions cannot be given IV; regular insulin is specifically suited for IV infusion.",
+        "Incorrect: Insulin glargine is a subcutaneous long-acting basal analog (not IV), and regular insulin—not NPL/NPA—has an inhaled dry-powder form."
+      ],
+      "condition_name": "Regular Insulin & Intermediate Protamine Insulins (NPH, NPL, NPA)",
+      "condition_overview": "Regular insulin (IV/s.c., standard IV treatment for DKA; OTC with NPH and 70/30). NPH, NPL, NPA (s.c. protamine suspensions, peak 4–8 hr, duration 12–16 hr; premixes 70/30 NPH, 75/25 NPL, 70/30 NPA).",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 9
+        },
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 12
+        },
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "question_id": "q-e29-basal-insulins-detemir-glargine-degludec",
+      "source_group_id": "g-a48cece5b561441322be",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Long-Acting Basal Insulins & Pump Regimens",
+      "tested_concept": "Long-acting peakless basal insulins—insulin detemir (12–24 hr, B29 fatty-acid albumin binding), insulin glargine (>24 hr, A21 Gly + B31/B32 Arg), and insulin degludec (>24 hr)—provide steady background coverage in basal-bolus regimens, whereas continuous s.c. rapid-acting pumps lack any long-acting depot and rapidly risk DKA if interrupted",
+      "stem": "A patient with type 1 diabetes compares a once-daily basal-bolus regimen (insulin glargine, insulin degludec, or insulin detemir plus pre-meal rapid-acting analog) against a continuous subcutaneous insulin pump. Why does an unexpected overnight catheter occlusion on an insulin pump carry a much faster risk of DKA than missing one mealtime bolus on glargine?",
+      "options": [
+        "Pumps lack a basal depot, whereas glargine, degludec, and detemir maintain steady basal levels",
+        "Insulin pumps infuse NPH suspension that precipitates inside the catheter and blocks glucagon release",
+        "Insulin glargine and degludec have a 3-hour duration that prevents ketoacidosis only during meals",
+        "Insulin detemir stimulates endogenous β-cell insulin secretion even when the pump disconnects"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Long-acting basal analogs—insulin detemir (12–24 hr via B29 myristoyl albumin binding), insulin glargine (>24 hr), and insulin degludec (>24 hr)—deliver a peakless 24-hour subcutaneous plateau that restrains lipolysis and ketogenesis between meals. Step 2. Programmable insulin pumps infuse only rapid-acting insulin (3–5 hr duration) with zero subcutaneous long-acting depot, so interrupting pump delivery rapidly precipitates absolute insulin deficiency and DKA.",
+      "choice_rationales": [
+        "Correct: Continuous s.c. pumps use only rapid-acting analog (no long-acting basal depot), so delivery interruption quickly triggers DKA, whereas glargine, degludec, and detemir provide continuous peakless basal coverage.",
+        "Incorrect: Pumps infuse rapid-acting analogs (lispro/aspart/glulisine), never NPH suspension.",
+        "Incorrect: Glargine and degludec have >24-hour peakless basal durations (not 3 hours).",
+        "Incorrect: Insulin detemir is exogenous basal insulin replacement and does not restore endogenous β-cell secretion in T1D."
+      ],
+      "condition_name": "Basal Insulins (Glargine, Detemir, Degludec) & Pump DKA Risk",
+      "condition_overview": "Peakless long-acting basal analogs: detemir (12–24 hr), glargine (>24 hr), degludec (>24 hr). Basal-bolus protects against ketogenesis; s.c. pumps have no basal depot so interruption rapidly risks DKA.",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 11
+        },
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 12
+        },
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "question_id": "q-e29-hypoglycemia-rescue-glucagon-baqsimi-potassium",
+      "source_group_id": "g-c6ec21d0fe482eac916d",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Insulin Adverse Effects & Hypoglycemia Rescue",
+      "tested_concept": "Hypoglycemia is the greatest immediate risk of intensive insulin therapy; unconscious patients without IV access receive IM glucagon (1 mg) or intranasal glucagon powder (Baqsimi 3 mg) to drive hepatic glycogenolysis (requires liver glycogen); insulin also shifts K⁺ intracellularly (used with glucose for severe hyperkalemia; monitor K⁺ in DKA), causes lipohypertrophy (rotate sites), and rare insulin edema (diuretics)",
+      "stem": "A patient with type 1 diabetes is found unconscious at home from severe insulin-induced hypoglycemia with no IV access available. Caregivers administer intranasal glucagon powder (Baqsimi 3 mg) or IM glucagon (1 mg). Why can glucagon rescue fail in a severely malnourished or alcohol-intoxicated patient?",
+      "options": [
+        "Glucagon relies on hepatic glycogenolysis/gluconeogenesis, failing if glycogen is depleted",
+        "Glucagon acts exclusively by mobilizing skeletal muscle glycogen directly into the systemic bloodstream",
+        "Intranasal glucagon requires concurrent IV potassium infusion to activate hepatic glucagon receptors",
+        "Glucagon works by blocking renal SGLT2 transporters to prevent urinary glucose loss"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Hypoglycemia is the greatest immediate danger of intensive insulin therapy; when an unconscious patient lacks IV dextrose access, IM glucagon (1 mg) or intranasal glucagon powder (Baqsimi 3 mg) stimulates hepatic glycogenolysis and gluconeogenesis. Step 2. Because skeletal muscle lacks glucose-6-phosphatase, glucagon relies on hepatic glycogen reserves and can fail when liver glycogen is depleted (e.g., starvation or alcohol binge). Note also that insulin shifts K⁺ intracellularly (enabling IV insulin + glucose therapy for hyperkalemia, while requiring K⁺ replacement in DKA), and rotating injection sites prevents lipohypertrophy (while diuretics treat rare insulin edema).",
+      "choice_rationales": [
+        "Correct: Glucagon (IM or intranasal Baqsimi) mobilizes hepatic glycogenolysis/gluconeogenesis to restore blood glucose and is ineffective if hepatic glycogen is depleted.",
+        "Incorrect: Skeletal muscle lacks glucose-6-phosphatase and glucagon receptors, so muscle glycogen cannot directly supply blood glucose.",
+        "Incorrect: Glucagon activates hepatic Gs-coupled GPCRs directly without requiring IV potassium infusion.",
+        "Incorrect: Blocking renal SGLT2 lowers blood glucose via glucosuria (the opposite of hypoglycemia rescue)."
+      ],
+      "condition_name": "Hypoglycemia Rescue (Glucagon / Baqsimi) & Insulin K⁺ Shift",
+      "condition_overview": "Unconscious hypoglycemia without IV access: IM glucagon (1 mg) or intranasal Baqsimi (3 mg) (requires liver glycogen). Insulin shifts K⁺ intracellularly (IV insulin + glucose treats hyperkalemia; monitor K⁺ in DKA); rotate sites for lipohypertrophy; diuretics for insulin edema.",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 16
+        },
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 17
+        },
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "question_id": "q-e29-pramlintide-amylin-analog",
+      "source_group_id": "g-cd7f176caf914358bde5",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Amylin Analog Pharmacology",
+      "tested_concept": "Pramlintide is a subcutaneous analog of amylin (islet amyloid polypeptide, co-secreted with insulin by β cells) approved for insulin-dependent T1D and T2D with postprandial hyperglycemia; it slows gastric emptying, inhibits glucagon, and increases hypothalamic satiety (weight loss) without directly stimulating insulin release",
+      "stem": "A patient with insulin-dependent type 1 diabetes has persistent postprandial glucose spikes despite mealtime rapid-acting insulin and starts subcutaneous pramlintide immediately before meals. How does pramlintide blunt postprandial hyperglycemia?",
+      "options": [
+        "Slows gastric emptying, suppresses postprandial glucagon, and increases satiety",
+        "Closes pancreatic β-cell K_ATP channels to trigger rapid endogenous insulin exocytosis",
+        "Blocks proximal tubular SGLT2 transporters to excrete excess postprandial glucose in urine",
+        "Activates nuclear PPARγ receptors in adipose tissue over 8–12 weeks to reduce insulin resistance"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Pramlintide is a synthetic analog of amylin (islet amyloid polypeptide), a peptide normally co-secreted with insulin by pancreatic β cells. Step 2. Given s.c. immediately before meals (150-min duration) in insulin-treated T1D or T2D, pramlintide strongly reduces postprandial glucose and promotes weight loss by slowing gastric emptying, suppressing glucagon, and increasing hypothalamic satiety—with GI discomfort and insulin-associated hypoglycemia as main toxicities.",
+      "choice_rationales": [
+        "Correct: Pramlintide mimics β-cell amylin to slow gastric emptying, inhibit glucagon, and increase satiety without directly stimulating insulin release.",
+        "Incorrect: Closing β-cell K_ATP channels describes sulfonylureas and meglitinides, which are ineffective in type 1 diabetes.",
+        "Incorrect: Blocking proximal tubular SGLT2 describes `-gliflozin` agents, not pramlintide.",
+        "Incorrect: Slow nuclear PPARγ activation describes thiazolidinediones (pioglitazone/rosiglitazone), not pramlintide."
+      ],
+      "condition_name": "Pramlintide (Amylin Analog)",
+      "condition_overview": "Pramlintide (s.c. pre-meal amylin analog for insulin-dependent T1D/T2D): slows gastric emptying, inhibits glucagon, increases satiety, lowers postprandial glucose, promotes weight loss; risks GI upset and hypoglycemia with insulin.",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 20
+        }
+      ]
+    },
+    {
+      "question_id": "q-e29-metformin-firstline-ukpds-pcos",
+      "source_group_id": "g-7651983d48fd37b61351",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "First-Line Oral Diabetes Pharmacology",
+      "tested_concept": "Metformin (biguanide) is the standard first-line oral drug for type 2 DM: euglycemic alone (no hypoglycemia), reduces hepatic glucose output and insulin resistance, is weight-neutral/weight-loss, lowers triglycerides/LDL, reduces macrovascular and microvascular mortality (UKPDS), and is used off-label in PCOS",
+      "stem": "A newly diagnosed 49-year-old patient with type 2 diabetes, obesity, and normal renal function begins first-line oral metformin. Which clinical profile accurately reflects metformin's advantages demonstrated in the UKPDS trial and clinical practice?",
+      "options": [
+        "Euglycemic alone, weight-neutral/loss, lowers hepatic glucose output, CV benefit, PCOS use",
+        "High risk of severe hypoglycemia alone, causes marked weight gain, and worsens myocardial infarction risk",
+        "Stimulates β-cell insulin release via K_ATP closure, raises LDL cholesterol, and is restricted to type 1 diabetes",
+        "Blocks proximal tubular SGLT2, causes Fournier gangrene, and requires subcutaneous weekly injection"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Metformin (biguanide) is first-line oral therapy for type 2 diabetes, acting mainly by decreasing hepatic glucose output (↓ gluconeogenesis/glycogenolysis) and improving peripheral insulin sensitivity. Step 2. It is euglycemic alone (no hypoglycemia in monotherapy), weight-neutral/weight-reducing, lowers triglycerides/LDL, reduced diabetes deaths (−42%), all-cause mortality (−36%), and MI (−39%) in UKPDS, delays T2D progression in impaired glucose tolerance, and is used off-label in PCOS.",
+      "choice_rationales": [
+        "Correct: Metformin is euglycemic alone, weight-neutral/weight-loss, lowers hepatic glucose production, cuts macrovascular/microvascular mortality (UKPDS), and treats PCOS off-label.",
+        "Incorrect: Severe hypoglycemia and weight gain characterize sulfonylureas and insulin, not metformin monotherapy.",
+        "Incorrect: K_ATP closure describes sulfonylureas/glinides, and metformin lowers (not raises) triglycerides/LDL.",
+        "Incorrect: SGLT2 blockade and Fournier gangrene belong to `-gliflozin` drugs, and metformin is an oral agent."
+      ],
+      "condition_name": "Metformin (First-Line Biguanide, UKPDS & PCOS)",
+      "condition_overview": "Metformin: first-line oral T2D therapy; euglycemic alone, ↓ hepatic glucose output, weight-neutral/loss, ↓ TG/LDL, reduces macrovascular/microvascular mortality (UKPDS), and used off-label in PCOS.",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 22
+        },
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 23
+        },
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 24
+        }
+      ]
+    },
+    {
+      "question_id": "q-e29-metformin-lactic-acidosis-egfr-bicarb",
+      "source_group_id": "g-e72ebf51cad9b42288f0",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Metformin Safety, Renal Dosing & CKD Chart",
+      "tested_concept": "Metformin carries a Black Box Warning for lactic acidosis (contraindicated if eGFR < 30 mL/min/1.73 m²; at eGFR 30–44 halve dose and do not initiate; treated with sodium bicarbonate/hemodialysis); in CKD Stages 4–5, metformin, sulfonylureas (including glibenclamide, gliquidone, gliclazide), and α-glucosidase inhibitors are avoided/stopped while insulin, pioglitazone, repaglinide, and selected DPP-4i (including vildagliptin/linagliptin) remain usable",
+      "stem": "A 71-year-old man on metformin develops acute kidney injury (eGFR drops to 21 mL/min/1.73 m²), muscle weakness, cold limbs, dyspnea, and severe high-anion-gap metabolic acidosis with markedly elevated lactate. What is metformin's Black Box Warning toxicity, its eGFR cutoff, and the preferred pharmacologic agent to raise plasma pH?",
+      "options": [
+        "Lactic acidosis; contraindicated at eGFR < 30; treat with sodium bicarbonate (or dialysis)",
+        "Euglycemic ketoacidosis; contraindicated at eGFR < 60 mL/min/1.73 m²; treat with thiamine alone",
+        "Severe prolonged hypoglycemia; contraindicated at eGFR < 90 mL/min/1.73 m²; treat with 5% dextrose alone",
+        "Acute necrotizing pancreatitis; contraindicated only in Stage 5 ESRD; treat with intravenous NAD"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Metformin is excreted unchanged renally and carries a Black Box Warning for metformin-associated lactic acidosis (MALA): do not use when eGFR < 30 mL/min/1.73 m² (halve dose and do not initiate at eGFR 30–44; also avoid in hepatic failure, alcohol abuse, or cardiopulmonary insufficiency). Step 2. Preferred therapy to raise plasma pH in lactic acidosis is sodium bicarbonate (with hemodialysis in severe cases). On the CKD chart, metformin, SUs (glyburide/glibenclamide, gliclazide, gliquidone), and acarbose/miglitol stop at advanced CKD, whereas insulin, pioglitazone, repaglinide, and DPP-4 inhibitors (including vildagliptin/linagliptin) can still be used.",
+      "choice_rationales": [
+        "Correct: Metformin's Black Box Warning is lactic acidosis (contraindicated at eGFR < 30 mL/min/1.73 m²), and sodium bicarbonate is the preferred agent to raise plasma pH (with hemodialysis if severe).",
+        "Incorrect: Euglycemic DKA is an SGLT2 inhibitor warning, and thiamine does not correct metformin-associated lactic acidosis.",
+        "Incorrect: Metformin is euglycemic alone (not a hypoglycemia Black Box Warning), and 5% dextrose does not correct lactic acidosis.",
+        "Incorrect: Pancreatitis is an incretin concern, not metformin's Black Box Warning, and NAD is not the therapy for MALA."
+      ],
+      "condition_name": "Metformin Lactic Acidosis, eGFR Cutoffs & CKD Drug Chart",
+      "condition_overview": "Metformin Black Box Warning: lactic acidosis (stop at eGFR < 30; halve/don't start at 30–44; treat with sodium bicarbonate/hemodialysis). CKD chart contrasts agents stopped (metformin, glibenclamide/gliclazide/gliquidone, acarbose/miglitol) vs. usable (insulin, pioglitazone, repaglinide, DPP-4i incl. vildagliptin).",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 25
+        },
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 26
+        },
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 27
+        }
+      ]
+    },
+    {
+      "question_id": "q-e29-incretin-analogs-exenatide-semaglutide-tirzepatide",
+      "source_group_id": "g-cb1fd42ad45771823852",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Incretin Peptide Analogs (-tide)",
+      "tested_concept": "Incretin peptide analogs (-tide)—exenatide (reptilian GLP-1, BID & weekly Bydureon), semaglutide (albumin-binding fatty acid, weekly s.c. or oral 30 min fasting), tirzepatide (dual GLP-1/GIP), liraglutide (daily), albiglutide (albumin fusion), dulaglutide (IgG-Fc), and lixisenatide—reduce CV morbidity/mortality and cause weight loss, with rare pancreatitis and boxed warning for rodent thyroid C-cell tumors (avoid in MTC/MEN2)",
+      "stem": "A patient with type 2 diabetes, obesity, and established atherosclerotic cardiovascular disease adds a `-tide` incretin agonist (such as exenatide/Bydureon, liraglutide, dulaglutide, albiglutide, lixisenatide, semaglutide, or dual GLP-1/GIP agonist tirzepatide) to metformin. Which clinical benefits and boxed warning characterize this class?",
+      "options": [
+        "Lowers CV mortality and promotes weight loss; boxed warning for thyroid C-cell tumors (MTC/MEN2)",
+        "Increases heart failure hospitalizations and causes marked weight gain; boxed warning for lactic acidosis",
+        "Weight-neutral with less HbA1c efficacy than DPP-4 inhibitors; boxed warning for Fournier gangrene",
+        "Stimulates glucose-independent insulin release via K_ATP closure; boxed warning for bladder cancer"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. `-tide` incretin peptide analogs (exenatide/Bydureon, liraglutide, lixisenatide, albiglutide, dulaglutide, semaglutide, and dual GLP-1/GIP agonist tirzepatide) enhance glucose-dependent insulin secretion, suppress glucagon, slow gastric emptying, and curb hypothalamic appetite—delivering strong postprandial lowering, weight loss, and proven cardiovascular mortality reduction. Step 2. Key safety warnings include GI discomfort, rare pancreatitis, and a boxed warning for rodent thyroid C-cell tumors (contraindicated in personal/family history of medullary thyroid carcinoma or MEN2).",
+      "choice_rationales": [
+        "Correct: GLP-1/incretin `-tide` analogs reduce cardiovascular morbidity/mortality and cause weight loss, while carrying a boxed warning for thyroid C-cell tumors (avoid in MTC/MEN2) and rare pancreatitis.",
+        "Incorrect: Weight gain and heart failure belong to TZDs, and lactic acidosis is metformin's boxed warning.",
+        "Incorrect: Weight-neutrality with lower efficacy describes DPP-4 inhibitors (`-gliptin`), and Fournier gangrene belongs to SGLT2 inhibitors.",
+        "Incorrect: K_ATP closure describes sulfonylureas, and bladder cancer is a rare pioglitazone concern."
+      ],
+      "condition_name": "Incretin Peptide Analogs (-tide: Exenatide, Semaglutide, Tirzepatide, Liraglutide, Dulaglutide, Albiglutide, Lixisenatide)",
+      "condition_overview": "Incretin `-tide` analogs (exenatide/Bydureon, semaglutide, tirzepatide, liraglutide, albiglutide, dulaglutide, lixisenatide): ↑ glucose-dependent insulin, ↓ glucagon, slow gastric emptying, weight loss, CV benefit; boxed warning for thyroid C-cell tumors (MTC/MEN2) and rare pancreatitis.",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 28
+        },
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 29
+        }
+      ]
+    },
+    {
+      "question_id": "q-e29-dpp4-inhibitors-gliptins-linagliptin",
+      "source_group_id": "g-72d0e0c339c5d9f243bb",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "DPP-4 Inhibitors (-gliptin)",
+      "tested_concept": "DPP-4 inhibitors (-gliptin: sitagliptin, saxagliptin, linagliptin, alogliptin, vildagliptin) orally prolong endogenous GLP-1/GIP, are well tolerated (mild URI/nasopharyngitis), are WEIGHT NEUTRAL with less HbA1c efficacy than GLP-1 analogs, and require renal dose reduction EXCEPT linagliptin",
+      "stem": "How do oral DPP-4 inhibitors (`-gliptin`: sitagliptin, saxagliptin, linagliptin, alogliptin, vildagliptin) compare clinically with injectable/oral GLP-1 receptor agonists (`-tide`), and which `-gliptin` agent avoids renal dose reduction in CKD?",
+      "options": [
+        "Weight-neutral, weaker than GLP-1 analogs (URI/nasopharyngitis); linagliptin needs no renal adjustment",
+        "Produce greater weight loss and CV mortality reduction than GLP-1 analogs; sitagliptin requires no renal dose adjustment",
+        "Cause severe lactic acidosis at eGFR < 30; saxagliptin is given subcutaneously once weekly",
+        "Block renal SGLT2 to cause glucosuria and weight loss; alogliptin causes Fournier gangrene"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. DPP-4 inhibitors (sitagliptin, saxagliptin, linagliptin, alogliptin, vildagliptin) inhibit the DPP-4 enzyme that degrades endogenous GLP-1 and GIP; they are oral, well tolerated (increased nasopharyngitis/URI), **weight neutral** (do not cause weight loss), and have less HbA1c-lowering efficacy than GLP-1 receptor agonists. Step 2. Most DPP-4 inhibitors are renally excreted and require dose reduction in renal impairment, **except linagliptin**, which is given at its normal dose even in CKD.",
+      "choice_rationales": [
+        "Correct: DPP-4 inhibitors (`-gliptin`) are oral, weight-neutral, and less potent than GLP-1 analogs (with URI/nasopharyngitis), and linagliptin uniquely requires no renal dose reduction.",
+        "Incorrect: GLP-1 analogs—not DPP-4 inhibitors—produce weight loss and greater efficacy, and sitagliptin requires renal dose adjustment (linagliptin does not).",
+        "Incorrect: Lactic acidosis is metformin's boxed warning, and all `-gliptin` agents are oral.",
+        "Incorrect: SGLT2 blockade and Fournier gangrene belong to `-gliflozin` agents, not DPP-4 inhibitors."
+      ],
+      "condition_name": "DPP-4 Inhibitors (-gliptin: Sitagliptin, Saxagliptin, Linagliptin, Alogliptin, Vildagliptin)",
+      "condition_overview": "Oral `-gliptin` DPP-4 inhibitors prolong endogenous incretins, are weight-neutral with lower efficacy than GLP-1 analogs, cause mild nasopharyngitis/URI, and need renal dose reduction except linagliptin.",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 26
+        },
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 30
+        }
+      ]
+    },
+    {
+      "question_id": "q-e29-sulfonylureas-second-vs-first-gen-octreotide",
+      "source_group_id": "g-dc8dbaf0f40441060a31",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Sulfonylureas & Overdose Rescue",
+      "tested_concept": "Second-generation sulfonylureas (gl-: glyburide, glipizide, glimepiride) and obsolete first-generation tolbutamide bind SUR on β-cell K_ATP channels to trigger glucose-independent insulin release (third-line add-ons); major risks are weight gain and severe prolonged hypoglycemia (especially in elderly/renal impairment), rescued with glucose plus octreotide",
+      "stem": "An 81-year-old patient with type 2 diabetes and worsening renal function takes a second-generation `gl-` sulfonylurea (glyburide, glipizide, or glimepiride; compared with obsolete first-generation tolbutamide) and presents with recurrent severe prolonged hypoglycemia despite IV dextrose boluses. Which pharmacologic antidote directly suppresses continued β-cell insulin release in severe sulfonylurea overdose?",
+      "options": [
+        "Octreotide (somatostatin analog suppressing β-cell insulin release)",
+        "Sodium bicarbonate (alkalinizing urine to prevent lactic acidosis)",
+        "Pramlintide (amylin analog slowing gastric carbohydrate emptying)",
+        "Teplizumab (anti-CD3 antibody blocking T-cell β-cell destruction)"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Sulfonylureas (2nd-gen glyburide, glipizide, glimepiride; obsolete 1st-gen tolbutamide, which also carried ischemic-preconditioning CV concern) bind the SUR subunit of β-cell K_ATP channels to trigger glucose-independent insulin release—causing weight gain and dangerous, prolonged hypoglycemia (especially in elderly patients or renal/hepatic impairment). Step 2. In severe sulfonylurea overdose, dextrose alone can trigger rebound insulin release; **octreotide** (a somatostatin analog) directly inhibits pancreatic insulin secretion alongside glucose support.",
+      "choice_rationales": [
+        "Correct: Octreotide activates β-cell somatostatin receptors to directly suppress ongoing sulfonylurea-driven insulin secretion in severe overdose.",
+        "Incorrect: Sodium bicarbonate treats metformin-associated lactic acidosis, not sulfonylurea hypoglycemia.",
+        "Incorrect: Pramlintide slows gastric emptying and suppresses glucagon, which would worsen rather than rescue hypoglycemia.",
+        "Incorrect: Teplizumab is an anti-CD3 monoclonal antibody for early type 1 diabetes, not an acute hypoglycemia antidote."
+      ],
+      "condition_name": "Sulfonylureas (Glyburide, Glipizide, Glimepiride, Tolbutamide) & Octreotide Rescue",
+      "condition_overview": "Sulfonylureas close β-cell K_ATP channels (bypassing glucose dependence), causing weight gain and severe prolonged hypoglycemia (especially in elderly/CKD); severe overdose is treated with glucose plus octreotide.",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 31
+        },
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 32
+        }
+      ]
+    },
+    {
+      "question_id": "q-e29-meglitinides-repaglinide-nateglinide",
+      "source_group_id": "g-b24fdb47076e19354a66",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Non-Sulfonylurea K_ATP Modulators (-glinide)",
+      "tested_concept": "Repaglinide (peak 1 hr, duration 4–5 hr; usable in CKD Stages 4–5) and nateglinide (peak 1 hr, duration <4 hr) are non-sulfonylurea `-glinide` K_ATP channel blockers taken immediately before meals primarily to control postprandial hyperglycemia, with hypoglycemia as main toxicity",
+      "stem": "A patient with type 2 diabetes and irregular meal schedules needs a short-acting oral K_ATP channel blocker taken right before each meal to target postprandial hyperglycemia without prolonged overnight insulin secretion. Which drug class and agents fit this profile?",
+      "options": [
+        "Non-sulfonylurea glinides: repaglinide (4–5 hr) and nateglinide (<4 hr)",
+        "Biguanides: metformin immediate-release taken once weekly before bed",
+        "Thiazolidinediones: pioglitazone and rosiglitazone taken for rapid 1-hour postprandial peak",
+        "Long-acting basal insulins: insulin glargine and insulin degludec taken before meals"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Repaglinide (duration 4–5 hr; also usable in advanced CKD) and nateglinide (duration <4 hr) are non-sulfonylurea K_ATP channel modulators (`-glinide` suffix) that peak within ~1 hour. Step 2. Taken immediately before meals, they stimulate rapid, brief insulin secretion targeting postprandial hyperglycemia (skipping a dose if a meal is skipped), with hypoglycemia as their primary adverse effect.",
+      "choice_rationales": [
+        "Correct: Repaglinide and nateglinide (`-glinide`) are rapid-onset, short-duration K_ATP modulators taken immediately before meals for postprandial hyperglycemia.",
+        "Incorrect: Metformin is a biguanide that lowers fasting hepatic glucose output rather than acting as a rapid pre-meal K_ATP secretagogue.",
+        "Incorrect: TZDs act via nuclear PPARγ with a slow onset over weeks to months, not a 1-hour pre-meal peak.",
+        "Incorrect: Glargine and degludec are >24-hour peakless basal insulins, not oral pre-meal K_ATP blockers."
+      ],
+      "condition_name": "Meglitinides (-glinide: Repaglinide, Nateglinide)",
+      "condition_overview": "Repaglinide (peak 1 hr, duration 4–5 hr; CKD-usable) and nateglinide (peak 1 hr, duration <4 hr) are oral pre-meal K_ATP blockers targeting postprandial hyperglycemia; main toxicity is hypoglycemia.",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 26
+        },
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 32
+        }
+      ]
+    },
+    {
+      "question_id": "q-e29-tzds-ppargamma-visceral-fat-cyp2c8",
+      "source_group_id": "g-00692bc3b52c9a91caf5",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Thiazolidinedione Mechanism & CYP2C8 Interactions",
+      "tested_concept": "Thiazolidinediones (pioglitazone, rosiglitazone, withdrawn troglitazone) activate nuclear PPARγ/RXRα in adipose tissue, causing slow onset over weeks to months, redistributing fat from visceral to subcutaneous depots (lowering TNF-α and improving muscle insulin sensitivity), and are metabolized by hepatic CYP2C8 (inhibited by gemfibrozil → lower TZD dose; induced by rifampin → raise TZD dose)",
+      "stem": "A patient with type 2 diabetes starts oral pioglitazone. After 16 weeks, fasting glucose and HbA1c drop markedly and CT shows decreased visceral fat alongside increased subcutaneous fat. Why does pioglitazone take weeks to months for full effect, and how must its dose change if the patient starts gemfibrozil versus rifampin?",
+      "options": [
+        "PPARγ/RXRα transcriptional remodeling takes weeks; reduce with gemfibrozil, raise with rifampin (CYP2C8)",
+        "Slow renal SGLT2 saturation takes weeks to months; double dose with gemfibrozil and stop with rifampin",
+        "Gradual β-cell K_ATP channel synthesis takes weeks to months; metabolized exclusively by renal excretion without CYP interactions",
+        "Delayed DPP-4 enzyme regeneration takes weeks to months; inhibited by rifampin and induced by gemfibrozil"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Pioglitazone (and rosiglitazone) activates nuclear PPARγ/RXRα predominantly in adipose tissue, shifting lipid storage from metabolically harmful visceral fat to subcutaneous fat and lowering adipose inflammatory cytokines (TNF-α) to sensitize skeletal muscle—a transcriptional mechanism requiring weeks to months for full glycemic effect. Step 2. Because TZDs are metabolized by hepatic **CYP2C8**, co-administration with the CYP2C8 inhibitor **gemfibrozil** requires lowering the TZD dose, whereas the CYP2C8 inducer **rifampin** requires raising the TZD dose.",
+      "choice_rationales": [
+        "Correct: PPARγ/RXRα nuclear gene remodeling causes slow onset (weeks–months) and visceral-to-subcutaneous fat redistribution; hepatic CYP2C8 metabolism requires dose reduction with gemfibrozil and dose increase with rifampin.",
+        "Incorrect: TZDs do not target renal SGLT2, and gemfibrozil inhibits (raises levels of)—rather than induces—CYP2C8.",
+        "Incorrect: TZDs are euglycemic insulin sensitizers metabolized by hepatic CYP2C8, not renally cleared K_ATP blockers.",
+        "Incorrect: This reverses the CYP2C8 roles of gemfibrozil (inhibitor) and rifampin (inducer) and misstates the PPARγ target."
+      ],
+      "condition_name": "Thiazolidinediones (PPARγ, Fat Redistribution & CYP2C8 Interactions)",
+      "condition_overview": "TZDs (pioglitazone, rosiglitazone) activate adipose nuclear PPARγ/RXRα (slow onset over weeks–months; visceral → subcutaneous fat shift; ↓ TG, ↑ HDL). Metabolized by CYP2C8 (gemfibrozil inhibits → ↓ dose; rifampin induces → ↑ dose).",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 34
+        },
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 35
+        }
+      ]
+    },
+    {
+      "question_id": "q-e29-tzds-toxicities-hf-fracture-bladder-mi",
+      "source_group_id": "g-129515055cdb1e90b0e1",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Thiazolidinedione Adverse Effects & Agent Distinctions",
+      "tested_concept": "TZD class toxicities include fluid retention/weight gain, congestive heart failure (contraindicated), and osteoporosis/bone fractures in women; agent-specific toxicities include rare bladder cancer with pioglitazone, restricted CV/MI/stroke concern with rosiglitazone, and withdrawal of troglitazone for hepatotoxicity",
+      "stem": "Which shared class contraindication applies to all thiazolidinediones (TZDs), and which agent-specific toxicities distinguish pioglitazone, rosiglitazone, and withdrawn troglitazone?",
+      "options": [
+        "Class: HF and female fractures; pioglitazone: bladder cancer; rosiglitazone: MI/stroke; troglitazone: hepatotoxicity",
+        "Class: lactic acidosis (plus pancreatitis); pioglitazone: Fournier gangrene; rosiglitazone: thyroid C-cell tumors; troglitazone: hypoglycemia",
+        "Class: severe hypoglycemia alone (plus weight loss); pioglitazone: urinary tract infections; rosiglitazone: flatulence; troglitazone: nasopharyngitis",
+        "Class: hyperkalemia (plus adrenal crisis); pioglitazone: osteonecrosis of the jaw; rosiglitazone: gout; troglitazone: nephrotoxicity"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. All TZDs cause fluid retention, weight gain, exacerbation/precipitation of **congestive heart failure** (contraindicated in CHF—sharply contrasting with SGLT2 inhibitors), and increased **osteoporosis/fractures in women**. Step 2. Agent-specific distinctions: **pioglitazone** carries a rare risk of **bladder cancer**, **rosiglitazone** was restricted for possible **MI/stroke**, and **troglitazone** was withdrawn from the market for severe **hepatotoxicity**.",
+      "choice_rationales": [
+        "Correct: TZDs are contraindicated in CHF and raise fracture risk in women; pioglitazone is linked to rare bladder cancer, rosiglitazone to MI/stroke concern, and troglitazone was withdrawn for hepatotoxicity.",
+        "Incorrect: Lactic acidosis is metformin, Fournier gangrene is SGLT2i, and thyroid C-cell tumors are GLP-1 analogs.",
+        "Incorrect: TZDs are euglycemic alone and cause weight gain (not weight loss); flatulence is acarbose/miglitol and nasopharyngitis is DPP-4i.",
+        "Incorrect: ONJ is bisphosphonates/denosumab, not pioglitazone."
+      ],
+      "condition_name": "TZD Toxicities (Pioglitazone, Rosiglitazone, Troglitazone)",
+      "condition_overview": "TZD class risks: fluid retention, CHF (contraindicated), female osteoporosis/fractures. Pioglitazone: rare bladder cancer; rosiglitazone: possible MI/stroke; troglitazone: withdrawn for hepatotoxicity.",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 36
+        }
+      ]
+    },
+    {
+      "question_id": "q-e29-sglt2-inhibitors-mechanism-dka-fournier",
+      "source_group_id": "g-dfb5e7ba463f65dcb75b",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "SGLT2 Inhibitors (-gliflozin) & Safety Warnings",
+      "tested_concept": "SGLT2 inhibitors (-gliflozin: canagliflozin, dapagliflozin, empagliflozin, ertugliflozin, bexagliflozin) block proximal tubular SGLT2 (90% of filtered glucose reabsorption, lowering glycosuria threshold from ~180 to ~90 mg/dL) to cause insulin-independent osmotic diuresis (↓ glucose, ↓ BP, ↓ weight); key warnings include genital fungal infections, UTIs, dehydration, euglycemic DKA, lower-limb amputation (some agents), and rare Fournier gangrene",
+      "stem": "A patient with type 2 diabetes starts a `-gliflozin` SGLT2 inhibitor (canagliflozin, dapagliflozin, empagliflozin, ertugliflozin, or bexagliflozin) and experiences mild weight loss and lower blood pressure. Which renal transport shift explains its action, and which serious adverse effects carry explicit FDA warnings?",
+      "options": [
+        "Blocks proximal SGLT2 (threshold ~180 → ~90 mg/dL); genital mycosis, euglycemic DKA, Fournier gangrene",
+        "Blocks collecting duct ENaC channels (raising serum K⁺); warns of thyroid C-cell tumors and lactic acidosis",
+        "Stimulates β-cell K_ATP closure (raising insulin); warns of congestive heart failure and bladder cancer",
+        "Inhibits intestinal α-glucosidase (delaying starch digestion); warns of severe hepatotoxicity and pancreatitis"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. SGLT2 inhibitors (`-gliflozin`: canagliflozin, dapagliflozin, empagliflozin, ertugliflozin, bexagliflozin) act as a diuretic class blocking proximal tubular SGLT2 (which reabsorbs ~90% of filtered glucose), dropping the renal glycosuria threshold from ~180 mg/dL to ~90 mg/dL and lowering glucose, BP, and weight independently of insulin. Step 2. Key adverse effects and FDA warnings include polyuria/dehydration, genital fungal infections, UTIs, lower-limb amputation (some agents), **ketoacidosis (including euglycemic DKA)**, and rare **Fournier's gangrene** (necrotizing perineal infection).",
+      "choice_rationales": [
+        "Correct: SGLT2 inhibitors block proximal tubular SGLT2 (threshold ~180 → ~90 mg/dL) and carry warnings for genital mycotic infections, euglycemic DKA, and rare Fournier gangrene.",
+        "Incorrect: ENaC blockade is amiloride/triamterene (not SGLT2i), and thyroid C-cell tumors/lactic acidosis belong to GLP-1 analogs and metformin.",
+        "Incorrect: K_ATP closure is sulfonylureas, and CHF/bladder cancer belong to TZDs (SGLT2 inhibitors actually prevent HF hospitalization).",
+        "Incorrect: Intestinal α-glucosidase inhibition describes acarbose and miglitol, not `-gliflozin` drugs."
+      ],
+      "condition_name": "SGLT2 Inhibitors (-gliflozin: Mechanism, Euglycemic DKA & Fournier Gangrene)",
+      "condition_overview": "Canagliflozin, dapagliflozin, empagliflozin, ertugliflozin, bexagliflozin block proximal SGLT2 (threshold ~180 → ~90 mg/dL), lowering glucose, BP, and weight; warnings: genital fungal infections, UTI, euglycemic DKA, amputation, rare Fournier gangrene.",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 37
+        },
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 38
+        }
+      ]
+    },
+    {
+      "question_id": "q-e29-sglt2-cv-hf-renal-benefits",
+      "source_group_id": "g-417f1177370d45292572",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "SGLT2 Inhibitor Cardiorenal Outcomes",
+      "tested_concept": "SGLT2 inhibitors reduce cardiovascular death, heart failure hospitalization, and renal disease progression (empagliflozin in EMPA-REG OUTCOME; canagliflozin in CANVAS), and dapagliflozin is FDA-approved for heart failure even in patients WITHOUT diabetes—contrasting directly with TZDs",
+      "stem": "A 64-year-old patient with symptomatic heart failure with reduced ejection fraction—and NO history of diabetes—is prescribed an agent originally developed as an antidiabetic drug that now carries FDA approval for heart failure independent of diabetes. Which agent and outcome profile match this indication?",
+      "options": [
+        "Dapagliflozin (with empagliflozin/canagliflozin), cutting HF hospitalization, CV death, and renal decline",
+        "Pioglitazone (TZD class), reducing heart failure hospitalization by promoting renal sodium retention",
+        "Glyburide (sulfonylurea class), reducing cardiovascular mortality in non-diabetic heart failure",
+        "Acarbose (α-glucosidase inhibitor), reducing heart failure mortality by blocking proximal tubular glucose uptake"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Major outcome trials established dramatic cardiorenal protection for SGLT2 inhibitors: **empagliflozin** (EMPA-REG OUTCOME: ↓ CV death, ↓ all-cause death, ↓ HF hospitalization) and **canagliflozin** (CANVAS: ↓ CV events, ↓ HF hospitalization, ↓ renal progression/albuminuria). Step 2. **Dapagliflozin** is explicitly FDA-approved for **heart failure even without diabetes**, standing in direct contrast to TZDs (which precipitate CHF).",
+      "choice_rationales": [
+        "Correct: Dapagliflozin is FDA-approved for heart failure even without diabetes, reflecting the class-wide HF, CV, and renal benefits shown for empagliflozin and canagliflozin.",
+        "Incorrect: TZDs such as pioglitazone cause fluid retention and are contraindicated in congestive heart failure.",
+        "Incorrect: Sulfonylureas (glyburide) do not reduce CV mortality and would cause dangerous hypoglycemia in a non-diabetic patient.",
+        "Incorrect: Acarbose acts in the intestinal brush border and does not block proximal tubular SGLT2 or treat heart failure."
+      ],
+      "condition_name": "SGLT2 Cardiorenal Benefits (Empagliflozin, Canagliflozin, Dapagliflozin)",
+      "condition_overview": "Empagliflozin (EMPA-REG) and canagliflozin (CANVAS) reduce CV events, HF hospitalization, and renal progression; dapagliflozin is FDA-approved for heart failure even without diabetes.",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 39
+        },
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 40
+        }
+      ]
+    },
+    {
+      "question_id": "q-e29-alpha-glucosidase-acarbose-miglitol-colesevelam",
+      "source_group_id": "g-6ffcb9aa09e489cb0f1a",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Intestinal Antidiabetic Agents (Acarbose, Miglitol, Colesevelam)",
+      "tested_concept": "Acarbose and miglitol (α-glucosidase inhibitors taken before meals) block brush-border breakdown of complex starches/disaccharides to monosaccharides (delaying glucose absorption, causing flatulence/diarrhea/low compliance; stop at eGFR <30), whereas colesevelam is a bile-acid sequestrant providing mild glucose lowering plus LDL cholesterol reduction",
+      "stem": "Two oral agents act within the gastrointestinal lumen without directly stimulating β-cell insulin release: acarbose/miglitol and colesevelam. How do their mechanisms and clinical side-effect profiles compare?",
+      "options": [
+        "Acarbose/miglitol block intestinal α-glucosidase (GI gas); colesevelam binds bile acids (mild glucose + LDL drop)",
+        "Acarbose and miglitol sequester bile acids (lowering LDL); colesevelam inhibits pancreatic lipase (causing oily spotting)",
+        "Acarbose and miglitol close β-cell K_ATP channels; colesevelam blocks renal SGLT2 to cause glucosuria",
+        "Both classes activate nuclear PPARγ in adipocytes and carry a boxed warning for congestive heart failure"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. **Acarbose** and **miglitol** are α-glucosidase inhibitors taken immediately before meals to inhibit intestinal brush-border cleavage of complex starches and disaccharides into absorbable monosaccharides, blunting postprandial spikes (insulin-sparing) at the cost of flatulence, diarrhea, and abdominal pain (low compliance). Step 2. **Colesevelam** is a bile-acid sequestrant that provides mild fasting and postprandial glucose lowering alongside LDL cholesterol reduction (with GI constipation/bloating).",
+      "choice_rationales": [
+        "Correct: Acarbose and miglitol inhibit intestinal α-glucosidase (causing flatulence/diarrhea from undigested carbs), while colesevelam is a bile-acid sequestrant that mildly lowers glucose and reduces LDL.",
+        "Incorrect: This swaps colesevelam's bile-acid sequestration with acarbose/miglitol, and orlistat (not colesevelam) inhibits pancreatic lipase.",
+        "Incorrect: Neither class closes β-cell K_ATP channels nor blocks renal SGLT2.",
+        "Incorrect: PPARγ activation and CHF contraindication belong to thiazolidinediones, not gut-acting acarbose/miglitol or colesevelam."
+      ],
+      "condition_name": "α-Glucosidase Inhibitors (Acarbose, Miglitol) & Colesevelam",
+      "condition_overview": "Acarbose & miglitol: pre-meal α-glucosidase inhibitors delaying carb absorption (flatulence/diarrhea). Colesevelam: bile-acid sequestrant offering mild glucose reduction plus LDL lowering.",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 41
+        }
+      ]
+    },
+    {
+      "question_id": "q-e29-bromocriptine-cycloset-mace-dosing",
+      "source_group_id": "g-35ac251b8bca1c316038",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Central Dopamine Agonist in Type 2 Diabetes",
+      "tested_concept": "Rapid-release oral bromocriptine (CYCLOSET, a D₂ agonist related to cabergoline) is FDA-approved for T2D, taken within 2 hours of waking on an empty stomach (staying upright ~30 min) to reset proposed CNS circadian/sympathetic tone; it produces modest HbA1c lowering yet showed a striking 55% 12-month MACE reduction (viewed with clinical skepticism) with nausea/headache",
+      "stem": "Rapid-release oral bromocriptine (CYCLOSET, a dopamine D₂ agonist cross-linked to cabergoline) is FDA-approved for type 2 diabetes. What specific morning administration rule and surprising cardiovascular trial finding are emphasized for this agent?",
+      "options": [
+        "Take within 2 hr of waking fasting; modest HbA1c drop yet 55% 12-mo MACE reduction",
+        "Take immediately before bedtime with a high-fat meal; 3.5% HbA1c drop with severe hypoglycemia",
+        "Inject subcutaneously once weekly; increases heart failure hospitalizations by 55% via PPARγ activation",
+        "Take with every meal to block starch digestion; eliminates the need for insulin in type 1 diabetes"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Rapid-release oral **bromocriptine** (CYCLOSET, a dopamine D₂ agonist) is taken **within 2 hours of waking on an empty stomach** (staying upright ~30 min) based on a proposed CNS/sympathetic circadian reset mechanism; main adverse effects are nausea, vomiting, and headache. Step 2. Although its HbA1c reduction is modest, a 12-month trial reported a surprising **55% reduction in major adverse cardiovascular events (MACE)**—a finding Dr. Powers emphasizes alongside healthy clinical skepticism.",
+      "choice_rationales": [
+        "Correct: Rapid-release bromocriptine (CYCLOSET) is taken within 2 hours of waking on an empty stomach and produced a modest HbA1c drop alongside a reported 55% 12-month MACE reduction.",
+        "Incorrect: It is taken within 2 hours of waking on an empty stomach (not bedtime with fat) and does not cause severe hypoglycemia.",
+        "Incorrect: Bromocriptine is an oral D₂ agonist (not a weekly injectable PPARγ agonist).",
+        "Incorrect: Blocking starch digestion is acarbose/miglitol, and bromocriptine does not replace insulin in type 1 diabetes."
+      ],
+      "condition_name": "Rapid-Release Bromocriptine (CYCLOSET) in Type 2 Diabetes",
+      "condition_overview": "Oral rapid-release bromocriptine (D₂ agonist, cross-linked to cabergoline): take within 2 hr of waking on empty stomach; modest HbA1c drop, proposed CNS circadian reset, 55% 12-mo MACE reduction (with skepticism), nausea/headache.",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 42
+        }
+      ]
     }
   ],
   "cases": [],
