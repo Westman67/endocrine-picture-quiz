@@ -746,7 +746,7 @@ textarea { min-height: 70px; }
   background: var(--surface-soft);
   overflow: hidden;
 }
-.choice-image a { display: block; background: #fafbf9; padding: 6px; }
+.choice-image a { display: block; background: #fafbf9; padding: 6px; cursor: zoom-in; }
 .choice-image img {
   display: block;
   width: 100%;
@@ -1080,6 +1080,13 @@ dialog img { max-width: 100%; max-height: 75vh; object-fit: contain; }
   .theme-toggle {
     min-inline-size: 44px;
   }
+}
+
+/* Keep all bank tabs visible on compact desktop headers. */
+@media (min-width: 1181px) and (max-width: 1360px) {
+  .brand-sub { display: none; }
+  .bank-switch a { padding-inline: 5px; }
+  .top-actions { gap: 6px; }
 }
 
 /* Tablet wrap before header crowds */

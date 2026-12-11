@@ -12601,6 +12601,13 @@
           }
         ],
         null
+      ],
+      "choice_rationales": [
+        "Incorrect: Excessive oral Ca²⁺ intake (milk-alkali syndrome) is an uncommon etiology compared with malignancy. Pairing it with primary hyperparathyroidism misses the second leading cause overall.",
+        "Incorrect: Thiazide diuretics enhance distal tubular Ca²⁺ reabsorption and cause mild hypercalcemia, usually unmasking underlying disease. They are far less common than primary hyperparathyroidism.",
+        "Incorrect: Excess vitamin D intake elevates gut Ca²⁺ absorption and suppresses PTH, but it accounts for a small fraction of cases. Malignancy is vastly more frequent as a cause of hypercalcemia.",
+        "Correct: Primary hyperparathyroidism (commonest in outpatients) and malignancy (commonest in inpatients, often via PTHrP) together cause roughly 90% of hypercalcemia cases. Both lower PO₄³⁻.",
+        "Incorrect: Although malignancy is a leading cause, excessive dietary Ca²⁺ intake is rare relative to primary hyperparathyroidism. Outpatients most frequently present with parathyroid adenomas."
       ]
     },
     {
@@ -12667,6 +12674,13 @@
         null,
         null,
         null
+      ],
+      "choice_rationales": [
+        "Incorrect: Suppressed PTH with elevated 1,25-(OH)₂ vitamin D points to extrarenal 1α-hydroxylase activity in granulomatous disease or lymphoma. Primary hyperparathyroidism instead elevates PTH.",
+        "Correct: Autonomous parathyroid secretion raises serum Ca²⁺ while inhibiting proximal tubular Na⁺/PO₄³⁻ cotransport, causing phosphaturia. High PTH with low PO₄³⁻ distinguishes it from non-PTH causes.",
+        "Incorrect: Suppressed PTH with hypercalciuria reflects PTH-independent hypercalcemia, where high filtered Ca²⁺ overwhelms tubular reabsorption. Primary hyperparathyroidism features elevated PTH.",
+        "Incorrect: Hypercalcemia with elevated serum PO₄³⁻ points to vitamin D toxicity, milk-alkali syndrome, or osteolytic bone disease. Primary PTH excess instead wastes PO₄³⁻ in the kidney.",
+        "Incorrect: Elevated PTHrP with suppressed endogenous PTH defines humoral hypercalcemia of malignancy (e.g., squamous cell lung cancer). Primary hyperparathyroidism drives high native PTH."
       ]
     },
     {
@@ -12732,6 +12746,13 @@
             "source": "Lecture E12 (p. 15)"
           }
         ]
+      ],
+      "choice_rationales": [
+        "Incorrect: Severe longstanding hypothyroidism can produce nonpitting mucopolysaccharide edema (myxedema). Chronic dietary iodine deficiency with uniodized sea salt, however, classically presents with goiter.",
+        "Incorrect: Violaceous striae and central obesity reflect glucocorticoid excess (Cushing syndrome) causing protein catabolism and visceral fat redistribution. They are unrelated to iodine deficiency.",
+        "Incorrect: Papilledema indicates elevated intracranial pressure from mass lesions or idiopathic intracranial hypertension. Dietary iodine deficiency alters thyroid axis feedback rather than CSF pressure.",
+        "Correct: Uniodized sea salt and a restrictive vegan diet cause iodine deficiency, lowering T₃ and T₄ synthesis and lifting pituitary negative feedback. Chronic TSH stimulation induces thyroid goiter.",
+        "Incorrect: Exophthalmos results from TSH-receptor autoantibodies stimulating orbital fibroblasts and glycosaminoglycan deposition in Graves disease. Iodine deficiency does not cause autoimmune orbitopathy."
       ]
     },
     {
@@ -12808,6 +12829,13 @@
         null,
         null,
         null
+      ],
+      "choice_rationales": [
+        "Incorrect: Low Ca²⁺, low PO₄³⁻, and elevated PTH represent secondary hyperparathyroidism from vitamin D deficiency, where intact parathyroids respond to hypocalcemia. Parathyroidectomy lowers PTH.",
+        "Correct: Surgical parathyroid loss drops PTH, reducing renal Ca²⁺ reabsorption, bone resorption, and calcitriol synthesis while impairing renal PO₄³⁻ excretion. This yields ↓ Ca²⁺, ↑ PO₄³⁻, and ↓ PTH.",
+        "Incorrect: High Ca²⁺, high PO₄³⁻, and suppressed PTH reflect vitamin D excess or osteolytic hypercalcemia, which suppress parathyroid output. This patient has acute neuromuscular hypocalcemia instead.",
+        "Incorrect: Elevated Ca²⁺, low PO₄³⁻, and elevated PTH define primary hyperparathyroidism from autonomous gland secretion. Post-parathyroidectomy tetany shows the exact opposite biochemical profile.",
+        "Incorrect: Elevated PTH with hypocalcemia and hypophosphatemia occurs when functioning parathyroids compensate for poor gut Ca²⁺ absorption. Here, surgical removal directly causes PTH deficiency."
       ]
     },
     {
@@ -12827,7 +12855,7 @@
       "stem": "Asymptomatic woman with mild hypercalcemia on routine blood work; unremarkable exam. Her father and sister have similar findings. Calcium 11.0 mg/dL (8.5–10.2). Phosphate: normal. PTH: mildly elevated. 24-h urinary calcium: very low. Which best explains her condition?",
       "options": [
         "Activating mutation of a G-protein coupled receptor in bone",
-        "Inactivating mutation of the calcium-sensing receptor (CaSR) in parathyroid and kidney",
+        "Inactivating mutation of the calcium-sensing receptor (CaSR)",
         "Increased secretion of PTH-related peptide from a malignancy",
         "Vitamin D intoxication causing increased intestinal calcium absorption",
         "Primary hyperparathyroidism due to parathyroid adenoma"
@@ -12890,6 +12918,13 @@
             "source": "Lecture E17 (p. 12)"
           }
         ]
+      ],
+      "choice_rationales": [
+        "Incorrect: Activating Gsα mutations in bone (McCune-Albright syndrome) cause fibrous dysplasia rather than familial hypocalciuric hypercalcemia. They do not produce lifelong hypocalciuria with mild PTH rise.",
+        "Correct: Loss-of-function CaSR mutations raise the Ca²⁺ set-point in parathyroid chief cells and increase distal renal Ca²⁺ reabsorption. This causes mild autosomal dominant hypercalcemia with low urine Ca²⁺.",
+        "Incorrect: Malignancy-associated PTHrP secretion produces symptomatic, often severe hypercalcemia with suppressed native PTH and high urinary Ca²⁺. It does not follow an asymptomatic familial pattern.",
+        "Incorrect: Vitamin D toxicity increases intestinal Ca²⁺ and PO₄³⁻ absorption, causing hypercalciuria and feedback suppression of PTH. This patient instead has mildly elevated PTH and very low urine Ca²⁺.",
+        "Incorrect: Primary hyperparathyroidism typically causes normal or high urinary Ca²⁺ as elevated filtered Ca²⁺ exceeds tubular reabsorption. It also lacks this benign autosomal dominant hypocalciuric pattern."
       ]
     },
     {
@@ -12974,6 +13009,13 @@
             "source": "Lecture E17 (p. 12)"
           }
         ]
+      ],
+      "choice_rationales": [
+        "Correct: MEN 2B stems from activating RET proto-oncogene mutations causing medullary thyroid carcinoma, mucosal neuromas, and marfanoid habitus. Patients require screening for pheochromocytoma.",
+        "Incorrect: Insulinomas are pancreatic islet tumors associated with MEN 1 (MEN1/menin mutation) alongside pituitary and parathyroid tumors. They are not part of the RET-driven MEN 2B spectrum.",
+        "Incorrect: Gastrinomas causing Zollinger-Ellison syndrome are classic enteropancreatic neoplasms of MEN 1 rather than MEN 2B. Screening in MEN 2B focuses on adrenal chromaffin and C-cell tumors.",
+        "Incorrect: Pituitary adenomas (most often prolactinomas) belong to the MEN 1 triad of parathyroid, pituitary, and pancreatic tumors. RET mutations in MEN 2B do not drive pituitary neoplasia.",
+        "Incorrect: Parathyroid hyperplasia or adenoma occurs in MEN 1 and MEN 2A rather than MEN 2B. MEN 2B notably spares the parathyroid glands and instead features mucosal neuromas and marfanoid habitus."
       ]
     },
     {
@@ -13145,6 +13187,13 @@
         null,
         null,
         null
+      ],
+      "choice_rationales": [
+        "Incorrect: Normal Ca²⁺, PO₄³⁻, PTH, and alkaline phosphatase exclude active nutritional rickets. In vitamin D deficiency, poor gut mineral absorption triggers secondary hyperparathyroidism and bone turnover.",
+        "Correct: Vitamin D deficiency reduces intestinal Ca²⁺ absorption, triggering secondary hyperparathyroidism that wastes renal PO₄³⁻ and preserves or lowers Ca²⁺. Reactive osteoblast activity raises ALP.",
+        "Incorrect: Hypercalcemia with suppressed PTH and low alkaline phosphatase suggests vitamin D intoxication or malignancy rather than deficiency. Nutritional rickets produces high PTH and high ALP.",
+        "Incorrect: High serum PO₄³⁻ with low alkaline phosphatase points toward hypoparathyroidism or hypophosphatasia. Nutritional rickets instead drives PTH-mediated phosphaturia and elevated ALP.",
+        "Incorrect: Low Ca²⁺, high PO₄³⁻, and low PTH define primary hypoparathyroidism. In vitamin D–deficient rickets, intact parathyroids mount a strong secondary PTH surge that lowers serum PO₄³⁻."
       ]
     },
     {
@@ -13222,6 +13271,13 @@
           }
         ],
         null
+      ],
+      "choice_rationales": [
+        "Incorrect: Parathyroid tumors associate with MEN 2A (medullary carcinoma), and hematogenous spread is classic for follicular thyroid carcinoma. Papillary carcinoma spreads primarily via lymphatics.",
+        "Incorrect: Autosomal dominant MEN1 mutations affecting menin cause parathyroid, pituitary, and pancreatic tumors. They do not cause radiation-induced papillary thyroid carcinoma with Orphan Annie nuclei.",
+        "Correct: Childhood neck radiation predisposes to papillary thyroid carcinoma with Orphan Annie nuclei and nuclear grooves. It is distinguished by RET/PTC fusion, autoimmune thyroiditis, and lymph spread.",
+        "Incorrect: Calcitonin-secreting parafollicular C-cells give rise to medullary thyroid carcinoma with amyloid stroma and RET point mutations. Papillary cancer instead arises from follicular cells.",
+        "Incorrect: Undifferentiated pleomorphic cells with rapid local invasion and dismal prognosis describe anaplastic thyroid carcinoma in older adults. This contrasts with well-differentiated papillary cancer."
       ]
     },
     {
@@ -13294,6 +13350,13 @@
             "source": "Lecture E1 (p. 31)"
           }
         ]
+      ],
+      "choice_rationales": [
+        "Correct: In Graves disease, thyroid-stimulating immunoglobulins bind and constitutively activate follicular TSH receptors. This drives excess T₃/T₄ synthesis, diffuse goiter, and pituitary TSH suppression.",
+        "Incorrect: Blocking TSH-receptor autoantibodies inhibit thyroid hormone synthesis and produce hypothyroidism with elevated TSH. This patient instead has thyrotoxicosis with undetectable TSH.",
+        "Incorrect: Excess hypothalamic TRH would stimulate pituitary thyrotrophs to secrete high TSH alongside elevated free T₄ (central hyperthyroidism). Here, serum TSH is suppressed by negative feedback.",
+        "Incorrect: Chronic iodine deficiency reduces T₃ and T₄ synthesis, causing compensatory TSH elevation and euthyroid or hypothyroid goiter. It does not produce marked hyperthyroidism with exophthalmos.",
+        "Incorrect: Loss-of-function thyroid peroxidase mutations impair iodide organification and tyrosine coupling. This causes congenital hypothyroidism with high TSH rather than hyperthyroidism with low TSH."
       ]
     }
   ],

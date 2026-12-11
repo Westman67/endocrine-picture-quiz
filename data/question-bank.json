@@ -23872,6 +23872,12 @@
           "caption": "Keyed review slide",
           "source": "E36 Quiz 2, split PDF p. 9"
         }
+      ],
+      "choice_rationales": [
+        "Incorrect: Enterocytes respond to calcitriol by upregulating calbindin and TRPV6 channels to absorb dietary Ca²⁺. They do not express renal 1α-hydroxylase to activate 25-OH vitamin D.",
+        "Incorrect: PTH binds osteoblast receptors to stimulate RANKL-mediated osteoclast resorption and release skeletal Ca²⁺ and PO₄³⁻. Bone does not perform the systemic 1α-hydroxylation step.",
+        "Correct: Proximal renal tubular cells express 1α-hydroxylase, which PTH directly upregulates to convert 25-OH vitamin D into active calcitriol. Calcitriol then boosts gut Ca²⁺ absorption.",
+        "Incorrect: Thyroid parafollicular C-cells secrete calcitonin in response to elevated serum Ca²⁺ to restrain osteoclast resorption. They neither respond to PTH nor activate vitamin D."
       ]
     },
     {
@@ -23954,6 +23960,13 @@
             "source": "Lecture E28"
           }
         ]
+      ],
+      "choice_rationales": [
+        "Incorrect: Elevated insulin activates acetyl-CoA carboxylase, raising malonyl-CoA levels that block CPT-1 fatty acid transport into hepatic mitochondria. This suppresses ketogenesis.",
+        "Incorrect: Glucagon elevates hepatic cAMP and PKA activity, which lowers malonyl-CoA and accelerates mitochondrial β-oxidation of fatty acids. It promotes rather than inhibits ketogenesis.",
+        "Incorrect: Cortisol is a counterregulatory hormone that favors lipolysis and hepatic gluconeogenesis during fasting stress. It does not block mitochondrial ketone body synthesis.",
+        "Correct: Low fasting insulin removes inhibition on adipocyte hormone-sensitive lipase, releasing free fatty acids to the liver. Excess hepatic β-oxidation yields acetyl-CoA for ketogenesis.",
+        "Incorrect: A high insulin-to-glucagon ratio reflects the fed anabolic state, favoring lipogenesis and glycogen storage. Ketone body production requires low insulin with elevated glucagon."
       ]
     },
     {
@@ -24017,6 +24030,12 @@
         null,
         null,
         null
+      ],
+      "choice_rationales": [
+        "Correct: Osteoclasts excavate mineralized bone to form resorption pits, exposing matrix signals that attract osteoblasts to bind and deposit new osteoid. This couples resorption to formation.",
+        "Incorrect: Osteoblasts secrete RANKL to drive osteoclast differentiation at remodeling sites targeted by microdamage or hormones. They do not recruit osteoclasts specifically to demineralized bone.",
+        "Incorrect: Coupling involves local matrix-derived signals exposed during resorption. Remodeling relies on osteoblast binding within resorption pits rather than migration to demineralized zones.",
+        "Incorrect: Osteoclasts dissolve mineral and degrade collagen matrix using acid and cathepsin K. Osteoblasts instead synthesize new osteoid matrix and direct its subsequent mineralization."
       ]
     },
     {
@@ -24079,6 +24098,13 @@
           "caption": "Review explanation slide",
           "source": "E36 Quiz 2, split PDF p. 19"
         }
+      ],
+      "choice_rationales": [
+        "Incorrect: Glycogen synthase builds glycogen chains rather than mobilizing them, and phosphorylation by PKA or GSK-3 inactivates it. Fasting phosphorylation therefore shuts down synthesis.",
+        "Incorrect: Dephosphorylation by insulin-stimulated protein phosphatase-1 converts glycogen phosphorylase into its less active b form. Fasting glycogen breakdown requires phosphorylation instead.",
+        "Correct: Fasting glucagon and epinephrine raise cAMP to activate PKA and phosphorylase kinase, which phosphorylates glycogen phosphorylase into its active a form. This releases glucose-1-PO₄.",
+        "Incorrect: Dephosphorylation activates glycogen synthase during the fed state under insulin signaling to promote storage. Neither its catalytic role nor its regulation matches fasting breakdown.",
+        "Incorrect: Phosphorylation of glycogen phosphorylase activates rather than inhibits the enzyme, shifting equilibrium toward active phosphorylase a. Inhibition occurs upon dephosphorylation."
       ]
     },
     {
@@ -24144,6 +24170,13 @@
         ],
         null,
         null
+      ],
+      "choice_rationales": [
+        "Incorrect: Adipose triglyceride lipase initiates basal triacylglycerol hydrolysis to diacylglycerol, but classic PKA-mediated fasting mobilization centers on hormone-sensitive lipase. ATGL is not the primary PKA-activated key.",
+        "Incorrect: Lipoprotein lipase sits on vascular endothelium and hydrolyzes circulating triglycerides in chylomicrons and VLDL after meals. It promotes lipid uptake rather than adipocyte mobilization.",
+        "Correct: Catecholamines bind adipocyte β-adrenergic receptors to raise cAMP and activate PKA, which phosphorylates and activates hormone-sensitive lipase. HSL then mobilizes stored triglycerides.",
+        "Incorrect: Monoacylglycerol lipase catalyzes the final constitutive cleavage of monoacylglycerol into glycerol and a free fatty acid. It is not the PKA-regulated control point for mobilization.",
+        "Incorrect: Phospholipase A₂ cleaves arachidonic acid from membrane phospholipids to initiate eicosanoid synthesis. It plays no direct role in mobilizing stored adipocyte triglyceride droplets."
       ]
     },
     {
@@ -24227,6 +24260,13 @@
             "source": "Lecture E10 (p. 11)"
           }
         ]
+      ],
+      "choice_rationales": [
+        "Correct: Endocytosed colloid droplets fuse with lysosomes whose proteases cleave iodinated thyroglobulin, liberating free T₃ and T₄. The released hormones then diffuse into capillaries.",
+        "Incorrect: Thyroid peroxidase operates at the apical colloid border to oxidize iodide and couple iodotyrosines during synthesis. It does not deiodinate T₄ inside follicular cells for secretion.",
+        "Incorrect: The Golgi apparatus packages newly synthesized, uniodinated thyroglobulin for exocytosis into the colloid lumen. Phosphorylation there does not liberate stored thyroid hormones.",
+        "Incorrect: Peripheral tissues use deiodinases to convert circulating T₄ into active T₃. Follicular intrathyroidal release instead depends on lysosomal cleavage of the thyroglobulin backbone.",
+        "Incorrect: Intact thyroglobulin is a massive storage glycoprotein retained in the colloid; releasing it whole into blood does not provide bioactive hormone. Proteolytic cleavage is required first."
       ]
     },
     {
@@ -24314,6 +24354,13 @@
             "source": "Lecture E10 (p. 5)"
           }
         ]
+      ],
+      "choice_rationales": [
+        "Incorrect: The Na⁺/I⁻ symporter sits on the basolateral membrane and actively concentrates iodide from blood into the follicular cell. Apical efflux into the colloid is mediated by pendrin.",
+        "Incorrect: Oxidized iodide is covalently attached to tyrosine residues on thyroglobulin to form MIT and DIT, rather than remaining bound to thyroid peroxidase. TPO acts strictly as the catalyst.",
+        "Correct: At the apical membrane, thyroid peroxidase oxidizes iodide using H₂O₂, iodinates thyroglobulin tyrosines, and couples MIT and DIT into T₃ and T₄. Antithyroid drugs target this enzyme.",
+        "Incorrect: Newly coupled T₃ and T₄ remain covalently embedded within the thyroglobulin peptide backbone while stored in the colloid. They are liberated as free hormones after lysosomal proteolysis.",
+        "Incorrect: Pendrin is an apical chloride-iodide exchanger that transports iodide ions into the colloid lumen. Thyroglobulin is secreted into the colloid via exocytosis of Golgi-derived vesicles."
       ]
     },
     {
@@ -24367,6 +24414,13 @@
           "caption": "Keyed review slide",
           "source": "E36 Quiz 2, split PDF p. 30"
         }
+      ],
+      "choice_rationales": [
+        "Incorrect: Physical activity is the most variable component of daily energy expenditure, typically accounting for 15–30% in most adults. It remains smaller than resting metabolic rate at baseline.",
+        "Incorrect: Adaptive thermogenesis from cold exposure or stress contributes a minor fraction to total daily caloric burn. Basal cellular maintenance accounts for far more energy expenditure.",
+        "Correct: Resting metabolic rate sustains ion gradients, organ perfusion, and baseline cellular turnover, representing roughly 60–75% of daily expenditure. It is the largest single component.",
+        "Incorrect: The thermic effect of food (digestion, absorption, and nutrient processing) accounts for roughly 10% of daily energy expenditure. This is much smaller than resting metabolic rate.",
+        "Incorrect: Sleep represents a state of reduced metabolic demand with slightly lower expenditure than awake resting metabolism. It does not exceed total resting metabolic rate over 24 hours."
       ]
     },
     {
@@ -24388,7 +24442,7 @@
         "Muscle lacks insulin receptors",
         "Muscle cannot perform glycogenolysis",
         "Muscle lacks glucose transporters",
-        "Muscle lacks the phosphatase needed to release free glucose into the circulation",
+        "Muscle lacks glucose-6-phosphatase to release free glucose",
         "Muscle glycogen stores are too small to be useful"
       ],
       "correct_index": 3,
@@ -24419,6 +24473,13 @@
           "caption": "Keyed review slide",
           "source": "E36 Quiz 2, split PDF p. 31"
         }
+      ],
+      "choice_rationales": [
+        "Incorrect: Skeletal muscle expresses abundant insulin receptors that drive GLUT4 translocation and postprandial glucose uptake. Insulin signaling is intact and does not block fasting glucose export.",
+        "Incorrect: Skeletal muscle expresses glycogen phosphorylase and readily breaks down glycogen during contraction via epinephrine and Ca²⁺. The barrier is exporting free glucose, not glycogenolysis.",
+        "Incorrect: Muscle fibers contain GLUT4 and basal GLUT1 transporters that move unphosphorylated glucose across the sarcolemma. Phosphorylated glucose-6-PO₄, however, cannot exit via GLUT carriers.",
+        "Correct: Skeletal muscle lacks glucose-6-phosphatase, so glucose-6-PO₄ from glycogenolysis stays trapped intracellularly for glycolysis. By contrast, hepatocytes possess this enzyme to export glucose.",
+        "Incorrect: Total skeletal muscle glycogen mass actually exceeds liver glycogen mass across the whole body. Its inability to raise blood glucose stems from enzymatic trapping rather than small stores."
       ]
     },
     {
@@ -24485,6 +24546,13 @@
         ],
         null,
         null
+      ],
+      "choice_rationales": [
+        "Incorrect: Functional leptin signaling stimulates hypothalamic POMC/CART neurons to boost sympathetic outflow and thermogenesis. Losing leptin receptors instead blunts sympathetic energy burn.",
+        "Incorrect: Leptin acts as an adipostat that normally curbs appetite as fat mass expands. Without functional leptin receptors, the hypothalamus perceives starvation and drives hyperphagia instead.",
+        "Correct: Absent leptin-receptor signaling disinhibits orexigenic NPY/AgRP neurons while suppressing POMC satiety pathways. This causes relentless hyperphagia paired with reduced energy expenditure.",
+        "Incorrect: Severe obesity from defective leptin signaling promotes visceral adiposity, hepatic steatosis, and marked insulin resistance. Insulin sensitivity worsens rather than improves.",
+        "Incorrect: Satiety signaling requires leptin binding to arcuate nucleus receptors to suppress appetite and defend lower body weight. Receptor loss abolishes this feedback and causes severe obesity."
       ]
     },
     {
@@ -24538,6 +24606,13 @@
           "caption": "Keyed review slide",
           "source": "E36 Quiz 2, split PDF p. 33"
         }
+      ],
+      "choice_rationales": [
+        "Correct: Absorbed glucose enters pancreatic β-cells via GLUT2 to raise ATP and trigger insulin exocytosis. Simultaneously, hyperglycemia and paracrine insulin suppress α-cell glucagon secretion.",
+        "Incorrect: Falling β-cell insulin with rising α-cell glucagon characterizes fasting hypoglycemia to mobilize hepatic glycogen and ketones. A mixed carbohydrate-protein meal produces the opposite pattern.",
+        "Incorrect: Amino acids alone can stimulate both insulin and glucagon release. In a mixed meal, however, the carbohydrate load elevates glucose and insulin enough to suppress α-cell glucagon output.",
+        "Incorrect: Suppressing both insulin and glucagon would prevent postprandial nutrient storage and glucose clearance. Meal ingestion strongly activates β-cells rather than inhibiting both islet cell types.",
+        "Incorrect: Glucagon predominance with suppressed β-cell activity reflects prolonged fasting or insulin-deficient diabetes. Postprandial hyperglycemia stimulates β-cells and restrains α-cells."
       ]
     }
   ],

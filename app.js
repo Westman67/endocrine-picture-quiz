@@ -1,6 +1,6 @@
 import {LEGACY_KEY,SUPPLEMENTARY_KEY,splitLegacyProgress,mergeSupplementaryProgress} from './progress-migration.js';
 import {empty,filtered,session,item,ordered,see,answer,override,totals,canReveal,validateImport,reconcileFlags,defaultSettings,normalizeSettings,sessionSize,sortLectureIds,caseSession,allCasesSession,combinedSession,CONTENT_CATEGORIES,VISUAL_FILTERS,STUDY_SKILLS,FILTER_KINDS,normalizeFilterList,effectiveFilters,studySkillStats,distinctClues} from './engine.js';
-import {BANKS,PHARMACOLOGY,STUDY_SECTIONS,CLINICAL_CASES,LECTURE_SUPPLIED,COMBINED,EXAM_SCOPE_KEY,EXAM_SCOPES,inferExamBlock,resolveExamScope,matchesExamScope,resolveBankConfig,lectureSuppliedGroup,studySectionCounts} from './bank-config.js';
+import {BANKS,PHARMACOLOGY,STUDY_SECTIONS,CLINICAL_CASES,LECTURE_SUPPLIED,COMBINED,EXAM_SCOPE_KEY,EXAM_SCOPES,inferExamBlock,resolveExamScope,matchesExamScope,resolveBankConfig,lectureSuppliedGroup,studySectionForQuestion,studySectionCounts} from './bank-config.js';
 const query=new URLSearchParams(window.location.search);
 const CONFIG=resolveBankConfig(window.location.search);
 const thirdPartyLink=CONFIG.id==='pathology'&&(query.get('bank')==='supplementary'||query.get('origin')==='third_party');
@@ -11,7 +11,8 @@ const lectureSuppliedMode=CONFIG===LECTURE_SUPPLIED;
 const sectionLabels=Object.fromEntries(STUDY_SECTIONS.map(section=>[section.id,section.label]));
 const combinedLengths=['10','20','40','all','endless'];
 const combinedFilters=[['unseen','Unseen sources'],['incorrect','Previously incorrect'],['marked','Marked for review']];
-let allBank=[],allCases=[],allCountsPayload=null,cases=[],retired=[];
+let allBank=[],allCases=[],allCountsPayload=null,cases=[],retired=[],progressArchive=[];
+let movedQuestionIds=new Set(),movedSourceIds=new Set();
 let examScope=resolveExamScope(window.location.search,(()=>{try{return localStorage.getItem(EXAM_SCOPE_KEY);}catch{return null;}})());
 const KEY=CONFIG.progressKey, PREF_KEY=CONFIG.preferencesKey, $=s=>document.querySelector(s), esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let bank=[],bankVersion,manifest,manifestRequest,coverageRequest,remediation=null,coverage={lectures:{}},p=empty(),screen='home',zoom=1,original=false,imageTone='normal',settings=defaultSettings();
@@ -103,7 +104,7 @@ function renderExamScopeBar(){
         <div class="exam-scope-pills" role="group" aria-label="Filter by exam">
             ${EXAM_SCOPES.map(sc=>`<button type="button" data-exam-scope="${sc.id}" aria-pressed="${sc.id===examScope}">${esc(sc.label)}</button>`).join('')}
         </div>
-        <span class="exam-scope-detail">${esc(activeMeta.detail)}</span>
+        ${combinedMode?`<span class="exam-scope-detail">${esc(activeMeta.detail)}</span>`:''}
     </div>`;
     bar.querySelectorAll('[data-exam-scope]').forEach(btn=>btn.onclick=()=>applyExamScope(btn.dataset.examScope));
 }
@@ -707,7 +708,7 @@ function home(){
     </fieldset>
    </div>
    ${lectures.length?`<details class="lecture-picker mt" id="home-lectures" ${lecturesOpen?'open':''}>
-    <summary>${lectureSuppliedMode?'Question sets':'Lectures &amp; EX RxBricks'} · ${settings.collection==='all'||chosenLectures.length===lectures.length?'all selected':`${chosenLectures.length} of ${lectures.length} selected`}</summary>
+    <summary>${lectureSuppliedMode?'Question sets':exLectures.length?'Lectures &amp; EX RxBricks':'Lectures'} · ${settings.collection==='all'||chosenLectures.length===lectures.length?'all selected':`${chosenLectures.length} of ${lectures.length} selected`}</summary>
     <div class="lecture-boxes mt">${lectures.map(renderLectureBox).join('')}</div>
     <div class="row mt">
      <button id="all-lectures-home" class="quiet" ${settings.collection==='all'||chosenLectures.length===lectures.length?'disabled':''}>Select all</button>
@@ -900,15 +901,46 @@ function wireImage(q,reveal){
     enablePan($('#frame'),()=>zoom>1);
     applyZoom(q);
 }
+function openImageLightbox(src, title, source=''){
+    const dialog=document.createElement('dialog');
+    dialog.className='full-image-viewer';
+    dialog.setAttribute('aria-labelledby','full-img-title');
+    dialog.setAttribute('closedby','any');
+    dialog.innerHTML=`<div class="row spread"><h1 id="full-img-title" class="no-margin">${esc(title||'Full image')}</h1><button id="close-dialog" autofocus>Close</button></div><div class="row full-image-tools"><button id="full-out" aria-label="Zoom full image out">−</button><button id="full-in" aria-label="Zoom full image in">+</button><button id="full-fit">Fit image</button><span class="fine" id="full-scale">100%</span>${source?`<span class="fine">· ${esc(source)}</span>`:''}</div>${imagePanel('full-frame','full-image',title||'Full image')}`;
+    document.body.append(dialog);
+    dialog.showModal();
+    let scale=1;
+    const frame=dialog.querySelector('#full-frame');
+    applyTone(frame);
+    const apply=()=>{setZoom(frame,scale);dialog.querySelector('#full-scale').textContent=`${Math.round(scale*100)}%`;};
+    dialog.querySelector('#close-dialog').onclick=()=>dialog.close();
+    dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
+    dialog.querySelector('#full-in').onclick=()=>{scale=Math.min(4,scale+.5);apply();};
+    dialog.querySelector('#full-out').onclick=()=>{scale=Math.max(1,scale-.5);apply();};
+    dialog.querySelector('#full-fit').onclick=()=>{scale=1;apply();};
+    enablePan(frame,()=>scale>1);
+    dialog.onclose=()=>dialog.remove();
+    loadImage(frame,src);
+}
+root.addEventListener('click',e=>{
+    const trigger=e.target.closest('a.choice-image-trigger');
+    if(!trigger||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+    e.preventDefault();
+    openImageLightbox(trigger.dataset.lightboxSrc||trigger.href,trigger.dataset.lightboxTitle||'Teaching visual',trigger.dataset.lightboxSource||'');
+});
+function choiceImageFigure({image:figure,slide_image,caption,source}){
+    const image=slide_image||figure;
+    return `<figure class="choice-image"><a href="${esc(image)}" class="choice-image-trigger" data-lightbox-src="${esc(image)}" data-lightbox-title="${esc(caption)}" data-lightbox-source="${esc(source)}" title="Click to zoom"><img src="${esc(image)}" alt="${esc(caption)}" loading="lazy" onerror="this.closest('figure').hidden=true"></a><figcaption>${esc(caption)}<span class="fine"> · ${esc(source)}</span></figcaption></figure>`;
+}
 function choiceImages(q,k){
  const pics=q.choice_images?.[k];
  if(!pics?.length)return '';
- return `<div class="choice-images">${pics.map(({image:figure,slide_image,caption,source},_,__,image=slide_image||figure)=>`<figure class="choice-image"><a href="${esc(image)}" target="_blank" rel="noopener" title="Open full size"><img src="${esc(image)}" alt="${esc(caption)}" loading="lazy" onerror="this.closest('figure').hidden=true"></a><figcaption>${esc(caption)}<span class="fine"> · ${esc(source)}</span></figcaption></figure>`).join('')}</div>`;
+ return `<div class="choice-images">${pics.map(choiceImageFigure).join('')}</div>`;
 }
 function aboutImages(q){
  const pics=q.about_images;
  if(!pics?.length)return '';
- return `<div class="choice-images">${pics.map(({image:figure,slide_image,caption,source},_,__,image=slide_image||figure)=>`<figure class="choice-image"><a href="${esc(image)}" target="_blank" rel="noopener" title="Open full size"><img src="${esc(image)}" alt="${esc(caption)}" loading="lazy" onerror="this.closest('figure').hidden=true"></a><figcaption>${esc(caption)}<span class="fine"> · ${esc(source)}</span></figcaption></figure>`).join('')}</div>`;
+ return `<div class="choice-images">${pics.map(choiceImageFigure).join('')}</div>`;
 }
 function distractorCompareMarkup(q,it){
  if(!q.image||q.visual_kind==='table')return '';
@@ -1127,7 +1159,7 @@ function progress(){screen='progress';setPageTitle('Your progress');const scoped
     }
     save();resetZoom();quiz();window.scrollTo(0,0);
  });
- bind('legacy-export',()=>{try{download('endocrine-previous-combined-progress.json',JSON.parse(localStorage.getItem(LEGACY_KEY)));}catch{toast('Previous progress could not be read.');}});bind('export',()=>download(CONFIG.exportName,p));bind('reset',async ()=>{if(await confirmDialog('Reset local progress?','Reset all local progress, sessions, flags, and review decisions? Source images and questions will not change.','Reset progress')){storageLocked=false;p=empty();if(CONFIG.id==='pathology')p.supplementaryProgressImported=true;save();progress();}});$('#import').onchange=async e=>{try{let f=e.target.files[0];if(!f)return;if(f.size>5e6)throw Error('File is too large.');let incoming=validateImport(JSON.parse(await f.text()),allBank,caseMode?allCases:[],retired);if(await confirmDialog('Import progress file?','Replace this browser’s progress with this export?','Import progress')){storageLocked=false;p=incoming;reconcileFlags(p,remediation);save();progress();toast('Progress imported.');}}catch(e){toast(e.message);}finally{e.target.value='';}};
+ bind('legacy-export',()=>{try{download('endocrine-previous-combined-progress.json',JSON.parse(localStorage.getItem(LEGACY_KEY)));}catch{toast('Previous progress could not be read.');}});bind('export',()=>download(CONFIG.exportName,p));bind('reset',async ()=>{if(await confirmDialog('Reset local progress?','Reset all local progress, sessions, flags, and review decisions? Source images and questions will not change.','Reset progress')){storageLocked=false;p=empty();if(CONFIG.id==='pathology')p.supplementaryProgressImported=true;save();progress();}});$('#import').onchange=async e=>{try{let f=e.target.files[0];if(!f)return;if(f.size>5e6)throw Error('File is too large.');let incoming=validateImport(JSON.parse(await f.text()),allBank,caseMode?allCases:[],progressArchive);if(await confirmDialog('Import progress file?','Replace this browser’s progress with this export?','Import progress')){storageLocked=false;p=incoming;reconcileFlags(p,remediation);save();progress();toast('Progress imported.');}}catch(e){toast(e.message);}finally{e.target.value='';}};
 }
 
 const reviewPageSize=48;
@@ -1162,13 +1194,13 @@ async function review(page=0){
  }
  if(screen!=='review'||root.firstElementChild!==loading)return;
 
- const flags=Object.values(p.flags);
+ const flags=Object.values(p.flags).filter(f=>!movedQuestionIds.has(f.question_id));
  const openFlagSourceIds=new Set(flags.filter(f=>f.status==='open').map(f=>f.source_id));
  const sourceQuestions=new Map(bank.map(q=>[q.source_id,q]));
 
  const filteredSources=manifest.sources.filter(s=>{
     const linkedQ=sourceQuestions.get(s.source_id);
-    if(examScope!=='all'&&!matchesExamScope(linkedQ||s,examScope))return false;
+    if(!lectureSuppliedMode&&examScope!=='all'&&!matchesExamScope(linkedQ||s,examScope))return false;
     if(reviewFilter==='flagged')return openFlagSourceIds.has(s.source_id);
     if(reviewFilter==='unusable')return s.status!=='USABLE';
     if(reviewFilter==='undecided')return !p.decisions[s.source_id];
@@ -1336,9 +1368,15 @@ function getManifest(){
                     sources.set(source.source_id,{...previous,...source,variants:[...variants.values()]});
                 }
             }
-            const usedSources=lectureSuppliedMode?new Set(allBank.map(q=>q.source_id)):null;
-            manifest={sources:[...sources.values()].filter(source=>!usedSources||usedSources.has(source.source_id))
-                .map(source=>lectureSuppliedMode?{...source,lecture_id:lectureSuppliedGroup({collection:source.lecture_id})||source.lecture_id}:source)};
+            const usedSources=new Set(allBank.map(q=>q.source_id).filter(Boolean));
+            const visibleSources=[...sources.values()].filter(source=>{
+                if(combinedMode||usedSources.has(source.source_id))return true;
+                if(lectureSuppliedMode)return false;
+                return !movedSourceIds.has(source.source_id)&&!lectureSuppliedGroup({collection:source.lecture_id});
+            });
+            manifest={sources:visibleSources.map(source=>lectureSuppliedMode
+                ?{...source,lecture_id:lectureSuppliedGroup({collection:source.lecture_id})||source.lecture_id}
+                :source)};
             return manifest;
         }).finally(()=>{manifestRequest=undefined;});
     }
@@ -1349,7 +1387,7 @@ function getCoverage(){
     coverageRequest??=fetchData(CONFIG,'coverage').then(data=>{
         if(lectureSuppliedMode){
             for(const id of ['E13','E36','EX']){
-                data.lectures[id]={status:'Existing lecture question set',basis:'Questions are shared with their original banks.'};
+                data.lectures[id]={status:'Existing lecture question set',basis:'Available in Lecture Supplied and Combined Practice.'};
             }
         }
         coverage=data;
@@ -1368,11 +1406,11 @@ async function loadSharedBank(){
     const questions=[];
     for(const [section,bank] of sections){
         for(const question of bank.questions){
-            const group=lectureSuppliedGroup(question,section.id);
             if(lectureSuppliedMode){
+                const group=lectureSuppliedGroup(question,section.id);
                 if(group)questions.push({...question,source_collection:question.collection,collection:group});
             }else{
-                questions.push({...question,studySection:group?LECTURE_SUPPLIED.id:section.id});
+                questions.push({...question,studySection:studySectionForQuestion(question,section.id)});
             }
         }
     }
@@ -1418,7 +1456,13 @@ try{
     combinedMode||lectureSuppliedMode?loadSharedBank():fetchData(CONFIG,'question-bank'),
     caseMode||combinedMode||lectureSuppliedMode?null:fetchData(CONFIG,'flag-remediation').catch(()=>null),
  ]);
- document.title=CONFIG.title;document.querySelector('.brand-sub').textContent=CONFIG.brand;document.querySelector('.brand').href=withExamParam(CONFIG.homeUrl,examScope);const footerTitle=document.querySelector('#footer-title');if(footerTitle)footerTitle.textContent=CONFIG.footer;remediation=rem;allBank=b.questions;allCases=b.cases||[];retired=b.retired_questions||[];bankVersion=DATA_VERSION==='dev'?b.bank_version:DATA_VERSION;
+ document.title=CONFIG.title;document.querySelector('.brand-sub').textContent=CONFIG.brand;document.querySelector('.brand').href=withExamParam(CONFIG.homeUrl,examScope);const footerTitle=document.querySelector('#footer-title');if(footerTitle)footerTitle.textContent=CONFIG.footer;remediation=rem;allCases=b.cases||[];retired=b.retired_questions||[];bankVersion=DATA_VERSION==='dev'?b.bank_version:DATA_VERSION;
+ const moved=combinedMode||lectureSuppliedMode?[]:b.questions.filter(q=>studySectionForQuestion(q,CONFIG.id)!==CONFIG.id);
+ movedQuestionIds=new Set(moved.map(q=>q.question_id));
+ movedSourceIds=new Set(moved.map(q=>q.source_id).filter(Boolean));
+ allBank=b.questions.filter(q=>!movedQuestionIds.has(q.question_id));
+ // Accept historical answers and old exports while dropping moved items from saved subject sessions.
+ progressArchive=[...retired,...moved.map(q=>({question_id:q.question_id,option_count:q.options.length,case_id:q.case_id}))];
  byId=Object.fromEntries(allBank.map(q=>[q.question_id,q]));
  allCases=allCases.filter(c=>Array.isArray(c.question_ids)&&c.question_ids.length&&c.question_ids.every(id=>byId[id]));
  if(combinedMode)settings=combinedSettings();else if(caseMode)settings={...defaultSettings(),mode:'exam'};
@@ -1428,10 +1472,10 @@ try{
     const raw=localStorage.getItem(KEY);
     const oldSupplementary=CONFIG.id==='pathology'?localStorage.getItem(SUPPLEMENTARY_KEY):null;
     if(raw){
-        p=validateImport(JSON.parse(raw),allBank,caseMode?allCases:[],retired);
+        p=validateImport(JSON.parse(raw),allBank,caseMode?allCases:[],progressArchive);
     }else if(!caseMode&&!combinedMode&&!lectureSuppliedMode){
         const previous=localStorage.getItem(LEGACY_KEY);
-        const legacyBank=oldSupplementary?allBank.filter(q=>q.source_origin==='lecture'):allBank;
+        const legacyBank=oldSupplementary?b.questions.filter(q=>q.source_origin==='lecture'):b.questions;
         if(previous)p=splitLegacyProgress(JSON.parse(previous),legacyBank,(await getManifest()).sources);
     }
     if(oldSupplementary&&!p.supplementaryProgressImported){
