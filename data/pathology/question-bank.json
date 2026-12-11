@@ -60,9 +60,9 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/supp-bc-bitemporal-20a004cf01e4aed0.webp",
-            "caption": "3rd party (Bootcamp): Bitemporal hemianopia visual fields - Diagram",
-            "source": "Bootcamp Endocrinology/Bitemporal hemianopia visual fields - Diagram.png"
+            "image": "assets/display/exp-7eee9a7eb8c8.webp",
+            "caption": "Pituitary Mass Bitemporal Hemianopia Visual Pathway",
+            "source": "Lecture E5"
           }
         ],
         null,
@@ -130,7 +130,19 @@
       "condition_name": "Pituitary Neuroendocrine Tumor (PitNET / Adenoma)",
       "condition_overview": "The WHO 2022 classification renamed pituitary adenoma to pituitary neuroendocrine tumor (PitNET) to reflect neuroendocrine lineage and occasional invasive behavior, though most remain benign and slow-growing.",
       "exam_block": "quiz1",
-      "slide_image": "assets/display/slide-b88ff7f34bf48c2d9fdd.webp"
+      "slide_image": "assets/display/slide-b88ff7f34bf48c2d9fdd.webp",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/exp-357b8d93de92.webp",
+            "caption": "Lactotroph Tumors Treatment",
+            "source": "Lecture E5"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e5-pitnet-monomorphic-he",
@@ -249,7 +261,25 @@
       "condition_name": "Reticulin Stain: Hyperplasia vs. PitNET",
       "condition_overview": "Reticulin staining is one of the highest-yield ancillary stains in pituitary pathology because small biopsies of physiologic hyperplasia (such as lactotroph hyperplasia in pregnancy) can otherwise mimic a PitNET on H&E.",
       "exam_block": "quiz1",
-      "slide_image": "assets/display/slide-febda193f4f616a2c801.webp"
+      "slide_image": "assets/display/slide-febda193f4f616a2c801.webp",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-1ec4cc02bf43a908.webp",
+            "caption": "Normal Anterior vs. Posterior Pituitary Histology",
+            "source": "Lecture E5 (p. 5)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-f5d982f02347651ba887.webp",
+            "caption": "Rathke Cleft Cyst",
+            "source": "Lecture E5 (p. 27)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-e5-pitnet-micro-vs-macro-mri",
@@ -427,7 +457,25 @@
       "condition_name": "Pituitary Apoplexy",
       "condition_overview": "Pituitary apoplexy most often occurs inside a previously undiagnosed or known macroadenoma. Acute ACTH deficiency can rapidly cause life-threatening hypotension and shock, making immediate empiric IV corticosteroids mandatory alongside neurosurgical evaluation.",
       "exam_block": "quiz1",
-      "slide_image": "assets/display/slide-fc42451a00dc6cbb2116.webp"
+      "slide_image": "assets/display/slide-fc42451a00dc6cbb2116.webp",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-90bd958fca0e3ce312e1.webp",
+            "caption": "Cabergoline for Prolactinomas",
+            "source": "Lecture E6 (p. 28)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-37e42dd2719a.webp",
+            "caption": "Factors Influencing Oral Levothyroxine Therapy Table",
+            "source": "Lecture E15"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-e5-rathke-cleft-cyst",
@@ -483,7 +531,31 @@
       "condition_name": "Rathke Cleft Cyst",
       "condition_overview": "Most Rathke cleft cysts are small (<1 cm) and asymptomatic incidentalomas; larger cysts can compress the pituitary or optic chiasm and are treated by simple surgical fenestration/drainage rather than aggressive resection.",
       "exam_block": "quiz1",
-      "slide_image": "assets/display/slide-f5d982f02347651ba887.webp"
+      "slide_image": "assets/display/slide-f5d982f02347651ba887.webp",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-f5d982f02347651ba887.webp",
+            "caption": "Rathke Cleft Cyst",
+            "source": "Lecture E5 (p. 27)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-febda193f4f616a2c801.webp",
+            "caption": "PitNET Histology & IHC Subtyping",
+            "source": "Lecture E5 (p. 37)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-44614e045a44de668d70.webp",
+            "caption": "Adamantinomatous vs. Papillary Craniopharyngioma",
+            "source": "Lecture E5 (p. 49)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e5-septo-optic-dysplasia",
@@ -539,7 +611,25 @@
       "condition_name": "Septo-Optic Dysplasia (de Morsier Syndrome)",
       "condition_overview": "Visual impairment (nystagmus or poor fixation) is typically the earliest presenting feature, followed by growth failure from GH deficiency; additional anterior pituitary axes (TSH, ACTH, gonadotropins) may fail progressively over childhood.",
       "exam_block": "quiz1",
-      "slide_image": "assets/display/slide-ebb871844996b1f943b3.webp"
+      "slide_image": "assets/display/slide-ebb871844996b1f943b3.webp",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-0f330a1fbdc378093285.webp",
+            "caption": "Acromegaly Diagnosis (IGF-1 & OGTT)",
+            "source": "Lecture E5 (p. 11)"
+          }
+        ],
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/exp-f83227506b95.webp",
+            "caption": "Posterior Pituitary Impaired Oxytocin Callout",
+            "source": "Lecture E5"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e5-alobar-holoprosencephaly",
@@ -599,7 +689,19 @@
       "condition_name": "Alobar Holoprosencephaly",
       "condition_overview": "Holoprosencephaly spans a severity spectrum from alobar (single ventricle, no cleavage) → semilobar → lobar → middle interhemispheric fusion variant, and frequently causes hypothalamic-pituitary dysfunction including central diabetes insipidus.",
       "exam_block": "quiz1",
-      "slide_image": "assets/display/slide-844e69cec0c84fa88dae.webp"
+      "slide_image": "assets/display/slide-844e69cec0c84fa88dae.webp",
+      "choice_images": [
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-f5d982f02347651ba887.webp",
+            "caption": "Rathke Cleft Cyst",
+            "source": "Lecture E5 (p. 27)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e5-ectopic-posterior-pituitary",
@@ -659,7 +761,19 @@
       "condition_name": "Pituitary Stalk Interruption Syndrome (Ectopic Posterior Pituitary)",
       "condition_overview": "Congenital hypopituitarism from stalk interruption typically presents first with growth failure (proportionate short stature from GH deficiency) before delayed puberty or other anterior pituitary hormone deficits emerge.",
       "exam_block": "quiz1",
-      "slide_image": "assets/display/slide-3aad97ab0dc9310b24d7.webp"
+      "slide_image": "assets/display/slide-3aad97ab0dc9310b24d7.webp",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-f5d982f02347651ba887.webp",
+            "caption": "Rathke Cleft Cyst",
+            "source": "Lecture E5 (p. 27)"
+          }
+        ],
+        null,
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e5-lymphocytic-hypophysitis",
@@ -716,14 +830,25 @@
       "condition_overview": "Unlike most PitNETs, lymphocytic hypophysitis frequently causes early isolated ACTH deficiency (adrenal crisis risk) and symmetric stalk thickening on MRI; recognizing it avoids unnecessary aggressive surgery when corticosteroid therapy and hormone replacement are indicated.",
       "choice_images": [
         null,
-        null,
-        null,
         [
           {
-            "image": "assets/display/supp-e5-lymph-mri-852396ecfcbe31b4.webp",
-            "caption": "Lecture MRI (E5 p.30): Symmetrically thickened pituitary stalk (5 mm) in lymphocytic hypophysitis",
-            "source": "E5/Lymphocytic Hypophysitis MRI - Radiograph.png",
-            "slide_image": "assets/display/slide-08ec009bf6569dc5fcee.webp"
+            "image": "assets/display/slide-c4c84ea64deedf6b51c2.webp",
+            "caption": "Sheehan Syndrome (Postpartum Pituitary Necrosis)",
+            "source": "Lecture E5 (p. 31)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-febda193f4f616a2c801.webp",
+            "caption": "PitNET Histology & IHC Subtyping",
+            "source": "Lecture E5 (p. 37)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-8eae56af651800112c0f.webp",
+            "caption": "Hashimoto Thyroiditis — Gross Pathology",
+            "source": "Lecture E12 (p. 35)"
           }
         ]
       ],
@@ -792,7 +917,13 @@
           }
         ],
         null,
-        null,
+        [
+          {
+            "image": "assets/display/slide-f5d982f02347651ba887.webp",
+            "caption": "Rathke Cleft Cyst",
+            "source": "Lecture E5 (p. 27)"
+          }
+        ],
         null
       ],
       "exam_block": "quiz1",
@@ -863,12 +994,18 @@
         null,
         [
           {
-            "image": "assets/display/supp-fa-acromegaly-later-83b288eebf25fcbb.webp",
-            "caption": "3rd party (First Aid): Acromegaly later facial appearance - Clinical Photo",
-            "source": "First Aid 2023 Endocrinology/Acromegaly later appearance - Clinical Photo.png"
+            "image": "assets/display/exp-7440f89a1e44.webp",
+            "caption": "Abnormal Growth Hormone Secretion",
+            "source": "Lecture E5"
           }
         ],
-        null,
+        [
+          {
+            "image": "assets/display/exp-26e932d89bcd.webp",
+            "caption": "Synthetic Corticosteroid Relative Potency Table",
+            "source": "Lecture E24"
+          }
+        ],
         null
       ],
       "exam_block": "quiz1",
@@ -941,7 +1078,13 @@
             "source": "Bootcamp Endocrinology/Gigantism historical photograph - Clinical Photo.png"
           }
         ],
-        null
+        [
+          {
+            "image": "assets/display/slide-0f330a1fbdc378093285.webp",
+            "caption": "Acromegaly Diagnosis (IGF-1 & OGTT)",
+            "source": "Lecture E5 (p. 11)"
+          }
+        ]
       ],
       "exam_block": "quiz1",
       "slide_image": "assets/display/slide-0f330a1fbdc378093285.webp"
@@ -1060,7 +1203,19 @@
       "condition_name": "SIAD & Vaptan Mechanism of Action",
       "condition_overview": "First-line management of chronic mild-to-moderate SIAD is fluid restriction; vaptans (V₂ antagonists) induce selective water diuresis, while severe symptomatic hyponatremia (seizures, coma) requires careful hypertonic saline without over-rapid correction.",
       "exam_block": "quiz1",
-      "slide_image": "assets/display/slide-67c8179978d7962db74e.webp"
+      "slide_image": "assets/display/slide-67c8179978d7962db74e.webp",
+      "choice_images": [
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-dd3dd311a5eb2d1006b8.webp",
+            "caption": "Central vs. Nephrogenic Diabetes Insipidus",
+            "source": "Lecture E5 (p. 15)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e5-sheehan-syndrome",
@@ -1116,7 +1271,25 @@
       "condition_name": "Sheehan Syndrome (Postpartum Pituitary Necrosis)",
       "condition_overview": "Failure to lactate postpartum (absent prolactin surge) and failure to resume menses (gonadotropin deficiency) are classic early clues to Sheehan syndrome, though insidious TSH and ACTH deficiencies can surface months to years later.",
       "exam_block": "quiz1",
-      "slide_image": "assets/display/slide-c4c84ea64deedf6b51c2.webp"
+      "slide_image": "assets/display/slide-c4c84ea64deedf6b51c2.webp",
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/exp-f83227506b95.webp",
+            "caption": "Posterior Pituitary Impaired Oxytocin Callout",
+            "source": "Lecture E5"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-1ec4cc02bf43a908.webp",
+            "caption": "Normal Anterior vs. Posterior Pituitary Histology",
+            "source": "Lecture E5 (p. 5)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e5-kallmann-syndrome",
@@ -1172,7 +1345,25 @@
       "condition_name": "Kallmann Syndrome",
       "condition_overview": "Because the pituitary gonadotropes themselves remain intact in Kallmann syndrome, pulsatile GnRH or exogenous gonadotropin therapy can restore gonadal steroid production and fertility.",
       "exam_block": "quiz1",
-      "slide_image": "assets/display/slide-2f6fa5343a0ff18134a2.webp"
+      "slide_image": "assets/display/slide-2f6fa5343a0ff18134a2.webp",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-dd3dd311a5eb2d1006b8.webp",
+            "caption": "Central vs. Nephrogenic Diabetes Insipidus",
+            "source": "Lecture E5 (p. 15)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-f5d982f02347651ba887.webp",
+            "caption": "Rathke Cleft Cyst",
+            "source": "Lecture E5 (p. 27)"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e5-hypothalamic-nuclei",
@@ -1232,7 +1423,25 @@
       "condition_name": "Hypothalamic Nucleus Lesion Syndromes",
       "condition_overview": "Additional high-yield hypothalamic localizations from E5: anterior hypothalamus lesion → hyperthermia (loss of heat dissipation); posterior hypothalamus lesion → poikilothermia (loss of heat conservation); suprachiasmatic nucleus → circadian rhythm disruption; Fröhlich syndrome (adiposogenital dystrophy) → hypothalamic obesity plus hypogonadism.",
       "exam_block": "quiz1",
-      "slide_image": "assets/display/slide-a9f95fb51d6238656ea9.webp"
+      "slide_image": "assets/display/slide-a9f95fb51d6238656ea9.webp",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-0f330a1fbdc378093285.webp",
+            "caption": "Acromegaly Diagnosis (IGF-1 & OGTT)",
+            "source": "Lecture E5 (p. 11)"
+          }
+        ],
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/exp-357b8d93de92.webp",
+            "caption": "Lactotroph Tumors Treatment",
+            "source": "Lecture E5"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e5-tp-craniopharyngioma-mri",
@@ -1291,7 +1500,25 @@
       "case_context": null,
       "condition_name": "Craniopharyngioma (Sagittal MRI)",
       "condition_overview": "Because adamantinomatous craniopharyngiomas adhere tightly to the hypothalamus and optic chiasm with infiltrative margins, complete surgical resection is difficult and recurrence is common, often leaving permanent panhypopituitarism or diabetes insipidus.",
-      "exam_block": "quiz1"
+      "exam_block": "quiz1",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-f5d982f02347651ba887.webp",
+            "caption": "Rathke Cleft Cyst",
+            "source": "Lecture E5 (p. 27)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-febda193f4f616a2c801.webp",
+            "caption": "PitNET Histology & IHC Subtyping",
+            "source": "Lecture E5 (p. 37)"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e5-tp-prolactinoma-mri-treatment",
@@ -1350,7 +1577,25 @@
       "case_context": null,
       "condition_name": "Macroprolactinoma Management",
       "condition_overview": "During pregnancy, dopamine agonists are typically discontinued in women with microprolactinomas (and carefully monitored in macroprolactinomas unless invasive or causing visual-field compression) because physiologic lactotroph expansion is expected.",
-      "exam_block": "quiz1"
+      "exam_block": "quiz1",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-90bd958fca0e3ce312e1.webp",
+            "caption": "Cabergoline for Prolactinomas",
+            "source": "Lecture E6 (p. 28)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-2f45d34f2883e689e70c.webp",
+            "caption": "GH, Mecasermin & Pegvisomant Pharmacology",
+            "source": "Lecture E6 (p. 11)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-e5-tp-acromegaly-frontal-rx",
@@ -1409,7 +1654,31 @@
       "case_context": null,
       "condition_name": "Somatotroph PitNET (Acromegaly) Management",
       "condition_overview": "Somatotroph PitNETs belong to the PIT1 transcription-factor lineage. Medical options for persistent postoperative disease include octreotide/lanreotide (somatostatin receptor ligands), pegvisomant (GH receptor antagonist), and cabergoline.",
-      "exam_block": "quiz1"
+      "exam_block": "quiz1",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-67c8179978d7962db74e.webp",
+            "caption": "SIAD & Vaptan Mechanism of Action",
+            "source": "Lecture E5 (p. 17)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-90bd958fca0e3ce312e1.webp",
+            "caption": "Cabergoline for Prolactinomas",
+            "source": "Lecture E6 (p. 28)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-26e932d89bcd.webp",
+            "caption": "Synthetic Corticosteroid Relative Potency Table",
+            "source": "Lecture E24"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e5-pitnet-transcription-factors",
@@ -1458,7 +1727,19 @@
       "case_context": null,
       "condition_name": "PitNET Lineage Transcription Factors (WHO 2022)",
       "condition_overview": "Recognizing that PIT1 covers GH, PRL, and TSH explains why plurihormonal tumors co-secreting GH and PRL (mammosomatotroph tumors) arise cleanly within a single transcription-factor lineage.",
-      "exam_block": "quiz1"
+      "exam_block": "quiz1",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/exp-f83227506b95.webp",
+            "caption": "Posterior Pituitary Impaired Oxytocin Callout",
+            "source": "Lecture E5"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e5-hypopituitarism-order-two-stmt",
@@ -1564,7 +1845,25 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "PitNET reticulin loss and WHO 2022 transcription-factor IHC",
-      "condition_overview": ""
+      "condition_overview": "",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-febda193f4f616a2c801.webp",
+            "caption": "PitNET Histology & IHC Subtyping",
+            "source": "Lecture E5 (p. 37)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-0b19caadc416c88192b0.webp",
+            "caption": "Parafollicular (C) Cells",
+            "source": "Lecture E1 (p. 36)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-xlec-comprehensive-4",
@@ -1617,7 +1916,31 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Adamantinomatous vs. papillary craniopharyngioma",
-      "condition_overview": ""
+      "condition_overview": "",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-f5d982f02347651ba887.webp",
+            "caption": "Rathke Cleft Cyst",
+            "source": "Lecture E5 (p. 27)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-890ec755a65a58540899.webp",
+            "caption": "Papillary Thyroid Carcinoma (PTC)",
+            "source": "Lecture E18 (p. 9)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-c87a7d0e1ec5cdd2.webp",
+            "caption": "Hereditary Hyperparathyroidism (HPT-JT, MEN2A, MEN4)",
+            "source": "Lecture E17 (p. 31)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-xlec-comprehensive-6",
@@ -1670,7 +1993,25 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Sheehan syndrome portal ischemia vs. posterior arterial sparing",
-      "condition_overview": ""
+      "condition_overview": "",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-c4c84ea64deedf6b51c2.webp",
+            "caption": "Sheehan Syndrome (Postpartum Pituitary Necrosis)",
+            "source": "Lecture E5 (p. 31)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-7b9afba8fb7b.webp",
+            "caption": "Sheehan Syndrome",
+            "source": "Lecture E5"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-xlec-clinical-vignettes-1",
@@ -1723,7 +2064,37 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Pituitary apoplexy emergency IV steroids and decompression",
-      "condition_overview": ""
+      "condition_overview": "",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-fc42451a00dc6cbb2116.webp",
+            "caption": "Pituitary Apoplexy",
+            "source": "Lecture E5 (p. 32)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-90bd958fca0e3ce312e1.webp",
+            "caption": "Cabergoline for Prolactinomas",
+            "source": "Lecture E6 (p. 28)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-b9fac2f6f0df.webp",
+            "caption": "Pituitary Apoplexy",
+            "source": "Lecture E5"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-37e42dd2719a.webp",
+            "caption": "Factors Influencing Oral Levothyroxine Therapy Table",
+            "source": "Lecture E15"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-xlec-clinical-vignettes-2",
@@ -1776,7 +2147,31 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Post-op hypopituitarism: replace glucocorticoids before T₄",
-      "condition_overview": ""
+      "condition_overview": "",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-26e932d89bcd.webp",
+            "caption": "Synthetic Corticosteroid Relative Potency Table",
+            "source": "Lecture E24"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-9389ba19968c6c9631c5.webp",
+            "caption": "Addison Disease Etiology Flowchart & Clues",
+            "source": "Lecture E9 (p. 15)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-1994e81ab6b8.webp",
+            "caption": "Classification and Therapeutic Overview Some glucocorticoids (ex prednisone, cortisol) have mineralocorticoid activity",
+            "source": "Lecture E27"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-xlec-clinical-vignettes-4",
@@ -1829,7 +2224,25 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Lymphocytic hypophysitis pregnancy/Hashimoto link and DI",
-      "condition_overview": ""
+      "condition_overview": "",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-c4c84ea64deedf6b51c2.webp",
+            "caption": "Sheehan Syndrome (Postpartum Pituitary Necrosis)",
+            "source": "Lecture E5 (p. 31)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-8eae56af651800112c0f.webp",
+            "caption": "Hashimoto Thyroiditis — Gross Pathology",
+            "source": "Lecture E12 (p. 35)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-xlec-clinical-vignettes-12",
@@ -1882,7 +2295,31 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Secondary adrenal insufficiency sparing RAAS-driven aldosterone",
-      "condition_overview": ""
+      "condition_overview": "",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-26e932d89bcd.webp",
+            "caption": "Synthetic Corticosteroid Relative Potency Table",
+            "source": "Lecture E24"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-86ccf459992d20d3939d.webp",
+            "caption": "POMC Processing",
+            "source": "Lecture E1 (p. 20)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-e23e1840b73feee08541.webp",
+            "caption": "Adrenal Cortex Functional Zones",
+            "source": "Lecture E1 (p. 44)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex5-nephron-water-diluting-adh",
@@ -1994,7 +2431,37 @@
       "condition_name": "Radioactive Iodine Uptake (RAIU) Interpretation",
       "condition_overview": "RAIU separates hyperthyroidism caused by active de novo hormone synthesis (high uptake: Graves, TMNG, toxic adenoma) from thyrotoxicosis caused by follicular destruction (subacute/painless thyroiditis) or factitious hormone intake (low uptake).",
       "exam_block": "quiz2",
-      "slide_image": "assets/display/slide-347ee33cf87485185b0f.webp"
+      "slide_image": "assets/display/slide-347ee33cf87485185b0f.webp",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-8eae56af651800112c0f.webp",
+            "caption": "Hashimoto Thyroiditis — Gross Pathology",
+            "source": "Lecture E12 (p. 35)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-992dd168a96e7969.webp",
+            "caption": "Multinodular Goiter Microscopic Pathology",
+            "source": "Lecture E12 (p. 56)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-e78869589ac2cb9d9391.webp",
+            "caption": "Graves Disease — Infiltrative Ophthalmopathy",
+            "source": "Lecture E12 (p. 15)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-1d2b73e5ed890727e595.webp",
+            "caption": "Multinodular Goiter — Gross & Pathogenesis",
+            "source": "Lecture E12 (p. 53)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex6-autonomous-hot-nodule",
@@ -2049,7 +2516,19 @@
       "condition_name": "Toxic Thyroid Adenoma",
       "condition_overview": "Because hyperfunctioning ('hot') nodules carry an extremely low risk of malignancy, they generally do not require fine-needle aspiration biopsy; cold nodules with suspicious ultrasound features undergo FNA.",
       "exam_block": "quiz2",
-      "slide_image": "assets/display/slide-564707d556bda5fbf322.webp"
+      "slide_image": "assets/display/slide-564707d556bda5fbf322.webp",
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-890ec755a65a58540899.webp",
+            "caption": "Papillary Thyroid Carcinoma (PTC)",
+            "source": "Lecture E18 (p. 9)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-ex6-papillary-thyroid-carcinoma",
@@ -2104,7 +2583,13 @@
       "condition_name": "Papillary Thyroid Carcinoma",
       "condition_overview": "Because papillary carcinoma is diagnosed by its nuclear cytology (Orphan Annie eyes, grooves, pseudoinclusions), fine-needle aspiration (FNA) readily diagnoses it—whereas follicular carcinoma requires surgical excision to demonstrate capsular or vascular invasion.",
       "choice_images": [
-        null,
+        [
+          {
+            "image": "assets/display/slide-2f84b1c02cae44e01eb6.webp",
+            "caption": "Follicular Thyroid Carcinoma (FTC)",
+            "source": "Lecture E18 (p. 10)"
+          }
+        ],
         [
           {
             "image": "assets/display/supp-bc-ptc-histology-68f913dba5af327f.webp",
@@ -2172,7 +2657,31 @@
       "condition_name": "Thyroid Hormone Synthesis & Iodine Autoregulation",
       "condition_overview": "Thionamides (methimazole and propylthiouracil) inhibit TPO (steps 3–4); propylthiouracil (PTU) additionally inhibits peripheral 5'-deiodinase conversion of T₄ to active T₃ (alongside glucocorticoids and propranolol).",
       "exam_block": "quiz2",
-      "slide_image": "assets/display/slide-a109ad794f1a5b95811d.webp"
+      "slide_image": "assets/display/slide-a109ad794f1a5b95811d.webp",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/exp-5f4ad560d664.webp",
+            "caption": "Jod Basedow effect",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-02f4f982783d.webp",
+            "caption": "Wolff Chaikoff effect",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-99a10f29627216be941c.webp",
+            "caption": "Thyroid Hormone Biosynthesis",
+            "source": "Lecture E1 (p. 31)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex8-cah-enzyme-deficiencies",
@@ -2228,7 +2737,37 @@
       "condition_name": "Congenital Adrenal Hyperplasia (CAH)",
       "condition_overview": "Quick board rule for CAH: 21-OH = hypotension + hyperkalemia + ↑17-OHP + virilization; 11β-OH = hypertension + hypokalemia + virilization (↑DOC); 17α-OH = hypertension + hypokalemia + NO virilization (undervirilized XY, primary amenorrhea XX).",
       "exam_block": "postquiz",
-      "slide_image": "assets/display/slide-972a785a98e872e030b1.webp"
+      "slide_image": "assets/display/slide-972a785a98e872e030b1.webp",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-e4c03b5d64f4.webp",
+            "caption": "11 Beta-Hydroxylase Deficiency Pathway",
+            "source": "Lecture E24"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-aa65fb1ad01e.webp",
+            "caption": "21-Hydroxylase Deficiency",
+            "source": "Lecture E30"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-c8ee58230976.webp",
+            "caption": "17 Alpha-Hydroxylase Deficiency Pathway",
+            "source": "Lecture E24"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-010a4d79639ef6c6.webp",
+            "caption": "ACTH–MC2R–cAMP–PKA–StAR Steroidogenesis Cascade",
+            "source": "Lecture E24 (p. 18)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex12-insulin-resistance-progression",
@@ -2281,7 +2820,19 @@
       "condition_name": "Type 2 Diabetes Mellitus Pathogenesis",
       "condition_overview": "Because Type 2 DM retains enough residual insulin early on to suppress ketogenesis, acute decompensation in older patients classically produces hyperosmolar hyperglycemic state (HHS) rather than DKA.",
       "exam_block": "postquiz",
-      "slide_image": "assets/display/slide-c8690d3879a6389751a4.webp"
+      "slide_image": "assets/display/slide-c8690d3879a6389751a4.webp",
+      "choice_images": [
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-f707369a3172e65e.webp",
+            "caption": "Acanthosis Nigricans (Insulin Resistance)",
+            "source": "Lecture E21 (p. 17)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex4-rq-sheehan-anterior-pituitary-gh",
@@ -2320,7 +2871,25 @@
       ],
       "ground_truth_confidence": "high",
       "ground_truth_basis": "Course-adapted EX.4 Scholar Rx Brick practice question and keyed explanation",
-      "exam_block": "quiz1"
+      "exam_block": "quiz1",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-ec0c94fe7d49b1c93385.webp",
+            "caption": "Insulin / IGF1 Signaling",
+            "source": "Lecture E3 (p. 11)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-f83227506b95.webp",
+            "caption": "Posterior Pituitary Impaired Oxytocin Callout",
+            "source": "Lecture E5"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex4-rq-tshoma-axis-profile",
@@ -2398,7 +2967,19 @@
       ],
       "ground_truth_confidence": "high",
       "ground_truth_basis": "Course-adapted EX.5 Scholar Rx Brick practice question and keyed explanation",
-      "exam_block": "quiz1"
+      "exam_block": "quiz1",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-f715e7b057961a544a4d.webp",
+            "caption": "Renal Water Handling, AVP Deficiency & SIADH",
+            "source": "3rd party (EX.5)"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-ex5-rq-sclc-siadh-v2-reabsorption",
@@ -2437,7 +3018,19 @@
       ],
       "ground_truth_confidence": "high",
       "ground_truth_basis": "Course-adapted EX.5 Scholar Rx Brick practice question and keyed explanation",
-      "exam_block": "quiz1"
+      "exam_block": "quiz1",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-f715e7b057961a544a4d.webp",
+            "caption": "Renal Water Handling, AVP Deficiency & SIADH",
+            "source": "3rd party (EX.5)"
+          }
+        ],
+        null,
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-q1-03-carney-complex-gh-prl-adenoma",
@@ -2486,7 +3079,31 @@
       "review_status": "USABLE",
       "case_context": null,
       "condition_name": "Carney Complex & Acidophil Mammosomatotroph PitNET",
-      "condition_overview": "PIT1-lineage acidophil (pink H&E) adenomas frequently co-secrete GH and prolactin, especially in Carney complex (PRKAR1A)."
+      "condition_overview": "PIT1-lineage acidophil (pink H&E) adenomas frequently co-secrete GH and prolactin, especially in Carney complex (PRKAR1A).",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-ec0c94fe7d49b1c93385.webp",
+            "caption": "Insulin / IGF1 Signaling",
+            "source": "Lecture E3 (p. 11)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-ee397d3c0b65c57b7308.webp",
+            "caption": "GH Axis Feedback & Ghrelin",
+            "source": "Lecture E8 (p. 4)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-0f330a1fbdc378093285.webp",
+            "caption": "Acromegaly Diagnosis (IGF-1 & OGTT)",
+            "source": "Lecture E5 (p. 11)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-e12-graves-ophthalmopathy",
@@ -2550,7 +3167,31 @@
       "case_context": null,
       "condition_name": "Graves Disease — Infiltrative Ophthalmopathy",
       "condition_overview": "Graves disease is caused by stimulating TSH-receptor antibodies (TRAb), producing diffuse high RAIU and specific findings of infiltrative ophthalmopathy and pretibial myxedema.",
-      "slide_image": "assets/display/slide-e78869589ac2cb9d9391.webp"
+      "slide_image": "assets/display/slide-e78869589ac2cb9d9391.webp",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-43d3a30102cb024e38a2.webp",
+            "caption": "Toxic Multinodular Goiter (Plummer Disease)",
+            "source": "Lecture E12 (p. 15)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-7ec5c3122fc2.webp",
+            "caption": "Graves Disease RAIU - Radiograph",
+            "source": "Lecture E12"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-536f96aeb9c7.webp",
+            "caption": "Hashimoto Thyroiditis RAIU - Radiograph",
+            "source": "Lecture E12"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e12-graves-histology-scalloped",
@@ -2847,7 +3488,13 @@
             "slide_image": "assets/display/slide-1173251e07819decd445.webp"
           }
         ],
-        null
+        [
+          {
+            "image": "assets/display/slide-99a10f29627216be941c.webp",
+            "caption": "Thyroid Hormone Biosynthesis",
+            "source": "Lecture E1 (p. 31)"
+          }
+        ]
       ],
       "slide_image": "assets/display/slide-ce436bbaa93c044aa287.webp"
     },
@@ -2910,7 +3557,13 @@
       "condition_name": "De Quervain (Subacute Granulomatous) Thyroiditis",
       "condition_overview": "Post-viral painful thyroiditis with ↑ESR/CRP, low early RAIU, triphasic course, and multinucleated giant cells engulfing colloid; self-limited and treated with NSAIDs/steroids.",
       "choice_images": [
-        null,
+        [
+          {
+            "image": "assets/display/slide-43d3a30102cb024e38a2.webp",
+            "caption": "Toxic Multinodular Goiter (Plummer Disease)",
+            "source": "Lecture E12 (p. 15)"
+          }
+        ],
         [
           {
             "image": "assets/originals/ed6354b8f9c76eb8.png",
@@ -2927,7 +3580,13 @@
             "slide_image": "assets/display/slide-e78869589ac2cb9d9391.webp"
           }
         ],
-        null
+        [
+          {
+            "image": "assets/display/exp-7ec5c3122fc2.webp",
+            "caption": "Graves Disease RAIU - Radiograph",
+            "source": "Lecture E12"
+          }
+        ]
       ],
       "slide_image": "assets/display/slide-e4ef127974228b4570a3.webp"
     },
@@ -3080,7 +3739,25 @@
       "case_context": null,
       "condition_name": "Simple (Non-Toxic) Diffuse Colloid Goiter",
       "condition_overview": "Iodine deficiency or impaired synthesis elevates TSH causing hyperplasia then colloid-rich involution (distended follicles, flattened epithelium); patients are usually euthyroid.",
-      "slide_image": "assets/display/slide-2995f567485506268a16.webp"
+      "slide_image": "assets/display/slide-2995f567485506268a16.webp",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-8940a1da3fa74e3ddd69.webp",
+            "caption": "Thyroid Storm Dual-Site Blockade",
+            "source": "Lecture E15 (p. 10)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-72d55e18eb26.webp",
+            "caption": "Pretibial myxedema",
+            "source": "3rd party (First Aid)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-e12-mng-gross-pathogenesis",
@@ -3227,10 +3904,9 @@
       "choice_images": [
         [
           {
-            "image": "assets/originals/312018c99f44923c.png",
-            "caption": "RAIU pattern comparison (diffuse Graves vs. patchy TMNG vs. low thyroiditis)",
-            "source": "EX.6 RxBrick",
-            "slide_image": "assets/display/slide-347ee33cf87485185b0f.webp"
+            "image": "assets/display/slide-e78869589ac2cb9d9391.webp",
+            "caption": "Graves Disease — Infiltrative Ophthalmopathy",
+            "source": "Lecture E12 (p. 15)"
           }
         ],
         [
@@ -3241,8 +3917,20 @@
             "slide_image": "assets/display/slide-e4ef127974228b4570a3.webp"
           }
         ],
-        null,
-        null
+        [
+          {
+            "image": "assets/display/slide-992dd168a96e7969.webp",
+            "caption": "Multinodular Goiter Microscopic Pathology",
+            "source": "Lecture E12 (p. 56)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-37e42dd2719a.webp",
+            "caption": "Factors Influencing Oral Levothyroxine Therapy Table",
+            "source": "Lecture E15"
+          }
+        ]
       ],
       "slide_image": "assets/display/slide-43d3a30102cb024e38a2.webp"
     },
@@ -3300,6 +3988,30 @@
           "caption": "Jod-Basedow iodine-induced hyperthyroidism vs. Wolff-Chaikoff block",
           "source": "Endo Pictures · E12"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-5f4ad560d664.webp",
+            "caption": "Jod Basedow effect",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-e78869589ac2cb9d9391.webp",
+            "caption": "Graves Disease — Infiltrative Ophthalmopathy",
+            "source": "Lecture E12 (p. 15)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-39d35e891dc38f447f60.webp",
+            "caption": "T₄, T₃, and Reverse T₃ Deiodination",
+            "source": "Lecture E10 (p. 8)"
+          }
+        ]
       ]
     },
     {
@@ -3365,6 +4077,24 @@
           "source": "E12 Lecture RLS",
           "slide_image": "assets/display/slide-ce436bbaa93c044aa287.webp"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-99a10f29627216be941c.webp",
+            "caption": "Thyroid Hormone Biosynthesis",
+            "source": "Lecture E1 (p. 31)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-8940a1da3fa74e3ddd69.webp",
+            "caption": "Thyroid Storm Dual-Site Blockade",
+            "source": "Lecture E15 (p. 10)"
+          }
+        ],
+        null,
+        null
       ]
     },
     {
@@ -3418,7 +4148,19 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Postpartum / Subacute Lymphocytic Thyroiditis",
-      "condition_overview": "Painless TPOAb-positive thyroiditis within 1 year postpartum with normal ESR, low RAIU, triphasic course, and lymphocytic infiltrate lacking germinal centers, Hürthle cells, and fibrosis."
+      "condition_overview": "Painless TPOAb-positive thyroiditis within 1 year postpartum with normal ESR, low RAIU, triphasic course, and lymphocytic infiltrate lacking germinal centers, Hürthle cells, and fibrosis.",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-8eae56af651800112c0f.webp",
+            "caption": "Hashimoto Thyroiditis — Gross Pathology",
+            "source": "Lecture E12 (p. 35)"
+          }
+        ],
+        null,
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e12-raiu-low-uptake-thyrotoxicosis",
@@ -3471,7 +4213,31 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "RAIU & TSH Patterns in Thyrotoxicosis",
-      "condition_overview": "High RAIU indicates glandular overproduction (Graves, TMNG, toxic adenoma, TSHoma); low RAIU indicates destructive thyroiditis, exogenous T₄, or ectopic struma ovarii."
+      "condition_overview": "High RAIU indicates glandular overproduction (Graves, TMNG, toxic adenoma, TSHoma); low RAIU indicates destructive thyroiditis, exogenous T₄, or ectopic struma ovarii.",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-e78869589ac2cb9d9391.webp",
+            "caption": "Graves Disease — Infiltrative Ophthalmopathy",
+            "source": "Lecture E12 (p. 15)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-992dd168a96e7969.webp",
+            "caption": "Multinodular Goiter Microscopic Pathology",
+            "source": "Lecture E12 (p. 56)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-43d3a30102cb024e38a2.webp",
+            "caption": "Toxic Multinodular Goiter (Plummer Disease)",
+            "source": "Lecture E12 (p. 15)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-e17-parathyroid-hyperplasia-histo",
@@ -3620,7 +4386,13 @@
             "slide_image": "assets/display/slide-051daf0529e7b5a4908f.webp"
           }
         ],
-        null,
+        [
+          {
+            "image": "assets/display/slide-7f18b079a63a3edc.webp",
+            "caption": "Parathyroid Adenoma & Chief vs. Oxyphil Variants",
+            "source": "Lecture E17 (p. 13)"
+          }
+        ],
         [
           {
             "image": "assets/originals/506eaaeceb94c858.png",
@@ -3704,7 +4476,13 @@
             "slide_image": "assets/display/slide-5c8f5fda11606abf7c4d.webp"
           }
         ],
-        null,
+        [
+          {
+            "image": "assets/display/slide-aa6922d6158fec9df10c.webp",
+            "caption": "Sporadic Parathyroid Adenoma",
+            "source": "Lecture E17 (p. 12)"
+          }
+        ],
         [
           {
             "image": "assets/originals/74162b7d69746be5.png",
@@ -3842,7 +4620,25 @@
       "case_context": null,
       "condition_name": "Parathyroid Carcinoma — Vascular Invasion & CDC73",
       "condition_overview": "Unequivocal vascular invasion diagnoses parathyroid carcinoma; 70–100% harbor inactivating CDC73 mutations (loss of parafibromin) and ~90% show CCND1/Cyclin D1 alterations.",
-      "slide_image": "assets/display/slide-5c8f5fda11606abf7c4d.webp"
+      "slide_image": "assets/display/slide-5c8f5fda11606abf7c4d.webp",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-c87a7d0e1ec5cdd2.webp",
+            "caption": "Hereditary Hyperparathyroidism (HPT-JT, MEN2A, MEN4)",
+            "source": "Lecture E17 (p. 31)"
+          }
+        ],
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-40815b981b09acaecae4.webp",
+            "caption": "MEN1 (Wermer Syndrome) — Parathyroid Pathology",
+            "source": "Lecture E17 (p. 26)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e17-hptjt-skull-ct",
@@ -3906,7 +4702,19 @@
       "case_context": null,
       "condition_name": "Hyperparathyroidism–Jaw Tumor (HPT-JT) Syndrome",
       "condition_overview": "Autosomal dominant CDC73 (parafibromin) syndrome featuring parathyroid adenomas/carcinomas (10–15%), fibro-osseous mandible/maxilla lesions, and kidney/uterine tumors.",
-      "slide_image": "assets/display/slide-e8a7d0787435f416bcc8.webp"
+      "slide_image": "assets/display/slide-e8a7d0787435f416bcc8.webp",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-40815b981b09acaecae4.webp",
+            "caption": "MEN1 (Wermer Syndrome) — Parathyroid Pathology",
+            "source": "Lecture E17 (p. 26)"
+          }
+        ],
+        null,
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e17-men1-multinodular-parathyroid",
@@ -3971,7 +4779,13 @@
       "condition_name": "MEN1 (Wermer Syndrome) — Parathyroid Pathology",
       "condition_overview": "#1 familial cause of PHPT (parathyroid, pancreas, pituitary); autosomal dominant MEN1/menin loss (chr 11), ~90% multiglandular parathyroid penetrance, no carcinoma, no genotype–phenotype correlation.",
       "choice_images": [
-        null,
+        [
+          {
+            "image": "assets/display/exp-e9336219bc78.webp",
+            "caption": "MEN1 Syndrome",
+            "source": "Lecture E17"
+          }
+        ],
         [
           {
             "image": "assets/originals/74162b7d69746be5.png",
@@ -4043,7 +4857,19 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Normal Parathyroid Histology (Chief vs. Oxyphil Cells)",
-      "condition_overview": "Adult parathyroid contains 30–50% stromal fat, predominant PTH-secreting chief cells, and minor larger mitochondria-rich eosinophilic oxyphil cells of unknown function."
+      "condition_overview": "Adult parathyroid contains 30–50% stromal fat, predominant PTH-secreting chief cells, and minor larger mitochondria-rich eosinophilic oxyphil cells of unknown function.",
+      "choice_images": [
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-0b19caadc416c88192b0.webp",
+            "caption": "Parafollicular (C) Cells",
+            "source": "Lecture E1 (p. 36)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e17-sporadic-adenoma-genetics",
@@ -4092,7 +4918,19 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Sporadic Parathyroid Adenoma — Genetics",
-      "condition_overview": "Sporadic parathyroid adenomas are most frequently driven by MEN1 loss (~30–40%) or Cyclin D1 (CCND1) overexpression (~40%, promoting G1/S transition)."
+      "condition_overview": "Sporadic parathyroid adenomas are most frequently driven by MEN1 loss (~30–40%) or Cyclin D1 (CCND1) overexpression (~40%, promoting G1/S transition).",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-aa6922d6158fec9df10c.webp",
+            "caption": "Sporadic Parathyroid Adenoma",
+            "source": "Lecture E17 (p. 12)"
+          }
+        ],
+        null,
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e17-carcinoma-cause-of-death",
@@ -4198,7 +5036,25 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Indications for Genetic Testing in PHPT",
-      "condition_overview": "Offer genetic counseling and germline testing in PHPT for age < 45, multiglandular disease, parathyroid carcinoma, failed parathyroidectomy, associated tumors, or family history."
+      "condition_overview": "Offer genetic counseling and germline testing in PHPT for age < 45, multiglandular disease, parathyroid carcinoma, failed parathyroidectomy, associated tumors, or family history.",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-aa6922d6158fec9df10c.webp",
+            "caption": "Sporadic Parathyroid Adenoma",
+            "source": "Lecture E17 (p. 12)"
+          }
+        ],
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-7f18b079a63a3edc.webp",
+            "caption": "Parathyroid Adenoma & Chief vs. Oxyphil Variants",
+            "source": "Lecture E17 (p. 13)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e17-men2a-ret-codon634",
@@ -4255,7 +5111,25 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "MEN2A (Sipple Syndrome) & RET Proto-Oncogene",
-      "condition_overview": "Autosomal dominant gain-of-function RET proto-oncogene (chr 10, 85% codon 634) with strong genotype–phenotype correlation; MTC, pheochromocytoma, and 20–30% benign parathyroid disease."
+      "condition_overview": "Autosomal dominant gain-of-function RET proto-oncogene (chr 10, 85% codon 634) with strong genotype–phenotype correlation; MTC, pheochromocytoma, and 20–30% benign parathyroid disease.",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-c87a7d0e1ec5cdd2.webp",
+            "caption": "Hereditary Hyperparathyroidism (HPT-JT, MEN2A, MEN4)",
+            "source": "Lecture E17 (p. 31)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-40815b981b09acaecae4.webp",
+            "caption": "MEN1 (Wermer Syndrome) — Parathyroid Pathology",
+            "source": "Lecture E17 (p. 26)"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e17-men4-cdkn1b-p27",
@@ -4312,7 +5186,25 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "MEN4 Syndrome (CDKN1B / p27)",
-      "condition_overview": "Extremely rare autosomal dominant syndrome caused by CDKN1B (p27 G1/S inhibitor, chr 12) mimicking MEN1 with later/milder presentation and single parathyroid adenomas (~75%)."
+      "condition_overview": "Extremely rare autosomal dominant syndrome caused by CDKN1B (p27 G1/S inhibitor, chr 12) mimicking MEN1 with later/milder presentation and single parathyroid adenomas (~75%).",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-aa6922d6158fec9df10c.webp",
+            "caption": "Sporadic Parathyroid Adenoma",
+            "source": "Lecture E17 (p. 12)"
+          }
+        ],
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-40815b981b09acaecae4.webp",
+            "caption": "MEN1 (Wermer Syndrome) — Parathyroid Pathology",
+            "source": "Lecture E17 (p. 26)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e17-hereditary-carcinoma-comparison",
@@ -4373,7 +5265,31 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Hereditary PHPT Syndromes — Carcinoma Risk",
-      "condition_overview": "Parathyroid carcinoma is not a feature of MEN1, MEN2A, or MEN4, whereas HPT-JT (CDC73) carries a 10–15% risk of parathyroid carcinoma."
+      "condition_overview": "Parathyroid carcinoma is not a feature of MEN1, MEN2A, or MEN4, whereas HPT-JT (CDC73) carries a 10–15% risk of parathyroid carcinoma.",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-40815b981b09acaecae4.webp",
+            "caption": "MEN1 (Wermer Syndrome) — Parathyroid Pathology",
+            "source": "Lecture E17 (p. 26)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-c87a7d0e1ec5cdd2.webp",
+            "caption": "Hereditary Hyperparathyroidism (HPT-JT, MEN2A, MEN4)",
+            "source": "Lecture E17 (p. 31)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-e9336219bc78.webp",
+            "caption": "MEN1 Syndrome",
+            "source": "Lecture E17"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e18-ptc-nuclear-features-spread",
@@ -4592,7 +5508,31 @@
       "case_context": null,
       "condition_name": "Oncocytic Thyroid Carcinoma (WHO 2022)",
       "condition_overview": "Formerly Hürthle cell carcinoma; large granular eosinophilic oncocytes requiring capsular/vascular invasion for malignancy, with often reduced/variable radioiodine uptake.",
-      "slide_image": "assets/display/slide-a69807afca6b79cecbd9.webp"
+      "slide_image": "assets/display/slide-a69807afca6b79cecbd9.webp",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-43d3a30102cb024e38a2.webp",
+            "caption": "Toxic Multinodular Goiter (Plummer Disease)",
+            "source": "Lecture E12 (p. 15)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-7ec5c3122fc2.webp",
+            "caption": "Graves Disease RAIU - Radiograph",
+            "source": "Lecture E12"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-0b19caadc416c88192b0.webp",
+            "caption": "Parafollicular (C) Cells",
+            "source": "Lecture E1 (p. 36)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-e18-atc-giant-cell-braf",
@@ -4657,7 +5597,13 @@
       "condition_name": "Anaplastic Thyroid Carcinoma (ATC)",
       "condition_overview": "Undifferentiated giant/spindle/pleomorphic tumor presenting as a rapidly growing fixed neck mass threatening the airway in older adults; requires urgent BRAF V600E testing (dabrafenib/trametinib).",
       "choice_images": [
-        null,
+        [
+          {
+            "image": "assets/display/slide-890ec755a65a58540899.webp",
+            "caption": "Papillary Thyroid Carcinoma (PTC)",
+            "source": "Lecture E18 (p. 9)"
+          }
+        ],
         [
           {
             "image": "assets/originals/74162b7d69746be5.png",
@@ -4666,7 +5612,13 @@
             "slide_image": "assets/display/slide-1173251e07819decd445.webp"
           }
         ],
-        null,
+        [
+          {
+            "image": "assets/display/slide-99a10f29627216be941c.webp",
+            "caption": "Thyroid Hormone Biosynthesis",
+            "source": "Lecture E1 (p. 31)"
+          }
+        ],
         [
           {
             "image": "assets/originals/cfa2d7e9a56c137c.png",
@@ -4907,7 +5859,37 @@
       "case_context": null,
       "condition_name": "Molecular Drivers of Thyroid Neoplasms",
       "condition_overview": "PTC: BRAF V600E, RET/NTRK fusions; FTC: RAS, PAX8::PPARG, PI3K; ATC: TP53, TERT progression; MTC: somatic/germline activating RET variants.",
-      "slide_image": "assets/display/slide-5ec4dad371b5e850819f.webp"
+      "slide_image": "assets/display/slide-5ec4dad371b5e850819f.webp",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-2f84b1c02cae44e01eb6.webp",
+            "caption": "Follicular Thyroid Carcinoma (FTC)",
+            "source": "Lecture E18 (p. 10)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-890ec755a65a58540899.webp",
+            "caption": "Papillary Thyroid Carcinoma (PTC)",
+            "source": "Lecture E18 (p. 9)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-1173251e07819decd445.webp",
+            "caption": "Medullary Thyroid Carcinoma (MTC)",
+            "source": "Lecture E18 (p. 14)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-6f675ed2554689af1085.webp",
+            "caption": "Anaplastic Thyroid Carcinoma (ATC)",
+            "source": "Lecture E18 (p. 12)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e18-childhood-radiation-ptc",
@@ -4956,7 +5938,25 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Radiation Exposure & Papillary Thyroid Carcinoma",
-      "condition_overview": "Childhood ionizing head/neck irradiation causes DNA injury and oncogenic rearrangements that significantly increase papillary thyroid carcinoma risk."
+      "condition_overview": "Childhood ionizing head/neck irradiation causes DNA injury and oncogenic rearrangements that significantly increase papillary thyroid carcinoma risk.",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-890ec755a65a58540899.webp",
+            "caption": "Papillary Thyroid Carcinoma (PTC)",
+            "source": "Lecture E18 (p. 9)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-1173251e07819decd445.webp",
+            "caption": "Medullary Thyroid Carcinoma (MTC)",
+            "source": "Lecture E18 (p. 14)"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e18-mtc-no-rai-pheo-screen",
@@ -5013,7 +6013,37 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "MTC — Cell of Origin & Preoperative MEN2 Safety",
-      "condition_overview": "C-cell MTC does not trap ¹³¹I, is monitored via calcitonin/CEA, and requires germline RET testing plus preoperative pheochromocytoma screening (metanephrines)."
+      "condition_overview": "C-cell MTC does not trap ¹³¹I, is monitored via calcitonin/CEA, and requires germline RET testing plus preoperative pheochromocytoma screening (metanephrines).",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-06b284c462dd8260f904.webp",
+            "caption": "Adrenal Medulla Dual Blood Supply",
+            "source": "Lecture E1 (p. 48)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-99a10f29627216be941c.webp",
+            "caption": "Thyroid Hormone Biosynthesis",
+            "source": "Lecture E1 (p. 31)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-8940a1da3fa74e3ddd69.webp",
+            "caption": "Thyroid Storm Dual-Site Blockade",
+            "source": "Lecture E15 (p. 10)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-890ec755a65a58540899.webp",
+            "caption": "Papillary Thyroid Carcinoma (PTC)",
+            "source": "Lecture E18 (p. 9)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e18-thyroglobulin-surveillance-dtc",
@@ -5062,7 +6092,25 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Thyroglobulin Surveillance in Differentiated Thyroid Cancer",
-      "condition_overview": "Serial thyroglobulin (Tg) paired with anti-Tg antibodies monitors follicular-derived differentiated thyroid cancer (PTC/FTC) after treatment; MTC uses calcitonin and CEA."
+      "condition_overview": "Serial thyroglobulin (Tg) paired with anti-Tg antibodies monitors follicular-derived differentiated thyroid cancer (PTC/FTC) after treatment; MTC uses calcitonin and CEA.",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-99a10f29627216be941c.webp",
+            "caption": "Thyroid Hormone Biosynthesis",
+            "source": "Lecture E1 (p. 31)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-0b19caadc416c88192b0.webp",
+            "caption": "Parafollicular (C) Cells",
+            "source": "Lecture E1 (p. 36)"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e18-ultrasound-suspicious-features",
@@ -5176,7 +6224,19 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Targeted Therapy in Advanced Thyroid Cancer",
-      "condition_overview": "Match therapy to driver: BRAF V600E advanced ATC → dabrafenib/trametinib; NTRK fusion → larotrectinib/entrectinib; RET-mutant MTC/fusion → selective RET inhibitor."
+      "condition_overview": "Match therapy to driver: BRAF V600E advanced ATC → dabrafenib/trametinib; NTRK fusion → larotrectinib/entrectinib; RET-mutant MTC/fusion → selective RET inhibitor.",
+      "choice_images": [
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-3d557a01d5f39ada6316.webp",
+            "caption": "Methimazole vs. Propylthiouracil (PTU)",
+            "source": "Lecture E15 (p. 17)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e18-xlec-nodule-suppressed-tsh-scan",
@@ -5239,7 +6299,25 @@
       "zoom_image": "assets/zoom/e18-xlec-thyroid-nodule-algorithm-13e317b4c0e2933b.webp",
       "original_image": "assets/originals/13e317b4c0e2933b.png",
       "original_filename": "Diagnostic Approach to a Thyroid Nodule - Algorithm.png",
-      "slide_image": "assets/display/slide-c26f357479fc00b6104f.webp"
+      "slide_image": "assets/display/slide-c26f357479fc00b6104f.webp",
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-890ec755a65a58540899.webp",
+            "caption": "Papillary Thyroid Carcinoma (PTC)",
+            "source": "Lecture E18 (p. 9)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-37e42dd2719a.webp",
+            "caption": "Factors Influencing Oral Levothyroxine Therapy Table",
+            "source": "Lecture E15"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e18-xlec-men2-pheo-before-thyroidectomy",
@@ -5300,6 +6378,30 @@
           "caption": "Pheochromocytoma catecholamine excess & α-before-β blockade physiology",
           "source": "Endo Pictures · E17/E18"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-06b284c462dd8260f904.webp",
+            "caption": "Adrenal Medulla Dual Blood Supply",
+            "source": "Lecture E1 (p. 48)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-9c2caf2a6a70caca580a.webp",
+            "caption": "ACTH-Independent Cushing Syndrome",
+            "source": "Lecture E9 (p. 13)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-43d3a30102cb024e38a2.webp",
+            "caption": "Toxic Multinodular Goiter (Plummer Disease)",
+            "source": "Lecture E12 (p. 15)"
+          }
+        ]
       ]
     },
     {
@@ -5361,6 +6463,18 @@
           "caption": "MEN1 tumor distribution (Parathyroid, Pituitary, Pancreas)",
           "source": "Endo Pictures · E17"
         }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-aa6922d6158fec9df10c.webp",
+            "caption": "Sporadic Parathyroid Adenoma",
+            "source": "Lecture E17 (p. 12)"
+          }
+        ],
+        null,
+        null
       ]
     },
     {
@@ -5427,6 +6541,36 @@
           "caption": "MEN2B lip and tongue mucosal neuromas",
           "source": "Endo Pictures · E18"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-40815b981b09acaecae4.webp",
+            "caption": "MEN1 (Wermer Syndrome) — Parathyroid Pathology",
+            "source": "Lecture E17 (p. 26)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-034a8ed33f25.webp",
+            "caption": "MEN2 RET-associated Key Outline",
+            "source": "Lecture E18"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-c87a7d0e1ec5cdd2.webp",
+            "caption": "Hereditary Hyperparathyroidism (HPT-JT, MEN2A, MEN4)",
+            "source": "Lecture E17 (p. 31)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-890ec755a65a58540899.webp",
+            "caption": "Papillary Thyroid Carcinoma (PTC)",
+            "source": "Lecture E18 (p. 9)"
+          }
+        ]
       ]
     },
     {
@@ -5535,6 +6679,18 @@
           "caption": "Diagnostic approach to hypercalcemia",
           "source": "E23 slides, p. 10"
         }
+      ],
+      "choice_images": [
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-597824e127c0f000fa1b.webp",
+            "caption": "CaSR & 1,25(OH)₂D₃ Feedback on Chief Cells",
+            "source": "Lecture E14 (p. 25)"
+          }
+        ]
       ]
     },
     {
@@ -5589,6 +6745,24 @@
           "caption": "Diagnostic approach to hypercalcemia",
           "source": "E23 slides, p. 10"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-0b19caadc416c88192b0.webp",
+            "caption": "Parafollicular (C) Cells",
+            "source": "Lecture E1 (p. 36)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-06b284c462dd8260f904.webp",
+            "caption": "Adrenal Medulla Dual Blood Supply",
+            "source": "Lecture E1 (p. 48)"
+          }
+        ],
+        null,
+        null
       ]
     },
     {
@@ -5693,6 +6867,18 @@
           "caption": "Hypercalcemia of malignancy mechanisms",
           "source": "E23 slides, p. 8"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-731217bd0870.webp",
+            "caption": "Vitamin D Calcium Homeostasis",
+            "source": "Lecture E23"
+          }
+        ],
+        null,
+        null,
+        null
       ]
     },
     {
@@ -5743,6 +6929,24 @@
           "caption": "Surgery criteria in asymptomatic primary hyperparathyroidism",
           "source": "E23 slides, p. 11"
         }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/exp-68ae0dfa75f4.webp",
+            "caption": "Osteoporosis Pharmacology",
+            "source": "Lecture E23"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-aa6922d6158fec9df10c.webp",
+            "caption": "Sporadic Parathyroid Adenoma",
+            "source": "Lecture E17 (p. 12)"
+          }
+        ],
+        null
       ]
     },
     {
@@ -5855,6 +7059,24 @@
           "caption": "DXA T and Z scores",
           "source": "E23 slides, p. 23"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-68ae0dfa75f4.webp",
+            "caption": "Osteoporosis Pharmacology",
+            "source": "Lecture E23"
+          }
+        ],
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/exp-c8e8d16e1044.webp",
+            "caption": "Osteoporosis Pharmacotherapy Thresholds",
+            "source": "Lecture E23"
+          }
+        ]
       ]
     },
     {
@@ -5913,6 +7135,18 @@
           "caption": "Osteoporosis definition",
           "source": "E23 slides, p. 21"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-68ae0dfa75f4.webp",
+            "caption": "Osteoporosis Pharmacology",
+            "source": "Lecture E23"
+          }
+        ],
+        null,
+        null,
+        null
       ]
     },
     {
@@ -5971,6 +7205,18 @@
           "caption": "SIADH causes and mechanism",
           "source": "E5 slides, p. 17"
         }
+      ],
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-f715e7b057961a544a4d.webp",
+            "caption": "Renal Water Handling, AVP Deficiency & SIADH",
+            "source": "3rd party (EX.5)"
+          }
+        ],
+        null
       ]
     },
     {
@@ -6033,6 +7279,18 @@
           "caption": "Central and nephrogenic diabetes insipidus",
           "source": "E5 slides, p. 15"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-fe218f08520f39809460.webp",
+            "caption": "Water Deprivation Test Interpretation",
+            "source": "Lecture E7 (p. 24)"
+          }
+        ],
+        null,
+        null,
+        null
       ]
     },
     {
@@ -6091,6 +7349,18 @@
           "caption": "Growth hormone excess before and after epiphyseal closure",
           "source": "E5 slides, p. 10"
         }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-0f330a1fbdc378093285.webp",
+            "caption": "Acromegaly Diagnosis (IGF-1 & OGTT)",
+            "source": "Lecture E5 (p. 11)"
+          }
+        ],
+        null,
+        null
       ]
     },
     {
@@ -6203,6 +7473,24 @@
           "caption": "Hypopituitarism and prolactin",
           "source": "E11 slides, p. 8"
         }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/exp-f83227506b95.webp",
+            "caption": "Posterior Pituitary Impaired Oxytocin Callout",
+            "source": "Lecture E5"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-c7913ef3103095cd.webp",
+            "caption": "Hyperprolactinemia",
+            "source": "Lecture E34 (p. 8)"
+          }
+        ]
       ]
     },
     {
@@ -6261,6 +7549,24 @@
           "caption": "Causes of hyperthyroidism by TSH and uptake",
           "source": "E12 slides, p. 18"
         }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-e78869589ac2cb9d9391.webp",
+            "caption": "Graves Disease — Infiltrative Ophthalmopathy",
+            "source": "Lecture E12 (p. 15)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-e4ef127974228b4570a3.webp",
+            "caption": "De Quervain (Subacute Granulomatous) Thyroiditis",
+            "source": "Lecture E12 (p. 43)"
+          }
+        ]
       ]
     },
     {
@@ -6315,6 +7621,18 @@
           "caption": "Eye findings in thyrotoxicosis",
           "source": "E12 slides, p. 15"
         }
+      ],
+      "choice_images": [
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-ca8e2aaf7ab65077efff.webp",
+            "caption": "Bitemporal Hemianopia (Pituitary Mass Effect)",
+            "source": "Lecture E5 (p. 4)"
+          }
+        ]
       ]
     },
     {
@@ -6452,6 +7770,18 @@
           "caption": "Steps of thyroid hormone synthesis",
           "source": "E10 slides, p. 12"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-99a10f29627216be941c.webp",
+            "caption": "Thyroid Hormone Biosynthesis",
+            "source": "Lecture E1 (p. 31)"
+          }
+        ],
+        null,
+        null,
+        null
       ]
     },
     {
@@ -6572,6 +7902,24 @@
           "caption": "Molecular drivers of thyroid neoplasms",
           "source": "E18 slides, p. 8"
         }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-2f84b1c02cae44e01eb6.webp",
+            "caption": "Follicular Thyroid Carcinoma (FTC)",
+            "source": "Lecture E18 (p. 10)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-0b19caadc416c88192b0.webp",
+            "caption": "Parafollicular (C) Cells",
+            "source": "Lecture E1 (p. 36)"
+          }
+        ],
+        null
       ]
     },
     {
@@ -6626,6 +7974,24 @@
           "caption": "Medullary carcinoma with amyloid",
           "source": "E18 slides, p. 14"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-99a10f29627216be941c.webp",
+            "caption": "Thyroid Hormone Biosynthesis",
+            "source": "Lecture E1 (p. 31)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-0b19caadc416c88192b0.webp",
+            "caption": "Parafollicular (C) Cells",
+            "source": "Lecture E1 (p. 36)"
+          }
+        ],
+        null,
+        null
       ]
     },
     {
@@ -6768,7 +8134,31 @@
       ],
       "visual_target": "Rapidly enlarging, locally destructive neck mass",
       "joint_panels": [],
-      "slide_image": "assets/display/slide-494529d9cd143e1492d3.webp"
+      "slide_image": "assets/display/slide-494529d9cd143e1492d3.webp",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-6f675ed2554689af1085.webp",
+            "caption": "Anaplastic Thyroid Carcinoma (ATC)",
+            "source": "Lecture E18 (p. 12)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-890ec755a65a58540899.webp",
+            "caption": "Papillary Thyroid Carcinoma (PTC)",
+            "source": "Lecture E18 (p. 9)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-1173251e07819decd445.webp",
+            "caption": "Medullary Thyroid Carcinoma (MTC)",
+            "source": "Lecture E18 (p. 14)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-el-secondary-hpt-ckd",
@@ -6826,6 +8216,24 @@
           "caption": "Secondary hyperparathyroidism in kidney disease",
           "source": "E14 slides, p. 45"
         }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-1376e84c296acfd8c2dc.webp",
+            "caption": "Rickets — Pediatric Wrist Radiograph",
+            "source": "Lecture E16 (p. 13)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-98bad70871dd3d915e02.webp",
+            "caption": "Osteomalacia — Looser Zone (Milkman Line)",
+            "source": "Lecture E16 (p. 13)"
+          }
+        ],
+        null
       ]
     },
     {
@@ -6951,6 +8359,30 @@
           "caption": "MEN2A and MEN2B",
           "source": "E18 slides, p. 16"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-aa6922d6158fec9df10c.webp",
+            "caption": "Sporadic Parathyroid Adenoma",
+            "source": "Lecture E17 (p. 12)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-aee35f98df7ca1983f47.webp",
+            "caption": "Islets of Langerhans",
+            "source": "Lecture E1 (p. 50)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-06b284c462dd8260f904.webp",
+            "caption": "Adrenal Medulla Dual Blood Supply",
+            "source": "Lecture E1 (p. 48)"
+          }
+        ]
       ]
     },
     {
@@ -7001,7 +8433,25 @@
           "page": 5
         }
       ],
-      "joint_panels": true
+      "joint_panels": true,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-dd3dd311a5eb2d1006b8.webp",
+            "caption": "Central vs. Nephrogenic Diabetes Insipidus",
+            "source": "Lecture E5 (p. 15)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-0f330a1fbdc378093285.webp",
+            "caption": "Acromegaly Diagnosis (IGF-1 & OGTT)",
+            "source": "Lecture E5 (p. 11)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-e5-pitnet-histology-sheets",
@@ -7054,6 +8504,24 @@
           "document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
           "page": 37
         }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-febda193f4f616a2c801.webp",
+            "caption": "PitNET Histology & IHC Subtyping",
+            "source": "Lecture E5 (p. 37)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-f5d982f02347651ba887.webp",
+            "caption": "Rathke Cleft Cyst",
+            "source": "Lecture E5 (p. 27)"
+          }
+        ],
+        null
       ]
     },
     {
@@ -7105,7 +8573,19 @@
           "page": 38
         }
       ],
-      "joint_panels": true
+      "joint_panels": true,
+      "choice_images": [
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-1ec4cc02bf43a908.webp",
+            "caption": "Normal Anterior vs. Posterior Pituitary Histology",
+            "source": "Lecture E5 (p. 5)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e12-graves-vs-hashimoto-micro-comp",
@@ -7213,7 +8693,19 @@
           "page": 57
         }
       ],
-      "joint_panels": true
+      "joint_panels": true,
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-8eae56af651800112c0f.webp",
+            "caption": "Hashimoto Thyroiditis — Gross Pathology",
+            "source": "Lecture E12 (p. 35)"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e12-riedel-vs-normal-thyroid-comp",
@@ -7271,7 +8763,31 @@
           "page": 47
         }
       ],
-      "joint_panels": true
+      "joint_panels": true,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-1a0333f5bf4411c2c3ab.webp",
+            "caption": "Riedel Thyroiditis (IgG4-Related Fibrosis)",
+            "source": "Lecture E12 (p. 45)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-e4ef127974228b4570a3.webp",
+            "caption": "De Quervain (Subacute Granulomatous) Thyroiditis",
+            "source": "Lecture E12 (p. 43)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-e78869589ac2cb9d9391.webp",
+            "caption": "Graves Disease — Infiltrative Ophthalmopathy",
+            "source": "Lecture E12 (p. 15)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-e17-normal-parathyroid-low-high-chief-oxyphil",
@@ -7325,7 +8841,19 @@
           "page": 5
         }
       ],
-      "joint_panels": true
+      "joint_panels": true,
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-99a10f29627216be941c.webp",
+            "caption": "Thyroid Hormone Biosynthesis",
+            "source": "Lecture E1 (p. 31)"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e17-hyperplasia-diffuse-vs-nodular-comp",
@@ -7438,7 +8966,25 @@
           "page": 15
         }
       ],
-      "joint_panels": true
+      "joint_panels": true,
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-c87a7d0e1ec5cdd2.webp",
+            "caption": "Hereditary Hyperparathyroidism (HPT-JT, MEN2A, MEN4)",
+            "source": "Lecture E17 (p. 31)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-890ec755a65a58540899.webp",
+            "caption": "Papillary Thyroid Carcinoma (PTC)",
+            "source": "Lecture E18 (p. 9)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-e17-carcinoma-invasion-metastasis-panel",
@@ -7555,7 +9101,25 @@
           "page": 37
         }
       ],
-      "joint_panels": true
+      "joint_panels": true,
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-40815b981b09acaecae4.webp",
+            "caption": "MEN1 (Wermer Syndrome) — Parathyroid Pathology",
+            "source": "Lecture E17 (p. 26)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-c87a7d0e1ec5cdd2.webp",
+            "caption": "Hereditary Hyperparathyroidism (HPT-JT, MEN2A, MEN4)",
+            "source": "Lecture E17 (p. 31)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e18-ptc-histology-panels-nuclear",
@@ -7653,6 +9217,30 @@
           "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
           "page": 17
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-8eae56af651800112c0f.webp",
+            "caption": "Hashimoto Thyroiditis — Gross Pathology",
+            "source": "Lecture E12 (p. 35)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-3d557a01d5f39ada6316.webp",
+            "caption": "Methimazole vs. Propylthiouracil (PTU)",
+            "source": "Lecture E15 (p. 17)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-e4ef127974228b4570a3.webp",
+            "caption": "De Quervain (Subacute Granulomatous) Thyroiditis",
+            "source": "Lecture E12 (p. 43)"
+          }
+        ]
       ]
     },
     {
@@ -7694,6 +9282,30 @@
           "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
           "page": 22
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-68ae0dfa75f4.webp",
+            "caption": "Osteoporosis Pharmacology",
+            "source": "Lecture E23"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-c8e8d16e1044.webp",
+            "caption": "Osteoporosis Pharmacotherapy Thresholds",
+            "source": "Lecture E23"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-731217bd0870.webp",
+            "caption": "Vitamin D Calcium Homeostasis",
+            "source": "Lecture E23"
+          }
+        ]
       ]
     },
     {
@@ -7735,6 +9347,30 @@
           "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
           "page": 50
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-12cb9074162e.webp",
+            "caption": "Cretinism Infant",
+            "source": "Lecture E15"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-1173251e07819decd445.webp",
+            "caption": "Medullary Thyroid Carcinoma (MTC)",
+            "source": "Lecture E18 (p. 14)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-aa6922d6158fec9df10c.webp",
+            "caption": "Sporadic Parathyroid Adenoma",
+            "source": "Lecture E17 (p. 12)"
+          }
+        ]
       ]
     },
     {
@@ -7776,6 +9412,30 @@
           "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
           "page": 38
         }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-e78869589ac2cb9d9391.webp",
+            "caption": "Graves Disease — Infiltrative Ophthalmopathy",
+            "source": "Lecture E12 (p. 15)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-8eae56af651800112c0f.webp",
+            "caption": "Hashimoto Thyroiditis — Gross Pathology",
+            "source": "Lecture E12 (p. 35)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-7e3c6a6f45ea1284be96.webp",
+            "caption": "Graves Disease — Microscopic & Gross Pathology",
+            "source": "Lecture E12 (p. 32)"
+          }
+        ]
       ]
     },
     {
@@ -7882,6 +9542,36 @@
           "document": "E25 Adrenal Pathology RLS.pdf",
           "page": 16
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-30a560888485.webp",
+            "caption": "Cushing Disease Management",
+            "source": "Lecture E25"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-39a088b1d9d2.webp",
+            "caption": "Addison Disease Manifestations",
+            "source": "Lecture E25"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-2b8dd8e1d19079cf.webp",
+            "caption": "Functional Adrenocortical Adenomas (Aldosterone, Cortisol, Androgen)",
+            "source": "Lecture E25 (p. 11)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-3a65a0ccc23c.webp",
+            "caption": "CAH Pathway with 21-Hydroxylase Block",
+            "source": "Lecture E25"
+          }
+        ]
       ]
     },
     {
@@ -7984,7 +9674,19 @@
           "page": 32
         }
       ],
-      "joint_panels": true
+      "joint_panels": true,
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-c87a7d0e1ec5cdd2.webp",
+            "caption": "Hereditary Hyperparathyroidism (HPT-JT, MEN2A, MEN4)",
+            "source": "Lecture E17 (p. 31)"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e25-functional-adrenal-adenomas-panel",
@@ -8042,7 +9744,25 @@
           "page": 35
         }
       ],
-      "joint_panels": true
+      "joint_panels": true,
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-e09bc5833028a572.webp",
+            "caption": "Adrenocortical Carcinoma (Criteria, Weiss Score & Mitotane)",
+            "source": "Lecture E25 (p. 38)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-1b229846a2dd.webp",
+            "caption": "Spironolactone adverse effects",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e25-adrenocortical-carcinoma-histology",
@@ -8100,7 +9820,31 @@
           "page": 41
         }
       ],
-      "joint_panels": true
+      "joint_panels": true,
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/exp-26e932d89bcd.webp",
+            "caption": "Synthetic Corticosteroid Relative Potency Table",
+            "source": "Lecture E24"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-1b229846a2dd.webp",
+            "caption": "Spironolactone adverse effects",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-39a088b1d9d2.webp",
+            "caption": "Addison Disease Manifestations",
+            "source": "Lecture E25"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e25-pheochromocytoma-zellballen-genetics",
@@ -8153,6 +9897,24 @@
           "document": "E25 Adrenal Pathology RLS.pdf",
           "page": 45
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-c87a7d0e1ec5cdd2.webp",
+            "caption": "Hereditary Hyperparathyroidism (HPT-JT, MEN2A, MEN4)",
+            "source": "Lecture E17 (p. 31)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-890ec755a65a58540899.webp",
+            "caption": "Papillary Thyroid Carcinoma (PTC)",
+            "source": "Lecture E18 (p. 9)"
+          }
+        ],
+        null,
+        null
       ]
     },
     {
@@ -8207,7 +9969,31 @@
           "page": 49
         }
       ],
-      "joint_panels": true
+      "joint_panels": true,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-85e16f73f13d.webp",
+            "caption": "Neuroblastoma Abdomen",
+            "source": "Lecture E25"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-9aae60c89eab3f44.webp",
+            "caption": "Pheochromocytoma (Zellballen Histology & Hereditary Genetics)",
+            "source": "Lecture E25 (p. 44)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-890ec755a65a58540899.webp",
+            "caption": "Papillary Thyroid Carcinoma (PTC)",
+            "source": "Lecture E18 (p. 9)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-e25-primary-hyperaldosteronism-arr-workup",
@@ -8252,6 +10038,30 @@
           "document": "E25 Adrenal Pathology RLS.pdf",
           "page": 14
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-1b229846a2dd.webp",
+            "caption": "Spironolactone adverse effects",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-e09bc5833028a572.webp",
+            "caption": "Adrenocortical Carcinoma (Criteria, Weiss Score & Mitotane)",
+            "source": "Lecture E25 (p. 38)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-0ee273d2c4c3c2e0.webp",
+            "caption": "Crooke Hyaline Change (Hypercortisolism)",
+            "source": "Lecture E25 (p. 14)"
+          }
+        ]
       ]
     },
     {
@@ -8293,6 +10103,30 @@
           "document": "E25 Adrenal Pathology RLS.pdf",
           "page": 18
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-0ee273d2c4c3c2e0.webp",
+            "caption": "Crooke Hyaline Change (Hypercortisolism)",
+            "source": "Lecture E25 (p. 14)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-39a088b1d9d2.webp",
+            "caption": "Addison Disease Manifestations",
+            "source": "Lecture E25"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-9aae60c89eab3f44.webp",
+            "caption": "Pheochromocytoma (Zellballen Histology & Hereditary Genetics)",
+            "source": "Lecture E25 (p. 44)"
+          }
+        ]
       ]
     },
     {
@@ -8334,6 +10168,36 @@
           "document": "E25 Adrenal Pathology RLS.pdf",
           "page": 36
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-9aae60c89eab3f44.webp",
+            "caption": "Pheochromocytoma (Zellballen Histology & Hereditary Genetics)",
+            "source": "Lecture E25 (p. 44)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-e09bc5833028a572.webp",
+            "caption": "Adrenocortical Carcinoma (Criteria, Weiss Score & Mitotane)",
+            "source": "Lecture E25 (p. 38)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-fcd7a5d34898.webp",
+            "caption": "Pheochromocytoma T1 MRI",
+            "source": "Lecture E25"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-26e932d89bcd.webp",
+            "caption": "Synthetic Corticosteroid Relative Potency Table",
+            "source": "Lecture E24"
+          }
+        ]
       ]
     },
     {
@@ -8379,6 +10243,24 @@
           "document": "E25 Adrenal Pathology RLS.pdf",
           "page": 28
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-46d8d6971520d18852f2.webp",
+            "caption": "Preprovasopressin & Copeptin",
+            "source": "Lecture E1 (p. 13)"
+          }
+        ],
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-86ccf459992d20d3939d.webp",
+            "caption": "POMC Processing",
+            "source": "Lecture E1 (p. 20)"
+          }
+        ]
       ]
     },
     {
@@ -8420,6 +10302,30 @@
           "document": "E25 Adrenal Pathology RLS.pdf",
           "page": 31
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-93638de0c988.webp",
+            "caption": "Case 3 CV Risk and Albuminuria",
+            "source": "Lecture E35"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-2b8dd8e1d19079cf.webp",
+            "caption": "Functional Adrenocortical Adenomas (Aldosterone, Cortisol, Androgen)",
+            "source": "Lecture E25 (p. 11)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-39a088b1d9d2.webp",
+            "caption": "Addison Disease Manifestations",
+            "source": "Lecture E25"
+          }
+        ]
       ]
     },
     {
@@ -8457,6 +10363,18 @@
           "document": "E25 Adrenal Pathology RLS.pdf",
           "page": 42
         }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-890ec755a65a58540899.webp",
+            "caption": "Papillary Thyroid Carcinoma (PTC)",
+            "source": "Lecture E18 (p. 9)"
+          }
+        ],
+        null,
+        null
       ]
     },
     {
@@ -8498,6 +10416,18 @@
           "document": "E25 Adrenal Pathology RLS.pdf",
           "page": 47
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-9aae60c89eab3f44.webp",
+            "caption": "Pheochromocytoma (Zellballen Histology & Hereditary Genetics)",
+            "source": "Lecture E25 (p. 44)"
+          }
+        ],
+        null,
+        null,
+        null
       ]
     },
     {
@@ -8531,7 +10461,31 @@
         "EX.6 All About the Thyroid (Q1)"
       ],
       "source_group_id": "q-ex6-rq-01-graves-diffuse-raiu",
-      "skill_focus": "interpretation"
+      "skill_focus": "interpretation",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-8eae56af651800112c0f.webp",
+            "caption": "Hashimoto Thyroiditis — Gross Pathology",
+            "source": "Lecture E12 (p. 35)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-e78869589ac2cb9d9391.webp",
+            "caption": "Graves Disease — Infiltrative Ophthalmopathy",
+            "source": "Lecture E12 (p. 15)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-e4ef127974228b4570a3.webp",
+            "caption": "De Quervain (Subacute Granulomatous) Thyroiditis",
+            "source": "Lecture E12 (p. 43)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-ex6-rq-02-hashimoto-smooth-goiter-edema",
@@ -8564,7 +10518,31 @@
         "EX.6 All About the Thyroid (Q2)"
       ],
       "source_group_id": "q-ex6-rq-02-hashimoto-smooth-goiter-edema",
-      "skill_focus": "interpretation"
+      "skill_focus": "interpretation",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-8eae56af651800112c0f.webp",
+            "caption": "Hashimoto Thyroiditis — Gross Pathology",
+            "source": "Lecture E12 (p. 35)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-e4ef127974228b4570a3.webp",
+            "caption": "De Quervain (Subacute Granulomatous) Thyroiditis",
+            "source": "Lecture E12 (p. 43)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-1173251e07819decd445.webp",
+            "caption": "Medullary Thyroid Carcinoma (MTC)",
+            "source": "Lecture E18 (p. 14)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex6-rq-03-subacute-granulomatous-tender-low-raiu",
@@ -8597,7 +10575,31 @@
         "EX.6 All About the Thyroid (Q3)"
       ],
       "source_group_id": "q-ex6-rq-03-subacute-granulomatous-tender-low-raiu",
-      "skill_focus": "interpretation"
+      "skill_focus": "interpretation",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-e78869589ac2cb9d9391.webp",
+            "caption": "Graves Disease — Infiltrative Ophthalmopathy",
+            "source": "Lecture E12 (p. 15)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-e4ef127974228b4570a3.webp",
+            "caption": "De Quervain (Subacute Granulomatous) Thyroiditis",
+            "source": "Lecture E12 (p. 43)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-992dd168a96e7969.webp",
+            "caption": "Multinodular Goiter Microscopic Pathology",
+            "source": "Lecture E12 (p. 56)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-ex6-rq-06-graves-stimulating-trab",
@@ -8630,7 +10632,19 @@
         "EX.6 All About the Thyroid (Q6)"
       ],
       "source_group_id": "q-ex6-rq-06-graves-stimulating-trab",
-      "skill_focus": "interpretation"
+      "skill_focus": "interpretation",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-43d3a30102cb024e38a2.webp",
+            "caption": "Toxic Multinodular Goiter (Plummer Disease)",
+            "source": "Lecture E12 (p. 15)"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-ex6-rq-07-papillary-carcinoma-ret-ptc",
@@ -8663,7 +10677,31 @@
         "EX.6 All About the Thyroid (Q7)"
       ],
       "source_group_id": "q-ex6-rq-07-papillary-carcinoma-ret-ptc",
-      "skill_focus": "morphology"
+      "skill_focus": "morphology",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-2f84b1c02cae44e01eb6.webp",
+            "caption": "Follicular Thyroid Carcinoma (FTC)",
+            "source": "Lecture E18 (p. 10)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-6f675ed2554689af1085.webp",
+            "caption": "Anaplastic Thyroid Carcinoma (ATC)",
+            "source": "Lecture E18 (p. 12)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-890ec755a65a58540899.webp",
+            "caption": "Papillary Thyroid Carcinoma (PTC)",
+            "source": "Lecture E18 (p. 9)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex6-rq-08-hashitoxicosis-painless-normal-esr",
@@ -8696,7 +10734,25 @@
         "EX.6 All About the Thyroid (Q8)"
       ],
       "source_group_id": "q-ex6-rq-08-hashitoxicosis-painless-normal-esr",
-      "skill_focus": "interpretation"
+      "skill_focus": "interpretation",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-e4ef127974228b4570a3.webp",
+            "caption": "De Quervain (Subacute Granulomatous) Thyroiditis",
+            "source": "Lecture E12 (p. 43)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-1a0333f5bf4411c2c3ab.webp",
+            "caption": "Riedel Thyroiditis (IgG4-Related Fibrosis)",
+            "source": "Lecture E12 (p. 45)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-ex6-rq-11-medullary-carcinoma-ret918-congo-red",
@@ -8729,7 +10785,37 @@
         "EX.6 All About the Thyroid (Q11, verified via E18)"
       ],
       "source_group_id": "q-ex6-rq-11-medullary-carcinoma-ret918-congo-red",
-      "skill_focus": "morphology"
+      "skill_focus": "morphology",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-2f84b1c02cae44e01eb6.webp",
+            "caption": "Follicular Thyroid Carcinoma (FTC)",
+            "source": "Lecture E18 (p. 10)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-6f675ed2554689af1085.webp",
+            "caption": "Anaplastic Thyroid Carcinoma (ATC)",
+            "source": "Lecture E18 (p. 12)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-1173251e07819decd445.webp",
+            "caption": "Medullary Thyroid Carcinoma (MTC)",
+            "source": "Lecture E18 (p. 14)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-890ec755a65a58540899.webp",
+            "caption": "Papillary Thyroid Carcinoma (PTC)",
+            "source": "Lecture E18 (p. 9)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex6-rq-17-hashimoto-vs-graves-anti-tpo-tg",
@@ -8762,7 +10848,25 @@
         "EX.6 All About the Thyroid (Q17, verified via E12)"
       ],
       "source_group_id": "q-ex6-rq-17-hashimoto-vs-graves-anti-tpo-tg",
-      "skill_focus": "interpretation"
+      "skill_focus": "interpretation",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-99a10f29627216be941c.webp",
+            "caption": "Thyroid Hormone Biosynthesis",
+            "source": "Lecture E1 (p. 31)"
+          }
+        ],
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-43d3a30102cb024e38a2.webp",
+            "caption": "Toxic Multinodular Goiter (Plummer Disease)",
+            "source": "Lecture E12 (p. 15)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex7-rq-07-fhh-casr-loss-of-function",
@@ -8795,7 +10899,31 @@
         "EX.7 Calcium and Phosphate Metabolism (Q7)"
       ],
       "source_group_id": "q-ex7-rq-07-fhh-casr-loss-of-function",
-      "skill_focus": "mechanism"
+      "skill_focus": "mechanism",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/exp-1557043af1e2.webp",
+            "caption": "PTHrP Released by Cancer Cells",
+            "source": "Lecture E14"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-5f6a867a739c2145c7bb.webp",
+            "caption": "Intracellular Nuclear Receptors",
+            "source": "Lecture E3 (p. 14)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-597824e127c0f000fa1b.webp",
+            "caption": "CaSR & 1,25(OH)₂D₃ Feedback on Chief Cells",
+            "source": "Lecture E14 (p. 25)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex7-rq-09-chvostek-sign-hypocalcemia",
@@ -8828,7 +10956,25 @@
         "EX.7 Calcium and Phosphate Metabolism (Q9)"
       ],
       "source_group_id": "q-ex7-rq-09-chvostek-sign-hypocalcemia",
-      "skill_focus": "interpretation"
+      "skill_focus": "interpretation",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-0d16b94ed2303081acc4.webp",
+            "caption": "Acute Hypocalcemia — Trousseau & Chvostek Signs",
+            "source": "Lecture E16 (p. 10)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-c7f7cff0370d.webp",
+            "caption": "Chvostek Sign - Clinical Illustration",
+            "source": "Lecture E23"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-ex7-rq-10-sarcoidosis-1alpha-hydroxylase",
@@ -8861,7 +11007,19 @@
         "EX.7 Calcium and Phosphate Metabolism (Q10)"
       ],
       "source_group_id": "q-ex7-rq-10-sarcoidosis-1alpha-hydroxylase",
-      "skill_focus": "mechanism"
+      "skill_focus": "mechanism",
+      "choice_images": [
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-1376e84c296acfd8c2dc.webp",
+            "caption": "Rickets — Pediatric Wrist Radiograph",
+            "source": "Lecture E16 (p. 13)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex7-rq-11-humoral-hypercalcemia-pthrp",
@@ -8894,7 +11052,37 @@
         "EX.7 Calcium and Phosphate Metabolism (Q11)"
       ],
       "source_group_id": "q-ex7-rq-11-humoral-hypercalcemia-pthrp",
-      "skill_focus": "mechanism"
+      "skill_focus": "mechanism",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-1376e84c296acfd8c2dc.webp",
+            "caption": "Rickets — Pediatric Wrist Radiograph",
+            "source": "Lecture E16 (p. 13)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-1557043af1e2.webp",
+            "caption": "PTHrP Released by Cancer Cells",
+            "source": "Lecture E14"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-aa6922d6158fec9df10c.webp",
+            "caption": "Sporadic Parathyroid Adenoma",
+            "source": "Lecture E17 (p. 12)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-597824e127c0f000fa1b.webp",
+            "caption": "CaSR & 1,25(OH)₂D₃ Feedback on Chief Cells",
+            "source": "Lecture E14 (p. 25)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex8-rq-02-cah-21oh-salt-wasting-17ohp",
@@ -8927,7 +11115,31 @@
         "EX.8 Adrenal Cortex and Medullary Disorders (Q2)"
       ],
       "source_group_id": "q-ex8-rq-02-cah-21oh-salt-wasting-17ohp",
-      "skill_focus": "interpretation"
+      "skill_focus": "interpretation",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/exp-e4c03b5d64f4.webp",
+            "caption": "11 Beta-Hydroxylase Deficiency Pathway",
+            "source": "Lecture E24"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-c8ee58230976.webp",
+            "caption": "17 Alpha-Hydroxylase Deficiency Pathway",
+            "source": "Lecture E24"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-aa65fb1ad01e.webp",
+            "caption": "21-Hydroxylase Deficiency",
+            "source": "Lecture E30"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex8-rq-03-primary-ai-low-cortisol-high-acth",
@@ -8960,7 +11172,19 @@
         "EX.8 Adrenal Cortex and Medullary Disorders (Q3)"
       ],
       "source_group_id": "q-ex8-rq-03-primary-ai-low-cortisol-high-acth",
-      "skill_focus": "interpretation"
+      "skill_focus": "interpretation",
+      "choice_images": [
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-9389ba19968c6c9631c5.webp",
+            "caption": "Addison Disease Etiology Flowchart & Clues",
+            "source": "Lecture E9 (p. 15)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex8-rq-05-cah-17alpha-oh-htn-hypokalemia-amenorrhea",
@@ -8993,7 +11217,31 @@
         "EX.8 Adrenal Cortex and Medullary Disorders (Q5)"
       ],
       "source_group_id": "q-ex8-rq-05-cah-17alpha-oh-htn-hypokalemia-amenorrhea",
-      "skill_focus": "interpretation"
+      "skill_focus": "interpretation",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/exp-aa65fb1ad01e.webp",
+            "caption": "21-Hydroxylase Deficiency",
+            "source": "Lecture E30"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-e4c03b5d64f4.webp",
+            "caption": "11 Beta-Hydroxylase Deficiency Pathway",
+            "source": "Lecture E24"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-c8ee58230976.webp",
+            "caption": "17 Alpha-Hydroxylase Deficiency Pathway",
+            "source": "Lecture E24"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex8-rq-08-salt-wasting-cah-elevated-17ohp",
@@ -9026,7 +11274,19 @@
         "EX.8 Adrenal Cortex and Medullary Disorders (Q8, verified via Q2/E25)"
       ],
       "source_group_id": "q-ex8-rq-08-salt-wasting-cah-elevated-17ohp",
-      "skill_focus": "interpretation"
+      "skill_focus": "interpretation",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-aa65fb1ad01e.webp",
+            "caption": "21-Hydroxylase Deficiency",
+            "source": "Lecture E30"
+          }
+        ],
+        null,
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-ex9-rq-01-men1-men2a-hypercalcemia-stones",
@@ -9059,7 +11319,37 @@
         "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q1)"
       ],
       "source_group_id": "q-ex9-rq-01-men1-men2a-hypercalcemia-stones",
-      "skill_focus": "interpretation"
+      "skill_focus": "interpretation",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-c87a7d0e1ec5cdd2.webp",
+            "caption": "Hereditary Hyperparathyroidism (HPT-JT, MEN2A, MEN4)",
+            "source": "Lecture E17 (p. 31)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-40815b981b09acaecae4.webp",
+            "caption": "MEN1 (Wermer Syndrome) — Parathyroid Pathology",
+            "source": "Lecture E17 (p. 26)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-e9336219bc78.webp",
+            "caption": "MEN1 Syndrome",
+            "source": "Lecture E17"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-958729266d0b.webp",
+            "caption": "MEN2A Syndrome",
+            "source": "Lecture E17"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex9-rq-02-extra-adrenal-nets-spectrum",
@@ -9092,7 +11382,37 @@
         "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q2)"
       ],
       "source_group_id": "q-ex9-rq-02-extra-adrenal-nets-spectrum",
-      "skill_focus": "morphology"
+      "skill_focus": "morphology",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-06b284c462dd8260f904.webp",
+            "caption": "Adrenal Medulla Dual Blood Supply",
+            "source": "Lecture E1 (p. 48)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-bcd5f9008f43f15c5367.webp",
+            "caption": "Posterior Pituitary Neurosecretory Pathway",
+            "source": "Lecture E4 (p. 28)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-890ec755a65a58540899.webp",
+            "caption": "Papillary Thyroid Carcinoma (PTC)",
+            "source": "Lecture E18 (p. 9)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-f5d982f02347651ba887.webp",
+            "caption": "Rathke Cleft Cyst",
+            "source": "Lecture E5 (p. 27)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex9-rq-03-carcinoid-serotonin-5hiaa",
@@ -9125,7 +11445,19 @@
         "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q3)"
       ],
       "source_group_id": "q-ex9-rq-03-carcinoid-serotonin-5hiaa",
-      "skill_focus": "mechanism"
+      "skill_focus": "mechanism",
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-06b284c462dd8260f904.webp",
+            "caption": "Adrenal Medulla Dual Blood Supply",
+            "source": "Lecture E1 (p. 48)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-ex9-rq-04-men2-ret-gain-of-function-rtk",
@@ -9158,7 +11490,25 @@
         "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q4)"
       ],
       "source_group_id": "q-ex9-rq-04-men2-ret-gain-of-function-rtk",
-      "skill_focus": "mechanism"
+      "skill_focus": "mechanism",
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-1173251e07819decd445.webp",
+            "caption": "Medullary Thyroid Carcinoma (MTC)",
+            "source": "Lecture E18 (p. 14)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-40815b981b09acaecae4.webp",
+            "caption": "MEN1 (Wermer Syndrome) — Parathyroid Pathology",
+            "source": "Lecture E17 (p. 26)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex9-rq-05-neuroblastoma-raccoon-eyes-vma-hva",
@@ -9191,7 +11541,19 @@
         "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q5)"
       ],
       "source_group_id": "q-ex9-rq-05-neuroblastoma-raccoon-eyes-vma-hva",
-      "skill_focus": "interpretation"
+      "skill_focus": "interpretation",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-fb932ebf908893a1.webp",
+            "caption": "Neuroblastoma (Homer-Wright Pseudorosettes & MYCN)",
+            "source": "Lecture E25 (p. 48)"
+          }
+        ],
+        null,
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-ex9-rq-06-mtc-calcitonin-pheo-screen",
@@ -9224,7 +11586,31 @@
         "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q6)"
       ],
       "source_group_id": "q-ex9-rq-06-mtc-calcitonin-pheo-screen",
-      "skill_focus": "interpretation"
+      "skill_focus": "interpretation",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-1173251e07819decd445.webp",
+            "caption": "Medullary Thyroid Carcinoma (MTC)",
+            "source": "Lecture E18 (p. 14)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-890ec755a65a58540899.webp",
+            "caption": "Papillary Thyroid Carcinoma (PTC)",
+            "source": "Lecture E18 (p. 9)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-2f84b1c02cae44e01eb6.webp",
+            "caption": "Follicular Thyroid Carcinoma (FTC)",
+            "source": "Lecture E18 (p. 10)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-ex9-rq-07-insulinoma-high-cpeptide-neg-su",
@@ -9257,7 +11643,31 @@
         "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q7)"
       ],
       "source_group_id": "q-ex9-rq-07-insulinoma-high-cpeptide-neg-su",
-      "skill_focus": "interpretation"
+      "skill_focus": "interpretation",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-50b01925a071.webp",
+            "caption": "Glucagon and FFA Effects on Liver",
+            "source": "Lecture E28"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-cbe1a2b6d275.webp",
+            "caption": "KATP Channel Modulators Sulfonylureas",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-4adf162ad737.webp",
+            "caption": "Insulinoma abdominal imaging - CT",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex9-rq-08-men2b-marfanoid-neuromas-normal-ca",
@@ -9290,7 +11700,37 @@
         "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q8)"
       ],
       "source_group_id": "q-ex9-rq-08-men2b-marfanoid-neuromas-normal-ca",
-      "skill_focus": "interpretation"
+      "skill_focus": "interpretation",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-0b19caadc416c88192b0.webp",
+            "caption": "Parafollicular (C) Cells",
+            "source": "Lecture E1 (p. 36)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-06b284c462dd8260f904.webp",
+            "caption": "Adrenal Medulla Dual Blood Supply",
+            "source": "Lecture E1 (p. 48)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-d4668a6f40024cfab91d.webp",
+            "caption": "PTH vs. Calcitonin Calcium Secretion Curves",
+            "source": "Lecture E14 (p. 10)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-0f546d47e078647f.webp",
+            "caption": "Adrenal Medullary Catecholamine Synthesis & PNMT",
+            "source": "Lecture E24 (p. 49)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex9-rq-09-glucagonoma-necrolytic-migratory-erythema",
@@ -9323,7 +11763,19 @@
         "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q9)"
       ],
       "source_group_id": "q-ex9-rq-09-glucagonoma-necrolytic-migratory-erythema",
-      "skill_focus": "interpretation"
+      "skill_focus": "interpretation",
+      "choice_images": [
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/exp-50b01925a071.webp",
+            "caption": "Glucagon and FFA Effects on Liver",
+            "source": "Lecture E28"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex9-rq-10-men1-pancreatic-net-association",
@@ -9356,7 +11808,31 @@
         "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q10)"
       ],
       "source_group_id": "q-ex9-rq-10-men1-pancreatic-net-association",
-      "skill_focus": "interpretation"
+      "skill_focus": "interpretation",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-aa6922d6158fec9df10c.webp",
+            "caption": "Sporadic Parathyroid Adenoma",
+            "source": "Lecture E17 (p. 12)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-1173251e07819decd445.webp",
+            "caption": "Medullary Thyroid Carcinoma (MTC)",
+            "source": "Lecture E18 (p. 14)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-06b284c462dd8260f904.webp",
+            "caption": "Adrenal Medulla Dual Blood Supply",
+            "source": "Lecture E1 (p. 48)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-ex9-rq-11-men1-wermer-family-pedigree",
@@ -9389,7 +11865,37 @@
         "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q11)"
       ],
       "source_group_id": "q-ex9-rq-11-men1-wermer-family-pedigree",
-      "skill_focus": "interpretation"
+      "skill_focus": "interpretation",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-1173251e07819decd445.webp",
+            "caption": "Medullary Thyroid Carcinoma (MTC)",
+            "source": "Lecture E18 (p. 14)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-c87a7d0e1ec5cdd2.webp",
+            "caption": "Hereditary Hyperparathyroidism (HPT-JT, MEN2A, MEN4)",
+            "source": "Lecture E17 (p. 31)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-958729266d0b.webp",
+            "caption": "MEN2A Syndrome",
+            "source": "Lecture E17"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-40815b981b09acaecae4.webp",
+            "caption": "MEN1 (Wermer Syndrome) — Parathyroid Pathology",
+            "source": "Lecture E17 (p. 26)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex9-rq-12-paraganglioma-extraadrenal-catecholamine",
@@ -9422,7 +11928,25 @@
         "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q12)"
       ],
       "source_group_id": "q-ex9-rq-12-paraganglioma-extraadrenal-catecholamine",
-      "skill_focus": "morphology"
+      "skill_focus": "morphology",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-06b284c462dd8260f904.webp",
+            "caption": "Adrenal Medulla Dual Blood Supply",
+            "source": "Lecture E1 (p. 48)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-0f546d47e078647f.webp",
+            "caption": "Adrenal Medullary Catecholamine Synthesis & PNMT",
+            "source": "Lecture E24 (p. 49)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-ex9-rq-13-exogenous-insulin-low-cpeptide",
@@ -9455,7 +11979,37 @@
         "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q13)"
       ],
       "source_group_id": "q-ex9-rq-13-exogenous-insulin-low-cpeptide",
-      "skill_focus": "interpretation"
+      "skill_focus": "interpretation",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-4adf162ad737.webp",
+            "caption": "Insulinoma abdominal imaging - CT",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-1007e5f8f8b62f69e359.webp",
+            "caption": "Proinsulin & C-Peptide Processing",
+            "source": "Lecture E1 (p. 51)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-cbe1a2b6d275.webp",
+            "caption": "KATP Channel Modulators Sulfonylureas",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-ec0c94fe7d49b1c93385.webp",
+            "caption": "Insulin / IGF1 Signaling",
+            "source": "Lecture E3 (p. 11)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex9-rq-14-vipoma-wdha-syndrome",
@@ -9488,7 +12042,19 @@
         "EX.9 MEN Syndromes and Neuroendocrine Tumors (Q14)"
       ],
       "source_group_id": "q-ex9-rq-14-vipoma-wdha-syndrome",
-      "skill_focus": "interpretation"
+      "skill_focus": "interpretation",
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/exp-50b01925a071.webp",
+            "caption": "Glucagon and FFA Effects on Liver",
+            "source": "Lecture E28"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-ex11-rq-02-t1dm-hla-dr4-dr3",
@@ -9521,7 +12087,19 @@
         "EX.11 Diabetes Mellitus (Q2)"
       ],
       "source_group_id": "q-ex11-rq-02-t1dm-hla-dr4-dr3",
-      "skill_focus": "mechanism"
+      "skill_focus": "mechanism",
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/exp-7b7319b62cca.webp",
+            "caption": "Type 1 Diabetes Progression Stages",
+            "source": "Lecture E31"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-ex11-rq-03-dka-vs-hhs-urine-ketones",
@@ -9554,7 +12132,19 @@
         "EX.11 Diabetes Mellitus (Q3)"
       ],
       "source_group_id": "q-ex11-rq-03-dka-vs-hhs-urine-ketones",
-      "skill_focus": "interpretation"
+      "skill_focus": "interpretation",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-0430053a78ce.webp",
+            "caption": "Diabetic ketoacidosis pathophysiology",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        null,
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-ex12-rq-03-prader-willi-chromosome-15",
@@ -9587,7 +12177,19 @@
         "EX.12 Energy Homeostasis & Appetite (Q3)"
       ],
       "source_group_id": "q-ex12-rq-03-prader-willi-chromosome-15",
-      "skill_focus": "mechanism"
+      "skill_focus": "mechanism",
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-ee397d3c0b65c57b7308.webp",
+            "caption": "GH Axis Feedback & Ghrelin",
+            "source": "Lecture E8 (p. 4)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-e34-gonadotroph-macroadenoma-mri-mass-effect",
@@ -9637,7 +12239,25 @@
       "slide_image": "assets/display/slide-8ad961c013680652.webp",
       "original_filename": "Large Sellar Mass Coronal Gadolinium MRI - Radiograph.png + Large Sellar Mass Sagittal Gadolinium MRI - Radiograph.png",
       "visual_target": "Coronal (A) and sagittal (B) post-gadolinium T1 MRI showing a large sellar macroadenoma (yellow arrow) extending upward to elevate the optic chiasm (yellow arrowhead).",
-      "visual_clues": "A large intrasellar-to-suprasellar mass (arrow) expands the sella and bows the optic chiasm superiorly (arrowhead)."
+      "visual_clues": "A large intrasellar-to-suprasellar mass (arrow) expands the sella and bows the optic chiasm superiorly (arrowhead).",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-f83227506b95.webp",
+            "caption": "Posterior Pituitary Impaired Oxytocin Callout",
+            "source": "Lecture E5"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-f5d982f02347651ba887.webp",
+            "caption": "Rathke Cleft Cyst",
+            "source": "Lecture E5 (p. 27)"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e25-xlec-cushing-acth-adrenal-cortex-morphology",
@@ -9686,6 +12306,24 @@
           "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
           "page": 6
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-6bf24cd8a1228472.webp",
+            "caption": "Adrenal Cortex vs. Medulla Embryology & Zonation",
+            "source": "Lecture E25 (p. 3)"
+          }
+        ],
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-6804eec1e7ec2867.webp",
+            "caption": "Waterhouse-Friderichsen Syndrome",
+            "source": "Lecture E25 (p. 25)"
+          }
+        ]
       ]
     },
     {
@@ -9731,6 +12369,24 @@
           "document": "E25 Adrenal Pathology Merged RLS.pdf",
           "page": 50
         }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-9aae60c89eab3f44.webp",
+            "caption": "Pheochromocytoma (Zellballen Histology & Hereditary Genetics)",
+            "source": "Lecture E25 (p. 44)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-6bf24cd8a1228472.webp",
+            "caption": "Adrenal Cortex vs. Medulla Embryology & Zonation",
+            "source": "Lecture E25 (p. 3)"
+          }
+        ]
       ]
     },
     {
@@ -9776,6 +12432,24 @@
           "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
           "page": 10
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-9aae60c89eab3f44.webp",
+            "caption": "Pheochromocytoma (Zellballen Histology & Hereditary Genetics)",
+            "source": "Lecture E25 (p. 44)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-2b8dd8e1d19079cf.webp",
+            "caption": "Functional Adrenocortical Adenomas (Aldosterone, Cortisol, Androgen)",
+            "source": "Lecture E25 (p. 11)"
+          }
+        ],
+        null
       ]
     },
     {
@@ -9825,6 +12499,24 @@
           "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
           "page": 23
         }
+      ],
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-f5d982f02347651ba887.webp",
+            "caption": "Rathke Cleft Cyst",
+            "source": "Lecture E5 (p. 27)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-44614e045a44de668d70.webp",
+            "caption": "Adamantinomatous vs. Papillary Craniopharyngioma",
+            "source": "Lecture E5 (p. 49)"
+          }
+        ]
       ]
     }
   ],

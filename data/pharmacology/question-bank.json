@@ -55,7 +55,25 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "GnRH antagonist (degarelix) vs. agonist (leuprolide) flare",
-      "condition_overview": ""
+      "condition_overview": "",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-51d290bc1e87aff33406.webp",
+            "caption": "GnRH Superagonists vs. GnRH Antagonists",
+            "source": "Lecture E6 (p. 22)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-a794ffbae90c.webp",
+            "caption": "GnRH Antagonists",
+            "source": "Lecture E6"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-xlec-comprehensive-9",
@@ -116,7 +134,25 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Laron syndrome GH receptor resistance and mecasermin",
-      "condition_overview": ""
+      "condition_overview": "",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-2f45d34f2883e689e70c.webp",
+            "caption": "GH, Mecasermin & Pegvisomant Pharmacology",
+            "source": "Lecture E6 (p. 11)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-93dd3454d859.webp",
+            "caption": "Somatostatin Peptides and Octreotide",
+            "source": "Lecture E6"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-xlec-comprehensive-10",
@@ -177,7 +213,31 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Pegvisomant GHR antagonist mechanism and tumor surveillance",
-      "condition_overview": ""
+      "condition_overview": "",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-2f45d34f2883e689e70c.webp",
+            "caption": "GH, Mecasermin & Pegvisomant Pharmacology",
+            "source": "Lecture E6 (p. 11)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-fc42451a00dc6cbb2116.webp",
+            "caption": "Pituitary Apoplexy",
+            "source": "Lecture E5 (p. 32)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-e1fabf379abf.webp",
+            "caption": "Growth Hormone Protein Structure",
+            "source": "Lecture E6"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-xlec-clinical-vignettes-3",
@@ -230,7 +290,25 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Antipsychotic D₂ blockade hyperprolactinemia and GnRH suppression",
-      "condition_overview": ""
+      "condition_overview": "",
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-90bd958fca0e3ce312e1.webp",
+            "caption": "Cabergoline for Prolactinomas",
+            "source": "Lecture E6 (p. 28)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-550716bf4fb7.webp",
+            "caption": "Desmopressin Vasopressin Toxicity and Oxytocin",
+            "source": "Lecture E6"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-xlec-clinical-vignettes-5",
@@ -283,7 +361,37 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Gestational DI placental vasopressinase and DDAVP resistance",
-      "condition_overview": ""
+      "condition_overview": "",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-055e16ae4a6b.webp",
+            "caption": "Posterior Pituitary Peptide Hormones",
+            "source": "Lecture E6"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-550716bf4fb7.webp",
+            "caption": "Desmopressin Vasopressin Toxicity and Oxytocin",
+            "source": "Lecture E6"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-67c8179978d7962db74e.webp",
+            "caption": "SIAD & Vaptan Mechanism of Action",
+            "source": "Lecture E5 (p. 17)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-0de00a81d039.webp",
+            "caption": "Vaptan Mechanism of Action Collecting Duct",
+            "source": "Lecture E5"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-xlec-clinical-vignettes-8",
@@ -336,7 +444,37 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Octreotide palliative mechanism in carcinoid syndrome",
-      "condition_overview": ""
+      "condition_overview": "",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-93dd3454d859.webp",
+            "caption": "Somatostatin Peptides and Octreotide",
+            "source": "Lecture E6"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-2f45d34f2883e689e70c.webp",
+            "caption": "GH, Mecasermin & Pegvisomant Pharmacology",
+            "source": "Lecture E6 (p. 11)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-41506fd1c26b0500.webp",
+            "caption": "Pancreatic Islet Cell Types & Paracrine Somatostatin",
+            "source": "Lecture E28 (p. 4)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-23fdc1106d0b.webp",
+            "caption": "Somatostatin growth hormone feedback",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e6-degarelix-vs-leuprolide",
@@ -395,7 +533,37 @@
       "condition_name": "GnRH Superagonists vs. GnRH Antagonists",
       "condition_overview": "GnRH antagonist names end in -relix (degarelix, ganirelix, cetrorelix), whereas superagonists generally end in -relin (nafarelin, goserelin, histrelin, triptorelin—with leuprolide as the notable exception). Short-term androgen receptor blockade can mitigate the leuprolide flare in advanced prostate cancer.",
       "exam_block": "quiz1",
-      "slide_image": "assets/display/slide-51d290bc1e87aff33406.webp"
+      "slide_image": "assets/display/slide-51d290bc1e87aff33406.webp",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-90bd958fca0e3ce312e1.webp",
+            "caption": "Cabergoline for Prolactinomas",
+            "source": "Lecture E6 (p. 28)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-51d290bc1e87aff33406.webp",
+            "caption": "GnRH Superagonists vs. GnRH Antagonists",
+            "source": "Lecture E6 (p. 22)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-93dd3454d859.webp",
+            "caption": "Somatostatin Peptides and Octreotide",
+            "source": "Lecture E6"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-a794ffbae90c.webp",
+            "caption": "GnRH Antagonists",
+            "source": "Lecture E6"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e6-cabergoline-prolactinoma-bbb",
@@ -454,7 +622,31 @@
       "condition_name": "Cabergoline for Prolactinomas",
       "condition_overview": "Cabergoline (14-day duration, twice weekly, less nausea/vomiting) has largely replaced bromocriptine (~8-hour duration, 2–3× daily). In acromegaly, cabergoline only helps tumors that co-secrete prolactin and GH—not GH-only tumors.",
       "exam_block": "quiz1",
-      "slide_image": "assets/display/slide-90bd958fca0e3ce312e1.webp"
+      "slide_image": "assets/display/slide-90bd958fca0e3ce312e1.webp",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-90bd958fca0e3ce312e1.webp",
+            "caption": "Cabergoline for Prolactinomas",
+            "source": "Lecture E6 (p. 28)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-055e16ae4a6b.webp",
+            "caption": "Posterior Pituitary Peptide Hormones",
+            "source": "Lecture E6"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-d14f6321e9fa.webp",
+            "caption": "Cabergoline Clinical Trial",
+            "source": "Lecture E6"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e6-ivf-follicles-hcg-ohss",
@@ -517,7 +709,31 @@
       "condition_name": "Gonadotropins & Ovarian Hyperstimulation",
       "condition_overview": "In IVF, a GnRH agonist or antagonist first suppresses endogenous LH/FSH to prevent a premature LH surge, an FSH analog grows multiple follicles, hCG triggers final maturation, and progesterone primes the endometrium for implantation.",
       "exam_block": "quiz1",
-      "slide_image": "assets/display/slide-d3cb6e5753074b806920.webp"
+      "slide_image": "assets/display/slide-d3cb6e5753074b806920.webp",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-51d290bc1e87aff33406.webp",
+            "caption": "GnRH Superagonists vs. GnRH Antagonists",
+            "source": "Lecture E6 (p. 22)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-90bd958fca0e3ce312e1.webp",
+            "caption": "Cabergoline for Prolactinomas",
+            "source": "Lecture E6 (p. 28)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-2f45d34f2883e689e70c.webp",
+            "caption": "GH, Mecasermin & Pegvisomant Pharmacology",
+            "source": "Lecture E6 (p. 11)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e6-gh-direct-vs-igf1-drugs",
@@ -576,7 +792,19 @@
       "condition_name": "GH, Mecasermin & Pegvisomant Pharmacology",
       "condition_overview": "Recombinant GH (somatropin/somatrem) works for linear growth only before epiphyseal fusion; its IGF-1-independent lipolytic and gluconeogenic actions raise insulin resistance and can unmask diabetes.",
       "exam_block": "quiz1",
-      "slide_image": "assets/display/slide-2f45d34f2883e689e70c.webp"
+      "slide_image": "assets/display/slide-2f45d34f2883e689e70c.webp",
+      "choice_images": [
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-90bd958fca0e3ce312e1.webp",
+            "caption": "Cabergoline for Prolactinomas",
+            "source": "Lecture E6 (p. 28)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e6-haloperidol-prolactin-trigger",
@@ -629,7 +857,19 @@
       "case_context": null,
       "condition_name": "Antipsychotic-Induced Hyperprolactinemia",
       "condition_overview": "Unlike fluoxetine, alprazolam, or phenytoin, high-affinity D₂-blocking antipsychotics (such as haloperidol) reliably disinhibit pituitary lactotropes.",
-      "exam_block": "quiz1"
+      "exam_block": "quiz1",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-90bd958fca0e3ce312e1.webp",
+            "caption": "Cabergoline for Prolactinomas",
+            "source": "Lecture E6 (p. 28)"
+          }
+        ],
+        null,
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e6-octreotide-clinical-uses",
@@ -678,7 +918,31 @@
       "case_context": null,
       "condition_name": "Somatostatin Analogs (Octreotide & Lanreotide)",
       "condition_overview": "Octreotide inhibits GH release more potently than insulin release at therapeutic doses, though it still suppresses insulin strongly enough to reverse refractory sulfonylurea-induced hypoglycemia.",
-      "exam_block": "quiz1"
+      "exam_block": "quiz1",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-2f45d34f2883e689e70c.webp",
+            "caption": "GH, Mecasermin & Pegvisomant Pharmacology",
+            "source": "Lecture E6 (p. 11)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-93dd3454d859.webp",
+            "caption": "Somatostatin Peptides and Octreotide",
+            "source": "Lecture E6"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-cbe1a2b6d275.webp",
+            "caption": "KATP Channel Modulators Sulfonylureas",
+            "source": "Lecture E29"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-e6-posterior-pit-drugs-toxicity",
@@ -731,7 +995,19 @@
       "case_context": null,
       "condition_name": "Vasopressin, Desmopressin, Oxytocin & Vaptans",
       "condition_overview": "For severe hyponatremia or refractory heart-failure water retention, V₂ antagonists reverse excess antidiuresis: conivaptan (IV, nonselective V₁/V₂) and tolvaptan (oral, selective V₂).",
-      "exam_block": "quiz1"
+      "exam_block": "quiz1",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/exp-055e16ae4a6b.webp",
+            "caption": "Posterior Pituitary Peptide Hormones",
+            "source": "Lecture E6"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e6-gonadotropin-indications-hcg",
@@ -788,7 +1064,25 @@
       "case_context": null,
       "condition_name": "Clinical Uses of Gonadotropins (FSH, LH, hCG)",
       "condition_overview": "Remember the emphasized rule from E6: placental hCG has biological activity identical to pituitary LH and a prolonged ~8-hour half-life due to heavy glycosylation.",
-      "exam_block": "quiz1"
+      "exam_block": "quiz1",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-93dd3454d859.webp",
+            "caption": "Somatostatin Peptides and Octreotide",
+            "source": "Lecture E6"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-51d290bc1e87aff33406.webp",
+            "caption": "GnRH Superagonists vs. GnRH Antagonists",
+            "source": "Lecture E6 (p. 22)"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e6-crpc-abiraterone-mechanism",
@@ -837,7 +1131,25 @@
       "case_context": null,
       "condition_name": "Castration-Resistant Prostate Cancer (Abiraterone)",
       "condition_overview": "Combining abiraterone (blocking adrenal androgen synthesis) with potent androgen receptor antagonists (bicalutamide, nilutamide, enzalutamide) provides dual blockade of residual androgen signaling.",
-      "exam_block": "quiz1"
+      "exam_block": "quiz1",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-c8ee58230976.webp",
+            "caption": "17 Alpha-Hydroxylase Deficiency Pathway",
+            "source": "Lecture E24"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-99a10f29627216be941c.webp",
+            "caption": "Thyroid Hormone Biosynthesis",
+            "source": "Lecture E1 (p. 31)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-e6-peptide-chemistry-receptors",
@@ -894,7 +1206,19 @@
       "case_context": null,
       "condition_name": "Hormone Chemistry, Stability & Receptor Classes",
       "condition_overview": "By contrast, the heavily glycosylated heterodimers (LH, FSH, TSH, hCG) act via large-ectodomain GPCRs and have half-lives >1 hour (hCG ~8 hours) because glycosylation slows proteolysis.",
-      "exam_block": "quiz1"
+      "exam_block": "quiz1",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-51d290bc1e87aff33406.webp",
+            "caption": "GnRH Superagonists vs. GnRH Antagonists",
+            "source": "Lecture E6 (p. 22)"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-ex4-rq-octreotide-acromegaly-moa",
@@ -933,7 +1257,31 @@
       ],
       "ground_truth_confidence": "high",
       "ground_truth_basis": "Course-adapted EX.4 Scholar Rx Brick practice question and keyed explanation",
-      "exam_block": "quiz1"
+      "exam_block": "quiz1",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-41506fd1c26b0500.webp",
+            "caption": "Pancreatic Islet Cell Types & Paracrine Somatostatin",
+            "source": "Lecture E28 (p. 4)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-ec0c94fe7d49b1c93385.webp",
+            "caption": "Insulin / IGF1 Signaling",
+            "source": "Lecture E3 (p. 11)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-ee397d3c0b65c57b7308.webp",
+            "caption": "GH Axis Feedback & Ghrelin",
+            "source": "Lecture E8 (p. 4)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex4-rq-leuprolide-precocious-puberty",
@@ -972,7 +1320,37 @@
       ],
       "ground_truth_confidence": "high",
       "ground_truth_basis": "Course-adapted EX.4 Scholar Rx Brick practice question and keyed explanation",
-      "exam_block": "quiz1"
+      "exam_block": "quiz1",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-2f6fa5343a0ff18134a2.webp",
+            "caption": "Kallmann Syndrome",
+            "source": "Lecture E5 (p. 24)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-406da2410e076b82ebf0.webp",
+            "caption": "Hypothalamic-Pituitary GnRH Regulation",
+            "source": "Lecture E9 (p. 2)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-51d290bc1e87aff33406.webp",
+            "caption": "GnRH Superagonists vs. GnRH Antagonists",
+            "source": "Lecture E6 (p. 22)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-9d8fec6e1d3392a98d19.webp",
+            "caption": "Hypophyseal Portal System & Pulsatile GnRH Signaling",
+            "source": "Lecture E4 (p. 6)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex5-rq-ddavp-indications-v2",
@@ -1011,7 +1389,31 @@
       ],
       "ground_truth_confidence": "high",
       "ground_truth_basis": "Course-adapted EX.5 Scholar Rx Brick practice question and keyed explanation",
-      "exam_block": "quiz1"
+      "exam_block": "quiz1",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-46d8d6971520d18852f2.webp",
+            "caption": "Preprovasopressin & Copeptin",
+            "source": "Lecture E1 (p. 13)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-f715e7b057961a544a4d.webp",
+            "caption": "Renal Water Handling, AVP Deficiency & SIADH",
+            "source": "3rd party (EX.5)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-9389ba19968c6c9631c5.webp",
+            "caption": "Addison Disease Etiology Flowchart & Clues",
+            "source": "Lecture E9 (p. 15)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-q1-15-prolactinoma-cabergoline",
@@ -1060,7 +1462,37 @@
       "review_status": "USABLE",
       "case_context": null,
       "condition_name": "Cabergoline for Prolactinoma",
-      "condition_overview": "Dopamine D₂ agonists (first-line cabergoline) act outside the BBB to suppress prolactin secretion and shrink prolactinomas."
+      "condition_overview": "Dopamine D₂ agonists (first-line cabergoline) act outside the BBB to suppress prolactin secretion and shrink prolactinomas.",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-c96b6e5a66fbc8de1f0c.webp",
+            "caption": "Desmopressin (DDAVP) Pharmacology & Safety",
+            "source": "Lecture E7 (p. 32)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-2f6fa5343a0ff18134a2.webp",
+            "caption": "Kallmann Syndrome",
+            "source": "Lecture E5 (p. 24)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-90bd958fca0e3ce312e1.webp",
+            "caption": "Cabergoline for Prolactinomas",
+            "source": "Lecture E6 (p. 28)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-41506fd1c26b0500.webp",
+            "caption": "Pancreatic Islet Cell Types & Paracrine Somatostatin",
+            "source": "Lecture E28 (p. 4)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-q1-16-desmopressin-hyponatremia",
@@ -1109,7 +1541,37 @@
       "review_status": "USABLE",
       "case_context": null,
       "condition_name": "Desmopressin Overdose & Dilutional Hyponatremia",
-      "condition_overview": "Excess V₂ agonism from desmopressin (DDAVP) mimics SIADH: low serum Na⁺, low serum osmolality, and inappropriately concentrated urine."
+      "condition_overview": "Excess V₂ agonism from desmopressin (DDAVP) mimics SIADH: low serum Na⁺, low serum osmolality, and inappropriately concentrated urine.",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-90bd958fca0e3ce312e1.webp",
+            "caption": "Cabergoline for Prolactinomas",
+            "source": "Lecture E6 (p. 28)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-2f6fa5343a0ff18134a2.webp",
+            "caption": "Kallmann Syndrome",
+            "source": "Lecture E5 (p. 24)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-c96b6e5a66fbc8de1f0c.webp",
+            "caption": "Desmopressin (DDAVP) Pharmacology & Safety",
+            "source": "Lecture E7 (p. 32)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-41506fd1c26b0500.webp",
+            "caption": "Pancreatic Islet Cell Types & Paracrine Somatostatin",
+            "source": "Lecture E28 (p. 4)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-q1-17-prolactinoma-first-line-dopamine-agonist",
@@ -1158,7 +1620,31 @@
       "review_status": "USABLE",
       "case_context": null,
       "condition_name": "First-Line Prolactinoma Management",
-      "condition_overview": "Confirm normal TSH to exclude hypothyroidism, then initiate first-line dopamine D₂ agonist therapy (cabergoline) for prolactinomas."
+      "condition_overview": "Confirm normal TSH to exclude hypothyroidism, then initiate first-line dopamine D₂ agonist therapy (cabergoline) for prolactinomas.",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-41506fd1c26b0500.webp",
+            "caption": "Pancreatic Islet Cell Types & Paracrine Somatostatin",
+            "source": "Lecture E28 (p. 4)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-c7913ef3103095cd.webp",
+            "caption": "Hyperprolactinemia",
+            "source": "Lecture E34 (p. 8)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-37e42dd2719a.webp",
+            "caption": "Factors Influencing Oral Levothyroxine Therapy Table",
+            "source": "Lecture E15"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-e15-methimazole-vs-ptu-curve",
@@ -1218,7 +1704,37 @@
       "case_context": null,
       "condition_name": "Methimazole vs. Propylthiouracil (PTU)",
       "condition_overview": "Methimazole is once-daily, faster, and less hepatotoxic (preferred overall and after 1st trimester); PTU also inhibits D₁, has black-box hepatotoxicity, and is preferred in the 1st trimester.",
-      "slide_image": "assets/display/slide-3d557a01d5f39ada6316.webp"
+      "slide_image": "assets/display/slide-3d557a01d5f39ada6316.webp",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-470fac3795ed.webp",
+            "caption": "Antithyroid Drugs",
+            "source": "Lecture E15"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-3d557a01d5f39ada6316.webp",
+            "caption": "Methimazole vs. Propylthiouracil (PTU)",
+            "source": "Lecture E15 (p. 17)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-22bb9c23d14c.webp",
+            "caption": "Thioamide Drug Structures",
+            "source": "Lecture E15"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-08c314140c78.webp",
+            "caption": "Methimazole and PTU Percent Euthyroid Over Time",
+            "source": "Lecture E15"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e15-graves-orbitopathy-rai",
@@ -1278,7 +1794,25 @@
       "case_context": null,
       "condition_name": "Graves Orbitopathy — Pathogenesis & RAI Caution",
       "condition_overview": "TRAb activates orbital fibroblast TSHRs to produce hyaluronan and cytokines; ¹³¹I can worsen active GO via ↑TRAb, so thioamides (plus smoking cessation and steroids/teprotumumab) are preferred.",
-      "slide_image": "assets/display/slide-4b6e75a063688afbbbf0.webp"
+      "slide_image": "assets/display/slide-4b6e75a063688afbbbf0.webp",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-3d557a01d5f39ada6316.webp",
+            "caption": "Methimazole vs. Propylthiouracil (PTU)",
+            "source": "Lecture E15 (p. 17)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-43d3a30102cb024e38a2.webp",
+            "caption": "Toxic Multinodular Goiter (Plummer Disease)",
+            "source": "Lecture E12 (p. 15)"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e15-resmetirom-tr-beta-mash",
@@ -1396,6 +1930,30 @@
           "source": "E10 Lecture RLS",
           "slide_image": "assets/display/slide-5dffec602ed21a85d59c.webp"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-37e42dd2719a.webp",
+            "caption": "Factors Influencing Oral Levothyroxine Therapy Table",
+            "source": "Lecture E15"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-8940a1da3fa74e3ddd69.webp",
+            "caption": "Thyroid Storm Dual-Site Blockade",
+            "source": "Lecture E15 (p. 10)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-26d7cbf49309.webp",
+            "caption": "Factors Influencing Oral Levothyroxine Therapy Tables",
+            "source": "Lecture E15"
+          }
+        ],
+        null
       ]
     },
     {
@@ -1457,6 +2015,24 @@
           "source": "E10 Lecture RLS",
           "slide_image": "assets/display/slide-a647660097c11edcefa9.webp"
         }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/exp-37e42dd2719a.webp",
+            "caption": "Factors Influencing Oral Levothyroxine Therapy Table",
+            "source": "Lecture E15"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-26d7cbf49309.webp",
+            "caption": "Factors Influencing Oral Levothyroxine Therapy Tables",
+            "source": "Lecture E15"
+          }
+        ],
+        null
       ]
     },
     {
@@ -1513,6 +2089,30 @@
           "caption": "Multi-organ clinical manifestations of severe hypothyroidism / myxedema",
           "source": "Endo Pictures · E10"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-37e42dd2719a.webp",
+            "caption": "Factors Influencing Oral Levothyroxine Therapy Table",
+            "source": "Lecture E15"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-26d7cbf49309.webp",
+            "caption": "Factors Influencing Oral Levothyroxine Therapy Tables",
+            "source": "Lecture E15"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-3d557a01d5f39ada6316.webp",
+            "caption": "Methimazole vs. Propylthiouracil (PTU)",
+            "source": "Lecture E15 (p. 17)"
+          }
+        ]
       ]
     },
     {
@@ -1578,6 +2178,30 @@
           "caption": "Key enzymatic steps in thyroid hormone biosynthesis",
           "source": "Endo Pictures · E15"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-3d557a01d5f39ada6316.webp",
+            "caption": "Methimazole vs. Propylthiouracil (PTU)",
+            "source": "Lecture E15 (p. 17)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-8940a1da3fa74e3ddd69.webp",
+            "caption": "Thyroid Storm Dual-Site Blockade",
+            "source": "Lecture E15 (p. 10)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-470fac3795ed.webp",
+            "caption": "Antithyroid Drugs",
+            "source": "Lecture E15"
+          }
+        ]
       ]
     },
     {
@@ -1634,6 +2258,30 @@
           "caption": "Iodine load effects on thyroid function (Wolff-Chaikoff vs. Jod-Basedow)",
           "source": "Endo Pictures · E15"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-8940a1da3fa74e3ddd69.webp",
+            "caption": "Thyroid Storm Dual-Site Blockade",
+            "source": "Lecture E15 (p. 10)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-3d557a01d5f39ada6316.webp",
+            "caption": "Methimazole vs. Propylthiouracil (PTU)",
+            "source": "Lecture E15 (p. 17)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-470fac3795ed.webp",
+            "caption": "Antithyroid Drugs",
+            "source": "Lecture E15"
+          }
+        ]
       ]
     },
     {
@@ -1691,6 +2339,24 @@
           "source": "EX.6 RxBrick",
           "slide_image": "assets/display/slide-347ee33cf87485185b0f.webp"
         }
+      ],
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-4b6e75a063688afbbbf0.webp",
+            "caption": "Graves Orbitopathy — Pathogenesis & RAI Caution",
+            "source": "Lecture E15 (p. 20)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-749c424dbdb9.webp",
+            "caption": "Graves Orbitopathy",
+            "source": "Lecture E15"
+          }
+        ]
       ]
     },
     {
@@ -1752,6 +2418,30 @@
           "source": "E10 Lecture RLS",
           "slide_image": "assets/display/slide-39d35e891dc38f447f60.webp"
         }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-4b6e75a063688afbbbf0.webp",
+            "caption": "Graves Orbitopathy — Pathogenesis & RAI Caution",
+            "source": "Lecture E15 (p. 20)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-37e42dd2719a.webp",
+            "caption": "Factors Influencing Oral Levothyroxine Therapy Table",
+            "source": "Lecture E15"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-26d7cbf49309.webp",
+            "caption": "Factors Influencing Oral Levothyroxine Therapy Tables",
+            "source": "Lecture E15"
+          }
+        ]
       ]
     },
     {
@@ -1815,6 +2505,30 @@
           "source": "EX.6 RxBrick",
           "slide_image": "assets/display/slide-347ee33cf87485185b0f.webp"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-43d3a30102cb024e38a2.webp",
+            "caption": "Toxic Multinodular Goiter (Plummer Disease)",
+            "source": "Lecture E12 (p. 15)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-7ec5c3122fc2.webp",
+            "caption": "Graves Disease RAIU - Radiograph",
+            "source": "Lecture E12"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-3d557a01d5f39ada6316.webp",
+            "caption": "Methimazole vs. Propylthiouracil (PTU)",
+            "source": "Lecture E15 (p. 17)"
+          }
+        ],
+        null
       ]
     },
     {
@@ -1882,6 +2596,24 @@
           "source": "E12 Lecture RLS",
           "slide_image": "assets/display/slide-e78869589ac2cb9d9391.webp"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-8940a1da3fa74e3ddd69.webp",
+            "caption": "Thyroid Storm Dual-Site Blockade",
+            "source": "Lecture E15 (p. 10)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-ec0c94fe7d49b1c93385.webp",
+            "caption": "Insulin / IGF1 Signaling",
+            "source": "Lecture E3 (p. 11)"
+          }
+        ],
+        null,
+        null
       ]
     },
     {
@@ -1931,7 +2663,19 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Vasopressin Antagonists (Conivaptan vs. Tolvaptan)",
-      "condition_overview": "Conivaptan is an IV V₁/V₂ antagonist for hyponatremia and heart failure; tolvaptan is an oral selective V₂ antagonist for hyponatremia."
+      "condition_overview": "Conivaptan is an IV V₁/V₂ antagonist for hyponatremia and heart failure; tolvaptan is an oral selective V₂ antagonist for hyponatremia.",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-055e16ae4a6b.webp",
+            "caption": "Posterior Pituitary Peptide Hormones",
+            "source": "Lecture E6"
+          }
+        ],
+        null,
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e6-oxytocin-uses-toxicity",
@@ -1980,7 +2724,19 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Oxytocin — Clinical Uses & Toxicity",
-      "condition_overview": "IV oxytocin induces labor and treats postpartum hemorrhage/incomplete abortion (intranasal for lactation); overdose risks uterine rupture, cervical laceration, neonatal trauma, and hypertension."
+      "condition_overview": "IV oxytocin induces labor and treats postpartum hemorrhage/incomplete abortion (intranasal for lactation); overdose risks uterine rupture, cervical laceration, neonatal trauma, and hypertension.",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-550716bf4fb7.webp",
+            "caption": "Desmopressin Vasopressin Toxicity and Oxytocin",
+            "source": "Lecture E6"
+          }
+        ],
+        null,
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e6-corticotropin-cosyntropin-uses",
@@ -2029,7 +2785,25 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Corticotropin (ACTH 1–39) & Cosyntropin (ACTH 1–24)",
-      "condition_overview": "Rarely used because oral corticosteroids achieve similar effects; retained indications include infantile spasms (West syndrome) and selected steroid-refractory MS/SLE."
+      "condition_overview": "Rarely used because oral corticosteroids achieve similar effects; retained indications include infantile spasms (West syndrome) and selected steroid-refractory MS/SLE.",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-7dcf70f52c66.webp",
+            "caption": "Corticotropin ACTH and Cosyntropin",
+            "source": "Lecture E6"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-fe218f08520f39809460.webp",
+            "caption": "Water Deprivation Test Interpretation",
+            "source": "Lecture E7 (p. 24)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-e6-gonadorelin-pulsatile-pump",
@@ -2127,7 +2901,19 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Bromocriptine vs. Cabergoline (D₂ Agonists)",
-      "condition_overview": "Both are ergot D₂ agonists shrinking prolactinomas (lower doses than Parkinson disease) and paradoxically lowering GH in mixed PRL/GH tumors; bromocriptine is 2–3×/day (8-hr) vs. cabergoline 2×/wk (14-day)."
+      "condition_overview": "Both are ergot D₂ agonists shrinking prolactinomas (lower doses than Parkinson disease) and paradoxically lowering GH in mixed PRL/GH tumors; bromocriptine is 2–3×/day (8-hr) vs. cabergoline 2×/wk (14-day).",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-90bd958fca0e3ce312e1.webp",
+            "caption": "Cabergoline for Prolactinomas",
+            "source": "Lecture E6 (p. 28)"
+          }
+        ],
+        null,
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e6-enzalutamide-vs-abiraterone",
@@ -2176,7 +2962,25 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Androgen Receptor Antagonists vs. Abiraterone in CRPC",
-      "condition_overview": "In CRPC, bicalutamide, nilutamide, and enzalutamide block androgen receptors directly, whereas abiraterone inhibits adrenal 17α-hydroxylase and requires glucocorticoid replacement."
+      "condition_overview": "In CRPC, bicalutamide, nilutamide, and enzalutamide block androgen receptors directly, whereas abiraterone inhibits adrenal 17α-hydroxylase and requires glucocorticoid replacement.",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-51d290bc1e87aff33406.webp",
+            "caption": "GnRH Superagonists vs. GnRH Antagonists",
+            "source": "Lecture E6 (p. 22)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-c8ee58230976.webp",
+            "caption": "17 Alpha-Hydroxylase Deficiency Pathway",
+            "source": "Lecture E24"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e15-liothyronine-liotrix-vs-t4",
@@ -2237,6 +3041,30 @@
           "source": "E10 Lecture RLS",
           "slide_image": "assets/display/slide-39d35e891dc38f447f60.webp"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-37e42dd2719a.webp",
+            "caption": "Factors Influencing Oral Levothyroxine Therapy Table",
+            "source": "Lecture E15"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-26d7cbf49309.webp",
+            "caption": "Factors Influencing Oral Levothyroxine Therapy Tables",
+            "source": "Lecture E15"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-4fcdd16a4e68.webp",
+            "caption": "Pharmacologic Properties of Levothyroxine and Liothyronine Table",
+            "source": "Lecture E15"
+          }
+        ],
+        null
       ]
     },
     {
@@ -2294,6 +3122,18 @@
           "source": "E15 Lecture RLS",
           "slide_image": "assets/display/slide-8940a1da3fa74e3ddd69.webp"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-37e42dd2719a.webp",
+            "caption": "Factors Influencing Oral Levothyroxine Therapy Table",
+            "source": "Lecture E15"
+          }
+        ],
+        null,
+        null,
+        null
       ]
     },
     {
@@ -2351,6 +3191,24 @@
           "source": "E10 Lecture RLS",
           "slide_image": "assets/display/slide-39d35e891dc38f447f60.webp"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-3d557a01d5f39ada6316.webp",
+            "caption": "Methimazole vs. Propylthiouracil (PTU)",
+            "source": "Lecture E15 (p. 17)"
+          }
+        ],
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-ec0c94fe7d49b1c93385.webp",
+            "caption": "Insulin / IGF1 Signaling",
+            "source": "Lecture E3 (p. 11)"
+          }
+        ]
       ]
     },
     {
@@ -2407,7 +3265,25 @@
       "case_context": null,
       "condition_name": "Nitrogen-Containing Bisphosphonates — FPPS Inhibition",
       "condition_overview": "Nitrogen bisphosphonates (alendronate, risedronate, ibandronate, zoledronate) enter osteoclasts and inhibit FPPS, blocking protein prenylation and triggering osteoclast apoptosis.",
-      "slide_image": "assets/display/slide-0783e9687094deb633b8.webp"
+      "slide_image": "assets/display/slide-0783e9687094deb633b8.webp",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-45b80205a496.webp",
+            "caption": "Bisphosphonate Structures",
+            "source": "Lecture E19"
+          }
+        ],
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-1376e84c296acfd8c2dc.webp",
+            "caption": "Rickets — Pediatric Wrist Radiograph",
+            "source": "Lecture E16 (p. 13)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e19-onj-prevention-timing",
@@ -2467,7 +3343,25 @@
       "case_context": null,
       "condition_name": "Osteonecrosis of the Jaw (ONJ) Prevention",
       "condition_overview": "ONJ is associated with bisphosphonates, denosumab, cancer antiresorptives, and dental surgery; complete tooth extractions 3–6 months before starting bisphosphonates.",
-      "slide_image": "assets/display/slide-2e3d0d1bed91e7c05232.webp"
+      "slide_image": "assets/display/slide-2e3d0d1bed91e7c05232.webp",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-0783e9687094deb633b8.webp",
+            "caption": "Nitrogen-Containing Bisphosphonates — FPPS Inhibition",
+            "source": "Lecture E19 (p. 13)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-45b80205a496.webp",
+            "caption": "Bisphosphonate Structures",
+            "source": "Lecture E19"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e19-bmd-coupled-remodeling-plateau",
@@ -2531,7 +3425,19 @@
       "case_context": null,
       "condition_name": "Coupled Bone Remodeling & Antiresorptive Plateau",
       "condition_overview": "Because bone formation is coupled to prior resorption, antiresorptive drugs stabilize bone with a small initial BMD gain and plateau, whereas anabolic agents markedly increase BMD.",
-      "slide_image": "assets/display/slide-b3b542396497628eddef.webp"
+      "slide_image": "assets/display/slide-b3b542396497628eddef.webp",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/exp-08d630069728.webp",
+            "caption": "Romosozumab",
+            "source": "Lecture E19"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-e19-etidronate-vs-nitrogen-bp",
@@ -2592,6 +3498,36 @@
           "source": "E19 Lecture RLS",
           "slide_image": "assets/display/slide-0783e9687094deb633b8.webp"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-1376e84c296acfd8c2dc.webp",
+            "caption": "Rickets — Pediatric Wrist Radiograph",
+            "source": "Lecture E16 (p. 13)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-08d630069728.webp",
+            "caption": "Romosozumab",
+            "source": "Lecture E19"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-0783e9687094deb633b8.webp",
+            "caption": "Nitrogen-Containing Bisphosphonates — FPPS Inhibition",
+            "source": "Lecture E19 (p. 13)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-45b80205a496.webp",
+            "caption": "Bisphosphonate Structures",
+            "source": "Lecture E19"
+          }
+        ]
       ]
     },
     {
@@ -2649,6 +3585,36 @@
           "source": "E19 Lecture RLS",
           "slide_image": "assets/display/slide-0783e9687094deb633b8.webp"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-0783e9687094deb633b8.webp",
+            "caption": "Nitrogen-Containing Bisphosphonates — FPPS Inhibition",
+            "source": "Lecture E19 (p. 13)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-45b80205a496.webp",
+            "caption": "Bisphosphonate Structures",
+            "source": "Lecture E19"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-c835d65bc813.webp",
+            "caption": "Bisphosphonates and Osteonecrosis of the Jaw",
+            "source": "Lecture E19"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-14cbb5ead8ec.webp",
+            "caption": "ONJ Prevalence by Oral Bisphosphonate Duration",
+            "source": "Lecture E19"
+          }
+        ]
       ]
     },
     {
@@ -2709,6 +3675,36 @@
           "caption": "Osteoblast RANKL/OPG control of osteoclast differentiation",
           "source": "Endo Pictures · E19"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-b64a2208effb969e5639.webp",
+            "caption": "RANKL/OPG Axis & Denosumab Integration",
+            "source": "Lecture E19 (p. 12)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-0783e9687094deb633b8.webp",
+            "caption": "Nitrogen-Containing Bisphosphonates — FPPS Inhibition",
+            "source": "Lecture E19 (p. 13)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-1c268f72652e.webp",
+            "caption": "SERMs and Calcitonin",
+            "source": "Lecture E19"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-1376e84c296acfd8c2dc.webp",
+            "caption": "Rickets — Pediatric Wrist Radiograph",
+            "source": "Lecture E16 (p. 13)"
+          }
+        ]
       ]
     },
     {
@@ -2765,6 +3761,24 @@
           "caption": "Osteoblast RANKL/OPG control of osteoclast differentiation",
           "source": "Endo Pictures · E19"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-0783e9687094deb633b8.webp",
+            "caption": "Nitrogen-Containing Bisphosphonates — FPPS Inhibition",
+            "source": "Lecture E19 (p. 13)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-b64a2208effb969e5639.webp",
+            "caption": "RANKL/OPG Axis & Denosumab Integration",
+            "source": "Lecture E19 (p. 12)"
+          }
+        ],
+        null,
+        null
       ]
     },
     {
@@ -2822,6 +3836,24 @@
           "source": "E19 Lecture RLS",
           "slide_image": "assets/display/slide-b3b542396497628eddef.webp"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-b3b542396497628eddef.webp",
+            "caption": "Coupled Bone Remodeling & Antiresorptive Plateau",
+            "source": "Lecture E19 (p. 8)"
+          }
+        ],
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-1376e84c296acfd8c2dc.webp",
+            "caption": "Rickets — Pediatric Wrist Radiograph",
+            "source": "Lecture E16 (p. 13)"
+          }
+        ]
       ]
     },
     {
@@ -2886,6 +3918,24 @@
           "caption": "Calcitonin physiologic actions on osteoclasts and calcium homeostasis",
           "source": "Endo Pictures · E19"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-1c268f72652e.webp",
+            "caption": "SERMs and Calcitonin",
+            "source": "Lecture E19"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-08d630069728.webp",
+            "caption": "Romosozumab",
+            "source": "Lecture E19"
+          }
+        ],
+        null
       ]
     },
     {
@@ -2953,6 +4003,30 @@
           "source": "E19 Lecture RLS",
           "slide_image": "assets/display/slide-b3b542396497628eddef.webp"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-b3b542396497628eddef.webp",
+            "caption": "Coupled Bone Remodeling & Antiresorptive Plateau",
+            "source": "Lecture E19 (p. 8)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-cf4528874f7ab5cc0671.webp",
+            "caption": "Intermittent vs. Continuous PTH Effects on Bone",
+            "source": "Lecture E14 (p. 40)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-1376e84c296acfd8c2dc.webp",
+            "caption": "Rickets — Pediatric Wrist Radiograph",
+            "source": "Lecture E16 (p. 13)"
+          }
+        ]
       ]
     },
     {
@@ -3014,6 +4088,30 @@
           "source": "E19 Lecture RLS",
           "slide_image": "assets/display/slide-b3b542396497628eddef.webp"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-08d630069728.webp",
+            "caption": "Romosozumab",
+            "source": "Lecture E19"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-b64a2208effb969e5639.webp",
+            "caption": "RANKL/OPG Axis & Denosumab Integration",
+            "source": "Lecture E19 (p. 12)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-1c268f72652e.webp",
+            "caption": "SERMs and Calcitonin",
+            "source": "Lecture E19"
+          }
+        ],
+        null
       ]
     },
     {
@@ -3071,6 +4169,30 @@
           "source": "E19 Lecture RLS",
           "slide_image": "assets/display/slide-0783e9687094deb633b8.webp"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-0783e9687094deb633b8.webp",
+            "caption": "Nitrogen-Containing Bisphosphonates — FPPS Inhibition",
+            "source": "Lecture E19 (p. 13)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-b64a2208effb969e5639.webp",
+            "caption": "RANKL/OPG Axis & Denosumab Integration",
+            "source": "Lecture E19 (p. 12)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-cf4528874f7ab5cc0671.webp",
+            "caption": "Intermittent vs. Continuous PTH Effects on Bone",
+            "source": "Lecture E14 (p. 40)"
+          }
+        ],
+        null
       ]
     },
     {
@@ -3191,6 +4313,30 @@
           "caption": "Antithyroid drug comparison (methimazole vs. PTU)",
           "source": "Endo Pictures · E15"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-37e42dd2719a.webp",
+            "caption": "Factors Influencing Oral Levothyroxine Therapy Table",
+            "source": "Lecture E15"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-3d557a01d5f39ada6316.webp",
+            "caption": "Methimazole vs. Propylthiouracil (PTU)",
+            "source": "Lecture E15 (p. 17)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-470fac3795ed.webp",
+            "caption": "Antithyroid Drugs",
+            "source": "Lecture E15"
+          }
+        ],
+        null
       ]
     },
     {
@@ -3258,7 +4404,37 @@
       "zoom_image": "assets/zoom/e19-xlec-osteoblast-rankl-osteoclast-20514739b271c77d.webp",
       "original_image": "assets/originals/20514739b271c77d.png",
       "original_filename": "Osteoblast RANKL Osteoclast Differentiation - Diagram.png",
-      "slide_image": "assets/display/slide-b64a2208effb969e5639.webp"
+      "slide_image": "assets/display/slide-b64a2208effb969e5639.webp",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-b1e261c7d091.webp",
+            "caption": "Denosumab and PTH",
+            "source": "Lecture E19"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-0783e9687094deb633b8.webp",
+            "caption": "Nitrogen-Containing Bisphosphonates — FPPS Inhibition",
+            "source": "Lecture E19 (p. 13)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-cf4528874f7ab5cc0671.webp",
+            "caption": "Intermittent vs. Continuous PTH Effects on Bone",
+            "source": "Lecture E14 (p. 40)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-08d630069728.webp",
+            "caption": "Romosozumab",
+            "source": "Lecture E19"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e19-xlec-ckd-mbd-bisphosphonate-contra",
@@ -3315,6 +4491,36 @@
           "caption": "Calcium, phosphate, FGF23, and vitamin D derangements in CKD",
           "source": "Endo Pictures · E19"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-0783e9687094deb633b8.webp",
+            "caption": "Nitrogen-Containing Bisphosphonates — FPPS Inhibition",
+            "source": "Lecture E19 (p. 13)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-b3b542396497628eddef.webp",
+            "caption": "Coupled Bone Remodeling & Antiresorptive Plateau",
+            "source": "Lecture E19 (p. 8)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-45b80205a496.webp",
+            "caption": "Bisphosphonate Structures",
+            "source": "Lecture E19"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-051daf0529e7b5a4908f.webp",
+            "caption": "Parathyroid Hyperplasia",
+            "source": "Lecture E17 (p. 8)"
+          }
+        ]
       ]
     },
     {
@@ -3377,6 +4583,30 @@
           "caption": "Albright hereditary osteodystrophy",
           "source": "E23 slides, p. 19"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-731217bd0870.webp",
+            "caption": "Vitamin D Calcium Homeostasis",
+            "source": "Lecture E23"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-1376e84c296acfd8c2dc.webp",
+            "caption": "Rickets — Pediatric Wrist Radiograph",
+            "source": "Lecture E16 (p. 13)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-b64a2208effb969e5639.webp",
+            "caption": "RANKL/OPG Axis & Denosumab Integration",
+            "source": "Lecture E19 (p. 12)"
+          }
+        ],
+        null
       ]
     },
     {
@@ -3439,6 +4669,24 @@
           "caption": "Drug therapy thresholds",
           "source": "E23 slides, p. 24"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-68ae0dfa75f4.webp",
+            "caption": "Osteoporosis Pharmacology",
+            "source": "Lecture E23"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-c8e8d16e1044.webp",
+            "caption": "Osteoporosis Pharmacotherapy Thresholds",
+            "source": "Lecture E23"
+          }
+        ],
+        null,
+        null
       ]
     },
     {
@@ -3489,6 +4737,30 @@
           "caption": "Osteoporosis drugs",
           "source": "E23 slides, p. 25"
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-b64a2208effb969e5639.webp",
+            "caption": "RANKL/OPG Axis & Denosumab Integration",
+            "source": "Lecture E19 (p. 12)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-08d630069728.webp",
+            "caption": "Romosozumab",
+            "source": "Lecture E19"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-0783e9687094deb633b8.webp",
+            "caption": "Nitrogen-Containing Bisphosphonates — FPPS Inhibition",
+            "source": "Lecture E19 (p. 13)"
+          }
+        ]
       ]
     },
     {
@@ -3526,6 +4798,36 @@
           "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
           "page": 8
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-055e16ae4a6b.webp",
+            "caption": "Posterior Pituitary Peptide Hormones",
+            "source": "Lecture E6"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-550716bf4fb7.webp",
+            "caption": "Desmopressin Vasopressin Toxicity and Oxytocin",
+            "source": "Lecture E6"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-db6621fe2187.webp",
+            "caption": "Vasopressin and Oxytocin Peptide Sequence Table",
+            "source": "Lecture E6"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-67c8179978d7962db74e.webp",
+            "caption": "SIAD & Vaptan Mechanism of Action",
+            "source": "Lecture E5 (p. 17)"
+          }
+        ]
       ]
     },
     {
@@ -3563,6 +4865,18 @@
           "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
           "page": 12
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-2f45d34f2883e689e70c.webp",
+            "caption": "GH, Mecasermin & Pegvisomant Pharmacology",
+            "source": "Lecture E6 (p. 11)"
+          }
+        ],
+        null,
+        null,
+        null
       ]
     },
     {
@@ -3600,6 +4914,30 @@
           "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
           "page": 13
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-93dd3454d859.webp",
+            "caption": "Somatostatin Peptides and Octreotide",
+            "source": "Lecture E6"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-2f45d34f2883e689e70c.webp",
+            "caption": "GH, Mecasermin & Pegvisomant Pharmacology",
+            "source": "Lecture E6 (p. 11)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-90bd958fca0e3ce312e1.webp",
+            "caption": "Cabergoline for Prolactinomas",
+            "source": "Lecture E6 (p. 28)"
+          }
+        ]
       ]
     },
     {
@@ -3637,6 +4975,18 @@
           "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
           "page": 17
         }
+      ],
+      "choice_images": [
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-51d290bc1e87aff33406.webp",
+            "caption": "GnRH Superagonists vs. GnRH Antagonists",
+            "source": "Lecture E6 (p. 22)"
+          }
+        ]
       ]
     },
     {
@@ -3678,6 +5028,18 @@
           "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
           "page": 21
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-51d290bc1e87aff33406.webp",
+            "caption": "GnRH Superagonists vs. GnRH Antagonists",
+            "source": "Lecture E6 (p. 22)"
+          }
+        ],
+        null,
+        null,
+        null
       ]
     },
     {
@@ -3715,6 +5077,18 @@
           "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
           "page": 22
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-51d290bc1e87aff33406.webp",
+            "caption": "GnRH Superagonists vs. GnRH Antagonists",
+            "source": "Lecture E6 (p. 22)"
+          }
+        ],
+        null,
+        null,
+        null
       ]
     },
     {
@@ -3752,6 +5126,30 @@
           "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
           "page": 17
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-8940a1da3fa74e3ddd69.webp",
+            "caption": "Thyroid Storm Dual-Site Blockade",
+            "source": "Lecture E15 (p. 10)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-52087b14fe2a.webp",
+            "caption": "Thyroid Hormone Synthesis in the Follicular Cell",
+            "source": "Lecture E15"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-4b6e75a063688afbbbf0.webp",
+            "caption": "Graves Orbitopathy — Pathogenesis & RAI Caution",
+            "source": "Lecture E15 (p. 20)"
+          }
+        ]
       ]
     },
     {
@@ -3793,6 +5191,18 @@
           "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
           "page": 21
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-75679bd0db84.webp",
+            "caption": "Amiodarone chemical structure",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        null,
+        null,
+        null
       ]
     },
     {
@@ -3830,6 +5240,30 @@
           "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
           "page": 10
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-37e42dd2719a.webp",
+            "caption": "Factors Influencing Oral Levothyroxine Therapy Table",
+            "source": "Lecture E15"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-26d7cbf49309.webp",
+            "caption": "Factors Influencing Oral Levothyroxine Therapy Tables",
+            "source": "Lecture E15"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-8940a1da3fa74e3ddd69.webp",
+            "caption": "Thyroid Storm Dual-Site Blockade",
+            "source": "Lecture E15 (p. 10)"
+          }
+        ],
+        null
       ]
     },
     {
@@ -3871,6 +5305,18 @@
           "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
           "page": 13
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-37e42dd2719a.webp",
+            "caption": "Factors Influencing Oral Levothyroxine Therapy Table",
+            "source": "Lecture E15"
+          }
+        ],
+        null,
+        null,
+        null
       ]
     },
     {
@@ -3908,6 +5354,18 @@
           "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
           "page": 10
         }
+      ],
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-8940a1da3fa74e3ddd69.webp",
+            "caption": "Thyroid Storm Dual-Site Blockade",
+            "source": "Lecture E15 (p. 10)"
+          }
+        ],
+        null
       ]
     },
     {
@@ -3949,6 +5407,24 @@
           "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
           "page": 21
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-8940a1da3fa74e3ddd69.webp",
+            "caption": "Thyroid Storm Dual-Site Blockade",
+            "source": "Lecture E15 (p. 10)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-4b6e75a063688afbbbf0.webp",
+            "caption": "Graves Orbitopathy — Pathogenesis & RAI Caution",
+            "source": "Lecture E15 (p. 20)"
+          }
+        ],
+        null,
+        null
       ]
     },
     {
@@ -3990,6 +5466,36 @@
           "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
           "page": 13
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-0783e9687094deb633b8.webp",
+            "caption": "Nitrogen-Containing Bisphosphonates — FPPS Inhibition",
+            "source": "Lecture E19 (p. 13)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-45b80205a496.webp",
+            "caption": "Bisphosphonate Structures",
+            "source": "Lecture E19"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-08d630069728.webp",
+            "caption": "Romosozumab",
+            "source": "Lecture E19"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-c835d65bc813.webp",
+            "caption": "Bisphosphonates and Osteonecrosis of the Jaw",
+            "source": "Lecture E19"
+          }
+        ]
       ]
     },
     {
@@ -4027,6 +5533,24 @@
           "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
           "page": 18
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-b3b542396497628eddef.webp",
+            "caption": "Coupled Bone Remodeling & Antiresorptive Plateau",
+            "source": "Lecture E19 (p. 8)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-08d630069728.webp",
+            "caption": "Romosozumab",
+            "source": "Lecture E19"
+          }
+        ],
+        null,
+        null
       ]
     },
     {
@@ -4068,6 +5592,18 @@
           "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
           "page": 22
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-1376e84c296acfd8c2dc.webp",
+            "caption": "Rickets — Pediatric Wrist Radiograph",
+            "source": "Lecture E16 (p. 13)"
+          }
+        ],
+        null,
+        null,
+        null
       ]
     },
     {
@@ -4109,6 +5645,24 @@
           "document": "E21 Obesity Medicine RLS.pdf",
           "page": 53
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-9e3f289df4119227.webp",
+            "caption": "GLP-1 Receptor Agonist Signaling",
+            "source": "Lecture E22 (p. 6)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-f071963b4d9c.webp",
+            "caption": "Thiazolidinediones",
+            "source": "Lecture E29"
+          }
+        ],
+        null
       ]
     },
     {
@@ -4146,6 +5700,30 @@
           "document": "E21 Obesity Medicine RLS.pdf",
           "page": 38
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-eaa1a1a3abda.webp",
+            "caption": "Orlistat Mechanism",
+            "source": "Lecture E21"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-c8b995a7ed3e7613.webp",
+            "caption": "Naltrexone–Bupropion Action on POMC Neurons",
+            "source": "Lecture E21 (p. 39)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-9e3f289df4119227.webp",
+            "caption": "GLP-1 Receptor Agonist Signaling",
+            "source": "Lecture E22 (p. 6)"
+          }
+        ]
       ]
     },
     {
@@ -4187,6 +5765,36 @@
           "document": "E21 Obesity Medicine RLS.pdf",
           "page": 40
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-c8b995a7ed3e7613.webp",
+            "caption": "Naltrexone–Bupropion Action on POMC Neurons",
+            "source": "Lecture E21 (p. 39)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-70483c74cd1a.webp",
+            "caption": "Naltrexone Bupropion Mechanism",
+            "source": "Lecture E21"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-e11ea8bd91a2.webp",
+            "caption": "Naltrexone Bupropion Action on POMC Neurons",
+            "source": "Lecture E21"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-9e3f289df4119227.webp",
+            "caption": "GLP-1 Receptor Agonist Signaling",
+            "source": "Lecture E22 (p. 6)"
+          }
+        ]
       ]
     },
     {
@@ -4224,6 +5832,18 @@
           "document": "E21 Obesity Medicine RLS.pdf",
           "page": 41
         }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/exp-37e42dd2719a.webp",
+            "caption": "Factors Influencing Oral Levothyroxine Therapy Table",
+            "source": "Lecture E15"
+          }
+        ],
+        null,
+        null
       ]
     },
     {
@@ -4273,6 +5893,36 @@
           "document": "E21 Obesity Medicine RLS.pdf",
           "page": 48
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-c8b995a7ed3e7613.webp",
+            "caption": "Naltrexone–Bupropion Action on POMC Neurons",
+            "source": "Lecture E21 (p. 39)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-9e3f289df4119227.webp",
+            "caption": "GLP-1 Receptor Agonist Signaling",
+            "source": "Lecture E22 (p. 6)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-844ae300153b.webp",
+            "caption": "Tirzepatide Safety",
+            "source": "Lecture E21"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-6a95c584c557.webp",
+            "caption": "Incretins",
+            "source": "Lecture E29"
+          }
+        ]
       ]
     },
     {
@@ -4322,6 +5972,30 @@
           "document": "E21 Obesity Medicine RLS.pdf",
           "page": 39
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-70483c74cd1a.webp",
+            "caption": "Naltrexone Bupropion Mechanism",
+            "source": "Lecture E21"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-eaa1a1a3abda.webp",
+            "caption": "Orlistat Mechanism",
+            "source": "Lecture E21"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-844ae300153b.webp",
+            "caption": "Tirzepatide Safety",
+            "source": "Lecture E21"
+          }
+        ]
       ]
     },
     {
@@ -4404,6 +6078,24 @@
           "document": "E21 Obesity Medicine RLS.pdf",
           "page": 49
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-9e3f289df4119227.webp",
+            "caption": "GLP-1 Receptor Agonist Signaling",
+            "source": "Lecture E22 (p. 6)"
+          }
+        ],
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/exp-6a95c584c557.webp",
+            "caption": "Incretins",
+            "source": "Lecture E29"
+          }
+        ]
       ]
     },
     {
@@ -4445,6 +6137,24 @@
           "document": "E21 Obesity Medicine RLS.pdf",
           "page": 54
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-c8b995a7ed3e7613.webp",
+            "caption": "Naltrexone–Bupropion Action on POMC Neurons",
+            "source": "Lecture E21 (p. 39)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-cbe1a2b6d275.webp",
+            "caption": "KATP Channel Modulators Sulfonylureas",
+            "source": "Lecture E29"
+          }
+        ],
+        null,
+        null
       ]
     },
     {
@@ -4486,6 +6196,24 @@
           "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
           "page": 13
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-1994e81ab6b8.webp",
+            "caption": "Classification and Therapeutic Overview Some glucocorticoids (ex prednisone, cortisol) have mineralocorticoid activity",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-26e932d89bcd.webp",
+            "caption": "Synthetic Corticosteroid Relative Potency Table",
+            "source": "Lecture E24"
+          }
+        ],
+        null,
+        null
       ]
     },
     {
@@ -4527,6 +6255,36 @@
           "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
           "page": 15
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-1994e81ab6b8.webp",
+            "caption": "Classification and Therapeutic Overview Some glucocorticoids (ex prednisone, cortisol) have mineralocorticoid activity",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-26e932d89bcd.webp",
+            "caption": "Synthetic Corticosteroid Relative Potency Table",
+            "source": "Lecture E24"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-1b229846a2dd.webp",
+            "caption": "Spironolactone adverse effects",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-38a9a1704012.webp",
+            "caption": "Ketoconazole and steroid synthesis",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ]
       ]
     },
     {
@@ -4568,6 +6326,30 @@
           "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
           "page": 19
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-cef1d3c6845e.webp",
+            "caption": "Dexamethasone suppression test",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-0ee273d2c4c3c2e0.webp",
+            "caption": "Crooke Hyaline Change (Hypercortisolism)",
+            "source": "Lecture E25 (p. 14)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-ba5d6fb01ede.webp",
+            "caption": "Cushing’s Syndrome and Cushing’s Disease",
+            "source": "Lecture E27"
+          }
+        ]
       ]
     },
     {
@@ -4605,6 +6387,36 @@
           "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
           "page": 20
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-1994e81ab6b8.webp",
+            "caption": "Classification and Therapeutic Overview Some glucocorticoids (ex prednisone, cortisol) have mineralocorticoid activity",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-03f4afcd6b0e.webp",
+            "caption": "Etomidate (Amidate) as an inhibitor of cortisol and aldosterone",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-8940a1da3fa74e3ddd69.webp",
+            "caption": "Thyroid Storm Dual-Site Blockade",
+            "source": "Lecture E15 (p. 10)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-06b284c462dd8260f904.webp",
+            "caption": "Adrenal Medulla Dual Blood Supply",
+            "source": "Lecture E1 (p. 48)"
+          }
+        ]
       ]
     },
     {
@@ -4646,6 +6458,18 @@
           "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
           "page": 27
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-cef1d3c6845e.webp",
+            "caption": "Dexamethasone suppression test",
+            "source": "Lecture E27"
+          }
+        ],
+        null,
+        null,
+        null
       ]
     },
     {
@@ -4683,6 +6507,36 @@
           "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
           "page": 22
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-38a9a1704012.webp",
+            "caption": "Ketoconazole and steroid synthesis",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-e24e794e35e3.webp",
+            "caption": "Metyrapone stimulation test",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-6791570a3a6d.webp",
+            "caption": "Mifepristone (Korlym)",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-cef1d3c6845e.webp",
+            "caption": "Dexamethasone suppression test",
+            "source": "Lecture E27"
+          }
+        ]
       ]
     },
     {
@@ -4724,6 +6578,36 @@
           "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
           "page": 24
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-e24e794e35e3.webp",
+            "caption": "Metyrapone stimulation test",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-38a9a1704012.webp",
+            "caption": "Ketoconazole and steroid synthesis",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-6791570a3a6d.webp",
+            "caption": "Mifepristone (Korlym)",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-1994e81ab6b8.webp",
+            "caption": "Classification and Therapeutic Overview Some glucocorticoids (ex prednisone, cortisol) have mineralocorticoid activity",
+            "source": "Lecture E27"
+          }
+        ]
       ]
     },
     {
@@ -4761,6 +6645,30 @@
           "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
           "page": 25
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-cef1d3c6845e.webp",
+            "caption": "Dexamethasone suppression test",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-38a9a1704012.webp",
+            "caption": "Ketoconazole and steroid synthesis",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-6791570a3a6d.webp",
+            "caption": "Mifepristone (Korlym)",
+            "source": "Lecture E27"
+          }
+        ],
+        null
       ]
     },
     {
@@ -4798,6 +6706,30 @@
           "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
           "page": 26
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-6791570a3a6d.webp",
+            "caption": "Mifepristone (Korlym)",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-e4c03b5d64f4.webp",
+            "caption": "11 Beta-Hydroxylase Deficiency Pathway",
+            "source": "Lecture E24"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-1b229846a2dd.webp",
+            "caption": "Spironolactone adverse effects",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        null
       ]
     },
     {
@@ -4835,6 +6767,24 @@
           "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
           "page": 5
         }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-15659cacbd74c23b.webp",
+            "caption": "11β-HSD2 Protection of the Mineralocorticoid Receptor",
+            "source": "Lecture E24 (p. 31)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-cef1d3c6845e.webp",
+            "caption": "Dexamethasone suppression test",
+            "source": "Lecture E27"
+          }
+        ]
       ]
     },
     {
@@ -4876,6 +6826,36 @@
           "document": "E29 Medical Treatment of Diabetes RLS.pdf",
           "page": 5
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-7b7319b62cca.webp",
+            "caption": "Type 1 Diabetes Progression Stages",
+            "source": "Lecture E31"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-b64a2208effb969e5639.webp",
+            "caption": "RANKL/OPG Axis & Denosumab Integration",
+            "source": "Lecture E19 (p. 12)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-1c0379c2e88b.webp",
+            "caption": "Insulin Secretion",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-e97b3d676ff8.webp",
+            "caption": "Type 1 and Type 2 Diabetes Mellitus Comparison",
+            "source": "Lecture E29"
+          }
+        ]
       ]
     },
     {
@@ -4917,6 +6897,24 @@
           "document": "E29 Medical Treatment of Diabetes RLS.pdf",
           "page": 12
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-d55dcc2a144b.webp",
+            "caption": "Insulin Onset Peak Duration",
+            "source": "Lecture E29"
+          }
+        ],
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/exp-7b7319b62cca.webp",
+            "caption": "Type 1 Diabetes Progression Stages",
+            "source": "Lecture E31"
+          }
+        ]
       ]
     },
     {
@@ -4962,6 +6960,36 @@
           "document": "E29 Medical Treatment of Diabetes RLS.pdf",
           "page": 13
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-d55dcc2a144b.webp",
+            "caption": "Insulin Onset Peak Duration",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-fbe6af039ca6.webp",
+            "caption": "Insulin Regimens Basal Bolus and Pump",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-a25ae46b4eb2.webp",
+            "caption": "Insulin Onset Peak Duration Dosing Table",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-746384c9d4f97706.webp",
+            "caption": "Basal-bolus analog insulin therapy",
+            "source": "Lecture E35 (p. 9)"
+          }
+        ]
       ]
     },
     {
@@ -5007,6 +7035,36 @@
           "document": "E29 Medical Treatment of Diabetes RLS.pdf",
           "page": 14
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-d55dcc2a144b.webp",
+            "caption": "Insulin Onset Peak Duration",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-fbe6af039ca6.webp",
+            "caption": "Insulin Regimens Basal Bolus and Pump",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-a25ae46b4eb2.webp",
+            "caption": "Insulin Onset Peak Duration Dosing Table",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-746384c9d4f97706.webp",
+            "caption": "Basal-bolus analog insulin therapy",
+            "source": "Lecture E35 (p. 9)"
+          }
+        ]
       ]
     },
     {
@@ -5052,6 +7110,36 @@
           "document": "E29 Medical Treatment of Diabetes RLS.pdf",
           "page": 19
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-50b01925a071.webp",
+            "caption": "Glucagon and FFA Effects on Liver",
+            "source": "Lecture E28"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-f677484d6bba.webp",
+            "caption": "Alpha Cell Glucagon Secretion Model",
+            "source": "Lecture E28"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-f7462f1bd865.webp",
+            "caption": "Hepatic Glucagon Metabolic Pathways",
+            "source": "Lecture E28"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-03daeb0f8adb.webp",
+            "caption": "SGLT2 Inhibitors",
+            "source": "Lecture E29"
+          }
+        ]
       ]
     },
     {
@@ -5089,6 +7177,36 @@
           "document": "E29 Medical Treatment of Diabetes RLS.pdf",
           "page": 20
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-50b01925a071.webp",
+            "caption": "Glucagon and FFA Effects on Liver",
+            "source": "Lecture E28"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-1c0379c2e88b.webp",
+            "caption": "Insulin Secretion",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-03daeb0f8adb.webp",
+            "caption": "SGLT2 Inhibitors",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-f071963b4d9c.webp",
+            "caption": "Thiazolidinediones",
+            "source": "Lecture E29"
+          }
+        ]
       ]
     },
     {
@@ -5134,6 +7252,30 @@
           "document": "E29 Medical Treatment of Diabetes RLS.pdf",
           "page": 24
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-0ede68fecd80.webp",
+            "caption": "Metformin Structure",
+            "source": "Lecture E29"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-1c0379c2e88b.webp",
+            "caption": "Insulin Secretion",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-03daeb0f8adb.webp",
+            "caption": "SGLT2 Inhibitors",
+            "source": "Lecture E29"
+          }
+        ]
       ]
     },
     {
@@ -5179,6 +7321,18 @@
           "document": "E29 Medical Treatment of Diabetes RLS.pdf",
           "page": 27
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-0ede68fecd80.webp",
+            "caption": "Metformin Structure",
+            "source": "Lecture E29"
+          }
+        ],
+        null,
+        null,
+        null
       ]
     },
     {
@@ -5220,6 +7374,30 @@
           "document": "E29 Medical Treatment of Diabetes RLS.pdf",
           "page": 29
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-c87a7d0e1ec5cdd2.webp",
+            "caption": "Hereditary Hyperparathyroidism (HPT-JT, MEN2A, MEN4)",
+            "source": "Lecture E17 (p. 31)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-d1555860b7a2.webp",
+            "caption": "Incretin Actions and DPP-4 Inhibition",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-1c0379c2e88b.webp",
+            "caption": "Insulin Secretion",
+            "source": "Lecture E29"
+          }
+        ]
       ]
     },
     {
@@ -5261,6 +7439,36 @@
           "document": "E29 Medical Treatment of Diabetes RLS.pdf",
           "page": 30
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-6a95c584c557.webp",
+            "caption": "Incretins",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-d1555860b7a2.webp",
+            "caption": "Incretin Actions and DPP-4 Inhibition",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-fc4d9ace3cb8.webp",
+            "caption": "DPP4 inhibition and incretin effects",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-03daeb0f8adb.webp",
+            "caption": "SGLT2 Inhibitors",
+            "source": "Lecture E29"
+          }
+        ]
       ]
     },
     {
@@ -5302,6 +7510,24 @@
           "document": "E29 Medical Treatment of Diabetes RLS.pdf",
           "page": 32
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-41506fd1c26b0500.webp",
+            "caption": "Pancreatic Islet Cell Types & Paracrine Somatostatin",
+            "source": "Lecture E28 (p. 4)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-f0a990c83e92.webp",
+            "caption": "Amylin effects",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        null
       ]
     },
     {
@@ -5343,6 +7569,36 @@
           "document": "E29 Medical Treatment of Diabetes RLS.pdf",
           "page": 32
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-cbe1a2b6d275.webp",
+            "caption": "KATP Channel Modulators Sulfonylureas",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-0ede68fecd80.webp",
+            "caption": "Metformin Structure",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-f071963b4d9c.webp",
+            "caption": "Thiazolidinediones",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-d55dcc2a144b.webp",
+            "caption": "Insulin Onset Peak Duration",
+            "source": "Lecture E29"
+          }
+        ]
       ]
     },
     {
@@ -5384,6 +7640,36 @@
           "document": "E29 Medical Treatment of Diabetes RLS.pdf",
           "page": 35
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-f071963b4d9c.webp",
+            "caption": "Thiazolidinediones",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-03daeb0f8adb.webp",
+            "caption": "SGLT2 Inhibitors",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-1c0379c2e88b.webp",
+            "caption": "Insulin Secretion",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-d1555860b7a2.webp",
+            "caption": "Incretin Actions and DPP-4 Inhibition",
+            "source": "Lecture E29"
+          }
+        ]
       ]
     },
     {
@@ -5421,6 +7707,36 @@
           "document": "E29 Medical Treatment of Diabetes RLS.pdf",
           "page": 36
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-f071963b4d9c.webp",
+            "caption": "Thiazolidinediones",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-946481c67fb8.webp",
+            "caption": "Pioglitazone PPAR Mechanism",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-b7d494c82b39.webp",
+            "caption": "Effect of Thiazolidinediones on Fat Topography - CT",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-9389ba19968c6c9631c5.webp",
+            "caption": "Addison Disease Etiology Flowchart & Clues",
+            "source": "Lecture E9 (p. 15)"
+          }
+        ]
       ]
     },
     {
@@ -5462,6 +7778,24 @@
           "document": "E29 Medical Treatment of Diabetes RLS.pdf",
           "page": 38
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-03daeb0f8adb.webp",
+            "caption": "SGLT2 Inhibitors",
+            "source": "Lecture E29"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-1c0379c2e88b.webp",
+            "caption": "Insulin Secretion",
+            "source": "Lecture E29"
+          }
+        ],
+        null
       ]
     },
     {
@@ -5503,6 +7837,36 @@
           "document": "E29 Medical Treatment of Diabetes RLS.pdf",
           "page": 40
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-03daeb0f8adb.webp",
+            "caption": "SGLT2 Inhibitors",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-f071963b4d9c.webp",
+            "caption": "Thiazolidinediones",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-cbe1a2b6d275.webp",
+            "caption": "KATP Channel Modulators Sulfonylureas",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-988706d64c9d.webp",
+            "caption": "Alpha-Glucosidase Inhibitors",
+            "source": "Lecture E29"
+          }
+        ]
       ]
     },
     {
@@ -5540,6 +7904,36 @@
           "document": "E29 Medical Treatment of Diabetes RLS.pdf",
           "page": 41
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-988706d64c9d.webp",
+            "caption": "Alpha-Glucosidase Inhibitors",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-922c4f33f339.webp",
+            "caption": "Acarbose and Miglitol Structures",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-03daeb0f8adb.webp",
+            "caption": "SGLT2 Inhibitors",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-f071963b4d9c.webp",
+            "caption": "Thiazolidinediones",
+            "source": "Lecture E29"
+          }
+        ]
       ]
     },
     {
@@ -5577,6 +7971,30 @@
           "document": "E29 Medical Treatment of Diabetes RLS.pdf",
           "page": 42
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-3ff036a1c527.webp",
+            "caption": "Bromocriptine",
+            "source": "Lecture E29"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-f071963b4d9c.webp",
+            "caption": "Thiazolidinediones",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-7b7319b62cca.webp",
+            "caption": "Type 1 Diabetes Progression Stages",
+            "source": "Lecture E31"
+          }
+        ]
       ]
     },
     {
@@ -5610,7 +8028,19 @@
         "EX.4 Hypothalamic-Pituitary Axis (Q7)"
       ],
       "source_group_id": "q-ex4-rq-07-setmelanotide-mc4r-hyperpigmentation",
-      "skill_focus": "mechanism"
+      "skill_focus": "mechanism",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-86ccf459992d20d3939d.webp",
+            "caption": "POMC Processing",
+            "source": "Lecture E1 (p. 20)"
+          }
+        ],
+        null,
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-ex6-rq-12-ptu-methimazole-tpo-inhibition",
@@ -5643,7 +8073,31 @@
         "EX.6 All About the Thyroid (Q12, verified via E15)"
       ],
       "source_group_id": "q-ex6-rq-12-ptu-methimazole-tpo-inhibition",
-      "skill_focus": "mechanism"
+      "skill_focus": "mechanism",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-99a10f29627216be941c.webp",
+            "caption": "Thyroid Hormone Biosynthesis",
+            "source": "Lecture E1 (p. 31)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-8940a1da3fa74e3ddd69.webp",
+            "caption": "Thyroid Storm Dual-Site Blockade",
+            "source": "Lecture E15 (p. 10)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-78d8e857ee633a6a.webp",
+            "caption": "Thyroid Follicle & Colloid (Thyroglobulin)",
+            "source": "Lecture E10 (p. 5)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-ex6-rq-13-potassium-iodide-thyroid-storm-release",
@@ -5676,7 +8130,19 @@
         "EX.6 All About the Thyroid (Q13, verified via E15)"
       ],
       "source_group_id": "q-ex6-rq-13-potassium-iodide-thyroid-storm-release",
-      "skill_focus": "mechanism"
+      "skill_focus": "mechanism",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-99a10f29627216be941c.webp",
+            "caption": "Thyroid Hormone Biosynthesis",
+            "source": "Lecture E1 (p. 31)"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-ex6-rq-14-thyroid-storm-drug-sequence",
@@ -5709,7 +8175,19 @@
         "EX.6 All About the Thyroid (Q14, verified via E15)"
       ],
       "source_group_id": "q-ex6-rq-14-thyroid-storm-drug-sequence",
-      "skill_focus": "management"
+      "skill_focus": "management",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-8940a1da3fa74e3ddd69.webp",
+            "caption": "Thyroid Storm Dual-Site Blockade",
+            "source": "Lecture E15 (p. 10)"
+          }
+        ],
+        null,
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-ex6-rq-15-propranolol-thyrotoxicosis-rationale",
@@ -5742,7 +8220,19 @@
         "EX.6 All About the Thyroid (Q15, verified via E15)"
       ],
       "source_group_id": "q-ex6-rq-15-propranolol-thyrotoxicosis-rationale",
-      "skill_focus": "management"
+      "skill_focus": "management",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-99a10f29627216be941c.webp",
+            "caption": "Thyroid Hormone Biosynthesis",
+            "source": "Lecture E1 (p. 31)"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-ex8-rq-04-spironolactone-aldosterone-antagonist",
@@ -5808,7 +8298,19 @@
         "EX.8 Adrenal Cortex and Medullary Disorders (Q6)"
       ],
       "source_group_id": "q-ex8-rq-06-corticosteroid-neutrophil-demargination",
-      "skill_focus": "mechanism"
+      "skill_focus": "mechanism",
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/exp-26e932d89bcd.webp",
+            "caption": "Synthetic Corticosteroid Relative Potency Table",
+            "source": "Lecture E24"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-ex8-rq-07-abrupt-prednisone-withdrawal-hpa",
@@ -5841,7 +8343,25 @@
         "EX.8 Adrenal Cortex and Medullary Disorders (Q7)"
       ],
       "source_group_id": "q-ex8-rq-07-abrupt-prednisone-withdrawal-hpa",
-      "skill_focus": "mechanism"
+      "skill_focus": "mechanism",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-26e932d89bcd.webp",
+            "caption": "Synthetic Corticosteroid Relative Potency Table",
+            "source": "Lecture E24"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-e23e1840b73feee08541.webp",
+            "caption": "Adrenal Cortex Functional Zones",
+            "source": "Lecture E1 (p. 44)"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-ex8-rq-09-dexamethasone-potent-gc-minimal-mc",
@@ -5874,7 +8394,25 @@
         "EX.8 Adrenal Cortex and Medullary Disorders (Q9)"
       ],
       "source_group_id": "q-ex8-rq-09-dexamethasone-potent-gc-minimal-mc",
-      "skill_focus": "management"
+      "skill_focus": "management",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-26e932d89bcd.webp",
+            "caption": "Synthetic Corticosteroid Relative Potency Table",
+            "source": "Lecture E24"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-1994e81ab6b8.webp",
+            "caption": "Classification and Therapeutic Overview Some glucocorticoids (ex prednisone, cortisol) have mineralocorticoid activity",
+            "source": "Lecture E27"
+          }
+        ],
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-ex8-rq-10-aromatase-inhibitor-postmenopausal-bc",
@@ -6039,7 +8577,31 @@
         "EX.10 Unintended Medication/Supplement Effects (Q4)"
       ],
       "source_group_id": "q-ex10-rq-04-biotin-immunoassay-stop-retest",
-      "skill_focus": "management"
+      "skill_focus": "management",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-3d557a01d5f39ada6316.webp",
+            "caption": "Methimazole vs. Propylthiouracil (PTU)",
+            "source": "Lecture E15 (p. 17)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-43d3a30102cb024e38a2.webp",
+            "caption": "Toxic Multinodular Goiter (Plummer Disease)",
+            "source": "Lecture E12 (p. 15)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-e78869589ac2cb9d9391.webp",
+            "caption": "Graves Disease — Infiltrative Ophthalmopathy",
+            "source": "Lecture E12 (p. 15)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex10-rq-05-evaluate-drug-endocrine-history-timing",
@@ -6105,7 +8667,19 @@
         "EX.10 Unintended Medication/Supplement Effects (Q6)"
       ],
       "source_group_id": "q-ex10-rq-06-chronic-prednisone-secondary-hpa-suppression",
-      "skill_focus": "interpretation"
+      "skill_focus": "interpretation",
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-9389ba19968c6c9631c5.webp",
+            "caption": "Addison Disease Etiology Flowchart & Clues",
+            "source": "Lecture E9 (p. 15)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-ex10-rq-07-amiodarone-inflammatory-thyroiditis",
@@ -6138,7 +8712,25 @@
         "EX.10 Unintended Medication/Supplement Effects (Q7)"
       ],
       "source_group_id": "q-ex10-rq-07-amiodarone-inflammatory-thyroiditis",
-      "skill_focus": "mechanism"
+      "skill_focus": "mechanism",
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/exp-75679bd0db84.webp",
+            "caption": "Amiodarone chemical structure",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-02f4f982783d.webp",
+            "caption": "Wolff Chaikoff effect",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        null
+      ]
     },
     {
       "question_id": "q-ex11-rq-04-t2dm-initial-step-avoid-insulin",
@@ -6171,7 +8763,25 @@
         "EX.11 Diabetes Mellitus (Q4)"
       ],
       "source_group_id": "q-ex11-rq-04-t2dm-initial-step-avoid-insulin",
-      "skill_focus": "management"
+      "skill_focus": "management",
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-f707369a3172e65e.webp",
+            "caption": "Acanthosis Nigricans (Insulin Resistance)",
+            "source": "Lecture E21 (p. 17)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-0ede68fecd80.webp",
+            "caption": "Metformin Structure",
+            "source": "Lecture E29"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex11-rq-06-propranolol-masks-glyburide-hypoglycemia",
@@ -6204,7 +8814,19 @@
         "EX.11 Diabetes Mellitus (Q6)"
       ],
       "source_group_id": "q-ex11-rq-06-propranolol-masks-glyburide-hypoglycemia",
-      "skill_focus": "management"
+      "skill_focus": "management",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-f707369a3172e65e.webp",
+            "caption": "Acanthosis Nigricans (Insulin Resistance)",
+            "source": "Lecture E21 (p. 17)"
+          }
+        ],
+        null,
+        null,
+        null
+      ]
     },
     {
       "question_id": "q-ex11-rq-08-semaglutide-weight-mace-stroke",
@@ -6237,7 +8859,31 @@
         "EX.11 Diabetes Mellitus (Q8)"
       ],
       "source_group_id": "q-ex11-rq-08-semaglutide-weight-mace-stroke",
-      "skill_focus": "management"
+      "skill_focus": "management",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-9e3f289df4119227.webp",
+            "caption": "GLP-1 Receptor Agonist Signaling",
+            "source": "Lecture E22 (p. 6)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-eaa1a1a3abda.webp",
+            "caption": "Orlistat Mechanism",
+            "source": "Lecture E21"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-c8b995a7ed3e7613.webp",
+            "caption": "Naltrexone–Bupropion Action on POMC Neurons",
+            "source": "Lecture E21 (p. 39)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex11-rq-11-six-antihyperglycemic-classes-matching",
@@ -6270,7 +8916,37 @@
         "EX.11 Diabetes Mellitus (Q11)"
       ],
       "source_group_id": "q-ex11-rq-11-six-antihyperglycemic-classes-matching",
-      "skill_focus": "mechanism"
+      "skill_focus": "mechanism",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-1007e5f8f8b62f69e359.webp",
+            "caption": "Proinsulin & C-Peptide Processing",
+            "source": "Lecture E1 (p. 51)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-9e3f289df4119227.webp",
+            "caption": "GLP-1 Receptor Agonist Signaling",
+            "source": "Lecture E22 (p. 6)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-03daeb0f8adb.webp",
+            "caption": "SGLT2 Inhibitors",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-1c0379c2e88b.webp",
+            "caption": "Insulin Secretion",
+            "source": "Lecture E29"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-ex12-rq-04-glp1-not-sympathomimetic",
@@ -6303,7 +8979,25 @@
         "EX.12 Energy Homeostasis & Appetite (Q4)"
       ],
       "source_group_id": "q-ex12-rq-04-glp1-not-sympathomimetic",
-      "skill_focus": "mechanism"
+      "skill_focus": "mechanism",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-50b01925a071.webp",
+            "caption": "Glucagon and FFA Effects on Liver",
+            "source": "Lecture E28"
+          }
+        ],
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-9e3f289df4119227.webp",
+            "caption": "GLP-1 Receptor Agonist Signaling",
+            "source": "Lecture E22 (p. 6)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e27-xlec-steroidogenesis-inhibitors-vs-gr-antagonist",
@@ -6348,6 +9042,36 @@
           "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
           "page": 8
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-6791570a3a6d.webp",
+            "caption": "Mifepristone (Korlym)",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-38a9a1704012.webp",
+            "caption": "Ketoconazole and steroid synthesis",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-e24e794e35e3.webp",
+            "caption": "Metyrapone stimulation test",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-41506fd1c26b0500.webp",
+            "caption": "Pancreatic Islet Cell Types & Paracrine Somatostatin",
+            "source": "Lecture E28 (p. 4)"
+          }
+        ]
       ]
     },
     {
@@ -6393,6 +9117,36 @@
           "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
           "page": 16
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-0ede68fecd80.webp",
+            "caption": "Metformin Structure",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-6a95c584c557.webp",
+            "caption": "Incretins",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-f071963b4d9c.webp",
+            "caption": "Thiazolidinediones",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-cbe1a2b6d275.webp",
+            "caption": "KATP Channel Modulators Sulfonylureas",
+            "source": "Lecture E29"
+          }
+        ]
       ]
     },
     {
@@ -6442,6 +9196,36 @@
           "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
           "page": 12
         }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-6a95c584c557.webp",
+            "caption": "Incretins",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-0ede68fecd80.webp",
+            "caption": "Metformin Structure",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-41506fd1c26b0500.webp",
+            "caption": "Pancreatic Islet Cell Types & Paracrine Somatostatin",
+            "source": "Lecture E28 (p. 4)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-03daeb0f8adb.webp",
+            "caption": "SGLT2 Inhibitors",
+            "source": "Lecture E29"
+          }
+        ]
       ]
     },
     {
@@ -6491,6 +9275,30 @@
           "document": "E27 Corticosteroids Medical Treatment of Hypercortisolism RLS.pdf",
           "page": 16
         }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/exp-aa65fb1ad01e.webp",
+            "caption": "21-Hydroxylase Deficiency",
+            "source": "Lecture E30"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-1994e81ab6b8.webp",
+            "caption": "Classification and Therapeutic Overview Some glucocorticoids (ex prednisone, cortisol) have mineralocorticoid activity",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-673cc42d917d.webp",
+            "caption": "Replacement therapy for adrenal insufficiency",
+            "source": "Lecture E27"
+          }
+        ]
       ]
     }
   ],
