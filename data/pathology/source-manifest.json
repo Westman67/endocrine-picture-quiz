@@ -3528,6 +3528,38 @@
           "transform": "multi-panel-composite"
         }
       ]
+    },
+    {
+      "asset_id": "a-67773644e808d94035cfb94b8bc2c8b600a75d4f9a360d75c05a0dd4a5b2d259",
+      "source_id": "s-67773644e808d94035cf",
+      "source_group_id": "g-67773644e808d94035cf",
+      "lecture_id": "E34",
+      "relative_path": "E34/Large Sellar Mass Coronal Gadolinium MRI - Radiograph.png + Large Sellar Mass Sagittal Gadolinium MRI - Radiograph.png",
+      "sha256": "67773644e808d94035cfb94b8bc2c8b600a75d4f9a360d75c05a0dd4a5b2d259",
+      "dimensions": [
+        575,
+        226
+      ],
+      "status": "USABLE",
+      "review_reason": "E34 Coronal and sagittal gadolinium MRI of large non-functioning gonadotroph macroadenoma elevating optic chiasm (RLS p. 23).",
+      "tested_concept": "Most non-functioning pituitary macroadenomas are gonadotroph adenomas; mass effect elevates the optic chiasm (bitemporal hemianopsia), loses FSH/LH and GH first, and rarely causes central diabetes insipidus",
+      "original_asset": "assets/originals/67773644e808d940.png",
+      "display_asset": "assets/display/e34-67773644e808d940.webp",
+      "zoom_asset": "assets/zoom/e34-67773644e808d940.webp",
+      "slide_asset": "assets/display/slide-8ad961c013680652.webp",
+      "source_document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+      "page": 23,
+      "source_origin": "lecture",
+      "collection": "E34",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-67773644e808d940",
+          "display_asset": "assets/display/e34-67773644e808d940.webp",
+          "zoom_asset": "assets/zoom/e34-67773644e808d940.webp",
+          "transform": "composite"
+        }
+      ]
     }
   ]
 }

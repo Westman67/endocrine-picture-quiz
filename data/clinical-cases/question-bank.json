@@ -1931,6 +1931,852 @@
       "case_id": "case-e30-cah-tart-adrenal-insufficiency",
       "scenario": "A 26-year-old man with childhood-onset 21-hydroxylase deficiency (CAH) has been non-adherent to his glucocorticoid regimen for 3 years. He now presents with bilateral painless testicular masses on ultrasound and markedly elevated plasma ACTH and serum 17-hydroxyprogesterone.",
       "lead_in": "How do ACTH, potassium, and pigmentation separate primary from central adrenal insufficiency?"
+    },
+    {
+      "question_id": "q-e32-c12-baseline-workup-silent-mi",
+      "case_id": "case-e32-longitudinal-t2dm-hhs",
+      "collection": "E32",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "management",
+      "source_group_id": "g-04bddbd3d1149919bddf",
+      "condition_name": "Type 2 diabetes baseline complication workup",
+      "condition_overview": "Because type 2 diabetes is insidious with years of compensated hyperinsulinemia, occult microvascular and macrovascular injury (including silent MI) may already be present at diagnosis.",
+      "tested_concept": "Baseline EKG, urine microalbumin, lipids, renal/liver panels, and foot/fundus/sensory exams are ordered at diagnosis of type 2 diabetes because insidious onset allows occult organ damage and silent MI",
+      "scenario": "A 40-year-old man with obesity (BMI 31 kg/m², waist 39 in, BP 135/80 mmHg) is referred for screening fasting glucose 112 mg/dL, 2-hour postprandial glucose 165 mg/dL, and HbA1c 6.2%. Lifestyle change briefly normalizes his labs, but 10 years later he regains weight and returns with nocturia, thirst, random glucose 295 mg/dL, HbA1c 9.8%, LDL 131 mg/dL, HDL 35 mg/dL, and triglycerides 256 mg/dL. At age 58, after missed visits, he collapses with a purulent left foot ulcer, BP 90/60 mmHg, HR 112/min, glucose 842 mg/dL, bicarbonate 23 mEq/L, serum ketones 2.3 mg/dL (normal <3.0), BUN 57 mg/dL, creatinine 2.4 mg/dL, and serum osmolality 340 mOsm/kg.",
+      "lead_in": "When this patient is first diagnosed with symptomatic type 2 diabetes at age 50, why are a baseline EKG and urine microalbumin test ordered immediately despite no chest pain or edema?",
+      "stem": "When this patient is first diagnosed with symptomatic type 2 diabetes at age 50, why are a baseline EKG and urine microalbumin test ordered immediately despite no chest pain or edema?",
+      "options": [
+        "Insidious type 2 onset allows silent MI and early glomerular injury before diagnosis",
+        "Routine urine dipstick detects microalbumin before serum glucose exceeds 180 mg/dL",
+        "Silent ischemia occurs only after proliferative diabetic retinopathy has developed",
+        "Baseline EKG is required to confirm metabolic syndrome before starting metformin"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Unlike abrupt-onset type 1 diabetes, type 2 diabetes progresses silently for years under compensatory hyperinsulinemia, so hidden vascular injury may already exist at diagnosis. Step 2. Autonomic neuropathy can blunt ischemic chest pain (producing silent MI with Q waves), and routine urine dipsticks miss microalbuminuria, so immediate baseline EKG, urine microalbumin, lipids, renal/liver panels, and foot/fundus/sensory exams are essential.",
+      "choice_rationales": [
+        "Type 2 diabetes is insidious like an iceberg, so occult silent MI and early glomerular microalbuminuria can already be present at diagnosis.",
+        "Routine protein dipsticks are negative at the microalbuminuria stage, which is why a specific microalbumin assay is required.",
+        "Silent myocardial infarction can precede diabetes diagnosis and does not wait for proliferative retinopathy.",
+        "Metabolic syndrome is diagnosed by waist, triglycerides, HDL, BP, and fasting glucose criteria, not an EKG."
+      ],
+      "citations": [
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 20
+        },
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 21
+        },
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 30
+        }
+      ]
+    },
+    {
+      "question_id": "q-e32-c12-acei-cough-switch-arb-statin",
+      "case_id": "case-e32-longitudinal-t2dm-hhs",
+      "collection": "E32",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "management",
+      "source_group_id": "g-c0534e7d0bf2ed998586",
+      "condition_name": "Renoprotective and cardioprotective therapy in diabetes",
+      "condition_overview": "ACE inhibitors and ARBs dilate the efferent glomerular arteriole to reduce intraglomerular pressure; switching from an ACE inhibitor to an ARB preserves renoprotection without bradykinin-mediated cough.",
+      "tested_concept": "ACE inhibitor-induced cough is managed by switching to an ARB (e.g., losartan) to maintain efferent arteriolar dilation and glomerular protection without raising bradykinin, alongside critical statin therapy",
+      "scenario": "A 40-year-old man with obesity (BMI 31 kg/m², waist 39 in, BP 135/80 mmHg) is referred for screening fasting glucose 112 mg/dL, 2-hour postprandial glucose 165 mg/dL, and HbA1c 6.2%. Lifestyle change briefly normalizes his labs, but 10 years later he regains weight and returns with nocturia, thirst, random glucose 295 mg/dL, HbA1c 9.8%, LDL 131 mg/dL, HDL 35 mg/dL, and triglycerides 256 mg/dL. At age 58, after missed visits, he collapses with a purulent left foot ulcer, BP 90/60 mmHg, HR 112/min, glucose 842 mg/dL, bicarbonate 23 mEq/L, serum ketones 2.3 mg/dL (normal <3.0), BUN 57 mg/dL, creatinine 2.4 mg/dL, and serum osmolality 340 mOsm/kg.",
+      "lead_in": "After starting ramipril for hypertension and renal protection at age 50, he develops a persistent dry cough. Which adjustment best preserves his glomerular protection?",
+      "stem": "After starting ramipril for hypertension and renal protection at age 50, he develops a persistent dry cough. Which adjustment best preserves his glomerular protection?",
+      "options": [
+        "Replace ramipril with gabapentin for autonomic symptom control",
+        "Switch ramipril to an ARB such as losartan",
+        "Stop renin-angiotensin blockade and monitor routine urine dipsticks",
+        "Substitute aspirin to lower intraglomerular filtration pressure"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. ACE inhibitors protect diabetic glomeruli by dilating the efferent arteriole and lowering intraglomerular pressure, but they also accumulate bradykinin and can cause a dry cough. Step 2. Switching to an angiotensin receptor blocker (ARB, such as losartan) maintains efferent arteriolar dilation and kidney protection without increasing bradykinin, while statins remain critical for accelerated atherogenesis.",
+      "choice_rationales": [
+        "Gabapentin relieves neuropathic burning pain symptomatically and provides neither blood pressure nor glomerular protection.",
+        "An ARB blocks angiotensin II receptors to preserve efferent arteriolar dilation and renoprotection without raising bradykinin.",
+        "Discontinuing renin-angiotensin blockade removes proven glomerular protection, and dipsticks miss early microalbuminuria.",
+        "Aspirin addresses platelet stickiness with bleeding trade-offs and does not dilate the efferent glomerular arteriole."
+      ],
+      "citations": [
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 26
+        },
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 27
+        }
+      ]
+    },
+    {
+      "question_id": "q-e32-c12-hhs-vs-dka-residual-insulin",
+      "case_id": "case-e32-longitudinal-t2dm-hhs",
+      "collection": "E32",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "diagnosis",
+      "source_group_id": "g-e86f1c3a8828447024f9",
+      "condition_name": "Hyperosmolar hyperglycemic state (HHS)",
+      "condition_overview": "HHS presents in type 2 diabetes with extreme hyperglycemia, hyperosmolality, dehydration/prerenal azotemia, and normal bicarbonate and ketones because residual endogenous insulin restrains lipolysis and ketogenesis.",
+      "tested_concept": "At age 58, normal bicarbonate (23 mEq/L) and normal ketones (2.3 mg/dL) with glucose 842 mg/dL and osmolality 340 mOsm/kg confirm HHS rather than DKA because residual insulin suppresses ketosis",
+      "scenario": "A 40-year-old man with obesity (BMI 31 kg/m², waist 39 in, BP 135/80 mmHg) is referred for screening fasting glucose 112 mg/dL, 2-hour postprandial glucose 165 mg/dL, and HbA1c 6.2%. Lifestyle change briefly normalizes his labs, but 10 years later he regains weight and returns with nocturia, thirst, random glucose 295 mg/dL, HbA1c 9.8%, LDL 131 mg/dL, HDL 35 mg/dL, and triglycerides 256 mg/dL. At age 58, after missed visits, he collapses with a purulent left foot ulcer, BP 90/60 mmHg, HR 112/min, glucose 842 mg/dL, bicarbonate 23 mEq/L, serum ketones 2.3 mg/dL (normal <3.0), BUN 57 mg/dL, creatinine 2.4 mg/dL, and serum osmolality 340 mOsm/kg.",
+      "lead_in": "During his collapse at age 58, which physiologic factor explains why his serum bicarbonate (23 mEq/L) and ketones (2.3 mg/dL) remain normal despite a glucose of 842 mg/dL?",
+      "stem": "During his collapse at age 58, which physiologic factor explains why his serum bicarbonate (23 mEq/L) and ketones (2.3 mg/dL) remain normal despite a glucose of 842 mg/dL?",
+      "options": [
+        "Foot infection consumes circulating beta-hydroxybutyrate rapidly",
+        "Prerenal azotemia prevents hepatic beta-oxidation of fatty acids",
+        "Residual endogenous insulin suppresses lipolysis and ketogenesis",
+        "Serum osmolality above 320 mOsm/kg buffers metabolic acidemia"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Glucose 842 mg/dL, serum osmolality 340 mOsm/kg, hypovolemia with BUN/creatinine ratio ~24:1 (prerenal azotemia), normal bicarbonate (23 mEq/L), and normal ketones (2.3 mg/dL) define hyperosmolar hyperglycemic state (HHS) rather than diabetic ketoacidosis. Step 2. In type 2 diabetes, enough residual endogenous insulin remains to inhibit uncontrolled fatty-acid mobilization and ketone body synthesis, even though it cannot control severe stress-induced hyperglycemia triggered by his foot osteomyelitis.",
+      "choice_rationales": [
+        "Infection precipitates hyperglycemic crisis via counter-regulatory hormones rather than consuming serum ketones.",
+        "Prerenal azotemia reflects hypovolemia from osmotic diuresis and does not block hepatic ketogenesis.",
+        "Residual endogenous insulin is sufficient to hold back adipose lipolysis and hepatic ketogenesis, preventing ketoacidosis.",
+        "Hyperosmolality reflects severe free-water deficit and hyperglycemia and has no acid-base buffering capacity."
+      ],
+      "citations": [
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 32
+        },
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 33
+        },
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 34
+        }
+      ]
+    },
+    {
+      "question_id": "q-e34-c13-diagnosis-no-stalk-deviation",
+      "case_id": "case-e34-prolactinoma-mystery",
+      "collection": "E34",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "diagnosis",
+      "source_group_id": "g-405193e04012f420b590",
+      "condition_name": "Prolactin-secreting pituitary microadenoma",
+      "condition_overview": "A 0.6 cm pituitary mass without stalk deviation in a medication-free patient with negative hCG and normal TSH/testosterone/IGF-1 establishes a prolactin-secreting microadenoma.",
+      "tested_concept": "Absence of pituitary stalk compression/deviation on MRI rules out stalk-effect loss of hypothalamic dopamine delivery, supporting autonomous secretion by a prolactin-secreting microadenoma",
+      "scenario": "A 29-year-old woman presents with 2 years of inability to conceive despite unprotected intercourse, irregular heavy anovulatory cycles, and 1 month of bilateral whitish nipple discharge. She takes no medications and has intact visual fields by confrontation. Labs show serum prolactin 95 μg/L (normal 2–29), negative hCG, and normal TSH, testosterone, and IGF-1. Pituitary MRI demonstrates a 0.6 cm hypoenhancing pituitary mass with no compression or deviation of the pituitary stalk.",
+      "lead_in": "Why does the MRI finding of no pituitary stalk compression or deviation help establish a prolactin-secreting microadenoma over a non-functioning adenoma?",
+      "stem": "Why does the MRI finding of no pituitary stalk compression or deviation help establish a prolactin-secreting microadenoma over a non-functioning adenoma?",
+      "options": [
+        "It proves the mass is a suprasellar craniopharyngioma sparing the sella",
+        "It confirms that hypothalamic TRH secretion is suppressed by cortisol",
+        "It rules out autosomal dominant MEN-1 syndrome in the patient's family",
+        "It excludes stalk-effect interruption of hypothalamic dopamine delivery"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. A non-functioning pituitary mass raises prolactin indirectly via the stalk effect by compressing the infundibulum and blocking tonic hypothalamic dopamine transport to normal lactotrophs. Step 2. Because this 0.6 cm mass causes no stalk deviation, she takes no dopamine antagonists, hCG is negative, and TSH/testosterone/IGF-1 are normal, the elevated prolactin (95 μg/L) is autonomously secreted by a prolactin-secreting microadenoma.",
+      "choice_rationales": [
+        "The lesion is a 0.6 cm intrasellar hypoenhancing microadenoma, not a suprasellar craniopharyngioma.",
+        "TRH-driven hyperprolactinemia from primary hypothyroidism is excluded by her normal TSH rather than stalk position.",
+        "Stalk anatomy on MRI does not exclude hereditary MEN-1, which is assessed by family history and endocrine components.",
+        "Without stalk compression or deviation, hypothalamic dopamine transport remains intact, pointing to autonomous prolactin secretion."
+      ],
+      "citations": [
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "question_id": "q-e34-c13-men1-familial-components",
+      "case_id": "case-e34-prolactinoma-mystery",
+      "collection": "E34",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "diagnosis",
+      "source_group_id": "g-bfa0f7e1b3fb6cc9de1a",
+      "condition_name": "Multiple endocrine neoplasia type 1 (MEN-1)",
+      "condition_overview": "MEN-1 is an autosomal dominant MEN1 loss-of-function syndrome presenting with primary hyperparathyroidism (90%, multigland/recurrent stones), enteropancreatic NETs (30–40%, e.g., gastrinoma), and pituitary adenomas (30–40%), plus cutaneous angiofibromas, collagenomas, and lipomas.",
+      "tested_concept": "Familial prolactinoma suggests autosomal dominant MEN-1, whose highest-penetrance component (90%) is early-onset multigland primary hyperparathyroidism with recurrent kidney stones",
+      "scenario": "A 29-year-old woman presents with 2 years of inability to conceive despite unprotected intercourse, irregular heavy anovulatory cycles, and 1 month of bilateral whitish nipple discharge. She takes no medications and has intact visual fields by confrontation. Labs show serum prolactin 95 μg/L (normal 2–29), negative hCG, and normal TSH, testosterone, and IGF-1. Pituitary MRI demonstrates a 0.6 cm hypoenhancing pituitary mass with no compression or deviation of the pituitary stalk.",
+      "lead_in": "If her brother and father also had pituitary adenomas and recurrent kidney stones, which associated endocrine feature has the highest penetrance in the suspected hereditary syndrome?",
+      "stem": "If her brother and father also had pituitary adenomas and recurrent kidney stones, which associated endocrine feature has the highest penetrance in the suspected hereditary syndrome?",
+      "options": [
+        "Multigland primary hyperparathyroidism",
+        "Medullary thyroid carcinoma",
+        "Bilateral adrenal pheochromocytoma",
+        "Enteropancreatic carcinoid syndrome"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Familial prolactinomas raise suspicion for autosomal dominant MEN-1 (loss-of-function MEN1 mutation), clinically diagnosed by at least two of the three main endocrine components plus at least one in a relative. Step 2. Primary hyperparathyroidism has the highest penetrance (~90%), starts earlier than sporadic disease, typically involves multiple adenomas or four-gland hyperplasia, and frequently presents with recurrent nephrolithiasis; enteropancreatic NETs (e.g., gastrinoma) and pituitary adenomas each occur in 30–40%.",
+      "choice_rationales": [
+        "Primary hyperparathyroidism occurs in ~90% of MEN-1 patients, typically as multigland hyperplasia or multiple adenomas with kidney stones.",
+        "Medullary thyroid carcinoma is a hallmark of RET-associated MEN-2A and MEN-2B rather than MEN-1.",
+        "Pheochromocytoma is characteristic of MEN-2 rather than MEN-1 (which features non-medullary adrenal adenomas in ~40%).",
+        "Carcinoid tumors occur in under 10% of MEN-1 cases, far below the 90% penetrance of primary hyperparathyroidism."
+      ],
+      "citations": [
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 11
+        },
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "question_id": "q-e34-c13-cabergoline-shrinkage-mri",
+      "case_id": "case-e34-prolactinoma-mystery",
+      "collection": "E34",
+      "exam_block": "postquiz",
+      "category": "Imaging",
+      "source_origin": "lecture",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "management",
+      "condition_name": "Medical treatment of prolactinoma",
+      "condition_overview": "Dopamine agonists (cabergoline or bromocriptine) are first-line therapy for prolactinomas because they both inhibit prolactin secretion and shrink tumor volume dramatically.",
+      "tested_concept": "Serial post-gadolinium MRIs (A baseline, B 2 months, C 12 months) show dramatic macroprolactinoma shrinkage in response to first-line dopamine agonist therapy (cabergoline)",
+      "scenario": "A 29-year-old woman presents with 2 years of inability to conceive despite unprotected intercourse, irregular heavy anovulatory cycles, and 1 month of bilateral whitish nipple discharge. She takes no medications and has intact visual fields by confrontation. Labs show serum prolactin 95 μg/L (normal 2–29), negative hCG, and normal TSH, testosterone, and IGF-1. Pituitary MRI demonstrates a 0.6 cm hypoenhancing pituitary mass with no compression or deviation of the pituitary stalk.",
+      "lead_in": "The serial coronal MRIs (A baseline, B at 2 months, C at 12 months) illustrate the typical response of a large lactotroph adenoma to first-line medical therapy. Which drug class produces both prolactin normalization and this marked tumor shrinkage?",
+      "stem": "The serial coronal MRIs (A baseline, B at 2 months, C at 12 months) illustrate the typical response of a large lactotroph adenoma to first-line medical therapy. Which drug class produces both prolactin normalization and this marked tumor shrinkage?",
+      "options": [
+        "Somatostatin receptor analogs such as octreotide",
+        "Dopamine D₂ receptor agonists such as cabergoline",
+        "Combination estrogen-progestin oral contraceptives",
+        "Growth hormone receptor antagonists such as pegvisomant"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. The serial MRIs demonstrate profound shrinkage of an enormous sellar mass over 2 and 12 months of medical therapy alone. Step 2. Dopamine agonists (cabergoline or bromocriptine) are first-line therapy for both micro- and macroprolactinomas because activating lactotroph D₂ receptors directly inhibits prolactin synthesis/release and induces tumor shrinkage, reserving surgery for the small minority refractory to medical therapy.",
+      "choice_rationales": [
+        "Octreotide is used for GH-secreting adenomas (acromegaly) rather than first-line prolactinoma shrinkage.",
+        "Cabergoline and bromocriptine directly mimic hypothalamic dopamine to normalize prolactin and markedly shrink lactotroph adenomas.",
+        "Combination OCPs regulate menses in microprolactinoma patients not seeking pregnancy but do not shrink macroprolactinomas.",
+        "Pegvisomant blocks peripheral GH receptors in acromegaly and does not shrink pituitary tumors or lower prolactin."
+      ],
+      "citations": [
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 26
+        },
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 27
+        }
+      ],
+      "visual_kind": "image",
+      "source_id": "s-53cad7dec747a58ae7c6",
+      "source_group_id": "g-53cad7dec747a58ae7c6",
+      "variant_id": "v-53cad7dec747a58a",
+      "image": "assets/display/e34-53cad7dec747a58a.webp",
+      "zoom_image": "assets/zoom/e34-53cad7dec747a58a.webp",
+      "original_image": "assets/originals/53cad7dec747a58a.png",
+      "slide_image": "assets/display/slide-2c530faed3d4806a.webp",
+      "original_filename": "Lactotroph Macroadenoma Shrinkage with Cabergoline - Radiograph.png",
+      "visual_target": "Three serial coronal post-gadolinium brain MRIs (Panels A, B, C) showing progressive shrinkage of a large sellar mass (yellow arrow).",
+      "visual_clues": "Panel A shows a massive sellar/suprasellar tumor (arrow) that shrinks markedly in Panel B and nearly resolves by Panel C."
+    },
+    {
+      "question_id": "q-e34-c13-pregnancy-stop-da-monitor-symptoms",
+      "case_id": "case-e34-prolactinoma-mystery",
+      "collection": "E34",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "management",
+      "source_group_id": "g-c69b01eab7f04e302f59",
+      "condition_name": "Prolactinoma management in pregnancy",
+      "condition_overview": "Normal ovulation resumes on dopamine agonists; once pregnancy is confirmed, cabergoline or bromocriptine is stopped and tumor enlargement is monitored by visual/headache symptoms rather than serum prolactin.",
+      "tested_concept": "Stop dopamine agonists once pregnancy is confirmed due to unestablished fetal safety, and monitor for pregnancy-associated lactotroph enlargement using visual fields and headaches rather than serum prolactin",
+      "scenario": "A 29-year-old woman presents with 2 years of inability to conceive despite unprotected intercourse, irregular heavy anovulatory cycles, and 1 month of bilateral whitish nipple discharge. She takes no medications and has intact visual fields by confrontation. Labs show serum prolactin 95 μg/L (normal 2–29), negative hCG, and normal TSH, testosterone, and IGF-1. Pituitary MRI demonstrates a 0.6 cm hypoenhancing pituitary mass with no compression or deviation of the pituitary stalk.",
+      "lead_in": "After starting cabergoline, her menses normalize and she has a positive pregnancy test 4 months later. What is the most appropriate next step in managing her microprolactinoma during pregnancy?",
+      "stem": "After starting cabergoline, her menses normalize and she has a positive pregnancy test 4 months later. What is the most appropriate next step in managing her microprolactinoma during pregnancy?",
+      "options": [
+        "Switch immediately to combination oral contraceptives until delivery",
+        "Continue cabergoline and check monthly serum prolactin to track size",
+        "Stop cabergoline and monitor for headaches or visual field changes",
+        "Perform urgent transsphenoidal resection during the first trimester"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Because safety of continued dopamine agonist exposure in pregnancy is not established (potential teratogenic risk), cabergoline or bromocriptine should be discontinued once pregnancy is confirmed. Step 2. Physiologic lactotroph hyperplasia raises serum prolactin markedly in normal pregnancy, making prolactin levels unhelpful for tracking tumor growth; instead, patients are monitored clinically for compressive neurologic symptoms (headaches, bitemporal hemianopsia), resuming medical therapy only rarely if symptomatic enlargement occurs.",
+      "choice_rationales": [
+        "Combination oral contraceptives are contraindicated in pregnancy and are used only when a woman with a microprolactinoma does not wish to conceive.",
+        "Serum prolactin rises physiologically during pregnancy and cannot distinguish normal lactotroph hyperplasia from tumor growth.",
+        "Discontinuing cabergoline protects the fetus while clinical surveillance for headaches and visual field deficits detects clinically significant tumor enlargement.",
+        "Transsphenoidal surgery is unnecessary for an uncomplicated microprolactinoma responding to medical therapy."
+      ],
+      "citations": [
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 28
+        }
+      ]
+    },
+    {
+      "question_id": "q-e34-c14-gigantism-igf1-arthropathy",
+      "case_id": "case-e34-pituitary-gigantism",
+      "collection": "E34",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "diagnosis",
+      "source_group_id": "g-760e3a0aaa8a76ccee50",
+      "condition_name": "Pituitary gigantism (GH-secreting macroadenoma)",
+      "condition_overview": "GH excess before epiphyseal plate fusion causes gigantism mediated by IGF-1, with systemic complications including acromegalic cardiomyopathy, obstructive sleep apnea, and arthropathy that often persists despite treatment.",
+      "tested_concept": "GH-secreting macroadenoma before epiphyseal closure produces gigantism mediated by IGF-1, accompanied by cardiomyopathy, obstructive sleep apnea, and often treatment-refractory arthropathy",
+      "scenario": "A 17-year-old girl presents with 6 years of progressive excessive height gain (now 7 ft 3 in, weight 95 kg, BMI 19.63 kg/m²), rapidly tightening shoes, large hands and feet, hyperhidrosis, mild headache, and progressive blurred vision. Physical exam reveals frontal bossing, a prominent jaw, macroglossia, gaps between teeth, and bitemporal hemianopsia. Review of systems is negative for menstrual irregularities, heat or cold intolerance, galactorrhea, and vomiting. MRI shows a pituitary macroadenoma compressing the optic chiasm.",
+      "lead_in": "Which pairing correctly identifies the primary downstream hormone mediating her skeletal overgrowth and a chronic systemic complication that often fails to resolve fully even after treatment?",
+      "stem": "Which pairing correctly identifies the primary downstream hormone mediating her skeletal overgrowth and a chronic systemic complication that often fails to resolve fully even after treatment?",
+      "options": [
+        "TSH and obstructive sleep apnea",
+        "Prolactin and osteoblastic bone sclerosis",
+        "ACTH and reversible hyperhidrosis",
+        "IGF-1 and degenerative arthropathy"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Because growth hormone excess began at age 11 before epiphyseal growth plate fusion, she developed pituitary gigantism (7 ft 3 in) alongside acromegalic facial/acral changes, mediated primarily by hepatic IGF-1. Step 2. Systemic complications of GH excess include acromegalic cardiomyopathy, obstructive sleep apnea (pharyngeal soft-tissue hypertrophy), and severe arthropathy—which the lecturer highlighted as one of the worst symptoms because it tends not to respond fully even after GH normalization.",
+      "choice_rationales": [
+        "TSH excess does not cause 7 ft 3 in stature, macroglossia, or frontal bossing.",
+        "Prolactin causes hypogonadism and bone loss rather than tall stature or osteosclerosis.",
+        "ACTH excess causes Cushing syndrome with growth arrest in children rather than gigantism.",
+        "IGF-1 mediates GH-driven linear and acral growth, and GH-excess arthropathy frequently fails to fully resolve after biochemical cure."
+      ],
+      "citations": [
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 30
+        },
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 32
+        }
+      ]
+    },
+    {
+      "question_id": "q-e34-c14-pertinent-negatives-axes",
+      "case_id": "case-e34-pituitary-gigantism",
+      "collection": "E34",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "interpretation",
+      "source_group_id": "g-62e2851dda153b007930",
+      "condition_name": "Pituitary macroadenoma pertinent negatives",
+      "condition_overview": "Absence of menstrual irregularities, thermal intolerance, galactorrhea, and vomiting argues against central hypogonadism, central hypothyroidism, stalk-effect hyperprolactinemia, and central adrenal insufficiency.",
+      "tested_concept": "Negative ROS for menstrual irregularities, heat/cold intolerance, galactorrhea, and vomiting argues against central hypogonadism, central hypothyroidism, hyperprolactinemia, and central adrenal insufficiency",
+      "scenario": "A 17-year-old girl presents with 6 years of progressive excessive height gain (now 7 ft 3 in, weight 95 kg, BMI 19.63 kg/m²), rapidly tightening shoes, large hands and feet, hyperhidrosis, mild headache, and progressive blurred vision. Physical exam reveals frontal bossing, a prominent jaw, macroglossia, gaps between teeth, and bitemporal hemianopsia. Review of systems is negative for menstrual irregularities, heat or cold intolerance, galactorrhea, and vomiting. MRI shows a pituitary macroadenoma compressing the optic chiasm.",
+      "lead_in": "Her review of systems specifically notes no menstrual irregularities, no heat or cold intolerance, no galactorrhea, and no vomiting. What do these pertinent negatives collectively argue against?",
+      "stem": "Her review of systems specifically notes no menstrual irregularities, no heat or cold intolerance, no galactorrhea, and no vomiting. What do these pertinent negatives collectively argue against?",
+      "options": [
+        "Anterior pituitary insufficiencies and stalk-effect hyperprolactinemia",
+        "Optic chiasm compression and suprasellar extension of the tumor",
+        "Hepatic IGF-1 overproduction and open epiphyseal growth plates",
+        "Pharyngeal soft-tissue hypertrophy causing obstructive sleep apnea"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Large pituitary macroadenomas frequently compress normal anterior pituitary cells and the stalk, impairing gonadotropes, thyrotropes, and corticotropes while raising prolactin. Step 2. Regular menses argue against central hypogonadism (surprisingly preserved here), absent thermal intolerance argues against central hypothyroidism, absent galactorrhea argues against hyperprolactinemia, and absent vomiting/nausea argues against central adrenal insufficiency.",
+      "choice_rationales": [
+        "Each negative symptom directly argues against loss of an anterior pituitary axis (gonadal, thyroid, adrenal) or stalk-effect hyperprolactinemia.",
+        "She already has bitemporal hemianopsia and MRI chiasmal compression, so suprasellar extension is clearly present.",
+        "Her 7 ft 3 in height and acral enlargement confirm high IGF-1 activity before epiphyseal closure.",
+        "Sleep apnea is not excluded by the absence of galactorrhea, vomiting, or menstrual irregularity."
+      ],
+      "citations": [
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 33
+        }
+      ]
+    },
+    {
+      "question_id": "q-e34-c14-gh-excess-type2-diabetes",
+      "case_id": "case-e34-pituitary-gigantism",
+      "collection": "E34",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "diagnosis",
+      "source_group_id": "g-768b6cb07420e8ba9008",
+      "condition_name": "GH-excess-associated diabetes mellitus",
+      "condition_overview": "Growth hormone is a potent counter-regulatory hormone that induces insulin resistance, causing type 2 diabetes mellitus in up to 40% of patients with untreated GH excess.",
+      "tested_concept": "Polyuria, polydipsia, and polyphagia in a patient with a GH-secreting macroadenoma indicate secondary type 2 diabetes mellitus from GH-induced insulin resistance (seen in up to 40% of untreated cases)",
+      "scenario": "A 17-year-old girl presents with 6 years of progressive excessive height gain (now 7 ft 3 in, weight 95 kg, BMI 19.63 kg/m²), rapidly tightening shoes, large hands and feet, hyperhidrosis, mild headache, and progressive blurred vision. Physical exam reveals frontal bossing, a prominent jaw, macroglossia, gaps between teeth, and bitemporal hemianopsia. Review of systems is negative for menstrual irregularities, heat or cold intolerance, galactorrhea, and vomiting. MRI shows a pituitary macroadenoma compressing the optic chiasm.",
+      "lead_in": "If she also developed progressive polyuria, polydipsia, and polyphagia over the past 6 months, what is the most likely associated endocrine diagnosis and its underlying mechanism?",
+      "stem": "If she also developed progressive polyuria, polydipsia, and polyphagia over the past 6 months, what is the most likely associated endocrine diagnosis and its underlying mechanism?",
+      "options": [
+        "Central diabetes insipidus from anterior pituitary stalk compression",
+        "Type 2 diabetes mellitus from GH-induced insulin resistance",
+        "Type 1 diabetes mellitus from IGF-1-mediated beta-cell apoptosis",
+        "Primary hyperparathyroidism from concurrent MEN-1 parathyroid hyperplasia"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Polyuria, polydipsia, and polyphagia (increased appetite) represent the classic triad of diabetes mellitus rather than pure water diuresis. Step 2. Growth hormone antagonizes insulin action and drives insulin resistance, leading to type 2 diabetes mellitus in up to 40% of patients with untreated GH excess.",
+      "choice_rationales": [
+        "Central diabetes insipidus causes polyuria and polydipsia without polyphagia, and is rare in anterior pituitary macroadenomas.",
+        "GH-induced insulin resistance causes type 2 diabetes mellitus (polyuria, polydipsia, polyphagia) in up to 40% of untreated GH-excess patients.",
+        "GH excess causes insulin resistance (type 2 diabetes) rather than autoimmune or IGF-1-mediated beta-cell destruction.",
+        "Hypercalcemia can cause polyuria and polydipsia but typically causes anorexia and constipation rather than increased appetite."
+      ],
+      "citations": [
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 34
+        },
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 35
+        }
+      ]
+    },
+    {
+      "question_id": "q-e35-c15-anion-gap-dka-precipitant",
+      "case_id": "case-e35-pediatric-dka",
+      "collection": "E35",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "interpretation",
+      "source_group_id": "g-3c4eeb1ca10d2c2807f2",
+      "condition_name": "Diabetic ketoacidosis (DKA)",
+      "condition_overview": "DKA combines hyperglycemia, ketonemia/ketonuria, and high anion gap metabolic acidosis (Na⁺ − [Cl⁻ + HCO₃⁻] = 27 mEq/L here) with hypovolemic prerenal azotemia.",
+      "tested_concept": "Admission labs show anion gap 27 mEq/L (132 − [96 + 9]), BUN/Cr ~21 prerenal azotemia from osmotic diuresis, and require searching for an acute precipitating infection",
+      "scenario": "A 9-year-old boy with no significant medical history presents with 1 day of diffuse abdominal pain, nausea, and two episodes of vomiting following weeks of polyuria, polydipsia, polyphagia, and weight loss. He is alert and afebrile with mildly low BP, HR 116/min, RR 24/min, and dry mucous membranes. Labs: glucose 415 mg/dL, Na⁺ 132 mEq/L, K⁺ 4.2 mEq/L, Cl⁻ 96 mEq/L, HCO₃⁻ 9 mEq/L, venous pH 7.2, β-hydroxybutyrate 5 mmol/L, BUN 25 mg/dL, creatinine 1.2 mg/dL, and positive urine glucose and ketones.",
+      "lead_in": "What is this patient's calculated serum anion gap, and what underlying process drives his BUN-to-creatinine ratio of ~21?",
+      "stem": "What is this patient's calculated serum anion gap, and what underlying process drives his BUN-to-creatinine ratio of ~21?",
+      "options": [
+        "36 mEq/L; hyperosmolar SIADH with free-water retention",
+        "15 mEq/L; acute tubular necrosis from direct ketone toxicity",
+        "27 mEq/L; prerenal azotemia from glycosuric osmotic diuresis",
+        "21 mEq/L; diabetic nephropathy with early microalbuminuria"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Anion gap = Na⁺ − (Cl⁻ + HCO₃⁻) = 132 − (96 + 9) = 27 mEq/L, confirming high anion gap metabolic acidosis from β-hydroxybutyrate and acetoacetate accumulation. Step 2. Blood glucose exceeding the ~180 mg/dL renal threshold causes glycosuria and osmotic diuresis, leading to hypovolemia (low BP, tachycardia, dry membranes) and prerenal azotemia (BUN/creatinine ratio ~21); clinicians must also search for a precipitating infection such as a UTI.",
+      "choice_rationales": [
+        "36 mEq/L omits bicarbonate from the subtraction, and DKA causes profound volume depletion rather than SIADH.",
+        "15 mEq/L miscalculates the anion gap, and a BUN/Cr ratio above 20 with dry membranes indicates prerenal hypovolemia rather than ATN.",
+        "132 − (96 + 9) equals 27 mEq/L, and glycosuric osmotic diuresis causes hypovolemia and prerenal azotemia.",
+        "21 is the BUN/creatinine ratio rather than the anion gap, and chronic diabetic nephropathy does not develop at new-onset type 1 presentation."
+      ],
+      "citations": [
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 3
+        },
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "question_id": "q-e35-c15-fluids-first-potassium-no-bolus",
+      "case_id": "case-e35-pediatric-dka",
+      "collection": "E35",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "management",
+      "source_group_id": "g-f43d96f6819c495d0f0d",
+      "condition_name": "Pediatric DKA acute treatment sequence",
+      "condition_overview": "Pediatric DKA treatment begins with aggressive IV fluids for at least 1 hour and electrolyte/K⁺ assessment before starting continuous IV regular insulin with NO bolus in children.",
+      "tested_concept": "Start IV fluids first (≥1 hour), verify K⁺ is not severely low because insulin drives K⁺ into cells via Na⁺/H⁺ exchange risking arrhythmias, and infuse IV regular insulin without a bolus in children",
+      "scenario": "A 9-year-old boy with no significant medical history presents with 1 day of diffuse abdominal pain, nausea, and two episodes of vomiting following weeks of polyuria, polydipsia, polyphagia, and weight loss. He is alert and afebrile with mildly low BP, HR 116/min, RR 24/min, and dry mucous membranes. Labs: glucose 415 mg/dL, Na⁺ 132 mEq/L, K⁺ 4.2 mEq/L, Cl⁻ 96 mEq/L, HCO₃⁻ 9 mEq/L, venous pH 7.2, β-hydroxybutyrate 5 mmol/L, BUN 25 mg/dL, creatinine 1.2 mg/dL, and positive urine glucose and ketones.",
+      "lead_in": "Which initial treatment sequence and electrolyte precaution is most appropriate for this 9-year-old boy?",
+      "stem": "Which initial treatment sequence and electrolyte precaution is most appropriate for this 9-year-old boy?",
+      "options": [
+        "IV sodium bicarbonate first, followed by an oral sulfonylurea once alert",
+        "Immediate IV regular insulin bolus, then oral hydration once nausea resolves",
+        "Subcutaneous glargine immediately, holding K⁺ until serum level drops below 2.5",
+        "IV fluids ≥1 hour, check/replace K⁺, then IV regular insulin without bolus"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Aggressive IV fluid resuscitation is always the first priority in DKA, followed by measuring and aggressively replacing electrolytes (especially K⁺ and phosphate) after confirming K⁺ is not severely low. Step 2. Continuous IV regular insulin begins after at least 1 hour of fluids with NO insulin bolus in children; because insulin shifts K⁺ into cells (via Na⁺/H⁺ exchange), failing to replace K⁺ even when admission K⁺ looks normal (4.2 mEq/L) risks life-threatening hypokalemia and arrhythmias.",
+      "choice_rationales": [
+        "Sulfonylureas fail in type 1 diabetes because autoimmune destruction leaves too few beta cells to secrete insulin.",
+        "Insulin boluses are avoided in children, and insulin must not precede initial fluid resuscitation and K⁺ evaluation.",
+        "Subcutaneous insulin absorbs erratically in hypovolemia (depot hazard), and waiting until K⁺ <2.5 risks fatal cardiac arrhythmias.",
+        "Starting IV fluids for ≥1 hour, replacing K⁺ proactively, and avoiding an insulin bolus in children follows the taught 4-part pediatric DKA protocol."
+      ],
+      "citations": [
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 3
+        },
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 4
+        },
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "question_id": "q-e35-c15-transition-criteria-pump-dka",
+      "case_id": "case-e35-pediatric-dka",
+      "collection": "E35",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "management",
+      "source_group_id": "g-40251ed7f50599c61329",
+      "condition_name": "DKA transition to subcutaneous insulin and pump safety",
+      "condition_overview": "Transition from IV regular insulin to subcutaneous basal-bolus therapy occurs when the child is alert with pH >7.3, HCO₃⁻ >18 mEq/L, and β-hydroxybutyrate <10 mg/dL; insulin pumps use only rapid-acting insulin so pump failure triggers rapid DKA.",
+      "tested_concept": "DKA resolution criteria for switching to SC insulin (alert, pH >7.3, HCO₃⁻ >18 mEq/L, β-hydroxybutyrate <10 mg/dL) and why insulin pump failure causes rapid DKA (no long-acting basal depot on board)",
+      "scenario": "A 9-year-old boy with no significant medical history presents with 1 day of diffuse abdominal pain, nausea, and two episodes of vomiting following weeks of polyuria, polydipsia, polyphagia, and weight loss. He is alert and afebrile with mildly low BP, HR 116/min, RR 24/min, and dry mucous membranes. Labs: glucose 415 mg/dL, Na⁺ 132 mEq/L, K⁺ 4.2 mEq/L, Cl⁻ 96 mEq/L, HCO₃⁻ 9 mEq/L, venous pH 7.2, β-hydroxybutyrate 5 mmol/L, BUN 25 mg/dL, creatinine 1.2 mg/dL, and positive urine glucose and ketones.",
+      "lead_in": "Once he is alert with pH >7.3, HCO₃⁻ >18 mEq/L, and β-hydroxybutyrate <10 mg/dL, his parents ask about an insulin pump for home therapy. Why can pump failure precipitate DKA much faster than basal-bolus injections?",
+      "stem": "Once he is alert with pH >7.3, HCO₃⁻ >18 mEq/L, and β-hydroxybutyrate <10 mg/dL, his parents ask about an insulin pump for home therapy. Why can pump failure precipitate DKA much faster than basal-bolus injections?",
+      "options": [
+        "Pumps deliver only rapid-acting insulin with no long-acting basal depot",
+        "Pumps infuse regular insulin intravenously and deplete hepatic glycogen",
+        "Pump tubing converts rapid-acting monomers into inactive proinsulin",
+        "Pump users lose counter-regulatory glucagon protection during sleep"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Switching from IV regular insulin to subcutaneous therapy is safe once the patient is alert with pH >7.3, serum bicarbonate >18 mEq/L, and β-hydroxybutyrate <10 mg/dL. Step 2. An insulin pump delivers continuous micro-doses of rapid-acting insulin (3–5 hour duration) rather than a once-daily long-acting basal analog; if the infusion set kinks or the pump fails, insulin levels fall to zero within hours with no basal depot on board, rapidly triggering lipolysis and DKA.",
+      "choice_rationales": [
+        "Because pumps use only rapid-acting insulin without a long-acting basal depot, interruption quickly produces absolute insulin lack and DKA.",
+        "Outpatient insulin pumps deliver subcutaneous rapid-acting insulin, not intravenous regular insulin.",
+        "Insulin analogs do not revert to proinsulin in pump tubing; delivery interruption is the mechanism of rapid DKA.",
+        "Pump therapy does not ablate alpha-cell glucagon secretion; rapid loss of circulating insulin drives DKA."
+      ],
+      "citations": [
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "question_id": "q-e35-c16-insulin-curves-basal-bolus",
+      "case_id": "case-e35-t1dm-basal-bolus",
+      "collection": "E35",
+      "exam_block": "postquiz",
+      "category": "Diagrams/Graphs/Tables",
+      "source_origin": "lecture",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "management",
+      "condition_name": "Basal-bolus analog insulin therapy",
+      "condition_overview": "Pairing a peakless long-acting basal analog (glargine or degludec) with a rapid-acting mealtime analog (lispro, aspart, or glulisine) mimics physiologic 24-hour secretion more safely than obsolete 70/30 mixtures.",
+      "tested_concept": "Curve A (rapid-acting: onset 5–15 min, peak 1 h, duration 3–5 h) paired with peakless Basal Curves D (glargine/degludec, >24 h) provides flexible basal-bolus control superior to NPH/regular mixtures",
+      "scenario": "A 25-year-old woman with childhood-onset type 1 diabetes weighing 64 kg (normal BMI, no complications, intact hypoglycemia awareness) has been using older over-the-counter insulin regimens. She now has insurance covering injectable insulin analogs (no pump or CGM) and wants tighter glycemic control. She eats three structured meals daily, each containing 60 g of carbohydrate, and uses an insulin-to-carbohydrate ratio of 1 unit per 15 g of carbohydrate.",
+      "lead_in": "Based on the insulin time-action curves shown, which combination best mimics physiologic 24-hour insulin secretion while allowing her to inject mealtime doses immediately before eating?",
+      "stem": "Based on the insulin time-action curves shown, which combination best mimics physiologic 24-hour insulin secretion while allowing her to inject mealtime doses immediately before eating?",
+      "options": [
+        "Curve B once daily at bedtime plus Curve C before lunch only",
+        "Curve A for meals plus peakless Basal Curves (D) once daily",
+        "Curve C twice daily mixed with Curve B in a fixed 70/30 ratio",
+        "Curve A every 8 hours alone without any basal insulin coverage"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Curve A represents rapid-acting analogs (lispro, aspart, glulisine; onset 5–15 min, peak ~1 h, duration 3–5 h) that dissociate rapidly into monomers and can be injected right before meals, avoiding hypoglycemia if a meal is delayed. Step 2. Pairing Curve A with a peakless long-acting analog from Basal Curves (D) (glargine or degludec, duration >24 h) replicates physiologic basal-plus-meal secretion far more safely than obsolete fixed 70/30 NPH (Curve C) and regular (Curve B) mixtures.",
+      "choice_rationales": [
+        "Curve B (regular) peaks at 2–3 hours and lasts 5–10 hours, making bedtime dosing risky for nocturnal hypoglycemia.",
+        "Rapid-acting Curve A at meals plus peakless long-acting Basal Curves (D) mimics normal 24-hour secretion with minimal hypoglycemia.",
+        "Fixed 70/30 NPH/regular mixtures are inflexible, peak unpredictably, and are considered obsolete for intensive type 1 therapy.",
+        "Rapid-acting insulin wears off in 3–5 hours, leaving prolonged gaps without basal insulin that risk DKA."
+      ],
+      "citations": [
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 9
+        }
+      ],
+      "visual_kind": "image",
+      "source_id": "s-528f72ba630eb75dcd51",
+      "source_group_id": "g-528f72ba630eb75dcd51",
+      "variant_id": "v-f1536a037d8c4aa0",
+      "image": "assets/display/e35-f1536a037d8c4aa0.webp",
+      "zoom_image": "assets/zoom/e35-f1536a037d8c4aa0.webp",
+      "original_image": "assets/originals/528f72ba630eb75d.png",
+      "slide_image": "assets/display/slide-746384c9d4f97706.webp",
+      "original_filename": "Insulin Preparation Time-Action Curves - Diagram.png",
+      "visual_target": "Time-action curves of insulin preparations plotting glucose infusion rate vs time (h) for Curve A (peak 1 h), Curve B (peak 3 h), Curve C (peak 4–6 h), and flat Basal Curves (D) lasting >24 h.",
+      "visual_clues": "Curve A peaks sharply near 1 h and ends by 5 h; Curve B peaks near 3 h; Curve C peaks near 4–6 h; Basal Curves (D) stay flat past 24 h."
+    },
+    {
+      "question_id": "q-e35-c16-carb-ratio-fasting-vs-postprandial",
+      "case_id": "case-e35-t1dm-basal-bolus",
+      "collection": "E35",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "management",
+      "source_group_id": "g-abeb0f435535c54f6d54",
+      "condition_name": "Carbohydrate counting and insulin titration",
+      "condition_overview": "Mealtime rapid-acting dose equals meal carbohydrates divided by the insulin-to-carb ratio (60 g / 15 = 4 units/meal, 12 units/day); fasting glucose guides basal dosing while 1–2 h postprandial glucose guides mealtime dosing.",
+      "tested_concept": "60 g carbohydrate at 1 U per 15 g requires 4 units per meal (12 units/day); judge basal insulin by fasting/premeal glucose and mealtime bolus by 1–2 h postprandial glucose",
+      "scenario": "A 25-year-old woman with childhood-onset type 1 diabetes weighing 64 kg (normal BMI, no complications, intact hypoglycemia awareness) has been using older over-the-counter insulin regimens. She now has insurance covering injectable insulin analogs (no pump or CGM) and wants tighter glycemic control. She eats three structured meals daily, each containing 60 g of carbohydrate, and uses an insulin-to-carbohydrate ratio of 1 unit per 15 g of carbohydrate.",
+      "lead_in": "How many units of rapid-acting insulin should she take before each 60 g carbohydrate meal, and which fingerstick timing specifically assesses whether that mealtime dose is appropriate?",
+      "stem": "How many units of rapid-acting insulin should she take before each 60 g carbohydrate meal, and which fingerstick timing specifically assesses whether that mealtime dose is appropriate?",
+      "options": [
+        "12 units per meal; check 1–2 hours after starting the meal",
+        "4 units per meal; check fasting glucose upon waking the next morning",
+        "4 units per meal; check 1–2 hours after starting the meal",
+        "2 units per meal; check weekly HbA1c before adjusting the dose"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. At an insulin-to-carbohydrate ratio of 1 unit per 15 g, each 60 g meal requires 60 ÷ 15 = 4 units of rapid-acting insulin (12 mealtime units total across three meals). Step 2. Mealtime bolus adequacy is judged by capillary glucose 1–2 hours after the start of the meal (ADA goal <180 mg/dL), whereas basal insulin adequacy is judged by fasting and premeal glucose (ADA goal 80–130 mg/dL).",
+      "choice_rationales": [
+        "12 units is the total daily mealtime sum across all three meals (3 × 4 units), not the dose for a single 60 g meal.",
+        "Fasting morning glucose assesses basal long-acting insulin rather than rapid-acting mealtime dosing.",
+        "60 g divided by 15 g/unit gives 4 units per meal, and 1–2 hour postprandial glucose directly evaluates mealtime bolus coverage.",
+        "2 units underdoses a 60 g meal by half, and weekly HbA1c cannot reflect acute dose adjustments."
+      ],
+      "citations": [
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 10
+        },
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 11
+        },
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "question_id": "q-e35-c16-hypoglycemia-rescue-lipohypertrophy",
+      "case_id": "case-e35-t1dm-basal-bolus",
+      "collection": "E35",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "management",
+      "source_group_id": "g-2462fd855618460216dc",
+      "condition_name": "Type 1 diabetes safety and self-care",
+      "condition_overview": "Hypoglycemia is the main limit on tight control; patients need fast oral sugar, trained family glucagon rescue if unresponsive, medical ID, and injection-site rotation to prevent lipohypertrophy.",
+      "tested_concept": "Rotate injection sites to prevent lipohypertrophy, carry fast oral sugar and medical ID, train family to administer glucagon if unresponsive, and expect aerobic exercise to lower insulin need via GLUT4",
+      "scenario": "A 25-year-old woman with childhood-onset type 1 diabetes weighing 64 kg (normal BMI, no complications, intact hypoglycemia awareness) has been using older over-the-counter insulin regimens. She now has insurance covering injectable insulin analogs (no pump or CGM) and wants tighter glycemic control. She eats three structured meals daily, each containing 60 g of carbohydrate, and uses an insulin-to-carbohydrate ratio of 1 unit per 15 g of carbohydrate.",
+      "lead_in": "Before starting her intensive regimen, which counseling point accurately addresses both severe outpatient hypoglycemia rescue and a local complication of repeated insulin injections?",
+      "stem": "Before starting her intensive regimen, which counseling point accurately addresses both severe outpatient hypoglycemia rescue and a local complication of repeated insulin injections?",
+      "options": [
+        "Screen for retinopathy only after age 40, and avoid pregnancy discussions until A1c is 9%",
+        "Give oral juice if unresponsive, and inject the same abdominal spot for steady absorption",
+        "Omit basal insulin on sick days, and expect exercise to increase mealtime insulin needs",
+        "Train family to give glucagon if unresponsive, and rotate sites to prevent lipohypertrophy"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Hypoglycemia is the primary factor limiting tight glycemic control: mild episodes are treated with fast oral sugar, whereas an unresponsive outpatient requires injectable or intranasal glucagon given by trained family or friends (or IV 50% glucose in hospital). Step 2. Rotating subcutaneous injection sites prevents and slowly reverses lipohypertrophy (which otherwise causes erratic insulin absorption), while exercise increases insulin-independent GLUT4 uptake and may lower insulin requirements.",
+      "choice_rationales": [
+        "Annual microvascular screening in type 1 diabetes begins 5 years after diagnosis, and pregnancy planning requires stricter preconception control.",
+        "Oral liquids risk aspiration in an unresponsive patient, and reusing one injection site causes lipohypertrophy and erratic absorption.",
+        "Never omit basal insulin during illness (risks DKA), and exercise increases GLUT4 uptake to lower rather than raise insulin needs.",
+        "Glucagon rescues unresponsive outpatients safely without aspiration risk, and rotating injection sites prevents lipohypertrophy."
+      ],
+      "citations": [
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 12
+        },
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "question_id": "q-e35-c17-albuminuria-category-confirm",
+      "case_id": "case-e35-t2dm-cv-ckd-risk",
+      "collection": "E35",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "interpretation",
+      "source_group_id": "g-693ca15f9aa68977baee",
+      "condition_name": "Moderately increased albuminuria (microalbuminuria)",
+      "condition_overview": "A spot UACR of 30–299 mg/g defines moderately increased albuminuria, a screening marker of diabetic nephropathy that should be confirmed with at least two additional samples over 3–6 months.",
+      "tested_concept": "UACR 158 mg/g falls in the moderately increased albuminuria range (30–299 mg/g), is missed by routine dipsticks, and requires confirmation with at least two more samples over 3–6 months",
+      "scenario": "A 62-year-old woman with type 2 diabetes diagnosed 3 years ago (previously stopped metformin), hypertension, hyperlipidemia, and BMI 36.6 kg/m² presents for her annual visit taking amlodipine 10 mg, hydrochlorothiazide 12.5 mg, and aspirin 81 mg daily. She is asymptomatic and does not smoke. Exam: BP 144/95 mmHg, normal monofilament, tuning fork, and pedal pulses. Labs: HbA1c 10.1%, random glucose 302 mg/dL, creatinine 1.0 mg/dL, LDL 176 mg/dL, HDL 37 mg/dL, triglycerides 302 mg/dL, and spot urine albumin-to-creatinine ratio (UACR) 158 mg/g (normal <30).",
+      "lead_in": "How should her spot urine albumin-to-creatinine ratio of 158 mg/g be classified and confirmed?",
+      "stem": "How should her spot urine albumin-to-creatinine ratio of 158 mg/g be classified and confirmed?",
+      "options": [
+        "Moderately increased albuminuria; confirm with ≥2 repeat samples over 3–6 months",
+        "Severely increased albuminuria; confirm immediately with a renal biopsy",
+        "High-normal albumin excretion; recheck once in 5 years if creatinine stays 1.0",
+        "Laboratory artifact; confirm with a standard urine protein dipstick strip"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Spot UACR between 30 and 299 mg/g (her value is 158 mg/g) classifies as moderately increased albuminuria (microalbuminuria), an early marker of diabetic nephropathy that routine protein dipsticks miss. Step 2. Because transient factors can elevate urinary albumin, confirm persistent albuminuria with at least two additional samples over 3–6 months, alongside checking eGFR, liver tests, baseline EKG, and annual dilated eye and foot exams from diagnosis.",
+      "choice_rationales": [
+        "UACR 30–299 mg/g is moderately increased albuminuria and requires at least two additional confirmatory samples over 3–6 months.",
+        "Severely increased albuminuria begins at ≥300 mg/g, and routine diabetic nephropathy screening does not require renal biopsy.",
+        "High-normal excretion is 10–29 mg/24 h; 158 mg/g is clearly elevated and needs confirmation and annual monitoring.",
+        "Standard urine dipsticks are negative at the microalbuminuria stage and cannot confirm or exclude moderately increased albuminuria."
+      ],
+      "citations": [
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "question_id": "q-e35-c17-glp1-sglt2-metformin-egfr",
+      "case_id": "case-e35-t2dm-cv-ckd-risk",
+      "collection": "E35",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "management",
+      "source_group_id": "g-7334572b003969ac5819",
+      "condition_name": "Cardiorenal-guided T2DM therapy and metformin eGFR limits",
+      "condition_overview": "In type 2 diabetes with obesity, high CV risk, and albuminuria, GLP-1 agonists and SGLT2 inhibitors provide cardiovascular, renal, and weight benefits, while metformin is contraindicated at eGFR <30 and not initiated at 30–44 mL/min/1.73 m².",
+      "tested_concept": "Choose a GLP-1 receptor agonist and/or SGLT2 inhibitor (plus metformin if eGFR permits: do not initiate at 30–44, contraindicated <30) rather than sulfonylureas or pioglitazone",
+      "scenario": "A 62-year-old woman with type 2 diabetes diagnosed 3 years ago (previously stopped metformin), hypertension, hyperlipidemia, and BMI 36.6 kg/m² presents for her annual visit taking amlodipine 10 mg, hydrochlorothiazide 12.5 mg, and aspirin 81 mg daily. She is asymptomatic and does not smoke. Exam: BP 144/95 mmHg, normal monofilament, tuning fork, and pedal pulses. Labs: HbA1c 10.1%, random glucose 302 mg/dL, creatinine 1.0 mg/dL, LDL 176 mg/dL, HDL 37 mg/dL, triglycerides 302 mg/dL, and spot urine albumin-to-creatinine ratio (UACR) 158 mg/g (normal <30).",
+      "lead_in": "Alongside lifestyle counseling, which glucose-lowering strategy best aligns with her obesity, high cardiovascular risk, and albuminuria while respecting renal safety limits?",
+      "stem": "Alongside lifestyle counseling, which glucose-lowering strategy best aligns with her obesity, high cardiovascular risk, and albuminuria while respecting renal safety limits?",
+      "options": [
+        "Pioglitazone plus a sulfonylurea to rapidly reduce HbA1c and fluid retention",
+        "GLP-1 agonist and/or SGLT2 inhibitor, adding metformin only if eGFR permits",
+        "Basal-bolus insulin alone as first-line therapy for all patients with BMI >35",
+        "High-dose metformin regardless of eGFR because creatinine is 1.0 mg/dL"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. With HbA1c 10.1%, BMI 36.6, metabolic syndrome, and albuminuria, ADA Standards prioritize agents with proven cardiovascular, kidney, and weight benefits—specifically a GLP-1 receptor agonist (e.g., semaglutide) and/or an SGLT2 inhibitor (e.g., empagliflozin, dapagliflozin, canagliflozin). Step 2. Metformin is weight-neutral and lowers macrovascular events, LDL, and triglycerides, but eGFR must be checked first (contraindicated if <30 mL/min/1.73 m²; do not initiate at 30–44 due to lactic acidosis risk); sulfonylureas and pioglitazone (weight gain, fluid retention, heart failure) are not preferred.",
+      "choice_rationales": [
+        "Pioglitazone causes fluid retention and heart failure risk, and sulfonylureas cause hypoglycemia and weight gain without CV benefit.",
+        "GLP-1 agonists and SGLT2 inhibitors directly reduce CV events, albuminuria, and weight, with metformin guided by eGFR safety thresholds.",
+        "Insulin is rarely first-line in type 2 diabetes because early disease involves insulin resistance and compensatory hyperinsulinemia.",
+        "Serum creatinine alone does not establish safety; eGFR must be calculated because metformin is contraindicated below 30 mL/min/1.73 m²."
+      ],
+      "citations": [
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "question_id": "q-e35-c17-statin-acei-finerenone-aspirin",
+      "case_id": "case-e35-t2dm-cv-ckd-risk",
+      "collection": "E35",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "management",
+      "source_group_id": "g-a612cd0d1cb41a54b169",
+      "condition_name": "Comprehensive cardiovascular and renal risk reduction in T2DM",
+      "condition_overview": "Diabetes is a coronary disease equivalent; comprehensive management includes a statin for dyslipidemia, an ACE inhibitor or ARB for hypertension with albuminuria, reassessment of primary-prevention aspirin against GI bleeding risk, and consideration of finerenone for diabetic kidney disease.",
+      "tested_concept": "Start a statin (CAD equivalent, LDL 176), add an ACE inhibitor or ARB for HTN + albuminuria (with finerenone as an additional kidney-protective MRA option), and reassess aspirin benefit against GI bleeding risk",
+      "scenario": "A 62-year-old woman with type 2 diabetes diagnosed 3 years ago (previously stopped metformin), hypertension, hyperlipidemia, and BMI 36.6 kg/m² presents for her annual visit taking amlodipine 10 mg, hydrochlorothiazide 12.5 mg, and aspirin 81 mg daily. She is asymptomatic and does not smoke. Exam: BP 144/95 mmHg, normal monofilament, tuning fork, and pedal pulses. Labs: HbA1c 10.1%, random glucose 302 mg/dL, creatinine 1.0 mg/dL, LDL 176 mg/dL, HDL 37 mg/dL, triglycerides 302 mg/dL, and spot urine albumin-to-creatinine ratio (UACR) 158 mg/g (normal <30).",
+      "lead_in": "Beyond glucose-lowering drugs, which comprehensive cardiovascular and renal regimen is most appropriate for her hypertension (144/95 mmHg), LDL 176 mg/dL, albuminuria, and current daily aspirin?",
+      "stem": "Beyond glucose-lowering drugs, which comprehensive cardiovascular and renal regimen is most appropriate for her hypertension (144/95 mmHg), LDL 176 mg/dL, albuminuria, and current daily aspirin?",
+      "options": [
+        "Stop all blood pressure drugs to prevent prerenal reduction in eGFR",
+        "Increase aspirin to 325 mg daily and hold statins until LDL exceeds 190",
+        "Start a statin and ACE inhibitor or ARB, and reassess aspirin bleeding risk",
+        "Use hydrochlorothiazide monotherapy because thiazides dilate efferent arterioles"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Diabetes is a coronary artery disease equivalent with accelerated atherogenesis, making a statin essential for her LDL of 176 mg/dL, while hypertension (144/95) plus albuminuria (158 mg/g) strongly indicates an ACE inhibitor (or ARB if cough occurs) to dilate the efferent arteriole and lower glomerular pressure (with finerenone also able to slow diabetic kidney disease). Step 2. Although diabetes creates sticky platelets, routine primary-prevention aspirin remains controversial and must be weighed against peptic ulcer and GI bleeding risk.",
+      "choice_rationales": [
+        "Uncontrolled hypertension multiplies microvascular and macrovascular injury and must be treated strictly.",
+        "Diabetes is a CAD equivalent requiring statin therapy well below LDL 190, and high-dose aspirin increases GI bleeding without proven extra benefit.",
+        "A statin addresses accelerated atherogenesis, an ACEi/ARB protects the glomerulus in HTN with albuminuria, and aspirin requires bleeding-risk reassessment.",
+        "ACE inhibitors and ARBs—not thiazide diuretics—dilate the efferent glomerular arteriole to reduce intraglomerular pressure."
+      ],
+      "citations": [
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 15
+        },
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 17
+        }
+      ]
     }
   ],
   "cases": [
@@ -2044,6 +2890,67 @@
         "q-e30-c11-cah-testicular-adrenal-rest-tumors",
         "q-e30-c11-cah-glucocorticoid-restoration",
         "q-e30-c11-primary-vs-central-ai-aldosterone"
+      ]
+    },
+    {
+      "case_id": "case-e32-longitudinal-t2dm-hhs",
+      "lecture": "E32",
+      "title": "Case 12: Longitudinal Type 2 Diabetes — Prediabetes to Hyperosmolar Crisis (E32)",
+      "question_ids": [
+        "q-e32-c12-baseline-workup-silent-mi",
+        "q-e32-c12-acei-cough-switch-arb-statin",
+        "q-e32-c12-hhs-vs-dka-residual-insulin"
+      ]
+    },
+    {
+      "case_id": "case-e34-prolactinoma-mystery",
+      "lecture": "E34",
+      "title": "Case 13: Prolactin-Secreting Microadenoma, MEN-1 & Pregnancy Management (E34)",
+      "question_ids": [
+        "q-e34-c13-diagnosis-no-stalk-deviation",
+        "q-e34-c13-men1-familial-components",
+        "q-e34-c13-cabergoline-shrinkage-mri",
+        "q-e34-c13-pregnancy-stop-da-monitor-symptoms"
+      ]
+    },
+    {
+      "case_id": "case-e34-pituitary-gigantism",
+      "lecture": "E34",
+      "title": "Case 14: GH-Secreting Macroadenoma & Pituitary Gigantism Variation (E34)",
+      "question_ids": [
+        "q-e34-c14-gigantism-igf1-arthropathy",
+        "q-e34-c14-pertinent-negatives-axes",
+        "q-e34-c14-gh-excess-type2-diabetes"
+      ]
+    },
+    {
+      "case_id": "case-e35-pediatric-dka",
+      "lecture": "E35",
+      "title": "Case 15: Pediatric Diabetic Ketoacidosis — Initial & Transition Management (E35)",
+      "question_ids": [
+        "q-e35-c15-anion-gap-dka-precipitant",
+        "q-e35-c15-fluids-first-potassium-no-bolus",
+        "q-e35-c15-transition-criteria-pump-dka"
+      ]
+    },
+    {
+      "case_id": "case-e35-t1dm-basal-bolus",
+      "lecture": "E35",
+      "title": "Case 16: Intensive Basal-Bolus Therapy in Type 1 Diabetes (E35)",
+      "question_ids": [
+        "q-e35-c16-insulin-curves-basal-bolus",
+        "q-e35-c16-carb-ratio-fasting-vs-postprandial",
+        "q-e35-c16-hypoglycemia-rescue-lipohypertrophy"
+      ]
+    },
+    {
+      "case_id": "case-e35-t2dm-cv-ckd-risk",
+      "lecture": "E35",
+      "title": "Case 17: Type 2 Diabetes with Cardiovascular & Renal Risk (E35)",
+      "question_ids": [
+        "q-e35-c17-albuminuria-category-confirm",
+        "q-e35-c17-glp1-sglt2-metformin-egfr",
+        "q-e35-c17-statin-acei-finerenone-aspirin"
       ]
     }
   ],

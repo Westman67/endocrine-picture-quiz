@@ -230,6 +230,70 @@
           "transform": "callout-mask"
         }
       ]
+    },
+    {
+      "asset_id": "a-53cad7dec747a58ae7c6f4a0f0dd795f65853b9cd736123adb25847120a0b7b4",
+      "source_id": "s-53cad7dec747a58ae7c6",
+      "source_group_id": "g-53cad7dec747a58ae7c6",
+      "lecture_id": "E34",
+      "relative_path": "E34/Lactotroph Macroadenoma Shrinkage with Cabergoline - Radiograph.png",
+      "sha256": "53cad7dec747a58ae7c6f4a0f0dd795f65853b9cd736123adb25847120a0b7b4",
+      "dimensions": [
+        525,
+        168
+      ],
+      "status": "USABLE",
+      "review_reason": "E34 Serial coronal post-gadolinium MRI showing dramatic macroprolactinoma shrinkage with cabergoline (RLS p. 27).",
+      "tested_concept": "First-line dopamine agonists (cabergoline or bromocriptine) both normalize prolactin and shrink prolactinomas dramatically, even in giant macroadenomas",
+      "original_asset": "assets/originals/53cad7dec747a58a.png",
+      "display_asset": "assets/display/e34-53cad7dec747a58a.webp",
+      "zoom_asset": "assets/zoom/e34-53cad7dec747a58a.webp",
+      "slide_asset": "assets/display/slide-2c530faed3d4806a.webp",
+      "source_document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+      "page": 27,
+      "source_origin": "lecture",
+      "collection": "E34",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-53cad7dec747a58a",
+          "display_asset": "assets/display/e34-53cad7dec747a58a.webp",
+          "zoom_asset": "assets/zoom/e34-53cad7dec747a58a.webp",
+          "transform": "none"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-528f72ba630eb75dcd51c58b68e0e00c8e424ffd1173ba25196267511e90e9ad",
+      "source_id": "s-528f72ba630eb75dcd51",
+      "source_group_id": "g-528f72ba630eb75dcd51",
+      "lecture_id": "E35",
+      "relative_path": "E35/Insulin Preparation Time-Action Curves - Diagram.png",
+      "sha256": "528f72ba630eb75dcd51c58b68e0e00c8e424ffd1173ba25196267511e90e9ad",
+      "dimensions": [
+        1202,
+        900
+      ],
+      "status": "USABLE",
+      "review_reason": "E35 Insulin preparation time-action curves (RLS p. 9).",
+      "tested_concept": "Basal-bolus therapy pairs peakless long-acting analogs (Curves D: glargine/degludec) with rapid-acting analogs (Curve A: lispro/aspart/glulisine) injected right before meals",
+      "original_asset": "assets/originals/528f72ba630eb75d.png",
+      "display_asset": "assets/display/e35-f1536a037d8c4aa0.webp",
+      "zoom_asset": "assets/zoom/e35-f1536a037d8c4aa0.webp",
+      "slide_asset": "assets/display/slide-746384c9d4f97706.webp",
+      "source_document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+      "page": 9,
+      "source_origin": "lecture",
+      "collection": "E35",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-f1536a037d8c4aa0",
+          "display_asset": "assets/display/e35-f1536a037d8c4aa0.webp",
+          "zoom_asset": "assets/zoom/e35-f1536a037d8c4aa0.webp",
+          "transform": "cropped+masked"
+        }
+      ]
     }
   ]
 }

@@ -13,8 +13,8 @@ export const BANKS = Object.fromEntries(BANK_OPTIONS.map(({ id, label, href }) =
     brand: `${label.toUpperCase()} PICTURE QUIZ`,
     eyebrow: `Endocrine · ${label}`,
     description: id === 'physiology'
-        ? 'Practice E1–E4, E7–E10, E13, E14, E16, E20–E24, E28, and E31 lectures plus EX RxBricks (EX.1–EX.5, EX.7, EX.11) covering embryology, histology, hormone physiology, receptor signaling, hypothalamic-pituitary axes, posterior pituitary water balance, thyroid physiology, PTH/calcium/vitamin D/CaSR/FHH, appetite & body weight control, GH/prolactin, energy homeostasis & integration of metabolism, adrenal gland physiology, endocrine pancreas physiology, clinical diabetes, E9 mini-case review, and E13 Quiz 1 review.'
-        : 'Practice E5 pituitary pathology, E12 non-neoplastic thyroid pathology, E17 parathyroid pathology & MEN syndromes, E18 thyroid neoplasms & molecular genetics, E23, E25 adrenal pathology, and Dr. Lento review (EL) plus EX RxBricks (EX.4–EX.6, EX.8, EX.9, EX.12).',
+        ? 'Practice E1–E4, E7–E10, E13, E14, E16, E20–E24, E28, E31, E32, and E34 lectures plus EX RxBricks (EX.1–EX.5, EX.7, EX.11) covering embryology, histology, hormone physiology, receptor signaling, hypothalamic-pituitary axes, posterior pituitary water balance, thyroid physiology, PTH/calcium/vitamin D/CaSR/FHH, appetite & body weight control, GH/prolactin, energy homeostasis & integration of metabolism, adrenal gland physiology, endocrine pancreas physiology, clinical diabetes, hyperprolactinemia/osteoporosis mechanisms, E9 mini-case review, and E13 Quiz 1 review.'
+        : 'Practice E5 pituitary pathology, E12 non-neoplastic thyroid pathology, E17 parathyroid pathology & MEN syndromes, E18 thyroid neoplasms & molecular genetics, E23, E25 adrenal pathology, E34 pituitary macroadenoma MRI, and Dr. Lento review (EL) plus EX RxBricks (EX.4–EX.6, EX.8, EX.9, EX.12).',
     footer: `Endocrine · ${label} · Local picture quiz`,
     homeUrl: href,
 }]));
@@ -28,7 +28,7 @@ export const CLINICAL_CASES = {
     title: 'Endocrine · Clinical Cases',
     brand: 'CLINICAL CASES',
     eyebrow: 'Endocrine · Clinical Cases',
-    description: 'Practice linked multi-question clinical cases covering E11 pituitary diseases (Sheehan syndrome, nonfunctioning macroadenoma & post-op AVP-D, prolactinoma, acromegaly), cross-lecture Quiz 2 cases on Graves thyroid storm (E10/E12/E15) and hypercalcemia/metabolic bone therapy (E14/E16/E17/E19), E23 hypocalcemia lab differential, Post Quiz E24 adrenal cases (Addison disease & Cushing syndrome), and Post Quiz E30 adrenal disorder cases (primary aldosteronism & pheochromocytoma).',
+    description: 'Practice linked multi-question clinical cases covering E11 pituitary diseases (Sheehan syndrome, nonfunctioning macroadenoma & post-op AVP-D, prolactinoma, acromegaly), cross-lecture Quiz 2 cases on Graves thyroid storm (E10/E12/E15) and hypercalcemia/metabolic bone therapy (E14/E16/E17/E19), E23 hypocalcemia lab differential, Post Quiz E24 adrenal cases (Addison disease & Cushing syndrome), Post Quiz E30 adrenal disorder cases, Post Quiz E32 longitudinal diabetes & HHS case, Post Quiz E34 prolactinoma & gigantism cases, and Post Quiz E35 pediatric DKA, T1DM basal-bolus, and T2DM cardiorenal cases.',
     footer: 'Endocrine · Clinical Cases',
     homeUrl: '?bank=clinical-cases',
 };

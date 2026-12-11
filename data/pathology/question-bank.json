@@ -9564,6 +9564,56 @@
       ],
       "source_group_id": "q-ex12-rq-03-prader-willi-chromosome-15",
       "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-e34-gonadotroph-macroadenoma-mri-mass-effect",
+      "collection": "E34",
+      "exam_block": "postquiz",
+      "category": "Imaging",
+      "source_origin": "lecture",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "diagnosis",
+      "condition_name": "Non-functioning gonadotroph pituitary macroadenoma",
+      "condition_overview": "Most non-functioning pituitary adenomas arise from gonadotroph cells without causing clinical hypergonadism; suprasellar extension elevates the optic chiasm while sparing posterior pituitary ADH far more often than craniopharyngioma.",
+      "tested_concept": "Large sellar macroadenoma elevating the optic chiasm (arrowhead) is most commonly a non-functioning gonadotroph adenoma; gonadotrophs and somatotrophs are lost earliest, while central DI is rare compared with craniopharyngioma",
+      "stem": "Post-gadolinium coronal (A) and sagittal (B) brain MRIs from a 54-year-old man with peripheral visual field loss and no clinical hormone excess syndrome are shown (arrow: mass; arrowhead: displaced structure). Which pathologic and clinical profile best fits this lesion?",
+      "options": [
+        "Corticotroph macroadenoma; posterior pituitary compression blocks oxytocin",
+        "Craniopharyngioma; TSH and ACTH lost earliest, bitemporal vision spared",
+        "Lactotroph microadenoma; central DI precedes anterior pituitary failure",
+        "Gonadotroph adenoma; FSH/LH and GH lost earliest, central DI rare"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. The MRIs show a large sellar macroadenoma (arrow) extending superiorly to elevate the optic chiasm (arrowhead), explaining bitemporal hemianopsia. Step 2. Most clinically non-functioning pituitary adenomas stain for gonadotrophs without causing clinical hypergonadism; anterior compression typically impairs gonadotrophs (FSH/LH) and somatotrophs (GH) earliest while TSH, ACTH, and posterior pituitary ADH (central DI) are relatively spared compared with suprasellar craniopharyngiomas.",
+      "choice_rationales": [
+        "A corticotroph macroadenoma causes Cushing disease (hormone excess) rather than a clinically non-functioning sellar mass.",
+        "Craniopharyngiomas arise suprasellarly and frequently cause central DI, and this sellar lesion clearly elevates the optic chiasm.",
+        "A microadenoma is under 1 cm and cannot elevate the optic chiasm; anterior adenomas rarely cause central DI.",
+        "Non-functioning macroadenomas are usually gonadotroph adenomas that compress the chiasm, impair FSH/LH and GH earliest, and rarely cause central DI."
+      ],
+      "citations": [
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 21
+        },
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 23
+        }
+      ],
+      "visual_kind": "image",
+      "source_id": "s-67773644e808d94035cf",
+      "source_group_id": "g-67773644e808d94035cf",
+      "variant_id": "v-67773644e808d940",
+      "image": "assets/display/e34-67773644e808d940.webp",
+      "zoom_image": "assets/zoom/e34-67773644e808d940.webp",
+      "original_image": "assets/originals/67773644e808d940.png",
+      "slide_image": "assets/display/slide-8ad961c013680652.webp",
+      "original_filename": "Large Sellar Mass Coronal Gadolinium MRI - Radiograph.png + Large Sellar Mass Sagittal Gadolinium MRI - Radiograph.png",
+      "visual_target": "Coronal (A) and sagittal (B) post-gadolinium T1 MRI showing a large sellar macroadenoma (yellow arrow) extending upward to elevate the optic chiasm (yellow arrowhead).",
+      "visual_clues": "A large intrasellar-to-suprasellar mass (arrow) expands the sella and bows the optic chiasm superiorly (arrowhead)."
     }
   ],
   "cases": [],

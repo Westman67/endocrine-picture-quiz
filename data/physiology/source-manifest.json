@@ -5939,6 +5939,230 @@
           "transform": "none"
         }
       ]
+    },
+    {
+      "asset_id": "a-0846ab035d673ae9c789ca732f52592f69d23b2d677b3053ac247d5fba783e45",
+      "source_id": "s-0846ab035d673ae9c789",
+      "source_group_id": "g-0846ab035d673ae9c789",
+      "lecture_id": "E32",
+      "relative_path": "E32/Glucose Tolerance Curve Normal vs Type 2 Diabetes - Diagram.png",
+      "sha256": "0846ab035d673ae9c789ca732f52592f69d23b2d677b3053ac247d5fba783e45",
+      "dimensions": [
+        565,
+        437
+      ],
+      "status": "USABLE",
+      "review_reason": "E32 Glucose tolerance curve comparing normal vs type 2 diabetes (RLS p. 7).",
+      "tested_concept": "In type 2 diabetes, postprandial glucose starts higher, peaks near 200 mg/dL, and returns slowly over hours so basal glucose creeps upward over weeks to months",
+      "original_asset": "assets/originals/0846ab035d673ae9.png",
+      "display_asset": "assets/display/e32-59772dc23365e1e1.webp",
+      "zoom_asset": "assets/zoom/e32-59772dc23365e1e1.webp",
+      "slide_asset": "assets/display/slide-e5ac06f87252e7b5.webp",
+      "source_document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+      "page": 7,
+      "source_origin": "lecture",
+      "collection": "E32",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-59772dc23365e1e1",
+          "display_asset": "assets/display/e32-59772dc23365e1e1.webp",
+          "zoom_asset": "assets/zoom/e32-59772dc23365e1e1.webp",
+          "transform": "masked"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-f1cca1d4a84354904c49b1ad144265d9f966d6939fd76fd6e827ef7ffd41c86f",
+      "source_id": "s-f1cca1d4a84354904c49",
+      "source_group_id": "g-f1cca1d4a84354904c49",
+      "lecture_id": "E32",
+      "relative_path": "E32/Insulin Profile Obese vs Normal BMI - Diagram.png",
+      "sha256": "f1cca1d4a84354904c49b1ad144265d9f966d6939fd76fd6e827ef7ffd41c86f",
+      "dimensions": [
+        542,
+        411
+      ],
+      "status": "USABLE",
+      "review_reason": "E32 24-hour insulin profile in obesity vs normal BMI (RLS p. 16).",
+      "tested_concept": "Obesity causes insulin resistance that a healthy pancreas compensates for with hyperinsulinemia, keeping glucose normal while insulin levels are markedly elevated",
+      "original_asset": "assets/originals/f1cca1d4a8435490.png",
+      "display_asset": "assets/display/e32-89aba17cfc2d0f91.webp",
+      "zoom_asset": "assets/zoom/e32-89aba17cfc2d0f91.webp",
+      "slide_asset": "assets/display/slide-c71d0398cf39b4b9.webp",
+      "source_document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+      "page": 16,
+      "source_origin": "lecture",
+      "collection": "E32",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-89aba17cfc2d0f91",
+          "display_asset": "assets/display/e32-89aba17cfc2d0f91.webp",
+          "zoom_asset": "assets/zoom/e32-89aba17cfc2d0f91.webp",
+          "transform": "masked"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-3efad7e936cb1a91898d4c6d65f3a2e9ebefdb24cce37704afa3fd3c20259fe9",
+      "source_id": "s-3efad7e936cb1a91898d",
+      "source_group_id": "g-3efad7e936cb1a91898d",
+      "lecture_id": "E32",
+      "relative_path": "E32/Daily Blood Sugar Diabetic vs Optimal - Diagram.png",
+      "sha256": "3efad7e936cb1a91898d4c6d65f3a2e9ebefdb24cce37704afa3fd3c20259fe9",
+      "dimensions": [
+        672,
+        321
+      ],
+      "status": "USABLE",
+      "review_reason": "E32 Daily blood sugar levels diabetic vs optimal (RLS p. 9).",
+      "tested_concept": "Sustained daily hyperglycemia in Profile A drives non-enzymatic, substrate-dependent, irreversible hemoglobin glycation reflected over ~3 months by HbA1c",
+      "original_asset": "assets/originals/3efad7e936cb1a91.png",
+      "display_asset": "assets/display/e32-0f8d5f79bef51e8d.webp",
+      "zoom_asset": "assets/zoom/e32-0f8d5f79bef51e8d.webp",
+      "slide_asset": "assets/display/slide-88028210e9d71d64.webp",
+      "source_document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+      "page": 9,
+      "source_origin": "lecture",
+      "collection": "E32",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-0f8d5f79bef51e8d",
+          "display_asset": "assets/display/e32-0f8d5f79bef51e8d.webp",
+          "zoom_asset": "assets/zoom/e32-0f8d5f79bef51e8d.webp",
+          "transform": "masked"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-72021f4a7c760abf566d30f7690bae4e4d9f0e82338cc04a99a3be40370a8ed3",
+      "source_id": "s-72021f4a7c760abf566d",
+      "source_group_id": "g-72021f4a7c760abf566d",
+      "lecture_id": "E32",
+      "relative_path": "E32/Proliferative Diabetic Retinopathy Fundus - Clinical Photo.png",
+      "sha256": "72021f4a7c760abf566d30f7690bae4e4d9f0e82338cc04a99a3be40370a8ed3",
+      "dimensions": [
+        434,
+        367
+      ],
+      "status": "USABLE",
+      "review_reason": "E32 Proliferative diabetic retinopathy fundus photo (RLS p. 29).",
+      "tested_concept": "Proliferative diabetic retinopathy shows thin arteries, retinal hemorrhages, exudates, and fragile neovascularization around the disc; laser photocoagulation destroys new vessels to prevent vitreous hemorrhage",
+      "original_asset": "assets/originals/72021f4a7c760abf.png",
+      "display_asset": "assets/display/e32-72021f4a7c760abf.webp",
+      "zoom_asset": "assets/zoom/e32-72021f4a7c760abf.webp",
+      "slide_asset": "assets/display/slide-d0eb94df1bfe5efc.webp",
+      "source_document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+      "page": 29,
+      "source_origin": "lecture",
+      "collection": "E32",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-72021f4a7c760abf",
+          "display_asset": "assets/display/e32-72021f4a7c760abf.webp",
+          "zoom_asset": "assets/zoom/e32-72021f4a7c760abf.webp",
+          "transform": "none"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-fb7e1f7db72b8d4dd1292468342e0a1f5575e777b07d6ea1aed59dc9f6b7c76a",
+      "source_id": "s-fb7e1f7db72b8d4dd129",
+      "source_group_id": "g-fb7e1f7db72b8d4dd129",
+      "lecture_id": "E34",
+      "relative_path": "E34/Hyperprolactinemia Mechanisms by Level - Diagram.png",
+      "sha256": "fb7e1f7db72b8d4dd1292468342e0a1f5575e777b07d6ea1aed59dc9f6b7c76a",
+      "dimensions": [
+        446,
+        436
+      ],
+      "status": "USABLE",
+      "review_reason": "E34 Hyperprolactinemia mechanisms by anatomic level (RLS p. 8).",
+      "tested_concept": "Hyperprolactinemia arises from severe primary hypothyroidism (high TRH), dopamine D2 antagonist drugs (antipsychotics, metoclopramide), stalk compression blocking dopamine, prolactinoma, or reduced renal clearance",
+      "original_asset": "assets/originals/fb7e1f7db72b8d4d.png",
+      "display_asset": "assets/display/e34-c3d95bf359ea4a98.webp",
+      "zoom_asset": "assets/zoom/e34-c3d95bf359ea4a98.webp",
+      "slide_asset": "assets/display/slide-c7913ef3103095cd.webp",
+      "source_document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+      "page": 8,
+      "source_origin": "lecture",
+      "collection": "E34",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-c3d95bf359ea4a98",
+          "display_asset": "assets/display/e34-c3d95bf359ea4a98.webp",
+          "zoom_asset": "assets/zoom/e34-c3d95bf359ea4a98.webp",
+          "transform": "masked"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-2790d24a57e3fe11c859e017400cb7b41f01fd4d29535117f04f5cc445790ce9",
+      "source_id": "s-2790d24a57e3fe11c859",
+      "source_group_id": "g-2790d24a57e3fe11c859",
+      "lecture_id": "E34",
+      "relative_path": "E34/Hyperprolactinemia-Induced Hypogonadism Mechanism - Diagram.png",
+      "sha256": "2790d24a57e3fe11c859e017400cb7b41f01fd4d29535117f04f5cc445790ce9",
+      "dimensions": [
+        247,
+        459
+      ],
+      "status": "USABLE",
+      "review_reason": "E34 Hyperprolactinemia-induced hypogonadism mechanism via Kiss1/kisspeptin (RLS p. 15).",
+      "tested_concept": "Elevated prolactin binds PRLR on hypothalamic Kiss1 neurons, decreasing kisspeptin release, which suppresses GnRH pulsatility and pituitary LH/FSH secretion",
+      "original_asset": "assets/originals/2790d24a57e3fe11.png",
+      "display_asset": "assets/display/e34-f992ddbdc5d58e23.webp",
+      "zoom_asset": "assets/zoom/e34-f992ddbdc5d58e23.webp",
+      "slide_asset": "assets/display/slide-7e5b4e31797c7e91.webp",
+      "source_document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+      "page": 15,
+      "source_origin": "lecture",
+      "collection": "E34",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-f992ddbdc5d58e23",
+          "display_asset": "assets/display/e34-f992ddbdc5d58e23.webp",
+          "zoom_asset": "assets/zoom/e34-f992ddbdc5d58e23.webp",
+          "transform": "masked"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-aaabd896dc000142750d3388b73cec183492806df1603d363aba0166b75c3ef7",
+      "source_id": "s-aaabd896dc000142750d",
+      "source_group_id": "g-aaabd896dc000142750d",
+      "lecture_id": "E34",
+      "relative_path": "E34/Estrogen Regulation of Bone Remodeling - Diagram.png",
+      "sha256": "aaabd896dc000142750d3388b73cec183492806df1603d363aba0166b75c3ef7",
+      "dimensions": [
+        554,
+        378
+      ],
+      "status": "USABLE",
+      "review_reason": "E34 Estrogen regulation of bone remodeling diagram (RLS p. 19).",
+      "tested_concept": "Estrogen deficiency in hyperprolactinemia causes osteoporosis in both women and men by losing inhibition of osteoblast apoptosis and increasing RANKL-driven osteoclast bone resorption",
+      "original_asset": "assets/originals/aaabd896dc000142.png",
+      "display_asset": "assets/display/e34-bc75166ea15d6dea.webp",
+      "zoom_asset": "assets/zoom/e34-bc75166ea15d6dea.webp",
+      "slide_asset": "assets/display/slide-6fd77cb607a8cc78.webp",
+      "source_document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+      "page": 19,
+      "source_origin": "lecture",
+      "collection": "E34",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-bc75166ea15d6dea",
+          "display_asset": "assets/display/e34-bc75166ea15d6dea.webp",
+          "zoom_asset": "assets/zoom/e34-bc75166ea15d6dea.webp",
+          "transform": "masked"
+        }
+      ]
     }
   ]
 }

@@ -18262,6 +18262,512 @@
       ],
       "source_group_id": "q-ex12-rq-14-48h-fast-glucagon-ketogenesis-acc",
       "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-e32-glucose-tolerance-curve-t2dm",
+      "collection": "E32",
+      "exam_block": "postquiz",
+      "category": "Diagrams/Graphs/Tables",
+      "source_origin": "lecture",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "mechanism",
+      "condition_name": "Impaired glucose tolerance and type 2 diabetes",
+      "condition_overview": "In type 2 diabetes, hepatic insulin resistance elevates fasting glucose while impaired peripheral skeletal-muscle GLUT4 uptake delays postprandial clearance so basal glucose gradually creeps upward.",
+      "tested_concept": "Curve A shows an elevated fasting baseline, a peak near 200 mg/dL, and prolonged postprandial elevation from impaired peripheral GLUT4 uptake and unsuppressed hepatic glucose output",
+      "stem": "A 48-year-old man undergoes an oral glucose tolerance study plotted against a healthy control. Which mechanism best explains the elevated fasting baseline and slow 5-hour return of Curve A compared with Curve B?",
+      "options": [
+        "Unsuppressed hepatic glucose output with impaired muscle GLUT4 uptake",
+        "Autoimmune beta-cell destruction with complete absence of C-peptide",
+        "Excessive renal tubular glucose reabsorption below 100 mg/dL",
+        "Accelerated gastric emptying with rapid first-phase insulin surge"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Curve B rises shortly after ingestion and returns to its ~90 mg/dL baseline within 2 hours, whereas Curve A starts near 135 mg/dL, peaks near 200 mg/dL, and remains elevated past 5 hours. Step 2. In type 2 diabetes, hepatic insulin resistance fails to suppress gluconeogenesis and glycogenolysis (raising fasting glucose), while peripheral skeletal-muscle insulin resistance impairs GLUT4-mediated glucose uptake (prolonging postprandial hyperglycemia and causing basal glucose to creep upward).",
+      "choice_rationales": [
+        "Hepatic resistance raises fasting glucose while peripheral GLUT4 resistance delays postprandial clearance, producing Curve A.",
+        "Autoimmune beta-cell loss produces severe insulin deficiency typical of type 1 diabetes rather than the progressive Curve A pattern taught here.",
+        "Glycosuria begins near 180 mg/dL when renal reabsorption saturates; tubular reabsorption does not drive an elevated fasting curve.",
+        "A rapid first-phase insulin surge would restore glucose to baseline within 2 hours like Curve B rather than prolonging hyperglycemia."
+      ],
+      "citations": [
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 7
+        }
+      ],
+      "visual_kind": "image",
+      "source_id": "s-0846ab035d673ae9c789",
+      "source_group_id": "g-0846ab035d673ae9c789",
+      "variant_id": "v-59772dc23365e1e1",
+      "image": "assets/display/e32-59772dc23365e1e1.webp",
+      "zoom_image": "assets/zoom/e32-59772dc23365e1e1.webp",
+      "original_image": "assets/originals/0846ab035d673ae9.png",
+      "slide_image": "assets/display/slide-e5ac06f87252e7b5.webp",
+      "original_filename": "Glucose Tolerance Curve Normal vs Type 2 Diabetes - Diagram.png",
+      "visual_target": "Two postprandial blood glucose curves plotted over 5 hours (Curve A starting near 135 mg/dL and peaking near 200 mg/dL vs Curve B returning to ~90 mg/dL by 2 hours).",
+      "visual_clues": "Curve A starts above 130 mg/dL, peaks near 200 mg/dL, and stays elevated past 5 hours; Curve B returns to baseline within 2 hours."
+    },
+    {
+      "question_id": "q-e32-obesity-compensatory-hyperinsulinemia",
+      "collection": "E32",
+      "exam_block": "postquiz",
+      "category": "Diagrams/Graphs/Tables",
+      "source_origin": "lecture",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "management",
+      "condition_name": "Obesity-associated insulin resistance and hyperinsulinemia",
+      "condition_overview": "In early type 2 diabetes and obesity, compensatory hyperinsulinemia masks peripheral insulin resistance, which is why exogenous insulin is rarely first-line therapy.",
+      "tested_concept": "Curve A reflects compensatory hyperinsulinemia in obesity (BMI >30), explaining why early insulin resistance can coexist with normal glucose and why insulin is rarely first-line in type 2 diabetes",
+      "stem": "The 24-hour plasma insulin profiles of two normoglycemic adults eating identical meals are shown. A patient matching Curve A later develops type 2 diabetes. Why is exogenous insulin generally avoided as initial therapy?",
+      "options": [
+        "Exogenous insulin cannot bind peripheral skeletal-muscle receptors",
+        "Endogenous insulin secretion is already elevated to overcome resistance",
+        "Subcutaneous insulin rapidly triggers autoimmune islet destruction",
+        "Hepatic insulin clearance falls to zero once BMI exceeds 30 kg/m²"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Curve A shows markedly higher basal and meal-stimulated plasma insulin throughout the day (obese, BMI >30) compared with Curve B (normal, BMI <25), demonstrating compensatory hyperinsulinemia. Step 2. Because early type 2 diabetes is driven by insulin resistance with already high endogenous insulin rather than absolute insulin deficiency, initial therapy targets weight loss and insulin-sensitizing or incretin/renal agents rather than adding more insulin.",
+      "choice_rationales": [
+        "Exogenous insulin binds the same insulin receptor, though higher concentrations are required when tissues are resistant.",
+        "Early type 2 patients matching Curve A are already hyperinsulinemic, so adding exogenous insulin does not address the primary resistance defect.",
+        "Exogenous insulin does not provoke autoimmune beta-cell destruction; type 1 diabetes is an independent autoimmune process.",
+        "High Curve A insulin reflects compensatory beta-cell overproduction rather than absent hepatic clearance."
+      ],
+      "citations": [
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 16
+        },
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 24
+        }
+      ],
+      "visual_kind": "image",
+      "source_id": "s-f1cca1d4a84354904c49",
+      "source_group_id": "g-f1cca1d4a84354904c49",
+      "variant_id": "v-89aba17cfc2d0f91",
+      "image": "assets/display/e32-89aba17cfc2d0f91.webp",
+      "zoom_image": "assets/zoom/e32-89aba17cfc2d0f91.webp",
+      "original_image": "assets/originals/f1cca1d4a8435490.png",
+      "slide_image": "assets/display/slide-c71d0398cf39b4b9.webp",
+      "original_filename": "Insulin Profile Obese vs Normal BMI - Diagram.png",
+      "visual_target": "24-hour plasma insulin concentration curves across breakfast, lunch, and dinner comparing Curve A (markedly higher peaks and basal levels) with Curve B.",
+      "visual_clues": "Curve A exhibits roughly double the basal and meal-stimulated insulin peaks of Curve B across all three meals."
+    },
+    {
+      "question_id": "q-e32-daily-glucose-hba1c-glycation",
+      "collection": "E32",
+      "exam_block": "postquiz",
+      "category": "Diagrams/Graphs/Tables",
+      "source_origin": "lecture",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "mechanism",
+      "condition_name": "Hemoglobin A1c glycation",
+      "condition_overview": "HbA1c forms through non-enzymatic, substrate-dependent, irreversible glycation of hemoglobin over the 90–120 day lifespan of red blood cells.",
+      "tested_concept": "Sustained elevated glucose in Profile A drives irreversible, non-enzymatic glycation of hemoglobin proportional to glucose concentration over the ~3-month red cell lifespan",
+      "stem": "A patient with daily blood glucose tracing matching Profile A starts therapy and asks to repeat hemoglobin A1c in 1 week to confirm improvement. Why is weekly A1c testing uninformative?",
+      "options": [
+        "Hepatic glycation enzymes require 3 months to upregulate activity",
+        "A1c measures postprandial insulin peaks rather than ambient glucose",
+        "Glycation is irreversible and persists for the 90–120 day red cell life",
+        "Red blood cells reverse glycation only after fasting glucose drops below 70"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Profile A shows continuous exposure of circulating red blood cells to elevated blood glucose (130–280 mg/dL) compared with Profile B (~75–125 mg/dL). Step 2. Hemoglobin glycation is a non-enzymatic, substrate-dependent, irreversible chemical reaction; because red cells circulate for 90–120 days, previously glycated cells must be cleared before HbA1c reflects improved glycemic control.",
+      "choice_rationales": [
+        "Hemoglobin glycation requires no enzyme; its rate depends directly on ambient glucose substrate concentration.",
+        "HbA1c reflects ambient blood glucose exposure over months, not transient insulin peaks.",
+        "Because glycation is irreversible for the 90–120 day red cell lifespan, HbA1c looks back ~3 months and changes too slowly for weekly testing.",
+        "Glycation is chemically irreversible and does not reverse when fasting glucose normalizes."
+      ],
+      "citations": [
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 9
+        }
+      ],
+      "visual_kind": "image",
+      "source_id": "s-3efad7e936cb1a91898d",
+      "source_group_id": "g-3efad7e936cb1a91898d",
+      "variant_id": "v-0f8d5f79bef51e8d",
+      "image": "assets/display/e32-0f8d5f79bef51e8d.webp",
+      "zoom_image": "assets/zoom/e32-0f8d5f79bef51e8d.webp",
+      "original_image": "assets/originals/3efad7e936cb1a91.png",
+      "slide_image": "assets/display/slide-88028210e9d71d64.webp",
+      "original_filename": "Daily Blood Sugar Diabetic vs Optimal - Diagram.png",
+      "visual_target": "24-hour blood glucose profiles across breakfast, lunch, and dinner comparing Profile A (130–280 mg/dL) with Profile B (75–125 mg/dL).",
+      "visual_clues": "Profile A stays persistently elevated between 130 and 280 mg/dL across all meals, whereas Profile B peaks near 125 mg/dL and returns near 75 mg/dL."
+    },
+    {
+      "question_id": "q-e32-proliferative-retinopathy-photocoagulation",
+      "collection": "E32",
+      "exam_block": "postquiz",
+      "category": "Imaging",
+      "source_origin": "lecture",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "management",
+      "condition_name": "Proliferative diabetic retinopathy",
+      "condition_overview": "Retinal arterial narrowing causes ischemia and fragile neovascularization that bleeds into the vitreous; laser photocoagulation ablates new vessels to prevent hemorrhage without restoring lost retinal perfusion.",
+      "tested_concept": "Fundus shows fragile neovascularization around the disc with retinal hemorrhages; laser photocoagulation destroys new fragile vessels to prevent vitreous hemorrhage rather than restoring arterial flow",
+      "stem": "A 56-year-old man with long-standing type 2 diabetes develops rapid vision loss in the left eye from a vitreous hemorrhage; funduscopy of the right eye is shown. What is the primary therapeutic mechanism of laser photocoagulation for this finding?",
+      "options": [
+        "Dilates narrowed retinal arterioles to restore capillary blood flow",
+        "Decompresses optic disc edema to relieve elevated intracranial pressure",
+        "Lowers lens osmolality to reverse acute refractive blurriness",
+        "Destroys fragile neovascular vessels to prevent vitreous bleeding"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. The fundus photo shows sharp disc margins (no papilledema), attenuated arteries, scattered hemorrhages, exudates, and dense fragile neovascularization around the optic disc—proliferative diabetic retinopathy. Step 2. Relative retinal ischemia triggers growth of fragile new vessels that rupture into the vitreous; laser photocoagulation destroys these abnormal vessels to prevent bleeding and preserve remaining vision, though it does not restore normal retinal blood flow.",
+      "choice_rationales": [
+        "Photocoagulation does not reopen narrowed retinal arterioles or restore lost retinal perfusion.",
+        "The optic disc margins remain sharp without papilledema, so intracranial pressure decompression is not involved.",
+        "Osmotic lens swelling causes acute reversible blurring during hyperglycemia, not the proliferative neovascular changes pictured here.",
+        "Ablating fragile neovascular tufts prevents recurrent vitreous hemorrhage, which is the direct mechanism of vision preservation."
+      ],
+      "citations": [
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 28
+        },
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 29
+        },
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 30
+        }
+      ],
+      "visual_kind": "image",
+      "source_id": "s-72021f4a7c760abf566d",
+      "source_group_id": "g-72021f4a7c760abf566d",
+      "variant_id": "v-72021f4a7c760abf",
+      "image": "assets/display/e32-72021f4a7c760abf.webp",
+      "zoom_image": "assets/zoom/e32-72021f4a7c760abf.webp",
+      "original_image": "assets/originals/72021f4a7c760abf.png",
+      "slide_image": "assets/display/slide-d0eb94df1bfe5efc.webp",
+      "original_filename": "Proliferative Diabetic Retinopathy Fundus - Clinical Photo.png",
+      "visual_target": "Fundus photograph showing sharp optic disc margins, thin retinal arteries, scattered intraretinal hemorrhages, hard exudates, and extensive neovascularization around the disc.",
+      "visual_clues": "Dense fine neovascular vessels radiate around the sharp-margined optic disc alongside scattered dot/flame hemorrhages and attenuated arterioles."
+    },
+    {
+      "question_id": "q-e32-population-cutoffs-individual-trend",
+      "collection": "E32",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "interpretation",
+      "source_group_id": "g-60ea1ef563466689de04",
+      "condition_name": "Prediabetes and laboratory reference ranges",
+      "condition_overview": "Diagnostic thresholds for fasting glucose and HbA1c are population norms; A1c risk is a continuum and individual trends over time matter even within reference limits.",
+      "tested_concept": "Diagnostic cutoffs (e.g., fasting glucose 99 vs 100 mg/dL, or TSH within 0–5) are population norms; clinicians must follow an individual patient's longitudinal trend because risk is a continuum",
+      "stem": "A 42-year-old man with obesity has annual fasting plasma glucose values rising steadily from 84 to 92 to 99 mg/dL and HbA1c rising from 5.2% to 5.6% over 3 years. Which interpretation best reflects endocrine diagnostic principles?",
+      "options": [
+        "Cutoffs are population norms, so an upward personal trend signals rising risk",
+        "A value of 99 mg/dL is biologically distinct from 100 mg/dL by assay precision",
+        "Normal reference values exclude metabolic risk until fasting glucose exceeds 125",
+        "Hormone and glucose thresholds have narrow fixed ranges identical to serum K⁺"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Diagnostic cutoffs for prediabetes (fasting glucose 100–125 mg/dL, A1c 5.7–6.4%) are population-based norms rather than sharp biologic cliffs, and 99 vs 100 mg/dL lies within laboratory measurement error. Step 2. Just as an individual has a personal thyroid TSH set point within the population range, A1c and glucose risk form a continuum, so a steady upward personal trend warrants proactive counseling even before crossing a threshold.",
+      "choice_rationales": [
+        "Following an individual patient's upward trajectory recognizes that population cutoffs do not capture each person's baseline set point.",
+        "A 1 mg/dL difference between 99 and 100 mg/dL falls within routine laboratory error rather than representing a sharp biologic boundary.",
+        "Cardiometabolic risk rises along a continuum below 125 mg/dL; waiting for overt diabetes misses the window for prevention.",
+        "Unlike narrow electrolyte ranges such as Na⁺ and K⁺, endocrine parameters vary widely by individual set point, sex, and time of day."
+      ],
+      "citations": [
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "question_id": "q-e32-acute-lens-blurring-vs-retinopathy",
+      "collection": "E32",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "mechanism",
+      "source_group_id": "g-c9564198d7755df14351",
+      "condition_name": "Acute diabetic blurred vision",
+      "condition_overview": "Acute hyperglycemia alters lens osmolality and focusing to cause reversible blurred vision, distinct from chronic microvascular diabetic retinopathy.",
+      "tested_concept": "Acute blurred vision during hyperglycemia is caused by high osmolality altering the crystalline lens and its focusing, rather than chronic retinal neovascularization",
+      "stem": "A 50-year-old man newly presenting with polyuria, polydipsia, and random blood glucose of 295 mg/dL reports recent blurred vision, but dilated funduscopy is completely normal. What is the primary mechanism of his visual symptom?",
+      "options": [
+        "Microvascular occlusion of the vasa nervorum supplying the optic nerve",
+        "Hyperosmolar fluid shifts altering crystalline lens shape and focusing",
+        "Vitreous hemorrhage from fragile neovascular tufts at the optic disc",
+        "Irreversible glycation of retinal photoreceptors over the past week"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Acute visual blurring at the time of severe hyperglycemia with a normal fundus exam reflects an acute metabolic complication rather than chronic microvascular retinopathy. Step 2. High plasma osmolality draws water into or alters the hydration of the crystalline lens, changing its refractive focusing until blood glucose normalizes, whereas retinopathy and visual field loss arise from progressive small-vessel disease over years.",
+      "choice_rationales": [
+        "Vasa nervorum ischemia causes peripheral somatic and autonomic neuropathy rather than acute refractive blurring.",
+        "Hyperglycemia-induced osmotic changes in the lens alter refractive focusing and cause reversible acute blurred vision.",
+        "Vitreous hemorrhage causes abrupt visual loss with abnormal funduscopy in advanced proliferative retinopathy, not a normal eye exam.",
+        "Chronic structural protein glycation damages vessels over years rather than destroying photoreceptors within a week."
+      ],
+      "citations": [
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 22
+        },
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 23
+        }
+      ]
+    },
+    {
+      "question_id": "q-e32-counter-regulatory-hormones-stress-diabetes",
+      "collection": "E32",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "mechanism",
+      "source_group_id": "g-d8128e65fbdfb6d23be4",
+      "condition_name": "Secondary and stress-related diabetes",
+      "condition_overview": "Counter-regulatory hormones (cortisol, growth hormone, catecholamines, glucagon) antagonize insulin action, precipitating secondary diabetes or acute hyperglycemic crises during illness.",
+      "tested_concept": "Cortisol, growth hormone, catecholamines, and glucagon antagonize insulin; Cushing disease and severe infection precipitate hyperglycemia via this counter-regulatory surge",
+      "stem": "A 46-year-old woman with central obesity, purple abdominal striae, hypertension, and a buffalo hump develops fasting glucose of 162 mg/dL. Which mechanism directly explains her secondary diabetes?",
+      "options": [
+        "Autoimmune lymphocytic destruction of pancreatic islet beta cells",
+        "Iron deposition within pancreatic acini causing exocrine insufficiency",
+        "Counter-regulatory hormone excess increasing hepatic gluconeogenesis",
+        "Increased renal tubular expression of SGLT2 glucose transporters"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Central obesity, purple striae, buffalo hump, and hypertension point to Cushing disease (cortisol excess). Step 2. Cortisol—alongside growth hormone, catecholamines, and glucagon—is a counter-regulatory hormone that antagonizes insulin by stimulating hepatic gluconeogenesis and inducing peripheral insulin resistance, producing secondary (stress-related) diabetes.",
+      "choice_rationales": [
+        "Autoimmune beta-cell destruction causes primary type 1 diabetes rather than cortisol-driven secondary diabetes.",
+        "Iron overload (hemochromatosis) causes secondary diabetes through beta-cell destruction and insulin deficiency rather than Cushing features.",
+        "Excess cortisol antagonizes insulin action and drives hepatic gluconeogenesis and peripheral resistance.",
+        "SGLT2 upregulation is not the mechanism of glucocorticoid-induced hyperglycemia in Cushing disease."
+      ],
+      "citations": [
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 12
+        },
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 34
+        }
+      ]
+    },
+    {
+      "question_id": "q-e32-iv-vs-subcutaneous-insulin-depot",
+      "collection": "E32",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "mechanism",
+      "source_group_id": "g-5c3951d710a7499db335",
+      "condition_name": "Hyperosmolar hyperglycemic state management",
+      "condition_overview": "In hypovolemic hyperglycemic crises, peripheral vasoconstriction impairs subcutaneous insulin absorption and risks a delayed depot surge causing severe hypoglycemia once fluids restore perfusion.",
+      "tested_concept": "IV regular insulin is required in severe hypovolemic HHS/DKA because peripheral vasoconstriction traps subcutaneous insulin as a depot that floods circulation after volume resuscitation",
+      "stem": "A 58-year-old man with hyperosmolar hyperglycemic state has blood pressure 90/60 mmHg, pulse 112/min, dry mucous membranes, and blood glucose 842 mg/dL. Why is intravenous regular insulin preferred over repeated subcutaneous injections?",
+      "options": [
+        "Intravenous regular insulin avoids shifting extracellular K⁺ into cells",
+        "Subcutaneous regular insulin is inactivated by plasma osmolality above 320",
+        "Intravenous insulin selectively suppresses ketogenesis without lowering glucose",
+        "Subcutaneous depots can absorb abruptly after fluids restore perfusion"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Severe hypovolemia triggers compensatory peripheral vasoconstriction, markedly slowing absorption from subcutaneous tissue. Step 2. Repeated subcutaneous injections accumulate as an unabsorbed depot; once IV fluids restore peripheral blood flow, the trapped insulin enters the circulation all at once and precipitates life-threatening hypoglycemia, whereas IV regular insulin provides predictable titration with smaller doses.",
+      "choice_rationales": [
+        "IV insulin strongly drives extracellular K⁺ into cells, which is why serum K⁺ must be checked and replaced carefully.",
+        "High serum osmolality does not chemically inactivate insulin; poor perfusion is the barrier to subcutaneous absorption.",
+        "IV regular insulin lowers blood glucose robustly and restores GLUT4 uptake as well as suppressing hepatic output and lipolysis.",
+        "Restoring peripheral perfusion releases accumulated subcutaneous insulin depots rapidly, risking severe hypoglycemia."
+      ],
+      "citations": [
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 35
+        }
+      ]
+    },
+    {
+      "question_id": "q-e34-hyperprolactinemia-mechanisms-by-level",
+      "collection": "E34",
+      "exam_block": "postquiz",
+      "category": "Diagrams/Graphs/Tables",
+      "source_origin": "lecture",
+      "format_type": "matching",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "mechanism",
+      "condition_name": "Hyperprolactinemia",
+      "condition_overview": "Prolactin is uniquely under tonic hypothalamic dopamine inhibition; elevated TRH, D2-blocking drugs, stalk compression, lactotroph adenomas, and impaired renal clearance all raise serum prolactin.",
+      "tested_concept": "Mapping non-prolactinoma hyperprolactinemia causes by level: Cause 1 = severe primary hypothyroidism (high TRH), Cause 2 = D2-blocking drugs (antipsychotics/metoclopramide), Cause 3 = stalk/suprasellar compression, Cause 4 = renal insufficiency",
+      "stem": "A 34-year-old woman taking regular metoclopramide for gastroparesis develops bilateral galactorrhea and amenorrhea with a normal pituitary MRI and normal TSH. Which labeled pathway in the diagram accounts for her hyperprolactinemia?",
+      "options": [
+        "Cause 2 — blockade of tonic hypothalamic dopamine inhibition",
+        "Cause 1 — excess hypothalamic TRH stimulating lactotrophs",
+        "Cause 3 — mechanical compression of the hypophyseal portal stalk",
+        "Cause 4 — impaired systemic clearance of circulating prolactin"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Metoclopramide (Reglan) is an antiemetic that blocks dopamine D₂ receptors within the hypothalamic-pituitary tuberoinfundibular system, directly opposing tonic dopamine inhibition of lactotrophs. Step 2. In the diagram, Cause 1 is severe primary hypothyroidism (raising TRH), Cause 2 is dopamine-blocking drugs (first-generation antipsychotics, risperidone, paliperidone, metoclopramide), Cause 3 is suprasellar/stalk lesions interrupting portal dopamine transport, and Cause 4 is renal insufficiency reducing prolactin clearance.",
+      "choice_rationales": [
+        "Metoclopramide acts at Cause 2 by blocking dopamine D₂ receptors and lifting tonic inhibition of prolactin release.",
+        "Cause 1 represents severe primary hypothyroidism raising TRH, which is excluded by her normal serum TSH.",
+        "Cause 3 represents stalk compression by a suprasellar or infundibular lesion, which is excluded by her normal pituitary MRI.",
+        "Cause 4 represents decreased renal clearance in chronic kidney disease rather than a medication D₂-blocking effect."
+      ],
+      "citations": [
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 9
+        }
+      ],
+      "visual_kind": "image",
+      "source_id": "s-fb7e1f7db72b8d4dd129",
+      "source_group_id": "g-fb7e1f7db72b8d4dd129",
+      "variant_id": "v-c3d95bf359ea4a98",
+      "image": "assets/display/e34-c3d95bf359ea4a98.webp",
+      "zoom_image": "assets/zoom/e34-c3d95bf359ea4a98.webp",
+      "original_image": "assets/originals/fb7e1f7db72b8d4d.png",
+      "slide_image": "assets/display/slide-c7913ef3103095cd.webp",
+      "original_filename": "Hyperprolactinemia Mechanisms by Level - Diagram.png",
+      "visual_target": "Anatomic diagram of hypothalamic-pituitary-systemic prolactin regulation with four labeled causes (Cause 1 acting on TRH, Cause 2 blocking Dopamine, Cause 3 blocking portal stalk transport, Cause 4 blocking Renal clearance).",
+      "visual_clues": "Cause 1 stimulates TRH; Cause 2 directly inhibits Dopamine; Cause 3 blocks the hypophyseal portal stalk; Cause 4 blocks renal clearance."
+    },
+    {
+      "question_id": "q-e34-prolactin-kisspeptin-hypogonadism",
+      "collection": "E34",
+      "exam_block": "postquiz",
+      "category": "Diagrams/Graphs/Tables",
+      "source_origin": "lecture",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "mechanism",
+      "condition_name": "Hyperprolactinemia-induced hypogonadotropic hypogonadism",
+      "condition_overview": "Hyperprolactinemia suppresses hypothalamic Kiss1 neurons and kisspeptin secretion, reducing GnRH drive to the anterior pituitary and lowering LH and FSH.",
+      "tested_concept": "Prolactin binds PRLR on hypothalamic Kiss1 neurons (Neuron X) to decrease kisspeptin (Mediator X), suppressing GnRH signaling and causing hypogonadotropic hypogonadism",
+      "stem": "A 29-year-old woman with a prolactin-secreting microadenoma presents with anovulation and infertility. In the signaling pathway shown, what is Mediator X whose reduction suppresses downstream GnRH neuron activity?",
+      "options": [
+        "Somatostatin",
+        "Kisspeptin",
+        "Dopamine",
+        "Oxytocin"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Elevated circulating prolactin binds prolactin receptors (PRLR) on hypothalamic Kiss1 neurons (Neuron X) in the AVPV and arcuate nuclei. Step 2. Prolactin suppresses kisspeptin (Mediator X) release, reducing stimulatory drive to GnRH neurons, which decreases pulsatile GnRH, impairs pituitary LH and FSH secretion, and leads to hypogonadotropic hypogonadism and infertility.",
+      "choice_rationales": [
+        "Somatostatin inhibits growth hormone and TSH release from the pituitary rather than mediating Kiss1 drive to GnRH neurons.",
+        "Prolactin inhibits Kiss1 neurons to reduce kisspeptin release, directly diminishing GnRH neuron stimulation.",
+        "Dopamine tonically inhibits pituitary lactotrophs rather than serving as the Kiss1 neuron stimulator of GnRH.",
+        "Oxytocin is a posterior pituitary hormone driving milk ejection and uterine contraction, not hypothalamic GnRH regulation."
+      ],
+      "citations": [
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 14
+        },
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 15
+        }
+      ],
+      "visual_kind": "image",
+      "source_id": "s-2790d24a57e3fe11c859",
+      "source_group_id": "g-2790d24a57e3fe11c859",
+      "variant_id": "v-f992ddbdc5d58e23",
+      "image": "assets/display/e34-f992ddbdc5d58e23.webp",
+      "zoom_image": "assets/zoom/e34-f992ddbdc5d58e23.webp",
+      "original_image": "assets/originals/2790d24a57e3fe11.png",
+      "slide_image": "assets/display/slide-7e5b4e31797c7e91.webp",
+      "original_filename": "Hyperprolactinemia-Induced Hypogonadism Mechanism - Diagram.png",
+      "visual_target": "Hypothalamic-pituitary-ovarian pathway showing elevated prolactin binding PRLR on Neuron X, lowering Mediator X, decreasing GnRH signaling, and reducing pituitary LH and FSH.",
+      "visual_clues": "Elevated prolactin acts via PRLR on Neuron X to lower Mediator X upstream of the GnRH neuron, causing loss of LH/FSH and ovarian stimulation."
+    },
+    {
+      "question_id": "q-e34-estrogen-deficiency-osteoporosis-both-sexes",
+      "collection": "E34",
+      "exam_block": "postquiz",
+      "category": "Diagrams/Graphs/Tables",
+      "source_origin": "lecture",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "mechanism",
+      "condition_name": "Hyperprolactinemia-induced osteoporosis",
+      "condition_overview": "Estrogen is the active sex steroid maintaining bone density in both women and men; hypogonadism from untreated hyperprolactinemia accelerates bone loss by increasing osteoblast apoptosis and osteoclast resorption.",
+      "tested_concept": "Hormone X is estrogen, the active bone-protective sex steroid in both women and men; its deficiency removes inhibition of osteoblast apoptosis and allows increased RANKL-driven osteoclast resorption",
+      "stem": "A 38-year-old man with untreated hyperprolactinemia and hypogonadism develops accelerated osteoporosis. Which statement accurately identifies Hormone X in the diagram and explains his bone loss?",
+      "options": [
+        "Calcitonin; low gonadal feedback increases osteocyte apoptosis and remodeling",
+        "Prolactin; direct binding to osteoclasts accelerates RANKL-driven bone resorption",
+        "Estrogen; deficiency removes protection against osteoblast apoptosis in both sexes",
+        "IGF-1; hypogonadism eliminates hepatic synthesis of bone-forming growth factors"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Hormone X is estrogen, which maintains bone mass by decreasing osteoblast and osteocyte apoptosis while promoting osteoclast apoptosis and inhibiting RANKL-induced osteoclast differentiation. Step 2. Estrogen is the active sex steroid in bone in men as well as women; hyperprolactinemia-induced hypogonadism lowers estrogen in both sexes, causing loss of bone-formation maintenance and accelerated bone resorption.",
+      "choice_rationales": [
+        "Calcitonin inhibits osteoclasts acutely but does not produce the coordinated osteoblast, osteocyte, and T-cell effects shown for Hormone X.",
+        "Bone loss in hyperprolactinemia is mediated indirectly through hypogonadism and estrogen deficiency rather than direct prolactin action on bone.",
+        "Estrogen is the active bone-maintaining sex steroid in both men and women, and its loss increases osteoblast apoptosis and osteoclast resorption.",
+        "IGF-1 mediates growth hormone signaling rather than the estrogen-mediated osteoblast/osteoclast pathway illustrated."
+      ],
+      "citations": [
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 19
+        }
+      ],
+      "visual_kind": "image",
+      "source_id": "s-aaabd896dc000142750d",
+      "source_group_id": "g-aaabd896dc000142750d",
+      "variant_id": "v-bc75166ea15d6dea",
+      "image": "assets/display/e34-bc75166ea15d6dea.webp",
+      "zoom_image": "assets/zoom/e34-bc75166ea15d6dea.webp",
+      "original_image": "assets/originals/aaabd896dc000142.png",
+      "slide_image": "assets/display/slide-6fd77cb607a8cc78.webp",
+      "original_filename": "Estrogen Regulation of Bone Remodeling - Diagram.png",
+      "visual_target": "Bone remodeling diagram showing Hormone X acting on osteocytes (↓ apoptosis), osteoblasts (↓ apoptosis, ↓ oxidative stress, ↓ NF-κB), T-cells, and osteoclasts (↑ apoptosis, ↓ RANKL differentiation).",
+      "visual_clues": "Hormone X maintains bone formation by decreasing osteoblast apoptosis while inhibiting bone resorption by increasing osteoclast apoptosis and blocking RANKL differentiation."
     }
   ],
   "cases": [],
