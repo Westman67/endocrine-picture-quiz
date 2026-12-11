@@ -86,10 +86,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Neurofilament immunohistochemistry selectively highlights the pale posterior lobe (neurohypophysis) in the upper-right inset. Step 2. Because the posterior pituitary is a neural extension storing hypothalamic neurosecretions, it consists of unmyelinated vasopressinergic and oxytocinergic axons, Herring bodies, and glial pituicytes.",
       "choice_rationales": [
-        "Lipid-laden polygonal cells in radial cords characterize the zona fasciculata of the adrenal cortex rather than the neurofilament-positive posterior pituitary.",
-        "Neurofilament-positive staining confirms axonal processes; the posterior lobe houses unmyelinated hypothalamic axons, distended Herring bodies, and supportive pituicytes.",
-        "Epithelial cords containing chromophobes, acidophils, and basophils populate the neurofilament-negative anterior lobe on the left; staining that larger lobe would point to adenohypophysis.",
-        "Colloid-filled follicles define the thyroid gland rather than the neurohypophysis."
+        "Incorrect: lipid-laden polygonal cells arranged in radial cortical cords characterize the cortisol-producing zona fasciculata of the adrenal cortex rather than the neurofilament-positive posterior pituitary.",
+        "Correct: positive neurofilament IHC confirms neural axonal tissue—the posterior pituitary (neurohypophysis) consists of unmyelinated hypothalamic axons from the SON/PVN, dilated Herring bodies storing ADH/oxytocin, and supportive pituicytes.",
+        "Incorrect: epithelial hormone-secreting cords containing chromophobes, acidophils, and basophils populate the neurofilament-negative anterior pituitary (adenohypophysis) derived from Rathke pouch.",
+        "Incorrect: colloid-filled epithelial follicles surrounded by fenestrated capillaries define the thyroid gland rather than the axonal neurohypophysis."
       ],
       "visual_clues": [
         "The brown neurofilament IHC inset selectively lights up only the smaller, pale posterior pituitary lobe."
@@ -2790,10 +2790,10 @@
       "correct_index": 1,
       "explanation": "Step 1. The diagram shows two hypothalamic inputs converging on anterior pituitary prolactin: a stimulatory green (+) signal at A (TRH) and an inhibitory red (−) signal at B (dopamine). Step 2. In primary hypothyroidism, low circulating T₃/T₄ reduces negative feedback on the hypothalamus, raising TRH (A), which cross-stimulates pituitary lactotropes and causes hyperprolactinemia.",
       "choice_rationales": [
-        "Dopamine occupies position B and tonically inhibits rather than stimulates prolactin secretion; blocking dopamine receptors (not raising dopamine) elevates prolactin.",
-        "Reduced thyroid hormone negative feedback increases hypothalamic TRH (A), which stimulates prolactin release in addition to TSH.",
-        "Somatostatin inhibits GH and clinically TSH rather than stimulating lactotropes.",
-        "CRH drives pituitary ACTH secretion and does not mediate hypothyroidism-associated galactorrhea."
+        "Incorrect: hypothalamic dopamine occupies position B and exerts tonic inhibitory control over anterior pituitary lactotrophs via D₂ receptors; blocking dopamine (not raising it) elevates prolactin.",
+        "Correct: in untreated primary hypothyroidism, low free T₄ removes negative feedback on the hypothalamus, elevating TRH (position A), which stimulates pituitary lactotrophs alongside thyrotropes to cause hyperprolactinemia and galactorrhea.",
+        "Incorrect: hypothalamic somatostatin (GHIH) inhibits anterior pituitary GH and TSH secretion rather than disinhibiting or stimulating lactotrophs during hypothyroidism.",
+        "Incorrect: corticotropin-releasing hormone (CRH) drives anterior pituitary POMC/ACTH secretion in the HPA axis and does not mediate hypothyroidism-associated galactorrhea."
       ],
       "visual_clues": [
         "Left hypothalamic oval (A) with a green plus arrow stimulating Prolactin",
@@ -3074,10 +3074,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Hormone X secreted from bone osteocytes/osteoblasts in response to high phosphate or calcitriol is FGF23 (a phosphatonin requiring the transmembrane coreceptor α-Klotho in the kidney and parathyroid glands). Step 2. While both FGF23 and PTH increase urinary phosphate excretion by downregulating proximal tubular NaPi-2a/NaPi-2c cotransporters, FGF23 inhibits renal 1α-hydroxylase to lower calcitriol (Effect B) and reduce gut phosphate absorption—directly opposing PTH's stimulation of 1α-hydroxylase.",
       "choice_rationales": [
-        "PTH (not FGF23) stimulates renal 1α-hydroxylase to raise calcitriol and enhance gut absorption.",
-        "Correct. While both FGF23 and PTH promote renal phosphaturia via NaPi-2a/2c suppression, FGF23 inhibits 1α-hydroxylase and lowers calcitriol (Effect B) to reduce gut phosphate absorption.",
-        "Distal tubular calcium reabsorption is driven by PTH rather than the bone-derived phosphatonin FGF23.",
-        "Calcitonin (not FGF23) directly inhibits osteoclastic bone resorption."
+        "Incorrect: parathyroid hormone (PTH)—not FGF23—stimulates renal proximal tubular 1α-hydroxylase to increase calcitriol synthesis and enhance intestinal Ca²⁺/PO₄³⁻ absorption.",
+        "Correct: although both FGF23 and PTH promote renal phosphaturia by downregulating NaPi-2a/2c, osteocyte-derived FGF23 (with α-Klotho) inhibits renal 1α-hydroxylase (Effect B) to lower calcitriol and curb gut phosphate uptake.",
+        "Incorrect: activating distal tubular calcium reabsorption (via TRPV5) is a classic renal action of PTH rather than the bone-derived phosphatonin FGF23.",
+        "Incorrect: directly suppressing osteoclastic bone resorption is the physiologic action of thyroid C-cell calcitonin rather than osteocyte FGF23."
       ],
       "visual_clues": [
         "Hormone X originates directly from bone osteocytes/osteoblasts",
@@ -3610,10 +3610,10 @@
       "correct_index": 1,
       "explanation": "Step 1. The classic HAM triad—Hypoparathyroidism, Adrenal insufficiency (fatigue/hyperpigmentation), and Mucocutaneous candidiasis—identifies autoimmune polyendocrine syndrome type 1 (APS-1), caused by AIRE gene mutations impairing immune tolerance. Step 2. Because PTH is required to stimulate renal 1α-hydroxylase (converting 25-OH-D to active calcitriol), chronic hypoparathyroidism (and severe CKD) requires active calcitriol (1,25-(OH)₂D) plus oral calcium to bypass impaired renal activation.",
       "choice_rationales": [
-        "Incorrect: candidiasis does not block hepatic 25-hydroxylation. The missing step is renal activation.",
-        "Correct: PTH normally drives renal 1α-hydroxylase. Without it, cholecalciferol is poorly turned into the active form, while calcitriol is already active and raises gut Ca²⁺ absorption directly.",
-        "Incorrect: adrenal insufficiency does not cause a selective loss of vitamin D from the gut.",
-        "Incorrect: high phosphate restrains activation but does not destroy oral vitamin D₃."
+        "Incorrect: chronic mucocutaneous candidiasis in APS-1 (AIRE mutation) reflects defective T-cell immunity rather than impairing hepatic 25-hydroxylation of vitamin D.",
+        "Correct: renal 1α-hydroxylase requires PTH stimulation to convert 25(OH)D into active 1,25(OH)₂D; in APS-1 hypoparathyroidism, oral cholecalciferol is poorly activated whereas oral calcitriol bypasses this step to directly restore gut Ca²⁺ absorption.",
+        "Incorrect: autoimmune primary adrenal insufficiency does not cause selective intestinal malabsorption or wasting of oral cholecalciferol.",
+        "Incorrect: hyperphosphatemia inhibits renal 1α-hydroxylase activity (and raises FGF23), but it does not chemically degrade oral vitamin D₃ in the gut or circulation."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -3663,10 +3663,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Young onset (<30), family history, mild asymptomatic hypercalcemia (<11 mg/dL), normal/mildly elevated PTH, and LOW 24-hour urine calcium / low calcium-to-creatinine clearance ratio establish familial hypocalciuric hypercalcemia (FHH), most often from autosomal-dominant inactivating CaSR variants (FHH1). Step 2. Because the defective CaSR causes both parathyroid chief cells and renal TAL/DCT tubules to sense serum calcium as too low, parathyroidectomy fails to cure it and is contraindicated—rule out FHH before surgery and manage with reassurance alone.",
       "choice_rationales": [
-        "Incorrect: subtotal parathyroidectomy removes tissue but does not repair the inherited CaSR in kidney and remaining cells, so it does not cure FHH.",
-        "Correct: the inactivating CaSR variant only raises the set point for Ca²⁺ in a benign way. There is no disease to remove, so observation avoids a useless and risky operation.",
-        "Incorrect: prednisone reduces macrophage calcitriol production in granulomatous disease. His PTH and family history point to a receptor set point instead.",
-        "Incorrect: calcitriol and calcium raise serum Ca²⁺ and would worsen his hypercalcemia."
+        "Incorrect: subtotal parathyroidectomy removes parathyroid tissue without fixing the inherited inactivating CaSR mutation in the remaining parathyroid cells and kidneys, so hypercalcemia persists.",
+        "Correct: autosomal dominant loss-of-function CaSR mutations in FHH benignly raise the calcium set-point (mild hypercalcemia <12 mg/dL, inappropriately normal/high PTH, hypocalciuria with Ca/Cr <0.01); reassurance without surgery avoids an unnecessary operation.",
+        "Incorrect: oral prednisone suppresses extrarenal macrophage 1α-hydroxylase in granulomatous hypercalcemia (low PTH, high calcitriol), which does not fit his family history, elevated PTH, and hypocalciuria.",
+        "Incorrect: lifelong calcitriol and oral calcium are used for hypoparathyroidism and would dangerously worsen his serum calcium level."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -3793,10 +3793,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Rapid lysis of malignant cells releases intracellular K⁺, PO₄³⁻, and nucleic acids (uric acid), producing tumor lysis syndrome—where excess serum phosphate binds circulating Ca²⁺ to cause secondary hypocalcemia alongside AKI and arrhythmia risk. Step 2. When hypocalcemia in tumor lysis syndrome is asymptomatic (no tetany or QT prolongation), exogenous calcium is generally avoided because raising Ca²⁺ in the setting of severe hyperphosphatemia accelerates calcium-phosphate precipitation in kidneys and tissues.",
       "choice_rationales": [
-        "Incorrect: CaSR activation suppresses PTH. The concern with giving calcium here is precipitation, not rebound.",
-        "Incorrect: intravenous Ca²⁺ does not depend on intestinal vitamin D receptors, so chemotherapy blocking uptake is not the issue.",
-        "Correct: phosphate released from lysed cells is high. Adding calcium raises the calcium-phosphate product and deposits crystals in kidney and tissue, worsening injury. His lack of tetany or QT change means the risk outweighs benefit.",
-        "Incorrect: high K⁺ adds arrhythmia risk and does not protect him."
+        "Incorrect: calcium activates parathyroid CaSR to suppress PTH rather than causing rebound hypercalcemia; the danger of IV calcium in tumor lysis syndrome is calcium-phosphate crystal precipitation.",
+        "Incorrect: intravenous calcium enters the circulation directly without depending on intestinal vitamin D receptors (VDR), so chemotherapy effects on gut absorption are irrelevant.",
+        "Correct: massive lysis releases huge intracellular phosphate loads (8.9 mg/dL); giving exogenous calcium raises the Ca × PO₄ product and accelerates metastatic calcium-phosphate precipitation in renal tubules and soft tissues, outweighing benefit when asymptomatic.",
+        "Incorrect: severe hyperkalemia (6.3 mEq/L) destabilizes myocardial resting potential and heightens lethal arrhythmia risk—it does not protect against hypocalcemic arrhythmias."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -3948,10 +3948,10 @@
       "correct_index": 2,
       "explanation": "Step 1. In chronic hypernatremia (>48 hours or unknown duration), brain cells synthesize intracellular idiogenic osmoles to restore cell volume against extracellular hypertonicity. Step 2. Because these intracellular osmoles dissipate slowly, lowering plasma Na⁺ faster than 0.5 mmol/L/hr creates an osmotic gradient driving water into brain cells and causing life-threatening cerebral edema.",
       "choice_rationales": [
-        "Incorrect: giving free water does not block V₂ receptors.",
-        "Incorrect: urea crosses membranes freely and does not drive the harmful water shift.",
-        "Correct: brain cells built up osmoles to hold water during chronic hypernatremia. If replacement lowers plasma Na⁺ faster than they can be shed, water moves into brain cells and causes edema.",
-        "Incorrect: the harm is osmotic water movement into brain cells, not an AVP surge."
+        "Incorrect: administering hypotonic free water does not antagonize collecting-duct V₂ receptors or induce nephrogenic diabetes insipidus; the hazard is osmotic brain swelling.",
+        "Incorrect: urea diffuses freely across cell membranes (ineffective osmole) and does not shrink hypothalamic osmoreceptors or drive the dangerous water shift during rapid Na⁺ correction.",
+        "Correct: during chronic hypernatremia, brain cells accumulate intracellular idiogenic osmoles to defend cell volume; lowering plasma Na⁺ faster than 0.5 mmol/L/hr outpaces osmole clearance, drawing water into neurons and causing lethal cerebral edema.",
+        "Incorrect: rapid sodium correction injures the brain through osmotic water influx into hyperosmolar neurons rather than triggering pituicyte retraction or an uncontrolled AVP surge."
       ],
       "visual_clues": [],
       "visual_target": "Text-only cross-lecture synthesis item",
@@ -4531,10 +4531,10 @@
       "correct_index": 0,
       "explanation": "Step 1. In DKA, loss of insulin-stimulated Na⁺/K⁺-ATPase uptake and metabolic acidosis shift intracellular K⁺ into extracellular fluid, raising measured serum K⁺ even though osmotic diuresis causes a total-body K⁺ deficit. Step 2. Simultaneously, severe extracellular hyperglycemia creates an effective osmotic gradient pulling water out of cells, diluting measured serum Na⁺ (requiring glucose-corrected Na⁺ calculation).",
       "choice_rationales": [
-        "Correct: lost insulin/acidosis shifts K⁺ extracellularly, and effective hyperglycemia pulls intracellular water into plasma to produce dilutional hyponatremia requiring glucose correction.",
-        "Incorrect: DKA reflects absolute insulin deficiency (not excess), and insulin normally drives K⁺ INTO cells while aldosterone raises Na⁺ and lowers K⁺.",
-        "Incorrect: DKA patients have total-body potassium depletion from osmotic diuresis despite high initial serum K⁺, not true total-body K⁺ excess.",
-        "Incorrect: C-peptide is very low in T1DM/DKA and does not chelate plasma sodium ions."
+        "Correct: absolute insulin deficiency and metabolic acidosis shift intracellular K⁺ out into plasma (masking true total-body K⁺ depletion), while effective hyperglycemia pulls water from cells into plasma to dilute measured Na⁺ (requiring glucose correction).",
+        "Incorrect: DKA represents absolute insulin lack (not excess), insulin normally drives K⁺ into cells via Na⁺/K⁺-ATPase/Na⁺-H⁺ exchange, and aldosterone promotes Na⁺ retention with K⁺ excretion.",
+        "Incorrect: despite high initial serum K⁺ from extracellular shift, DKA patients actually suffer severe total-body K⁺ depletion from glycosuric osmotic diuresis rather than true total-body K⁺ excess.",
+        "Incorrect: endogenous C-peptide is severely low or absent in type 1 diabetes/DKA, and C-peptide does not bind or chelate plasma sodium ions."
       ],
       "visual_clues": [],
       "visual_target": "Text-only cross-lecture synthesis item",
@@ -4707,10 +4707,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Inferior parathyroid glands arise from the 3rd pharyngeal pouch alongside the thymus (explaining variable descent toward the mediastinum and combined thymic/parathyroid loss in DiGeorge syndrome), whereas superior glands arise from the 4th pouch. Step 2. Iatrogenic neck/thyroid surgery is the most common cause of hypoparathyroidism; without PTH to stimulate renal 1α-hydroxylase, conventional vitamin D₃ cannot be activated efficiently, so oral calcitriol (1,25-(OH)₂D) plus oral calcium is required.",
       "choice_rationales": [
-        "The fourth pharyngeal pouch gives rise to the superior parathyroid glands, which migrate a shorter, more predictable distance.",
-        "Parathyroid glands are endodermal rather than neural crest derivatives.",
-        "The thyroglossal duct guides descent of the thyroid gland from the foramen cecum, not the inferior parathyroids.",
-        "Correct. Inferior parathyroid glands co-migrate with the thymus from the third pharyngeal pouch (explaining ectopic mediastinal locations and DiGeorge syndrome); post-surgical hypoparathyroidism requires calcitriol plus oral calcium."
+        "Incorrect: the fourth pharyngeal pouch forms the superior parathyroid glands, which migrate a much shorter distance and typically stay tightly posterior to the upper thyroid poles.",
+        "Incorrect: parathyroid chief cells differentiate from pharyngeal pouch endoderm (not neural crest ectoderm, which forms the adrenal medulla and enteric ganglia).",
+        "Incorrect: the thyroglossal duct traces descent of the thyroid gland from the foramen cecum at the tongue base and does not guide migration of the inferior parathyroid glands.",
+        "Correct: the inferior parathyroid glands arise with the thymus from the third pharyngeal pouch and descend farther (explaining ectopic mediastinal locations and DiGeorge 22q11.2 syndrome); permanent post-op hypoparathyroidism requires calcitriol plus oral calcium."
       ],
       "visual_clues": [],
       "visual_target": "Text-only cross-lecture synthesis item",
@@ -4764,10 +4764,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Calcitriol acts through the vitamin D receptor (VDR), a ligand-activated nuclear transcription factor in the steroid/thyroid superfamily; target-tissue VDR defects (vitamin D-dependent rickets type II) impair intestinal Ca²⁺ absorption despite markedly elevated calcitriol and compensatory secondary HPT. Step 2. By contrast, CaSR sits on parathyroid chief cells and renal TAL/DCT tubules; inactivating CaSR mutations blunt calcium sensing at both sites, causing familial hypocalciuric hypercalcemia (FHH).",
       "choice_rationales": [
-        "Inactivating CaSR mutations cause autosomal-dominant familial hypocalciuric hypercalcemia (FHH), not hypocalcemic rickets.",
-        "Activating CaSR mutations cause hypocalcemia with suppressed (not elevated) PTH.",
-        "Correct. Vitamin D–dependent rickets type II arises from target-tissue defects in the nuclear vitamin D receptor (VDR), causing impaired gut Ca²⁺ absorption and secondary HPT despite elevated calcitriol.",
-        "Renal 1α-hydroxylase deficiency prevents activation of 25-OH-D, resulting in low (not elevated) serum calcitriol."
+        "Incorrect: inactivating CaSR mutations cause autosomal dominant familial hypocalciuric hypercalcemia (FHH) with mild hypercalcemia and hypocalciuria, not hypocalcemic rickets.",
+        "Incorrect: activating CaSR mutations cause autosomal dominant hypocalcemia with suppressed (low) PTH rather than secondary hyperparathyroidism with elevated calcitriol.",
+        "Correct: vitamin D–dependent rickets type II stems from end-organ resistance at the nuclear vitamin D receptor (VDR), impairing intestinal Ca²⁺ absorption and driving hypocalcemia, secondary hyperparathyroidism, and markedly elevated calcitriol.",
+        "Incorrect: renal 1α-hydroxylase (CYP27B1) deficiency (VDDR type I) blocks conversion of 25(OH)D into 1,25(OH)₂D, producing very low rather than markedly elevated calcitriol."
       ],
       "visual_clues": [],
       "visual_target": "Text-only cross-lecture synthesis item",
@@ -5001,10 +5001,10 @@
       "correct_index": 3,
       "explanation": "Step 1. The diagram shows neural-derived chromaffin tissue (blue medulla) becoming enveloped by layered steroidogenic cortex as the fetal zone regresses and the zona reticularis appears postnatally. Step 2. The adrenal cortex derives from mesoderm (coelomic epithelium), whereas the catecholamine-secreting adrenal medulla derives from neural crest cells (ectoderm).",
       "choice_rationales": [
-        "Oral ectoderm forms Rathke pouch (anterior pituitary), not the adrenal cortex.",
-        "Foregut endoderm forms the thyroid, liver, and pancreas rather than the adrenal cortex.",
-        "This reverses the neural crest lineage: neural crest forms the medulla (modified sympathetic ganglion), not the cortex.",
-        "Mesoderm forms the steroid-producing cortical zones, while ectodermal neural crest cells migrate centrally to form the chromaffin medulla."
+        "Incorrect: oral surface ectoderm (Rathke pouch) forms the anterior pituitary (adenohypophysis), not the steroid-producing adrenal cortex.",
+        "Incorrect: foregut endoderm gives rise to the thyroid follicular epithelium, liver, and endocrine/exocrine pancreas rather than the adrenal cortex or medulla.",
+        "Incorrect: this reverses the neural crest lineage—ectodermal neural crest cells migrate centrally to form the sympathetic chromaffin medulla, not the outer steroidogenic cortex.",
+        "Correct: intermediate mesoderm differentiates into the three steroidogenic zones of the adrenal cortex, whereas neural crest ectoderm migrates inward to form the catecholamine-secreting chromaffin medulla."
       ],
       "visual_clues": [
         "Large pale fetal zone present in early fetal life that regresses by birth",
@@ -5224,10 +5224,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Simple cuboidal follicular epithelial cells (A) surround central thyroglobulin-rich colloid (C) to synthesize T₄ and T₃ under TSH control, whereas the paler parafollicular C cell (B, black circle) sits basally adjacent to the follicle without contacting the lumen. Step 2. Parafollicular C cells secrete calcitonin directly in response to elevated serum Ca²⁺ independent of the hypothalamic-pituitary-thyroid axis (and updated developmental evidence emphasized in lecture assigns C cells to endoderm rather than the older neural crest model).",
       "choice_rationales": [
-        "Thyroxine (T₄) is synthesized by follicular epithelial cells (A) lining the colloid lumen under TSH control.",
-        "Correct. Parafollicular C-cells (B, endodermal in origin) secrete calcitonin in response to elevated serum Ca²⁺, operating independently of the HPT/TSH axis.",
-        "Parathyroid hormone is secreted by chief cells of the parathyroid glands, not thyroid C-cells.",
-        "Thyroid-stimulating hormone (TSH) is secreted by anterior pituitary thyrotropes."
+        "Incorrect: thyroxine (T₄) and triiodothyronine (T₃) are synthesized and secreted by the cuboidal follicular epithelial cells (A) lining the colloid lumen under anterior pituitary TSH control.",
+        "Correct: parafollicular C cells (B, derived from endoderm/ultimobranchial body) reside outside the follicular lumen and secrete calcitonin directly in response to rising serum Ca²⁺, independently of pituitary TSH.",
+        "Incorrect: parathyroid hormone (PTH) is synthesized and secreted by chief cells of the separate parathyroid glands, not by intrathyroidal parafollicular C cells.",
+        "Incorrect: thyroid-stimulating hormone (TSH) is a glycoprotein hormone secreted by anterior pituitary basophilic thyrotropes, not by cells within the thyroid gland."
       ],
       "visual_clues": [
         "A: simple cuboidal follicular epithelium bordering the lumen",
@@ -5503,10 +5503,10 @@
       "correct_index": 3,
       "explanation": "Step 1. PTH restores serum Ca²⁺ via three coordinated actions: osteoclast-mediated bone resorption (A), indirect intestinal Ca²⁺ uptake via calcitriol (B), and direct renal tubular regulation (C). Step 2. In the kidney (C), PTH increases distal-tubule Ca²⁺ reabsorption, promotes 1α-hydroxylase activation, and inhibits proximal-tubule Na⁺/PO₄³⁻ cotransporters (causing phosphaturia) so released bone phosphate does not precipitate with free Ca²⁺.",
       "choice_rationales": [
-        "PTH's intestinal effect (B) is indirect via calcitriol synthesis in the kidney, not a direct enterocyte receptor effect.",
-        "PTH conserves Ca²⁺ and wastes PO₄³⁻—the reverse of this option.",
-        "PTH lowers (not raises) phosphate reabsorption and stimulates (not inhibits) renal 1α-hydroxylase.",
-        "PTH increases renal Ca²⁺ retention while promoting phosphate excretion (↓ PO₄³⁻ reabsorption), keeping free ionized Ca²⁺ elevated without Ca-PO₄ precipitation."
+        "Incorrect: intestinal enterocytes lack PTH receptors; PTH increases gut Ca²⁺ absorption indirectly (at B) by upregulating renal 1α-hydroxylase to synthesize active calcitriol (1,25(OH)₂D).",
+        "Incorrect: this reverses both renal tubular effects—PTH conserves calcium in the distal tubule while promoting phosphate excretion in the proximal tubule.",
+        "Incorrect: PTH inhibits (rather than increases) proximal tubular phosphate reabsorption and stimulates (rather than inhibits) proximal tubular 1α-hydroxylase.",
+        "Correct: PTH raises distal tubular Ca²⁺ reabsorption (TRPV5) while downregulating proximal tubular NaPi-2a/2c to promote phosphaturia, raising free ionized Ca²⁺ without triggering Ca-PO₄ precipitation."
       ],
       "visual_clues": [
         "Parathyroid glands stimulated by hypocalcemia and inhibited by rising blood Ca²⁺",
@@ -5666,10 +5666,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Plasma AVP begins rising at ~280 mOsm/kg (Threshold A), steadily concentrating urine from 24 L/d down to ~1 L/d, whereas conscious thirst kicks in higher at ~288–294 mOsm/kg (Threshold B). Step 2. Conserving water via AVP first prevents further free-water loss before thirst drives water intake—critical when drinking water is not immediately available.",
       "choice_rationales": [
-        "Rising plasma osmolality concentrates (not dilutes) urine as AVP climbs toward 5–6 pg/mL.",
-        "This reverses the two thresholds: AVP turns on before thirst, not after.",
-        "ANP and aldosterone regulate sodium/volume balance rather than the 280 vs. 288–294 mOsm/kg tonicity thresholds shown.",
-        "AVP release starts first (~280 mOsm/kg, A) to halt renal free-water loss, and thirst engages higher (~288–294 mOsm/kg, B) to replace lost water."
+        "Incorrect: rising plasma osmolality stimulates AVP to concentrate—not dilute—urine toward 1,000–1,200 mOsm/kg as plasma AVP climbs to ~5–6 pg/mL.",
+        "Incorrect: this reverses the physiologic hierarchy—hypothalamic AVP secretion activates at a lower osmotic threshold (~280 mOsm/kg) before conscious thirst engages (~288–294 mOsm/kg).",
+        "Incorrect: atrial natriuretic peptide (ANP) and aldosterone govern effective circulating volume and renal sodium balance rather than the 280 vs. 288–294 mOsm/kg plasma tonicity thresholds.",
+        "Correct: AVP secretion turns on first (~280 mOsm/kg, Threshold A) to conserve renal free water silently, while thirst activates higher (~288–294 mOsm/kg, Threshold B) to drive water intake once renal conservation nears maximum."
       ],
       "visual_clues": [
         "Lower Threshold A aligned with 280 mOsm/kg and 0→0.5 pg/mL plasma AVP",
@@ -5781,10 +5781,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Vasopressin acts on three GPCR subtypes distributed across distinct target tissues. Step 2. V₁ receptors (vascular smooth muscle, platelets, hepatocytes) mediate vasoconstriction, platelet aggregation/hemostasis, and glycogenolysis; V₂ receptors (distal tubule/collecting duct) mediate AQP2 water reabsorption; and V₃ (V₁b) receptors on anterior pituitary corticotrophs mediate ACTH release (driven by parvocellular hypothalamic AVP acting with CRH).",
       "choice_rationales": [
-        "Milk ejection and uterine contraction are oxytocin receptor functions, not V₁/V₂/V₃.",
-        "This scrambles all three rows: V₂—not V₁—mediates renal AQP2 water reabsorption, and V₃ mediates ACTH release.",
-        "V₁ drives vasoconstriction/hemostasis/glycogenolysis, V₂ drives renal AQP2 water reabsorption, and V₃ (V₁b) drives corticotroph ACTH release.",
-        "Phosphate excretion (PTH), iodide trapping (TSH), and prolactin inhibition (D₂) belong to other endocrine axes."
+        "Incorrect: milk ejection (myoepithelial contraction) and uterine smooth muscle contraction are mediated by oxytocin receptors, not by V₁, V₂, or V₃ vasopressin receptors.",
+        "Incorrect: this scrambles all three receptor subtypes—V₂ (not V₁) drives renal collecting-duct AQP2 insertion, V₁ drives vascular smooth muscle constriction, and V₃ (V₁b) drives corticotroph ACTH release.",
+        "Correct: V₁ (Gq) mediates vasoconstriction, platelet/hemostatic effects, and hepatic glycogenolysis; V₂ (Gs/cAMP) mediates renal collecting-duct AQP2 water reabsorption; and V₃/V₁b (Gq) stimulates anterior pituitary ACTH release.",
+        "Incorrect: renal phosphate wasting (PTH/FGF23), thyroid iodide trapping (TSH), and lactotroph prolactin inhibition (dopamine D₂) are regulated by other endocrine receptor pathways."
       ],
       "visual_clues": [
         "Row 1 (V₁): Vascular smooth muscle, platelets, and hepatocyte",
@@ -5841,10 +5841,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Surgical trauma to the pituitary stalk (where AVP axons converge) produces a classic triphasic response: Phase 1 DI (0.5–2 d, axonal shock/edema impairing release), Phase 2 SIADH (1–10 d, degenerating/necrotic neurons dumping stored AVP uncontrollably → dilutional hyponatremia), and Phase 3 permanent DI (loss of ~80–90% of AVP neurons). Step 2. Long-acting desmopressin is avoided in the first 48–72 hours because an unpredictable shift into Phase 2 SIADH combined with lingering DDAVP can cause severe, dangerous hyponatremia.",
       "choice_rationales": [
-        "Incorrect: the first phase is central. His kidney V₂ receptors can respond to desmopressin.",
-        "Correct: desmopressin keeps V₂ receptors active for hours. If injured neurons then release stored AVP, water retention adds up and Na⁺ can fall dangerously.",
-        "Incorrect: desmopressin acts at the kidney and does not destroy hypothalamic neurons.",
-        "Incorrect: apoplexy is hemorrhage or infarction of the pituitary and is not caused by desmopressin."
+        "Incorrect: Phase 1 postoperative polyuria reflects acute central axonal shock (AVP deficiency), so renal collecting-duct V₂ receptors remain completely responsive to desmopressin.",
+        "Correct: long-acting desmopressin keeps renal V₂ receptors maximally activated for ~12 hours; if injured hypothalamic neurons suddenly leak stored AVP (Phase 2 SIADH), combined water retention causes rapid, dangerous dilutional hyponatremia.",
+        "Incorrect: desmopressin acts selectively on renal collecting-duct V₂ receptors and vascular endothelium; it does not destroy surviving hypothalamic magnocellular neurons.",
+        "Incorrect: pituitary apoplexy is acute hemorrhage or infarction inside a pituitary adenoma and is not precipitated by administering desmopressin."
       ],
       "visual_clues": [
         "Dashed transection lines crossing the narrowed pituitary stalk where AVP axons converge",
@@ -6080,10 +6080,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Free-water deficit = 0.6 × 50 kg × (154 − 140) / 140 = 30 × (14 / 140) = 30 × 0.10 = 3.0 L (using 0.6 × weight for total body water). Step 2. Because the hypernatremia is chronic, lowering Na⁺ by 14 mmol/L at a maximum safe rate of 0.5 mmol/L per hour requires at least 28 hours to avoid cerebral edema.",
       "choice_rationales": [
-        "1.5 L underestimates the deficit by half (as if serum Na⁺ were 147 mmol/L rather than 154 mmol/L).",
-        "Correct. 0.6 × 50 × [(154 / 140) − 1] = 30 × 0.10 = 3.0 L (replaced slowly over at least 28 hours at ≤0.5 mmol/L/hr).",
-        "4.5 L overestimates the deficit (corresponding to a serum Na⁺ of ~161 mmol/L).",
-        "6.0 L doubles the true deficit and would lead to overly aggressive fluid administration."
+        "Incorrect: 1.5 L underestimates the deficit by half, corresponding to a serum Na⁺ of 147 mmol/L (0.6 × 50 × 0.05) rather than 154 mmol/L.",
+        "Correct: total body water (0.6 × 50 kg = 30 L) multiplied by [(154 / 140) − 1] (0.10) equals 3.0 L of free water, which must be replaced slowly (≥28 hours, ≤0.5 mmol/L/hr) to prevent cerebral edema.",
+        "Incorrect: 4.5 L overestimates the free-water deficit by 50%, corresponding to a serum Na⁺ of ~161 mmol/L rather than 154 mmol/L.",
+        "Incorrect: 6.0 L doubles the true free-water deficit (as if Na⁺ were 168 mmol/L) and would risk dangerous overcorrection and cerebral edema."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -6259,10 +6259,10 @@
       "correct_index": 1,
       "explanation": "Step 1. The largest GH surge occurs during early deep sleep (with higher nocturnal peaks in males and higher basal levels in females), and intermittent bursts prevent peptide-receptor downregulation/desensitization while optimizing IGF-1 output and allowing rapid metabolic responses. Step 2. Because random blood GH fluctuates widely between troughs and stress-induced spikes, clinical evaluation uses a standardized stimulation test (such as IV arginine) rather than a single random GH measurement.",
       "choice_rationales": [
-        "GH has a short half-life (cleared by liver/kidneys), not destruction by plasma insulinases.",
-        "Correct. Because pituitary GH is released in brief intermittent bursts with near-zero troughs, clinicians screen with stable serum IGF-1 (~12–20 h half-life) and confirm with dynamic stimulation (arginine) or suppression (OGTT).",
-        "Circulating GH binds specific high-affinity GH binding proteins (GHBP) rather than remaining tightly bound to hepatic albumin.",
-        "Adult GH secretion persists at lower amplitude throughout life for metabolic homeostasis."
+        "Incorrect: pituitary GH has a short 20–30 minute half-life cleared primarily by the liver and kidneys, not rapid destruction by plasma insulinases.",
+        "Correct: anterior pituitary GH is secreted in brief episodic bursts (largest during early deep sleep) separated by near-zero troughs, so clinicians screen with stable serum IGF-1 (~12–20 h half-life) and confirm via dynamic testing (arginine or OGTT).",
+        "Incorrect: circulating GH binds specific high-affinity GH-binding proteins (derived from the GH receptor extracellular domain) rather than remaining tightly bound to albumin.",
+        "Incorrect: although GH pulse amplitude declines with age, adult pituitary GH secretion continues throughout life to support lean body mass, lipolysis, and metabolic homeostasis."
       ],
       "visual_clues": [
         "Pronounced nocturnal GH surge between 2400 and 0400 h (larger peak in males, higher baseline in females)",
@@ -6812,10 +6812,10 @@
       "correct_index": 0,
       "explanation": "Step 1. A 2 cm pituitary macroadenoma expands out of the sella to compress crossing nasal retinal fibers at the optic chiasm, producing bitemporal visual field loss. Step 2. Prolactinomas are managed medically with a dopamine agonist—typically cabergoline (once or twice weekly) or daily bromocriptine—rather than neurosurgery; follow-up at ~4 weeks tracks falling prolactin along with recovery of visual fields and hypogonadism.",
       "choice_rationales": [
-        "Correct: cabergoline activates lactotroph D₂ receptors, lowering prolactin and shrinking the tumor, which relieves pressure on the optic chiasm.",
-        "Incorrect: transsphenoidal resection decompresses physically, but prolactinomas usually shrink with a dopamine agonist, so surgery is not first.",
-        "Incorrect: octreotide works through somatostatin receptors and is aimed at GH-secreting and other tumors. It is not the effective suppressor of prolactin.",
-        "Incorrect: levothyroxine helps only if hypothyroidism is raising TRH. His T₄ is normal."
+        "Correct: oral cabergoline (a D₂ dopamine agonist) is first-line therapy for both micro- and macroprolactinomas because it lowers serum prolactin and shrinks tumor volume in ~85% of cases, decompressing the optic chiasm without surgery.",
+        "Incorrect: transsphenoidal resection is first-line for nonfunctioning and GH/ACTH macroadenomas, but prolactinomas respond so reliably to dopamine agonists that surgery is reserved for refractory or acutely apoplectic cases.",
+        "Incorrect: depot octreotide activates somatostatin receptors mainly for GH-secreting adenomas (acromegaly), carcinoid, and VIPomas, and is not first-line therapy for prolactinomas.",
+        "Incorrect: oral levothyroxine treats hyperprolactinemia only when severe primary hypothyroidism elevates TRH; his normal thyroid function rules out hypothyroidism."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -7018,10 +7018,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Growth hormone is a critical counterregulatory hormone in infancy, so newborns with congenital hypopituitarism such as septo-optic dysplasia (jaundice, hypoglycemia, nystagmus) require early GH and full hormone replacement to prevent dangerous fasting hypoglycemia between feeds. Step 2. Physiologic GH secretion is normally stimulated by deep-sleep onset, hypoglycemia, exercise, and puberty (and in adults presenting with GH-secreting pituitary adenomas/acromegaly, clinicians screen for MEN1 involving pituitary, pancreas, and parathyroid glands).",
       "choice_rationales": [
-        "Incorrect: GH drives bone growth and does not close epiphyses, and this infant lacks GH rather than having excess.",
-        "Incorrect: thyroid iodine uptake is driven by TSH, not GH.",
-        "Incorrect: MEN1 screening belongs to adult pituitary tumors and is not why a hypopituitary newborn needs GH.",
-        "Correct: GH opposes insulin and helps supply fuel during fasting. Replacing it, with the other missing hormones, protects the newborn from hypoglycemia between feeds."
+        "Incorrect: GH stimulates linear bone growth at open epiphyses rather than closing them (estrogen closes epiphyses), and this hypopituitary newborn suffers from GH deficiency rather than excess.",
+        "Incorrect: thyroid follicular iodide uptake is driven by anterior pituitary TSH via the sodium–iodide symporter, not by GH suppressing hypothalamic somatostatin.",
+        "Incorrect: MEN1 screening for parathyroid and enteropancreatic tumors applies to familial/adult pituitary tumors and does not explain the urgent metabolic danger of neonatal GH deficiency.",
+        "Correct: alongside cortisol, GH is an essential counter-regulatory hormone that opposes insulin and mobilizes fasting fuels; replacing GH (with cortisol/T₄) prevents life-threatening neonatal hypoglycemia between feeds."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -7328,10 +7328,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Normally, hypercalcemia (14.2 mg/dL) suppresses PTH and increases renal Ca²⁺ excretion; elevated PTH (220 pg/mL) confirms autonomous primary hyperparathyroidism (adenoma or hyperplasia), whereas secondary hyperparathyroidism is a normal gland responding to hypocalcemia from renal failure or vitamin D/Ca²⁺ malabsorption (celiac disease, IBD, gastric surgery). Step 2. PTH blocks proximal tubule PO₄³⁻ reabsorption (~30% of filtered load → hypophosphatemia), increases distal tubule Ca²⁺ reabsorption (~5% fine control), activates 1α-hydroxylase, and drives bone resorption indirectly via osteoblast RANK ligand.",
       "choice_rationales": [
-        "PTH activates 1α-hydroxylase (not 24-hydroxylase) to raise calcitriol, and hypophosphatemia is driven by proximal tubular phosphaturia.",
-        "Correct. Autonomous primary hyperparathyroidism raises PTH, which inhibits proximal tubular phosphate reabsorption (~30% of filtered load → hypophosphatemia) while increasing distal Ca²⁺ reabsorption and osteoblast RANKL.",
-        "PTH inhibits proximal tubule Na⁺-PO₄³⁻ cotransporters rather than loop NKCC2 channels.",
-        "Calcitonin is not responsible for the marked phosphaturia of primary hyperparathyroidism."
+        "Incorrect: PTH activates proximal tubular 1α-hydroxylase (and inhibits 24-hydroxylase) to raise calcitriol, which raises both Ca²⁺ and PO₄³⁻; hypophosphatemia instead stems from direct tubular phosphate wasting.",
+        "Correct: excess PTH in primary hyperparathyroidism internalizes and inhibits proximal tubular Na⁺-PO₄³⁻ cotransporters (wasting ~30% of filtered phosphate → hypophosphatemia) while increasing distal Ca²⁺ reabsorption and bone resorption.",
+        "Incorrect: PTH inhibits apical Na⁺-PO₄³⁻ cotransporters in the proximal convoluted tubule rather than binding thick ascending limb Na⁺-K⁺-2Cl⁻ (NKCC2) channels.",
+        "Incorrect: calcitonin plays a minor physiologic role in human mineral homeostasis and does not drive the marked hypophosphatemia of primary hyperparathyroidism."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -7438,10 +7438,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Positive anti-TPO/anti-thyroglobulin antibodies in this patient mark autoimmune lymphocytic injury in Hashimoto thyroiditis (with elevated TSH driving goiter). Step 2. Because oral levothyroxine (T₄) has a long circulating half-life of ~7 days, reaching steady state requires ~4–5 half-lives (~4–5 weeks), making 4–5 weeks the proper interval before rechecking TSH and free T₄.",
       "choice_rationales": [
-        "Incorrect: T₄ lasts about a week, so levels and TSH have not settled after 1 to 2 days.",
-        "Correct: T₄ accumulates over several half-lives. Waiting 4 to 5 weeks lets T₄ and TSH reflect the full effect of the dose before it is changed.",
-        "Incorrect: levothyroxine replaces hormone and does not require antibodies to clear before TSH responds.",
-        "Incorrect: peripheral deiodination converts T₄ to T₃ gradually, not the entire dose within days, and the long T₄ half-life still governs steady state."
+        "Incorrect: oral levothyroxine (T₄) has a ~7-day plasma half-life (not 12 hours), so after 24–48 hours plasma T₄ and pituitary TSH have barely begun to shift toward steady state.",
+        "Correct: steady-state concentration requires 4–5 elimination half-lives; with levothyroxine's ~7-day half-life, rechecking TSH and free T₄ at 4–5 weeks ensures the dose's full equilibrated effect is measured before adjusting.",
+        "Incorrect: levothyroxine replaces deficient thyroid hormone directly and normalizes TSH within weeks regardless of whether anti-TPO antibodies remain positive.",
+        "Incorrect: peripheral D₁/D₂ deiodinases convert T₄ to active T₃ gradually over days as tissues require it, and the ~7-day T₄ half-life still governs when steady state is reached."
       ],
       "visual_clues": [],
       "visual_target": "Clinical case reasoning item",
@@ -8069,10 +8069,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Foregut and midgut endoderm give rise to hepatocytes and intestinal enteroendocrine cells, including GLP-1–secreting L cells and GIP-secreting K cells. Step 2. Anterior pituitary somatotrophs (growth hormone–secreting cells) derive from Rathke pouch, an invagination of oral surface ectoderm rather than endoderm.",
       "choice_rationales": [
-        "Hepatocytes differentiate from the foregut endodermal hepatic diverticulum, making them true endodermal derivatives.",
-        "GLP-1–secreting L cells reside in the intestinal mucosa and differentiate from gut endoderm.",
-        "GIP-secreting K cells are gut enteroendocrine cells derived from foregut/midgut endoderm.",
-        "Somatotrophs belong to the adenohypophysis, which arises from oral surface ectoderm (Rathke pouch) rather than endoderm."
+        "Incorrect: hepatocytes differentiate from the ventral foregut endodermal hepatic diverticulum, making liver parenchyma a classic endodermal derivative.",
+        "Incorrect: intestinal GLP-1–secreting L cells reside within the lower gut mucosa and arise directly from embryonic endoderm.",
+        "Incorrect: duodenal GIP-secreting K cells are foregut/midgut enteroendocrine cells derived from embryonic endoderm.",
+        "Correct: anterior pituitary GH-secreting somatotrophs belong to the adenohypophysis, which invaginates upward from oral surface ectoderm (Rathke pouch) rather than embryonic endoderm."
       ],
       "condition_name": "Anterior Pituitary Surface Ectoderm Origin",
       "condition_overview": "Rathke pouch (oral surface ectoderm) gives rise to all anterior pituitary secretory cell types (somatotrophs, lactotrophs, corticotrophs, thyrotrophs, gonadotrophs).",
@@ -8420,10 +8420,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Gq-coupled receptors activate phospholipase C to hydrolyze PIP₂ into IP₃ (mobilizing intracellular Ca²⁺) and DAG (activating PKC). Step 2. Among these hormones, TRH signals via the Gq–PLC–IP₃/DAG pathway, whereas ACTH and FSH activate Gs–cAMP and dopamine inhibits cAMP via Gi.",
       "choice_rationales": [
-        "Incorrect: ACTH signals through Gs and cAMP, so blocking phospholipase C would leave its main pathway intact.",
-        "Incorrect: dopamine at D₂ receptors uses Gi to lower cAMP, not PLC.",
-        "Incorrect: FSH activates a Gs-coupled GPCR that signals through adenylyl cyclase and cAMP rather than the Gq–PLC–IP₃/DAG pathway.",
-        "Correct: TRH acts through Gq, which needs phospholipase C to make IP₃ and DAG. Blocking the enzyme cuts the Ca²⁺ and protein kinase C signals."
+        "Incorrect: ACTH binds melanocortin-2 (MC2R) Gs-coupled receptors on adrenal cortical cells to activate adenylyl cyclase and cAMP/PKA, leaving it unaffected by phospholipase C blockade.",
+        "Incorrect: hypothalamic dopamine binds lactotroph D₂ Gi-coupled receptors to inhibit adenylyl cyclase and lower cAMP, rather than signaling via phospholipase C.",
+        "Incorrect: FSH binds gonadal Gs-coupled GPCRs that signal through adenylyl cyclase, cAMP, and PKA rather than the Gq–phospholipase C–IP₃/DAG cascade.",
+        "Correct: TRH (like GnRH and V₁) activates a Gq-coupled GPCR that requires phospholipase C to cleave PIP₂ into IP₃ (mobilizing intracellular Ca²⁺) and DAG (activating PKC), so PLC inhibition directly blocks TRH signaling."
       ],
       "condition_name": "Gq / Phospholipase C (IP₃/DAG) Signaling",
       "condition_overview": "Hypothalamic TRH (along with GnRH, oxytocin, and V₁a vasopressin) uses Gq-activated phospholipase C to generate IP₃ and DAG second messengers.",
@@ -8498,10 +8498,10 @@
       "correct_index": 2,
       "explanation": "Step 1. The insulin receptor is a transmembrane tetramer with intrinsic tyrosine kinase activity that autophosphorylates upon insulin binding and phosphorylates insulin receptor substrates (IRS). Step 2. This distinguishes insulin from GPCR hormones (glucagon, epinephrine → cAMP), cytokine-receptor hormones (GH, prolactin → JAK/STAT), and lipophilic steroids (nuclear receptors).",
       "choice_rationales": [
-        "Glucagon and β-adrenergic epinephrine activate Gs-coupled cAMP/PKA signaling, whereas insulin opposes cAMP effects via a receptor tyrosine kinase.",
-        "IP₃/DAG signaling mediates Gq-coupled hormones such as TRH and GnRH rather than insulin.",
-        "Insulin binds an intrinsic receptor tyrosine kinase (RTK) that phosphorylates IRS proteins to drive GLUT4 translocation and anabolic gene expression.",
-        "JAK/STAT signaling is used by growth hormone and prolactin receptors, which lack intrinsic kinase activity and recruit cytoplasmic JAK2."
+        "Incorrect: glucagon and β-adrenergic epinephrine activate Gs-coupled cAMP/PKA catabolic signaling, whereas insulin opposes cAMP effects via a receptor tyrosine kinase.",
+        "Incorrect: Gq-coupled IP₃/DAG signaling mediates hormones such as TRH, GnRH, oxytocin, and V₁ vasopressin, not pancreatic insulin.",
+        "Correct: insulin binds a preformed α₂β₂ receptor tyrosine kinase (RTK) that autophosphorylates and recruits IRS proteins to drive PI3K/Akt metabolic effects (GLUT4 translocation) and MAPK growth signaling.",
+        "Incorrect: cytokine JAK/STAT signaling is used by growth hormone and prolactin receptors, which lack intrinsic kinase domains and instead recruit cytoplasmic JAK2."
       ],
       "condition_name": "Insulin Receptor Tyrosine Kinase",
       "condition_overview": "Insulin (and IGF-1) activates intrinsic receptor tyrosine kinases, triggering IRS phosphorylation and downstream PI3K/AKT and MAPK cascades.",
@@ -8736,10 +8736,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Potency is reflected by horizontal position (EC₅₀): Hormone A lies farthest left (EC₅₀ ≈ 10⁻⁷), requiring roughly 500-fold less concentration than Hormone D (EC₅₀ ≈ 5×10⁻⁵) to reach half-maximal effect. Step 2. Maximal efficacy (Eₘₐₓ) is shown by plateau height: Hormone A reaches 1.00 (full agonist), whereas Hormone D plateaus below 1.00 (lower efficacy / partial agonist).",
       "choice_rationales": [
-        "Correct: Curve A sits to the left, so less analog is needed for half-maximal effect, and its higher plateau means greater efficacy.",
-        "Incorrect: Curve D lies to the right with a lower plateau, so it is less potent and less efficacious.",
-        "Incorrect: the half-maximal concentrations are far apart on the log axis, so the EC₅₀ values are not the same.",
-        "Incorrect: Curve D needs more drug, not less, and does not reach A's plateau."
+        "Correct: Curve A sits farther left along the log-concentration axis (lower EC₅₀ = higher potency) and reaches a higher maximal plateau (higher Eₘₐₓ = greater efficacy) than Hormone D.",
+        "Incorrect: Curve D is shifted to the right (higher EC₅₀ = lower potency) and plateaus lower than Curve A (lower maximal efficacy).",
+        "Incorrect: EC₅₀ is the concentration giving half-maximal response on the horizontal axis; Curve A and Curve D are separated widely along the log axis and do not share an EC₅₀.",
+        "Incorrect: Curve D requires a higher concentration to achieve half-maximal response and never reaches the maximal plateau achieved by Hormone A."
       ],
       "visual_clues": [
         "Curve A sits farthest left on the logarithmic [Hormone] axis with EC₅₀ at 10⁻⁷",
@@ -8862,10 +8862,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Hypothalamic corticotropin-releasing hormone (CRH) activates anterior pituitary corticotrophs via the portal circulation to release ACTH (alongside POMC co-products MSH and β-endorphin). Step 2. Chronic exogenous glucocorticoids suppress CRH and ACTH via negative feedback, leading to adrenal cortical atrophy and requiring gradual steroid tapering.",
       "choice_rationales": [
-        "Dopamine tonically inhibits lactotroph prolactin release rather than stimulating corticotroph ACTH secretion.",
-        "CRH drives the HPA axis by stimulating corticotroph POMC processing and ACTH release, which in turn promotes adrenal cortisol synthesis.",
-        "GHRH stimulates somatotrophs to synthesize and secrete growth hormone rather than ACTH.",
-        "Somatostatin inhibits GH and TSH secretion from the anterior pituitary rather than stimulating ACTH."
+        "Incorrect: tuberoinfundibular dopamine tonically inhibits anterior pituitary lactotroph prolactin release via D₂ receptors rather than driving corticotroph ACTH secretion.",
+        "Correct: hypothalamic corticotropin-releasing hormone (CRH) travels through the hypophyseal portal veins to stimulate anterior pituitary corticotrophs to cleave POMC and secrete ACTH, driving adrenal cortisol synthesis.",
+        "Incorrect: growth hormone–releasing hormone (GHRH) selectively stimulates anterior pituitary somatotrophs to synthesize and release GH rather than ACTH.",
+        "Incorrect: hypothalamic somatostatin (SST) inhibits anterior pituitary GH and TSH release rather than stimulating corticotroph POMC cleavage."
       ],
       "condition_name": "Hypothalamic CRH & HPA Axis",
       "condition_overview": "CRH stimulates corticotroph release of POMC-derived ACTH, MSH, and β-endorphin; chronic cortisol excess suppresses CRH/ACTH via negative feedback.",
@@ -9135,10 +9135,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Rapid intake of large volumes of free water dilutes extracellular fluid, lowering both serum osmolality and serum Na⁺ concentration. Step 2. Reduced plasma osmolality inhibits hypothalamic osmoreceptors, suppressing posterior pituitary ADH release so the collecting ducts stay water-impermeable and excrete maximally dilute urine.",
       "choice_rationales": [
-        "Excess free water dilutes plasma (↓osmolality and ↓Na⁺), turning off hypothalamic osmoreceptors and suppressing ADH so free water can be excreted.",
-        "Free-water ingestion dilutes serum sodium downward rather than raising it.",
-        "Low serum osmolality suppresses physiological ADH release; persistently elevated ADH despite hypo-osmolality would signify SIADH rather than normal physiology.",
-        "Ingesting plain water lowers—rather than raises—plasma osmolality and sodium concentration."
+        "Correct: rapid free-water ingestion dilutes plasma (lowering serum osmolality and Na⁺), turning off hypothalamic osmoreceptors and suppressing posterior pituitary ADH so the kidneys excrete maximally dilute urine.",
+        "Incorrect: drinking plain free water dilutes extracellular sodium downward rather than raising serum Na⁺.",
+        "Incorrect: low serum osmolality physiologically turns off ADH release; persistently elevated ADH despite hypo-osmolality would represent SIADH rather than a normal water-load response.",
+        "Incorrect: consuming 8 bottles of plain water lowers—rather than increases—both serum osmolality and serum Na⁺."
       ],
       "condition_name": "Physiologic Suppression of ADH",
       "condition_overview": "Hypo-osmolality from free-water intake inhibits hypothalamic osmoreceptors, suppressing ADH so collecting ducts remain impermeable and excrete dilute urine (down to ~50 mOsm/kg).",
@@ -9341,10 +9341,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Peptide hormones are translated on rough ER ribosomes as pre-prohormones, where signal peptidase removes the signal sequence to yield a prohormone. Step 2. The prohormone traffics to the Golgi apparatus, where packaging into secretory granules and proteolytic cleavage into the mature active hormone occur prior to regulated exocytosis.",
       "choice_rationales": [
-        "Secretory vesicle packaging happens in the trans-Golgi network rather than directly in the rough ER.",
-        "Peptide hormones are stored in cytoplasmic secretory granules, not inside mitochondria.",
-        "Peptide hormones enter the rough ER lumen rather than folding into active hormone freely in the cytosol.",
-        "Correct. After ER signal-peptide cleavage yields a prohormone, the Golgi apparatus packages and cleaves it into mature hormone within secretory vesicles."
+        "Incorrect: rough ER synthesis yields a pre-prohormone cleaved to a prohormone, but final sorting and secretory vesicle packaging occur downstream in the trans-Golgi network rather than directly in the ER.",
+        "Incorrect: peptide hormones are stored in membrane-bound cytoplasmic secretory granules awaiting Ca²⁺-triggered exocytosis, never inside mitochondria (where early steroidogenesis steps occur).",
+        "Incorrect: secreted peptide hormones are cotranslationally translocated into the rough ER lumen via signal sequences rather than folding freely in the cytosol.",
+        "Correct: after ER signal-peptide cleavage yields a prohormone, the Golgi apparatus modifies, packages, and initiates enzymatic cleavage into mature active peptide hormone (plus surrogate fragments like C-peptide) inside secretory vesicles."
       ],
       "visual_clues": [],
       "visual_target": "26-27 Endocrine Quiz 1 Question 2 (E2 Peptide Biosynthesis).",
@@ -9390,10 +9390,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Most hormones and corticosteroids follow first-order elimination kinetics, meaning a constant fraction is cleared per unit time. Step 2. Consequently, elimination half-life (t₁/₂ = 0.693 × Vd / CL) stays unchanged regardless of dose, while steady-state and peak plasma concentrations double linearly when the dose doubles.",
       "choice_rationales": [
-        "Incorrect: a longer half-life and more than doubled levels happen when elimination saturates, which is not assumed for usual first-order handling.",
-        "Correct: in first-order elimination a constant fraction is cleared per unit time, so half-life stays the same and concentration scales with dose.",
-        "Incorrect: with the same clearance, giving twice the drug must raise plasma levels.",
-        "Incorrect: dose does not shorten first-order half-life or blunt the proportional rise."
+        "Incorrect: a prolonged half-life with disproportionately (>2-fold) rising plasma levels occurs in zero-order (saturated) elimination, not standard first-order hormone/drug kinetics.",
+        "Correct: in first-order elimination, a constant fraction of drug is cleared per unit time so half-life remains unchanged at 90 minutes, while steady-state and peak plasma concentrations double proportionally with a doubled dose.",
+        "Incorrect: because clearance remains constant in first-order kinetics, doubling the administered dose doubles plasma drug levels rather than keeping them unchanged.",
+        "Incorrect: increasing the dose does not shorten a first-order elimination half-life or blunt the proportional doubling of plasma concentration."
       ],
       "visual_clues": [],
       "visual_target": "26-27 Endocrine Quiz 1 Question 4 (E2 Hormone Kinetics).",
@@ -9792,10 +9792,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Anterior pituitary basophils (mnemonic B-FLAT) stain darkly purple-blue and secrete FSH, LH, ACTH, and TSH. Step 2. Acidophils (GPA) stain pink and secrete GH and prolactin, whereas chromophobes stain poorly (degranulated or reserve cells), and ADH/oxytocin come from the posterior pituitary.",
       "choice_rationales": [
-        "Correct. Basophils (B-FLAT) secrete FSH, LH (luteinizing hormone), ACTH, and TSH.",
-        "Chromophobes are poorly staining degranulated or reserve cells rather than the primary basophilic source of FSH and LH.",
-        "Acidophils secrete GH and prolactin; ACTH and TSH are secreted by basophils.",
-        "While GH is secreted by acidophils, adrenocorticotropic hormone (ACTH) is secreted by basophils, not acidophils."
+        "Correct: using the B-FLAT mnemonic, blue-staining anterior pituitary basophils secrete FSH, LH (luteinizing hormone), ACTH, and TSH, whereas pink-staining acidophils secrete GH and prolactin.",
+        "Incorrect: chromophobes stain poorly (representing degranulated or reserve/stem cells) and are not the primary basophilic source of gonadotropins FSH and LH.",
+        "Incorrect: pink-staining acidophils secrete GH and prolactin; both ACTH and TSH are secreted by blue-staining basophils.",
+        "Incorrect: although growth hormone (GH) is secreted by acidophils, adrenocorticotropic hormone (ACTH) is secreted by basophils (B-FLAT), not acidophils."
       ],
       "visual_clues": [],
       "visual_target": "26-27 Endocrine Quiz 1 Question 12 (EX.2 Pituitary Histology).",
@@ -9841,10 +9841,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Foregut endoderm gives rise to the parenchymal/epithelial cells of the pancreas (acinar and islet cells), liver (hepatocytes), thyroid follicles, parathyroids, and respiratory tract lining (bronchi). Step 2. In contrast, the anterior pituitary develops from Rathke pouch, an upward evagination of oral (surface) ectoderm, while the posterior pituitary arises from neuroectoderm.",
       "choice_rationales": [
-        "Pancreatic acinar cells (along with islets and ducts) derive from foregut endoderm.",
-        "Correct. The anterior pituitary derives from oral (surface) ectoderm via Rathke pouch rather than embryonic endoderm.",
-        "Hepatocytes derive from the ventral foregut endoderm hepatic diverticulum.",
-        "The epithelial lining of the bronchi arises from the endodermal laryngotracheal diverticulum."
+        "Incorrect: pancreatic acinar cells (alongside pancreatic ducts and endocrine islets) differentiate from foregut endoderm (dorsal and ventral pancreatic buds).",
+        "Correct: the anterior pituitary (adenohypophysis) invaginates upward from oral surface ectoderm (Rathke pouch) rather than deriving from embryonic endoderm.",
+        "Incorrect: hepatocytes differentiate from the ventral foregut endodermal hepatic diverticulum, making liver parenchyma an endodermal derivative.",
+        "Incorrect: the respiratory epithelial lining of the trachea, bronchi, and alveoli develops from the foregut endodermal laryngotracheal diverticulum."
       ],
       "visual_clues": [],
       "visual_target": "26-27 Endocrine Quiz 1 Question 13 (EX.1 Endocrine Embryology).",
@@ -9890,10 +9890,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Arginine vasopressin (AVP) binds distinct GPCR subtypes: V₁a receptors on vascular smooth muscle couple to Gq/IP₃/Ca²⁺ to drive potent systemic arteriolar vasoconstriction (raising blood pressure in vasodilatory shock). Step 2. Renal collecting-duct V₂ receptors couple to Gs/cAMP/PKA to insert AQP2 water channels and enhance urea permeability for antidiuresis.",
       "choice_rationales": [
-        "Correct: vasopressin activating V₁ receptors on vascular smooth muscle constricts vessels and supports blood pressure in septic shock.",
-        "Incorrect: water retention is a V₂ action in the collecting duct. It is not the V₁ effect.",
-        "Incorrect: AQP2 insertion follows V₂ activation and cAMP signaling.",
-        "Incorrect: collecting-duct urea transport is also a V₂ effect."
+        "Correct: vasopressin activates Gq-coupled V₁ (V₁a) receptors on vascular smooth muscle to elevate intracellular Ca²⁺, driving potent systemic arteriolar vasoconstriction that supports blood pressure in septic shock.",
+        "Incorrect: renal antidiuresis (free-water conservation) is mediated by collecting-duct Gs-coupled V₂ receptors, not vascular V₁ receptors.",
+        "Incorrect: luminal insertion of aquaporin-2 (AQP2) water channels in principal cells is driven by V₂ receptor activation and cAMP/PKA signaling, not V₁ receptors.",
+        "Incorrect: enhanced inner medullary collecting-duct urea reabsorption (to maintain the corticomedullary gradient) is also a V₂ receptor–mediated renal action."
       ],
       "visual_clues": [],
       "visual_target": "26-27 Endocrine Quiz 1 Question 14 (E7 Posterior Pituitary).",
@@ -10037,10 +10037,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Infant suckling triggers an afferent neuroendocrine reflex to the hypothalamic paraventricular and supraoptic nuclei, releasing posterior pituitary oxytocin. Step 2. Oxytocin binds mammary myoepithelial cells to contract alveoli and eject milk (let-down)—whereas ethanol inhibits posterior pituitary oxytocin release, explaining why drinking wine worsens rather than helps let-down.",
       "choice_rationales": [
-        "LH stimulates ovarian steroidogenesis and ovulation rather than mammary milk ejection.",
-        "Prolactin drives alveolar epithelial milk synthesis and secretion, whereas oxytocin drives myoepithelial milk ejection (let-down).",
-        "Correct. Posterior pituitary oxytocin contracts mammary myoepithelial cells to mediate the milk ejection (let-down) reflex.",
-        "Growth hormone supports metabolic substrate mobilization and somatic growth rather than triggering acute milk let-down."
+        "Incorrect: anterior pituitary luteinizing hormone (LH) stimulates ovarian theca androgen synthesis, ovulation, and corpus luteum maintenance rather than mammary milk ejection.",
+        "Incorrect: anterior pituitary prolactin drives alveolar epithelial milk synthesis and production, whereas posterior pituitary oxytocin mediates acute myoepithelial milk ejection (let-down).",
+        "Correct: suckling triggers a neuroendocrine reflex releasing posterior pituitary oxytocin, which binds Gq-coupled receptors on mammary myoepithelial cells to contract alveoli and mediate milk let-down (inhibited by alcohol).",
+        "Incorrect: growth hormone supports linear growth and fasting metabolic substrate mobilization rather than triggering the acute myoepithelial milk-ejection reflex."
       ],
       "visual_clues": [],
       "visual_target": "26-27 Endocrine Quiz 1 Question 20 (E8 Lactation Physiology).",
@@ -10331,10 +10331,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Peptide/protein hormones consist of amino acid chains—including anterior pituitary GH (191 aa), parathyroid PTH (84 aa), insulin (51 aa), and posterior pituitary ADH (9 aa). Step 2. Aldosterone is a cholesterol-derived mineralocorticoid steroid hormone synthesized in the adrenal zona glomerulosa.",
       "choice_rationales": [
-        "Correct. Aldosterone is a cholesterol-derived mineralocorticoid steroid hormone, not a peptide hormone.",
-        "Growth hormone (GH) is a 191-amino-acid polypeptide hormone secreted by anterior pituitary somatotrophs.",
-        "Parathyroid hormone (PTH) is an 84-amino-acid peptide hormone secreted by parathyroid chief cells.",
-        "Antidiuretic hormone (ADH / arginine vasopressin) is a 9-amino-acid nonapeptide hormone."
+        "Correct: aldosterone is a lipophilic, cholesterol-derived mineralocorticoid steroid synthesized on demand in the adrenal zona glomerulosa rather than a water-soluble peptide hormone.",
+        "Incorrect: growth hormone (GH) is a 191-amino-acid water-soluble polypeptide hormone synthesized and stored in secretory granules by anterior pituitary somatotrophs.",
+        "Incorrect: parathyroid hormone (PTH) is an 84-amino-acid peptide hormone synthesized as preproPTH and secreted by parathyroid chief cells.",
+        "Incorrect: antidiuretic hormone (ADH / arginine vasopressin) is a 9-amino-acid nonapeptide synthesized in hypothalamic SON/PVN neurons and stored in the posterior pituitary."
       ],
       "visual_clues": [],
       "visual_target": "26-27 Endocrine Quiz 1 Question 26 (E2 Hormone Classification).",
@@ -11234,10 +11234,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Measuring serum TSH together with free T₄ localizes thyroid failure to either the thyroid gland itself or the hypothalamic–pituitary axis. Step 2. Why patterns diverge: in primary hypothyroidism, a failing thyroid produces low free T₄, removing negative feedback on an intact pituitary so TSH climbs markedly; in secondary (central) hypothyroidism, pituitary thyrotroph damage prevents TSH secretion, producing low free T₄ paired with a low or inappropriately normal TSH. Step 3. Because TSH cannot respond appropriately in central hypothyroidism, replacement therapy must be monitored with free T₄ rather than TSH.",
       "choice_rationales": [
-        "A defect in thyroid follicular iodide trapping causes primary hypothyroidism, which would elevate TSH via loss of negative feedback.",
-        "Correct. Low free T₄ accompanied by a low TSH localizes the defect to the anterior pituitary or hypothalamus (secondary hypothyroidism).",
-        "Reduced peripheral D₁ deiodinase lowers T₃ conversion while preserving normal or slightly elevated T₄ rather than producing low free T₄ with low TSH.",
-        "Low thyroxine-binding globulin lowers total T₄ while leaving free T₄ and TSH normal."
+        "Incorrect: impaired thyroid follicular iodide trapping causes primary hypothyroidism (low free T₄), which removes negative feedback and raises—rather than lowers—pituitary TSH.",
+        "Correct: low free T₄ paired with a low (or inappropriately normal) TSH localizes the defect to impaired pituitary thyrotrophs or hypothalamic TRH drive (central/secondary hypothyroidism).",
+        "Incorrect: reduced peripheral hepatic D₁ deiodinase lowers T₄-to-T₃ conversion while leaving free T₄ normal or mildly elevated rather than causing low free T₄ with low TSH.",
+        "Incorrect: congenital or acquired TBG deficiency lowers total T₄ while keeping biologically active free T₄ and serum TSH completely normal."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -11358,10 +11358,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Desmopressin (DDAVP) is a selective V₂ receptor agonist used in central diabetes insipidus as well as von Willebrand disease type 1 and mild hemophilia A. Step 2. Activation of endothelial V₂ receptors triggers release of von Willebrand factor and Factor VIII, whereas smooth muscle vasoconstriction and platelet aggregation are mediated by V₁a receptors.",
       "choice_rationales": [
-        "Incorrect: desmopressin has little V₁a activity, so vasoconstriction is not how it helps.",
-        "Correct: V₂ activation releases stored von Willebrand factor, which carries factor VIII, from endothelium. More of both improves hemostasis for the procedure.",
-        "Incorrect: the drug does not work by V₁a-driven platelet aggregation.",
-        "Incorrect: AQP2 insertion is the renal V₂ effect that retains water. It does not improve clotting."
+        "Incorrect: desmopressin (DDAVP) is chemically modified (deaminated, D-arginine) to be highly V₂-selective with minimal V₁a vasoconstrictor activity, so vasoconstriction is not its hemostatic mechanism.",
+        "Correct: activating endothelial V₂ receptors triggers cAMP-mediated exocytosis of Weibel-Palade bodies, releasing stored von Willebrand factor (vWF) and Factor VIII to improve primary and secondary hemostasis in mild vWD type 1.",
+        "Incorrect: desmopressin has negligible V₁a activity and does not achieve hemostasis through direct V₁a-mediated arteriolar platelet aggregation.",
+        "Incorrect: collecting-duct aquaporin-2 insertion is the renal V₂ antidiuretic action (which risks hyponatremia if fluids are not restricted), not the endothelial clotting mechanism."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -11460,10 +11460,10 @@
       "correct_index": 0,
       "explanation": "Step 1. In hormone replacement therapy, doubling a dose doubles the resulting plasma concentration without changing the drug's intrinsic half-life. Step 2. Because roughly 5–6 half-lives are required to achieve steady-state levels and levothyroxine has a half-life of ~1 week, clinicians wait 4–5 weeks before repeating labs.",
       "choice_rationales": [
-        "Correct: each dose adds to what remains until elimination matches intake, which takes about 5 to 6 half-lives. With a half-life near 1 week, earlier tests would understate the final effect.",
-        "Incorrect: dose changes the level reached, not the half-life.",
-        "Incorrect: protein binding happens as soon as hormone is in blood.",
-        "Incorrect: deiodinases are active from the start. The delay comes from accumulation."
+        "Correct: first-order accumulation reaches steady state only after ~5–6 half-lives; because oral levothyroxine has a ~7-day half-life, checking TSH before 4–5 weeks underestimates the final equilibrated effect.",
+        "Incorrect: in first-order kinetics, doubling the oral dose raises the final steady-state level proportionally without shortening the drug's ~7-day elimination half-life.",
+        "Incorrect: plasma protein binding of absorbed levothyroxine to TBG and albumin occurs rapidly within minutes to hours in circulation, not over 4 weeks.",
+        "Incorrect: peripheral D₁ and D₂ deiodinases are constitutively active from day one; the 4–5 week wait reflects pharmacokinetic accumulation governed by T₄'s long half-life."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -11509,10 +11509,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Receptor tyrosine kinases (such as the insulin receptor signaling via autophosphorylation, PI3K, and MAPK) are major therapeutic targets in oncology. Step 2. Because tyrosine kinase receptors exist throughout the body—including endocrine organs—systemic TKI therapy can cause off-target thyroid and multi-endocrine gland dysfunction.",
       "choice_rationales": [
-        "Incorrect: these drugs inhibit kinases found in many tissues and are not selective lactotroph toxins.",
-        "Correct: the drug blocks tyrosine kinase signaling wherever those receptors are used, including endocrine glands, so thyroid function can be impaired while the cancer is treated.",
-        "Incorrect: TKIs inhibit kinases. Displacing T₄ from binding globulin is not how they act and would not produce lasting hypothyroidism.",
-        "Incorrect: the targets are kinases, not nuclear retinoid X receptors."
+        "Incorrect: oral tyrosine kinase inhibitors block signaling across multiple tissues rather than selectively destroying anterior pituitary lactotrophs (which would lower prolactin rather than causing primary hypothyroidism).",
+        "Correct: tyrosine kinase receptors are widely expressed across endocrine glands (including thyroid vasculature and follicular growth/signaling pathways), so off-target TKI inhibition frequently induces clinical hypothyroidism.",
+        "Incorrect: TKIs inhibit intracellular kinase catalytic domains rather than displacing T₄ from plasma TBG, and TBG displacement alone would not cause sustained clinical hypothyroidism.",
+        "Incorrect: TKIs target receptor and non-receptor tyrosine kinases rather than irreversibly cross-linking nuclear retinoid X receptors (RXR)."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -11793,10 +11793,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Regimen A reduces osteoblast apoptosis and activates bone lining cells/Cbfa1 to increase osteoblast number, bone formation, and bone mass—the anabolic effect of brief, once-daily intermittent PTH (used clinically for osteoporosis). Step 2. Regimen B raises RANKL and lowers OPG to recruit and activate osteoclasts, producing net bone resorption and hypercalcemia—the catabolic effect of continuous (> 16 hour) PTH elevation in hyperparathyroidism.",
       "choice_rationales": [
-        "Correct: a brief daily PTH pulse favors osteoblast survival and formation, which is used to treat osteoporosis. Continuous PTH keeps RANKL high and OPG low, so osteoclasts resorb bone.",
-        "Incorrect: this reverses the effects. Continuous exposure is catabolic and the daily pulse anabolic.",
-        "Incorrect: kidney disease produces sustained PTH excess, not an anabolic regimen.",
-        "Incorrect: carcinoma gives continuous excess, and dietary calcium is not a PTH regimen that builds bone."
+        "Correct: brief intermittent daily PTH pulses (Regimen A, e.g., teriparatide for osteoporosis) stimulate osteoblast survival and net bone formation, whereas continuous PTH excess (Regimen B, hyperparathyroidism) sustains high RANKL/low OPG to drive net osteoclastic bone resorption.",
+        "Incorrect: this reverses the two skeletal regimens—continuous PTH exposure is catabolic (net resorption), whereas brief intermittent daily pulses are anabolic (net formation).",
+        "Incorrect: chronic kidney disease drives sustained continuous secondary hyperparathyroidism (catabolic renal osteodystrophy), not an anabolic once-daily osteoblast regimen.",
+        "Incorrect: parathyroid carcinoma causes continuous severe PTH excess (catabolic), and ordinary dietary calcium intake is not a pharmacologic PTH pulse regimen."
       ],
       "visual_clues": [
         "Regimen A decreases osteoblast apoptosis and increases Cbfa1 → ↑bone formation and ↑bone mass/strength",
@@ -11919,10 +11919,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Plasma calcium (~4.3–5.3 mEq/L) exists as ~50% free ionized Ca²⁺, ~40% bound to large non-filtrable macromolecules (chiefly albumin), and ~10% bound to small ultrafiltrable anions. Step 2. Because H⁺ competes with Ca²⁺ for negatively charged protein-binding sites, a fall in pH (acidosis) shifts the equilibrium Ca²⁺(free) + Bound-protein ⇄ Bound-Ca²⁺ to the left, increasing biologically active free ionized Ca²⁺.",
       "choice_rationales": [
-        "Correct. Decreased blood pH (acidosis) shifts the calcium–protein equilibrium to the left, displacing Ca²⁺ from plasma proteins and increasing free ionized Ca²⁺.",
-        "Increased albumin binding and lower free ionized Ca²⁺ occur in alkalosis (elevated pH), the opposite of acidosis.",
-        "Acidosis specifically alters protein-bound vs. free ionized Ca²⁺ rather than selectively abolishing ultrafiltrable complexes.",
-        "Calcium binding to plasma proteins is strongly pH-dependent."
+        "Correct: excess H⁺ ions in metabolic acidosis protonate negatively charged binding sites on plasma albumin, shifting the Ca²⁺–protein equilibrium to the left and raising the physiologically active free ionized Ca²⁺ fraction.",
+        "Incorrect: increased albumin affinity for Ca²⁺ and a drop in free ionized Ca²⁺ occur in alkalosis (high pH, e.g., hyperventilation), the exact opposite of metabolic acidosis.",
+        "Incorrect: blood pH shifts redistribute calcium specifically between protein-bound and free ionized pools rather than eliminating the ~10% complexed ultrafiltrable fraction.",
+        "Incorrect: albumin binding of calcium is strongly pH-dependent because H⁺ and Ca²⁺ compete directly for negatively charged carboxyl groups on plasma proteins."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -11975,10 +11975,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Normally, the prohormone procalcitonin (PCT) is produced by thyroid parafollicular C cells and cleaved intracellularly into calcitonin. Step 2. During bacterial (but not viral) infection, parenchymal tissues throughout the body upregulate PCT synthesis without cleaving it to calcitonin, making serum PCT a useful inflammatory marker of bacterial infection.",
       "choice_rationales": [
-        "PCT rises selectively in bacterial rather than viral infections, and thyroid C cells cleave PCT into calcitonin.",
-        "Correct. Peripheral parenchymal tissues increase PCT production during bacterial (not viral) infection and do not cleave PCT to calcitonin.",
-        "Parathyroid chief cells synthesize preproPTH/PTH rather than procalcitonin.",
-        "Circulating calcitonin is not converted back into procalcitonin by the liver."
+        "Incorrect: serum procalcitonin (PCT) rises selectively during bacterial rather than viral infections, and normal thyroid C cells cleave PCT into mature calcitonin rather than releasing uncleaved PCT.",
+        "Correct: during systemic bacterial infection, widespread extrathyroidal parenchymal tissues upregulate PCT synthesis but lack the C-cell convertase needed to cleave it, releasing uncleaved PCT into blood while mature calcitonin stays normal.",
+        "Incorrect: parathyroid chief cells synthesize preproPTH/PTH in response to hypocalcemia and do not secrete procalcitonin.",
+        "Incorrect: hepatic enzymes do not convert mature circulating calcitonin backward into procalcitonin; elevated PCT reflects de novo extrathyroidal synthesis during bacterial sepsis."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -12024,10 +12024,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Intestinal epithelial cells do not express PTH receptors, so PTH cannot directly increase dietary calcium absorption across the gut wall. Step 2. How PTH raises intestinal Ca²⁺ absorption indirectly: PTH stimulates renal proximal-tubule 1α-hydroxylase to convert 25(OH)D into active 1,25(OH)₂D (calcitriol), which binds enterocyte nuclear vitamin D receptors (VDR) to induce apical TRPV6 calcium channels and cytosolic calbindin-D9k. Step 3. This renal vitamin D activation bridge explains why renal failure (loss of 1α-hydroxylase) causes impaired GI Ca²⁺ absorption and hypocalcemia despite high PTH.",
       "choice_rationales": [
-        "There are no PTH receptors in the GI tract, so PTH cannot act directly on enterocytes.",
-        "Correct. PTH enhances intestinal Ca²⁺ and PO₄³⁻ uptake indirectly by stimulating renal 1α-hydroxylase to synthesize active 1,25(OH)₂D₃.",
-        "Basolateral PMCA calcium extrusion is regulated downstream of vitamin D₃ rather than direct PTH binding to enterocytes.",
-        "Hepatic 25-hydroxylation is required upstream of renal 1α-hydroxylase rather than being suppressed by PTH."
+        "Incorrect: intestinal enterocytes do not express PTH receptors on their brush border, so PTH cannot directly stimulate gut calcium or phosphate transport.",
+        "Correct: PTH acts indirectly on the GI tract by stimulating proximal renal tubular 1α-hydroxylase to convert 25(OH)D₃ into active calcitriol (1,25(OH)₂D₃), which upregulates enterocyte Ca²⁺/PO₄³⁻ absorption.",
+        "Incorrect: basolateral enterocyte PMCA calcium pumps and calbindin are transcriptionally induced by active calcitriol (VDR) downstream, not by direct PTH binding to enterocytes.",
+        "Incorrect: hepatic 25-hydroxylation supplies the 25(OH)D₃ substrate needed for renal 1α-hydroxylation and is neither suppressed by PTH nor able to bypass calcitriol synthesis."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -12148,10 +12148,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Epidermal 7-dehydrocholesterol forms vitamin D₃ under UV light, is converted in the liver to 25(OH)D₃ (the major circulating form), and is activated in the kidney by PTH-regulated 1α-hydroxylase to 1,25(OH)₂D₃ (10× most potent). Step 2. Although plant sterol D₂ (ergosterol-derived, with an extra 21–22 double bond) has essentially equal receptor affinity, D₃ binds the plasma α-globulin vitamin D–binding protein with higher affinity, giving D₃ a longer circulating half-life.",
       "choice_rationales": [
-        "Correct. Vitamin D₃ binds plasma vitamin D–binding protein with higher affinity than vitamin D₂, prolonging its circulating half-life.",
-        "Vitamin D₃ still requires hepatic 25-hydroxylation and renal 1α-hydroxylation to form maximally active 1,25(OH)₂D₃.",
-        "Parathyroid chief cells do not selectively degrade vitamin D₂.",
-        "Both vitamin D₂ and vitamin D₃ undergo sequential hepatic 25-hydroxylation and renal 1α-hydroxylation."
+        "Correct: endogenous animal-derived cholecalciferol (vitamin D₃) binds plasma vitamin D–binding protein (DBP) with higher affinity than plant-derived ergocalciferol (vitamin D₂), slowing clearance and prolonging its circulating half-life.",
+        "Incorrect: both vitamin D₃ and vitamin D₂ are biologically inactive prohormones that require sequential hepatic 25-hydroxylation and renal 1α-hydroxylation to form active calcitriol.",
+        "Incorrect: parathyroid chief cells sense ionized Ca²⁺ via CaSR to regulate PTH; they do not secrete proteases that selectively degrade vitamin D₂.",
+        "Incorrect: renal proximal tubular 1α-hydroxylase readily hydroxylates both 25(OH)D₂ and 25(OH)D₃ into active 1,25-dihydroxyvitamin D metabolites."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -12267,10 +12267,10 @@
       "correct_index": 0,
       "explanation": "Step 1. PTHrP belongs to the PTH hormone family and is secreted normally by mesenchymal stem cells and local tissues for bone development, tooth eruption, and calcium transfer into breast milk in the mammary gland. Step 2. When ectopically secreted by cancers (e.g., breast or lung cancer), PTHrP acts without negative feedback regulation to cause hypercalcemia of malignancy.",
       "choice_rationales": [
-        "Correct. Normal physiologic actions of PTHrP include bone development, tooth eruption, and mammary gland calcium transfer into milk.",
-        "Minute-to-minute systemic calcium homeostasis is regulated by parathyroid gland PTH via CaSR, not PTHrP.",
-        "PTHrP does not cleave 25(OH)D₃ into inactive 24,25(OH)₂D₃ in the liver.",
-        "Inhibition of osteoclast resorption during hypercalcemia is the role of calcitonin rather than PTHrP."
+        "Correct: in healthy individuals, PTHrP acts locally as a paracrine/autocrine regulator essential for endochondral bone development, normal tooth eruption, and mammary gland calcium transfer into breast milk.",
+        "Incorrect: minute-to-minute systemic regulation of adult plasma ionized Ca²⁺ is governed by parathyroid gland PTH via CaSR feedback, not by circulating PTHrP.",
+        "Incorrect: renal 24-hydroxylase—not PTHrP in the liver—inactivates 25(OH)D₃ and 1,25(OH)₂D₃ into 24,25(OH)₂D₃.",
+        "Incorrect: inhibiting osteoclastic bone resorption during acute hypercalcemia is the action of calcitonin; PTHrP actually binds PTH-1 receptors to stimulate bone resorption."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -12720,10 +12720,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Glucagon is secreted by pancreatic alpha cells primarily to defend against hypoglycemia (maintaining blood glucose above ~2.5 mmol/L) and acts almost exclusively on the liver. Step 2. Epinephrine, released rapidly by the adrenal medulla during acute stress or exercise, acts broadly across extra-hepatic tissues as well as the liver. Step 3. Specifically, epinephrine stimulates skeletal muscle glycogenolysis, accelerates adipose tissue lipolysis, and increases cardiac output to ensure rapid vascular delivery of mobilized fuels and oxygen to working muscle.",
       "choice_rationales": [
-        "Incorrect. Muscle protein anabolism and renal NH₃-coupled gluconeogenesis are characteristic of growth hormone rather than acute epinephrine signaling.",
-        "Incorrect. Glycogenesis and lipid storage are insulin-mediated anabolic processes, and epinephrine increases rather than decreases heart rate.",
-        "Incorrect. Acting almost exclusively on the liver describes glucagon, not epinephrine.",
-        "Correct. Unlike liver-focused glucagon, epinephrine mobilizes muscle glycogen and adipose FFA while elevating cardiac output to speed fuel delivery."
+        "Incorrect: skeletal muscle protein anabolism and renal NH₃-coupled gluconeogenesis are characteristic of growth hormone/IGF-1 and prolonged fasting adaptations rather than acute epinephrine bursts.",
+        "Incorrect: hepatic glycogenesis and adipose lipid storage are insulin-driven anabolic fed-state pathways, and epinephrine accelerates—rather than slows—heart rate via cardiac β₁ receptors.",
+        "Incorrect: acting almost exclusively on hepatocytes to drive hepatic glycogenolysis and gluconeogenesis describes pancreatic glucagon, which lacks skeletal-muscle receptors.",
+        "Correct: unlike liver-focused glucagon, epinephrine acts via β-adrenergic receptors across multiple tissues to mobilize skeletal muscle glycogen, stimulate adipose lipolysis (FFAs), and boost cardiac output for rapid fuel delivery."
       ],
       "citations": [
         {
@@ -13002,10 +13002,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Cortisol is essential for survival (~24 h without replacement) because it sustains hepatic gluconeogenesis and provides permissive synergy with catecholamines and glucagon (E20). Step 2. Thyroid hormone increases basal metabolic rate and accelerates hepatic metabolism/clearance of cortisol (E15/E20). Step 3. In panhypopituitarism (E11), starting levothyroxine before glucocorticoid replacement depletes residual cortisol reserves and can precipitate life-threatening acute adrenal crisis. Cross-lecture link: glucocorticoids exert a permissive effect on vascular α₁-adrenergic catecholamine tone and hepatic gluconeogenesis, which is why hydrocortisone must always precede levothyroxine in panhypopituitarism to avoid precipitating adrenal crisis.",
       "choice_rationales": [
-        "Correct: hydrocortisone first replaces cortisol that supports glucose supply and vascular responses. If levothyroxine came first it would speed cortisol clearance and demand, which could trigger crisis.",
-        "Incorrect: hydrocortisone replaces cortisol and cannot restore infarcted thyrotrophs.",
-        "Incorrect: the issue is faster cortisol clearance, not blocked activation of cortisone.",
-        "Incorrect: she is hypothyroid, so inhibiting peroxidase is not a goal."
+        "Correct: cortisol provides permissive vascular catecholamine tone and hepatic gluconeogenic reserve; starting levothyroxine first raises metabolic demand and accelerates hepatic cortisol clearance, precipitating acute adrenal crisis.",
+        "Incorrect: hydrocortisone replaces missing peripheral glucocorticoid directly—it cannot stimulate or regenerate infarcted anterior pituitary thyrotrophs to restore thyroid mass.",
+        "Incorrect: levothyroxine triggers adrenal crisis by accelerating hepatic cortisol degradation and raising metabolic demand, not by blocking 11β-HSD1 conversion of cortisone to cortisol.",
+        "Incorrect: she suffers from central hypothyroidism (thyroid hormone deficiency), so inhibiting thyroid peroxidase is never a therapeutic goal."
       ],
       "citations": [
         {
@@ -13673,10 +13673,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Ghrelin is synthesized and secreted by the stomach and rises in plasma roughly 30 minutes before a meal to promote appetite initiation. Step 2. Originally discovered as a growth hormone secretagogue, ghrelin acts centrally in the hypothalamus as a major short-term orexigenic signal. Step 3. Successful gastric bypass lowers circulating ghrelin levels, contributing to reduced pre-meal hunger and sustained weight loss.",
       "choice_rationales": [
-        "Incorrect: PYY signals satiety from the intestine, so less of it would increase hunger.",
-        "Correct: ghrelin from the stomach rises before meals and drives hunger. Lower secretion after bypass removes part of that signal.",
-        "Incorrect: CCK is a satiety signal, so lowering it would not reduce hunger.",
-        "Incorrect: GLP-1 suppresses appetite, so a fall would not explain reduced hunger."
+        "Incorrect: peptide YY (PYY) is an intestinal anorexigenic satiety hormone secreted by L cells after meals, so lowering PYY would increase rather than reduce hunger.",
+        "Correct: ghrelin is an orexigenic peptide secreted by gastric oxyntic cells (originally discovered as a GH secretagogue) that peaks before meals; excluding the gastric fundus during bypass reduces ghrelin and blunts pre-meal hunger.",
+        "Incorrect: cholecystokinin (CCK) is a duodenal satiety hormone released in response to dietary fat/protein; decreased CCK would diminish satiety rather than curb appetite.",
+        "Incorrect: GLP-1 is an intestinal incretin and satiety signal that suppresses appetite and slows gastric emptying—a fall in GLP-1 would raise hunger rather than reduce it."
       ],
       "citations": [
         {
@@ -13786,10 +13786,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Appetite regulation balances orexigenic (food-intake stimulators) against anorexigenic (food-intake inhibitors) signals in the hypothalamus and periphery. Step 2. Key appetite stimulators highlighted in E22 include neuropeptide Y (NPY), galanin, melanin-concentrating hormone (MCH), and gastric ghrelin. Step 3. Conversely, PYY, CCK, serotonin (via 5-HT2C), insulin, leptin, α-MSH, CRH (urocortin), enterostatin, TRH, and GLP-1 act as appetite suppressors.",
       "choice_rationales": [
-        "Correct. NPY, galanin, melanin-concentrating hormone (MCH), and ghrelin are classic orexigenic signals that stimulate appetite and food intake.",
-        "Incorrect. PYY, CCK, serotonin, and GLP-1 are anorexigenic appetite suppressors rather than stimulators.",
-        "Incorrect. Insulin, enterostatin, CRH, and TRH inhibit food intake rather than stimulating appetite.",
-        "Incorrect. Leptin, α-MSH, PYY, and insulin suppress appetite and promote satiety."
+        "Correct: neuropeptide Y (NPY), galanin, melanin-concentrating hormone (MCH), and stomach-derived ghrelin are classic orexigenic signals that stimulate hypothalamic feeding circuits and increase food intake.",
+        "Incorrect: PYY, CCK, serotonin, and GLP-1 are anorexigenic (appetite-suppressing) satiety signals that inhibit food intake rather than stimulating hunger.",
+        "Incorrect: insulin, enterostatin, CRH, and TRH act centrally to suppress appetite and raise energy expenditure rather than driving food intake.",
+        "Incorrect: leptin, α-MSH (from POMC neurons), PYY, and insulin are canonical anorexigenic satiety mediators that oppose NPY/AgRP hunger signaling."
       ],
       "citations": [
         {
@@ -14094,10 +14094,10 @@
       "correct_index": 2,
       "explanation": "Step 1. PTH releases calcium and phosphate from bone but also increases renal phosphate excretion, so serum phosphate is unchanged or falls. Step 2. Calcitriol increases intestinal absorption and bone resorption and decreases renal excretion, so both ions rise.",
       "choice_rationales": [
-        "Incorrect: a sharp rise in urinary phosphate excretion is the renal signature of PTH, not of calcitriol.",
-        "Incorrect: bone resorption does not fall. Both calcitriol and PTH increase resorption.",
-        "Correct. Calcitriol raises intestinal absorption and lowers renal excretion of phosphate, so phosphate climbs with calcium.",
-        "Incorrect: calcitriol lowers renal calcium excretion and PTH raises calcium reabsorption, so neither does this."
+        "Incorrect: a sharp rise in urinary phosphate excretion (proximal tubular phosphaturia causing hypophosphatemia) is the defining renal signature of PTH, whereas calcitriol conserves phosphate.",
+        "Incorrect: both calcitriol and continuous PTH stimulate osteoclastic bone resorption (via osteoblast RANKL) to mobilize calcium, so bone resorption does not fall below baseline with either agent.",
+        "Correct: unlike phosphaturic PTH (which lowers serum phosphate), calcitriol boosts intestinal absorption of both Ca²⁺ and PO₄³⁻ while reducing renal phosphate loss, causing serum phosphate to rise alongside serum calcium.",
+        "Incorrect: both PTH (distal tubular reabsorption) and calcitriol reduce renal calcium wasting initially rather than directly driving a primary surge in renal calcium excretion."
       ],
       "citations": [
         {
@@ -14154,10 +14154,10 @@
       "correct_index": 0,
       "explanation": "Step 1. A calcium of 13.4 mg/dL is moderate hypercalcemia. Step 2. Features include polyuria from nephrogenic diabetes insipidus, constipation, confusion, hyporeflexia, a short QT and a prolonged PR interval.",
       "choice_rationales": [
-        "Correct. Moderate to severe hypercalcemia shortens the QT interval alongside the renal, gut and neurologic features he has.",
-        "Incorrect: carpopedal spasm with cuff inflation is the Trousseau sign of low calcium, not high calcium.",
-        "Incorrect: brisk reflexes and perioral tingling reflect neuromuscular irritability. High calcium causes hyporeflexia.",
-        "Incorrect: a prolonged QT interval belongs to hypocalcemia, the opposite disturbance."
+        "Correct: moderate-to-severe hypercalcemia (13.4 mg/dL) accelerates phase 2 ventricular repolarization to shorten the QT interval on EKG alongside nephrogenic polyuria, constipation, and confusion.",
+        "Incorrect: carpopedal spasm during blood pressure cuff inflation (Trousseau sign) reflects neuromuscular hyperexcitability from hypocalcemia, the exact opposite of his serum calcium of 13.4 mg/dL.",
+        "Incorrect: brisk deep tendon reflexes and perioral paresthesias reflect low ionized Ca²⁺ lowering neuronal firing thresholds; severe hypercalcemia instead causes hyporeflexia and lethargy.",
+        "Incorrect: a prolonged QT interval (risking torsades de pointes) is the classic EKG manifestation of hypocalcemia, whereas hypercalcemia shortens the QT interval."
       ],
       "citations": [
         {
@@ -14208,10 +14208,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Corrected calcium equals measured calcium plus 0.8 times (4.0 minus albumin). Step 2. 10.2 plus 0.8 times 2.0 equals 11.8 mg/dL. Step 3. The normal-looking total value hid hypercalcemia.",
       "choice_rationales": [
-        "Correct. 10.2 plus 0.8 times 2.0 gives 11.8, which is above the reference range.",
-        "Incorrect: 8.6 mg/dL, indicating a normal level, comes from subtracting the 1.6 correction instead of adding it.",
-        "Incorrect: 10.2 mg/dL is the uncorrected value, so indicating a normal level ignores the low albumin.",
-        "Incorrect: 12.2 mg/dL overshoots, indicating hypercalcemia by adding more than 0.8 times the albumin deficit of 2.0."
+        "Correct: corrected Ca²⁺ = measured Ca²⁺ + 0.8 × (4.0 − albumin) = 10.2 + 0.8 × (4.0 − 2.0) = 10.2 + 1.6 = 11.8 mg/dL, uncovering true malignancy-associated hypercalcemia masked by hypoalbuminemia.",
+        "Incorrect: 8.6 mg/dL results from subtracting 1.6 instead of adding it; low albumin lowers total measured Ca²⁺ without lowering free Ca²⁺, so the correction must be added upward.",
+        "Incorrect: 10.2 mg/dL is the uncorrected total calcium; treating it as normal overlooks severe hypoalbuminemia (2.0 g/dL) that hides clinically significant hypercalcemia.",
+        "Incorrect: 12.2 mg/dL adds 1.0 × (4.0 − 2.0) instead of the standard 0.8 mg/dL per 1.0 g/dL albumin deficit, overestimating his corrected calcium."
       ],
       "citations": [
         {
@@ -14262,10 +14262,10 @@
       "correct_index": 3,
       "explanation": "Step 1. PTH is the first test in hypocalcemia. Step 2. Low PTH means the glands failed, from autoimmunity, surgery or genetic causes. The other groups keep high PTH.",
       "choice_rationales": [
-        "Incorrect: pancreatitis removes calcium from the circulation and healthy parathyroids respond with high PTH.",
-        "Incorrect: vitamin D deficiency lowers absorption and drives a compensatory rise in PTH.",
-        "Incorrect: pseudohypoparathyroidism is resistance to PTH, so circulating PTH is high.",
-        "Correct. Autoimmune destruction in APS type 1 is primary hypoparathyroidism, so PTH is low."
+        "Incorrect: acute pancreatitis binds serum Ca²⁺ into peripancreatic fat saponification, lowering ionized Ca²⁺ so healthy parathyroid glands mount a brisk compensatory rise in PTH.",
+        "Incorrect: severe vitamin D deficiency impairs intestinal Ca²⁺ absorption and lowers serum calcium, triggering compensatory secondary hyperparathyroidism (elevated PTH).",
+        "Incorrect: pseudohypoparathyroidism reflects target-organ Gsα resistance to PTH at the kidney and bone, producing hypocalcemia with markedly elevated—not low—circulating PTH.",
+        "Correct: autoimmune polyendocrine syndrome type 1 (APS-1, AIRE mutation: candidiasis, hypoparathyroidism, adrenal insufficiency) destroys parathyroid tissue directly, causing primary hypoparathyroidism with low PTH."
       ],
       "citations": [
         {
@@ -16148,10 +16148,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Because the parathyroid glands share delicate arterial branches with the thyroid, surgical manipulation or transient vascular compromise during thyroidectomy can 'stun' the glands even when they are not excised. Step 2. Transient hypoparathyroidism and symptomatic hypocalcemia can persist for weeks until blood supply recovers, requiring vigilant postoperative calcium monitoring and temporary supplementation if needed.",
       "choice_rationales": [
-        "Correct: Surgical manipulation or transient ischemia can stun preserved parathyroid glands for weeks, causing temporary hypoparathyroidism and hypocalcemia requiring calcium monitoring.",
-        "Incorrect: Calcitonin comes from thyroid parafollicular C cells (removed during total thyroidectomy), not cervical strap muscles.",
-        "Incorrect: Post-thyroidectomy parathyroid injury causes hypoparathyroidism (hypocalcemia), not acute PTH hypersecretion.",
-        "Incorrect: Thyroid hormone withdrawal does not chelate ionized plasma calcium."
+        "Correct: even when all four parathyroids are preserved anatomically, surgical manipulation or transient microvascular ischemia can stun chief cells for days to weeks, causing temporary hypoparathyroidism and symptomatic hypocalcemia.",
+        "Incorrect: calcitonin is produced by thyroid parafollicular C cells (which are removed by total thyroidectomy), never by healing cervical strap muscles.",
+        "Incorrect: surgical trauma or ischemia impairs—rather than hyperactivates—parathyroid chief cells, causing postoperative hypocalcemia rather than rebound hypercalcemic crisis.",
+        "Incorrect: declining postoperative thyroid hormone does not chelate plasma ionized calcium; transient hypocalcemia stems from parathyroid stunning or inadvertent devascularization."
       ],
       "condition_name": "Post-Thyroidectomy Parathyroid Stunning",
       "condition_overview": "Preserved parathyroid glands can be transiently stunned by ischemia/manipulation after thyroidectomy for weeks, requiring postoperative serum calcium monitoring.",
@@ -16496,10 +16496,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Meal-associated signals (glucose, amino acids, GLP-1/GIP incretins, and parasympathetic vagal M₃ signaling) stimulate insulin release to store nutrients. Step 2. By contrast, during stress or exercise, sympathetic α₂-adrenergic signaling on β cells inhibits insulin secretion (predominating over pharmacologic β₂ stimulation) so blood glucose remains available for brain and working muscle.",
       "choice_rationales": [
-        "Correct: Sympathetic α₂-adrenergic signaling inhibits β-cell insulin release during stress and exercise, preserving blood glucose for working tissues.",
-        "Incorrect: M₃ muscarinic receptors are parasympathetic (vagal) and stimulate—rather than inhibit—insulin secretion during meals.",
-        "Incorrect: DPP-4 degrades gut incretins (GLP-1/GIP), not insulin itself.",
-        "Incorrect: GLP-1 potentiates (not inhibits) glucose-dependent insulin secretion."
+        "Correct: during acute sympathetic stress or exercise, catecholamine activation of inhibitory Gi-coupled α₂-adrenergic receptors on pancreatic β cells dominates over β₂ stimulation, suppressing insulin so blood glucose stays available for brain and muscle.",
+        "Incorrect: M₃ muscarinic receptors are parasympathetic (vagal) signals that potentiate—not destroy or inhibit—glucose-stimulated insulin secretion during cephalic and digestive feeding phases.",
+        "Incorrect: dipeptidyl peptidase-4 (DPP-4) rapidly cleaves gut incretin hormones (GLP-1 and GIP), not pancreatic insulin itself, and is not activated by epinephrine to clear portal insulin.",
+        "Incorrect: intestinal GLP-1 potentiates (rather than shuts down) glucose-dependent β-cell insulin secretion via cAMP/PKA signaling."
       ],
       "condition_name": "Incretin & Autonomic Regulation of Insulin Secretion",
       "condition_overview": "Stimulators: glucose (primary), amino acids, GLP-1/GIP (glucose-dependent cAMP/PKA; degraded by DPP-4), parasympathetic M₃. Inhibitor: sympathetic α₂-adrenergic signaling.",
@@ -16541,10 +16541,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Insulin powerfully inhibits adipose hormone-sensitive lipase (HSL) and hepatic ketogenesis while promoting storage (glycogen, triglyceride, protein) and driving K⁺ and PO₄³⁻ into cells via Na⁺/K⁺-ATPase. Step 2. When insulin is absent, unrestrained lipolysis floods the liver with free fatty acids under a high glucagon-to-insulin ratio, driving runaway hepatic ketogenesis (DKA), while loss of insulin-mediated K⁺ uptake (plus acidosis) elevates serum K⁺.",
       "choice_rationales": [
-        "Correct: Without insulin to inhibit adipose HSL and hepatic ketogenesis (and promote cellular K⁺ uptake), free fatty acid mobilization fuels hepatic DKA alongside extracellular K⁺ shift.",
-        "Incorrect: Hepatic GLUT2 is insulin-independent, and ketone bodies are synthesized in the liver (not adipocytes) from fatty acid β-oxidation.",
-        "Incorrect: Insulin deficiency reduces—not increases—GLUT4 translocation and produces ketoacidosis rather than depleting ketones.",
-        "Incorrect: δ cells secrete somatostatin and do not synthesize ketone bodies."
+        "Correct: without insulin to suppress adipose hormone-sensitive lipase (HSL) and hepatic ketogenesis (and to drive K⁺ into cells), unrestrained fatty-acid delivery fuels hepatic ketoacidosis alongside extracellular K⁺ shift.",
+        "Incorrect: hepatic GLUT2 glucose transport is insulin-independent, and ketone bodies are synthesized in hepatocyte mitochondria (not adipocytes) from excess acetyl-CoA generated by fatty-acid β-oxidation.",
+        "Incorrect: absolute insulin deficiency reduces—rather than increases—skeletal-muscle and adipose GLUT4 translocation, and drives excess ketogenesis rather than depleting ketones.",
+        "Incorrect: pancreatic islet δ cells secrete inhibitory paracrine somatostatin and have no biochemical machinery to convert free fatty acids into β-hydroxybutyrate."
       ],
       "condition_name": "Insulin Suppression of Lipolysis/Ketogenesis & K⁺ Shift",
       "condition_overview": "Insulin inhibits HSL and hepatic ketogenesis (loss causes DKA), recruits muscle/adipose GLUT4 (hepatic GLUT2 is insulin-independent), and drives K⁺ and PO₄³⁻ uptake into cells.",
@@ -16586,10 +16586,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Insulin binding to extracellular α subunits activates intrinsic tyrosine kinase domains on the intracellular β subunits, causing autophosphorylation and recruitment/phosphorylation of insulin receptor substrates (IRS) → PI3K/Akt (metabolic/GLUT4) and MAPK (mitogenic). Step 2. Target tissues carry abundant spare receptors, so maximal response occurs at low fractional occupancy; type 2 diabetes reflects both receptor downregulation and post-receptor signaling defects.",
       "choice_rationales": [
-        "Correct: The α₂β₂ insulin receptor is a tyrosine kinase that autophosphorylates and phosphorylates IRS proteins, and spare receptors allow maximal response well below 100% occupancy.",
-        "Incorrect: The insulin receptor is a receptor tyrosine kinase (not a Gs-coupled GPCR), and insulin actually opposes cAMP-driven catabolic pathways.",
-        "Incorrect: Insulin acts at the plasma membrane rather than translocating its α₂β₂ receptor into the nucleus.",
-        "Incorrect: Insulin does not signal by opening Ca²⁺ channels or converting into IGF-1."
+        "Correct: insulin binding induces intrinsic β-subunit tyrosine kinase trans-autophosphorylation and IRS phosphorylation (branching to PI3K/Akt metabolism and MAPK growth), while abundant spare receptors allow maximal response at low fractional occupancy.",
+        "Incorrect: the α₂β₂ insulin receptor is a receptor tyrosine kinase (not a Gs-coupled GPCR), and insulin signaling opposes cAMP-driven catabolic pathways while displaying classic receptor downregulation.",
+        "Incorrect: insulin is a hydrophilic peptide acting at plasma-membrane receptors rather than translocating its α₂β₂ receptor into the nucleus, and spare receptors avoid needing 100% occupancy.",
+        "Incorrect: insulin does not signal by opening plasma-membrane Ca²⁺ channels or converting chemically into IGF-1; it initiates phosphorylation cascades via its intrinsic β-subunit tyrosine kinase."
       ],
       "condition_name": "Insulin Receptor Tyrosine Kinase & Spare Receptors",
       "condition_overview": "Preformed α₂β₂ RTK → β-subunit autophosphorylation → IRS → PI3K/Akt (metabolic/GLUT4) and MAPK (growth). Abundant spare receptors; T2DM involves downregulation and post-receptor resistance.",
@@ -16668,10 +16668,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Glycogenolysis yields glucose-1-phosphate → glucose-6-phosphate, which is phosphorylated and cannot cross cell membranes without dephosphorylation. Step 2. Unlike liver (and kidney), skeletal muscle lacks glucose-6-phosphatase, so muscle glycogen supplies local glycolysis (and indirectly exports lactate via the Cori cycle) rather than directly releasing free glucose to blood.",
       "choice_rationales": [
-        "Correct: Skeletal muscle lacks glucose-6-phosphatase, so glucose-6-phosphate derived from muscle glycogen cannot be dephosphorylated for export into blood.",
-        "Incorrect: Skeletal muscle expresses abundant GLUT4 for glucose uptake (stimulated by insulin or contraction), but lack of glucose-6-phosphatase—not GLUT4—prevents free glucose export.",
-        "Incorrect: Glycogen is stored in the cytoplasm (cytosol), not inside mitochondria.",
-        "Incorrect: Skeletal muscle lacks glucagon receptors (epinephrine drives muscle glycogenolysis), and the enzyme barrier is absence of glucose-6-phosphatase."
+        "Correct: skeletal myocytes lack glucose-6-phosphatase, so glycogenolysis yields glucose-6-phosphate trapped exclusively for local intracellular glycolysis rather than free glucose export into blood.",
+        "Incorrect: skeletal muscle expresses abundant insulin- and contraction-stimulated GLUT4 transporters for glucose uptake; the biochemical barrier to exporting free glucose is absence of glucose-6-phosphatase, not GLUT4.",
+        "Incorrect: glycogen granules are stored freely in the myocyte cytoplasm (cytosol), not sequestered inside mitochondria, and lack of glucose-6-phosphatase prevents export.",
+        "Incorrect: skeletal muscle lacks glucagon receptors (epinephrine drives muscle glycogenolysis via β₂/cAMP), and even during epinephrine-driven breakdown, absence of glucose-6-phosphatase prevents systemic glucose release."
       ],
       "condition_name": "Muscle vs. Liver Glycogen & Glucose-6-Phosphatase",
       "condition_overview": "Muscle lacks glucose-6-phosphatase and cannot export free glucose from glycogen directly into blood, leaving hepatic glycogenolysis/gluconeogenesis to sustain blood glucose for obligate glucose users (RBCs, brain).",
@@ -16852,10 +16852,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Standard diabetes diagnostic cutoffs are fasting plasma glucose ≥126 mg/dL, 2-hour 75-g OGTT ≥200 mg/dL, HbA1c ≥6.5%, or random glucose ≥200 mg/dL with classic hyperglycemic symptoms (polyuria, polydipsia, weight loss). Step 2. Prediabetes spans FPG 100–125 mg/dL, 2-hr OGTT 140–199 mg/dL, or HbA1c 5.7–6.4%; thus FPG 132 mg/dL or HbA1c 6.7% meets the diabetes threshold (confirmed by repeat testing if asymptomatic).",
       "choice_rationales": [
-        "Correct: FPG ≥126 mg/dL (132 mg/dL) and HbA1c ≥6.5% (6.7%) meet the diagnostic criteria for diabetes mellitus.",
-        "Incorrect: FPG 114 mg/dL (100–125) and HbA1c 6.1% (5.7–6.4%) fall in the prediabetes range.",
-        "Incorrect: A 2-hour OGTT of 176 mg/dL (140–199) and HbA1c 6.0% represent impaired glucose tolerance / prediabetes.",
-        "Incorrect: FPG <100 mg/dL and HbA1c <5.7% are completely normal."
+        "Correct: fasting plasma glucose ≥126 mg/dL (132 mg/dL) or HbA1c ≥6.5% (6.7%) crosses the ADA diagnostic threshold for overt diabetes mellitus rather than prediabetes.",
+        "Incorrect: fasting plasma glucose of 114 mg/dL (100–125 mg/dL = impaired fasting glucose) and HbA1c of 6.1% (5.7–6.4%) both sit in the prediabetes range rather than overt diabetes.",
+        "Incorrect: a 2-hour 75 g OGTT of 176 mg/dL (140–199 mg/dL = impaired glucose tolerance) and HbA1c of 6.0% meet prediabetes criteria rather than the ≥200 mg/dL or ≥6.5% diabetes cutoffs.",
+        "Incorrect: fasting plasma glucose <100 mg/dL (96 mg/dL) and HbA1c <5.7% (5.5%) fall completely within normal reference limits."
       ],
       "condition_name": "Diagnostic Criteria for Diabetes vs. Prediabetes",
       "condition_overview": "Diabetes: FPG ≥126 mg/dL, 2-hr OGTT ≥200 mg/dL, HbA1c ≥6.5%, or random ≥200 with symptoms. Prediabetes: FPG 100–125, OGTT 140–199, HbA1c 5.7–6.4%.",
@@ -16893,10 +16893,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Type 1 diabetes usually presents acutely with osmotic symptoms and DKA shortly after autoimmune β-cell collapse, so microvascular complications take several years to emerge (screen starting 5 years after diagnosis). Step 2. By contrast, type 2 diabetes often progresses silently for years before clinical detection, so microvascular damage may already be present—mandating screening **immediately at diagnosis**.",
       "choice_rationales": [
-        "Correct: Screen for microvascular complications at diagnosis in T2DM (due to prior silent hyperglycemia) and 5 years after diagnosis in T1DM.",
-        "Incorrect: This reverses the screening timelines for T2DM (at diagnosis) and T1DM (5 years post-diagnosis).",
-        "Incorrect: Waiting 10 years misses treatable early retinopathy and microalbuminuria.",
-        "Incorrect: Waiting for symptoms allows irreversible vision loss or advanced nephropathy before intervention."
+        "Correct: because type 2 diabetes often progresses silently for years before diagnosis, microvascular screening (retinopathy, UACR nephropathy, foot/neuropathy) starts immediately at diagnosis, whereas abrupt-onset type 1 starts 5 years after diagnosis.",
+        "Incorrect: this reverses the screening timelines—type 2 requires immediate screening at diagnosis for occult injury, while type 1 begins annual microvascular screening 5 years post-diagnosis.",
+        "Incorrect: delaying screening for 10 years in either type misses years of treatable early microalbuminuria and nonproliferative retinopathy before irreversible organ loss occurs.",
+        "Incorrect: diabetic retinopathy, nephropathy, and neuropathy are silent in their earliest treatable stages; waiting for visual loss or foot pain forfeits prevention."
       ],
       "condition_name": "Microvascular Screening Timing (Type 1 vs. Type 2 DM)",
       "condition_overview": "Screen for retinopathy, nephropathy (UACR), and neuropathy immediately at diagnosis in Type 2 DM and starting 5 years after diagnosis in Type 1 DM.",
@@ -17012,10 +17012,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Spot urine albumin-to-creatinine ratio (UACR) is the practical screening test for early diabetic kidney disease (alongside eGFR). Step 2. Standard albuminuria thresholds are **<30 mg/g** (normal to mildly increased), **30–299 mg/g** (moderately increased albuminuria), and **≥300 mg/g** (severely increased albuminuria), prompting renal-protective therapy (ACEi/ARB, SGLT2i, glycemic/BP control).",
       "choice_rationales": [
-        "Correct: A confirmed UACR of 145 mg/g falls in the moderately increased albuminuria range (30–299 mg/g).",
-        "Incorrect: Normal UACR is strictly <30 mg/g; normal UACR is strictly below 30 mg/g on repeat spot testing.",
-        "Incorrect: Severely increased albuminuria begins at ≥300 mg/g.",
-        "Incorrect: Spot UACR is a standard validated screening test and does not require a 72-hour fast."
+        "Correct: a confirmed spot UACR of 145 mg/g lies within 30–299 mg/g, defining moderately increased albuminuria (microalbuminuria)—an early, treatable marker of diabetic glomerular injury missed by routine dipsticks.",
+        "Incorrect: normal to mildly increased albuminuria is strictly <30 mg/g; a confirmed value of 145 mg/g is nearly five times the upper limit of normal.",
+        "Incorrect: severely increased albuminuria (macroalbuminuria, detected by standard dipsticks) begins at ≥300 mg/g, above his confirmed UACR of 145 mg/g.",
+        "Incorrect: a random spot urine albumin-to-creatinine ratio is the standard validated annual nephropathy screen and never requires a 72-hour fast."
       ],
       "condition_name": "Diabetic Nephropathy Screening (Spot UACR Cutoffs)",
       "condition_overview": "Spot urine albumin-to-creatinine ratio (UACR): normal <30 mg/g, moderately increased 30–299 mg/g, severely increased ≥300 mg/g.",
@@ -17309,10 +17309,10 @@
       ],
       "correct_index": 0,
       "choice_rationales": [
-        "Correct: Exogenous thyroid hormone raises serum T₃ and T₄, triggering pituitary negative feedback that suppresses TSH and atrophies the gland.",
-        "Incorrect: Elevated TSH alongside high T₃/T₄ indicates central hyperthyroidism (TSH-secreting adenoma or thyroid hormone resistance), not exogenous intake.",
-        "Incorrect: Low T₃/T₄ with high TSH reflects primary hypothyroidism, not thyrotoxicosis.",
-        "Incorrect: Low T₃/T₄ with low TSH reflects central (secondary) hypothyroidism from pituitary or hypothalamic failure."
+        "Correct: ingesting exogenous bovine thyroid hormone raises circulating T₃ and T₄ directly, triggering strong pituitary negative feedback that suppresses TSH and causes disuse atrophy of the endogenous thyroid gland (low RAIU).",
+        "Incorrect: elevated T₃/T₄ paired with an elevated TSH indicates central hyperthyroidism (TSH-secreting pituitary adenoma or thyroid hormone resistance), not exogenous hormone ingestion.",
+        "Incorrect: low T₃ and T₄ paired with elevated TSH defines primary hypothyroidism (such as Hashimoto thyroiditis or iodine deficiency), the opposite of thyrotoxicosis.",
+        "Incorrect: low T₃ and T₄ paired with suppressed TSH defines central (secondary/tertiary) hypothyroidism from pituitary or hypothalamic failure, not exogenous thyrotoxicosis."
       ],
       "explanation": "Ingested thyroid hormone (factitious levothyroxine or contaminated meat) elevates serum T₃/T₄, suppresses TSH via negative feedback, and produces low RAIU with an atrophic gland.",
       "teaching_takeaway": "Exogenous / hamburger thyrotoxicosis: ↑ T₃/T₄, ↓ TSH, low RAIU, atrophic thyroid.",
@@ -17342,10 +17342,10 @@
       ],
       "correct_index": 3,
       "choice_rationales": [
-        "Incorrect: Calcitonin regulates osteoclast activity and does not exert negative feedback on pituitary TSH.",
-        "Incorrect: Elevated TRH stimulates TSH release rather than suppressing it.",
-        "Incorrect: High TBG raises total T₄ while free T₄ and TSH remain normal in euthyroid individuals.",
-        "Correct: Autonomous T₃ and T₄ production by the hot nodule exerts negative feedback on pituitary thyrotrophs, suppressing TSH."
+        "Incorrect: calcitonin is secreted by parafollicular C cells in response to hypercalcemia to curb osteoclasts; it exerts no negative feedback on anterior pituitary thyrotropes.",
+        "Incorrect: hypothalamic TRH stimulates—rather than suppresses—anterior pituitary TSH synthesis and release.",
+        "Incorrect: elevated thyroxine-binding globulin (TBG) increases total bound T₄ while leaving free T₄ and serum TSH completely normal in euthyroid patients.",
+        "Correct: autonomous overproduction of T₃ and T₄ by a hyperfunctioning ('hot') thyroid nodule exerts potent negative feedback on pituitary thyrotropes and hypothalamic TRH, suppressing serum TSH to 0.04 mIU/L."
       ],
       "explanation": "Autonomously hyperfunctioning thyroid nodules secrete excess T₃/T₄ independent of TSH, suppressing pituitary TSH through classic negative feedback.",
       "teaching_takeaway": "Hot autonomous thyroid nodule → ↑ T₃/T₄ → negative feedback suppresses TSH.",
@@ -17507,10 +17507,10 @@
       ],
       "correct_index": 2,
       "choice_rationales": [
-        "Incorrect: Acidemia (not alkalemia) displaces Ca²⁺ from albumin to raise ionized calcium.",
-        "Incorrect: Low total calcium with normal ionized calcium occurs in hypoalbuminemia, not acute alkalemia.",
-        "Correct: Respiratory alkalosis reduces H⁺ on albumin, freeing negatively charged binding sites that bind more Ca²⁺ — lowering free ionized calcium while total calcium is unchanged.",
-        "Incorrect: Total serum calcium does not drop acutely during hyperventilation because calcium shifts onto albumin within the same blood compartment."
+        "Incorrect: acidemia (excess H⁺ protonating albumin) displaces Ca²⁺ off plasma proteins to raise free ionized calcium, whereas high-altitude hyperventilation causes respiratory alkalosis.",
+        "Incorrect: low total calcium with normal free ionized calcium is the classic laboratory signature of hypoalbuminemia, not acute hyperventilation-induced respiratory alkalosis.",
+        "Correct: acute respiratory alkalosis strips H⁺ ions off negatively charged plasma albumin sites, allowing albumin to bind more Ca²⁺—acutely lowering free ionized Ca²⁺ (causing tetany/tingling) while total serum Ca²⁺ stays unchanged.",
+        "Incorrect: hyperventilation redistributes calcium onto albumin within the intravascular compartment without acutely depleting total serum calcium."
       ],
       "explanation": "Alkalemia increases albumin's negative charge, pulling free Ca²⁺ onto albumin and causing symptomatic hypocalcemia despite a normal total serum calcium.",
       "teaching_takeaway": "Alkalemia/hyperventilation → normal total Ca, ↓ ionized Ca²⁺ → tetany/paresthesias.",
@@ -17540,10 +17540,10 @@
       ],
       "correct_index": 0,
       "choice_rationales": [
-        "Correct: Calcitonin binds osteoclast receptors to directly inhibit osteoclast motility and bone resorption ('tones calcium into bone').",
-        "Incorrect: Continuous PTH (not calcitonin) stimulates osteoblast RANKL to recruit osteoclasts.",
-        "Incorrect: Calcitonin suppresses rather than activates osteoclast bone-resorbing activity.",
-        "Incorrect: PTH (not calcitonin) stimulates renal 1α-hydroxylase to synthesize calcitriol."
+        "Correct: calcitonin binds G-protein–coupled receptors directly on osteoclasts, retracting their ruffled border and rapidly inhibiting bone resorption ('tones calcium into bone') in response to rising Ca²⁺.",
+        "Incorrect: continuous PTH (not calcitonin) upregulates osteoblast RANKL and downregulates OPG to recruit and activate bone-resorbing osteoclasts.",
+        "Incorrect: calcitonin suppresses—rather than activates—osteoclast ruffled-border H⁺-ATPase acid secretion and bone resorption.",
+        "Incorrect: stimulating renal proximal tubular 1α-hydroxylase to synthesize calcitriol is a renal action of PTH, not a direct bone action of calcitonin."
       ],
       "explanation": "Calcitonin opposes PTH on bone by directly inhibiting osteoclasts, reducing bone resorption and lowering serum calcium.",
       "teaching_takeaway": "Calcitonin directly inhibits osteoclasts to decrease bone resorption.",
@@ -17573,10 +17573,10 @@
       ],
       "correct_index": 3,
       "choice_rationales": [
-        "Incorrect: Both distal Ca²⁺ reabsorption and 1α-hydroxylase are upregulated by PTH.",
-        "Incorrect: PTH increases Ca²⁺ reabsorption and decreases (not increases) phosphate reabsorption.",
-        "Incorrect: PTH inhibits proximal phosphate reabsorption and stimulates (not inhibits) 1α-hydroxylase.",
-        "Correct: PTH acts on the kidney to increase distal tubular Ca²⁺ reabsorption and upregulate proximal tubular 1α-hydroxylase for calcitriol synthesis (while wasting phosphate)."
+        "Incorrect: PTH upregulates—rather than decreases—both distal tubular Ca²⁺ reabsorption and proximal tubular 1α-hydroxylase (calcitriol synthesis) to defend serum calcium.",
+        "Incorrect: PTH increases distal Ca²⁺ reabsorption and inhibits (rather than increases) proximal tubular phosphate reabsorption to prevent hyperphosphatemic Ca-PO₄ precipitation.",
+        "Incorrect: PTH inhibits proximal tubular phosphate reabsorption (phosphaturia) and stimulates (rather than inhibits) renal 1α-hydroxylase.",
+        "Correct: in response to hypocalcemia, PTH acts on the kidney to boost distal tubular Ca²⁺ reabsorption (TRPV5) and stimulate proximal tubular 1α-hydroxylase for calcitriol synthesis (while promoting phosphaturia)."
       ],
       "explanation": "PTH defends serum calcium at the kidney by increasing distal Ca²⁺ reabsorption, inhibiting proximal PO₄³⁻ reabsorption, and stimulating 1α-hydroxylase.",
       "teaching_takeaway": "Renal PTH effects: ↑ distal Ca²⁺ reabsorption, ↓ proximal PO₄³⁻ reabsorption, ↑ 1α-hydroxylase (calcitriol).",
@@ -17606,10 +17606,10 @@
       ],
       "correct_index": 0,
       "choice_rationales": [
-        "Correct: Excess H⁺ ions in acidosis protonate negatively charged sites on albumin, displacing bound Ca²⁺ into the free ionized pool.",
-        "Incorrect: Alkalosis removes H⁺ from albumin, increasing Ca²⁺ binding and lowering free ionized calcium.",
-        "Incorrect: Hyperalbuminemia increases total bound calcium while leaving free ionized calcium normal.",
-        "Incorrect: Citrate chelates free ionized calcium, sharply lowering the ionized fraction."
+        "Correct: excess extracellular H⁺ in acidosis competes with Ca²⁺ for negatively charged carboxyl groups on plasma albumin, displacing protein-bound Ca²⁺ into the biologically active free ionized pool.",
+        "Incorrect: alkalosis removes H⁺ from plasma albumin, exposing more negative binding sites that avidly bind Ca²⁺ and lower the free ionized calcium fraction.",
+        "Incorrect: hyperalbuminemia raises total measured (protein-bound) calcium while intact PTH/CaSR feedback keeps the free ionized calcium fraction normal.",
+        "Incorrect: citrate infusion (e.g., during massive blood transfusion) directly chelates free ionized Ca²⁺, sharply lowering—rather than raising—the ionized fraction."
       ],
       "explanation": "H⁺ and Ca²⁺ compete for negatively charged albumin binding sites: acidosis raises ionized Ca²⁺, whereas alkalosis lowers it.",
       "teaching_takeaway": "Acidosis → ↑ ionized Ca²⁺ (H⁺ kicks Ca²⁺ off albumin); alkalosis → ↓ ionized Ca²⁺.",
@@ -17639,10 +17639,10 @@
       ],
       "correct_index": 0,
       "choice_rationales": [
-        "Correct: Excess PTH stimulates distal renal Ca²⁺ reabsorption and proximal 1α-hydroxylase (raising calcitriol), even though the high filtered Ca²⁺ load still produces hypercalciuria and stones.",
-        "Incorrect: PTH inhibits proximal phosphate reabsorption (causing hypophosphatemia) and raises calcitriol.",
-        "Incorrect: PTH increases distal Ca²⁺ reabsorption and stimulates 1α-hydroxylase rather than 24-hydroxylase.",
-        "Incorrect: Calcitriol synthesis rises in PHPT under continuous PTH stimulation."
+        "Correct: autonomous excess PTH directly stimulates distal renal Ca²⁺ reabsorption and proximal tubular 1α-hydroxylase (raising calcitriol), although the markedly elevated filtered Ca²⁺ load still overwhelms reabsorption to cause hypercalciuria and stones.",
+        "Incorrect: PTH inhibits—rather than stimulates—proximal tubular phosphate reabsorption (producing hypophosphatemia) and stimulates—rather than lowers—calcitriol synthesis.",
+        "Incorrect: PTH increases distal tubular Ca²⁺ reabsorption and activates 1α-hydroxylase while inhibiting (not activating) catabolic 24-hydroxylase.",
+        "Incorrect: continuous PTH excess upregulates proximal tubular 1α-hydroxylase to raise calcitriol synthesis rather than suppressing it."
       ],
       "explanation": "In PHPT, autonomous PTH drives distal tubular Ca²⁺ reabsorption and 1α-hydroxylase calcitriol production (further enhancing gut Ca²⁺ absorption), while wasting phosphate.",
       "teaching_takeaway": "PHPT renal profile: ↑ distal Ca²⁺ reabsorption, ↑ calcitriol, ↓ proximal PO₄³⁻ reabsorption.",
@@ -17672,10 +17672,10 @@
       ],
       "correct_index": 3,
       "choice_rationales": [
-        "Incorrect: NKCC2 mediates Na⁺/K⁺/2Cl⁻ reabsorption in the thick ascending limb rather than proximal phosphate transport.",
-        "Incorrect: PTH stimulates (not inhibits) distal tubular calcium reabsorption via TRPV5.",
-        "Incorrect: PTH activates 1α-hydroxylase and inhibits 24-hydroxylase; neither directly wastes tubular phosphate.",
-        "Correct: PTH internalizes and inhibits apical Na⁺-PO₄³⁻ cotransporters in the proximal convoluted tubule, inducing phosphaturia and hypophosphatemia."
+        "Incorrect: NKCC2 mediates Na⁺/K⁺/2Cl⁻ reabsorption in the thick ascending limb of Henle (target of loop diuretics) rather than PTH-regulated proximal tubular phosphate transport.",
+        "Incorrect: PTH stimulates (rather than inhibits) distal convoluted tubule TRPV5 calcium channels to conserve calcium, which does not cause hypophosphatemia.",
+        "Incorrect: PTH activates proximal tubular 1α-hydroxylase and inhibits 24-hydroxylase; neither enzyme directly wastes filtered tubular phosphate.",
+        "Correct: PTH binds proximal convoluted tubule PTH-1 receptors to internalize and inhibit apical Na⁺-PO₄³⁻ cotransporters (NaPi-2a/2c), increasing urinary phosphate excretion and lowering serum phosphate to 2.1 mg/dL."
       ],
       "explanation": "PTH is a phosphaturic hormone: by downregulating proximal tubular Na⁺-PO₄³⁻ cotransporters, it lowers serum phosphate so mobilized bone calcium stays ionized rather than precipitating.",
       "teaching_takeaway": "PTH inhibits proximal tubule Na-PO₄ cotransporters → phosphaturia → hypophosphatemia.",
@@ -17837,10 +17837,10 @@
       ],
       "correct_index": 0,
       "choice_rationales": [
-        "Correct: Insulin binds α-cell receptor tyrosine kinases (PI3K/Akt signaling) to reduce α-cell excitability and directly suppress glucagon secretion (while also lowering glucose/FFAs indirectly).",
-        "Incorrect: Insulin suppresses rather than stimulates glucagon release from α cells.",
-        "Incorrect: Insulin acts through a receptor tyrosine kinase (PI3K/Akt), not a Gs-coupled cAMP receptor, and inhibits glucagon.",
-        "Incorrect: Postprandial insulin physiologically inhibits glucagon release without causing α-cell apoptosis."
+        "Correct: postprandial insulin travels through islet microcirculation to activate α-cell receptor tyrosine kinases (PI3K/Akt signaling), directly hyperpolarizing α cells and suppressing glucagon secretion alongside falling glucose/FFAs.",
+        "Incorrect: insulin suppresses—rather than stimulates—pancreatic α-cell glucagon secretion after a carbohydrate meal to prevent redundant hepatic glucose output.",
+        "Incorrect: insulin signals through an intrinsic receptor tyrosine kinase (PI3K/Akt), not a Gs-coupled cAMP receptor, and inhibits glucagon release.",
+        "Incorrect: physiologic postprandial paracrine inhibition of α-cell glucagon secretion is completely reversible and does not trigger α-cell apoptosis."
       ],
       "explanation": "Intra-islet insulin suppresses α-cell glucagon secretion directly via α-cell insulin receptors (RTK → PI3K/Akt) and indirectly by lowering blood glucose and free fatty acids.",
       "teaching_takeaway": "Insulin binds α-cell insulin receptors (PI3K/Akt) → directly inhibits glucagon secretion.",
@@ -18068,10 +18068,10 @@
       ],
       "correct_index": 3,
       "choice_rationales": [
-        "Incorrect: Gastric antral G cells secrete gastrin to stimulate parietal cell HCl release, not glucagon.",
-        "Incorrect: Pancreatic β cells secrete insulin and amylin in response to rising glucose.",
-        "Incorrect: Pancreatic δ cells secrete somatostatin, a paracrine inhibitor of α and β cells.",
-        "Correct: Pancreatic islet α cells synthesize and secrete glucagon to defend fasting blood glucose via hepatic glycogenolysis, gluconeogenesis, and ketogenesis."
+        "Incorrect: gastric antral G cells secrete gastrin to stimulate parietal-cell HCl secretion and mucosal growth, not pancreatic glucagon.",
+        "Incorrect: pancreatic islet β cells (~60–75% of islet mass) synthesize and cosecrete insulin, C-peptide, and amylin in response to rising blood glucose.",
+        "Incorrect: pancreatic islet δ cells (~10% of islet mass) secrete somatostatin, a local paracrine inhibitor of both α-cell glucagon and β-cell insulin release.",
+        "Correct: pancreatic islet α cells (~20–30% of islet mass) synthesize and secrete glucagon during fasting to defend euglycemia via hepatic glycogenolysis, gluconeogenesis, and ketogenesis."
       ],
       "explanation": "Islet cell map: α cells = glucagon; β cells = insulin; δ cells = somatostatin; PP cells = pancreatic polypeptide; stomach G cells = gastrin.",
       "teaching_takeaway": "α cells = glucagon | β cells = insulin | δ cells = somatostatin | PP = pancreatic polypeptide | G cells = gastrin.",
@@ -18167,10 +18167,10 @@
       ],
       "correct_index": 3,
       "choice_rationales": [
-        "Incorrect: Skeletal muscle lacks glucose-6-phosphatase and cannot export its glycogen to maintain systemic blood glucose.",
-        "Incorrect: Muscle protein breakdown supplies gluconeogenic amino acids primarily after >18–24 hours of fasting.",
-        "Incorrect: Ketone bodies become a major systemic fuel after 2–3 days of fasting.",
-        "Correct: Hepatic glycogenolysis maintains blood glucose for the first 12–18 hours of fasting because liver expresses glucose-6-phosphatase to export free glucose."
+        "Incorrect: although skeletal muscle stores abundant glycogen, myocytes lack glucose-6-phosphatase and can only oxidize their glycogen locally rather than exporting free glucose into blood.",
+        "Incorrect: skeletal muscle proteolysis provides gluconeogenic amino acids (alanine, glutamine) primarily after hepatic glycogen stores wane beyond ~18–24 hours of fasting.",
+        "Incorrect: hepatic ketone bodies (β-hydroxybutyrate and acetoacetate) become a major systemic brain-sparing fuel only after ~2–3 days of fasting, not at 12 hours.",
+        "Correct: hepatic glycogenolysis is the primary reservoir maintaining euglycemia during the first 12–18 hours of fasting because hepatocytes express glucose-6-phosphatase to export free glucose into plasma."
       ],
       "explanation": "Fasting timeline: 0–12/18 hr = liver glycogenolysis; >18–24 hr = gluconeogenesis (including muscle amino acids); 2–3 days = hepatic ketogenesis.",
       "teaching_takeaway": "First 12–18 hr fast = liver glycogen; >18–24 hr = gluconeogenesis; 2–3 days = ketones.",
@@ -18200,10 +18200,10 @@
       ],
       "correct_index": 2,
       "choice_rationales": [
-        "Incorrect: Glucagon and cortisol both rise (rather than fall) during prolonged endurance exercise.",
-        "Incorrect: Rising insulin would block lipolysis and hepatic glucose export, precipitating exercise-induced hypoglycemia.",
-        "Correct: Prolonged exercise mimics fasting: falling insulin paired with rising glucagon, catecholamines (epinephrine/NE), and cortisol sustains hepatic glucose output and lipolysis.",
-        "Incorrect: Insulin falls and catecholamines rise during prolonged aerobic exercise."
+        "Incorrect: during prolonged endurance exercise, counter-regulatory glucagon and cortisol both rise (rather than fall) to sustain hepatic glucose output and adipose lipolysis.",
+        "Incorrect: rising plasma insulin would suppress hepatic glycogenolysis and adipose lipolysis while driving muscle glucose uptake, precipitating severe exercise-induced hypoglycemia.",
+        "Correct: prolonged aerobic exercise mirrors fasting—falling insulin paired with rising glucagon, catecholamines (epinephrine/norepinephrine), and cortisol sustains hepatic glucose export and fatty-acid mobilization.",
+        "Incorrect: plasma insulin falls (via sympathetic α₂ inhibition of β cells) while catecholamines rise steeply during prolonged marathon running."
       ],
       "explanation": "Prolonged exercise lowers insulin while elevating glucagon, catecholamines, and cortisol so hepatic glucose export and adipose lipolysis match working-muscle demand.",
       "teaching_takeaway": "Prolonged exercise hormonal shift = ↓ insulin, ↑ glucagon, ↑ catecholamines (+ ↑ cortisol).",
@@ -18233,10 +18233,10 @@
       ],
       "correct_index": 0,
       "choice_rationales": [
-        "Correct: Adipocytes and striated (skeletal/cardiac) muscle are the classic insulin-dependent GLUT4 tissues that rapidly upregulate glucose uptake after meals.",
-        "Incorrect: Cortical neurons use insulin-independent GLUT1/GLUT3 transporters to ensure continuous glucose supply.",
-        "Incorrect: Erythrocytes rely on insulin-independent GLUT1 glucose transport.",
-        "Incorrect: Hepatocytes and pancreatic β cells use bidirectional, insulin-independent GLUT2 transporters."
+        "Correct: adipocytes and striated (skeletal and cardiac) myocytes are the classic insulin-dependent GLUT4 tissues that translocate intracellular GLUT4 vesicles to the plasma membrane after meals.",
+        "Incorrect: cortical neurons rely on insulin-independent GLUT1 (blood-brain barrier) and GLUT3 (neuronal) transporters to guarantee uninterrupted glucose uptake regardless of insulin levels.",
+        "Incorrect: erythrocytes lack mitochondria and depend strictly on insulin-independent GLUT1 transporters for continuous anaerobic glycolysis.",
+        "Incorrect: hepatocytes and pancreatic β cells express high-capacity, bidirectional, insulin-independent GLUT2 transporters that equilibrate intracellular and blood glucose."
       ],
       "explanation": "Insulin-dependent GLUT4 translocation is confined to adipocytes and skeletal/cardiac muscle; brain, RBCs, liver, and β cells take up glucose via insulin-independent GLUTs.",
       "teaching_takeaway": "Insulin-dependent GLUT4 = adipocytes and skeletal (and cardiac) muscle.",
@@ -18266,10 +18266,10 @@
       ],
       "correct_index": 0,
       "choice_rationales": [
-        "Correct: Glucagon inhibits hepatic acetyl-CoA carboxylase (ACC), lowering malonyl-CoA so long-chain fatty acids enter mitochondria for β-oxidation, diverting excess acetyl-CoA into ketogenesis.",
-        "Incorrect: Glucagon inhibits (not activates) glycogen synthase during fasting.",
-        "Incorrect: During a 48-hour fast, insulin is suppressed and lipogenesis is turned off.",
-        "Incorrect: Low insulin and high glucagon/catecholamines activate (not inhibit) adipose hormone-sensitive lipase."
+        "Correct: high fasting glucagon activates hepatic PKA to phosphorylate and inhibit acetyl-CoA carboxylase (ACC), lowering malonyl-CoA so CPT-1 shuttles long-chain fatty acids into mitochondria for β-oxidation and ketogenesis.",
+        "Incorrect: during a 48-hour fast, glucagon phosphorylates and inhibits (not activates) glycogen synthase while driving glycogen breakdown and gluconeogenesis.",
+        "Incorrect: insulin is maximally suppressed during a 48-hour fast, turning off hepatic lipogenesis and shifting the liver toward fatty-acid oxidation and ketone production.",
+        "Incorrect: low insulin paired with high glucagon and catecholamines activates (not inhibits) adipose hormone-sensitive lipase (HSL) to mobilize free fatty acids to the liver."
       ],
       "explanation": "At 48 hours of fasting, glucagon phosphorylates/inhibits ACC → ↓ malonyl-CoA → removes CPT-1 brake → accelerates hepatic mitochondrial fatty acid β-oxidation and ketone body synthesis.",
       "teaching_takeaway": "48-hr fast: ↑ glucagon → inhibits ACC → ↓ malonyl-CoA → ↑ hepatic FA oxidation → ketogenesis.",
@@ -18302,10 +18302,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Curve B rises shortly after ingestion and returns to its ~90 mg/dL baseline within 2 hours, whereas Curve A starts near 135 mg/dL, peaks near 200 mg/dL, and remains elevated past 5 hours. Step 2. In type 2 diabetes, hepatic insulin resistance fails to suppress gluconeogenesis and glycogenolysis (raising fasting glucose), while peripheral skeletal-muscle insulin resistance impairs GLUT4-mediated glucose uptake (prolonging postprandial hyperglycemia and causing basal glucose to creep upward).",
       "choice_rationales": [
-        "Hepatic resistance raises fasting glucose while peripheral GLUT4 resistance delays postprandial clearance, producing Curve A.",
-        "Autoimmune beta-cell loss produces severe insulin deficiency typical of type 1 diabetes rather than the progressive Curve A pattern taught here.",
-        "Glycosuria begins near 180 mg/dL when renal reabsorption saturates; tubular reabsorption does not drive an elevated fasting curve.",
-        "A rapid first-phase insulin surge would restore glucose to baseline within 2 hours like Curve B rather than prolonging hyperglycemia."
+        "Correct: in type 2 diabetes, hepatic insulin resistance fails to suppress fasting gluconeogenesis/glycogenolysis (raising baseline glucose) while skeletal-muscle GLUT4 resistance delays postprandial clearance (prolonging Curve A past 5 hours).",
+        "Incorrect: autoimmune β-cell destruction with absent C-peptide defines absolute insulin deficiency in type 1 diabetes (abrupt DKA onset) rather than the progressive Curve A impaired-tolerance pattern taught here.",
+        "Incorrect: renal tubular glucose reabsorption saturates near ~180 mg/dL (glycosuria threshold); normal reabsorption below 100 mg/dL does not drive an elevated fasting or 5-hour Curve A.",
+        "Incorrect: a brisk first-phase insulin surge drives rapid glucose disposal back to baseline within 2 hours (producing normal Curve B rather than prolonged Curve A hyperglycemia)."
       ],
       "citations": [
         {
@@ -18348,10 +18348,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Curve A shows markedly higher basal and meal-stimulated plasma insulin throughout the day (obese, BMI >30) compared with Curve B (normal, BMI <25), demonstrating compensatory hyperinsulinemia. Step 2. Because early type 2 diabetes is driven by insulin resistance with already high endogenous insulin rather than absolute insulin deficiency, initial therapy targets weight loss and insulin-sensitizing or incretin/renal agents rather than adding more insulin.",
       "choice_rationales": [
-        "Exogenous insulin binds the same insulin receptor, though higher concentrations are required when tissues are resistant.",
-        "Early type 2 patients matching Curve A are already hyperinsulinemic, so adding exogenous insulin does not address the primary resistance defect.",
-        "Exogenous insulin does not provoke autoimmune beta-cell destruction; type 1 diabetes is an independent autoimmune process.",
-        "High Curve A insulin reflects compensatory beta-cell overproduction rather than absent hepatic clearance."
+        "Incorrect: exogenous insulin binds the exact same α₂β₂ peripheral insulin receptor as endogenous insulin, though insulin-resistant tissues require higher circulating concentrations to respond.",
+        "Correct: Curve A demonstrates that early obesity and type 2 diabetes feature compensatory hyperinsulinemia from a working pancreas overcoming resistance, so initial therapy targets weight loss and insulin action/incretins rather than adding more insulin.",
+        "Incorrect: exogenous subcutaneous insulin does not trigger autoimmune islet β-cell destruction; type 1 diabetes arises from a separate autoimmune process.",
+        "Incorrect: markedly elevated Curve A insulin levels reflect compensatory β-cell hypersecretion to overcome peripheral resistance rather than complete loss of hepatic insulin clearance."
       ],
       "citations": [
         {
@@ -18398,10 +18398,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Profile A shows continuous exposure of circulating red blood cells to elevated blood glucose (130–280 mg/dL) compared with Profile B (~75–125 mg/dL). Step 2. Hemoglobin glycation is a non-enzymatic, substrate-dependent, irreversible chemical reaction; because red cells circulate for 90–120 days, previously glycated cells must be cleared before HbA1c reflects improved glycemic control.",
       "choice_rationales": [
-        "Hemoglobin glycation requires no enzyme; its rate depends directly on ambient glucose substrate concentration.",
-        "HbA1c reflects ambient blood glucose exposure over months, not transient insulin peaks.",
-        "Because glycation is irreversible for the 90–120 day red cell lifespan, HbA1c looks back ~3 months and changes too slowly for weekly testing.",
-        "Glycation is chemically irreversible and does not reverse when fasting glucose normalizes."
+        "Incorrect: hemoglobin glycation is a completely non-enzymatic chemical reaction driven strictly by ambient glucose substrate concentration—no hepatic glycation enzymes are involved.",
+        "Incorrect: HbA1c integrates average ambient blood glucose exposure over roughly 3 months rather than measuring transient postprandial insulin surges.",
+        "Correct: because non-enzymatic hemoglobin glycation is chemically irreversible and lasts for the entire 90–120 day red blood cell lifespan, HbA1c looks back ~3 months and changes far too slowly for weekly testing.",
+        "Incorrect: once glucose covalently glycates hemoglobin, the bond is irreversible and does not detach when fasting blood glucose normalizes—old glycated RBCs must first be cleared."
       ],
       "citations": [
         {
@@ -18448,10 +18448,10 @@
       "correct_index": 3,
       "explanation": "Step 1. The fundus photo shows sharp disc margins (no papilledema), attenuated arteries, scattered hemorrhages, exudates, and dense fragile neovascularization around the optic disc—proliferative diabetic retinopathy. Step 2. Relative retinal ischemia triggers growth of fragile new vessels that rupture into the vitreous; laser photocoagulation destroys these abnormal vessels to prevent bleeding and preserve remaining vision, though it does not restore normal retinal blood flow.",
       "choice_rationales": [
-        "Photocoagulation does not reopen narrowed retinal arterioles or restore lost retinal perfusion.",
-        "The optic disc margins remain sharp without papilledema, so intracranial pressure decompression is not involved.",
-        "Osmotic lens swelling causes acute reversible blurring during hyperglycemia, not the proliferative neovascular changes pictured here.",
-        "Ablating fragile neovascular tufts prevents recurrent vitreous hemorrhage, which is the direct mechanism of vision preservation."
+        "Incorrect: laser photocoagulation ablates abnormal ischemic retina and fragile neovascular tufts; it cannot reopen narrowed retinal arterioles or restore lost capillary perfusion.",
+        "Incorrect: the fundus photograph shows sharp optic disc margins with no papilledema (disc swelling), so lowering intracranial pressure is not involved.",
+        "Incorrect: hyperglycemia-induced osmotic swelling of the crystalline lens produces acute reversible refractive blurring with a normal fundus, not the proliferative disc neovascularization pictured here.",
+        "Correct: retinal ischemia drives growth of fragile new vessels around the optic disc that rupture into the vitreous; laser photocoagulation destroys these neovascular vessels to prevent blinding vitreous hemorrhage."
       ],
       "citations": [
         {
@@ -18504,10 +18504,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Diagnostic cutoffs for prediabetes (fasting glucose 100–125 mg/dL, A1c 5.7–6.4%) are population-based norms rather than sharp biologic cliffs, and 99 vs 100 mg/dL lies within laboratory measurement error. Step 2. Just as an individual has a personal thyroid TSH set point within the population range, A1c and glucose risk form a continuum, so a steady upward personal trend warrants proactive counseling even before crossing a threshold.",
       "choice_rationales": [
-        "Following an individual patient's upward trajectory recognizes that population cutoffs do not capture each person's baseline set point.",
-        "A 1 mg/dL difference between 99 and 100 mg/dL falls within routine laboratory error rather than representing a sharp biologic boundary.",
-        "Cardiometabolic risk rises along a continuum below 125 mg/dL; waiting for overt diabetes misses the window for prevention.",
-        "Unlike narrow electrolyte ranges such as Na⁺ and K⁺, endocrine parameters vary widely by individual set point, sex, and time of day."
+        "Correct: diagnostic thresholds (fasting 100–125 mg/dL, A1c 5.7–6.4%) are population norms rather than sharp biologic cliffs; just like individual TSH set points, a steady upward personal trend signals rising cardiometabolic risk even inside reference limits.",
+        "Incorrect: a 1 mg/dL difference between fasting glucose 99 and 100 mg/dL lies well within routine analytical laboratory variation rather than marking a distinct biologic boundary.",
+        "Incorrect: HbA1c and fasting glucose risk form a continuous gradient well below 125 mg/dL (highest prediabetic risk at A1c 6.0–6.4%); waiting for overt diabetes misses the prevention window.",
+        "Incorrect: unlike tightly constrained electrolytes such as serum Na⁺ and K⁺, endocrine parameters and hormones vary across individual set points, sex, and time of day."
       ],
       "citations": [
         {
@@ -18541,10 +18541,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Acute visual blurring at the time of severe hyperglycemia with a normal fundus exam reflects an acute metabolic complication rather than chronic microvascular retinopathy. Step 2. High plasma osmolality draws water into or alters the hydration of the crystalline lens, changing its refractive focusing until blood glucose normalizes, whereas retinopathy and visual field loss arise from progressive small-vessel disease over years.",
       "choice_rationales": [
-        "Vasa nervorum ischemia causes peripheral somatic and autonomic neuropathy rather than acute refractive blurring.",
-        "Hyperglycemia-induced osmotic changes in the lens alter refractive focusing and cause reversible acute blurred vision.",
-        "Vitreous hemorrhage causes abrupt visual loss with abnormal funduscopy in advanced proliferative retinopathy, not a normal eye exam.",
-        "Chronic structural protein glycation damages vessels over years rather than destroying photoreceptors within a week."
+        "Incorrect: small-vessel ischemia of the vasa nervorum causes chronic peripheral somatic and autonomic neuropathy (burning feet, lost vibration/pinprick) rather than acute refractive blurring with a normal eye exam.",
+        "Correct: acute hyperglycemia elevates plasma and aqueous osmolality, drawing fluid shifts that alter crystalline lens shape and refractive focusing to cause reversible blurred vision—distinct from chronic microvascular retinopathy.",
+        "Incorrect: vitreous hemorrhage from fragile disc neovascularization causes abrupt severe visual loss with obvious proliferative fundus findings, not a completely normal dilated fundus exam.",
+        "Incorrect: advanced glycation end products injure vascular structural proteins gradually over years rather than destroying retinal photoreceptors over a single week."
       ],
       "citations": [
         {
@@ -18582,10 +18582,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Central obesity, purple striae, buffalo hump, and hypertension point to Cushing disease (cortisol excess). Step 2. Cortisol—alongside growth hormone, catecholamines, and glucagon—is a counter-regulatory hormone that antagonizes insulin by stimulating hepatic gluconeogenesis and inducing peripheral insulin resistance, producing secondary (stress-related) diabetes.",
       "choice_rationales": [
-        "Autoimmune beta-cell destruction causes primary type 1 diabetes rather than cortisol-driven secondary diabetes.",
-        "Iron overload (hemochromatosis) causes secondary diabetes through beta-cell destruction and insulin deficiency rather than Cushing features.",
-        "Excess cortisol antagonizes insulin action and drives hepatic gluconeogenesis and peripheral resistance.",
-        "SGLT2 upregulation is not the mechanism of glucocorticoid-induced hyperglycemia in Cushing disease."
+        "Incorrect: autoimmune lymphocytic islet destruction causes absolute insulin deficiency (primary type 1 diabetes) rather than cortisol-excess secondary diabetes with striae and buffalo hump.",
+        "Incorrect: iron overload (hemochromatosis) damages pancreatic β cells (and exocrine tissue) to cause acquired insulin-deficient diabetes, not Cushingoid central obesity and purple striae.",
+        "Correct: excess cortisol in Cushing disease acts as a potent counter-regulatory hormone (alongside GH, catecholamines, and glucagon) that antagonizes insulin, driving hepatic gluconeogenesis and peripheral insulin resistance.",
+        "Incorrect: glucocorticoid-induced secondary diabetes is driven by hepatic gluconeogenesis and peripheral insulin resistance, not by upregulating renal tubular SGLT2 transporters."
       ],
       "citations": [
         {
@@ -18623,10 +18623,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Severe hypovolemia triggers compensatory peripheral vasoconstriction, markedly slowing absorption from subcutaneous tissue. Step 2. Repeated subcutaneous injections accumulate as an unabsorbed depot; once IV fluids restore peripheral blood flow, the trapped insulin enters the circulation all at once and precipitates life-threatening hypoglycemia, whereas IV regular insulin provides predictable titration with smaller doses.",
       "choice_rationales": [
-        "IV insulin strongly drives extracellular K⁺ into cells, which is why serum K⁺ must be checked and replaced carefully.",
-        "High serum osmolality does not chemically inactivate insulin; poor perfusion is the barrier to subcutaneous absorption.",
-        "IV regular insulin lowers blood glucose robustly and restores GLUT4 uptake as well as suppressing hepatic output and lipolysis.",
-        "Restoring peripheral perfusion releases accumulated subcutaneous insulin depots rapidly, risking severe hypoglycemia."
+        "Incorrect: intravenous insulin potently drives extracellular K⁺ into cells (via Na⁺/H⁺ and Na⁺/K⁺-ATPase stimulation), which is why serum K⁺ must be checked and replaced aggressively during IV infusion.",
+        "Incorrect: plasma osmolality above 320 mOsm/kg does not chemically denature or inactivate insulin; the barrier to subcutaneous dosing is severe hypovolemic peripheral vasoconstriction.",
+        "Incorrect: intravenous regular insulin robustly lowers blood glucose by restoring peripheral GLUT4 uptake while also suppressing hepatic glucose output and adipose lipolysis.",
+        "Correct: hypovolemia constricts peripheral cutaneous vessels so repeated subcutaneous injections pool as an unabsorbed depot; once IV fluids restore perfusion, sudden depot release floods the circulation and causes severe hypoglycemia, making predictable IV regular insulin essential."
       ],
       "citations": [
         {
@@ -18658,10 +18658,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Metoclopramide (Reglan) is an antiemetic that blocks dopamine D₂ receptors within the hypothalamic-pituitary tuberoinfundibular system, directly opposing tonic dopamine inhibition of lactotrophs. Step 2. In the diagram, Cause 1 is severe primary hypothyroidism (raising TRH), Cause 2 is dopamine-blocking drugs (first-generation antipsychotics, risperidone, paliperidone, metoclopramide), Cause 3 is suprasellar/stalk lesions interrupting portal dopamine transport, and Cause 4 is renal insufficiency reducing prolactin clearance.",
       "choice_rationales": [
-        "Metoclopramide acts at Cause 2 by blocking dopamine D₂ receptors and lifting tonic inhibition of prolactin release.",
-        "Cause 1 represents severe primary hypothyroidism raising TRH, which is excluded by her normal serum TSH.",
-        "Cause 3 represents stalk compression by a suprasellar or infundibular lesion, which is excluded by her normal pituitary MRI.",
-        "Cause 4 represents decreased renal clearance in chronic kidney disease rather than a medication D₂-blocking effect."
+        "Correct: metoclopramide (Reglan) blocks dopamine D₂ receptors within the hypothalamic-pituitary tuberoinfundibular system (Cause 2, alongside first-generation antipsychotics, risperidone, and paliperidone), lifting tonic dopamine inhibition of prolactin.",
+        "Incorrect: Cause 1 represents severe primary hypothyroidism raising hypothalamic TRH to stimulate lactotrophs, which is excluded by her completely normal serum TSH.",
+        "Incorrect: Cause 3 represents suprasellar or infundibular stalk lesions mechanically blocking portal dopamine transport, which is excluded by her normal pituitary MRI.",
+        "Incorrect: Cause 4 represents impaired systemic renal clearance of prolactin in chronic kidney disease rather than D₂ receptor antagonism by regular metoclopramide."
       ],
       "citations": [
         {
@@ -18708,10 +18708,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Elevated circulating prolactin binds prolactin receptors (PRLR) on hypothalamic Kiss1 neurons (Neuron X) in the AVPV and arcuate nuclei. Step 2. Prolactin suppresses kisspeptin (Mediator X) release, reducing stimulatory drive to GnRH neurons, which decreases pulsatile GnRH, impairs pituitary LH and FSH secretion, and leads to hypogonadotropic hypogonadism and infertility.",
       "choice_rationales": [
-        "Somatostatin inhibits growth hormone and TSH release from the pituitary rather than mediating Kiss1 drive to GnRH neurons.",
-        "Prolactin inhibits Kiss1 neurons to reduce kisspeptin release, directly diminishing GnRH neuron stimulation.",
-        "Dopamine tonically inhibits pituitary lactotrophs rather than serving as the Kiss1 neuron stimulator of GnRH.",
-        "Oxytocin is a posterior pituitary hormone driving milk ejection and uterine contraction, not hypothalamic GnRH regulation."
+        "Incorrect: hypothalamic somatostatin inhibits anterior pituitary GH and TSH secretion rather than serving as the Kiss1 neuron mediator driving GnRH pulsatility.",
+        "Correct: elevated circulating prolactin binds PRLR on hypothalamic Kiss1 neurons (AVPV/ARC) to suppress kisspeptin (Mediator X) release, diminishing GnRH pulsatility and lowering pituitary LH and FSH to cause anovulation and infertility.",
+        "Incorrect: tuberoinfundibular dopamine tonically inhibits pituitary lactotrophs via D₂ receptors rather than acting as the excitatory Kiss1 signal upstream of GnRH neurons.",
+        "Incorrect: oxytocin is a posterior pituitary hormone mediating milk ejection and uterine contraction, not hypothalamic Kiss1-to-GnRH reproductive signaling."
       ],
       "citations": [
         {
@@ -18758,10 +18758,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Hormone X is estrogen, which maintains bone mass by decreasing osteoblast and osteocyte apoptosis while promoting osteoclast apoptosis and inhibiting RANKL-induced osteoclast differentiation. Step 2. Estrogen is the active sex steroid in bone in men as well as women; hyperprolactinemia-induced hypogonadism lowers estrogen in both sexes, causing loss of bone-formation maintenance and accelerated bone resorption.",
       "choice_rationales": [
-        "Calcitonin inhibits osteoclasts acutely but does not produce the coordinated osteoblast, osteocyte, and T-cell effects shown for Hormone X.",
-        "Bone loss in hyperprolactinemia is mediated indirectly through hypogonadism and estrogen deficiency rather than direct prolactin action on bone.",
-        "Estrogen is the active bone-maintaining sex steroid in both men and women, and its loss increases osteoblast apoptosis and osteoclast resorption.",
-        "IGF-1 mediates growth hormone signaling rather than the estrogen-mediated osteoblast/osteoclast pathway illustrated."
+        "Incorrect: thyroid C-cell calcitonin transiently inhibits osteoclasts during hypercalcemia, but it does not produce the coordinated osteocyte, osteoblast, T-cell, and osteoclast remodeling effects shown for Hormone X.",
+        "Incorrect: accelerated osteoporosis in untreated hyperprolactinemia is mediated indirectly through hypogonadotropic hypogonadism and estrogen deficiency, not by direct prolactin binding to osteoclasts.",
+        "Correct: Hormone X is estrogen—the active bone-maintaining sex steroid in men as well as women—whose deficiency removes inhibition of osteoblast apoptosis while permitting increased RANKL-driven osteoclast bone resorption.",
+        "Incorrect: hepatic IGF-1 mediates growth hormone's anabolic skeletal actions rather than the estrogen-driven osteoblast-survival and osteoclast-apoptosis pathway illustrated."
       ],
       "citations": [
         {
@@ -18810,10 +18810,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Infection triggers a surge of counter-regulatory hormones (glucagon, cortisol, epinephrine, GH) that antagonize insulin and raise hepatic glucose output in both patients. Step 2. Patient A has absolute insulin deficiency (DKA), allowing unrestrained lipolysis and hepatic ketogenesis (β-hydroxybutyrate, acetoacetate, acetone) to produce high-anion-gap metabolic acidosis, whereas Patient B retains enough endogenous insulin to inhibit adipose hormone-sensitive lipase and prevent ketosis despite extreme hyperosmolar hyperglycemia (HHS).",
       "choice_rationales": [
-        "Even small amounts of residual endogenous insulin inhibit adipose lipolysis and hepatic ketogenesis, preventing ketoacidosis in HHS.",
-        "Severe hyperosmolality results from osmotic diuresis and water deficit and does not inhibit hepatic fatty-acid oxidation.",
-        "Glucagon surges during acute illness in both type 1 and type 2 diabetes, driving hepatic gluconeogenesis.",
-        "Hyperglycemia causes osmotic diuresis rather than augmenting tubular bicarbonate reabsorption."
+        "Correct: although infection surges glucagon, cortisol, catecholamines, and GH in both patients, Patient B's residual endogenous insulin in type 2 diabetes restrains adipose hormone-sensitive lipase and hepatic ketogenesis, producing HHS (normal HCO₃⁻/ketones) instead of DKA.",
+        "Incorrect: severe hyperosmolality (>330 mOsm/kg) results from glycosuric osmotic diuresis and free-water depletion; it does not biochemically inhibit hepatic fatty-acid β-oxidation.",
+        "Incorrect: acute sepsis stimulates pancreatic α-cell glucagon surges in both type 1 and type 2 diabetes, accelerating hepatic gluconeogenesis in both DKA and HHS.",
+        "Incorrect: extreme hyperglycemia triggers osmotic diuresis and volume loss rather than directly boosting renal tubular bicarbonate reabsorption."
       ],
       "citations": [
         {
@@ -18855,10 +18855,10 @@
       "correct_index": 1,
       "explanation": "Step 1. In common obesity, expanded adipose mass secretes high circulating leptin, but hypothalamic arcuate neurons exhibit leptin resistance (blunted POMC/CART anorexigenic signaling), while insulin-sensitizing adiponectin falls. Step 2. Simultaneously, obesity-driven hepatic and skeletal-muscle insulin resistance forces a healthy pancreas to secrete compensatory hyperinsulinemia, keeping fasting glucose temporarily normal before beta cells eventually fail.",
       "choice_rationales": [
-        "Absent leptin occurs in rare congenital leptin deficiency rather than typical adult obesity, and C-peptide is elevated with hyperinsulinemia.",
-        "Common obesity pairs high circulating leptin (with central resistance) and low adiponectin with compensatory hyperinsulinemia.",
-        "Ghrelin peaks before meals and falls after eating, while adiponectin falls rather than rises in obesity.",
-        "Early obesity features compensatory hyperinsulinemia rather than absolute beta-cell deficiency."
+        "Incorrect: absent circulating leptin occurs in rare monogenic congenital leptin deficiency rather than common adult obesity (which features high leptin with central resistance), and C-peptide rises alongside hyperinsulinemia.",
+        "Correct: common obesity (BMI >30) pairs expanded-adipose hyperleptinemia with hypothalamic leptin resistance (blunted POMC/CART satiety) and low insulin-sensitizing adiponectin, while a healthy pancreas masks early resistance with compensatory hyperinsulinemia.",
+        "Incorrect: stomach-derived ghrelin peaks before meals and falls after eating, and adiponectin falls—rather than rises—as visceral adipose mass expands.",
+        "Incorrect: early obesity-related insulin resistance is compensated by pancreatic β-cell hyperinsulinemia (keeping fasting glucose normal at 96 mg/dL) rather than absolute β-cell deficiency."
       ],
       "citations": [
         {
@@ -18900,10 +18900,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Low cortisol triggers elevated ACTH and bilateral adrenal hyperplasia in all classic CAH variants, but the upstream steroid intermediates determine blood pressure, K⁺, and sex steroids. Step 2. In 17α-hydroxylase deficiency, neither cortisol nor adrenal/gonadal sex steroids (androgens/estrogens) can be synthesized (causing sexual infantilism and primary amenorrhea), while precursors shunt into mineralocorticoid deoxycorticosterone (DOC), causing hypertension and hypokalemia.",
       "choice_rationales": [
-        "11β-hydroxylase deficiency causes DOC-mediated hypertension and hypokalemia, but shunts precursors into excess androgens causing virilization rather than absent puberty.",
-        "21-hydroxylase deficiency causes salt-wasting hypotension, hyperkalemia, and androgen excess (virilization) rather than hypertension and absent hair.",
-        "17α-hydroxylase deficiency blocks both cortisol and sex-steroid synthesis while shunting precursors to DOC, causing HTN, hypokalemia, and absent puberty.",
-        "Aldosterone synthase deficiency causes isolated mineralocorticoid deficiency (hypotension and hyperkalemia) with normal cortisol and sex steroids."
+        "Incorrect: 11β-hydroxylase deficiency accumulates mineralocorticoid DOC (causing hypertension and hypokalemia), but it shunts steroid precursors into excess androgens causing virilization rather than absent axillary/pubic hair.",
+        "Incorrect: 21-hydroxylase deficiency blocks both cortisol and aldosterone (causing salt-wasting hypotension and hyperkalemia) while shunting precursors into excess androgens (virilization), the opposite of her hypertension and absent puberty.",
+        "Correct: 17α-hydroxylase deficiency blocks both cortisol and adrenal/gonadal sex-steroid synthesis (causing primary amenorrhea and absent secondary sexual hair) while shunting precursors into mineralocorticoid DOC, driving hypertension, hypokalemia, and suppressed renin.",
+        "Incorrect: aldosterone synthase deficiency causes isolated mineralocorticoid deficiency (hypotension, hyperkalemia, elevated renin) while preserving normal cortisol and sex-steroid pubertal development."
       ],
       "citations": [
         {
@@ -18945,10 +18945,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Proinsulin is cleaved in beta-cell secretory granules into equimolar insulin and C-peptide; commercial insulin preparations contain no C-peptide, so high plasma insulin paired with undetectable C-peptide establishes exogenous insulin administration (whereas insulinoma and sulfonylureas raise both insulin and C-peptide). Step 2. Analogously, prepro-AVP is cleaved into equimolar AVP and stable copeptin, which serves as a reliable surrogate marker of posterior pituitary vasopressin secretion.",
       "choice_rationales": [
-        "Autoimmune type 1 diabetes causes hyperglycemia with low insulin and low C-peptide, not hyperinsulinemic hypoglycemia.",
-        "An insulinoma secretes endogenous proinsulin, raising both insulin and C-peptide together.",
-        "Sulfonylureas stimulate endogenous beta-cell release, elevating both insulin and C-peptide rather than suppressing C-peptide.",
-        "High insulin with suppressed C-peptide confirms exogenous insulin, and copeptin is the equimolar surrogate marker cleaved with AVP."
+        "Incorrect: autoimmune type 1 diabetes causes hyperglycemia with low insulin and low C-peptide (not hyperinsulinemic hypoglycemia), and chromogranin A marks neuroendocrine/medullary tumors rather than adrenal cortex.",
+        "Incorrect: a pancreatic β-cell insulinoma secretes endogenous proinsulin cleaved 1:1 into insulin and C-peptide, elevating both markers together rather than suppressing C-peptide.",
+        "Incorrect: surreptitious sulfonylurea ingestion stimulates endogenous β-cell proinsulin exocytosis, raising both plasma insulin and serum C-peptide together.",
+        "Correct: commercial exogenous insulin contains no C-peptide (yielding high plasma insulin with undetectable C-peptide), and copeptin is the analogous equimolar cleavage surrogate cosecreted 1:1 with posterior pituitary AVP."
       ],
       "citations": [
         {

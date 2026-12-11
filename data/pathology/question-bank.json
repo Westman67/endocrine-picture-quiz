@@ -156,10 +156,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Unlike the normal anterior pituitary inset (mixed acidophils, basophils, and chromophobes in small nests), a PitNET forms monotonous sheets of uniform cells with cellular monomorphism. Step 2. Because routine H&E cannot reliably identify which hormone or lineage a PitNET belongs to, immunohistochemistry (IHC) for lineage transcription factors (PIT1, TPIT, SF1) and pituitary hormones is required for subtyping.",
       "choice_rationales": [
-        "PAS-positive goblet cells and ciliated columnar epithelium characterize a benign Rathke cleft cyst rather than a PitNET.",
-        "H&E morphology and mitotic counts assess atypia or proliferation but cannot distinguish somatotroph, lactotroph, corticotroph, or gonadotroph lineages.",
-        "WHO PitNET classification relies on IHC for transcription factors (PIT1 for GH/PRL/TSH, TPIT for ACTH, SF1 for FSH/LH) plus hormone stains and Ki-67 proliferation index.",
-        "Congo red identifies amyloid deposition rather than pituitary endocrine lineage."
+        "Incorrect: PAS-Alcian blue highlights mucin-producing goblet cells lining a benign ciliated columnar Rathke cleft cyst, whereas this sheet of monomorphic neuroendocrine cells represents a PitNET.",
+        "Incorrect: H&E morphology and mitotic counts evaluate nuclear atypia and proliferative activity, but routine staining cannot distinguish somatotroph, lactotroph, corticotroph, thyrotroph, or gonadotroph cell lineages.",
+        "Correct: WHO 2022 PitNET subtyping requires immunohistochemistry for lineage-restricted transcription factors (PIT1 for GH/PRL/TSH, TPIT for ACTH, SF1 for FSH/LH) paired with hormone stains and Ki-67 proliferation index.",
+        "Incorrect: Congo red highlights apple-green birefringent amyloid deposits (such as calcitonin-derived amyloid in medullary thyroid carcinoma) rather than determining anterior pituitary endocrine lineage."
       ],
       "visual_clues": [
         "Main field showing diffuse sheets of uniform, monomorphic cells with round bland nuclei",
@@ -509,10 +509,10 @@
       "correct_index": 0,
       "explanation": "Step 1. The MRI demonstrates classic features of septo-optic dysplasia (de Morsier syndrome): absent septum pellucidum (box-like fused lateral ventricles), optic nerve/chiasm hypoplasia, and pituitary hypoplasia. Step 2. Diagnosis requires ≥2 of these three triad features; visual impairment is usually the first sign, and GH deficiency is the most common endocrine deficit.",
       "choice_rationales": [
-        "Correct. Septo-optic dysplasia (de Morsier syndrome) commonly causes hypothalamic-pituitary dysfunction, with growth hormone (GH) deficiency being the most frequent endocrine deficit.",
-        "Isolated prolactin deficiency is rare and is not the classic endocrine manifestation of septo-optic dysplasia.",
-        "Septo-optic dysplasia causes hypopituitarism rather than autonomous ACTH excess.",
-        "Posterior pituitary involvement presents as AVP deficiency (DI) rather than oxytocin excess."
+        "Correct: septo-optic dysplasia (de Morsier syndrome) pairs optic nerve hypoplasia and absent septum pellucidum with midline hypothalamic-pituitary malformation, making growth hormone (GH) deficiency the most frequent endocrine deficit.",
+        "Incorrect: isolated prolactin deficiency is exceedingly rare and is not the classic congenital midline hypopituitarism presentation of septo-optic dysplasia.",
+        "Incorrect: septo-optic dysplasia causes anterior pituitary hormone deficiencies (hypopituitarism) from hypothalamic-pituitary dysgenesis rather than autonomous corticotroph ACTH hypersecretion.",
+        "Incorrect: when posterior pituitary function is affected in septo-optic dysplasia, patients develop AVP deficiency (central diabetes insipidus) rather than excess oxytocin release."
       ],
       "visual_clues": [
         "Coronal MRI (left): absent midline septum pellucidum producing a squared-off single anterior ventricular roof",
@@ -822,10 +822,10 @@
       "correct_index": 1,
       "explanation": "Step 1. The longitudinal portraits show classic adult-onset acromegaly (post-epiphyseal fusion), with progressive soft-tissue and craniofacial bone enlargement from chronic GH/IGF-1 excess. Step 2. Because pituitary GH secretion is pulsatile, a single random GH level is uninformative; diagnosis starts with measuring stable serum IGF-1 and is confirmed by failure of GH to suppress during an oral glucose tolerance test (OGTT).",
       "choice_rationales": [
-        "Because pituitary GH is secreted in intermittent pulses, a single random GH level is unreliable for diagnosing acromegaly.",
-        "Correct. Screen with stable serum IGF-1 (~20-hour half-life) and confirm autonomous GH excess with failure of GH to suppress during an oral glucose tolerance test (OGTT).",
-        "Cortisol and dexamethasone suppression evaluate Cushing syndrome rather than GH excess.",
-        "Prolactin and TRH evaluate hyperprolactinemia rather than somatotroph excess."
+        "Incorrect: anterior pituitary GH is released in irregular episodic pulses with a 20–30 minute half-life, so a single random serum GH level can appear deceptively normal or transiently elevated.",
+        "Correct: screen with serum IGF-1 (which integrates 24-hour GH output with a stable ~12–20 hour half-life) and confirm autonomous secretion with failure of GH to suppress during a 75 g oral glucose tolerance test.",
+        "Incorrect: morning serum cortisol and dexamethasone suppression testing evaluate hypercortisolism (Cushing syndrome), not progressive facial coarsening and jaw prognathism from GH excess.",
+        "Incorrect: serum prolactin and TRH stimulation evaluate hyperprolactinemia or thyroid axes rather than diagnosing a GH-secreting somatotroph adenoma."
       ],
       "visual_clues": [
         "Progressive broadening of the nasal bridge and thickening of the lips in the left (later) portrait",
@@ -1433,10 +1433,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Modern PitNET pathology classifies anterior pituitary tumors by nuclear transcription factors because H&E cannot distinguish lineages. Step 2. PIT1 governs somatotrophs (GH), lactotrophs (PRL), and thyrotrophs (TSH); TPIT governs corticotrophs (ACTH); and SF1 governs gonadotrophs (FSH/LH).",
       "choice_rationales": [
-        "ACTH belongs to the TPIT lineage and TSH belongs to the PIT1 lineage, not SF1.",
-        "ACTH is driven by TPIT rather than PIT1, and oxytocin is a posterior pituitary hypothalamic hormone rather than an SF1 anterior pituitary lineage.",
-        "This scrambles all three lineages: SF1—not PIT1—drives gonadotrophs (FSH/LH), and TPIT drives corticotrophs (ACTH).",
-        "PIT1 (GH/PRL/TSH), TPIT (ACTH), and SF1 (FSH/LH) are the exact three canonical WHO anterior pituitary lineage transcription factors."
+        "Incorrect: ACTH belongs to the TPIT corticotroph lineage (not PIT1), and TSH belongs to the PIT1 lineage alongside GH and PRL rather than the SF1 gonadotroph lineage.",
+        "Incorrect: ACTH is governed by TPIT rather than PIT1, and oxytocin is a hypothalamic-posterior pituitary neuropeptide rather than an SF1-driven anterior pituitary hormone.",
+        "Incorrect: this scrambles all three WHO transcription-factor families—SF1 drives gonadotrophs (FSH/LH), TPIT drives corticotrophs (ACTH), and PIT1 drives GH, PRL, and TSH.",
+        "Correct: WHO 2022 classifies anterior pituitary tumors into three lineage transcription-factor families: PIT1 (GH, PRL, TSH), TPIT (ACTH), and SF1 (FSH, LH)."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -1854,10 +1854,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Abruptly stopping chronic exogenous glucocorticoids causes secondary (central) adrenal insufficiency due to prolonged HPA suppression (low CRH/ACTH and low cortisol), which lacks POMC/MSH mucosal hyperpigmentation. Step 2. Because zona glomerulosa aldosterone is regulated mainly by angiotensin II and serum K⁺ (RAAS) rather than ACTH, mineralocorticoid function and serum K⁺ remain preserved.",
       "choice_rationales": [
-        "Incorrect: prednisone does not destroy the medulla, and medullary loss would not explain K⁺ handling.",
-        "Incorrect: POMC does not regulate aldosterone synthase this way.",
-        "Incorrect: ACTH suppression does not protect K⁺ through insulin.",
-        "Correct: prednisone suppressed ACTH, which mainly drives cortisol. Aldosterone is controlled mainly by renin-angiotensin and K⁺, so it continues and K⁺ stays normal. The missing hormone to replace is glucocorticoid."
+        "Incorrect: exogenous glucocorticoids suppress hypothalamic CRH and pituitary ACTH (causing adrenal cortical atrophy), rather than selectively destroying the neural-crest adrenal medulla.",
+        "Incorrect: POMC/ACTH levels are suppressed by exogenous prednisone and do not upregulate zona glomerulosa aldosterone synthase; RAAS and serum K⁺ regulate aldosterone independently.",
+        "Incorrect: ACTH suppression does not stimulate pancreatic insulin secretion to regulate renal potassium handling; potassium remains normal because zona glomerulosa aldosterone is preserved.",
+        "Correct: chronic prednisone suppressed pituitary ACTH (which drives zona fasciculata cortisol), whereas zona glomerulosa aldosterone is regulated primarily by RAAS and serum K⁺, keeping K⁺ normal while requiring glucocorticoid replacement."
       ],
       "visual_clues": [],
       "visual_target": "Text-only cross-lecture synthesis item",
@@ -2142,10 +2142,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Thyroid peroxidase (TPO) at the apical colloid border catalyzes iodide oxidation, organification onto thyroglobulin tyrosines (MIT/DIT), and coupling into T₃ and T₄. Step 2. Sudden exposure to large iodine loads triggers the protective Wolff-Chaikoff effect—temporary inhibition of TPO activity and T₃/T₄ production to prevent iodine-induced thyrotoxicosis.",
       "choice_rationales": [
-        "Peripheral conversion of T₄ to active T₃ is inhibited by PTU, glucocorticoids, and β-blockers—not accelerated by acute excess iodine.",
-        "Jod-Basedow is iodine-induced hyperthyroidism (occurring in autonomous/iodine-deficient glands), not permanent NIS destruction.",
-        "The Wolff-Chaikoff effect transiently shuts down TPO organification in response to acute excess iodine, protecting a normal gland from hormone overproduction.",
-        "Excess iodine inhibits rather than accelerates colloid proteolysis and hormone release."
+        "Incorrect: peripheral 5'-deiodinase conversion of T₄ to T₃ is inhibited by PTU, high-dose propranolol, glucocorticoids, and iodinated contrast—not accelerated by an acute iodine load.",
+        "Incorrect: the Jod-Basedow phenomenon is iodine-induced hyperthyroidism in autonomous or iodine-deficient nodular thyroids, not permanent destruction of basolateral NIS channels.",
+        "Correct: the Wolff-Chaikoff effect is a protective autoregulatory block in which sudden excess iodine transiently inhibits thyroid peroxidase (TPO) organification, preventing acute T₃/T₄ overproduction in a normal gland.",
+        "Incorrect: high-dose exogenous iodine acutely inhibits—rather than accelerates—colloid proteolysis and thyroid hormone release, which is why SSKI/Lugol is used in thyroid storm."
       ],
       "visual_clues": [
         "Basolateral Na⁺/I⁻ symporter (NIS) trapping iodide into the follicular cell",
@@ -2305,10 +2305,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Postpartum ischemic infarction in Sheehan syndrome selectively destroys the hypertrophied anterior pituitary (adenohypophysis), causing loss of anterior pituitary hormones (prolactin, GH, LH/FSH, TSH, ACTH). Step 2. Hypothalamic releasing hormones (CRH, TRH, GHRH) remain intact (and rise from lost negative feedback), and the posterior pituitary (oxytocin, ADH) is typically spared due to its separate arterial supply.",
       "choice_rationales": [
-        "CRH is synthesized in the hypothalamus rather than the anterior pituitary and remains present (often elevated) after pituitary infarction.",
-        "Growth hormone is synthesized by anterior pituitary somatotrophs and is commonly lost alongside prolactin in Sheehan syndrome.",
-        "TRH is secreted by the hypothalamus rather than the infarcted anterior pituitary.",
-        "Oxytocin is synthesized in the hypothalamus and released by the posterior pituitary, which has an independent blood supply and is typically spared."
+        "Incorrect: corticotropin-releasing hormone (CRH) is produced by paraventricular neurons in the hypothalamus rather than the infarcted anterior pituitary, so CRH remains present or compensatorily elevated.",
+        "Correct: growth hormone (GH) is synthesized by anterior pituitary somatotrophs and is typically among the earliest hormones lost alongside prolactin (causing agalactia) in postpartum ischemic infarction (Sheehan syndrome).",
+        "Incorrect: thyrotropin-releasing hormone (TRH) is synthesized in the hypothalamus and travels via portal vessels; it is spared by ischemic infarction of the anterior pituitary lobe.",
+        "Incorrect: oxytocin is synthesized in hypothalamic SON/PVN cell bodies and stored in the posterior pituitary, which has a separate arterial supply (inferior hypophyseal artery) and is classically spared in Sheehan syndrome."
       ],
       "condition_name": "Sheehan Syndrome (Postpartum Pituitary Infarction)",
       "condition_overview": "Severe obstetric hemorrhage causes ischemic necrosis of the enlarged anterior pituitary, leading to agalactia (↓prolactin) and panhypopituitarism (↓GH, ↓TSH, ↓ACTH, ↓LH/FSH).",
@@ -2664,10 +2664,10 @@
       "correct_index": 1,
       "explanation": "Step 1. The specimen shows a diffusely enlarged, firm thyroid with an intact capsule and a pale tan-gray 'fish flesh' cut surface typical of Hashimoto thyroiditis. Step 2. That pale appearance reflects dense lymphoplasmacytic infiltration replacing the normal mahogany-brown, colloid-rich thyroid parenchyma.",
       "choice_rationales": [
-        "Increased vascularity from TRAb stimulation produces a soft, beefy-red cut surface in Graves disease rather than a pale tan-gray surface.",
-        "Correct. In Hashimoto thyroiditis, dense lymphoid tissue replaces normal brown colloid-rich thyroid parenchyma, creating a firm pale tan-gray ('fish flesh') appearance.",
-        "Extrathyroidal hyalinized fibrosis crossing the capsule describes Riedel thyroiditis rather than an intact-capsule Hashimoto gland.",
-        "Hemorrhage, cystic change, and calcified nodules characterize multinodular goiter."
+        "Incorrect: marked hypervascularity from stimulating TSH-receptor antibodies produces a soft, symmetrically enlarged, beefy-red cut surface in Graves disease rather than a firm pale tan-gray gland.",
+        "Correct: in Hashimoto thyroiditis, dense lymphocytic infiltration with germinal centers and Hürthle-cell metaplasia replaces normal brown colloid-filled follicles, yielding a firm, pale tan-gray ('fish-flesh') cut surface.",
+        "Incorrect: dense hyalinized fibrous collagen extending beyond the thyroid capsule into surrounding neck structures defines invasive Riedel (IgG4-related) thyroiditis, whereas Hashimoto remains strictly encapsulated.",
+        "Incorrect: multiple variably sized colloid-filled nodules with hemorrhage, cystic degeneration, and dystrophic calcification characterize longstanding multinodular goiter rather than diffuse Hashimoto thyroiditis."
       ],
       "visual_clues": [
         "Diffusely enlarged, firm, lobulated thyroid lobes with intact capsule",
@@ -3443,10 +3443,10 @@
       "correct_index": 2,
       "explanation": "Step 1. In thyrotoxicosis, RAIU separates endogenous thyroid overproduction (high uptake: Graves, toxic MNG, toxic adenoma, TSHoma) from hormone leakage or extrathyroidal sources (low uptake). Step 2. Suppressed TSH paired with low RAIU points to destructive thyroiditis (De Quervain or postpartum), factitious exogenous T₄ ingestion, or ectopic thyroid tissue such as struma ovarii.",
       "choice_rationales": [
-        "Graves disease causes overproduction of hormone by the gland itself, yielding high diffuse RAIU.",
-        "Toxic multinodular goiter demonstrates high focal uptake within autonomous hot nodules.",
-        "Correct. Exogenous (factitious) T₄ suppresses pituitary TSH and thyroidal iodine trapping, resulting in low TSH and low RAIU.",
-        "A TSH-secreting pituitary adenoma drives high RAIU alongside an inappropriately normal or elevated TSH."
+        "Incorrect: Graves disease features stimulating TSH-receptor autoantibodies that drive active iodide trapping and endogenous hormone synthesis, yielding diffusely elevated 24-hour RAIU.",
+        "Incorrect: toxic multinodular goiter contains autonomous hyperfunctioning ('hot') nodules that actively trap radiotracer, producing patchy or focally elevated RAIU.",
+        "Correct: factitious (exogenous) T₄ ingestion raises circulating free T₄ and suppresses pituitary TSH, shutting down endogenous thyroidal iodide trapping and producing thyrotoxicosis with markedly low RAIU.",
+        "Incorrect: a TSH-secreting pituitary adenoma drives high endogenous thyroid hormone synthesis (elevated RAIU) paired with an elevated or inappropriately normal serum TSH rather than a suppressed TSH."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -4117,10 +4117,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Parathyroid carcinoma follows an indolent, multiply recurrent course (average recurrence 2–4 years post-resection, with ~25% developing distant metastases to lung, liver, or bone), necessitating lifelong follow-up. Step 2. Unlike many solid tumors, death is most often secondary to metabolic abnormalities from uncontrolled hypercalcemia, making control of serum calcium (including aggressive, often repeated resection of functional recurrences) the main long-term goal.",
       "choice_rationales": [
-        "Parathyroid carcinoma typically follows an indolent recurrent course rather than causing acute necrotic tracheal rupture.",
-        "Correct. Death in parathyroid carcinoma is most commonly caused by metabolic complications of uncontrolled hypercalcemia rather than sheer tumor bulk.",
-        "While ~25% eventually metastasize to lungs, liver, or bone, fulminant hepatic replacement is not the leading cause of death.",
-        "Pituitary apoplexy is unrelated to sporadic parathyroid carcinoma."
+        "Incorrect: parathyroid carcinoma generally follows an indolent, locally recurrent course rather than causing acute necrotic tracheal perforation or abrupt asphyxiation.",
+        "Correct: mortality in parathyroid carcinoma is most commonly driven by refractory metabolic complications of severe uncontrolled hypercalcemia (arrhythmias, renal failure, dehydration) rather than tumor bulk.",
+        "Incorrect: although roughly 25% of parathyroid carcinomas eventually metastasize to lungs, liver, or bone, fulminant hepatic replacement is not the predominant cause of death.",
+        "Incorrect: pituitary macroadenoma apoplexy is an acute sellar hemorrhage/infarction unrelated to sporadic parathyroid carcinoma."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -4280,10 +4280,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Germline mutations in the CDKN1B tumor suppressor gene (chromosome 12) cause MEN4 syndrome, which is clinically indistinguishable from MEN1 (parathyroid, endocrine pancreas, and anterior pituitary tumors) but typically presents later with a milder course. Step 2. CDKN1B encodes the nuclear CDK inhibitor p27 (p27kip1) that blocks G1/S transition; parathyroid lesions occur in ~75% of cases, most commonly as a single benign adenoma (carcinomas are not a feature).",
       "choice_rationales": [
-        "Correct. MEN4 results from CDKN1B loss (inactivating the G1/S inhibitor p27) and most commonly presents with a single benign parathyroid adenoma (~75%).",
-        "Constitutive c-Ret tyrosine kinase activation causes MEN2A rather than CDKN1B-associated MEN4.",
-        "Loss of parafibromin (CDC73) causes HPT-JT syndrome and parathyroid carcinoma, whereas carcinoma is not a feature of MEN4.",
-        "Menin is encoded by the MEN1 gene (chromosome 11), which was negative in this patient."
+        "Correct: MEN4 is caused by germline loss-of-function mutations in CDKN1B (encoding the G1/S cyclin-dependent kinase inhibitor p27) and most frequently presents with a single benign parathyroid adenoma (~75%) plus pituitary adenomas.",
+        "Incorrect: constitutive activation of the RET receptor tyrosine kinase causes MEN2A (MTC, pheochromocytoma, parathyroid hyperplasia) rather than CDKN1B-associated MEN4.",
+        "Incorrect: loss of parafibromin (CDC73 mutation) causes hyperparathyroidism–jaw tumor (HPT-JT) syndrome with a high risk of parathyroid carcinoma, whereas parathyroid carcinoma is not typical of MEN4.",
+        "Incorrect: menin is encoded by the MEN1 tumor suppressor gene on chromosome 11q13 (driving four-gland parathyroid hyperplasia), which tested negative on this patient's genetic panel."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -4400,10 +4400,10 @@
       "correct_index": 0,
       "explanation": "Step 1. The arrow highlights enlarged, optically clear ('ground-glass') nuclei characteristic of papillary thyroid carcinoma (PTC), which is defined by optically clear nuclei, nuclear grooves, and intranuclear pseudoinclusions (psammoma bodies and fibrovascular papillae may also occur). Step 2. PTC is the most common thyroid malignancy and characteristically spreads via lymphatics to regional cervical lymph nodes.",
       "choice_rationales": [
-        "Correct. Papillary thyroid carcinoma is defined by optically clear nuclei, grooves, and pseudoinclusions and predominantly spreads via lymphatics to cervical lymph nodes.",
-        "Early hematogenous spread to bone and lung via vascular invasion is characteristic of follicular thyroid carcinoma rather than PTC.",
-        "PTC arises from follicular epithelial cells rather than parafollicular C cells.",
-        "Perineural extension along the vagus nerve is not the primary defining spread route of PTC."
+        "Correct: optically clear ('Orphan Annie eye') nuclei, nuclear grooves, and intranuclear pseudoinclusions define papillary thyroid carcinoma (PTC), which characteristically spreads via lymphatics to regional cervical lymph nodes.",
+        "Incorrect: early hematogenous spread via angioinvasion to bone and lung is the hallmark behavior of follicular thyroid carcinoma (FTC), not papillary thyroid carcinoma.",
+        "Incorrect: PTC originates from thyroid follicular epithelial cells rather than calcitonin-producing parafollicular C cells (which give rise to medullary thyroid carcinoma).",
+        "Incorrect: perineural extension along the vagus nerve is not the primary defining metastatic route of papillary thyroid carcinoma, which spreads predominantly through cervical lymphatics."
       ],
       "visual_clues": [
         "Arrow points to markedly enlarged, optically clear ('empty'/ground-glass) chromatin nuclei",
@@ -4563,10 +4563,10 @@
       "correct_index": 0,
       "explanation": "Step 1. The histology displays sheets of large oncocytes with abundant granular eosinophilic cytoplasm and prominent nucleoli—characteristic of oncocytic thyroid carcinoma (formerly Hürthle cell carcinoma, classified as a distinct entity in WHO 2022, requiring capsular or vascular invasion for malignancy). Step 2. Compared with classic PTC/FTC, oncocytic thyroid carcinoma often shows reduced or variable radioactive iodine uptake and can spread to cervical nodes or distant sites.",
       "choice_rationales": [
-        "Correct: ¹³¹I works only if tumor cells concentrate iodine. Oncocytic carcinoma often takes it up poorly and variably, so the treatment is less dependable.",
-        "Incorrect: uniform cure would need avid uptake in all cells, which this tumor often lacks.",
-        "Incorrect: this is a follicular-cell tumor, so thyroglobulin rather than calcitonin is the relevant marker.",
-        "Incorrect: it is not a lymphoma, so chemotherapy does not replace thyroidectomy."
+        "Correct: radioactive iodine (¹³¹I) requires avid cellular iodide uptake to ablate residual tumor; oncocytic (Hürthle-cell) thyroid carcinoma often exhibits reduced and variable ¹³¹I uptake, making radioiodine therapy less dependable.",
+        "Incorrect: uniform cure with ¹³¹I requires consistent high-avidity iodide trapping across tumor cells, which oncocytic thyroid carcinoma frequently lacks compared with classic papillary carcinoma.",
+        "Incorrect: oncocytic thyroid carcinoma is a follicular-cell–derived neoplasm (rich in mitochondria), so thyroglobulin—not C-cell calcitonin—remains the relevant serum tumor marker.",
+        "Incorrect: although oncocytic cells appear large and granular, this is an epithelial follicular neoplasm rather than thyroid lymphoma, so surgical resection remains primary management."
       ],
       "visual_clues": [
         "Large polygonal oncocytes packed with abundant granular pink (eosinophilic) cytoplasm",
@@ -4878,10 +4878,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Tumor A displays BRAF V600E and RET/NTRK fusions (papillary thyroid carcinoma), whereas Tumor B shows RAS-like changes, PAX8::PPARG rearrangements, and PI3K signaling (follicular thyroid carcinoma). Step 2. Tumor C acquires TP53 and TERT alterations during high-grade progression (anaplastic thyroid carcinoma), and Tumor D is driven by somatic or germline activating RET variants (medullary thyroid carcinoma).",
       "choice_rationales": [
-        "Correct. Tumor B (RAS-like, PAX8::PPARG, PI3K) is follicular thyroid carcinoma (FTC), and Tumor C (TP53 and TERT progression alterations) is anaplastic thyroid carcinoma (ATC).",
-        "PTC corresponds to Tumor A (BRAF V600E, RET/NTRK fusions) and MTC corresponds to Tumor D (activating RET variants).",
-        "MTC is Tumor D (activating RET) and FTC is Tumor B (RAS-like, PAX8::PPARG).",
-        "ATC is Tumor C (TP53/TERT) and PTC is Tumor A (BRAF V600E, RET/NTRK fusions)."
+        "Correct: Tumor B (RAS-like mutations, PAX8::PPARG fusion, PI3K pathway) represents follicular thyroid carcinoma (FTC), and Tumor C (additional TP53 and TERT promoter progression alterations) represents anaplastic thyroid carcinoma (ATC).",
+        "Incorrect: papillary thyroid carcinoma (BRAF V600E, RET/NTRK fusions) corresponds to Tumor A, while medullary thyroid carcinoma (activating RET mutations) corresponds to Tumor D.",
+        "Incorrect: medullary thyroid carcinoma is driven by activating RET mutations (Tumor D), whereas Tumor B's RAS-like and PAX8::PPARG profile defines follicular thyroid carcinoma.",
+        "Incorrect: anaplastic thyroid carcinoma corresponds to Tumor C (TP53/TERT progression), and papillary thyroid carcinoma corresponds to Tumor A (BRAF V600E, RET/NTRK fusions)."
       ],
       "visual_clues": [
         "Tumor A lists BRAF V600E and RET/NTRK fusions (PTC)",
@@ -5452,10 +5452,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Mild is below 12, moderate 12 to 13.9 and severe 14 mg/dL or more. Step 2. Severe hypercalcemia is not worked up stepwise. Confirm it, measure intact PTH and assess common causes at the same time, and begin treatment.",
       "choice_rationales": [
-        "Incorrect: waiting 3 months to repeat calcium would leave a symptomatic severe level untreated.",
-        "Incorrect: imaging the parathyroid glands does not diagnose a cause. PTH is the first test.",
-        "Incorrect: testing one cause at a time is the stepwise route used for mild to moderate levels.",
-        "Correct. At 14 mg/dL or higher the calcium is severe, so tests are sent at once and treatment starts before results return."
+        "Incorrect: waiting 3 months to recheck a symptomatic total calcium of 15.1 mg/dL leaves a life-threatening hypercalcemic crisis untreated, risking arrhythmia, renal failure, and coma.",
+        "Incorrect: parathyroid imaging cannot establish the diagnosis or distinguish PTH-dependent from PTH-independent hypercalcemia; serum PTH must always be measured first.",
+        "Incorrect: sequential one-at-a-time outpatient testing is reserved for mild-to-moderate asymptomatic hypercalcemia, not an acute symptomatic crisis at ≥14 mg/dL.",
+        "Correct: total calcium ≥14 mg/dL with somnolence and dehydration constitutes severe hypercalcemia, requiring simultaneous diagnostic labs (PTH, PTHrP, vitamin D) alongside immediate IV fluids and calcium-lowering therapy."
       ],
       "citations": [
         {
@@ -5506,10 +5506,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Suppressed PTH means PTH-independent hypercalcemia. Step 2. High 1,25-dihydroxyvitamin D with normal 25-hydroxyvitamin D suggests activation by granulomas or lymphoma.",
       "choice_rationales": [
-        "Incorrect: supplement review follows a high 25-hydroxyvitamin D level, which she does not have.",
-        "Correct. High 1,25-dihydroxyvitamin D with suppressed PTH points to granulomatous disease or a hematologic malignancy.",
-        "Incorrect: an adenoma would not leave PTH suppressed, so a parathyroid scan has no role.",
-        "Incorrect: FHH is PTH-dependent, so testing for it does not fit a suppressed PTH."
+        "Incorrect: reviewing over-the-counter vitamin D supplement dosing is indicated when 25-hydroxyvitamin D is elevated (vitamin D intoxication), whereas her 25(OH)D is completely normal.",
+        "Correct: elevated 1,25-dihydroxyvitamin D with normal 25(OH)D and suppressed PTH signals extrarenal 1α-hydroxylase activity, prompting workup for granulomatous disease (sarcoidosis, TB) or lymphoma via chest imaging, TB testing, and blood smear.",
+        "Incorrect: a parathyroid adenoma causes PTH-dependent hypercalcemia (high or inappropriately normal PTH); parathyroid localization imaging has no role when PTH is suppressed.",
+        "Incorrect: familial hypocalciuric hypercalcemia (FHH) is a PTH-dependent CaSR disorder with normal-to-elevated PTH, which does not match her suppressed PTH and elevated calcitriol."
       ],
       "citations": [
         {
@@ -5560,10 +5560,10 @@
       "correct_index": 1,
       "explanation": "Step 1. PTH is suppressed, vitamin D metabolites are normal and malignancy is absent. Step 2. Test uncommon causes with metanephrines for pheochromocytoma and IGF-1 for acromegaly.",
       "choice_rationales": [
-        "Incorrect: calcitonin is not on the pathway for uncommon causes of high calcium.",
-        "Correct. With his spells, pheochromocytoma is an uncommon cause to test once vitamin D disorders and malignancy are excluded.",
-        "Incorrect: parathyroid ultrasound localizes disease when PTH is not suppressed, which is not the case here.",
-        "Incorrect: urine calcium clearance separates FHH from primary hyperparathyroidism, both PTH-dependent."
+        "Incorrect: serum calcitonin is a tumor marker for medullary thyroid carcinoma (which does not cause hypercalcemia unless paired with MEN-2A hyperparathyroidism) and is not the test for episodic headaches and diaphoresis.",
+        "Correct: once malignancy and vitamin D disorders are excluded in PTH-independent hypercalcemia, episodic headaches and sweating point to pheochromocytoma as an uncommon cause warranting serum or urine metanephrines.",
+        "Incorrect: parathyroid ultrasound is used only to localize an adenoma after establishing PTH-dependent hyperparathyroidism, whereas his serum PTH is already suppressed.",
+        "Incorrect: 24-hour urine calcium clearance differentiates FHH from primary hyperparathyroidism—both of which are PTH-dependent conditions incompatible with suppressed PTH."
       ],
       "citations": [
         {
@@ -5614,10 +5614,10 @@
       "correct_index": 3,
       "explanation": "Step 1. The three mechanisms are PTHrP, osteolytic metastases and 1,25-dihydroxyvitamin D. Step 2. A squamous carcinoma without bone disease fits PTHrP.",
       "choice_rationales": [
-        "Incorrect: the parathyroid glands are suppressed by this calcium, so intact PTH is low.",
-        "Incorrect: local osteolysis requires skeletal deposits, and his bone scan shows none.",
-        "Incorrect: tumor 1,25-dihydroxyvitamin D is the pattern of lymphomas and dysgerminomas.",
-        "Correct. Squamous cell carcinomas cause humoral hypercalcemia through PTHrP without needing bone metastases."
+        "Incorrect: hypercalcemia of 13.0 mg/dL exerts strong negative feedback on normal parathyroid CaSR receptors, suppressing endogenous intact PTH rather than raising it.",
+        "Incorrect: local osteolytic hypercalcemia (classic in multiple myeloma or metastatic breast cancer) requires skeletal tumor deposits, which are excluded by his negative bone scan.",
+        "Incorrect: tumor-mediated 1,25-dihydroxyvitamin D excess (extrarenal 1α-hydroxylase) is the classic mechanism of lymphomas and ovarian dysgerminomas, not squamous cell lung carcinoma.",
+        "Correct: squamous cell carcinoma of the lung classically causes humoral hypercalcemia of malignancy by secreting PTH-related peptide (PTHrP), which activates PTH-1 receptors to raise calcium without bone metastases."
       ],
       "citations": [
         {
@@ -5664,10 +5664,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Lymphomas and ovarian dysgerminomas act through 1,25-dihydroxyvitamin D. Step 2. Calcitriol raises intestinal calcium absorption and bone resorption.",
       "choice_rationales": [
-        "Correct. Dysgerminomas are listed with 1,25-dihydroxyvitamin D excess, which raises gut absorption of calcium.",
-        "Incorrect: PTH is suppressed here, so it cannot be driving distal tubular uptake.",
-        "Incorrect: marrow destruction by plasma cell deposits describes multiple myeloma.",
-        "Incorrect: an inactive calcium sensor causes FHH, an inherited PTH-dependent disorder."
+        "Correct: ovarian dysgerminomas (like lymphomas and granulomas) express extrarenal 1α-hydroxylase, generating excess active 1,25-dihydroxyvitamin D (calcitriol) that markedly increases intestinal Ca²⁺ absorption.",
+        "Incorrect: elevated serum calcium suppresses endogenous parathyroid PTH release, so PTH cannot be driving distal renal tubular calcium reabsorption here.",
+        "Incorrect: marrow infiltration by clonal plasma cells releasing osteoclast-activating factors describes local osteolysis in multiple myeloma, not an ovarian dysgerminoma.",
+        "Incorrect: inactivating mutations of the calcium-sensing receptor (CaSR) cause familial hypocalciuric hypercalcemia (FHH), an inherited PTH-dependent condition rather than tumor-associated suppressed-PTH hypercalcemia."
       ],
       "citations": [
         {
@@ -5718,10 +5718,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Criteria include calcium more than 1 mg/dL above the upper limit, T-score minus 2.5 or lower or vertebral fracture, eGFR below 60, high urine calcium, stones or nephrocalcinosis, and age under 50. Step 2. Meeting one is enough.",
       "choice_rationales": [
-        "Incorrect: calcium 11.2 is less than 1 mg/dL above normal and an eGFR of 75 is not below 60.",
-        "Incorrect: a T-score of minus 1.8 does not reach the minus 2.5 skeletal threshold.",
-        "Correct. Age under 50 years is by itself an indication, and only one criterion is needed.",
-        "Incorrect: urine calcium of 180 mg daily is below the 250 mg threshold for women."
+        "Incorrect: surgery requires calcium >1.0 mg/dL above the upper limit of normal (>11.5 mg/dL here) or eGFR <60 mL/min; calcium 11.2 and eGFR 75 meet neither surgical threshold.",
+        "Incorrect: the skeletal threshold for parathyroidectomy in asymptomatic primary hyperparathyroidism is osteoporosis (T-score ≤−2.5 or vertebral fracture), which a hip T-score of −1.8 does not reach.",
+        "Correct: age under 50 years is an independent surgical criterion for asymptomatic primary hyperparathyroidism, and meeting any single criterion justifies parathyroidectomy.",
+        "Incorrect: the hypercalciuria surgical threshold for women is >250 mg/day (or >300 mg/day in men) with stone risk; 180 mg/day falls comfortably below that cutoff."
       ],
       "citations": [
         {
@@ -5768,10 +5768,10 @@
       "correct_index": 2,
       "explanation": "Step 1. High calcium with high PTH makes the diagnosis. Step 2. Her stone is an indication for surgery. Step 3. Imaging is reserved for localizing adenomas once surgery is planned.",
       "choice_rationales": [
-        "Incorrect: the diagnosis rests on calcium and PTH results, not on what an image shows.",
-        "Incorrect: measuring PTH answers whether it is the cause, and imaging adds nothing to that.",
-        "Correct. The diagnosis is already made by laboratory results, and imaging now guides which side to operate on.",
-        "Incorrect: bone mineral loss is measured by DXA, not by parathyroid imaging."
+        "Incorrect: primary hyperparathyroidism is strictly a biochemical diagnosis established by repeated hypercalcemia paired with elevated or inappropriately normal PTH—never by a negative or positive scan.",
+        "Incorrect: serum PTH measurement already confirms whether hypercalcemia is PTH-dependent; localization imaging cannot confirm or exclude hyperparathyroidism.",
+        "Correct: once the biochemical diagnosis is set and the patient meets surgical criteria, parathyroid imaging (ultrasound or sestamibi) is used solely to localize the abnormal gland preoperatively to guide minimally invasive surgery.",
+        "Incorrect: skeletal bone mineral loss in hyperparathyroidism is quantified with dual-energy X-ray absorptiometry (DXA, including distal 1/3 radius), not parathyroid localization imaging."
       ],
       "citations": [
         {
@@ -5822,10 +5822,10 @@
       "correct_index": 3,
       "explanation": "Step 1. She is premenopausal. Step 2. The Z-score is recommended in premenopausal women and men under 50. Celiac disease is a secondary cause of low bone density.",
       "choice_rationales": [
-        "Incorrect: the T-score and its minus 2.5 cutoff are for postmenopausal women and older men.",
-        "Incorrect: that probability rule applies to postmenopausal women and men at least 50 years old.",
-        "Incorrect: a spine radiograph does not give a density score against a reference population.",
-        "Correct. In premenopausal women the Z-score compares her with an age and ethnicity matched reference."
+        "Incorrect: the T-score (comparing bone density to a young-adult peak reference with the −2.5 osteoporosis cutoff) is validated for postmenopausal women and men aged 50 and older, not premenopausal women.",
+        "Incorrect: 10-year fracture probability calculators (such as FRAX) apply to postmenopausal women and men aged ≥50 years rather than a 34-year-old premenopausal woman.",
+        "Incorrect: plain spine radiographs can detect established vertebral compression fractures, but they cannot quantify bone mineral density against an age-matched reference population.",
+        "Correct: in premenopausal women and men under 50, DXA bone density is interpreted using the Z-score, which compares the patient against age- and ethnicity-matched peers (≤−2.0 is below expected range for age)."
       ],
       "citations": [
         {
@@ -5938,10 +5938,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Low sodium points to excess water retention. Step 2. Small cell carcinoma can secrete ADH ectopically. Step 3. ADH acting despite low plasma osmolality keeps stimulating V₂ receptors.",
       "choice_rationales": [
-        "Incorrect: loss of ADH wastes free water and raises sodium, the pattern of diabetes insipidus.",
-        "Incorrect: resistance to ADH also wastes water and would not lower sodium this way.",
-        "Correct. Small cell carcinoma can secrete ADH ectopically, and release despite low plasma osmolality retains water.",
-        "Incorrect: ADH release driven by high osmolality is normal control and would not dilute his sodium."
+        "Incorrect: pituitary damage eliminating ADH (central diabetes insipidus) wastes dilute free water and drives hypernatremia rather than dilutional hyponatremia of 121 mEq/L.",
+        "Incorrect: renal collecting-duct resistance to ADH (nephrogenic DI) also wastes dilute free water and elevates serum sodium rather than causing hyponatremia.",
+        "Correct: small cell lung carcinoma frequently secretes ectopic ADH autonomously, escaping normal osmotic suppression so collecting-duct aquaporin-2 retains free water and causes euvolemic hyponatremia (SIADH).",
+        "Incorrect: physiologic pituitary ADH release triggered by high plasma osmolality restores normal serum sodium rather than persisting at a low osmolality to dilute sodium to 121 mEq/L."
       ],
       "citations": [
         {
@@ -5996,10 +5996,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Dilute urine despite water deprivation means diabetes insipidus. Step 2. Chronic lithium use points to AVP resistance. Step 3. Exogenous ADH cannot correct a kidney that does not respond.",
       "choice_rationales": [
-        "Correct. Lithium is a common cause of AVP resistance, so added ADH fails to concentrate the urine.",
-        "Incorrect: concentration after ADH is expected in AVP deficiency, where the hormone itself was missing.",
-        "Incorrect: a sharp sodium fall would need a kidney that responds to ADH, which his does not.",
-        "Incorrect: ADH inserts aquaporins through V₂ receptors. It does not remove them."
+        "Correct: chronic lithium disrupts collecting-duct V₂/aquaporin-2 signaling to cause AVP resistance (nephrogenic DI), so exogenous ADH fails to concentrate the dilute urine.",
+        "Incorrect: marked urine concentration after exogenous ADH (desmopressin) is the diagnostic response of AVP deficiency (central DI), where the kidney responds normally once missing hormone is replaced.",
+        "Incorrect: serum sodium only falls sharply after exogenous ADH when functional renal collecting ducts respond by inserting aquaporin-2 and retaining free water, which lithium blocks.",
+        "Incorrect: ADH binds basolateral V₂ receptors to stimulate cAMP/PKA-mediated insertion (not removal) of luminal aquaporin-2 water channels in principal cells."
       ],
       "citations": [
         {
@@ -6058,10 +6058,10 @@
       "correct_index": 1,
       "explanation": "Step 1. These are features of acromegaly. Step 2. Before closure of the plates GH excess causes gigantism. Afterward it causes bone and soft tissue overgrowth, often with hypertension and diabetes.",
       "choice_rationales": [
-        "Incorrect: his adenoma releases GH that does act on tissue, as the jaw, feet and tongue overgrowth shows.",
-        "Correct. After closure, excess GH enlarges certain bones and soft tissue without adding height.",
-        "Incorrect: stalk compression does not block GH action, as his enlarging jaw and tongue show.",
-        "Incorrect: the thyroid is the target of TSH, not of growth hormone excess."
+        "Incorrect: his enlarging shoes, jaw prognathism, and macroglossia prove his adenoma secretes biologically active GH driving hepatic IGF-1 action on bone and soft tissue.",
+        "Correct: once epiphyseal growth plates fuse after puberty, long bones can no longer lengthen linearly, so adult GH/IGF-1 excess causes periosteal widening and soft-tissue overgrowth (acromegaly) rather than tall stature.",
+        "Incorrect: pituitary stalk compression can cause hyperprolactinemia or hypopituitarism, but it does not block circulating GH from stimulating peripheral tissues.",
+        "Incorrect: thyroid follicular cells are stimulated by anterior pituitary TSH, whereas GH acts directly on liver and peripheral tissues via JAK-STAT and IGF-1."
       ],
       "citations": [
         {
@@ -6116,10 +6116,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Polyuria with dilute urine indicates posterior pituitary pathway failure. Step 2. Low TSH and amenorrhea indicate anterior failure. Step 3. One lesion affecting both is at the hypothalamus or stalk.",
       "choice_rationales": [
-        "Incorrect: adrenal cortex disease would not remove ADH, TSH and gonadal drive together.",
-        "Correct. Loss of both posterior and anterior functions suggests the hypothalamus or the stalk.",
-        "Incorrect: a kidney defect could explain dilute urine but not low TSH and amenorrhea.",
-        "Incorrect: thyroid follicle disease would raise TSH rather than lower it, and would not cause polyuria."
+        "Incorrect: bilateral adrenal cortex destruction (Addison disease) causes elevated ACTH and hyperkalemia/hypotension rather than simultaneous loss of posterior pituitary ADH, anterior TSH, and gonadotropins.",
+        "Correct: combining posterior pituitary failure (dilute polyuria from AVP deficiency) with anterior pituitary deficits (low TSH, low T₄, amenorrhea) localizes a single lesion to the hypothalamus or pituitary stalk.",
+        "Incorrect: a primary renal collecting-duct defect could cause dilute polyuria (AVP resistance), but it cannot explain central hypothyroidism (low TSH, low T₄) or hypogonadotropic amenorrhea.",
+        "Incorrect: primary thyroid follicular disease lowers T₄ while raising pituitary TSH via lost negative feedback, and it does not cause central diabetes insipidus or amenorrhea."
       ],
       "citations": [
         {
@@ -6174,10 +6174,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Hormones that need hypothalamic stimulation fall when delivery is cut. Step 2. Prolactin is under tonic dopamine inhibition, so it rises.",
       "choice_rationales": [
-        "Incorrect: no new releasing hormone appears after a transection. Delivery of signals is lost.",
-        "Incorrect: oxytocin is a separate posterior lobe hormone and is not converted to prolactin.",
-        "Incorrect: gonadotrophs do not switch products. Their output falls without releasing hormone.",
-        "Correct. Prolactin is normally held down by dopamine at D₂ receptors, so interrupting delivery releases it."
+        "Incorrect: stalk transection does not generate any new hypothalamic releasing hormone; it severs portal vessels and blocks delivery of hypothalamic factors to the anterior pituitary.",
+        "Incorrect: oxytocin is a distinct posterior pituitary neuropeptide made in hypothalamic SON/PVN nuclei for milk ejection and uterine contraction; it is never converted into prolactin.",
+        "Incorrect: anterior pituitary gonadotrophs do not transdifferentiate into lactotrophs; without portal GnRH delivery, their LH and FSH secretion simply falls.",
+        "Correct: lactotrophs are uniquely under tonic inhibitory control by hypothalamic dopamine via D₂ receptors, so severing the stalk lifts dopamine inhibition and triggers hyperprolactinemia and galactorrhea while TSH/LH/FSH fall."
       ],
       "citations": [
         {
@@ -6228,10 +6228,10 @@
       "correct_index": 0,
       "explanation": "Step 1. High T₄ should suppress TSH. Step 2. A high TSH means the drive is from the pituitary, which is rare.",
       "choice_rationales": [
-        "Correct. Pituitary TSH excess drives the thyroid, so TSH and T₄ are both high.",
-        "Incorrect: in Graves disease the high T₄ suppresses TSH.",
-        "Incorrect: an autonomous thyroid nodule raises T₄ and suppresses TSH.",
-        "Incorrect: thyroiditis releases stored hormone, which also suppresses TSH."
+        "Correct: a TSH-secreting pituitary adenoma autonomously drives thyroid hormone synthesis, producing the secondary hyperthyroidism pattern of elevated free T₄ paired with an elevated (or inappropriately normal) TSH.",
+        "Incorrect: in Graves disease, stimulating TSH-receptor autoantibodies drive T₄ excess directly at the thyroid, which exerts strong negative feedback to suppress pituitary TSH.",
+        "Incorrect: an autonomous toxic thyroid adenoma secretes T₄ independently of pituitary drive, causing negative feedback that suppresses serum TSH to very low levels.",
+        "Incorrect: subacute granulomatous thyroiditis leaks preformed stored T₄/T₃ from ruptured follicles, which suppresses pituitary TSH rather than elevating it."
       ],
       "citations": [
         {
@@ -6286,10 +6286,10 @@
       "correct_index": 2,
       "explanation": "Step 1. A toxic adenoma is not autoimmune. Step 2. Reversible lid findings reflect sympathetic activity. Infiltrative orbit disease is a separate Graves process.",
       "choice_rationales": [
-        "Incorrect: that process pushes the globes forward in Graves ophthalmopathy, which she lacks.",
-        "Incorrect: T cell inflammation of the eye muscles belongs to Graves disease, not a toxic adenoma.",
-        "Correct. Lid lag and stare come from sympathetic activity and can occur in any hyperthyroid state.",
-        "Incorrect: compression of the chiasm causes visual field loss, not lid lag."
+        "Incorrect: retro-orbital glycosaminoglycan deposition and inflammatory swelling push the globes forward (proptosis/exophthalmos) specifically in Graves disease, which is absent in a toxic adenoma.",
+        "Incorrect: T-cell–mediated infiltration and enlargement of extraocular muscles is an autoimmune orbital hallmark of Graves disease rather than a non-autoimmune toxic thyroid adenoma.",
+        "Correct: thyroid hormone upregulates β-adrenergic receptors on eyelid smooth muscle (levator/Müller muscle), producing stare and lid lag in any hyperthyroid state even without Graves ophthalmopathy.",
+        "Incorrect: optic chiasm compression from a sellar mass causes bitemporal hemianopsia (peripheral visual field defects) rather than adrenergic lid lag or stare."
       ],
       "citations": [
         {
@@ -6340,10 +6340,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Goiter describes size only. Step 2. Function and cause must be established separately.",
       "choice_rationales": [
-        "Incorrect: iodine deficiency and Hashimoto disease cause goiter without an overactive gland.",
-        "Incorrect: Graves disease causes a goiter in an overactive rather than underactive gland.",
-        "Correct. A goiter may occur with high, low or normal function, so hormone tests are needed.",
-        "Incorrect: an enlarged gland by itself indicates neither malignancy nor benignity, since many causes are not cancer."
+        "Incorrect: thyroid enlargement (goiter) frequently occurs in euthyroid or hypothyroid states—such as iodine deficiency or Hashimoto thyroiditis—so an enlarged gland never proves hyperthyroidism.",
+        "Incorrect: Graves disease and toxic multinodular goiter both produce an enlarged thyroid gland alongside overt hyperthyroidism rather than hypothyroidism.",
+        "Correct: goiter simply denotes physical enlargement of the thyroid gland and can accompany hyperthyroid, hypothyroid, or euthyroid states, so TSH and free T₄ testing are always needed to assess function.",
+        "Incorrect: diffuse or nodular thyroid enlargement by itself indicates neither malignancy nor benignity, because the vast majority of goiters represent benign hyperplasia, thyroiditis, or multinodular goiter."
       ],
       "citations": [
         {
@@ -6419,10 +6419,10 @@
       "correct_index": 0,
       "explanation": "Step 1. High TSH with low T₄ shows the gland cannot make hormone. Step 2. TPO dysfunction blocks synthesis. Step 3. TSH stimulation then enlarges the gland.",
       "choice_rationales": [
-        "Correct. Thyroid peroxidase dysfunction is an inherited block in hormone synthesis that leads to goiter.",
-        "Incorrect: low binding globulin lowers total hormone but leaves synthesis and TSH normal.",
-        "Incorrect: a receptor defect is a problem of action, not of hormone synthesis.",
-        "Incorrect: loss of the TSH beta subunit would give a low TSH and no goiter."
+        "Correct: an inherited defect in thyroid peroxidase (TPO) blocks iodide oxidation, organification, and MIT/DIT coupling, lowering free T₄ so unopposed pituitary TSH rises and drives congenital goiter.",
+        "Incorrect: congenital thyroxine-binding globulin (TBG) deficiency lowers total T₄ while leaving free T₄, hormone synthesis, and serum TSH completely normal without causing goiter.",
+        "Incorrect: a thyroid hormone receptor mutation (Refetoff resistance) impairs end-organ responsiveness to T₃/T₄, producing elevated free T₄ with high/normal TSH rather than low free T₄.",
+        "Incorrect: loss of the TSH β-subunit causes central congenital hypothyroidism with undetectable TSH and an atrophic (non-goitrous) thyroid gland."
       ],
       "citations": [
         {
@@ -6477,10 +6477,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Adenoma and carcinoma can look alike. Step 2. Invasion defines carcinoma. Step 3. Finding it requires removing the lesion and examining it.",
       "choice_rationales": [
-        "Incorrect: nuclear size on sampled cells cannot show whether the capsule has been breached.",
-        "Incorrect: most of these lesions are non-functional, so serum concentrations do not separate them.",
-        "Incorrect: a radionuclide scan shows uptake, not invasion of the capsule or vessels.",
-        "Correct. Surgical removal lets the pathologist look for capsular or vascular invasion, and removes the whole neoplasm."
+        "Incorrect: follicular adenoma and follicular carcinoma share identical cytologic and nuclear morphology on FNA sampling, so nuclear size alone cannot establish whether the capsule has been breached.",
+        "Incorrect: most solitary follicular thyroid neoplasms are nonfunctioning with normal TSH and free T₄, so thyroid hormone assays cannot differentiate benign adenoma from carcinoma.",
+        "Incorrect: radionuclide uptake scans distinguish hyperfunctioning ('hot') from nonfunctioning ('cold') nodules, but cannot visualize microscopic capsular or vascular invasion.",
+        "Correct: surgical excision (lobectomy/thyroidectomy) is required so the pathologist can inspect the entire tumor capsule and blood vessels for full-thickness capsular or vascular invasion defining follicular carcinoma."
       ],
       "citations": [
         {
@@ -6539,10 +6539,10 @@
       "correct_index": 1,
       "explanation": "Step 1. A PAX8-PPAR fusion points to follicular carcinoma. Step 2. It favors vascular spread to bone and lungs.",
       "choice_rationales": [
-        "Incorrect: spread to cervical lymph nodes is the habit of papillary carcinoma.",
-        "Correct. A PAX8-PPAR fusion fits follicular carcinoma, which metastasizes hematogenously.",
-        "Incorrect: calcitonin with amyloid defines medullary carcinoma of C cells.",
-        "Incorrect: rapid local invasion of the neck is anaplastic carcinoma."
+        "Incorrect: early lymphatic spread to regional cervical lymph nodes is the classic metastatic pattern of papillary thyroid carcinoma (BRAF V600E, RET/NTRK), not PAX8::PPARG follicular carcinoma.",
+        "Correct: PAX8::PPARG fusion (alongside RAS mutations) characterizes follicular thyroid carcinoma, which invades blood vessels and classically spreads hematogenously to bone and lungs.",
+        "Incorrect: calcitonin secretion with extracellular amyloid deposition defines parafollicular C-cell medullary thyroid carcinoma (RET-linked), not follicular carcinoma.",
+        "Incorrect: rapid, rock-hard local neck invasion with airway/tracheal compression in older adults is the clinical emergency pattern of anaplastic thyroid carcinoma (TP53/TERT)."
       ],
       "citations": [
         {
@@ -6597,10 +6597,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Nests of cells with amyloid indicate medullary carcinoma. Step 2. The amyloid is derived from calcitonin.",
       "choice_rationales": [
-        "Incorrect: thyroglobulin is made by follicular cells, not by this C cell tumor.",
-        "Correct. Medullary carcinoma arises from C cells and their calcitonin deposits as amyloid.",
-        "Incorrect: prolactin is a pituitary lactotroph product, not made by this thyroid tumor.",
-        "Incorrect: chief cells are parathyroid cells and are not the origin of this tumor."
+        "Incorrect: thyroglobulin is synthesized by thyroid follicular epithelial cells (marker for papillary and follicular carcinomas) and does not form the extracellular amyloid stroma of medullary carcinoma.",
+        "Correct: medullary thyroid carcinoma arises from parafollicular C cells, and misfolded calcitonin (procalcitonin) secreted by tumor cells deposits as Congo-red–positive extracellular amyloid.",
+        "Incorrect: prolactin is secreted by anterior pituitary lactotrophs and is neither produced by thyroid C cells nor responsible for thyroid tumor amyloid.",
+        "Incorrect: parathyroid hormone is secreted by parathyroid chief cells, which are embryologically and anatomically distinct from thyroid parafollicular C cells."
       ],
       "citations": [
         {
@@ -6651,10 +6651,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Less uptake means cold. Step 2. Most are benign, with a malignancy risk of about 5 to 10 percent. Step 3. TSH, ultrasound risk features and size guide biopsy.",
       "choice_rationales": [
-        "Incorrect: a cold result does not make a diagnosis of cancer.",
-        "Incorrect: a cold nodule cannot be declared benign from the scan alone.",
-        "Incorrect: a hyperfunctioning nodule is hot and takes up more tracer.",
-        "Correct. Most cold nodules are benign, yet their cancer risk is higher than that of hot nodules."
+        "Incorrect: a cold (nonfunctioning) nodule on radionuclide scan never establishes cancer by itself—roughly 90–95% of cold nodules are benign cysts, colloid nodules, or benign adenomas.",
+        "Incorrect: although most cold nodules are benign, they carry a ~5–10% malignancy risk (much higher than hot nodules), so they cannot be dismissed without ultrasound and FNA evaluation.",
+        "Incorrect: a hyperfunctioning ('hot') nodule concentrates more radiotracer than surrounding parenchyma and is rarely malignant, whereas this circled nodule shows decreased uptake ('cold').",
+        "Correct: roughly 90–95% of cold nodules are benign, yet their ~5–10% malignancy risk is far higher than hot nodules, warranting TSH testing, thyroid ultrasound risk stratification, and FNA biopsy."
       ],
       "citations": [
         {
@@ -6718,10 +6718,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Rapid growth and airway compression in an older adult indicate an aggressive tumor. Step 2. TP53 and TERT alterations accompany this progression.",
       "choice_rationales": [
-        "Correct. Rapid invasion of the airway in an older adult with TERT and TP53 alterations fits anaplastic carcinoma.",
-        "Incorrect: papillary carcinoma typically has BRAF V600E or fusion drivers and spreads to cervical nodes.",
-        "Incorrect: a follicular adenoma is benign and does not invade the trachea.",
-        "Incorrect: medullary carcinoma is linked mainly to RET and produces calcitonin."
+        "Correct: a rapidly enlarging, hard neck mass causing stridor in an older adult with TP53 and TERT promoter progression alterations is classic for undifferentiated anaplastic thyroid carcinoma.",
+        "Incorrect: papillary thyroid carcinoma typically presents as an indolent painless nodule in younger adults, carries BRAF V600E or RET/NTRK fusions, and spreads to cervical lymph nodes.",
+        "Incorrect: a follicular thyroid adenoma is a benign, encapsulated, slow-growing nodule that never invades the trachea or causes acute airway compromise.",
+        "Incorrect: medullary thyroid carcinoma arises from C cells, is linked to RET mutations, secretes calcitonin/CEA, and does not characteristically present with explosive TERT/TP53 airway invasion."
       ],
       "citations": [
         {
@@ -6793,10 +6793,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Failing kidneys retain phosphate. Step 2. They also form less active vitamin D. Step 3. Calcium falls and PTH rises reactively.",
       "choice_rationales": [
-        "Incorrect: high calcium with low phosphate is primary hyperparathyroidism from an adenoma.",
-        "Incorrect: diseased kidneys form less calcitriol, not more.",
-        "Correct. Retained phosphate and reduced active vitamin D lower calcium and drive PTH upward.",
-        "Incorrect: PTH is high in this man, so it is not absent."
+        "Incorrect: hypercalcemia paired with hypophosphatemia from an autonomous adenoma is the classic biochemical profile of primary hyperparathyroidism, not CKD-driven secondary hyperparathyroidism.",
+        "Incorrect: failing kidneys lose renal 1α-hydroxylase activity and synthesize far less active calcitriol (not more), which reduces gut calcium absorption and lowers serum calcium.",
+        "Correct: advanced CKD impairs renal phosphate excretion (hyperphosphatemia) and renal 1α-hydroxylation (low calcitriol), lowering ionized Ca²⁺ and chronically stimulating parathyroid PTH release (secondary hyperparathyroidism).",
+        "Incorrect: absent PTH (hypoparathyroidism) produces low Ca²⁺ with high phosphate and undetectable PTH, whereas this CKD patient has markedly elevated PTH."
       ],
       "citations": [
         {
@@ -6851,10 +6851,10 @@
       "correct_index": 0,
       "explanation": "Step 1. An adenoma raises PTH and calcium. Step 2. High calcium produces bone pain, kidney stones, gastrointestinal and mental changes, and muscle weakness.",
       "choice_rationales": [
-        "Correct. Hypercalcemia causes muscle weakness and constipation, and raised urinary calcium forms stones.",
-        "Incorrect: tetany, cramps and numbness reflect low calcium.",
-        "Incorrect: heat intolerance and tremor suggest thyroid hormone excess.",
-        "Incorrect: cold intolerance and weight gain suggest thyroid hormone deficiency."
+        "Correct: sustained PTH-driven hypercalcemia lowers neuromuscular excitability (muscle weakness, constipation, fatigue) while increased filtered calcium promotes hypercalciuria and recurrent kidney stones ('bones, stones, groans, moans').",
+        "Incorrect: tetany, carpopedal spasm, muscle cramps, and perioral paresthesias reflect neuromuscular hyperexcitability from hypocalcemia, the opposite of primary hyperparathyroidism.",
+        "Incorrect: heat intolerance, fine resting tremor, and weight loss reflect sympathetic and metabolic acceleration from excess thyroid hormone (hyperthyroidism), not hypercalcemia.",
+        "Incorrect: cold intolerance, dry coarse skin, and weight gain reflect metabolic slowing from thyroid hormone deficiency (hypothyroidism) rather than PTH excess."
       ],
       "citations": [
         {
@@ -6922,10 +6922,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Mucosal neuromas and marfanoid habitus mark MEN2B. Step 2. Its tumors are medullary thyroid carcinoma and pheochromocytoma.",
       "choice_rationales": [
-        "Incorrect: parathyroid adenoma or hyperplasia belongs to MEN1 and MEN2A, not MEN2B.",
-        "Incorrect: pituitary adenoma is part of MEN1.",
-        "Incorrect: pancreatic islet involvement is part of MEN1.",
-        "Correct. These features indicate MEN2B, which includes pheochromocytoma with medullary carcinoma."
+        "Incorrect: parathyroid adenoma or hyperplasia occurs in MEN1 (~90%) and MEN2A (~20–30%), but MEN2B classically spares the parathyroid glands.",
+        "Incorrect: anterior pituitary adenomas (prolactinoma, somatotroph) are part of autosomal dominant MEN1 (3 Ps: parathyroid, pancreas, pituitary), not MEN2B.",
+        "Incorrect: enteropancreatic neuroendocrine tumors (gastrinoma, insulinoma) belong to MEN1 rather than RET-mutated MEN2B.",
+        "Correct: mucosal neuromas of the lips/tongue, marfanoid habitus, and medullary thyroid carcinoma define MEN2B (RET), which mandates screening for pheochromocytoma before any thyroid surgery."
       ],
       "citations": [
         {
@@ -8133,10 +8133,10 @@
       "correct_index": 0,
       "explanation": "Step 1. The micrograph demonstrates classic Zellballen (cell nests) of polygonal chromaffin cells with abundant fine granular red-purple cytoplasm, prominent nucleoli, and surrounding sustentacular cells (S100+)—diagnostic of pheochromocytoma. Step 2. Although historically taught by the 'rule of 10s' (10% bilateral, malignant, extra-adrenal, familial), modern genetics shows that 30–40% of pheochromocytomas carry germline mutations, prominently including RET (MEN2A/2B), VHL, NF1, and SDHx.",
       "choice_rationales": [
-        "Correct: Roughly 30–40% of pheochromocytomas are hereditary (not just 10%), with RET (MEN2), VHL, NF1, and SDHx as key susceptibility genes.",
-        "Incorrect: Far more than 1% are hereditary, and BRAF V600E drives papillary thyroid carcinoma rather than pheochromocytoma.",
-        "Incorrect: Most pheochromocytomas are still sporadic (~60–70%), and PRKAR1A causes Carney complex/PPNAD.",
-        "Incorrect: CYP21A2 causes 21-hydroxylase deficiency CAH rather than pheochromocytoma."
+        "Correct: roughly 30–40% of pheochromocytomas are hereditary (superseding the outdated '10% rule'), with RET (MEN2A/2B), VHL, NF1, and SDHx representing the major germline susceptibility genes.",
+        "Incorrect: hereditary susceptibility is far higher than 1% (30–40%), and BRAF V600E is the classic MAPK driver of papillary thyroid carcinoma rather than pheochromocytoma.",
+        "Incorrect: roughly 60–70% of pheochromocytomas remain sporadic, and PRKAR1A mutations cause Carney complex and primary pigmented nodular adrenocortical disease (PPNAD).",
+        "Incorrect: CYP21A2 mutations cause autosomal recessive 21-hydroxylase deficiency congenital adrenal hyperplasia (cortical steroidogenesis), not adrenal medullary pheochromocytoma."
       ],
       "condition_name": "Pheochromocytoma (Zellballen Histology & Hereditary Genetics)",
       "condition_overview": "Pheochromocytoma displays Zellballen nests of chromaffin cells (chromogranin/synaptophysin+) rimmed by S100+ sustentacular cells; 30–40% are hereditary (RET, VHL, NF1, SDHx).",
@@ -8186,10 +8186,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Panel A shows sheets of small round blue neuroblasts, and Panel B highlights Homer-Wright pseudorosettes—rings of dark neuroblast nuclei surrounding a central core of pink fibrillary neuropil. Step 2. Neuroblastoma is the most common extracranial solid tumor of early childhood, secretes catecholamine metabolites (HVA/VMA), and carries a significantly worse prognosis when MYCN is amplified.",
       "choice_rationales": [
-        "Correct: Neuroblastoma features small round blue cells forming Homer-Wright pseudorosettes around pink neuropil, and MYCN amplification is its classic poor-prognosis molecular marker.",
-        "Incorrect: Zellballen nests and RET mutations characterize adult/hereditary pheochromocytoma rather than pediatric neuroblastoma.",
-        "Incorrect: Psammoma bodies and BRAF V600E characterize papillary thyroid carcinoma.",
-        "Incorrect: Call-Exner bodies and FOXL2 mutations characterize ovarian granulosa cell tumors."
+        "Correct: pediatric neuroblastoma displays small round blue neuroblasts arranged in Homer-Wright pseudorosettes around central pink fibrillary neuropil, with MYCN oncogene amplification signaling high-risk poor prognosis.",
+        "Incorrect: polygonal chromaffin cells in Zellballen nests rimmed by S100 sustentacular cells with RET mutations characterize pheochromocytoma rather than childhood neuroblastoma.",
+        "Incorrect: laminated calcified psammoma bodies, optically clear Orphan Annie nuclei, and BRAF V600E mutations are hallmarks of papillary thyroid carcinoma, not a pediatric retroperitoneal mass.",
+        "Incorrect: Call-Exner bodies, coffee-bean grooved nuclei, and FOXL2 mutations define adult ovarian granulosa cell tumors rather than adrenal medullary neuroblastoma."
       ],
       "condition_name": "Neuroblastoma (Homer-Wright Pseudorosettes & MYCN)",
       "condition_overview": "Pediatric neural-crest small round blue cell tumor of the adrenal medulla/sympathetic chain showing Homer-Wright pseudorosettes around neuropil, elevated HVA/VMA, and adverse prognosis with MYCN amplification.",
@@ -8359,10 +8359,10 @@
       "correct_index": 0,
       "explanation": "Step 1. In secondary/tertiary adrenal insufficiency, zona glomerulosa remains functional under angiotensin II/K⁺ control, so aldosterone is preserved (preventing hyperkalemia and salt wasting) and ACTH is low (preventing hyperpigmentation). Step 2. However, hyponatremia occurs in both primary and secondary insufficiency because normal cortisol inhibits hypothalamic ADH release; without cortisol, unsuppressed ADH retains free water and dilutes serum Na⁺.",
       "choice_rationales": [
-        "Correct: Loss of cortisol removes tonic inhibition of hypothalamic ADH release, leading to impaired free-water clearance and dilutional hyponatremia despite intact aldosterone.",
-        "Incorrect: Secondary insufficiency preserves aldosterone and ENaC activity, so salt wasting and hyperkalemia are absent.",
-        "Incorrect: Aldosterone stays normal (not excessive) and promotes Na⁺ retention rather than cellular Na⁺ sequestration.",
-        "Incorrect: POMC/ACTH levels are low in secondary adrenal insufficiency, not elevated."
+        "Correct: cortisol normally suppresses hypothalamic CRH/ADH release; in secondary adrenal insufficiency, cortisol deficiency removes this brake so excess ADH impairs renal free-water clearance and causes dilutional hyponatremia despite intact aldosterone.",
+        "Incorrect: secondary adrenal insufficiency spares RAAS-regulated zona glomerulosa aldosterone and collecting-duct ENaC activity, which is why salt wasting and hyperkalemia are absent.",
+        "Incorrect: aldosterone levels remain normal (not excessive) in secondary adrenal insufficiency, and aldosterone promotes renal Na⁺ retention rather than shifting sodium into skeletal muscle.",
+        "Incorrect: pituitary ACTH and POMC-derived peptides are low (suppressed) in secondary adrenal insufficiency—explaining the absence of hyperpigmentation—and do not osmotically dilute plasma sodium."
       ],
       "condition_name": "Primary vs. Secondary Adrenal Insufficiency (Hyponatremia Mechanism)",
       "condition_overview": "Primary insufficiency (>90% cortex loss): hyperpigmentation, hyperkalemia, salt wasting, hyponatremia. Secondary/tertiary: aldosterone preserved (no hyperkalemia/pigmentation), but hyponatremia still occurs via unsuppressed ADH.",
@@ -8586,10 +8586,10 @@
       ],
       "correct_index": 1,
       "choice_rationales": [
-        "Incorrect: Graves disease causes a painless diffuse goiter with elevated diffuse RAIU.",
-        "Correct: Subacute granulomatous (De Quervain) thyroiditis follows viral illness with a tender goiter, high ESR, and low RAIU from follicle rupture.",
-        "Incorrect: Toxic multinodular goiter produces a painless irregular nodular goiter with patchy elevated RAIU.",
-        "Incorrect: An autonomous toxic adenoma causes focal high RAIU in the hot nodule without thyroid tenderness."
+        "Incorrect: Graves disease causes a painless, diffusely enlarged goiter with elevated 24-hour RAIU from stimulating TSH-receptor antibodies, not a tender post-viral gland with low uptake.",
+        "Correct: subacute granulomatous (de Quervain) thyroiditis classically follows a viral URI with a firm, painful thyroid radiating to the jaw, high ESR, transient thyrotoxicosis from follicle rupture, and low RAIU.",
+        "Incorrect: toxic multinodular goiter produces a painless, irregular nodular thyroid with patchy elevated RAIU rather than post-viral tenderness and low uptake.",
+        "Incorrect: an autonomous toxic adenoma shows focal elevated RAIU within a single painless 'hot' nodule rather than diffuse post-viral neck pain and low uptake."
       ],
       "explanation": "Subacute granulomatous thyroiditis releases preformed T₃/T₄ from inflamed follicles (low RAIU, tender gland, high ESR) before transitioning through hypothyroidism to recovery.",
       "teaching_takeaway": "Post-viral tender thyroid + high ESR + low RAIU = subacute granulomatous (De Quervain) thyroiditis.",
@@ -8751,10 +8751,10 @@
       ],
       "correct_index": 0,
       "choice_rationales": [
-        "Correct: Anti-thyroid peroxidase (TPO) and anti-thyroglobulin antibodies are the hallmark serologic markers of Hashimoto thyroiditis.",
-        "Incorrect: Stimulating TSH-receptor antibodies (TRAb) are specific for Graves disease.",
-        "Incorrect: Retro-orbital fibroblast activation and glycosaminoglycan deposition cause Graves ophthalmopathy, not Hashimoto.",
-        "Incorrect: Diffuse high RAIU occurs in Graves disease, whereas Hashimoto shows decreased uptake."
+        "Correct: anti-thyroid peroxidase (TPO, >90%) and anti-thyroglobulin antibodies are the signature serologic markers of destructive autoimmune Hashimoto thyroiditis.",
+        "Incorrect: stimulating TSH-receptor IgG autoantibodies (TRAb/TSI) define Graves disease and drive hyperthyroidism rather than Hashimoto thyroiditis.",
+        "Incorrect: retro-orbital fibroblast activation with glycosaminoglycan deposition causes Graves ophthalmopathy (proptosis) and is not a feature of Hashimoto thyroiditis.",
+        "Incorrect: diffusely elevated 24-hour RAIU reflects active hormone overproduction in Graves disease, whereas destructive Hashimoto thyroiditis shows reduced uptake."
       ],
       "explanation": "Hashimoto thyroiditis is defined by anti-TPO and anti-thyroglobulin autoantibodies (and low RAIU), whereas Graves disease features stimulating TRAb, diffuse high RAIU, and ophthalmopathy.",
       "teaching_takeaway": "Hashimoto = anti-TPO/Tg + low RAIU; Graves = stimulating TRAb + diffuse high RAIU + ophthalmopathy.",
@@ -8784,10 +8784,10 @@
       ],
       "correct_index": 3,
       "choice_rationales": [
-        "Incorrect: FGFR1 signaling mediates FGF23 phosphate wasting rather than FHH.",
-        "Incorrect: Activating PTH1R mutations cause Jansen metaphyseal chondrodysplasia, not benign hypocalciuric hypercalcemia.",
-        "Incorrect: Vitamin D receptor defects cause hereditary vitamin D-resistant rickets with hypocalcemia.",
-        "Correct: Autosomal dominant loss-of-function CaSR mutations in FHH raise the parathyroid/renal calcium set-point, causing mild hypercalcemia (<12 mg/dL) with hypocalciuria; avoid parathyroidectomy."
+        "Incorrect: fibroblast growth factor receptor 1 (FGFR1/Klotho) mediates osteocyte FGF23 renal phosphate wasting and 1α-hydroxylase suppression, not benign hypocalciuric hypercalcemia.",
+        "Incorrect: activating PTH1R mutations cause Jansen metaphyseal chondrodysplasia with severe skeletal abnormalities, not asymptomatic familial hypocalciuric hypercalcemia.",
+        "Incorrect: inactivating vitamin D nuclear receptor (VDR) mutations cause hereditary vitamin D–resistant rickets with hypocalcemia and secondary hyperparathyroidism.",
+        "Correct: autosomal dominant loss-of-function CaSR mutations in FHH raise the parathyroid and renal Ca²⁺ set-point, causing mild lifelong hypercalcemia (<12 mg/dL), inappropriately normal PTH, and hypocalciuria (Ca/Cr <0.01) requiring reassurance without surgery."
       ],
       "explanation": "FHH stems from AD loss-of-function CaSR mutations: mild hypercalcemia, normal/mild PTH, and low urine Ca (<100 mg/day or Ca/Cr <0.01). Recognize it to prevent unnecessary surgery.",
       "teaching_takeaway": "FHH = AD CaSR loss-of-function → mild ↑ Ca, normal PTH, low urine Ca (Ca/Cr < 0.01) → NO surgery.",
@@ -9048,10 +9048,10 @@
       ],
       "correct_index": 1,
       "choice_rationales": [
-        "Incorrect: MEN 2B features MTC, pheochromocytoma, mucosal neuromas, and marfanoid habitus with normal serum calcium.",
-        "Correct: Primary hyperparathyroidism (hypercalcemia, nephrolithiasis) is a hallmark of MEN 1 (3 Ps) and MEN 2A, whereas MEN 2B spares the parathyroids.",
-        "Incorrect: MEN 2B does not typically involve the parathyroid glands.",
-        "Incorrect: Neither MEN 2B nor isolated familial MTC includes parathyroid hyperplasia/adenomas."
+        "Incorrect: MEN 2B combines medullary thyroid carcinoma, pheochromocytoma, mucosal neuromas, and marfanoid habitus while classically sparing the parathyroid glands (normal serum Ca²⁺).",
+        "Correct: primary hyperparathyroidism causing hypercalcemia and recurrent calcium oxalate kidney stones occurs in both MEN 1 (~90%, multigland) and MEN 2A (~20–30%), whereas MEN 2B spares the parathyroids.",
+        "Incorrect: MEN 2B does not classically involve the parathyroid glands, so hypercalcemia and nephrolithiasis point to MEN 1 or MEN 2A instead.",
+        "Incorrect: neither MEN 2B nor isolated familial medullary thyroid carcinoma includes parathyroid hyperplasia or hypercalcemia."
       ],
       "explanation": "Parathyroid hyperplasia/adenomas causing hypercalcemia and kidney stones occur in MEN 1 and MEN 2A, distinguishing them from MEN 2B (normal calcium).",
       "teaching_takeaway": "Parathyroid hypercalcemia/stones = MEN 1 & MEN 2A; MEN 2B has normal calcium.",
@@ -9345,10 +9345,10 @@
       ],
       "correct_index": 0,
       "choice_rationales": [
-        "Correct: MEN 1 (Wermer syndrome) comprises the '3 Ps': parathyroid adenomas, pituitary adenomas, and pancreatic neuroendocrine tumors (gastrinoma, insulinoma).",
-        "Incorrect: Medullary thyroid carcinoma is a hallmark of RET-mutated MEN 2A and MEN 2B, not MEN 1.",
-        "Incorrect: Pheochromocytoma is characteristic of MEN 2A/2B, VHL, NF1, and SDHx syndromes rather than MEN 1.",
-        "Incorrect: Mucosal neuromas are specific to MEN 2B."
+        "Correct: MEN 1 (Wermer syndrome, chromosome 11q13 menin loss-of-function) comprises the '3 Ps': parathyroid hyperplasia/adenomas (~90%), pituitary adenomas (30–40%), and enteropancreatic neuroendocrine tumors (30–40%, e.g., gastrinoma/insulinoma).",
+        "Incorrect: medullary thyroid carcinoma is a defining C-cell neoplasm of RET-mutated MEN 2A and MEN 2B rather than MEN 1.",
+        "Incorrect: bilateral pheochromocytoma is characteristic of RET (MEN 2), VHL, NF1, and SDHx syndromes, whereas MEN 1 features adrenal cortical adenomas rather than medullary pheochromocytoma.",
+        "Incorrect: mucosal ganglioneuromas of the lips, tongue, and GI tract are specific to MEN 2B alongside marfanoid habitus and medullary thyroid carcinoma."
       ],
       "explanation": "MEN 1 (menin, 11q13, AD) unites parathyroid, pituitary, and pancreatic NETs (especially gastrinoma and insulinoma).",
       "teaching_takeaway": "MEN 1 (Wermer, 11q13 menin) = Parathyroid + Pituitary + Pancreatic NETs.",
@@ -9510,10 +9510,10 @@
       ],
       "correct_index": 2,
       "choice_rationales": [
-        "Incorrect: HLA-B27 is linked to seronegative spondyloarthropathies (ankylosing spondylitis, reactive arthritis).",
-        "Incorrect: HLA-A3 is associated with hereditary hemochromatosis, not type 1 diabetes.",
-        "Correct: Type 1 diabetes mellitus shows strong genetic linkage to MHC class II alleles HLA-DR4 and HLA-DR3.",
-        "Incorrect: HLA-DR5 is associated with pernicious anemia and Hashimoto thyroiditis rather than T1DM."
+        "Incorrect: HLA-B27 is an MHC class I allele strongly associated with seronegative spondyloarthropathies (ankylosing spondylitis, reactive arthritis, psoriatic arthritis) rather than type 1 diabetes.",
+        "Incorrect: HLA-A3 is historically linked to HFE hereditary hemochromatosis (iron overload) rather than autoimmune islet destruction in type 1 diabetes.",
+        "Correct: autoimmune type 1 diabetes mellitus (with GAD65/islet autoantibodies) shows strong genetic susceptibility linked to MHC class II alleles HLA-DR4 and HLA-DR3.",
+        "Incorrect: HLA-DR5 is associated with pernicious anemia and autoimmune Hashimoto thyroiditis rather than being the primary MHC class II linkage of type 1 diabetes."
       ],
       "explanation": "Remember the key endocrine HLA pairings: T1DM = HLA-DR3/DR4; hemochromatosis = HLA-A3; seronegative arthropathies = HLA-B27; MS/SLE/Goodpasture = HLA-DR2; Hashimoto/pernicious anemia = HLA-DR5.",
       "teaching_takeaway": "Type 1 diabetes mellitus = HLA-DR4 and HLA-DR3.",
@@ -9576,10 +9576,10 @@
       ],
       "correct_index": 2,
       "choice_rationales": [
-        "Incorrect: Chromosome 7 abnormalities cause Williams syndrome and cystic fibrosis.",
-        "Incorrect: Chromosome 3 deletions are associated with von Hippel-Lindau disease and renal cell carcinoma.",
-        "Correct: Prader-Willi syndrome stems from paternal chromosome 15 deletion (or maternal UPD), causing marked hyperghrelinemia, hyperphagia, and childhood obesity.",
-        "Incorrect: Chromosome 21 trisomy causes Down syndrome, not Prader-Willi hyperghrelinemic hyperphagia."
+        "Incorrect: chromosome 7 abnormalities cause Williams syndrome (7q11.23 deletion) and cystic fibrosis (CFTR), not hyperghrelinemic Prader-Willi obesity.",
+        "Incorrect: chromosome 3p deletions are associated with von Hippel-Lindau (VHL) syndrome and clear cell renal cell carcinoma rather than Prader-Willi syndrome.",
+        "Correct: Prader-Willi syndrome arises from paternal chromosome 15q11–q13 deletion (or maternal uniparental disomy), causing neonatal hypotonia, markedly elevated plasma ghrelin, insatiable hyperphagia, and childhood obesity.",
+        "Incorrect: chromosome 21 trisomy produces Down syndrome rather than paternal imprinting loss with severe hyperghrelinemic hyperphagia."
       ],
       "explanation": "Prader-Willi syndrome is caused by loss of paternal genes on chromosome 15, classically presenting with infantile hypotonia followed by hyperghrelinemia, pantry raiding, and severe obesity.",
       "teaching_takeaway": "Prader-Willi syndrome (insatiable hyperphagia + ↑ ghrelin) = paternal chromosome 15 deletion.",
@@ -9612,10 +9612,10 @@
       "correct_index": 3,
       "explanation": "Step 1. The MRIs show a large sellar macroadenoma (arrow) extending superiorly to elevate the optic chiasm (arrowhead), explaining bitemporal hemianopsia. Step 2. Most clinically non-functioning pituitary adenomas stain for gonadotrophs without causing clinical hypergonadism; anterior compression typically impairs gonadotrophs (FSH/LH) and somatotrophs (GH) earliest while TSH, ACTH, and posterior pituitary ADH (central DI) are relatively spared compared with suprasellar craniopharyngiomas.",
       "choice_rationales": [
-        "A corticotroph macroadenoma causes Cushing disease (hormone excess) rather than a clinically non-functioning sellar mass.",
-        "Craniopharyngiomas arise suprasellarly and frequently cause central DI, and this sellar lesion clearly elevates the optic chiasm.",
-        "A microadenoma is under 1 cm and cannot elevate the optic chiasm; anterior adenomas rarely cause central DI.",
-        "Non-functioning macroadenomas are usually gonadotroph adenomas that compress the chiasm, impair FSH/LH and GH earliest, and rarely cause central DI."
+        "Incorrect: a corticotroph macroadenoma causes overt ACTH-dependent Cushing disease (hormone excess) rather than a clinically non-functioning sellar mass, and posterior pituitary oxytocin loss is not its hallmark.",
+        "Incorrect: craniopharyngiomas arise suprasellarly and frequently cause central DI, whereas this intrasellar-to-suprasellar adenoma clearly elevates the optic chiasm and fits a gonadotroph macroadenoma.",
+        "Incorrect: a microadenoma is <1 cm and cannot extend superiorly to bow the optic chiasm, and anterior pituitary adenomas rarely cause central DI before anterior hormone loss.",
+        "Correct: most clinically non-functioning pituitary macroadenomas stain as gonadotroph adenomas without causing hypergonadism; mass effect elevates the optic chiasm, impairs FSH/LH and GH earliest, and rarely causes central DI."
       ],
       "citations": [
         {
@@ -9664,10 +9664,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Suppressed plasma ACTH with a unilateral adrenal mass indicates ACTH-independent Cushing syndrome from a cortisol-secreting adrenocortical adenoma. Step 2. Autonomous cortisol exerts strong negative feedback on pituitary corticotrophs, removing trophic ACTH stimulation and causing atrophy of the non-tumoral ipsilateral cortex and the entire contralateral zona fasciculata and reticularis (leaving the renin-regulated zona glomerulosa intact).",
       "choice_rationales": [
-        "Suppressed ACTH removes trophic drive to the contralateral adrenal, producing cortical atrophy of the zona fasciculata and reticularis.",
-        "Bilateral cortical hyperplasia occurs in ACTH-dependent Cushing (pituitary corticotroph adenoma or ectopic ACTH), where plasma ACTH is elevated.",
-        "Crooke hyaline change occurs in non-neoplastic anterior pituitary corticotrophs under high cortisol, not in the adrenal medulla.",
-        "Waterhouse-Friderichsen syndrome is acute bilateral adrenal hemorrhage from fulminant meningococcemia causing adrenal insufficiency."
+        "Correct: autonomous cortisol from the left adenoma suppresses pituitary ACTH (<5 pg/mL), removing trophic stimulation so the non-tumoral ipsilateral cortex and contralateral zona fasciculata and reticularis undergo atrophy.",
+        "Incorrect: diffuse bilateral cortical hyperplasia occurs in ACTH-dependent Cushing syndrome (pituitary corticotroph adenoma or ectopic ACTH tumor), where plasma ACTH is elevated rather than suppressed.",
+        "Incorrect: Crooke hyaline change (accumulation of cytokeratin filaments) occurs inside non-neoplastic anterior pituitary corticotrophs exposed to high cortisol, not inside the adrenal medulla.",
+        "Incorrect: Waterhouse-Friderichsen syndrome is acute bilateral hemorrhagic adrenal necrosis from fulminant meningococcemia causing acute primary adrenal insufficiency rather than chronic hypercortisolism."
       ],
       "citations": [
         {
@@ -9713,10 +9713,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Episodic hypertension, diaphoresis, headaches, and Zellballen nests with S100-positive sustentacular cells identify pheochromocytoma arising from adrenal medullary chromaffin cells, which derive from neural crest (whereas the adrenal cortex derives from mesoderm). Step 2. Because benign pheochromocytomas frequently show nuclear pleomorphism and atypia, malignancy cannot be reliably called from cytology alone and is definitively established by metastasis to non-chromaffin sites (such as lymph nodes, bone, or liver).",
       "choice_rationales": [
-        "Intermediate mesoderm forms the steroid-producing adrenal cortex rather than the catecholamine-producing medulla.",
-        "Adrenal medullary chromaffin cells derive from neural crest, and pheochromocytoma malignancy is proven by metastasis to non-chromaffin sites.",
-        "Pharyngeal pouch endoderm forms the parathyroids and thymus, not the adrenal medulla.",
-        "Oral ectoderm (Rathke pouch) forms the anterior pituitary, and nuclear pleomorphism is common even in benign pheochromocytomas."
+        "Incorrect: intermediate mesoderm gives rise to the steroid-producing adrenal cortex (adenomas and carcinomas), whereas Zellballen chromaffin nests arise from the neural-crest adrenal medulla.",
+        "Correct: adrenal medullary chromaffin cells derive from neural crest (forming Zellballen nests rimmed by S100-positive sustentacular cells), and because benign pheochromocytomas show atypia, malignancy is proven by metastasis to non-chromaffin sites.",
+        "Incorrect: third and fourth pharyngeal pouch endoderm forms the parathyroid glands and thymus (not the adrenal medulla), and mitotic count alone does not definitively establish malignant pheochromocytoma.",
+        "Incorrect: oral ectoderm (Rathke pouch) forms the anterior pituitary, and nuclear pleomorphism or giant chromaffin cells occur frequently even in completely benign pheochromocytomas."
       ],
       "citations": [
         {
@@ -9758,10 +9758,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Resistant hypertension with hypokalemia and metabolic alkalosis points toward mineralocorticoid excess (increased distal Na⁺ reabsorption and K⁺/H⁺ excretion). Step 2. Autonomous aldosterone secretion from an adrenal adenoma (Conn syndrome) or bilateral hyperplasia expands intravascular volume and suppresses juxtaglomerular renin release (high aldosterone, suppressed renin), whereas renovascular hypertension drives high renin with secondary high aldosterone, and pheochromocytoma elevates fractionated metanephrines.",
       "choice_rationales": [
-        "Elevated fractionated metanephrines diagnose pheochromocytoma rather than primary aldosteronism.",
-        "Elevated renin alongside elevated aldosterone indicates secondary hyperaldosteronism (such as renal artery stenosis), not primary aldosteronism.",
-        "Autonomous adrenal aldosterone secretion raises aldosterone while volume expansion suppresses plasma renin activity.",
-        "Elevated late-night salivary cortisol screens for Cushing syndrome, which typically preserves or raises serum Na⁺ rather than causing hyponatremia."
+        "Incorrect: elevated plasma or urine fractionated metanephrines diagnose catecholamine-secreting pheochromocytoma rather than hypokalemic metabolic alkalosis from primary hyperaldosteronism.",
+        "Incorrect: elevated aldosterone paired with markedly elevated plasma renin defines secondary hyperaldosteronism (such as renovascular renal artery stenosis), not autonomous adrenal aldosterone secretion.",
+        "Correct: autonomous aldosterone secretion from a Conn adenoma or bilateral hyperplasia expands volume and suppresses juxtaglomerular renin, yielding elevated plasma aldosterone with suppressed plasma renin activity.",
+        "Incorrect: elevated late-night salivary cortisol screens for Cushing syndrome, which typically maintains normal or slightly elevated serum Na⁺ rather than hyponatremia."
       ],
       "citations": [
         {
@@ -9803,10 +9803,10 @@
       "correct_index": 3,
       "explanation": "Step 1. A calcified cystic suprasellar mass in a child with bitemporal hemianopsia, growth failure, and central diabetes insipidus is classic for craniopharyngioma (derived from Rathke pouch remnants). Step 2. As emphasized in E5 and E34, hypothalamic-posterior pituitary ADH axons are remarkably resistant to pressure from intrasellar anterior pituitary adenomas (which lose GH and FSH/LH earliest and rarely cause central DI), whereas suprasellar tumors like craniopharyngioma commonly injure the stalk/hypothalamus and produce central DI.",
       "choice_rationales": [
-        "Non-functioning gonadotroph macroadenomas commonly extend superiorly to elevate the optic chiasm and cause bitemporal hemianopsia.",
-        "Anterior pituitary adenomas lose GH and gonadotropins earliest while sparing TSH, ACTH, and posterior pituitary ADH longest.",
-        "Craniopharyngiomas cause central DI by damaging hypothalamic-neurohypophyseal ADH neurons, not via prolactin antagonism of renal V₂ receptors.",
-        "Non-functioning anterior adenomas very rarely cause central DI even with stalk compression, whereas suprasellar craniopharyngiomas frequently do."
+        "Incorrect: non-functioning gonadotroph macroadenomas frequently grow superiorly out of the sella to elevate the optic chiasm and produce classic bitemporal hemianopsia.",
+        "Incorrect: anterior pituitary adenomas typically lose GH and gonadotropins (FSH/LH) earliest while holding onto TSH, ACTH, and posterior pituitary ADH longest.",
+        "Incorrect: craniopharyngiomas cause central diabetes insipidus by directly compressing or injuring hypothalamic-neurohypophyseal ADH neurons, not via prolactin blockade of renal V₂ aquaporin-2.",
+        "Correct: hypothalamic-posterior pituitary ADH axons are remarkably resistant to pressure from intrasellar anterior pituitary adenomas (making central DI rare), whereas suprasellar craniopharyngiomas commonly damage the stalk/hypothalamus to cause central DI."
       ],
       "citations": [
         {

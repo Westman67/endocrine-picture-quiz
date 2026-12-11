@@ -543,10 +543,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Mediator X is hepatic IGF-1, which carries GH's growth effects, while lipolysis and the diabetogenic effect are IGF-1 independent. Step 2. Pegvisomant occupies the GH receptor without signaling, so hepatic IGF-1 falls in acromegaly that has not responded to somatostatin analogs. Step 3. Mecasermin works the other way, supplying IGF-1 when the GH receptor is defective.",
       "choice_rationales": [
-        "Incorrect: mecasermin is IGF-1 itself, so it raises IGF-1 activity. It treats GH resistance, not acromegaly.",
-        "Correct: pegvisomant binds the peripheral GH receptor without activating it, so the liver stops making excess IGF-1 even though GH is still being secreted.",
-        "Incorrect: somatropin is GH and would stimulate the receptor, raising IGF-1 further.",
-        "Incorrect: cabergoline acts at pituitary D₂ receptors and can reduce secretion from some tumors. It does not antagonize peripheral GH receptors."
+        "Incorrect: mecasermin is recombinant human IGF-1 itself, so it increases IGF-1 signaling to treat Laron-type GH receptor resistance rather than suppressing excess IGF-1 in acromegaly.",
+        "Correct: pegvisomant is a engineered GH analog that binds peripheral GH receptors without inducing dimerization/signaling, blocking hepatic IGF-1 production even while pituitary GH remains elevated.",
+        "Incorrect: somatropin is recombinant human growth hormone used for GH deficiency; administering it in acromegaly would activate GH receptors and raise IGF-1 even higher.",
+        "Incorrect: cabergoline activates pituitary lactotroph/somatotroph D₂ receptors to modestly reduce hormone secretion in selected tumors, but it does not antagonize peripheral GH receptors."
       ],
       "visual_clues": [
         "Direct green arrow from Growth Hormone to Fat (lipolysis) and Liver (gluconeogenesis)",
@@ -600,10 +600,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Prolactin has high basal secretion that is tonically inhibited by hypothalamic dopamine acting on lactotrope D₂ receptors. Step 2. Haloperidol (a high-affinity D₂ antagonist) removes tonic dopamine inhibition, directly triggering hyperprolactinemia—which secondarily suppresses GnRH, LH, and FSH to cause amenorrhea and infertility.",
       "choice_rationales": [
-        "Correct: haloperidol blocks lactotroph D₂ receptors and removes the dopamine brake. Prolactin rises, and the high prolactin then suppresses GnRH, LH and FSH, which stops ovulation.",
-        "Incorrect: haloperidol does not block GnRH receptors. LH and FSH fall as a consequence of hyperprolactinemia.",
-        "Incorrect: the drug acts at D₂ receptors. It does not cause amenorrhea by lowering TSH.",
-        "Incorrect: haloperidol has no somatostatin agonist action, and ACTH suppression would not be the initiating step here."
+        "Correct: haloperidol blocks anterior pituitary lactotroph D₂ receptors, removing tonic hypothalamic dopamine inhibition so prolactin climbs and suppresses hypothalamic Kiss1/GnRH pulsatility, lowering LH and FSH to cause amenorrhea.",
+        "Incorrect: haloperidol has no direct antagonist activity at pituitary GnRH receptors; the drop in LH and FSH is an indirect downstream consequence of drug-induced hyperprolactinemia.",
+        "Incorrect: haloperidol acts via dopamine D₂ blockade rather than stimulating hypothalamic TRH or suppressing TSH; moreover, TRH stimulation would raise rather than lower TSH.",
+        "Incorrect: haloperidol is not a somatostatin receptor agonist, and suppressing pituitary ACTH/cortisol is not the initiating endocrine mechanism behind antipsychotic-induced amenorrhea."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -918,10 +918,10 @@
       "correct_index": 1,
       "explanation": "Step 1. When transsphenoidal surgery is not curative for acromegaly, first-line medical therapy uses long-acting somatostatin analogs (octreotide, lanreotide). Step 2. Octreotide mimics endogenous hypothalamic somatostatin, binding somatotroph SSTRs to inhibit GH secretion and lower hepatic IGF-1 levels (distinct from pegvisomant, which blocks peripheral GH receptors).",
       "choice_rationales": [
-        "Incorrect: a D₂ agonist can lower GH in some tumors, especially those that also make prolactin, but that is not how octreotide works.",
-        "Correct: octreotide activates somatostatin receptors on the remaining somatotroph tumor cells, inhibiting GH secretion, so hepatic IGF-1 falls.",
-        "Incorrect: peripheral GH receptor blockade describes pegvisomant. It lowers IGF-1 without reducing GH secretion.",
-        "Incorrect: stimulating GHRH receptors would increase GH release and worsen acromegaly."
+        "Incorrect: dopamine D₂ agonists such as cabergoline can modestly reduce GH in some adenomas (especially co-secreting GH/PRL tumors), but octreotide acts via somatostatin receptors rather than D₂ receptors.",
+        "Correct: octreotide is a long-acting somatostatin analog that binds inhibitory Gi-coupled somatostatin receptors on residual somatotroph adenoma cells, suppressing GH release and lowering hepatic IGF-1.",
+        "Incorrect: peripheral GH receptor blockade without lowering pituitary GH secretion is the mechanism of pegvisomant, not the somatostatin analog octreotide.",
+        "Incorrect: activating GHRH receptors (as with tesamorelin) stimulates anterior pituitary somatotrophs to release more GH, which would worsen acromegaly."
       ],
       "condition_name": "Octreotide in Acromegaly",
       "condition_overview": "Somatostatin analogs (octreotide, lanreotide) inhibit somatotroph GH secretion and serve as mainstay medical therapy when surgery does not cure acromegaly.",
@@ -1303,10 +1303,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Nuclear thyroid hormone receptors exist as two isoforms encoded on separate chromosomes: TRα (concentrated in heart, muscle, bone, and CNS, driving heart rate, contractility, thermogenesis, and bone growth) and TRβ (concentrated in liver, kidney, brain, and pituitary, driving lipid/cholesterol metabolism and pituitary negative feedback). Step 2. By selectively activating hepatic TRβ, resmetirom improves fatty liver inflammation and fibrosis in MASH while avoiding TRα-mediated tachycardia and arrhythmias.",
       "choice_rationales": [
-        "Correct: resmetirom activates TRβ, which governs hepatic lipid and cholesterol metabolism, so it helps the fatty liver. Heart rate and contractility depend mainly on TRα, which it largely spares.",
-        "Incorrect: TRβ is concentrated in liver, kidney, brain and pituitary. Muscle is a TRα tissue, so this would not explain the cardiac safety.",
-        "Incorrect: resmetirom is a thyroid receptor agonist, not a β₁ blocker. It avoids cardiac effects by receptor selectivity.",
-        "Incorrect: it works by activating hepatic TRβ, not by blocking D₁ conversion of T₄ to T₃."
+        "Correct: resmetirom selectively activates hepatic TRβ receptors to promote lipid oxidation and lower LDL/liver fat in MASH, while sparing cardiac TRα receptors that mediate thyrotoxic tachycardia and arrhythmias.",
+        "Incorrect: TRβ receptors are concentrated in liver, kidney, brain, and pituitary (not restricted to fat/muscle), whereas skeletal and cardiac muscle predominantly express TRα.",
+        "Incorrect: resmetirom is a selective nuclear thyroid hormone receptor-β agonist rather than a cardiac β₁-adrenergic blocker; its cardiac safety comes from TRβ vs. TRα isoform selectivity.",
+        "Incorrect: resmetirom directly agonizes hepatic TRβ receptors to improve steatohepatitis rather than inhibiting peripheral D₁ deiodination of T₄ into T₃."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -1360,10 +1360,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Aluminum-containing antacids impair gastrointestinal absorption of oral levothyroxine (which should be taken on an empty stomach), while drugs like carbamazepine accelerate hepatic T₄ metabolism. Step 2. Unlike euthyroid individuals whose HPT axis compensates for perturbations, patients dependent on exogenous T₄ cannot adjust endogenous secretion, making them prone to hypothyroidism or hyperthyroidism from drug interactions.",
       "choice_rationales": [
-        "Correct: the antacid reduces gut absorption of T₄. Because her blood level comes from the dose, her axis cannot make more to compensate, so TSH rises. Taking levothyroxine on an empty stomach, apart from the antacid, restores absorption.",
-        "Incorrect: the interaction happens in the gut. An antacid stimulating peroxidase would raise hormone, not TSH.",
-        "Incorrect: reverse T₃ is made by deiodination in tissues, not by antacids in the stomach.",
-        "Incorrect: the aluminum antacid binds in the gut. It does not remove T₃ from its nuclear receptor."
+        "Correct: aluminum antacids bind oral levothyroxine in the GI lumen and reduce absorption; because hypothyroid patients rely solely on exogenous T₄ without endogenous HPT reserve, free T₄ dips and TSH rises until dosing is separated.",
+        "Incorrect: aluminum antacids interfere with intestinal T₄ absorption rather than stimulating follicular thyroid peroxidase, and peroxidase stimulation would raise thyroid hormone and suppress TSH.",
+        "Incorrect: reverse T₃ is generated enzymatically by peripheral D₃ deiodinase in target tissues, not by chemical conversion of oral levothyroxine by antacids in the stomach.",
+        "Incorrect: aluminum salts act locally within the GI tract to impair drug absorption; they do not enter cell nuclei or displace T₃ from nuclear TR–RXR heterodimers."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -1603,10 +1603,10 @@
       "correct_index": 0,
       "explanation": "Step 1. High-dose iodide blocks organification and thyroglobulin proteolysis, so hormone release falls within days. Step 2. Given before a thioamide, it can enlarge intrathyroidal iodine and hormone stores and delay the thioamide's effect. Step 3. Blocking peroxidase first, then giving iodide at least 1 hour later, lowers release without feeding new synthesis.",
       "choice_rationales": [
-        "Correct: the thioamide first blocks peroxidase, so the iodide load cannot be built into new hormone. Iodide can then do its job of blocking release without enlarging the stores.",
-        "Incorrect: iodide does not destroy the symporter. Its inhibitory effect is temporary, with escape after weeks.",
-        "Incorrect: iodide does not stop the thioamide being absorbed. The order matters because of hormone synthesis inside the gland.",
-        "Incorrect: iodide is not an enzyme inducer that degrades PTU."
+        "Correct: administering the thioamide (PTU) at least 1 hour first blocks thyroid peroxidase so the large iodide load cannot be organified into new hormone; high-dose iodide then safely blocks colloid proteolysis and hormone release.",
+        "Incorrect: high-dose iodide does not permanently destroy the basolateral sodium–iodide symporter (NIS); its acute inhibitory effect (Wolff-Chaikoff) is transient with escape after ~1–2 weeks.",
+        "Incorrect: potassium iodide does not block GI absorption of oral thioamides; the 1-hour sequence prevents intrathyroidal organification of incoming iodide into new T₄ and T₃.",
+        "Incorrect: potassium iodide is an inorganic thyroid-release blocker rather than a hepatic CYP enzyme inducer and does not accelerate metabolic degradation of PTU."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -1716,10 +1716,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Excess thyroid hormone upregulates β-adrenergic receptors, driving tachycardia, palpitations, and tremor; β-blockers (especially propranolol) rapidly relieve these symptoms and also inhibit peripheral D₁ conversion of T₄ to T₃. Step 2. Why nonselective β-blockers are contraindicated in asthma/COPD: blocking airway β₂-adrenergic receptors removes bronchodilation and can precipitate severe bronchospasm. Step 3. In asthmatic hyperthyroid patients, a non-dihydropyridine calcium channel blocker (diltiazem or verapamil) slows SA/AV nodal conduction to control heart rate without blocking airway β₂ receptors.",
       "choice_rationales": [
-        "Incorrect: propranolol would slow the heart, but it also blocks airway β₂ receptors and can provoke bronchospasm in asthma.",
-        "Correct: diltiazem or verapamil slows AV nodal conduction by blocking Ca²⁺ channels, controlling heart rate without touching airway β₂ receptors. It treats the symptom and not the hormone excess.",
-        "Incorrect: levothyroxine adds thyroid hormone and would speed the heart further.",
-        "Incorrect: liothyronine is active T₃ and would intensify the thyrotoxic tachycardia."
+        "Incorrect: nonselective propranolol effectively slows thyrotoxic tachycardia, but blocking bronchial smooth-muscle β₂ receptors can trigger severe bronchospasm in a patient with moderate persistent asthma.",
+        "Correct: non-dihydropyridine calcium channel blockers (diltiazem or verapamil) slow AV nodal conduction by blocking L-type Ca²⁺ channels, controlling heart rate rapidly without risking β₂-mediated bronchospasm.",
+        "Incorrect: oral levothyroxine adds exogenous T₄ to treat hypothyroidism and would further intensify sympathetic sensitivity and thyrotoxic tachycardia.",
+        "Incorrect: intravenous liothyronine supplies directly active T₃ (used in myxedema coma) and would dangerously worsen heart rate and arrhythmia risk in Graves hyperthyroidism."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -1956,10 +1956,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Oxytocin acts on uterine smooth muscle and lactating mammary myoepithelium; intravenous infusions are titrated to induce/facilitate labor, treat incomplete abortion, or control postpartum hemorrhage, while intranasal spray facilitates lactation. Step 2. Excessive oxytocin dosing can cause severe uterine overstimulation leading to uterine rupture, cervical laceration with hemorrhage, neonatal trauma, and elevated blood pressure.",
       "choice_rationales": [
-        "Correct: oxytocin contracts uterine smooth muscle, so excess dosing produces overly strong contractions that can rupture the uterus or lacerate the cervix, injure the baby and raise blood pressure. This is why the infusion is titrated.",
-        "Incorrect: severe hyponatremia from V₂ activation is the characteristic danger of vasopressin and desmopressin listed in the lecture.",
-        "Incorrect: ovarian hyperstimulation comes from gonadotropins driving many follicles, not from uterine stimulation.",
-        "Incorrect: agranulocytosis is the serious toxicity of thioamides."
+        "Correct: excessive oxytocin overstimulates uterine myometrial Gq-coupled receptors, causing hypertonic contractions that risk uterine rupture, cervical laceration, hemorrhage, fetal distress, and maternal hypertension.",
+        "Incorrect: severe water-intoxication hyponatremia via collecting-duct V₂ hyperactivation is the signature toxicity of vasopressin and desmopressin (DDAVP), though high-dose oxytocin has only minimal weak V₂ cross-reactivity.",
+        "Incorrect: ovarian hyperstimulation syndrome (OHSS) with capillary-leak ascites results from exogenous gonadotropins (FSH/LH/hCG) recruiting excessive ovarian follicles, not from oxytocin.",
+        "Incorrect: agranulocytosis presenting with sudden fever and sore throat is the classic idiosyncratic hematologic toxicity of antithyroid thioamides (methimazole and PTU), not oxytocin."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -2201,10 +2201,10 @@
       "correct_index": 0,
       "explanation": "Step 1. T₃ (liothyronine) is the active nuclear-receptor ligand (T₄ has ~10% of T₃'s receptor potency) and has a larger volume of distribution (40 L vs. 10 L for T₄). Step 2. Because T₄ is > 99.96% bound to plasma proteins (chiefly TBG), levothyroxine serves as a large, stable circulating depot that peripheral D₁ and D₂ deiodinases gradually convert into active T₃, making it preferred over liothyronine or liotrix.",
       "choice_rationales": [
-        "Correct: T₄ is highly protein bound and acts as a reservoir that tissues convert to T₃ as needed, giving steadier replacement than giving active T₃ directly.",
-        "Incorrect: T₃ is the more potent form. T₄ has only about a tenth of its receptor activity.",
-        "Incorrect: T₄ has the smaller volume of distribution (about 10 L) and T₃ the larger (about 40 L).",
-        "Incorrect: more than 99.9% of T₄ is protein bound, which is exactly why it works as a depot."
+        "Correct: levothyroxine (T₄) is >99.9% protein bound with a ~7-day half-life, forming a steady circulating reservoir that peripheral D₁/D₂ deiodinases convert smoothly to active T₃ as tissues need it.",
+        "Incorrect: active T₃ (liothyronine) is roughly tenfold more potent at nuclear thyroid receptors than T₄, which has only ~10% of T₃'s intrinsic receptor affinity.",
+        "Incorrect: T₄ is tightly bound in plasma and has a smaller volume of distribution (~10 L), whereas T₃ has a much larger volume of distribution (~40 L) and shorter half-life causing wider serum peaks.",
+        "Incorrect: over 99.9% of circulating T₄ is bound to carrier proteins (mainly TBG), leaving <0.1% free—which is precisely why T₄ provides a long-lived, stable depot."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -2319,10 +2319,10 @@
       "correct_index": 0,
       "explanation": "Step 1. T₃ is much more potent than T₄ and is produced largely by deiodination of T₄ in tissues. Step 2. Iodinated contrast agents such as ipodate inhibit that deiodination, so T₃ falls. This use has been off-label. Step 3. In severe hyperthyroidism, fever is managed with acetaminophen and cooling measures.",
       "choice_rationales": [
-        "Correct: ipodate inhibits the deiodinase step that turns T₄ into the more potent T₃, so active hormone falls even while T₄ is still circulating.",
-        "Incorrect: that is the action of β-blockers, which blunt cardiac symptoms without changing conversion.",
-        "Incorrect: β-particle destruction is radioactive iodine. Ipodate is an iodinated contrast agent used for its effect on deiodination.",
-        "Incorrect: IGF-1 receptor blockade is teprotumumab, used for eye disease."
+        "Correct: iodinated radiocontrast agents such as ipodate potently inhibit peripheral 5'-deiodinase conversion of T₄ into the ~10-fold more active T₃, rapidly lowering active thyroid hormone signaling in severe thyrotoxicosis.",
+        "Incorrect: direct antagonism of cardiac β₁-adrenergic receptors is the mechanism of β-blockers (such as propranolol or esmolol), not iodinated radiocontrast agents.",
+        "Incorrect: ablating thyroid follicular cells via short-range β-particle radiation is the mechanism of radioactive iodine (¹³¹I), whereas ipodate is a non-radioactive iodinated contrast agent.",
+        "Incorrect: blocking orbital fibroblast IGF-1 receptors to treat Graves orbitopathy is the mechanism of the monoclonal antibody teprotumumab, not ipodate."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -2556,10 +2556,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Bisphosphonates are structural analogs of pyrophosphate (a component of hydroxyapatite). First-generation etidronate inhibits bone mineralization and can produce osteomalacia. Step 2. Second-generation nitrogen-containing bisphosphonates (alendronate, risedronate, tiludronate, ibandronate, zoledronate) inhibit osteoclast FPPS without causing osteomalacia and are first-line for osteoporosis and preventing glucocorticoid-induced bone loss.",
       "choice_rationales": [
-        "Correct: etidronate impairs mineralization, so it can leave soft bone (osteomalacia). Nitrogen bisphosphonates suppress osteoclasts through FPPS without that mineralization defect.",
-        "Incorrect: etidronate does not act by raising sclerostin. Its problem is impaired mineralization.",
-        "Incorrect: nitrogen bisphosphonates are excreted unchanged by the kidney, so hepatic clearance is not their advantage.",
-        "Incorrect: PTH receptor activation is teriparatide. Bisphosphonates reduce resorption."
+        "Correct: non-nitrogen etidronate inhibits bone mineralization at therapeutic doses and can cause osteomalacia, whereas nitrogen-containing bisphosphonates (alendronate, risedronate) selectively block osteoclast FPPS without impairing mineralization.",
+        "Incorrect: etidronate does not stimulate osteocyte sclerostin or cause hypercalcemia; its clinical obsolescence stems from impaired hydroxyapatite mineralization (osteomalacia).",
+        "Incorrect: nitrogen-containing bisphosphonates are excreted unchanged by the kidneys (requiring caution/avoidance in severe CKD), so hepatic clearance is not their advantage over etidronate.",
+        "Incorrect: activating osteoblast PTH-1 receptors to stimulate bone formation is the anabolic mechanism of teriparatide and abaloparatide, whereas bisphosphonates are antiresorptive."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -2847,10 +2847,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Calcitonin is a peptide hormone that binds directly to osteoclast receptors to inhibit bone resorption; synthetic salmon calcitonin is preferred clinically because it has a longer plasma half-life and can be given intranasally or parenterally. Step 2. Although rarely used now because it is much less effective than bisphosphonates or denosumab, it is very safe with few adverse effects and provides useful analgesic effects on bone pain (osteoporosis, hypercalcemia, and Paget disease).",
       "choice_rationales": [
-        "Correct: calcitonin acts on osteoclast receptors to slow resorption. The salmon form lasts longer, is very safe and eases bone pain, which can help her despite weaker fracture protection.",
-        "Incorrect: calcitonin is much weaker than other therapies and does not produce large gains in bone mass.",
-        "Incorrect: sclerostin blockade is romosozumab. Calcitonin acts on osteoclast receptors.",
-        "Incorrect: calcitonin increases renal Ca²⁺ and phosphate excretion. It does not eliminate phosphate excretion."
+        "Correct: synthetic salmon calcitonin binds osteoclast receptors to modestly curb resorption, has a longer half-life than human calcitonin, carries an excellent safety profile, and provides central analgesic relief for acute vertebral fracture pain.",
+        "Incorrect: calcitonin has markedly weaker antifracture efficacy than bisphosphonates or denosumab (minimal hip-fracture reduction) and never yields a 40% increase in bone mass.",
+        "Incorrect: neutralizing osteocyte sclerostin to activate Wnt/β-catenin bone formation is the mechanism of the monoclonal antibody romosozumab, not calcitonin.",
+        "Incorrect: calcitonin increases renal excretion of both Ca²⁺ and phosphate rather than eliminating phosphaturia, and its clinical utility here is bone-pain analgesia and safety."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -2911,10 +2911,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Intermittent low-dose daily subcutaneous teriparatide (synthetic PTH 1–34) or abaloparatide inhibits osteocyte sclerostin and stimulates bone formation, yielding large gains in bone mass and reducing both spine and hip fractures (may cause hypercalcemia). Step 2. Use is limited to 2 years because of osteosarcoma induction in rats, after which patients are switched to an antiresorptive drug (e.g., bisphosphonate or denosumab) to preserve the newly gained bone mass.",
       "choice_rationales": [
-        "Correct: intermittent PTH-type dosing builds bone, but osteosarcomas in rats limit use to 2 years. An antiresorptive then slows the resorption that would otherwise remove the new bone.",
-        "Incorrect: ONJ is associated with antiresorptive drugs, not the reason for the PTH time limit.",
-        "Incorrect: the known concern is hypercalcemia and rat osteosarcoma, not neutralizing antibodies causing hypocalcemia.",
-        "Incorrect: osteomalacia from impaired mineralization is the etidronate problem."
+        "Correct: intermittent PTH-1 receptor agonists build trabecular/cortical bone, but dose-dependent rat osteosarcoma limits lifetime use to 2 years, after which an antiresorptive is required to lock in gained bone density.",
+        "Incorrect: osteonecrosis of the jaw (ONJ) is a rare complication of potent antiresorptives (bisphosphonates and denosumab), not the reason intermittent PTH therapy is capped at 24 months.",
+        "Incorrect: teriparatide and abaloparatide can cause mild transient hypercalcemia (not antibody-mediated hypocalcemia), and the 2-year cap reflects preclinical osteosarcoma risk.",
+        "Incorrect: impaired bone mineralization causing osteomalacia is the historical toxicity of first-generation etidronate, not intermittent PTH analogs."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -3039,10 +3039,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Paget disease (typically > 60 years) features focal excessive bone resorption followed by exuberant, disorganized non-lamellar bone formation, causing pain, deformities, fractures, osteoarthritis, and markedly elevated plasma alkaline phosphatase. Step 2. Select bisphosphonates (zoledronic acid, risedronate, alendronate) reduce pain, excessive remodeling, and alkaline phosphatase—often yielding years of remission after a single IV dose of zoledronic acid or 60 days of oral risedronate (denosumab is not used; s.c. calcitonin is a less effective fallback for pain).",
       "choice_rationales": [
-        "Correct: bisphosphonates settle into actively remodeling bone and disable the overactive osteoclasts, so the coupled disorganized formation and alkaline phosphatase fall. The effect can last years after a short course.",
-        "Incorrect: denosumab is an antiresorptive, but the lecture states it is not used for Paget disease.",
-        "Incorrect: teriparatide stimulates bone turnover, which is already excessive.",
-        "Incorrect: estrogen and progestin are not Paget disease treatment and would not give the same targeted, lasting suppression."
+        "Correct: potent nitrogen bisphosphonates (zoledronic acid or oral risedronate) bind hydroxyapatite in hyperactive remodeling sites and disable overactive osteoclasts via FPPS inhibition, normalizing alkaline phosphatase and inducing years-long remission.",
+        "Incorrect: although denosumab is a potent RANKL-blocking antiresorptive for osteoporosis, the pharmacology lecture specifically notes that bisphosphonates—not denosumab—are the standard remission-inducing therapy for Paget disease.",
+        "Incorrect: teriparatide stimulates bone remodeling and turnover, which is already pathologically excessive in Paget disease and is strictly contraindicated in Paget disease (osteosarcoma risk).",
+        "Incorrect: oral estrogen plus progestin is not a treatment for Paget disease and cannot achieve the targeted, durable osteoclast suppression and biochemical remission provided by bisphosphonates."
       ],
       "visual_clues": [],
       "visual_target": "Text-only conceptual reasoning item",
@@ -3340,10 +3340,10 @@
       "correct_index": 1,
       "explanation": "Step 1. The habitus is Albright hereditary osteodystrophy. Step 2. Low calcium with high PTH indicates PTH resistance. Step 3. PTH normally drives calcitriol production, so give calcitriol with calcium to restore absorption.",
       "choice_rationales": [
-        "Incorrect: cholecalciferol still needs renal activation, which depends on the PTH signal he cannot respond to.",
-        "Correct. Calcitriol is already the active form, so it raises gut calcium absorption without needing PTH to activate it in the kidney.",
-        "Incorrect: denosumab binds RANKL to block osteoclasts, which would lower calcium further.",
-        "Incorrect: zoledronic acid blocks farnesyl pyrophosphate synthase in osteoclasts and would lower calcium."
+        "Incorrect: cholecalciferol (vitamin D₃) must undergo PTH-dependent renal 1α-hydroxylation to become active; because pseudohypoparathyroidism features renal PTH resistance, small-dose vitamin D₃ fails to normalize Ca²⁺.",
+        "Correct: calcitriol (1,25(OH)₂D) bypasses the PTH-resistant renal 1α-hydroxylase step directly, boosting intestinal Ca²⁺ absorption alongside oral calcium supplements to correct hypocalcemia and lower PTH.",
+        "Incorrect: denosumab blocks RANKL-mediated osteoclast bone resorption, which reduces skeletal Ca²⁺ mobilization and would dangerously worsen this child's hypocalcemia.",
+        "Incorrect: zoledronic acid inhibits osteoclast farnesyl pyrophosphate synthase to suppress bone resorption, risking severe refractory hypocalcemia in a patient who is already hypocalcemic."
       ],
       "citations": [
         {
@@ -3464,10 +3464,10 @@
       "correct_index": 2,
       "explanation": "Step 1. An antibody limited to 12 months is romosozumab. Step 2. Sclerostin normally restrains Wnt signaling in bone, so blocking it raises bone formation.",
       "choice_rationales": [
-        "Incorrect: neutralizing RANKL is denosumab, which lowers resorption and is not given this 12 month limit.",
-        "Incorrect: PTH-1 receptor activation describes teriparatide and abaloparatide, which are not antibodies.",
-        "Correct. Romosozumab removes sclerostin, so Wnt and beta-catenin signaling increases osteoblast activity.",
-        "Incorrect: farnesyl pyrophosphate synthase inhibition is how bisphosphonates cause osteoclast apoptosis."
+        "Incorrect: neutralizing RANKL to inhibit osteoclast differentiation and survival is the purely antiresorptive mechanism of denosumab (dosed every 6 months without a 12-month cap).",
+        "Incorrect: activating the PTH-1 receptor on osteoblasts is the anabolic mechanism of peptide analogs teriparatide and abaloparatide (limited to 24 months), not a monoclonal antibody.",
+        "Correct: romosozumab is a monoclonal antibody that neutralizes osteocyte-derived sclerostin, disinhibiting Wnt/β-catenin signaling to boost bone formation and curb resorption (limited to 12 months due to CV warning).",
+        "Incorrect: inhibiting farnesyl pyrophosphate synthase (FPPS) to trigger osteoclast apoptosis is the mechanism of nitrogen-containing bisphosphonates, not romosozumab."
       ],
       "citations": [
         {
@@ -3777,10 +3777,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Amiodarone is a heavily iodinated antiarrhythmic that inhibits peripheral 5'-deiodinase conversion of T₄ to active T₃ (raising serum T₄ and lowering T₃). Step 2. Depending on baseline thyroid status and gland response to its large iodine load or direct follicular injury, amiodarone can precipitate either hypothyroidism or hyperthyroidism.",
       "choice_rationales": [
-        "Correct: Amiodarone inhibits peripheral T₄-to-T₃ deiodination and delivers a massive iodine load that can trigger either hypothyroidism or hyperthyroidism.",
-        "Incorrect: Follicular ablation via β-particle emission is the mechanism of radioactive iodine (¹³¹I), not amiodarone.",
-        "Incorrect: Selective TRβ agonism is the mechanism of resmetirom (for MASH), not amiodarone.",
-        "Incorrect: Amiodarone does not act as a competitive pituitary TSH receptor antagonist."
+        "Correct: amiodarone blocks peripheral T₄-to-T₃ deiodination (raising T₄ and lowering T₃) and carries a massive iodine load plus direct follicular toxicity, enabling it to cause either hypothyroidism or hyperthyroidism.",
+        "Incorrect: destroying thyroid follicular epithelium via short-range β-particle radiation is the mechanism of radioactive iodine (¹³¹I), not the antiarrhythmic drug amiodarone.",
+        "Incorrect: selective hepatic TRβ receptor agonism for MASH describes resmetirom, whereas amiodarone disrupts thyroid function via iodine excess, deiodinase inhibition, and direct thyroiditis.",
+        "Incorrect: amiodarone does not competitively antagonize pituitary TSH receptors; its pituitary effects involve impaired intrapituitary D₂ conversion of T₄ to T₃."
       ],
       "condition_name": "Amiodarone Effects on Thyroid Function",
       "condition_overview": "Amiodarone inhibits peripheral 5'-deiodinase (T₄ → T₃) and carries a high iodine content that can induce either hypothyroidism or hyperthyroidism.",
@@ -3896,10 +3896,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Most circulating T₄ is bound to TBG, so drugs that alter TBG concentration or displace T₄ change total hormone levels and—in patients on fixed exogenous T₄—can alter free T₄ availability. Step 2. Estrogens increase hepatic TBG synthesis (raising levothyroxine requirements in hypothyroid patients), whereas androgens, glucocorticoids, furosemide, and salicylates decrease TBG levels or displace T₄ from binding sites.",
       "choice_rationales": [
-        "Correct: Estrogens raise TBG binding (requiring more exogenous T₄ to keep free T₄ normal), whereas androgens, furosemide, and salicylates decrease TBG binding or displace T₄.",
-        "Incorrect: This reverses the direction of TBG modulation; estrogens raise TBG whereas androgens, furosemide, and salicylates reduce TBG binding.",
-        "Incorrect: Neither estrogens nor furosemide/salicylates inhibit thyroid peroxidase.",
-        "Incorrect: These interactions occur at plasma TBG binding sites rather than through CYP3A4 inhibition."
+        "Correct: oral estrogens increase hepatic TBG synthesis and sialylation (raising total T₄ and requiring higher levothyroxine doses in hypothyroid patients), whereas androgens lower TBG and high-dose salicylates/furosemide displace T₄ from TBG.",
+        "Incorrect: this inverts the pharmacology—estrogens elevate TBG binding capacity, whereas androgens decrease TBG synthesis and salicylates/furosemide compete for T₄ binding sites.",
+        "Incorrect: neither estrogens nor furosemide/salicylates inhibit thyroid peroxidase or block intrathyroidal hormone synthesis (that is the action of methimazole and PTU).",
+        "Incorrect: these agents alter plasma carrier-protein binding (TBG) rather than inhibiting hepatic CYP3A4; CYP inducers like carbamazepine, phenytoin, and rifampin accelerate T₄ clearance instead."
       ],
       "condition_name": "TBG Drug Interactions (Estrogens, Androgens, Furosemide, Salicylates)",
       "condition_overview": "Estrogens increase TBG (increasing levothyroxine dose needs in hypothyroid patients); androgens, glucocorticoids, furosemide, and salicylates decrease TBG levels or displace T₄ from TBG.",
@@ -4823,10 +4823,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Cortisol circulates predominantly bound to corticosteroid-binding globulin (CBG) and albumin, with a plasma half-life of 60–90 minutes before hepatic conjugation and urinary excretion. Step 2. Oral estrogens increase hepatic CBG production, elevating measured total serum cortisol while leaving biologically active free cortisol (reflected by salivary cortisol) normal.",
       "choice_rationales": [
-        "Correct: Estrogens raise hepatic CBG levels, increasing bound/total serum cortisol while free active cortisol stays normal.",
-        "Incorrect: 11β-HSD2 inhibition (e.g., licorice) activates renal mineralocorticoid receptors rather than raising total serum cortisol via binding proteins.",
-        "Incorrect: Oral contraceptives do not extend cortisol's 60–90 minute half-life to 7 days.",
-        "Incorrect: Oral estrogens alter hepatic CBG synthesis rather than causing autonomous adrenal StAR-driven Cushing syndrome."
+        "Correct: oral estrogens stimulate hepatic synthesis of corticosteroid-binding globulin (CBG), elevating total bound serum cortisol while the intact HPA axis keeps biologically active free cortisol (late-night salivary) completely normal.",
+        "Incorrect: inhibiting renal 11β-HSD2 (as with licorice) lets cortisol activate mineralocorticoid receptors to cause hypertension and hypokalemia, rather than raising bound total cortisol via CBG.",
+        "Incorrect: progestins do not block hepatic steroid conjugation or extend cortisol's normal 60–90 minute plasma half-life to 7 days.",
+        "Incorrect: oral estrogens elevate carrier protein (CBG) levels without stimulating adrenal StAR protein or causing autonomous Cushing syndrome, which is excluded by her normal free salivary cortisol."
       ],
       "condition_name": "Cortisol Protein Binding (CBG vs. Albumin) & Half-Life",
       "condition_overview": "Cortisol (plasma t½ ~60–90 min, hepatic conjugation/renal excretion) binds CBG and albumin; conditions that alter CBG (such as estrogens) change total measured cortisol without changing free active cortisol.",
@@ -4860,10 +4860,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Teplizumab (Tzield) is a humanized anti-CD3 monoclonal antibody directed against T lymphocytes that modulates autoimmune β-cell destruction. Step 2. In Stage 2 T1D (autoimmunity plus dysglycemia) and recent-onset Stage 3 T1D in children 8–17 years, teplizumab delays overt hyperglycemia and slows decline in endogenous insulin—especially valuable in young children—though it does not permanently prevent type 1 diabetes.",
       "choice_rationales": [
-        "Correct: Teplizumab targets CD3 on T lymphocytes to blunt autoimmune β-cell destruction, delaying Stage 3 T1D onset without permanently preventing disease.",
-        "Incorrect: Denosumab (not teplizumab) targets RANKL, and teplizumab delays—rather than permanently cures—type 1 diabetes.",
-        "Incorrect: Sulfonylureas/meglitinides modulate KATP channels; teplizumab is an immunomodulatory anti-CD3 antibody.",
-        "Incorrect: Teprotumumab (not teplizumab) targets IGF-1R for Graves orbitopathy."
+        "Correct: teplizumab is an anti-CD3 monoclonal antibody given as 14 daily IV infusions in Stage 2 T1D (age ≥8) to modulate autoreactive T cells, delaying progression to clinical Stage 3 T1D (~24 to 48 months) without permanently preventing it.",
+        "Incorrect: denosumab (not teplizumab) targets RANKL in bone disease, and teplizumab delays clinical onset in Stage 2 T1D rather than permanently curing autoimmunity in Stage 1.",
+        "Incorrect: closing pancreatic β-cell KATP channels to drive insulin release is the mechanism of sulfonylureas and meglitinides; teplizumab is an anti-CD3 T-cell immunomodulator.",
+        "Incorrect: teprotumumab (not teplizumab) targets orbital fibroblast IGF-1 receptors for Graves orbitopathy rather than delaying autoimmune type 1 diabetes."
       ],
       "condition_name": "Teplizumab (Anti-CD3 mAb in Early Type 1 Diabetes)",
       "condition_overview": "Teplizumab (Tzield) binds CD3 on T cells to slow autoimmune β-cell loss, delaying Stage 2 → Stage 3 T1D progression (and slowing insulin decline in recent-onset Stage 3 pediatric T1D) without permanent prevention.",
@@ -4987,10 +4987,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Long-acting basal analogs—insulin detemir (12–24 hr via B29 myristoyl albumin binding), insulin glargine (>24 hr), and insulin degludec (>24 hr)—deliver a peakless 24-hour subcutaneous plateau that restrains lipolysis and ketogenesis between meals. Step 2. Programmable insulin pumps infuse only rapid-acting insulin (3–5 hr duration) with zero subcutaneous long-acting depot, so interrupting pump delivery rapidly precipitates absolute insulin deficiency and DKA.",
       "choice_rationales": [
-        "Correct: Continuous s.c. pumps use only rapid-acting analog (no long-acting basal depot), so delivery interruption quickly triggers DKA, whereas glargine, degludec, and detemir provide continuous peakless basal coverage.",
-        "Incorrect: Pumps infuse rapid-acting analogs (lispro/aspart/glulisine), never NPH suspension.",
-        "Incorrect: Glargine and degludec have >24-hour peakless basal durations (not 3 hours).",
-        "Incorrect: Insulin detemir is exogenous basal insulin replacement and does not restore endogenous β-cell secretion in T1D."
+        "Correct: insulin pumps deliver only rapid-acting analogs (no long-acting basal depot), so overnight occlusion quickly causes absolute insulin lack and DKA, whereas glargine, degludec, and detemir maintain a steady subcutaneous basal reservoir.",
+        "Incorrect: insulin pumps infuse clear rapid-acting analogs (lispro, aspart, or glulisine) rather than cloudy NPH suspension, and catheter occlusion causes insulin lack rather than blocking glucagon.",
+        "Incorrect: insulin glargine and degludec provide flat, peakless basal coverage lasting over 24 hours (degludec >42 hours), whereas 3–5 hour duration describes rapid-acting mealtime analogs.",
+        "Incorrect: insulin detemir is an exogenous acylated basal insulin analog that replaces circulating insulin directly; it cannot restore destroyed endogenous β-cell secretion in type 1 diabetes."
       ],
       "condition_name": "Basal Insulins (Glargine, Detemir, Degludec) & Pump DKA Risk",
       "condition_overview": "Peakless long-acting basal analogs: detemir (12–24 hr), glargine (>24 hr), degludec (>24 hr). Basal-bolus protects against ketogenesis; s.c. pumps have no basal depot so interruption rapidly risks DKA.",
@@ -5409,10 +5409,10 @@
       "correct_index": 0,
       "explanation": "Step 1. All TZDs cause fluid retention, weight gain, exacerbation/precipitation of **congestive heart failure** (contraindicated in CHF—sharply contrasting with SGLT2 inhibitors), and increased **osteoporosis/fractures in women**. Step 2. Agent-specific distinctions: **pioglitazone** carries a rare risk of **bladder cancer**, **rosiglitazone** was restricted for possible **MI/stroke**, and **troglitazone** was withdrawn from the market for severe **hepatotoxicity**.",
       "choice_rationales": [
-        "Correct: TZDs are contraindicated in CHF and raise fracture risk in women; pioglitazone is linked to rare bladder cancer, rosiglitazone to MI/stroke concern, and troglitazone was withdrawn for hepatotoxicity.",
-        "Incorrect: Lactic acidosis is metformin, Fournier gangrene is SGLT2i, and thyroid C-cell tumors are GLP-1 analogs.",
-        "Incorrect: TZDs are euglycemic alone and cause weight gain (not weight loss); flatulence is acarbose/miglitol and nasopharyngitis is DPP-4i.",
-        "Incorrect: ONJ is bisphosphonates/denosumab, not pioglitazone."
+        "Correct: all TZDs are contraindicated in CHF (PPAR-γ renal fluid retention) and raise fracture risk in women; pioglitazone carries a rare bladder cancer signal, rosiglitazone carried MI/stroke concern, and troglitazone was withdrawn for severe hepatotoxicity.",
+        "Incorrect: lactic acidosis is associated with metformin, Fournier gangrene with SGLT2 inhibitors, and rodent thyroid C-cell tumors with GLP-1 receptor agonists rather than thiazolidinediones.",
+        "Incorrect: TZDs are euglycemic when used alone and promote weight gain (not weight loss); flatulence is characteristic of acarbose/miglitol and nasopharyngitis of DPP-4 inhibitors.",
+        "Incorrect: osteonecrosis of the jaw (ONJ) is a rare toxicity of potent antiresorptives (bisphosphonates and denosumab), and TZDs do not characteristically cause hyperkalemia or adrenal crisis."
       ],
       "condition_name": "TZD Toxicities (Pioglitazone, Rosiglitazone, Troglitazone)",
       "condition_overview": "TZD class risks: fluid retention, CHF (contraindicated), female osteoporosis/fractures. Pioglitazone: rare bladder cancer; rosiglitazone: possible MI/stroke; troglitazone: withdrawn for hepatotoxicity.",
@@ -5528,10 +5528,10 @@
       "correct_index": 0,
       "explanation": "Step 1. **Acarbose** and **miglitol** are α-glucosidase inhibitors taken immediately before meals to inhibit intestinal brush-border cleavage of complex starches and disaccharides into absorbable monosaccharides, blunting postprandial spikes (insulin-sparing) at the cost of flatulence, diarrhea, and abdominal pain (low compliance). Step 2. **Colesevelam** is a bile-acid sequestrant that provides mild fasting and postprandial glucose lowering alongside LDL cholesterol reduction (with GI constipation/bloating).",
       "choice_rationales": [
-        "Correct: Acarbose and miglitol inhibit intestinal α-glucosidase (causing flatulence/diarrhea from undigested carbs), while colesevelam is a bile-acid sequestrant that mildly lowers glucose and reduces LDL.",
-        "Incorrect: This swaps colesevelam's bile-acid sequestration with acarbose/miglitol, and orlistat (not colesevelam) inhibits pancreatic lipase.",
-        "Incorrect: Neither class closes β-cell KATP channels nor blocks renal SGLT2.",
-        "Incorrect: PPARγ activation and CHF contraindication belong to thiazolidinediones, not gut-acting acarbose/miglitol or colesevelam."
+        "Correct: acarbose and miglitol block brush-border α-glucosidase to blunt postprandial glucose spikes (causing GI gas/diarrhea from colonic fermentation), whereas colesevelam sequesters bile acids to lower both LDL and glucose modestly.",
+        "Incorrect: this reverses the mechanisms—colesevelam is the bile-acid sequestrant that lowers LDL, while pancreatic lipase inhibition causing oily spotting is the mechanism of the anti-obesity drug orlistat.",
+        "Incorrect: closing β-cell KATP channels describes sulfonylureas/meglitinides and blocking renal SGLT2 describes -flozins; neither acarbose/miglitol nor colesevelam acts on β-cells or renal tubules.",
+        "Incorrect: activating nuclear PPAR-γ in adipocytes with a boxed warning for congestive heart failure defines thiazolidinediones (pioglitazone/rosiglitazone), not luminal GI agents."
       ],
       "condition_name": "α-Glucosidase Inhibitors (Acarbose, Miglitol) & Colesevelam",
       "condition_overview": "Acarbose & miglitol: pre-meal α-glucosidase inhibitors delaying carb absorption (flatulence/diarrhea). Colesevelam: bile-acid sequestrant offering mild glucose reduction plus LDL lowering.",
@@ -5565,10 +5565,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Rapid-release oral **bromocriptine** (CYCLOSET, a dopamine D₂ agonist) is taken **within 2 hours of waking on an empty stomach** (staying upright ~30 min) based on a proposed CNS/sympathetic circadian reset mechanism; main adverse effects are nausea, vomiting, and headache. Step 2. Although its HbA1c reduction is modest, a 12-month trial reported a surprising **55% reduction in major adverse cardiovascular events (MACE)**—a finding Dr. Powers emphasizes alongside healthy clinical skepticism.",
       "choice_rationales": [
-        "Correct: Rapid-release bromocriptine (CYCLOSET) is taken within 2 hours of waking on an empty stomach and produced a modest HbA1c drop alongside a reported 55% 12-month MACE reduction.",
-        "Incorrect: It is taken within 2 hours of waking on an empty stomach (not bedtime with fat) and does not cause severe hypoglycemia.",
-        "Incorrect: Bromocriptine is an oral D₂ agonist (not a weekly injectable PPARγ agonist).",
-        "Incorrect: Blocking starch digestion is acarbose/miglitol, and bromocriptine does not replace insulin in type 1 diabetes."
+        "Correct: rapid-release bromocriptine (CYCLOSET) must be taken within 2 hours of waking on an empty stomach to reset circadian hypothalamic sympathetic tone, yielding a modest HbA1c drop alongside a reported 55% 12-month MACE reduction.",
+        "Incorrect: it is dosed in the morning within 2 hours of waking fasting (not at bedtime with a high-fat meal), lowers HbA1c modestly (~0.5%), and does not cause severe hypoglycemia.",
+        "Incorrect: bromocriptine is a daily oral dopamine D₂ agonist rather than a weekly injectable agent, and PPAR-γ–mediated heart failure risk belongs to thiazolidinediones.",
+        "Incorrect: blocking intestinal starch digestion describes α-glucosidase inhibitors (acarbose/miglitol), and bromocriptine cannot replace exogenous insulin in absolute insulin deficiency (type 1 diabetes)."
       ],
       "condition_name": "Rapid-Release Bromocriptine (CYCLOSET) in Type 2 Diabetes",
       "condition_overview": "Oral rapid-release bromocriptine (D₂ agonist, cross-linked to cabergoline): take within 2 hr of waking on empty stomach; modest HbA1c drop, proposed CNS circadian reset, 55% 12-mo MACE reduction (with skepticism), nausea/headache.",
@@ -5731,10 +5731,10 @@
       ],
       "correct_index": 0,
       "choice_rationales": [
-        "Correct: Propranolol rapidly blunts β-adrenergic tachycardia/tremor and (at high doses) inhibits peripheral 5'-deiodinase conversion of T₄ to T₃.",
-        "Incorrect: Thyroid peroxidase inhibition is the mechanism of thionamides (methimazole, PTU), not beta-blockers.",
-        "Incorrect: Blocking stored hormone release is the mechanism of high-dose potassium iodide, not propranolol.",
-        "Incorrect: Propranolol does not increase renal elimination of thyroid hormone."
+        "Correct: propranolol immediately blunts β-adrenergic tachycardia, tremor, and anxiety in thyrotoxicosis while high doses also inhibit peripheral 5'-deiodinase conversion of T₄ into the more active T₃.",
+        "Incorrect: inhibiting intrathyroidal thyroid peroxidase (TPO) to halt new hormone synthesis is the mechanism of antithyroid thioamides (methimazole and PTU), not β-blockers.",
+        "Incorrect: blocking proteolytic release of preformed colloid hormone is the acute mechanism of high-dose potassium iodide (Lugol/SSKI), whereas propranolol acts peripherally on β-receptors and deiodinase.",
+        "Incorrect: propranolol does not accelerate renal elimination of free T₄; it provides rapid peripheral symptom control and reduces T₄-to-T₃ conversion while definitive antithyroid therapy takes effect."
       ],
       "explanation": "Propranolol provides immediate symptomatic relief of hyperthyroid adrenergic excess while decreasing peripheral conversion of T₄ to active T₃.",
       "teaching_takeaway": "Propranolol in thyrotoxicosis = β-blockade for symptoms + ↓ peripheral T₄ → T₃ conversion.",
@@ -5764,10 +5764,10 @@
       ],
       "correct_index": 2,
       "choice_rationales": [
-        "Incorrect: Thiazide diuretics block DCT NaCl reabsorption and cause hypokalemia and metabolic alkalosis.",
-        "Incorrect: Loop diuretics block NKCC2 and cause hypokalemia and metabolic alkalosis.",
-        "Correct: Spironolactone competitively blocks mineralocorticoid (aldosterone) receptors in collecting ducts, impairing K⁺ and H⁺ excretion to cause hyperkalemia and metabolic acidosis.",
-        "Incorrect: Carbonic anhydrase inhibitors (acetazolamide) cause metabolic acidosis paired with hypokalemia, not hyperkalemia."
+        "Incorrect: thiazide diuretics inhibit the distal convoluted tubule Na⁺-Cl⁻ cotransporter (NCC), increasing distal Na⁺ delivery and causing hypokalemia and metabolic alkalosis rather than hyperkalemia and acidosis.",
+        "Incorrect: loop diuretics inhibit thick ascending limb NKCC2, promoting renal K⁺ and H⁺ wasting that produces hypokalemia and metabolic alkalosis rather than hyperkalemia and non-anion-gap acidosis.",
+        "Correct: spironolactone competitively antagonizes collecting-duct mineralocorticoid (aldosterone) receptors, suppressing ENaC/ROMK/H⁺-ATPase activity to impair K⁺ and H⁺ excretion and cause hyperkalemia with non-anion-gap metabolic acidosis.",
+        "Incorrect: proximal tubular carbonic anhydrase inhibitors (acetazolamide) cause non-anion-gap metabolic acidosis via HCO₃⁻ wasting, but they pair it with hypokalemia rather than hyperkalemia."
       ],
       "explanation": "Spironolactone improves mortality in HFrEF by competitively blocking aldosterone receptors, with key toxicities of hyperkalemia and metabolic acidosis.",
       "teaching_takeaway": "Spironolactone = competitive aldosterone receptor antagonist → hyperkalemia + metabolic acidosis.",
@@ -6127,10 +6127,10 @@
       ],
       "correct_index": 1,
       "choice_rationales": [
-        "Incorrect: TSH-receptor stimulating IgG drives Graves disease rather than amiodarone-induced destructive thyroiditis.",
-        "Correct: Amiodarone exerts direct follicular cellular toxicity, inducing inflammatory destructive thyroiditis that leaks preformed thyroid hormone (↑ T₄, ↓ TSH).",
-        "Incorrect: The Wolff-Chaikoff effect from amiodarone's iodine load causes hypothyroidism rather than thyrotoxicosis.",
-        "Incorrect: Serum TSH is suppressed (not elevated) by excess circulating T₄."
+        "Incorrect: stimulating TSH-receptor autoantibodies (TSI/TRAb) drive endogenous hormone overproduction with high RAIU in Graves disease, rather than amiodarone-induced destructive thyroiditis.",
+        "Correct: amiodarone exerts direct cytotoxic injury on thyroid follicular epithelium, triggering destructive inflammatory thyroiditis that leaks preformed stored T₄/T₃ into blood (elevated free T₄, suppressed TSH, low RAIU).",
+        "Incorrect: the Wolff-Chaikoff effect from amiodarone's high iodine content acutely blocks organification and causes hypothyroidism rather than thyrotoxicosis.",
+        "Incorrect: pituitary TSH hypersecretion (TSH-secreting adenoma) would produce an elevated or inappropriately normal TSH alongside high free T₄, whereas his TSH is suppressed by negative feedback."
       ],
       "explanation": "Amiodarone can cause destructive thyrotoxicosis via direct cellular toxicity and inflammatory thyroiditis releasing stored T₄/T₃ (suppressing TSH).",
       "teaching_takeaway": "Amiodarone thyrotoxicosis (destructive) = direct cellular toxicity → inflammatory thyroiditis (↑ T₄, ↓ TSH).",
@@ -6259,10 +6259,10 @@
       ],
       "correct_index": 0,
       "choice_rationales": [
-        "Correct: Biguanides boost sensitivity/cut hepatic glucose output; SUs close β-cell KATP (Ca²⁺ influx); TZDs activate PPARγ (HF/fracture risk); gliptins inhibit DPP-4; GLP-1 analogs slow gastric emptying/satiety; SGLT2i block proximal glucose reabsorption.",
-        "Incorrect: Sulfonylureas (not biguanides) close KATP channels, TZDs activate PPARγ (not SGLT2), and DPP-4 inhibitors prevent incretin degradation rather than directly binding GLP-1 receptors.",
-        "Incorrect: SGLT2 inhibitors (-flozins) block proximal tubular glucose reabsorption, whereas biguanides decrease hepatic glucose production.",
-        "Incorrect: TZDs (not biguanides) act via PPARγ with heart failure and fracture risks."
+        "Correct: biguanides lower hepatic glucose output and boost insulin sensitivity; sulfonylureas close β-cell KATP channels to trigger Ca²⁺-mediated insulin release; TZDs activate PPAR-γ (HF/fracture risk); and DPP-4 inhibitors prolong endogenous incretins.",
+        "Incorrect: sulfonylureas (not biguanides) close β-cell KATP channels, TZDs activate nuclear PPAR-γ (not renal SGLT2), and DPP-4 inhibitors block incretin degradation rather than directly agonizing GLP-1 receptors.",
+        "Incorrect: blocking proximal tubular SGLT2 reabsorption describes SGLT2 inhibitors (-flozins), whereas biguanides (metformin) act primarily to suppress hepatic gluconeogenesis and enhance insulin sensitivity.",
+        "Incorrect: PPAR-γ activation with fluid-retention heart failure and female fracture risk belongs to thiazolidinediones (TZDs), not biguanides, and DPP-4 inhibitors (not SUs) block incretin breakdown."
       ],
       "explanation": "Master the 6-class diabetes grid: Biguanides (↓ hepatic glucose), SUs (close KATP → Ca²⁺ influx), TZDs (PPARγ, HF/fracture), GLP-1 analogs (glucose-dependent insulin, ↓ gastric emptying/appetite), DPP-4i (block incretin breakdown), SGLT2i (block renal glucose reabsorption).",
       "teaching_takeaway": "6-class diabetes grid: Biguanide ↓HGO | SU KATP | TZD PPARγ | GLP-1 satiety | DPP-4i incretin | SGLT2i glycosuria.",
@@ -6330,10 +6330,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Improving clinical Cushing features (hyperglycemia, BP) alongside rising serum cortisol and ACTH is the signature paradox of peripheral glucocorticoid receptor antagonism. Step 2. Mifepristone blocks glucocorticoid receptors in target tissues and the hypothalamus/pituitary—eliminating negative feedback so ACTH and cortisol climb even higher, meaning efficacy must be tracked clinically (glucose, BP, K⁺) rather than by serum cortisol, unlike ketoconazole or metyrapone which lower cortisol synthesis.",
       "choice_rationales": [
-        "Mifepristone blocks glucocorticoid receptors to improve hyperglycemia while lifting negative feedback, causing ACTH and cortisol to rise.",
-        "Ketoconazole inhibits adrenal CYP steroidogenesis enzymes and lowers circulating cortisol rather than raising it.",
-        "Metyrapone inhibits 11β-hydroxylase, lowering cortisol while accumulating 11-deoxycortisol and mineralocorticoid precursors.",
-        "Pasireotide activates pituitary somatostatin receptors to suppress ACTH secretion and lower cortisol."
+        "Correct: mifepristone blocks peripheral glucocorticoid receptors to improve Cushing hyperglycemia and hypertension while removing hypothalamic-pituitary negative feedback, causing ACTH and serum cortisol to climb even higher.",
+        "Incorrect: ketoconazole inhibits adrenal CYP steroidogenesis enzymes (including side-chain cleavage and 17α-hydroxylase), which lowers circulating cortisol rather than raising it.",
+        "Incorrect: metyrapone blocks adrenal 11β-hydroxylase to lower serum cortisol (while accumulating 11-deoxycortisol and mineralocorticoid precursors), rather than increasing cortisol.",
+        "Incorrect: pasireotide activates pituitary somatostatin receptors on corticotroph adenomas to suppress ACTH secretion and lower circulating cortisol."
       ],
       "citations": [
         {
@@ -6375,10 +6375,10 @@
       "correct_index": 1,
       "explanation": "Step 1. At eGFR 26 mL/min/1.73 m² (<30), metformin is strictly contraindicated due to lactic acidosis risk, and in heart failure pioglitazone is contraindicated because PPAR-γ-mediated fluid retention precipitates decompensation. Step 2. Subcutaneous semaglutide (a GLP-1 receptor agonist) does not require eGFR ≥30, provides potent glucose-dependent insulin secretion and weight loss, and is FDA-approved to reduce major adverse cardiovascular events and slow diabetic kidney disease progression.",
       "choice_rationales": [
-        "Metformin is contraindicated when eGFR falls below 30 mL/min/1.73 m² because of lactic acidosis risk.",
-        "Subcutaneous semaglutide is safe at eGFR 26 and reduces major adverse cardiovascular events, weight, and CKD progression.",
-        "Pioglitazone causes fluid retention and edema and is contraindicated in patients with heart failure.",
-        "Glyburide is renally cleared with active metabolites that cause prolonged severe hypoglycemia in CKD and offers no CV or renal protection."
+        "Incorrect: metformin is strictly contraindicated when eGFR falls below 30 mL/min/1.73 m² because impaired renal clearance risks accumulation and life-threatening lactic acidosis.",
+        "Correct: subcutaneous semaglutide requires no eGFR ≥30 cutoff, drives glucose-dependent insulin release and weight loss, and is FDA-approved to cut major adverse cardiovascular events and slow diabetic kidney disease.",
+        "Incorrect: pioglitazone induces PPAR-γ–mediated renal sodium/fluid retention and weight gain, making it contraindicated in patients with heart failure with reduced ejection fraction.",
+        "Incorrect: glyburide is cleared renally with active metabolites that accumulate at eGFR 26 to cause prolonged, severe hypoglycemia, and it provides no cardiovascular or renal protection."
       ],
       "citations": [
         {
@@ -6420,10 +6420,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Glyburide closes pancreatic beta-cell K-ATP channels independently of ambient glucose, causing prolonged endogenous hyperinsulinemia, while propranolol masks β-adrenergic warning signs (palpitations, tremor) while leaving cholinergic sweating intact. Step 2. Repeated IV dextrose boluses stimulate even more insulin release from sulfonylurea-primed beta cells; octreotide (a somatostatin analog taught in E6 and E29) directly inhibits beta-cell insulin secretion and prevents rebound hypoglycemia.",
       "choice_rationales": [
-        "Exenatide is a GLP-1 agonist that enhances insulin secretion and would worsen hypoglycemia.",
-        "Metformin inhibits hepatic gluconeogenesis and does not block sulfonylurea-induced beta-cell insulin secretion.",
-        "Octreotide binds pancreatic somatostatin receptors to directly inhibit ongoing sulfonylurea-driven insulin release.",
-        "Empagliflozin promotes urinary glucose excretion and lowers blood glucose further rather than reversing hypoglycemia."
+        "Incorrect: exenatide is a GLP-1 receptor agonist that augments insulin secretion; giving an insulin secretagogue during sulfonylurea overdose would deepen hypoglycemia rather than stopping it.",
+        "Incorrect: metformin reduces hepatic gluconeogenesis and improves insulin sensitivity, but it does not inhibit sulfonylurea-primed pancreatic β-cell insulin exocytosis.",
+        "Correct: octreotide activates pancreatic β-cell somatostatin receptors to directly suppress ongoing sulfonylurea-induced insulin release, preventing rebound hypoglycemia after IV dextrose boluses.",
+        "Incorrect: empagliflozin blocks renal SGLT2 glucose reabsorption to promote glycosuria, lowering blood glucose even further rather than reversing sulfonylurea toxicity."
       ],
       "citations": [
         {
@@ -6469,10 +6469,10 @@
       "correct_index": 3,
       "explanation": "Step 1. In panhypopituitarism with both central adrenal insufficiency and central hypothyroidism, baseline cortisol reserve is critically low and cannot rise in response to stress. Step 2. Starting levothyroxine first raises basal metabolic rate and accelerates hepatic clearance of residual cortisol, rapidly precipitating life-threatening adrenal crisis (hypotension, shock, hypoglycemia); therefore, glucocorticoid replacement (hydrocortisone) must always precede thyroid hormone replacement.",
       "choice_rationales": [
-        "Central adrenal insufficiency itself impairs free-water excretion; levothyroxine does not cause crisis by suppressing AVP.",
-        "Levothyroxine does not inhibit adrenal 21-hydroxylase, and aldosterone is primarily regulated by the renin-angiotensin system.",
-        "Glucocorticoids are not needed for intestinal levothyroxine absorption (unlike avoiding iron, calcium, aluminum antacids, or sucralfate).",
-        "Levothyroxine increases metabolic demand and hepatic cortisol degradation, precipitating adrenal crisis if cortisol is not replaced first."
+        "Incorrect: cortisol deficiency itself impairs renal free-water excretion (causing euvolemic hyponatremia); levothyroxine precipitates crisis through cortisol clearance rather than posterior pituitary AVP suppression.",
+        "Incorrect: levothyroxine does not inhibit adrenal 21-hydroxylase, and aldosterone secretion in central hypopituitarism remains largely preserved by the intact renin-angiotensin system.",
+        "Incorrect: hydrocortisone is not required for GI absorption of oral levothyroxine (which is instead impaired by iron, calcium, aluminum antacids, cholestyramine, and sucralfate).",
+        "Correct: starting levothyroxine first elevates basal metabolic rate and accelerates hepatic cortisol clearance, rapidly exhausting minimal cortisol reserve and precipitating life-threatening adrenal crisis unless hydrocortisone is started first."
       ],
       "citations": [
         {
