@@ -532,6 +532,8 @@ function combinedHome() {
     $('#combined-more-filters').addEventListener('toggle',event=>{moreFiltersOpen=event.target.open;});
     root.querySelectorAll('input[name="combined-visual"]').forEach(el=>el.onchange=()=>{
         settings.visual=el.value;
+        if(el.value==='text'&&Array.isArray(settings.category)&&!settings.category.includes('Questions'))settings.category='all';
+        if(el.value==='pictures'&&Array.isArray(settings.category)&&settings.category.every(c=>c==='Questions'))settings.category='all';
         saveSettings();
         combinedHome();
         root.querySelector(`input[name="combined-visual"][value="${el.value}"]`)?.focus({preventScroll:true});
@@ -763,7 +765,7 @@ function home(){
  $('#resurface').onchange=event=>{settings.resurface=event.target.checked;saveSettings();home();};
  for(const id of ['filter','origin','skill'])$('#'+id).onchange=e=>{settings[id]=e.target.value;saveSettings();home();$('#'+id).focus({preventScroll:true});};
  document.querySelectorAll('input[name=category]').forEach((el,index)=>el.onchange=()=>{const chosen=new Set(settings.category==='all'?categories:(Array.isArray(settings.category)?settings.category:[settings.category]));el.checked?chosen.add(el.value):chosen.delete(el.value);settings.category=chosen.size===categories.length?'all':[...chosen];saveSettings();home();document.querySelectorAll('input[name=category]')[index].focus({preventScroll:true});});
- document.querySelectorAll('.select-box input[type=radio]').forEach(el=>el.onchange=()=>{const {name,value}=el;settings[name]=value;saveSettings();home();document.querySelector(`input[name="${name}"][value="${value}"]`)?.focus({preventScroll:true});});
+ document.querySelectorAll('.select-box input[type=radio]').forEach(el=>el.onchange=()=>{const {name,value}=el;settings[name]=value;if(name==='visual'){if(value==='text'&&Array.isArray(settings.category)&&!settings.category.includes('Questions'))settings.category='all';if(value==='pictures'&&Array.isArray(settings.category)&&settings.category.every(c=>c==='Questions'))settings.category='all';}saveSettings();home();document.querySelector(`input[name="${name}"][value="${value}"]`)?.focus({preventScroll:true});});
  document.querySelectorAll('input[name=lecture]').forEach((el,index)=>el.onchange=()=>{const chosen=new Set(settings.collection==='all'?lectures:settings.collection);el.checked?chosen.add(el.value):chosen.delete(el.value);settings.collection=chosen.size===lectures.length?'all':[...chosen];saveSettings();home();document.querySelectorAll('input[name=lecture]')[index]?.focus({preventScroll:true});});
  bind('all-lectures-home',()=>{settings.collection='all';saveSettings();home();$('#home-lectures summary')?.focus({preventScroll:true});});
  bind('core-only-home',()=>{settings.collection=coreLectures;saveSettings();home();$('#home-lectures summary')?.focus({preventScroll:true});});
