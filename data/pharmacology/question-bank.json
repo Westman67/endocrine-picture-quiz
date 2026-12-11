@@ -68,7 +68,7 @@
       "format_type": "vignette",
       "reasoning_order": 3,
       "study_skill": "management",
-      "question_type": "Cross-Lecture Synthesis (E6 + E8)",
+      "question_type": "Cross-Lecture Synthesis (E6 + E8 + E34)",
       "tested_concept": "Laron syndrome GH receptor resistance and mecasermin",
       "stem": "An 8-year-old boy with severe proportionate short stature and open epiphyses has markedly elevated serum GH levels alongside very low serum IGF-1 that fails to rise after exogenous GH administration (Laron syndrome). Which targeted therapy is indicated?",
       "options": [
@@ -78,7 +78,7 @@
         "Octreotide (somatostatin analog)"
       ],
       "correct_index": 1,
-      "explanation": "Step 1. High circulating GH coupled with very low IGF-1 and failure to respond to exogenous GH defines target-tissue GH receptor resistance (Laron dwarfism), where loss of IGF-1 removes negative feedback on hypothalamic somatostatin/GHRH. Step 2. Bypassing the defective GH receptor with recombinant IGF-1 (mecasermin) partially restores linear growth (though incomplete without GH's direct dual-effector recruitment of prechondrocytes).",
+      "explanation": "Step 1. High circulating GH coupled with very low IGF-1 and failure to respond to exogenous GH defines target-tissue GH receptor resistance (Laron dwarfism), where loss of IGF-1 removes negative feedback on hypothalamic somatostatin/GHRH. Step 2. Bypassing the defective GH receptor with recombinant IGF-1 (mecasermin) partially restores linear growth (though incomplete without GH's direct dual-effector recruitment of prechondrocytes). Cross-lecture link: once dopamine agonist therapy restores ovulation and pregnancy is confirmed, cabergoline or bromocriptine is stopped and pregnancy tumor growth is monitored clinically by headaches and visual fields rather than serum prolactin.",
       "choice_rationales": [
         "Incorrect: somatropin replaces GH, which must signal through the GH receptor to raise IGF-1. His receptor is defective and his GH is already high, so more GH cannot help.",
         "Correct: mecasermin supplies IGF-1 directly, so it acts downstream of the defective GH receptor and can restore part of the IGF-1-dependent growth while his epiphyses are open.",
@@ -100,6 +100,14 @@
         {
           "document": "E8 Physiology of Growth Hormone and Prolactin RLS.pdf",
           "page": 20
+        },
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 26
+        },
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 28
         }
       ],
       "ground_truth_confidence": "high",
@@ -121,7 +129,7 @@
       "format_type": "vignette",
       "reasoning_order": 2,
       "study_skill": "mechanism",
-      "question_type": "Cross-Lecture Synthesis (E5 + E6 + E8)",
+      "question_type": "Cross-Lecture Synthesis (E5 + E6 + E8 + E34)",
       "tested_concept": "Pegvisomant GHR antagonist mechanism and tumor surveillance",
       "stem": "A 55-year-old man with acromegaly who failed surgery and somatostatin analogs achieves normal serum IGF-1 on daily pegvisomant. Why must periodic pituitary MRI surveillance continue during therapy?",
       "options": [
@@ -131,7 +139,7 @@
         "It acts as a D₂ receptor antagonist that enlarges lactotrophs"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Pegvisomant is a mutated, PEGylated GH receptor antagonist that blocks peripheral GH signaling (lowering hepatic IGF-1) while prolonging its own half-life by reducing renal/hepatic clearance. Step 2. Because it blocks peripheral receptors rather than directly shrinking the pituitary adenoma (and reduced IGF-1 removes negative feedback), clinicians must follow IGF-1 and monitor pituitary tumor size on MRI.",
+      "explanation": "Step 1. Pegvisomant is a mutated, PEGylated GH receptor antagonist that blocks peripheral GH signaling (lowering hepatic IGF-1) while prolonging its own half-life by reducing renal/hepatic clearance. Step 2. Because it blocks peripheral receptors rather than directly shrinking the pituitary adenoma (and reduced IGF-1 removes negative feedback), clinicians must follow IGF-1 and monitor pituitary tumor size on MRI. Cross-lecture link: untreated hyperprolactinemia causes hypogonadotropic hypogonadism and estrogen-deficiency osteoporosis in both women and men, while cabergoline both normalizes prolactin and dramatically shrinks lactotroph macroadenomas.",
       "choice_rationales": [
         "Correct: pegvisomant occupies peripheral GH receptors without activating them, so IGF-1 normalizes while the tumor itself is untouched. It can keep secreting GH or grow, which is why MRI follow-up continues.",
         "Incorrect: pegvisomant is a large pegylated protein used for its peripheral receptor blockade. Triggering pituitary apoplexy is not its action or the reason for imaging.",
@@ -153,6 +161,14 @@
         {
           "document": "E8 Physiology of Growth Hormone and Prolactin RLS.pdf",
           "page": 16
+        },
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 27
         }
       ],
       "ground_truth_confidence": "high",
@@ -3188,7 +3204,7 @@
       "format_type": "vignette",
       "reasoning_order": 3,
       "study_skill": "mechanism",
-      "question_type": "Cross-Lecture Synthesis (E14 + E17 + E19)",
+      "question_type": "Cross-Lecture Synthesis (E14 + E17 + E19 + E34)",
       "tested_concept": "Continuous PTH (as in primary hyperparathyroidism) upregulates osteoblast RANKL to drive osteoclast resorption; denosumab mimics endogenous OPG by binding RANKL and blocking the circled interaction",
       "stem": "Continuous elevation of PTH in primary hyperparathyroidism stimulates osteoblasts to upregulate the circled ligand–receptor interaction, driving severe bone resorption. Which osteoporosis medication mimics endogenous OPG to directly block this circled pathway?",
       "options": [
@@ -3198,7 +3214,7 @@
         "Romosozumab"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. The green circle highlights osteoblast-expressed RANKL binding to RANK on osteoclasts and their precursors, which stimulates osteoclast differentiation and resorptive activity; endogenous osteoprotegerin (OPG) acts as a soluble decoy receptor blocking this interaction. Step 2. Continuous high PTH (as in primary hyperparathyroidism, E14/E17) increases the RANKL/OPG ratio, causing net catabolic bone loss. Step 3. Denosumab (E19) is a human monoclonal antibody against RANKL that functionally mimics OPG, preventing RANK activation and suppressing resorption.",
+      "explanation": "Step 1. The green circle highlights osteoblast-expressed RANKL binding to RANK on osteoclasts and their precursors, which stimulates osteoclast differentiation and resorptive activity; endogenous osteoprotegerin (OPG) acts as a soluble decoy receptor blocking this interaction. Step 2. Continuous high PTH (as in primary hyperparathyroidism, E14/E17) increases the RANKL/OPG ratio, causing net catabolic bone loss. Step 3. Denosumab (E19) is a human monoclonal antibody against RANKL that functionally mimics OPG, preventing RANK activation and suppressing resorption. Cross-lecture link: estrogen acts as the primary bone-protective sex steroid in both women and men by reducing osteoblast/osteocyte apoptosis while increasing osteoclast apoptosis and suppressing RANKL-driven osteoclast differentiation.",
       "choice_rationales": [
         "Correct: denosumab binds RANKL like the decoy receptor OPG, so RANK on osteoclasts is not activated and PTH-driven resorption through this pathway is blocked.",
         "Incorrect: alendronate also lowers resorption, but by blocking FPPS inside osteoclasts, not by capturing RANKL.",
@@ -3217,6 +3233,10 @@
         {
           "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
           "page": 20
+        },
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 19
         }
       ],
       "ground_truth_confidence": "high",
@@ -6284,6 +6304,194 @@
       ],
       "source_group_id": "q-ex12-rq-04-glp1-not-sympathomimetic",
       "skill_focus": "mechanism"
+    },
+    {
+      "question_id": "q-e27-xlec-steroidogenesis-inhibitors-vs-gr-antagonist",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Comparison (E24 + E27 + E30)",
+      "source_group_id": "g-bdbe7ed6436637f4731c",
+      "condition_name": "Medical therapy of hypercortisolism",
+      "condition_overview": "Adrenal steroidogenesis inhibitors (ketoconazole, metyrapone) lower circulating cortisol, whereas mifepristone blocks the glucocorticoid receptor so clinical hyperglycemia improves while serum cortisol and ACTH actually rise.",
+      "tested_concept": "Mifepristone antagonizes the glucocorticoid receptor (improving Cushing hyperglycemia without lowering serum cortisol—in fact raising cortisol and ACTH), unlike steroidogenesis inhibitors ketoconazole and metyrapone",
+      "stem": "A 52-year-old man with inoperable Cushing disease and poorly controlled diabetes starts medical therapy; 6 weeks later his fasting glucose and blood pressure improve markedly, yet his serum cortisol and plasma ACTH levels have risen even higher. Which agent did he receive, and why did cortisol rise?",
+      "options": [
+        "Mifepristone; glucocorticoid receptor blockade removes negative feedback",
+        "Ketoconazole; CYP17/cholesterol side-chain inhibition increases cortisol synthesis",
+        "Metyrapone; 11β-hydroxylase inhibition directly elevates serum cortisol",
+        "Pasireotide; somatostatin receptor activation stimulates pituitary ACTH release"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Improving clinical Cushing features (hyperglycemia, BP) alongside rising serum cortisol and ACTH is the signature paradox of peripheral glucocorticoid receptor antagonism. Step 2. Mifepristone blocks glucocorticoid receptors in target tissues and the hypothalamus/pituitary—eliminating negative feedback so ACTH and cortisol climb even higher, meaning efficacy must be tracked clinically (glucose, BP, K⁺) rather than by serum cortisol, unlike ketoconazole or metyrapone which lower cortisol synthesis.",
+      "choice_rationales": [
+        "Mifepristone blocks glucocorticoid receptors to improve hyperglycemia while lifting negative feedback, causing ACTH and cortisol to rise.",
+        "Ketoconazole inhibits adrenal CYP steroidogenesis enzymes and lowers circulating cortisol rather than raising it.",
+        "Metyrapone inhibits 11β-hydroxylase, lowering cortisol while accumulating 11-deoxycortisol and mineralocorticoid precursors.",
+        "Pasireotide activates pituitary somatostatin receptors to suppress ACTH secretion and lower cortisol."
+      ],
+      "citations": [
+        {
+          "document": "E27 Corticosteroids Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 22
+        },
+        {
+          "document": "E27 Corticosteroids Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 26
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "question_id": "q-e29-xlec-t2dm-cardiorenal-drug-selection-egfr",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Cross-Lecture Synthesis (E29 + E31 + E32 + E35)",
+      "source_group_id": "g-b04db7725cbb37b906f4",
+      "condition_name": "Cardiorenal-guided T2DM pharmacology",
+      "condition_overview": "In type 2 diabetes with heart failure, ASCVD, or CKD/albuminuria, SGLT2 inhibitors and GLP-1 receptor agonists reduce CV death, HF hospitalization, and CKD progression; metformin is contraindicated at eGFR <30 and pioglitazone is contraindicated in heart failure.",
+      "tested_concept": "For a T2DM patient with heart failure, eGFR 26 mL/min/1.73 m², and albuminuria, metformin (<30) and pioglitazone (HF fluid retention) are contraindicated, whereas a GLP-1 agonist (semaglutide) provides CV/kidney/weight benefit safely",
+      "stem": "A 66-year-old man with type 2 diabetes (HbA1c 8.9%), heart failure with reduced ejection fraction, BMI 34 kg/m², albuminuria (UACR 240 mg/g), and eGFR 26 mL/min/1.73 m² needs additional antihyperglycemic therapy. Which choice is both safe at his eGFR and proven to reduce cardiovascular and kidney progression?",
+      "options": [
+        "Metformin immediate-release",
+        "Subcutaneous semaglutide",
+        "Pioglitazone daily",
+        "Glyburide twice daily"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. At eGFR 26 mL/min/1.73 m² (<30), metformin is strictly contraindicated due to lactic acidosis risk, and in heart failure pioglitazone is contraindicated because PPAR-γ-mediated fluid retention precipitates decompensation. Step 2. Subcutaneous semaglutide (a GLP-1 receptor agonist) does not require eGFR ≥30, provides potent glucose-dependent insulin secretion and weight loss, and is FDA-approved to reduce major adverse cardiovascular events and slow diabetic kidney disease progression.",
+      "choice_rationales": [
+        "Metformin is contraindicated when eGFR falls below 30 mL/min/1.73 m² because of lactic acidosis risk.",
+        "Subcutaneous semaglutide is safe at eGFR 26 and reduces major adverse cardiovascular events, weight, and CKD progression.",
+        "Pioglitazone causes fluid retention and edema and is contraindicated in patients with heart failure.",
+        "Glyburide is renally cleared with active metabolites that cause prolonged severe hypoglycemia in CKD and offers no CV or renal protection."
+      ],
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 26
+        },
+        {
+          "document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+          "page": 82
+        },
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "question_id": "q-e29-xlec-hypoglycemia-risk-beta-blocker-masking-rescue",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Cross-Lecture Synthesis (E6 + E29 + E32 + E35 + EX.11)",
+      "source_group_id": "g-d45d2e7ec9aecd350b3c",
+      "condition_name": "Sulfonylurea hypoglycemia, beta-blocker masking, and octreotide rescue",
+      "condition_overview": "Sulfonylureas close beta-cell K-ATP channels independently of glucose, causing prolonged hypoglycemia; β-blockers mask adrenergic warning signs (tremor, palpitations), and refractory sulfonylurea overdose is treated with IV dextrose plus octreotide to suppress beta-cell insulin release.",
+      "tested_concept": "Sulfonylurea overdose causes recurrent hypoglycemia after IV dextrose alone because dextrose triggers further beta-cell insulin release; octreotide suppresses endogenous insulin secretion while β-blockers mask adrenergic warning symptoms",
+      "stem": "A 71-year-old man taking glyburide and propranolol is brought to the emergency department confused with blood glucose 34 mg/dL, having noticed sweating without palpitations or tremor. After IV 50% dextrose, his glucose rebounds then drops back to 40 mg/dL twice. Which adjunctive drug specifically halts ongoing beta-cell insulin secretion in this overdose?",
+      "options": [
+        "Exenatide",
+        "Metformin",
+        "Octreotide",
+        "Empagliflozin"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Glyburide closes pancreatic beta-cell K-ATP channels independently of ambient glucose, causing prolonged endogenous hyperinsulinemia, while propranolol masks β-adrenergic warning signs (palpitations, tremor) while leaving cholinergic sweating intact. Step 2. Repeated IV dextrose boluses stimulate even more insulin release from sulfonylurea-primed beta cells; octreotide (a somatostatin analog taught in E6 and E29) directly inhibits beta-cell insulin secretion and prevents rebound hypoglycemia.",
+      "choice_rationales": [
+        "Exenatide is a GLP-1 agonist that enhances insulin secretion and would worsen hypoglycemia.",
+        "Metformin inhibits hepatic gluconeogenesis and does not block sulfonylurea-induced beta-cell insulin secretion.",
+        "Octreotide binds pancreatic somatostatin receptors to directly inhibit ongoing sulfonylurea-driven insulin release.",
+        "Empagliflozin promotes urinary glucose excretion and lowers blood glucose further rather than reversing hypoglycemia."
+      ],
+      "citations": [
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 32
+        },
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 25
+        },
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "question_id": "q-e27-xlec-hpa-suppression-steroid-taper-thyroid-order",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Cross-Lecture Synthesis (E11 + E15 + E24 + E27)",
+      "source_group_id": "g-1ccefc76058c9b8b09fa",
+      "condition_name": "HPA axis suppression and pituitary hormone replacement order",
+      "condition_overview": "Chronic exogenous glucocorticoids suppress CRH/ACTH and cause adrenal cortical atrophy (requiring gradual taper and stress dosing), and in combined central hypothyroidism + adrenal insufficiency, hydrocortisone must start before levothyroxine.",
+      "tested_concept": "Starting levothyroxine before hydrocortisone in panhypopituitarism accelerates hepatic cortisol metabolism and increases metabolic demand, precipitating acute adrenal crisis; chronic exogenous steroids require gradual tapering to allow HPA recovery",
+      "stem": "A 55-year-old woman develops panhypopituitarism (low free T₄, low TSH, low morning cortisol, low ACTH) after resection of a large sellar macroadenoma. Why must hydrocortisone replacement be initiated before levothyroxine?",
+      "options": [
+        "Thyroid hormone suppresses posterior pituitary AVP and triggers severe hyponatremia",
+        "Levothyroxine directly inhibits adrenal 21-hydroxylase and blocks aldosterone synthesis",
+        "Hydrocortisone is required for gastrointestinal absorption of oral levothyroxine",
+        "Thyroid hormone accelerates cortisol clearance and can precipitate adrenal crisis"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. In panhypopituitarism with both central adrenal insufficiency and central hypothyroidism, baseline cortisol reserve is critically low and cannot rise in response to stress. Step 2. Starting levothyroxine first raises basal metabolic rate and accelerates hepatic clearance of residual cortisol, rapidly precipitating life-threatening adrenal crisis (hypotension, shock, hypoglycemia); therefore, glucocorticoid replacement (hydrocortisone) must always precede thyroid hormone replacement.",
+      "choice_rationales": [
+        "Central adrenal insufficiency itself impairs free-water excretion; levothyroxine does not cause crisis by suppressing AVP.",
+        "Levothyroxine does not inhibit adrenal 21-hydroxylase, and aldosterone is primarily regulated by the renin-angiotensin system.",
+        "Glucocorticoids are not needed for intestinal levothyroxine absorption (unlike avoiding iron, calcium, aluminum antacids, or sucralfate).",
+        "Levothyroxine increases metabolic demand and hepatic cortisol degradation, precipitating adrenal crisis if cortisol is not replaced first."
+      ],
+      "citations": [
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 10
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 38
+        },
+        {
+          "document": "E27 Corticosteroids Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 16
+        }
+      ]
     }
   ],
   "cases": [],

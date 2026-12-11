@@ -5252,7 +5252,7 @@
       "format_type": "vignette",
       "reasoning_order": 3,
       "study_skill": "management",
-      "question_type": "Cross-Lecture Synthesis (E18 + EX.8)",
+      "question_type": "Cross-Lecture Synthesis (E18 + E24 + E25 + E30 + EX.8)",
       "tested_concept": "Before thyroidectomy for RET-associated medullary thyroid carcinoma (MEN2), clinicians must screen for pheochromocytoma (plasma/urine metanephrines) to avoid catastrophic intraoperative hypertensive crisis",
       "stem": "A 36-year-old man is diagnosed with medullary thyroid carcinoma showing Congo red–positive amyloid stroma, elevated calcitonin, and a germline RET proto-oncogene mutation. Which preoperative evaluation is essential before proceeding to total thyroidectomy?",
       "options": [
@@ -5262,7 +5262,7 @@
         "Radioactive iodine uptake scan to plan postoperative ablation"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Germline RET gain-of-function mutations cause MEN2A and MEN2B, both of which pair medullary thyroid carcinoma (MTC, E18) with adrenal medullary pheochromocytoma (EX.8). Step 2. Operating on an unrecognized pheochromocytoma can trigger massive catecholamine release and fatal intraoperative hypertensive crisis. Step 3. Therefore, biochemical screening with plasma or 24-hour urinary fractionated metanephrines must precede thyroid surgery, and if present, pheochromocytoma is resected first after alpha-blockade.",
+      "explanation": "Step 1. Germline RET gain-of-function mutations cause MEN2A and MEN2B, both of which pair medullary thyroid carcinoma (MTC, E18) with adrenal medullary pheochromocytoma (EX.8). Step 2. Operating on an unrecognized pheochromocytoma can trigger massive catecholamine release and fatal intraoperative hypertensive crisis. Step 3. Therefore, biochemical screening with plasma or 24-hour urinary fractionated metanephrines must precede thyroid surgery, and if present, pheochromocytoma is resected first after alpha-blockade. Cross-lecture link: in MEN-2 pheochromocytoma (Zellballen nests with S100-positive sustentacular cells), α-adrenergic blockade must always precede β-blockade before adrenalectomy to prevent unopposed α₁-mediated hypertensive crisis.",
       "choice_rationales": [
         "Correct. Germline RET mutations indicate MEN2; ruling out pheochromocytoma with metanephrines before thyroidectomy prevents lethal intraoperative catecholamine crisis.",
         "Incorrect. Pituitary Cushing disease is not a defining feature of RET-associated MEN2 syndromes.",
@@ -5277,6 +5277,14 @@
         {
           "document": "EX.8 Adrenal Gland Pathology (Scholar Rx Brick)",
           "page": 1
+        },
+        {
+          "document": "E25 Adrenal Pathology Merged RLS.pdf",
+          "page": 52
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 14
         }
       ],
       "ground_truth_confidence": "high",
@@ -5305,7 +5313,7 @@
       "format_type": "vignette",
       "reasoning_order": 3,
       "study_skill": "morphology",
-      "question_type": "Cross-Lecture Synthesis (E11 + E17)",
+      "question_type": "Cross-Lecture Synthesis (E11 + E17 + E34)",
       "tested_concept": "Unlike sporadic primary hyperparathyroidism (usually a single parathyroid adenoma), MEN1-associated hyperparathyroidism presents with asymmetric multiglandular parathyroid hyperplasia alongside pituitary and pancreatic tumors",
       "stem": "A 32-year-old woman treated with cabergoline for a pituitary prolactinoma develops recurrent duodenal ulcers (elevated gastrin) and persistent hypercalcemia with elevated PTH. Compared with sporadic primary hyperparathyroidism, what parathyroid pathology is expected at surgery?",
       "options": [
@@ -5315,7 +5323,7 @@
         "Diffuse parathyroid atrophy from ectopic gastrin-mediated feedback"
       ],
       "correct_index": 1,
-      "explanation": "Step 1. The triad of pituitary prolactinoma (E11), pancreatic gastrinoma, and primary hyperparathyroidism defines MEN1 (autosomal dominant MEN1/menin tumor suppressor loss, E17). Step 2. Whereas ~80–85% of sporadic primary hyperparathyroidism results from a solitary parathyroid adenoma, hereditary MEN1 typically causes asymmetric multiglandular hyperplasia across all four glands. Step 3. Recognizing multiglandular involvement is essential because removing a single enlarged gland leads to persistent or recurrent hyperparathyroidism.",
+      "explanation": "Step 1. The triad of pituitary prolactinoma (E11), pancreatic gastrinoma, and primary hyperparathyroidism defines MEN1 (autosomal dominant MEN1/menin tumor suppressor loss, E17). Step 2. Whereas ~80–85% of sporadic primary hyperparathyroidism results from a solitary parathyroid adenoma, hereditary MEN1 typically causes asymmetric multiglandular hyperplasia across all four glands. Step 3. Recognizing multiglandular involvement is essential because removing a single enlarged gland leads to persistent or recurrent hyperparathyroidism. Cross-lecture link: familial prolactinomas also point to autosomal dominant MEN-1 (clinical rule: ≥2 of the 3 main endocrine components plus ≥1 in a relative), where multigland primary hyperparathyroidism has ~90% penetrance alongside cutaneous angiofibromas, collagenomas, and lipomas.",
       "choice_rationales": [
         "Incorrect. A solitary adenoma with a rim of compressed normal tissue is the classic pattern of sporadic primary hyperparathyroidism rather than MEN1.",
         "Correct. MEN1-associated primary hyperparathyroidism characteristically involves multiglandular (four-gland) asymmetric parathyroid hyperplasia.",
@@ -5330,6 +5338,14 @@
         {
           "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
           "page": 25
+        },
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 11
+        },
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 12
         }
       ],
       "ground_truth_confidence": "high",
@@ -5358,7 +5374,7 @@
       "format_type": "comparison",
       "reasoning_order": 2,
       "study_skill": "morphology",
-      "question_type": "Cross-Lecture Comparison (E17 + E18)",
+      "question_type": "Cross-Lecture Comparison (E17 + E18 + E25 + E34)",
       "tested_concept": "MEN1 (menin) causes parathyroid, pituitary, and pancreatic tumors; MEN2A (RET) causes MTC, pheochromocytoma, and parathyroid hyperplasia; MEN2B (RET) causes aggressive MTC, pheochromocytoma, marfanoid habitus, and mucosal neuromas without parathyroid disease",
       "stem": "A 19-year-old man with a marfanoid habitus and multiple mucosal neuromas of the lips and tongue is diagnosed with medullary thyroid carcinoma and bilateral pheochromocytomas, with normal serum calcium and PTH. Which genetic syndrome and mutation account for this presentation?",
       "options": [
@@ -5368,7 +5384,7 @@
         "Sporadic papillary thyroid carcinoma caused by a BRAF V600E mutation"
       ],
       "correct_index": 2,
-      "explanation": "Step 1. Hereditary multiple endocrine neoplasia syndromes are separated by both gene defect and tumor triad: MEN1 (menin tumor suppressor loss) produces Parathyroid, Pituitary, and Pancreatic tumors (E17). Step 2. Both MEN2A and MEN2B are caused by autosomal dominant gain-of-function RET proto-oncogene mutations and share medullary thyroid carcinoma (MTC) plus pheochromocytoma (E18). Step 3. MEN2A includes primary hyperparathyroidism, whereas MEN2B features mucosal neuromas, marfanoid habitus, and aggressive early-onset MTC without parathyroid hyperplasia.",
+      "explanation": "Step 1. Hereditary multiple endocrine neoplasia syndromes are separated by both gene defect and tumor triad: MEN1 (menin tumor suppressor loss) produces Parathyroid, Pituitary, and Pancreatic tumors (E17). Step 2. Both MEN2A and MEN2B are caused by autosomal dominant gain-of-function RET proto-oncogene mutations and share medullary thyroid carcinoma (MTC) plus pheochromocytoma (E18). Step 3. MEN2A includes primary hyperparathyroidism, whereas MEN2B features mucosal neuromas, marfanoid habitus, and aggressive early-onset MTC without parathyroid hyperplasia. Cross-lecture link: MEN-1 (menin loss-of-function) drives parathyroid hyperplasia (90%), enteropancreatic NETs (30–40%), and pituitary adenomas (30–40%), whereas RET gain-of-function drives MEN-2A/2B medullary thyroid carcinoma and pheochromocytoma.",
       "choice_rationales": [
         "Incorrect. MEN1 (menin mutation) causes parathyroid hyperplasia, pituitary adenomas, and pancreatic neuroendocrine tumors rather than MTC, pheochromocytoma, or mucosal neuromas.",
         "Incorrect. MEN2A features parathyroid hyperplasia alongside MTC and pheochromocytoma, whereas mucosal neuromas and marfanoid habitus define MEN2B.",
@@ -5383,6 +5399,14 @@
         {
           "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
           "page": 32
+        },
+        {
+          "document": "E25 Adrenal Pathology Merged RLS.pdf",
+          "page": 58
+        },
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 11
         }
       ],
       "ground_truth_confidence": "high",
@@ -9614,6 +9638,194 @@
       "original_filename": "Large Sellar Mass Coronal Gadolinium MRI - Radiograph.png + Large Sellar Mass Sagittal Gadolinium MRI - Radiograph.png",
       "visual_target": "Coronal (A) and sagittal (B) post-gadolinium T1 MRI showing a large sellar macroadenoma (yellow arrow) extending upward to elevate the optic chiasm (yellow arrowhead).",
       "visual_clues": "A large intrasellar-to-suprasellar mass (arrow) expands the sella and bows the optic chiasm superiorly (arrowhead)."
+    },
+    {
+      "question_id": "q-e25-xlec-cushing-acth-adrenal-cortex-morphology",
+      "collection": "E25",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "morphology",
+      "question_type": "Cross-Lecture Comparison (E1 + E5 + E24 + E25 + E30)",
+      "source_group_id": "g-70eb187fe51017e65dba",
+      "condition_name": "Adrenal cortex morphology across Cushing etiologies",
+      "condition_overview": "ACTH-dependent Cushing (pituitary or ectopic) causes bilateral cortical hyperplasia, whereas ACTH-independent cortisol adenoma causes atrophy of the adjacent and contralateral cortex, and exogenous steroids cause bilateral cortical atrophy.",
+      "tested_concept": "Trophic ACTH signaling dictates adrenal morphology: suppressed ACTH from a unilateral cortisol-secreting adenoma causes atrophy of the residual ipsilateral and contralateral adrenal cortex, unlike bilateral hyperplasia in pituitary/ectopic ACTH excess",
+      "stem": "A 45-year-old woman with central obesity, purple striae, hypertension, and hypokalemia has elevated 24-hour urine free cortisol, suppressed plasma ACTH (<5 pg/mL), and a 3.2 cm lipid-rich yellow left adrenal mass. What gross and microscopic appearance is expected in her right (contralateral) adrenal gland?",
+      "options": [
+        "Cortical atrophy of the zona fasciculata and reticularis",
+        "Diffuse bilateral nodular hyperplasia of all three cortical zones",
+        "Corticotroph Crooke hyaline change within the adrenal medulla",
+        "Bilateral hemorrhagic necrosis resembling Waterhouse-Friderichsen"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Suppressed plasma ACTH with a unilateral adrenal mass indicates ACTH-independent Cushing syndrome from a cortisol-secreting adrenocortical adenoma. Step 2. Autonomous cortisol exerts strong negative feedback on pituitary corticotrophs, removing trophic ACTH stimulation and causing atrophy of the non-tumoral ipsilateral cortex and the entire contralateral zona fasciculata and reticularis (leaving the renin-regulated zona glomerulosa intact).",
+      "choice_rationales": [
+        "Suppressed ACTH removes trophic drive to the contralateral adrenal, producing cortical atrophy of the zona fasciculata and reticularis.",
+        "Bilateral cortical hyperplasia occurs in ACTH-dependent Cushing (pituitary corticotroph adenoma or ectopic ACTH), where plasma ACTH is elevated.",
+        "Crooke hyaline change occurs in non-neoplastic anterior pituitary corticotrophs under high cortisol, not in the adrenal medulla.",
+        "Waterhouse-Friderichsen syndrome is acute bilateral adrenal hemorrhage from fulminant meningococcemia causing adrenal insufficiency."
+      ],
+      "citations": [
+        {
+          "document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+          "page": 38
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 36
+        },
+        {
+          "document": "E25 Adrenal Pathology Merged RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "question_id": "q-e25-xlec-adrenal-medulla-vs-cortex-embryology-histology",
+      "collection": "E25",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "morphology",
+      "question_type": "Cross-Lecture Comparison (E1 + E24 + E25 + EX.1)",
+      "source_group_id": "g-3e073b104f616379a761",
+      "condition_name": "Adrenal medulla versus cortex embryology and tumors",
+      "condition_overview": "The adrenal cortex derives from mesoderm (steroid-producing lipid-rich cells), while the adrenal medulla derives from neural crest (chromaffin cells forming pheochromocytoma with Zellballen nests and S100 sustentacular cells, or pediatric neuroblastoma with Homer-Wright pseudorosettes).",
+      "tested_concept": "Neural crest-derived pheochromocytoma shows polygonal chromaffin cells in Zellballen nests rimmed by S100-positive sustentacular cells, distinct from mesoderm-derived lipid-rich adrenocortical neoplasms",
+      "stem": "Resection of a vascular adrenal mass from a 39-year-old man with episodic headaches, diaphoresis, and paroxysmal hypertension shows nests of polygonal chief cells (Zellballen) surrounded by S100-positive sustentacular cells. What is the embryologic origin of this tumor, and which feature is required to diagnose malignancy?",
+      "options": [
+        "Intermediate mesoderm; capsular thickness exceeding 5 mm",
+        "Neural crest; presence of metastasis at non-chromaffin sites",
+        "Pharyngeal pouch endoderm; mitotic index above 2 per 10 HPF",
+        "Oral ectoderm; nuclear pleomorphism and giant chromaffin cells"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Episodic hypertension, diaphoresis, headaches, and Zellballen nests with S100-positive sustentacular cells identify pheochromocytoma arising from adrenal medullary chromaffin cells, which derive from neural crest (whereas the adrenal cortex derives from mesoderm). Step 2. Because benign pheochromocytomas frequently show nuclear pleomorphism and atypia, malignancy cannot be reliably called from cytology alone and is definitively established by metastasis to non-chromaffin sites (such as lymph nodes, bone, or liver).",
+      "choice_rationales": [
+        "Intermediate mesoderm forms the steroid-producing adrenal cortex rather than the catecholamine-producing medulla.",
+        "Adrenal medullary chromaffin cells derive from neural crest, and pheochromocytoma malignancy is proven by metastasis to non-chromaffin sites.",
+        "Pharyngeal pouch endoderm forms the parathyroids and thymus, not the adrenal medulla.",
+        "Oral ectoderm (Rathke pouch) forms the anterior pituitary, and nuclear pleomorphism is common even in benign pheochromocytomas."
+      ],
+      "citations": [
+        {
+          "document": "E1 Endocrine Histology RLS.pdf",
+          "page": 44
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 58
+        },
+        {
+          "document": "E25 Adrenal Pathology Merged RLS.pdf",
+          "page": 50
+        }
+      ]
+    },
+    {
+      "question_id": "q-e25-xlec-hypertension-endocrine-differential-labs",
+      "collection": "E25",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Cross-Lecture Comparison (E24 + E25 + E30 + E34)",
+      "source_group_id": "g-68bb41c09894e2f21618",
+      "condition_name": "Secondary endocrine hypertension differential",
+      "condition_overview": "Endocrine causes of hypertension are separated by targeted screening: aldosterone-to-renin ratio (primary aldosteronism), plasma/urine fractionated metanephrines (pheochromocytoma), UFC/1 mg DST/late-night salivary cortisol (Cushing), and IGF-1 (acromegaly).",
+      "tested_concept": "Primary aldosteronism presents with resistant hypertension, hypokalemia, metabolic alkalosis, high plasma aldosterone, and suppressed plasma renin activity, distinguishing it from secondary hyperaldosteronism and pheochromocytoma",
+      "stem": "A 48-year-old man has resistant hypertension (166/100 mmHg on three agents), serum K⁺ 3.1 mEq/L, HCO₃⁻ 30 mEq/L, and a 1.5 cm unilateral adrenal nodule. Which screening laboratory pattern best distinguishes primary hyperaldosteronism from renovascular hypertension and pheochromocytoma?",
+      "options": [
+        "Elevated plasma free metanephrines with suppressed cortisol",
+        "Elevated plasma aldosterone with markedly elevated plasma renin",
+        "Elevated plasma aldosterone with suppressed plasma renin activity",
+        "Elevated late-night salivary cortisol with low serum Na⁺"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Resistant hypertension with hypokalemia and metabolic alkalosis points toward mineralocorticoid excess (increased distal Na⁺ reabsorption and K⁺/H⁺ excretion). Step 2. Autonomous aldosterone secretion from an adrenal adenoma (Conn syndrome) or bilateral hyperplasia expands intravascular volume and suppresses juxtaglomerular renin release (high aldosterone, suppressed renin), whereas renovascular hypertension drives high renin with secondary high aldosterone, and pheochromocytoma elevates fractionated metanephrines.",
+      "choice_rationales": [
+        "Elevated fractionated metanephrines diagnose pheochromocytoma rather than primary aldosteronism.",
+        "Elevated renin alongside elevated aldosterone indicates secondary hyperaldosteronism (such as renal artery stenosis), not primary aldosteronism.",
+        "Autonomous adrenal aldosterone secretion raises aldosterone while volume expansion suppresses plasma renin activity.",
+        "Elevated late-night salivary cortisol screens for Cushing syndrome, which typically preserves or raises serum Na⁺ rather than causing hyponatremia."
+      ],
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 40
+        },
+        {
+          "document": "E25 Adrenal Pathology Merged RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "question_id": "q-e34-xlec-pituitary-stalk-vs-prolactinoma-vs-craniopharyngioma",
+      "collection": "E34",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Cross-Lecture Comparison (E4 + E5 + E11 + E34)",
+      "source_group_id": "g-3eead0d5e84cb169749b",
+      "condition_name": "Sellar and suprasellar mass differential",
+      "condition_overview": "Non-functioning anterior pituitary macroadenomas (usually gonadotroph) elevate the chiasm and impair FSH/LH and GH first while rarely causing central DI, whereas suprasellar craniopharyngiomas (Rathke pouch remnants) frequently cause central DI.",
+      "tested_concept": "Central diabetes insipidus (dilute polyuria with hypernatremia) strongly favors a suprasellar mass such as craniopharyngioma over an intrasellar non-functioning gonadotroph macroadenoma",
+      "stem": "A 14-year-old boy presents with bitemporal hemianopsia, growth arrest, dilute polyuria (urine osmolality 140 mOsm/kg), and serum Na⁺ 150 mEq/L; MRI shows a calcified cystic suprasellar mass. Why does the presence of central diabetes insipidus help distinguish this lesion from a non-functioning anterior pituitary macroadenoma?",
+      "options": [
+        "Non-functioning gonadotroph adenomas are confined below the sella and cannot compress the chiasm",
+        "Non-functioning anterior adenomas destroy posterior pituitary ADH before impairing GH or FSH/LH",
+        "Craniopharyngiomas secrete excess prolactin directly to inhibit renal V₂ aquaporin insertion",
+        "Anterior pituitary adenomas rarely cause central DI compared with suprasellar craniopharyngiomas"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. A calcified cystic suprasellar mass in a child with bitemporal hemianopsia, growth failure, and central diabetes insipidus is classic for craniopharyngioma (derived from Rathke pouch remnants). Step 2. As emphasized in E5 and E34, hypothalamic-posterior pituitary ADH axons are remarkably resistant to pressure from intrasellar anterior pituitary adenomas (which lose GH and FSH/LH earliest and rarely cause central DI), whereas suprasellar tumors like craniopharyngioma commonly injure the stalk/hypothalamus and produce central DI.",
+      "choice_rationales": [
+        "Non-functioning gonadotroph macroadenomas commonly extend superiorly to elevate the optic chiasm and cause bitemporal hemianopsia.",
+        "Anterior pituitary adenomas lose GH and gonadotropins earliest while sparing TSH, ACTH, and posterior pituitary ADH longest.",
+        "Craniopharyngiomas cause central DI by damaging hypothalamic-neurohypophyseal ADH neurons, not via prolactin antagonism of renal V₂ receptors.",
+        "Non-functioning anterior adenomas very rarely cause central DI even with stalk compression, whereas suprasellar craniopharyngiomas frequently do."
+      ],
+      "citations": [
+        {
+          "document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+          "page": 48
+        },
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 16
+        },
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 21
+        },
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 23
+        }
+      ]
     }
   ],
   "cases": [],

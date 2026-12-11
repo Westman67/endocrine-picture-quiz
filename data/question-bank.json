@@ -12990,7 +12990,7 @@
       "format_type": "vignette",
       "reasoning_order": 3,
       "study_skill": "mechanism",
-      "question_type": "Cross-Lecture Synthesis (E11 + E15 + E20)",
+      "question_type": "Cross-Lecture Synthesis (E11 + E15 + E20 + E24 + E27)",
       "tested_concept": "Because cortisol is essential for gluconeogenesis and permissive counter-regulatory synergy (E20), initiating levothyroxine (E15) before hydrocortisone in panhypopituitarism (E11) accelerates cortisol clearance and precipitates acute adrenal crisis",
       "stem": "A woman with postpartum panhypopituitarism (Sheehan syndrome) has both central adrenal insufficiency and central hypothyroidism. Integrating endocrine hormone interactions, why must hydrocortisone be started before levothyroxine?",
       "options": [
@@ -13000,7 +13000,7 @@
         "Hydrocortisone inhibits thyroid peroxidase until free T₄ normalizes"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Cortisol is essential for survival (~24 h without replacement) because it sustains hepatic gluconeogenesis and provides permissive synergy with catecholamines and glucagon (E20). Step 2. Thyroid hormone increases basal metabolic rate and accelerates hepatic metabolism/clearance of cortisol (E15/E20). Step 3. In panhypopituitarism (E11), starting levothyroxine before glucocorticoid replacement depletes residual cortisol reserves and can precipitate life-threatening acute adrenal crisis.",
+      "explanation": "Step 1. Cortisol is essential for survival (~24 h without replacement) because it sustains hepatic gluconeogenesis and provides permissive synergy with catecholamines and glucagon (E20). Step 2. Thyroid hormone increases basal metabolic rate and accelerates hepatic metabolism/clearance of cortisol (E15/E20). Step 3. In panhypopituitarism (E11), starting levothyroxine before glucocorticoid replacement depletes residual cortisol reserves and can precipitate life-threatening acute adrenal crisis. Cross-lecture link: glucocorticoids exert a permissive effect on vascular α₁-adrenergic catecholamine tone and hepatic gluconeogenesis, which is why hydrocortisone must always precede levothyroxine in panhypopituitarism to avoid precipitating adrenal crisis.",
       "choice_rationales": [
         "Correct: hydrocortisone first replaces cortisol that supports glucose supply and vascular responses. If levothyroxine came first it would speed cortisol clearance and demand, which could trigger crisis.",
         "Incorrect: hydrocortisone replaces cortisol and cannot restore infarcted thyrotrophs.",
@@ -13019,6 +13019,14 @@
         {
           "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
           "page": 26
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 20
+        },
+        {
+          "document": "E27 Corticosteroids Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 15
         }
       ],
       "ground_truth_confidence": "high",
@@ -13047,7 +13055,7 @@
       "format_type": "vignette",
       "reasoning_order": 3,
       "study_skill": "mechanism",
-      "question_type": "Cross-Lecture Synthesis (E11 + E20)",
+      "question_type": "Cross-Lecture Synthesis (E11 + E20 + E28 + E32 + E34)",
       "tested_concept": "Chronic growth hormone excess in acromegaly (E11) exaggerates GH's normal counter-regulatory glucose-sparing actions—promoting adipose lipolysis and decreasing peripheral insulin sensitivity (E20)—leading to impaired glucose tolerance",
       "stem": "A 49-year-old man with acromegaly (elevated IGF-1 and unsuppressed GH on oral glucose tolerance testing) is newly diagnosed with diabetes mellitus. Which normal metabolic action of growth hormone directly drives this hyperglycemia?",
       "options": [
@@ -13057,7 +13065,7 @@
         "Accelerated skeletal muscle glucose uptake via upregulated GLUT4"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. In normal energy homeostasis, growth hormone acts as a glucose-sparing counter-regulatory hormone by promoting adipose tissue lipolysis (elevating FFA) and decreasing peripheral insulin sensitivity in muscle and fat (E20). Step 2. In acromegaly (E11), autonomous GH secretion from a somatotroph adenoma persistently exaggerates these diabetogenic effects. Step 3. Chronic peripheral insulin resistance and increased hepatic glucose output frequently produce impaired glucose tolerance or overt secondary diabetes mellitus.",
+      "explanation": "Step 1. In normal energy homeostasis, growth hormone acts as a glucose-sparing counter-regulatory hormone by promoting adipose tissue lipolysis (elevating FFA) and decreasing peripheral insulin sensitivity in muscle and fat (E20). Step 2. In acromegaly (E11), autonomous GH secretion from a somatotroph adenoma persistently exaggerates these diabetogenic effects. Step 3. Chronic peripheral insulin resistance and increased hepatic glucose output frequently produce impaired glucose tolerance or overt secondary diabetes mellitus. Cross-lecture link: as reinforced in the E32 counter-regulatory framework and E34 gigantism variation, GH-induced insulin resistance causes type 2 diabetes mellitus in up to 40% of patients with untreated growth hormone excess.",
       "choice_rationales": [
         "Correct. Growth hormone's counter-regulatory lipolysis and peripheral insulin resistance directly explain secondary hyperglycemia and diabetes in acromegaly.",
         "Incorrect. Acromegaly causes secondary insulin resistance rather than autoimmune beta-cell destruction.",
@@ -13072,6 +13080,14 @@
         {
           "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
           "page": 25
+        },
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 12
+        },
+        {
+          "document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+          "page": 35
         }
       ],
       "ground_truth_confidence": "high",
@@ -18768,6 +18784,190 @@
       "original_filename": "Estrogen Regulation of Bone Remodeling - Diagram.png",
       "visual_target": "Bone remodeling diagram showing Hormone X acting on osteocytes (↓ apoptosis), osteoblasts (↓ apoptosis, ↓ oxidative stress, ↓ NF-κB), T-cells, and osteoclasts (↑ apoptosis, ↓ RANKL differentiation).",
       "visual_clues": "Hormone X maintains bone formation by decreasing osteoblast apoptosis while inhibiting bone resorption by increasing osteoclast apoptosis and blocking RANKL differentiation."
+    },
+    {
+      "question_id": "q-e28-xlec-counter-regulatory-cascade-dka-hhs",
+      "collection": "E28",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Synthesis (E20 + E24 + E28 + E32 + E35)",
+      "source_group_id": "g-e8691f841fca5a184832",
+      "condition_name": "DKA versus HHS pathophysiology",
+      "condition_overview": "Acute illness surges glucagon, cortisol, catecholamines, and growth hormone; absolute insulin deficiency drives uncontrolled lipolysis and high-anion-gap ketoacidosis (DKA), whereas residual insulin in type 2 diabetes restrains ketogenesis while permitting severe hyperosmolarity (HHS).",
+      "tested_concept": "Counter-regulatory hormone surge precipitates both DKA and HHS, but residual endogenous insulin in type 2 diabetes suppresses adipose hormone-sensitive lipase and hepatic ketogenesis, separating HHS from DKA",
+      "stem": "Two hospitalized diabetic patients develop severe sepsis with surges in glucagon, cortisol, catecholamines, and growth hormone. Patient A has glucose 430 mg/dL, HCO₃⁻ 9 mEq/L, and β-hydroxybutyrate 5 mmol/L; Patient B has glucose 842 mg/dL, HCO₃⁻ 23 mEq/L, and normal ketones. What physiologic difference best explains Patient B's absence of ketoacidosis?",
+      "options": [
+        "Residual endogenous insulin suppresses hormone-sensitive lipase and ketogenesis",
+        "Hyperosmolality above 330 mOsm/kg blocks hepatic beta-oxidation of fatty acids",
+        "Pancreatic alpha cells fail to secrete glucagon during sepsis in type 2 diabetes",
+        "Renal tubular bicarbonate reabsorption increases directly with blood glucose"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Infection triggers a surge of counter-regulatory hormones (glucagon, cortisol, epinephrine, GH) that antagonize insulin and raise hepatic glucose output in both patients. Step 2. Patient A has absolute insulin deficiency (DKA), allowing unrestrained lipolysis and hepatic ketogenesis (β-hydroxybutyrate, acetoacetate, acetone) to produce high-anion-gap metabolic acidosis, whereas Patient B retains enough endogenous insulin to inhibit adipose hormone-sensitive lipase and prevent ketosis despite extreme hyperosmolar hyperglycemia (HHS).",
+      "choice_rationales": [
+        "Even small amounts of residual endogenous insulin inhibit adipose lipolysis and hepatic ketogenesis, preventing ketoacidosis in HHS.",
+        "Severe hyperosmolality results from osmotic diuresis and water deficit and does not inhibit hepatic fatty-acid oxidation.",
+        "Glucagon surges during acute illness in both type 1 and type 2 diabetes, driving hepatic gluconeogenesis.",
+        "Hyperglycemia causes osmotic diuresis rather than augmenting tubular bicarbonate reabsorption."
+      ],
+      "citations": [
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 32
+        },
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 33
+        },
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "question_id": "q-e22-xlec-obesity-leptin-incretin-insulin-resistance",
+      "collection": "E22",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Cross-Lecture Synthesis (E20 + E21 + E22 + E28 + E32)",
+      "source_group_id": "g-b0765e95ac34db6da576",
+      "condition_name": "Obesity energy homeostasis and compensatory hyperinsulinemia",
+      "condition_overview": "Obesity features high circulating leptin with hypothalamic leptin resistance, decreased adiponectin, and peripheral insulin resistance compensated early by hyperinsulinemia.",
+      "tested_concept": "In common obesity (BMI >30), adipose tissue secretes high leptin with central hypothalamic resistance (impaired POMC/CART satiety signaling), low adiponectin, and compensatory hyperinsulinemia that masks early insulin resistance",
+      "stem": "A 44-year-old man with BMI 35 kg/m², waist 43 inches, and fasting glucose 96 mg/dL shows markedly elevated 24-hour plasma insulin levels after standard meals. Which hormonal profile best characterizes his adipose-hypothalamic-pancreatic axis?",
+      "options": [
+        "Absent circulating leptin, high adiponectin, and suppressed C-peptide",
+        "Elevated leptin with central resistance, low adiponectin, and hyperinsulinemia",
+        "Elevated ghrelin during feeding, high adiponectin, and low fasting insulin",
+        "Suppressed NPY/AgRP tone, low leptin, and absolute beta-cell deficiency"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. In common obesity, expanded adipose mass secretes high circulating leptin, but hypothalamic arcuate neurons exhibit leptin resistance (blunted POMC/CART anorexigenic signaling), while insulin-sensitizing adiponectin falls. Step 2. Simultaneously, obesity-driven hepatic and skeletal-muscle insulin resistance forces a healthy pancreas to secrete compensatory hyperinsulinemia, keeping fasting glucose temporarily normal before beta cells eventually fail.",
+      "choice_rationales": [
+        "Absent leptin occurs in rare congenital leptin deficiency rather than typical adult obesity, and C-peptide is elevated with hyperinsulinemia.",
+        "Common obesity pairs high circulating leptin (with central resistance) and low adiponectin with compensatory hyperinsulinemia.",
+        "Ghrelin peaks before meals and falls after eating, while adiponectin falls rather than rises in obesity.",
+        "Early obesity features compensatory hyperinsulinemia rather than absolute beta-cell deficiency."
+      ],
+      "citations": [
+        {
+          "document": "E22 Body Weight Control RLS.pdf",
+          "page": 22
+        },
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "question_id": "q-e24-xlec-cah-17alpha-vs-21-vs-11beta-potassium-bp",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Cross-Lecture Comparison (E24 + E25 + E30)",
+      "source_group_id": "g-42d40d3256415d934d5f",
+      "condition_name": "Congenital adrenal hyperplasia enzyme blocks",
+      "condition_overview": "21-hydroxylase deficiency causes hypotension, hyperkalemia, and virilization; 11β-hydroxylase deficiency causes hypertension (DOC excess), hypokalemia, and virilization; 17α-hydroxylase deficiency causes hypertension (DOC excess), hypokalemia, and deficient sex steroids.",
+      "tested_concept": "Differentiating 21-hydroxylase, 11β-hydroxylase, and 17α-hydroxylase CAH by blood pressure, serum K⁺, deoxycorticosterone (DOC) accumulation, and androgen/sex-steroid status",
+      "stem": "A 16-year-old phenotypic girl with primary amenorrhea and absent axillary/pubic hair has blood pressure 162/98 mmHg, serum K⁺ 2.9 mEq/L, suppressed renin, elevated ACTH, and bilateral adrenal hyperplasia. Which enzyme deficiency explains both her hypertension and lack of secondary sexual development?",
+      "options": [
+        "11β-hydroxylase deficiency",
+        "21-hydroxylase deficiency",
+        "17α-hydroxylase deficiency",
+        "Aldosterone synthase deficiency"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Low cortisol triggers elevated ACTH and bilateral adrenal hyperplasia in all classic CAH variants, but the upstream steroid intermediates determine blood pressure, K⁺, and sex steroids. Step 2. In 17α-hydroxylase deficiency, neither cortisol nor adrenal/gonadal sex steroids (androgens/estrogens) can be synthesized (causing sexual infantilism and primary amenorrhea), while precursors shunt into mineralocorticoid deoxycorticosterone (DOC), causing hypertension and hypokalemia.",
+      "choice_rationales": [
+        "11β-hydroxylase deficiency causes DOC-mediated hypertension and hypokalemia, but shunts precursors into excess androgens causing virilization rather than absent puberty.",
+        "21-hydroxylase deficiency causes salt-wasting hypotension, hyperkalemia, and androgen excess (virilization) rather than hypertension and absent hair.",
+        "17α-hydroxylase deficiency blocks both cortisol and sex-steroid synthesis while shunting precursors to DOC, causing HTN, hypokalemia, and absent puberty.",
+        "Aldosterone synthase deficiency causes isolated mineralocorticoid deficiency (hypotension and hyperkalemia) with normal cortisol and sex steroids."
+      ],
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+          "page": 45
+        },
+        {
+          "document": "E25 Adrenal Pathology Merged RLS.pdf",
+          "page": 26
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "question_id": "q-e31-xlec-cpeptide-copeptin-surrogate-secretion",
+      "collection": "E31",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Cross-Lecture Comparison (E1 + E2 + E7 + E28 + E31)",
+      "source_group_id": "g-a24cfd3f770587b07e10",
+      "condition_name": "Prohormone cleavage surrogate markers (C-peptide and copeptin)",
+      "condition_overview": "C-peptide is cosecreted 1:1 with endogenous insulin (absent in exogenous insulin), and copeptin is cosecreted 1:1 with endogenous arginine vasopressin (low in AVP deficiency, high in AVP resistance).",
+      "tested_concept": "C-peptide and copeptin are equimolar peptide cleavage surrogates: low C-peptide with high insulin proves exogenous insulin administration, while high baseline copeptin distinguishes AVP resistance from AVP deficiency",
+      "stem": "A 31-year-old nurse presents with recurrent fasting hypoglycemia (glucose 42 mg/dL), markedly elevated plasma insulin, and undetectable serum C-peptide. Which diagnostic pair correctly interprets this finding and names the analogous equimolar posterior-pituitary cleavage marker?",
+      "options": [
+        "Autoimmune type 1 diabetes; chromogranin A for adrenal cortex",
+        "Pancreatic beta-cell insulinoma; neurophysin for oxytocin only",
+        "Surreptitious sulfonylurea ingestion; copeptin for AVP secretion",
+        "Exogenous insulin administration; copeptin for AVP secretion"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Proinsulin is cleaved in beta-cell secretory granules into equimolar insulin and C-peptide; commercial insulin preparations contain no C-peptide, so high plasma insulin paired with undetectable C-peptide establishes exogenous insulin administration (whereas insulinoma and sulfonylureas raise both insulin and C-peptide). Step 2. Analogously, prepro-AVP is cleaved into equimolar AVP and stable copeptin, which serves as a reliable surrogate marker of posterior pituitary vasopressin secretion.",
+      "choice_rationales": [
+        "Autoimmune type 1 diabetes causes hyperglycemia with low insulin and low C-peptide, not hyperinsulinemic hypoglycemia.",
+        "An insulinoma secretes endogenous proinsulin, raising both insulin and C-peptide together.",
+        "Sulfonylureas stimulate endogenous beta-cell release, elevating both insulin and C-peptide rather than suppressing C-peptide.",
+        "High insulin with suppressed C-peptide confirms exogenous insulin, and copeptin is the equimolar surrogate marker cleaved with AVP."
+      ],
+      "citations": [
+        {
+          "document": "E1 Endocrine Histology RLS.pdf",
+          "page": 38
+        },
+        {
+          "document": "E7 Posterior Pituitary Hormones RLS.pdf",
+          "page": 10
+        },
+        {
+          "document": "E28 Physiology of the Endocrine Pancreas RLS.pdf",
+          "page": 12
+        },
+        {
+          "document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+          "page": 30
+        }
+      ]
     }
   ],
   "cases": [],

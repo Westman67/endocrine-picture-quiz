@@ -311,16 +311,16 @@ test('Quiz 1 (E1-E9 + EX.1-EX.5), Quiz 2 (E10-E23 + EX.6-EX.12), and Post Quiz (
         ['E19', 17, 'quiz2'],
         ['E20', 15, 'quiz2'],
         ['E21', 17, 'postquiz'],
-        ['E22', 21, 'postquiz'],
-        ['E24', 26, 'postquiz'],
-        ['E25', 15, 'postquiz'],
-        ['E27', 10, 'postquiz'],
-        ['E28', 10, 'postquiz'],
-        ['E29', 18, 'postquiz'],
+        ['E22', 22, 'postquiz'],
+        ['E24', 27, 'postquiz'],
+        ['E25', 18, 'postquiz'],
+        ['E27', 12, 'postquiz'],
+        ['E28', 11, 'postquiz'],
+        ['E29', 20, 'postquiz'],
         ['E30', 6, 'postquiz'],
-        ['E31', 10, 'postquiz'],
+        ['E31', 11, 'postquiz'],
         ['E32', 11, 'postquiz'],
-        ['E34', 11, 'postquiz'],
+        ['E34', 12, 'postquiz'],
         ['E35', 9, 'postquiz'],
     ]) {
         const qs = allCore.filter(q => q.collection === lec);
@@ -329,6 +329,6 @@ test('Quiz 1 (E1-E9 + EX.1-EX.5), Quiz 2 (E10-E23 + EX.6-EX.12), and Post Quiz (
     }
     assert.equal(casesList.length, 17, `expected 17 clinical cases (4 E11 + 2 Quiz 2 cross-lecture + 2 E24 Post Quiz + 1 E23 hypocalcemia lab differential + 2 E30 adrenal + 1 E32 diabetes/HHS + 2 E34 prolactinoma/gigantism + 3 E35 diabetes/DKA cases), got ${casesList.length}`);
     const crossLectureQs = allCore.filter(q => /Cross-Lecture/i.test(q.question_type || ''));
-    assert.ok(crossLectureQs.length >= 34, `expected at least 34 integrated cross-lecture items across Physio/Patho/Pharm, got ${crossLectureQs.length}`);
+    assert.ok(crossLectureQs.length >= 46, `expected at least 46 integrated cross-lecture items across Physio/Patho/Pharm, got ${crossLectureQs.length}`);
     assert.equal(allCore.filter(q => matchesExamScope(q, 'all')).length, allCore.length);
 });
