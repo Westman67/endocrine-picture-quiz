@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { empty, filtered, session, see, answer, override, totals, canReveal, validateImport, ordered, caseSession, allCasesSession, combinedSession, CONTENT_CATEGORIES, VISUAL_FILTERS, defaultSettings, normalizeSettings } from '../engine.js';
-import { BANKS, CLINICAL_CASES, PHARMACOLOGY, COMBINED, STUDY_SECTIONS, EXAM_SCOPES, DEFAULT_EXAM_SCOPE, inferExamBlock, resolveExamScope, matchesExamScope, resolveBankConfig } from '../bank-config.js';
+import { BANKS, CLINICAL_CASES, PHARMACOLOGY, LECTURE_SUPPLIED, COMBINED, STUDY_SECTIONS, lectureSuppliedGroup, studySectionCounts, EXAM_SCOPES, DEFAULT_EXAM_SCOPE, inferExamBlock, resolveExamScope, matchesExamScope, resolveBankConfig } from '../bank-config.js';
 
 const base = path.resolve(import.meta.dirname, '..');
 const physBankPayload = JSON.parse(fs.readFileSync(path.join(base, 'data/physiology/question-bank.json'), 'utf8'));
@@ -23,13 +23,14 @@ const casesBank = casesBankPayload.questions;
 const casesList = casesBankPayload.cases || [];
 const casesSources = JSON.parse(fs.readFileSync(path.join(base, 'data/clinical-cases/source-manifest.json'), 'utf8')).sources;
 
-test('4-section Endocrine bank config resolves cleanly with isolated storage keys', () => {
-    assert.equal(STUDY_SECTIONS.length, 4);
+test('5-section Endocrine bank config resolves cleanly with isolated storage keys', () => {
+    assert.equal(STUDY_SECTIONS.length, 5);
     assert.equal(resolveBankConfig('').id, 'physiology');
     assert.equal(resolveBankConfig('?bank=pathology').id, 'pathology');
     assert.equal(resolveBankConfig('?bank=pharmacology').id, 'pharmacology');
     assert.equal(resolveBankConfig('?bank=clinical-cases').id, 'clinical-cases');
     assert.equal(resolveBankConfig('?bank=combined').id, 'combined');
+    assert.equal(resolveBankConfig('?bank=lecture-supplied').id, 'lecture-supplied');
     assert.equal(resolveBankConfig('?bank=notebook').id, 'combined');
     const keys = new Set([
         BANKS.physiology.progressKey,
@@ -37,8 +38,9 @@ test('4-section Endocrine bank config resolves cleanly with isolated storage key
         PHARMACOLOGY.progressKey,
         CLINICAL_CASES.progressKey,
         COMBINED.progressKey,
+        LECTURE_SUPPLIED.progressKey,
     ]);
-    assert.equal(keys.size, 5);
+    assert.equal(keys.size, 6);
     for (const k of keys) assert.match(k, /^endocrine-/);
 });
 
@@ -53,11 +55,25 @@ function validateBankIntegrity(questions, manifestSources, label) {
         assert.ok(validFormats.has(q.format_type), `${label} ${q.question_id}: invalid format_type ${q.format_type}`);
         assert.ok([1, 2, 3].includes(q.reasoning_order), `${label} ${q.question_id}: invalid reasoning_order ${q.reasoning_order}`);
         assert.ok(q.citations?.length > 0, `${label} ${q.question_id}: missing citations`);
-        assert.equal(q.options.length, 4);
-        assert.equal(new Set(q.options.map(s => s.trim().toLowerCase())).size, 4);
-        assert.equal(q.choice_rationales.length, 4);
-        assert.ok(q.choice_rationales.every(s => s.trim().length > 20));
-        assert.notEqual(q.choice_rationales[q.correct_index].trim(), q.explanation.trim());
+        const sourceReview = q.format_version === 'source-review-v1';
+        const choices = q.options.map(option => option.trim().toLowerCase());
+        if (sourceReview) {
+            assert.ok(choices.length >= 3 && choices.length <= 6);
+            assert.equal(choices.filter(option => option === choices[q.correct_index]).length, 1);
+            assert.equal(q.source_review.answer_letter, 'ABCDEF'[q.correct_index]);
+            assert.equal(q.exam_block, q.collection === 'E24' ? 'postquiz' : 'quiz2');
+            for (const picture of q.about_images || []) {
+                assert.equal(fs.readFileSync(path.join(base, picture.image)).subarray(8, 12).toString(), 'WEBP');
+            }
+        } else {
+            assert.equal(choices.length, 4);
+            assert.equal(new Set(choices).size, 4);
+        }
+        if (!sourceReview || q.choice_rationales) {
+            assert.equal(q.choice_rationales.length, choices.length);
+            assert.ok(q.choice_rationales.every(s => s.trim().length > 20));
+            assert.notEqual(q.choice_rationales[q.correct_index].trim(), q.explanation.trim());
+        }
 
         if (q.visual_kind !== 'table' && q.visual_kind !== 'text') {
             const s = manifestSources.find(x => x.source_id === q.source_id);
@@ -77,7 +93,7 @@ function validateBankIntegrity(questions, manifestSources, label) {
     }
 }
 
-test('all four endocrine banks pass full lineage, asset, and schema v2 checks', () => {
+test('all endocrine banks pass full lineage, asset, and schema v2 checks', () => {
     assert.ok(bank.length >= 139, `expected >= 139 physiology questions, got ${bank.length}`);
     assert.ok(bank.filter(q => q.collection === 'E9').length >= 20, 'expected >= 20 E9 questions in physiology');
     assert.equal(bank.filter(q => q.collection === 'E9' && q.visual_kind === 'image').length, 7, 'expected all 7 E9 visual questions in physiology');
@@ -345,4 +361,29 @@ test('visual format filter cleanly separates With pictures vs Text-only question
     assert.ok(pics.every(q => q.visual_kind !== 'text'));
     assert.ok(texts.every(q => q.visual_kind === 'text'));
     assert.equal(pics.length + texts.length, bank.length);
+});
+
+test('Lecture Supplied uses original IDs and groups every EX item in one block', () => {
+    const supplied = JSON.parse(fs.readFileSync(path.join(base, 'data/lecture-supplied/question-bank.json'), 'utf8')).questions;
+    const stored = {
+        physiology: bank, pathology: pathBank, pharmacology: pharmBank, 'clinical-cases': casesBank,
+        'lecture-supplied': supplied,
+    };
+    validateBankIntegrity(supplied, [], 'supplied');
+    const grouped = Object.entries(stored).flatMap(([section, qs]) =>
+        qs.map(q => [q, lectureSuppliedGroup(q, section)]).filter(([, group]) => group)
+    );
+    const expected = { E13: 6, E17: 9, E24: 41, E36: 27, EX: 150 };
+    for (const [group, count] of Object.entries(expected)) {
+        assert.equal(grouped.filter(([, found]) => found === group).length, count);
+    }
+    assert.equal(new Set(grouped.map(([q]) => q.question_id)).size, 233);
+    const counts = studySectionCounts(stored);
+    assert.equal(counts['lecture-supplied'], 233);
+    assert.equal(counts.total, Object.values(stored).reduce((count, qs) => count + qs.length, 0));
+    for (const q of supplied) {
+        const sessionItem = session([q], 'learn', 'all').items[0];
+        assert.deepEqual(sessionItem.order, q.options.map((_, i) => i));
+    }
+    assert.equal(supplied.filter(q => q.visual_kind === 'table').length, 3);
 });

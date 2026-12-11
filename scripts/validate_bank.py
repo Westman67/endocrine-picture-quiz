@@ -47,7 +47,15 @@ def load(path: Path) -> Any:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def is_source_review(question: dict[str, Any]) -> bool:
+    return question.get("format_version") == "source-review-v1"
+
+
 def option_count(question: dict[str, Any]) -> int:
+    if is_source_review(question):
+        choices = question.get("options")
+        if isinstance(choices, list) and 3 <= len(choices) <= 6:
+            return len(choices)
     return 5 if str(question.get("format_version", "")).startswith(CLINICAL_FORMAT_PREFIX) else 4
 
 
@@ -254,13 +262,35 @@ def validate(manifest_path: Path, bank_path: Path) -> list[str]:
         elif any(not isinstance(option, str) or not option.strip() for option in options):
             errors.append(f"{label}: every option must be a non-empty string")
         elif len({" ".join(option.casefold().split()) for option in options}) != n:
-            errors.append(f"{label}: options must be unique")
+            key = question.get("correct_index")
+            # A facsimile import may repeat unmarked choices if the marked answer is distinct.
+            if not (is_source_review(question) and type(key) is int and 0 <= key < n
+                    and sum(option.casefold().split() == options[key].casefold().split()
+                            for option in options) == 1):
+                errors.append(f"{label}: options must be unique")
+
+        if is_source_review(question):
+            item = question.get("source_review")
+            if (
+                not isinstance(item, dict)
+                or type(item.get("number")) is not int
+                or item["number"] < 1
+                or not re.fullmatch(r"[0-9a-f]{64}", str(item.get("source_document_sha256", "")))
+                or type(item.get("handout_page")) is not int
+                or item["handout_page"] < 1
+                or type(item.get("handout_panel")) is not int
+                or item["handout_panel"] < 1
+                or type(question.get("correct_index")) is not int
+                or not 0 <= question["correct_index"] < n
+                or item.get("answer_letter") != "ABCDEF"[question["correct_index"]]
+            ):
+                errors.append(f"{label}: source review needs original question, page, panel, PDF hash and marked answer")
 
         correct_index = question.get("correct_index")
         if not isinstance(correct_index, int) or isinstance(correct_index, bool) or not 0 <= correct_index < n:
             errors.append(f"{label}: correct_index must be an integer from 0 through {n - 1}")
 
-        if schema_version >= 2:
+        if schema_version >= 2 and (not is_source_review(question) or "choice_rationales" in question):
             rationales = question.get("choice_rationales")
             if not isinstance(rationales, list) or len(rationales) != n:
                 errors.append(f"{label}: choice_rationales must contain exactly {n} entries")

@@ -469,9 +469,9 @@
         ],
         [
           {
-            "image": "assets/display/exp-23fdc1106d0b.webp",
-            "caption": "Somatostatin growth hormone feedback",
-            "source": "3rd party (Boards & Beyond)"
+            "image": "assets/display/exp-93dd3454d859.webp",
+            "caption": "Somatostatin Peptides and Octreotide",
+            "source": "Lecture E6"
           }
         ]
       ]
@@ -6212,8 +6212,20 @@
             "source": "Lecture E24"
           }
         ],
-        null,
-        null
+        [
+          {
+            "image": "assets/display/exp-1994e81ab6b8.webp",
+            "caption": "Classification and Therapeutic Overview Some glucocorticoids (ex prednisone, cortisol) have mineralocorticoid activity",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-26e932d89bcd.webp",
+            "caption": "Synthetic Corticosteroid Relative Potency Table",
+            "source": "Lecture E24"
+          }
+        ]
       ]
     },
     {
@@ -6273,9 +6285,9 @@
         ],
         [
           {
-            "image": "assets/display/exp-1b229846a2dd.webp",
-            "caption": "Spironolactone adverse effects",
-            "source": "3rd party (Boards & Beyond)"
+            "image": "assets/display/exp-1994e81ab6b8.webp",
+            "caption": "Classification and Therapeutic Overview Some glucocorticoids (ex prednisone, cortisol) have mineralocorticoid activity",
+            "source": "Lecture E27"
           }
         ],
         [
@@ -7457,9 +7469,9 @@
         ],
         [
           {
-            "image": "assets/display/exp-fc4d9ace3cb8.webp",
-            "caption": "DPP4 inhibition and incretin effects",
-            "source": "3rd party (Boards & Beyond)"
+            "image": "assets/display/exp-d1555860b7a2.webp",
+            "caption": "Incretin Actions and DPP-4 Inhibition",
+            "source": "Lecture E29"
           }
         ],
         [
@@ -8410,8 +8422,20 @@
             "source": "Lecture E27"
           }
         ],
-        null,
-        null
+        [
+          {
+            "image": "assets/display/exp-26e932d89bcd.webp",
+            "caption": "Synthetic Corticosteroid Relative Potency Table",
+            "source": "Lecture E24"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-1994e81ab6b8.webp",
+            "caption": "Classification and Therapeutic Overview Some glucocorticoids (ex prednisone, cortisol) have mineralocorticoid activity",
+            "source": "Lecture E27"
+          }
+        ]
       ]
     },
     {
@@ -9299,6 +9323,415 @@
             "source": "Lecture E27"
           }
         ]
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-09",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "except",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-4f7608186b616e4056a",
+      "tested_concept": "Pharmacology of Osteoporosis",
+      "stem": "Which statement about the mechanism of action of osteoporosis treatments is FALSE?",
+      "options": [
+        "Bisphosphonates bind to bone surfaces and, upon osteoclast uptake, inhibit farnesyl pyrophosphate synthase, disrupting prenylation of proteins essential for osteoclast function and survival.",
+        "SERMs like raloxifene act as estrogen agonists in bone, reducing bone resorption.",
+        "Denosumab is a monoclonal antibody that binds RANK ligand (RANKL), preventing osteoclast formation and reducing bone resorption.",
+        "Romosozumab targets RANKL to block osteoclast maturation and resorptive activity, functioning similarly to antiresorptives like denosumab.",
+        "Teriparatide is a PTH analog that binds PTH1 receptors on osteoblasts, stimulating bone formation."
+      ],
+      "correct_index": 3,
+      "explanation": "Romosozumab binds sclerostin, not RANKL. The false statement is the one that assigns denosumab’s target to romosozumab.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, lower slide",
+          "page": 4
+        }
+      ],
+      "source_review": {
+        "number": 9,
+        "answer_letter": "D",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 4,
+        "handout_panel": 2,
+        "split_pdf_pages": [
+          8
+        ]
+      },
+      "related_lectures": [
+        "E14",
+        "E19"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-4f7608186b616e40.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 8"
+        }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-0783e9687094deb633b8.webp",
+            "caption": "Nitrogen-Containing Bisphosphonates — FPPS Inhibition",
+            "source": "Lecture E19 (p. 13)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-2f45d34f2883e689e70c.webp",
+            "caption": "GH, Mecasermin & Pegvisomant Pharmacology",
+            "source": "Lecture E6 (p. 11)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-b64a2208effb969e5639.webp",
+            "caption": "RANKL/OPG Axis & Denosumab Integration",
+            "source": "Lecture E19 (p. 12)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-945018377b9a187832b8.webp",
+            "caption": "RANK / RANKL / OPG Bone Resorption Pathway",
+            "source": "Lecture E14 (p. 36)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-cf4528874f7ab5cc0671.webp",
+            "caption": "Intermittent vs. Continuous PTH Effects on Bone",
+            "source": "Lecture E14 (p. 40)"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-17",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-aa4f5dd738358c2537a",
+      "tested_concept": "Osteoporosis: Anabolic Therapy",
+      "stem": "69-year-old woman with postmenopausal osteoporosis and two vertebral compression fractures in the past year despite adequate calcium and vitamin D. Lumbar spine T-score −3.2. Most osteoporosis drugs reduce bone resorption, but one agent significantly increases bone formation by stimulating osteoblasts. Which agent has this mechanism?",
+      "options": [
+        "Zoledronic acid",
+        "Denosumab",
+        "Teriparatide (PTH 1-34)",
+        "Calcitonin"
+      ],
+      "correct_index": 2,
+      "explanation": "Teriparatide is the marked anabolic PTH fragment. The review contrasts stimulation of osteoblasts and bone formation with drugs that predominantly reduce resorption.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, lower slide",
+          "page": 10
+        }
+      ],
+      "source_review": {
+        "number": 17,
+        "answer_letter": "C",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 10,
+        "handout_panel": 2,
+        "split_pdf_pages": [
+          20
+        ]
+      },
+      "related_lectures": [
+        "E14",
+        "E19"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-aa4f5dd738358c25.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 20"
+        }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-b64a2208effb969e5639.webp",
+            "caption": "RANKL/OPG Axis & Denosumab Integration",
+            "source": "Lecture E19 (p. 12)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-cf4528874f7ab5cc0671.webp",
+            "caption": "Intermittent vs. Continuous PTH Effects on Bone",
+            "source": "Lecture E14 (p. 40)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-0b19caadc416c88192b0.webp",
+            "caption": "Parafollicular (C) Cells",
+            "source": "Lecture E1 (p. 36)"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-18",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-f7ac8d490cc10b7fdc9",
+      "tested_concept": "Osteoporosis: RANKL Inhibition",
+      "stem": "74-year-old woman with severe osteoporosis cannot tolerate oral bisphosphonates (GI side effects). Her physician recommends an injectable therapy that binds RANK ligand, inhibiting osteoclast formation and bone resorption. Which agent fits?",
+      "options": [
+        "Romosozumab",
+        "Denosumab",
+        "Zoledronate",
+        "Sclerostin"
+      ],
+      "correct_index": 1,
+      "explanation": "Denosumab binds RANKL and inhibits osteoclast formation and bone resorption. The review contrasts this target with sclerostin, the target of romosozumab.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, upper slide",
+          "page": 11
+        }
+      ],
+      "source_review": {
+        "number": 18,
+        "answer_letter": "B",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 11,
+        "handout_panel": 1,
+        "split_pdf_pages": [
+          21
+        ]
+      },
+      "related_lectures": [
+        "E14",
+        "E19"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-f7ac8d490cc10b7f.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 21"
+        }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-08d630069728.webp",
+            "caption": "Romosozumab",
+            "source": "Lecture E19"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-b64a2208effb969e5639.webp",
+            "caption": "RANKL/OPG Axis & Denosumab Integration",
+            "source": "Lecture E19 (p. 12)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-0783e9687094deb633b8.webp",
+            "caption": "Nitrogen-Containing Bisphosphonates — FPPS Inhibition",
+            "source": "Lecture E19 (p. 13)"
+          }
+        ],
+        null
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-21",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-51469a45f3727d6f400",
+      "tested_concept": "Thyroid Biochemistry",
+      "stem": "A yearly blood test shows low T3 and T4. You prescribe oral thyroxine (T4). Why?",
+      "options": [
+        "Thyroxine has the highest affinity for the thyroid hormone receptor",
+        "T4 has a direct action in the brain",
+        "It circulates only as an unbound, free hormone, making it more accessible to tissues",
+        "Deiodinase will convert T4 to T3 in peripheral tissue",
+        "The thyroid makes more T3 than T4, so only T4 needs supplementing"
+      ],
+      "correct_index": 3,
+      "explanation": "The marked reason is peripheral conversion of administered T4 to T3 by deiodinase.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, upper slide",
+          "page": 13
+        }
+      ],
+      "source_review": {
+        "number": 21,
+        "answer_letter": "D",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 13,
+        "handout_panel": 1,
+        "split_pdf_pages": [
+          24
+        ]
+      },
+      "related_lectures": [
+        "E10",
+        "E15"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-51469a45f3727d6f.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 24"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-24",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-c8d7ebd41139ef738ec",
+      "tested_concept": "Congenital Hypothyroidism",
+      "stem": "Routine blood tests on a newborn show low T3 and T4. You order daily thyroxine (T4). Why?",
+      "options": [
+        "Thyroxine is more active due to higher affinity for thyroid hormone receptors",
+        "Thyroxine decreases the possibility of delayed mental development",
+        "Thyroxine lowers the baby’s metabolic rate",
+        "Thyroxine decreases the baby’s high heart rate",
+        "Thyroxine binds TBG specifically, while T3 binds only albumin"
+      ],
+      "correct_index": 1,
+      "explanation": "The source keys the developmental benefit of replacing thyroid hormone in this newborn.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, lower slide",
+          "page": 14
+        }
+      ],
+      "source_review": {
+        "number": 24,
+        "answer_letter": "B",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 14,
+        "handout_panel": 2,
+        "split_pdf_pages": [
+          27
+        ]
+      },
+      "related_lectures": [
+        "E10",
+        "E12",
+        "E15"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-c8d7ebd41139ef73.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 27"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-30",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-fa9bef2ba6111998b0d",
+      "tested_concept": "Paget Disease & Calcitonin",
+      "stem": "Patient receives high-dose calcitonin therapy for Paget disease. Which serum changes are most likely?",
+      "options": [
+        "Increased serum calcium and phosphate",
+        "Increased serum calcium, decreased phosphate",
+        "No significant change in calcium or phosphate",
+        "Decreased serum calcium and phosphate",
+        "Decreased serum calcium and albumin"
+      ],
+      "correct_index": 3,
+      "explanation": "The source attributes the marked decrease in both serum calcium and phosphate to inhibition of bone resorption by calcitonin.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, upper slide",
+          "page": 18
+        }
+      ],
+      "source_review": {
+        "number": 30,
+        "answer_letter": "D",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 18,
+        "handout_panel": 1,
+        "split_pdf_pages": [
+          34
+        ]
+      },
+      "related_lectures": [
+        "E14",
+        "E19"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-fa9bef2ba6111998.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 34"
+        }
+      ],
+      "choice_images": [
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-0b19caadc416c88192b0.webp",
+            "caption": "Parafollicular (C) Cells",
+            "source": "Lecture E1 (p. 36)"
+          }
+        ],
+        null
       ]
     }
   ],

@@ -47,10 +47,25 @@ export const PHARMACOLOGY = {
     homeUrl: '?bank=pharmacology',
 };
 
+export const LECTURE_SUPPLIED = {
+    id: 'lecture-supplied',
+    dataRoot: './data/lecture-supplied',
+    progressKey: 'endocrine-lecture-supplied-progress-v1',
+    preferencesKey: 'endocrine-lecture-supplied-preferences-v1',
+    exportName: 'endocrine-lecture-supplied-progress.json',
+    title: 'Endocrine · Lecture Supplied',
+    brand: 'LECTURE SUPPLIED',
+    eyebrow: 'Endocrine',
+    description: 'Practice the supplied E17 and E24 questions, E13 and E36 reviews, and EX RxBricks.',
+    footer: 'Endocrine · Lecture Supplied',
+    homeUrl: '?bank=lecture-supplied',
+};
+
 export const STUDY_SECTIONS = [
     ...BANK_OPTIONS.map(option => ({ ...option, dataRoot: BANKS[option.id].dataRoot })),
     { id: PHARMACOLOGY.id, label: 'Pharmacology', href: PHARMACOLOGY.homeUrl, dataRoot: PHARMACOLOGY.dataRoot },
     { id: CLINICAL_CASES.id, label: 'Clinical Cases', href: CLINICAL_CASES.homeUrl, dataRoot: CLINICAL_CASES.dataRoot },
+    { id: LECTURE_SUPPLIED.id, label: 'Lecture Supplied', href: LECTURE_SUPPLIED.homeUrl, dataRoot: LECTURE_SUPPLIED.dataRoot },
 ];
 
 export const COMBINED = {
@@ -68,7 +83,7 @@ export const EXAM_SCOPE_KEY = 'endocrine-exam-scope-v1';
 export const DEFAULT_EXAM_SCOPE = 'postquiz';
 export const EXAM_SCOPES = [
     { id: 'quiz1', label: 'Quiz 1', detail: 'E1–E9 · EX.1–EX.5 · Q1' },
-    { id: 'quiz2', label: 'Quiz 2', detail: 'E10–E20 · E23 · EL · EX.6,7,9,10' },
+    { id: 'quiz2', label: 'Quiz 2', detail: 'E10–E20 · E23 · E36 · EL · EX.6,7,9,10' },
     { id: 'postquiz', label: 'Post Quiz', detail: 'E21–E22 · E24+ · EX.8,11,12' },
     { id: 'all', label: 'All', detail: 'Cumulative' },
 ];
@@ -78,7 +93,7 @@ export function inferExamBlock(itemOrCollection) {
     if (explicit === 'quiz1' || explicit === 'quiz2' || explicit === 'postquiz') return explicit;
     const col = String(typeof itemOrCollection === 'object' ? (itemOrCollection?.collection ?? '') : (itemOrCollection ?? '')).trim().toUpperCase();
     if (col === 'Q1' || col === 'E13') return 'quiz1';
-    if (col === 'Q2') return 'quiz2';
+    if (col === 'Q2' || col === 'E36') return 'quiz2';
     const ex = col.match(/^EX\.(\d+)$/);
     if (ex) {
         const n = Number(ex[1]);
@@ -110,6 +125,33 @@ export function matchesExamScope(itemOrCollection, scope = DEFAULT_EXAM_SCOPE) {
     return inferExamBlock(itemOrCollection) === scope;
 }
 
+export function lectureSuppliedGroup(question, storedSection) {
+    const collection = question.collection;
+    if (/^EX\.\d+$/.test(collection)) return 'EX';
+    if (collection === 'E13' || collection === 'E36' || storedSection === LECTURE_SUPPLIED.id) {
+        return collection;
+    }
+    return null;
+}
+
+export function studySectionCounts(storedQuestions) {
+    const byScope = Object.fromEntries(EXAM_SCOPES.map(({ id }) => [
+        id, { total: 0, ...Object.fromEntries(STUDY_SECTIONS.map(section => [section.id, 0])) },
+    ]));
+    for (const section of STUDY_SECTIONS) {
+        for (const question of storedQuestions[section.id] || []) {
+            const supplied = lectureSuppliedGroup(question, section.id) !== null;
+            for (const id of ['all', inferExamBlock(question)]) {
+                const counts = byScope[id];
+                counts.total++;
+                counts[section.id]++;
+                if (supplied && section.id !== LECTURE_SUPPLIED.id) counts[LECTURE_SUPPLIED.id]++;
+            }
+        }
+    }
+    return { ...byScope.all, by_scope: byScope };
+}
+
 export function resolveBankConfig(search = '') {
     const params = new URLSearchParams(search);
     const bank = params.get('bank');
@@ -117,6 +159,7 @@ export function resolveBankConfig(search = '') {
     if (bank === CLINICAL_CASES.id || (bank === 'pathology' && params.get('mode') === 'cases')) return CLINICAL_CASES;
     if (bank === COMBINED.id) return COMBINED;
     if (bank === PHARMACOLOGY.id) return PHARMACOLOGY;
+    if (bank === LECTURE_SUPPLIED.id) return LECTURE_SUPPLIED;
     if (bank === 'supplementary') return BANKS.pathology;
     return Object.hasOwn(BANKS, bank) ? BANKS[bank] : BANKS.physiology;
 }

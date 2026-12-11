@@ -10047,7 +10047,13 @@
             "source": "3rd party (Boards & Beyond)"
           }
         ],
-        null,
+        [
+          {
+            "image": "assets/display/exp-1b229846a2dd.webp",
+            "caption": "Spironolactone adverse effects",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
         [
           {
             "image": "assets/display/slide-e09bc5833028a572.webp",
@@ -12515,6 +12521,777 @@
             "image": "assets/display/slide-44614e045a44de668d70.webp",
             "caption": "Adamantinomatous vs. Papillary Craniopharyngioma",
             "source": "Lecture E5 (p. 49)"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-04",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-3e77e08948ce4733f03",
+      "tested_concept": "Most Common Causes of Hypercalcemia",
+      "stem": "Patient with hypercalcemic symptoms. Serum calcium: 12.4 mg/dL (8.5–10.2). Serum phosphate: 2.2 mg/dL (2.5–4.5). PTH: <10 pg/mL (15–65). Chest X-ray shows a right upper lobe mass. Which pair are the MOST COMMON causes of hypercalcemia?",
+      "options": [
+        "Excessive calcium intake and primary hyperparathyroidism",
+        "Hypercalcemia of malignancy and thiazide diuretic use",
+        "Primary hyperparathyroidism and excessive vitamin D intake",
+        "Hypercalcemia of malignancy and primary hyperparathyroidism",
+        "Excessive calcium intake and hypercalcemia of malignancy"
+      ],
+      "correct_index": 3,
+      "explanation": "Suppressed PTH plus a lung mass points to hypercalcemia of malignancy.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, upper slide",
+          "page": 1
+        }
+      ],
+      "source_review": {
+        "number": 4,
+        "answer_letter": "D",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 1,
+        "handout_panel": 1,
+        "split_pdf_pages": [
+          1
+        ]
+      },
+      "related_lectures": [
+        "E14",
+        "E16",
+        "E23"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-3e77e08948ce4733.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 1"
+        }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-aa6922d6158fec9df10c.webp",
+            "caption": "Sporadic Parathyroid Adenoma",
+            "source": "Lecture E17 (p. 12)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-7f18b079a63a3edc.webp",
+            "caption": "Parathyroid Adenoma & Chief vs. Oxyphil Variants",
+            "source": "Lecture E17 (p. 13)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-1accc5cfe6cf6a85be84.webp",
+            "caption": "Parathyroid Adenoma — Endocrine Nuclear Pleomorphism",
+            "source": "Lecture E17 (p. 11)"
+          }
+        ],
+        null
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-05",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-b6000c1ece3228e7d09",
+      "tested_concept": "Initial Evaluation of Hypercalcemia",
+      "stem": "Which laboratory pattern distinguishes primary hyperparathyroidism from a non-parathyroid cause of hypercalcemia?",
+      "options": [
+        "Suppressed PTH with increased 1,25-dihydroxyvitamin D",
+        "Elevated PTH with decreased serum phosphate",
+        "Suppressed PTH with increased urinary calcium",
+        "Normal PTH with increased serum phosphate",
+        "Suppressed PTH with elevated PTH-related peptide"
+      ],
+      "correct_index": 1,
+      "explanation": "The graph places primary hyperparathyroidism in the high-calcium, high-PTH region and PTH-independent hypercalcemia in the high-calcium, low-PTH region. The marked pattern pairs elevated PTH with decreased serum phosphate.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, lower slide",
+          "page": 1
+        }
+      ],
+      "source_review": {
+        "number": 5,
+        "answer_letter": "B",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 1,
+        "handout_panel": 2,
+        "split_pdf_pages": [
+          2
+        ]
+      },
+      "related_lectures": [
+        "E14",
+        "E16",
+        "E23"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-b6000c1ece3228e7.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 2"
+        }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-aa6922d6158fec9df10c.webp",
+            "caption": "Sporadic Parathyroid Adenoma",
+            "source": "Lecture E17 (p. 12)"
+          }
+        ],
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-06",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-11661a4130d5ac9a149",
+      "tested_concept": "Thyroid Disease",
+      "stem": "Man on a 3-year mission trip with fatigue, hair loss, trouble staying awake for training and difficulty with executive function. Diet: “healthy,” organic, vegan, no processed foods, cauliflower rice, gluten free; sea salt used for cooking. Which would you expect on physical exam?",
+      "options": [
+        "Myxedema",
+        "Violaceous striae over the body with central obesity",
+        "Papilledema",
+        "Goiter",
+        "Exophthalmos"
+      ],
+      "correct_index": 3,
+      "explanation": "Be alert for iodine deficiency. Restrictive diets (e.g., children with autism) and no oral intake and prolonged parenteral nutrition can cause multiple nutritional deficiencies.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, upper slide",
+          "page": 2
+        }
+      ],
+      "source_review": {
+        "number": 6,
+        "answer_letter": "D",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 2,
+        "handout_panel": 1,
+        "split_pdf_pages": [
+          3
+        ]
+      },
+      "related_lectures": [
+        "E10",
+        "E12"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-11661a4130d5ac9a.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 3"
+        }
+      ],
+      "choice_images": [
+        null,
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-e78869589ac2cb9d9391.webp",
+            "caption": "Graves Disease — Infiltrative Ophthalmopathy",
+            "source": "Lecture E12 (p. 15)"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-07",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-a7a2e34f44c635c9b06",
+      "tested_concept": "Post-Parathyroidectomy Hypocalcemia",
+      "stem": "After parathyroidectomy: tingling in the hands, carpopedal spasm during BP cuff inflation (Trousseau sign), and tonic facial twitching (Chvostek sign). What lab findings are expected?",
+      "options": [
+        "↓ Ca²⁺, ↓ PO₄³⁻, ↑ PTH",
+        "↓ Ca²⁺, ↑ PO₄³⁻, ↓ PTH",
+        "↑ Ca²⁺, ↑ PO₄³⁻, ↓ PTH",
+        "↑ Ca²⁺, ↓ PO₄³⁻, ↑ PTH",
+        "↓ Ca²⁺, ↓ PO₄³⁻, ↑ PTH"
+      ],
+      "correct_index": 1,
+      "explanation": "The review shows postoperative hypocalcemia within 24–48 hours after parathyroidectomy or thyroidectomy. Low PTH means low calcium and high phosphate. PTH normally promotes renal calcium reabsorption, renal phosphate excretion and 1α-hydroxylase activity, supporting intestinal calcium and phosphate absorption. The postoperative condition may be transient or permanent, and the source flags seizures if it is not monitored.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, lower slide",
+          "page": 2
+        },
+        {
+          "document": "E36 Quiz 2 source handout, upper slide",
+          "page": 3
+        }
+      ],
+      "source_review": {
+        "number": 7,
+        "answer_letter": "B",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 2,
+        "handout_panel": 2,
+        "split_pdf_pages": [
+          4,
+          5
+        ]
+      },
+      "related_lectures": [
+        "E14",
+        "E16",
+        "E23"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-a7a2e34f44c635c9.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 4"
+        },
+        {
+          "image": "assets/display/e36-c17901eb9ec646d5.webp",
+          "caption": "Review explanation slide",
+          "source": "E36 Quiz 2, split PDF p. 5"
+        }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-0d16b94ed2303081acc4.webp",
+            "caption": "Acute Hypocalcemia — Trousseau & Chvostek Signs",
+            "source": "Lecture E16 (p. 10)"
+          }
+        ],
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-08",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-86d38bfafcfcc7f706f",
+      "tested_concept": "Calcium & Parathyroid",
+      "stem": "Asymptomatic woman with mild hypercalcemia on routine blood work; unremarkable exam. Her father and sister have similar findings. Calcium 11.0 mg/dL (8.5–10.2). Phosphate: normal. PTH: mildly elevated. 24-h urinary calcium: very low. Which best explains her condition?",
+      "options": [
+        "Activating mutation of a G-protein coupled receptor in bone",
+        "Inactivating mutation of the calcium-sensing receptor (CaSR) in parathyroid and kidney",
+        "Increased secretion of PTH-related peptide from a malignancy",
+        "Vitamin D intoxication causing increased intestinal calcium absorption",
+        "Primary hyperparathyroidism due to parathyroid adenoma"
+      ],
+      "correct_index": 1,
+      "explanation": "Familial hypocalciuric hypercalcemia is usually asymptomatic and autosomal dominant. Inactivation of CaSR makes the parathyroid perceive calcium as low, leaving PTH inappropriately normal or slightly elevated. The kidney reabsorbs more calcium, yielding low urinary calcium despite mild, lifelong hypercalcemia.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, lower slide",
+          "page": 3
+        },
+        {
+          "document": "E36 Quiz 2 source handout, upper slide",
+          "page": 4
+        }
+      ],
+      "source_review": {
+        "number": 8,
+        "answer_letter": "B",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 3,
+        "handout_panel": 2,
+        "split_pdf_pages": [
+          6,
+          7
+        ]
+      },
+      "related_lectures": [
+        "E14",
+        "E16",
+        "E23"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-86d38bfafcfcc7f7.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 6"
+        },
+        {
+          "image": "assets/display/e36-196e17c7ed7accb8.webp",
+          "caption": "Review explanation slide",
+          "source": "E36 Quiz 2, split PDF p. 7"
+        }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-597824e127c0f000fa1b.webp",
+            "caption": "CaSR & 1,25(OH)₂D₃ Feedback on Chief Cells",
+            "source": "Lecture E14 (p. 25)"
+          }
+        ],
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-aa6922d6158fec9df10c.webp",
+            "caption": "Sporadic Parathyroid Adenoma",
+            "source": "Lecture E17 (p. 12)"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-12",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-c38323e52325ebb1095",
+      "tested_concept": "Gland Tumors: MEN 2B",
+      "stem": "Patient diagnosed with multiple endocrine neoplasia type 2B after genetic testing. Which additional neoplasm should be screened for?",
+      "options": [
+        "Pheochromocytoma",
+        "Insulinoma",
+        "Gastrinoma",
+        "Pituitary adenoma",
+        "Parathyroid adenoma"
+      ],
+      "correct_index": 0,
+      "explanation": "MEN 2B includes pheochromocytoma with increased catecholamines, medullary thyroid carcinoma with increased calcitonin, oral/GI mucosal neuromas and marfanoid habitus. The slide notes autosomal dominant RET gain of function, most commonly M918T, and approximately 50% de novo mutations.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, lower slide",
+          "page": 6
+        }
+      ],
+      "source_review": {
+        "number": 12,
+        "answer_letter": "A",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 6,
+        "handout_panel": 2,
+        "split_pdf_pages": [
+          12
+        ]
+      },
+      "related_lectures": [
+        "E17",
+        "E18",
+        "E25"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-c38323e52325ebb1.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 12"
+        }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-06b284c462dd8260f904.webp",
+            "caption": "Adrenal Medulla Dual Blood Supply",
+            "source": "Lecture E1 (p. 48)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-4adf162ad737.webp",
+            "caption": "Insulinoma abdominal imaging - CT",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-40815b981b09acaecae4.webp",
+            "caption": "MEN1 (Wermer Syndrome) — Parathyroid Pathology",
+            "source": "Lecture E17 (p. 26)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-aa6922d6158fec9df10c.webp",
+            "caption": "Sporadic Parathyroid Adenoma",
+            "source": "Lecture E17 (p. 12)"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-13",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-74db07bbff6da53ce0e",
+      "tested_concept": "Thyroid Gland Disease",
+      "stem": "Woman with fatigue, weight gain, constipation and a non-tender goiter. TSH elevated, free T4 low, anti-thyroid peroxidase antibodies positive. Which best explains the underlying pathophysiology?",
+      "options": [
+        "Autoantibodies stimulate TSH receptors, increasing thyroid hormone synthesis",
+        "Autoimmune destruction of thyroid follicles mediated by lymphocytic infiltration",
+        "Excess iodine intake inhibiting thyroid hormone synthesis (Wolff-Chaikoff effect)",
+        "Pituitary adenoma secreting excess TSH",
+        "Mutation in thyroid peroxidase impairing iodination of thyroglobulin"
+      ],
+      "correct_index": 1,
+      "explanation": "Hashimoto thyroiditis is the marked diagnosis. The review associates CD8⁺ T-cell-mediated apoptosis and anti-TPO antibodies with progressive thyroid failure, elevated TSH and reduced T4. A firm, nontender goiter is typical, while an atrophic gland may have no goiter.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, upper slide",
+          "page": 7
+        },
+        {
+          "document": "E36 Quiz 2 source handout, lower slide",
+          "page": 7
+        }
+      ],
+      "source_review": {
+        "number": 13,
+        "answer_letter": "B",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 7,
+        "handout_panel": 1,
+        "split_pdf_pages": [
+          13,
+          14
+        ]
+      },
+      "related_lectures": [
+        "E10",
+        "E12",
+        "E15"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-74db07bbff6da53c.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 13"
+        },
+        {
+          "image": "assets/display/e36-3b26c47303b94518.webp",
+          "caption": "Review explanation slide",
+          "source": "E36 Quiz 2, split PDF p. 14"
+        }
+      ],
+      "choice_rationales": [
+        "Graves disease antibodies mimic TSH, increasing T3/T4 and lowering TSH. This does not match the labs or symptoms.",
+        "The slide explains autoimmune follicular loss by CD8⁺ T-cell-mediated apoptosis with anti-TPO antibodies and gradual thyroid failure.",
+        "The Wolff–Chaikoff effect is transient inhibition of organification and hormone release with high iodine exposure, such as surgical preparation or contrast. It does not account for anti-TPO antibodies.",
+        "A TSH-secreting adenoma is very rare and causes high TSH with high T4. Keep it in the differential when TSH is not suppressed.",
+        "A TPO mutation occurs in congenital hypothyroidism. The case is acquired autoimmune disease."
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-99a10f29627216be941c.webp",
+            "caption": "Thyroid Hormone Biosynthesis",
+            "source": "Lecture E1 (p. 31)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-02f4f982783d.webp",
+            "caption": "Wolff Chaikoff effect",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-8940a1da3fa74e3ddd69.webp",
+            "caption": "Thyroid Storm Dual-Site Blockade",
+            "source": "Lecture E15 (p. 10)"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-14",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-754d499e9242e3f3692",
+      "tested_concept": "Vitamin D & Ca/Phosphate Homeostasis",
+      "stem": "Which biochemical pattern is most characteristic of nutritional (vitamin D–deficient) rickets in children?",
+      "options": [
+        "Normal Ca, normal phosphate, normal PTH, normal or low alkaline phosphatase",
+        "Normal/low Ca, low phosphate, high PTH, high alkaline phosphatase",
+        "High Ca, low phosphate, low PTH, low alkaline phosphatase",
+        "Normal/low Ca, high phosphate, low alkaline phosphatase",
+        "Low Ca, high phosphate, low PTH, low alkaline phosphatase"
+      ],
+      "correct_index": 1,
+      "explanation": "Vitamin D deficiency causes secondary hyperparathyroidism. PTH is phosphaturic, so phosphate falls; tightly regulated calcium may be normal or low. Increased osteoblast activity raises ALP. The review highlights leg bowing when children start pulling up or walking.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, upper slide",
+          "page": 8
+        },
+        {
+          "document": "E36 Quiz 2 source handout, lower slide",
+          "page": 8
+        }
+      ],
+      "source_review": {
+        "number": 14,
+        "answer_letter": "B",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 8,
+        "handout_panel": 1,
+        "split_pdf_pages": [
+          15,
+          16
+        ]
+      },
+      "related_lectures": [
+        "E14",
+        "E16",
+        "E19"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-754d499e9242e3f3.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 15"
+        },
+        {
+          "image": "assets/display/e36-c687bad0abe3897e.webp",
+          "caption": "Review explanation slide",
+          "source": "E36 Quiz 2, split PDF p. 16"
+        }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-1376e84c296acfd8c2dc.webp",
+            "caption": "Rickets — Pediatric Wrist Radiograph",
+            "source": "Lecture E16 (p. 13)"
+          }
+        ],
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-22",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-39eeb36c4a5c04cef48",
+      "tested_concept": "Thyroid Gland Pathophysiology",
+      "stem": "32-year-old woman with a firm, painless 1 cm thyroid nodule. Childhood head and neck radiation for medulloblastoma. FNA shows nuclear grooves and Orphan Annie eye nuclei. What best distinguishes this thyroid cancer from other thyroid malignancies?",
+      "options": [
+        "Association with parathyroid pathology and hematogenous spread",
+        "Autosomal dominant inheritance and association with menin protein",
+        "Association with RET/PTC gene fusion, autoimmune thyroiditis and lymphatic spread",
+        "Origin from parafollicular C cells and secretion of calcitonin",
+        "Highly undifferentiated cells with rapid local invasion and poor prognosis"
+      ],
+      "correct_index": 2,
+      "explanation": "The review identifies papillary thyroid carcinoma from prior radiation and the nuclear features. It marks the option containing RET/PTC fusion, the slide’s autoimmune-thyroiditis association and lymphatic spread. The association is part of the supplied option, not a diagnostic requirement.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, lower slide",
+          "page": 13
+        }
+      ],
+      "source_review": {
+        "number": 22,
+        "answer_letter": "C",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 13,
+        "handout_panel": 2,
+        "split_pdf_pages": [
+          25
+        ]
+      },
+      "related_lectures": [
+        "E12",
+        "E18"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-39eeb36c4a5c04ce.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 25"
+        }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-40815b981b09acaecae4.webp",
+            "caption": "MEN1 (Wermer Syndrome) — Parathyroid Pathology",
+            "source": "Lecture E17 (p. 26)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-890ec755a65a58540899.webp",
+            "caption": "Papillary Thyroid Carcinoma (PTC)",
+            "source": "Lecture E18 (p. 9)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-0b19caadc416c88192b0.webp",
+            "caption": "Parafollicular (C) Cells",
+            "source": "Lecture E1 (p. 36)"
+          }
+        ],
+        null
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-23",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-4ed87975e75c8298374",
+      "tested_concept": "Thyroid Gland Disease",
+      "stem": "34-year-old woman with weight loss, heat intolerance, palpitations and tremor. Diffusely enlarged thyroid and mild exophthalmos. TSH undetectable; free T4 markedly elevated. Which best explains the pathogenesis?",
+      "options": [
+        "Autoantibodies stimulate TSH receptors on thyroid follicular cells",
+        "Autoantibodies block TSH receptors, reducing thyroid hormone synthesis",
+        "Excess secretion of TRH from the hypothalamus",
+        "Increased iodine trapping due to chronic deficiency",
+        "Mutation in thyroid peroxidase impairing hormone synthesis"
+      ],
+      "correct_index": 0,
+      "explanation": "The marked mechanism is TSH-receptor stimulation by autoantibodies. Compare the high free T4 and suppressed TSH here with the low free T4, high TSH and anti-TPO antibodies in Q13.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, upper slide",
+          "page": 14
+        }
+      ],
+      "source_review": {
+        "number": 23,
+        "answer_letter": "A",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 14,
+        "handout_panel": 1,
+        "split_pdf_pages": [
+          26
+        ]
+      },
+      "related_lectures": [
+        "E10",
+        "E12",
+        "E15"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-4ed87975e75c8298.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 26"
+        }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-e78869589ac2cb9d9391.webp",
+            "caption": "Graves Disease — Infiltrative Ophthalmopathy",
+            "source": "Lecture E12 (p. 15)"
+          }
+        ],
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-99a10f29627216be941c.webp",
+            "caption": "Thyroid Hormone Biosynthesis",
+            "source": "Lecture E1 (p. 31)"
           }
         ]
       ]

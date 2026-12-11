@@ -2,7 +2,7 @@
 """Endocrine Picture Quiz gate & rollout auditor.
 
 Checks in one pass:
-1. Exam-scope & per-lecture counts across all 4 sections
+1. Exam-scope & per-lecture counts across all 5 stored sections
 2. Lecture-source slide_image parity
 3. Histology completeness ledger across E1..E31+
 4. Dr. C. Andrew Powers drug-gate ledger across E6, E15, E19, E29
@@ -13,7 +13,7 @@ import hashlib, json, pathlib, re, sys
 APP = pathlib.Path(__file__).resolve().parent.parent
 PQ = APP.parent
 
-SECTIONS = ["physiology", "pathology", "pharmacology", "clinical-cases"]
+SECTIONS = ["physiology", "pathology", "pharmacology", "clinical-cases", "lecture-supplied"]
 
 def load_all():
     all_qs = []

@@ -5,13 +5,12 @@ import os from 'node:os';
 import path from 'node:path';
 import {promisify} from 'node:util';
 
-import {EXAM_SCOPES, matchesExamScope} from '../bank-config.js';
+import {studySectionCounts} from '../bank-config.js';
 
 const root = path.resolve(import.meta.dirname, '..');
 const out = path.resolve(process.env.DIST_DIR || path.join(root, 'dist'));
 const runtime = ['index.html', 'app.js', 'engine.js', 'bank-config.js', 'progress-migration.js', 'styles.css', 'sw.js', 'manifest.webmanifest', 'icon.svg'];
 const dataNames = ['question-bank.json', 'source-manifest.json', 'coverage.json', 'flag-remediation.json'];
-const sectionIds = ['physiology', 'pathology', 'pharmacology', 'clinical-cases'];
 const assetPath = /^assets\/(?:originals|display|zoom)\/[a-z0-9]+(?:-[a-z0-9-]+)?\.(?:png|webp)$/;
 const maxImageBytes = 1024 * 1024;
 const run = promisify(execFile);
@@ -60,7 +59,7 @@ async function writeImage({input, output, convert}, staging) {
 }
 
 const data = new Map();
-const byScope = Object.fromEntries(EXAM_SCOPES.map(sc => [sc.id, {total: 0}]));
+const storedQuestions = {};
 for (const folder of ['data', ...fs.readdirSync(path.join(root, 'data'), {withFileTypes: true})
     .filter(entry => entry.isDirectory()).map(entry => `data/${entry.name}`).sort()]) {
     for (const name of dataNames) {
@@ -71,20 +70,13 @@ for (const folder of ['data', ...fs.readdirSync(path.join(root, 'data'), {withFi
         if (name === 'question-bank.json') {
             delete raw.bank_version;
             const sec = folder.startsWith('data/') ? folder.slice(5) : null;
-            if (sec && sectionIds.includes(sec)) {
-                const qs = Array.isArray(raw.questions) ? raw.questions : [];
-                for (const sc of EXAM_SCOPES) {
-                    const n = sc.id === 'all' ? qs.length : qs.filter(q => matchesExamScope(q, sc.id)).length;
-                    byScope[sc.id][sec] = n;
-                    byScope[sc.id].total += n;
-                }
-            }
+            if (sec) storedQuestions[sec] = raw.questions || [];
         }
         const published = JSON.parse(JSON.stringify(raw, (_key, value) => typeof value === 'string' ? publishPath(value) : value));
         data.set(relative, published);
     }
 }
-data.set('data/section-counts.json', {...byScope.all, by_scope: byScope});
+data.set('data/section-counts.json', studySectionCounts(storedQuestions));
 
 const runtimeText = runtime.map(relative => [relative, fs.readFileSync(path.join(root, relative), 'utf8')]);
 const fingerprint = createHash('sha256').update(JSON.stringify([...runtimeText, ...data]));

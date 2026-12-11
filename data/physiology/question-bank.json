@@ -3798,9 +3798,9 @@
         ],
         [
           {
-            "image": "assets/display/exp-b1db2d4acb63.webp",
-            "caption": "Hypoparathyroidism and PTH resistance comparison",
-            "source": "3rd party (Bootcamp)"
+            "image": "assets/display/exp-c7f7cff0370d.webp",
+            "caption": "Chvostek Sign - Clinical Illustration",
+            "source": "Lecture E23"
           }
         ]
       ]
@@ -9529,7 +9529,13 @@
             "source": "Lecture E27"
           }
         ],
-        null,
+        [
+          {
+            "image": "assets/display/exp-26e932d89bcd.webp",
+            "caption": "Synthetic Corticosteroid Relative Potency Table",
+            "source": "Lecture E24"
+          }
+        ],
         [
           {
             "image": "assets/display/exp-37e42dd2719a.webp",
@@ -18599,8 +18605,20 @@
             "source": "Lecture E27"
           }
         ],
-        null,
-        null
+        [
+          {
+            "image": "assets/display/exp-26e932d89bcd.webp",
+            "caption": "Synthetic Corticosteroid Relative Potency Table",
+            "source": "Lecture E24"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-1994e81ab6b8.webp",
+            "caption": "Classification and Therapeutic Overview Some glucocorticoids (ex prednisone, cortisol) have mineralocorticoid activity",
+            "source": "Lecture E27"
+          }
+        ]
       ]
     },
     {
@@ -23803,6 +23821,723 @@
             "source": "Lecture E1 (p. 51)"
           }
         ]
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-10",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-acaea995bb8fbea3d56",
+      "tested_concept": "PTH: Target Organ for Calcitriol",
+      "stem": "45-year-old woman with fatigue and bone pain. Calcium 8.1 mg/dL (8.5–10.2). Phosphate 2.1 mg/dL (2.5–4.5). PTH 180 pg/mL (15–65). 25-OH vitamin D 28 ng/mL (20–50). Elevated PTH stimulates 1,25-dihydroxyvitamin D production by acting on an organ containing 1-alpha-hydroxylase. Which is the major target organ?",
+      "options": [
+        "Small intestine",
+        "Bone",
+        "Kidney",
+        "C-cells of the thyroid gland"
+      ],
+      "correct_index": 2,
+      "explanation": "PTH acts in the kidney to increase activation of vitamin D. Activated vitamin D subsequently increases intestinal calcium absorption.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, upper slide",
+          "page": 5
+        }
+      ],
+      "source_review": {
+        "number": 10,
+        "answer_letter": "C",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 5,
+        "handout_panel": 1,
+        "split_pdf_pages": [
+          9
+        ]
+      },
+      "related_lectures": [
+        "E14",
+        "E16"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-acaea995bb8fbea3.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 9"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-11",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-89a39fc960c1fa10d4b",
+      "tested_concept": "Glucose & Lipid Homeostasis",
+      "stem": "During prolonged fasting, which hormonal change promotes increased ketone body production by the liver?",
+      "options": [
+        "Increased insulin stimulates hepatic ketogenesis.",
+        "Increased glucagon inhibits fatty acid oxidation.",
+        "Increased cortisol inhibits ketone body production.",
+        "Decreased insulin promotes adipose lipolysis and hepatic ketogenesis.",
+        "Increased insulin and decreased glucagon stimulate ketogenesis."
+      ],
+      "correct_index": 3,
+      "explanation": "Insulin falls and glucagon rises. Hormone-sensitive lipase activation increases lipolysis and free-fatty-acid delivery to liver. Hepatic β-oxidation generates excess acetyl-CoA, producing acetoacetate and β-hydroxybutyrate as brain fuel. Insulin normally restrains lipolysis and supports fetal growth. The review links uncontrolled maternal diabetes to large-for-gestational-age infants and flags the pathway in diabetes and hypoglycemia.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, lower slide",
+          "page": 5
+        },
+        {
+          "document": "E36 Quiz 2 source handout, upper slide",
+          "page": 6
+        }
+      ],
+      "source_review": {
+        "number": 11,
+        "answer_letter": "D",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 5,
+        "handout_panel": 2,
+        "split_pdf_pages": [
+          10,
+          11
+        ]
+      },
+      "related_lectures": [
+        "E20",
+        "E28",
+        "E35"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-89a39fc960c1fa10.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 10"
+        },
+        {
+          "image": "assets/display/e36-ac7a3c88982f642f.webp",
+          "caption": "Review explanation slide",
+          "source": "E36 Quiz 2, split PDF p. 11"
+        }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/exp-50b01925a071.webp",
+            "caption": "Glucagon and FFA Effects on Liver",
+            "source": "Lecture E28"
+          }
+        ],
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/exp-f677484d6bba.webp",
+            "caption": "Alpha Cell Glucagon Secretion Model",
+            "source": "Lecture E28"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-15",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-7fd3856b6cb6c2223a9",
+      "tested_concept": "Osteoblast–Osteoclast Coupling",
+      "stem": "70-year-old woman with osteoporosis is started on antiresorptive therapy. Bone remodeling involves a tightly regulated interaction between osteoclasts (resorbing) and osteoblasts (forming). Which best describes their relationship?",
+      "options": [
+        "Osteoclasts create resorption pits in bone that promote osteoblast binding and bone matrix formation.",
+        "Osteoblasts release factors that recruit osteoclasts to bone sites that have become demineralized.",
+        "Osteoclasts release diffusible factors that activate osteoblast migration to demineralized sites.",
+        "Osteoclasts mediate both bone resorption and bone matrix formation; osteoblasts mediate mineralization of that matrix."
+      ],
+      "correct_index": 0,
+      "explanation": "The slide pairs osteoclast resorption with osteoblast formation at remodeling sites and marks the resorption-pit mechanism.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, upper slide",
+          "page": 9
+        }
+      ],
+      "source_review": {
+        "number": 15,
+        "answer_letter": "A",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 9,
+        "handout_panel": 1,
+        "split_pdf_pages": [
+          17
+        ]
+      },
+      "related_lectures": [
+        "E14",
+        "E19"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-7fd3856b6cb6c222.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 17"
+        }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-6fd77cb607a8cc78.webp",
+            "caption": "Hyperprolactinemia-induced osteoporosis",
+            "source": "Lecture E34 (p. 18)"
+          }
+        ],
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-16",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-08ff96451e146125e4b",
+      "tested_concept": "Glucose Metabolism",
+      "stem": "Which statement correctly describes the enzyme responsible for glycogen mobilization and its phosphorylation status during fasting?",
+      "options": [
+        "Glycogen synthase is phosphorylated and activated.",
+        "Glycogen phosphorylase is dephosphorylated and activated.",
+        "Glycogen phosphorylase is phosphorylated and activated.",
+        "Glycogen synthase is dephosphorylated and inhibited.",
+        "Glycogen phosphorylase is phosphorylated and inhibited."
+      ],
+      "correct_index": 2,
+      "explanation": "Glucagon and epinephrine increase cAMP and activate PKA. PKA activates phosphorylase kinase, which phosphorylates glycogen phosphorylase and promotes glycogenolysis. Fasting favors phosphorylation, active phosphorylase and reduced synthase activity. Fed-state insulin favors dephosphorylation, lower phosphorylase activity and active synthase.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, lower slide",
+          "page": 9
+        },
+        {
+          "document": "E36 Quiz 2 source handout, upper slide",
+          "page": 10
+        }
+      ],
+      "source_review": {
+        "number": 16,
+        "answer_letter": "C",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 9,
+        "handout_panel": 2,
+        "split_pdf_pages": [
+          18,
+          19
+        ]
+      },
+      "related_lectures": [
+        "E20",
+        "E28"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-08ff96451e146125.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 18"
+        },
+        {
+          "image": "assets/display/e36-68245fa7065008be.webp",
+          "caption": "Review explanation slide",
+          "source": "E36 Quiz 2, split PDF p. 19"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-19",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-0a5906b825065a1c130",
+      "tested_concept": "Glucose & Lipid Homeostasis",
+      "stem": "During fasting, catecholamine signaling activates protein kinase A in adipocytes. Which enzyme most directly mobilizes stored triglycerides?",
+      "options": [
+        "Adipose triglyceride lipase",
+        "Lipoprotein lipase (LPL)",
+        "Hormone-sensitive lipase (HSL)",
+        "Monoacylglycerol lipase",
+        "Phospholipase A₂"
+      ],
+      "correct_index": 2,
+      "explanation": "The review keys HSL in this PKA-regulated fasting scenario. It links low insulin and high catecholamines to mobilization of stored lipid, and contrasts that with LPL acting on circulating chylomicrons and VLDL. This reproduces the source key rather than assigning the first hydrolysis step.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, lower slide",
+          "page": 11
+        }
+      ],
+      "source_review": {
+        "number": 19,
+        "answer_letter": "C",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 11,
+        "handout_panel": 2,
+        "split_pdf_pages": [
+          22
+        ]
+      },
+      "related_lectures": [
+        "E20",
+        "E28"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-0a5906b825065a1c.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 22"
+        }
+      ],
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-151499a685112f2b560b.webp",
+            "caption": "cAMP / PKA Pathway",
+            "source": "Lecture E3 (p. 8)"
+          }
+        ],
+        null,
+        null
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-20",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-f353ef09e00ac94ec36",
+      "tested_concept": "Thyroid Cell Biology",
+      "stem": "A thyroid follicular cell takes up iodinated thyroglobulin from the colloid by endocytosis. Which intracellular process is required to release T4 into the bloodstream?",
+      "options": [
+        "Proteolysis of thyroglobulin by lysosomal enzymes",
+        "Deiodination of T4 by thyroid peroxidase",
+        "Phosphorylation of thyroglobulin in the Golgi apparatus",
+        "Conversion of T4 by lysosomal deiodinase",
+        "Exocytosis of intact thyroglobulin into the bloodstream"
+      ],
+      "correct_index": 0,
+      "explanation": "The slide keys lysosomal proteolysis of endocytosed thyroglobulin as the step that liberates T4 for release.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, upper slide",
+          "page": 12
+        }
+      ],
+      "source_review": {
+        "number": 20,
+        "answer_letter": "A",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 12,
+        "handout_panel": 1,
+        "split_pdf_pages": [
+          23
+        ]
+      },
+      "related_lectures": [
+        "E10",
+        "E15"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-f353ef09e00ac94e.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 23"
+        }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-99a10f29627216be941c.webp",
+            "caption": "Thyroid Hormone Biosynthesis",
+            "source": "Lecture E1 (p. 31)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-8940a1da3fa74e3ddd69.webp",
+            "caption": "Thyroid Storm Dual-Site Blockade",
+            "source": "Lecture E15 (p. 10)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-78d8e857ee633a6a.webp",
+            "caption": "Thyroid Follicle & Colloid (Thyroglobulin)",
+            "source": "Lecture E10 (p. 5)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-67ddc15d9124fe13f763.webp",
+            "caption": "Thyroid Hormone Synthesis (Follicular Cell)",
+            "source": "Lecture E10 (p. 11)"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-25",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-64cf670ade48f8cd9e3",
+      "tested_concept": "Thyroid Biochemistry",
+      "stem": "Thyroid hormones are produced and stored in the thyroid gland. Which statement is true about the cellular processes within the gland?",
+      "options": [
+        "The sodium-iodide cotransporter on the apical membrane moves iodide into the colloid.",
+        "Iodide is bound to thyroid peroxidase during its iodination.",
+        "Thyroid peroxidase oxidizes iodide and catalyzes iodination of tyrosine residues on thyroglobulin.",
+        "Once produced, T3 and T4 remain as free unbound hormones in the colloid.",
+        "The pendrin cotransporter on the apical membrane moves thyroglobulin into the colloid."
+      ],
+      "correct_index": 2,
+      "explanation": "Thyroid peroxidase supports oxidation of iodide, organification of tyrosines on thyroglobulin into MIT and DIT, and coupling (MIT + DIT → T3; DIT + DIT → T4). The explanation slide flags this as a Step exam concept and notes that methimazole and PTU inhibit TPO, blocking organification and coupling.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, upper slide",
+          "page": 15
+        },
+        {
+          "document": "E36 Quiz 2 source handout, lower slide",
+          "page": 15
+        }
+      ],
+      "source_review": {
+        "number": 25,
+        "answer_letter": "C",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 15,
+        "handout_panel": 1,
+        "split_pdf_pages": [
+          28,
+          29
+        ]
+      },
+      "related_lectures": [
+        "E10",
+        "E15"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-64cf670ade48f8cd.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 28"
+        },
+        {
+          "image": "assets/display/e36-5feeaa515e02900f.webp",
+          "caption": "Review explanation slide",
+          "source": "E36 Quiz 2, split PDF p. 29"
+        }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-99a10f29627216be941c.webp",
+            "caption": "Thyroid Hormone Biosynthesis",
+            "source": "Lecture E1 (p. 31)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-8940a1da3fa74e3ddd69.webp",
+            "caption": "Thyroid Storm Dual-Site Blockade",
+            "source": "Lecture E15 (p. 10)"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/slide-78d8e857ee633a6a.webp",
+            "caption": "Thyroid Follicle & Colloid (Thyroglobulin)",
+            "source": "Lecture E10 (p. 5)"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-26",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "comparison",
+      "reasoning_order": 1,
+      "study_skill": "mechanism",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-27ab012d70fe94c384f",
+      "tested_concept": "Energy Balance & Body Weight",
+      "stem": "Which component contributes the most to daily energy expenditure in humans?",
+      "options": [
+        "Physical activity",
+        "Thermogenesis",
+        "Resting metabolic rate",
+        "Digestion",
+        "Sleep"
+      ],
+      "correct_index": 2,
+      "explanation": "The review identifies resting metabolic rate as the largest contributor to daily energy expenditure.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, upper slide",
+          "page": 16
+        }
+      ],
+      "source_review": {
+        "number": 26,
+        "answer_letter": "C",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 16,
+        "handout_panel": 1,
+        "split_pdf_pages": [
+          30
+        ]
+      },
+      "related_lectures": [
+        "E20",
+        "E21",
+        "E22"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-27ab012d70fe94c3.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 30"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-27",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-e0ddcb24512fdd901f3",
+      "tested_concept": "Energy Balance & Glucose Metabolism",
+      "stem": "Medical student learns that glycogen stored in skeletal muscle cannot directly help maintain blood glucose during fasting. What is the most important reason?",
+      "options": [
+        "Muscle lacks insulin receptors",
+        "Muscle cannot perform glycogenolysis",
+        "Muscle lacks glucose transporters",
+        "Muscle lacks the phosphatase needed to release free glucose into the circulation",
+        "Muscle glycogen stores are too small to be useful"
+      ],
+      "correct_index": 3,
+      "explanation": "Liver glycogenolysis plus glucose-6-phosphatase can supply blood glucose during fasting. Muscle performs glycogenolysis but lacks glucose-6-phosphatase, so it uses its glycogen locally. The source flags this comparison as a classic Step concept.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, lower slide",
+          "page": 16
+        }
+      ],
+      "source_review": {
+        "number": 27,
+        "answer_letter": "D",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 16,
+        "handout_panel": 2,
+        "split_pdf_pages": [
+          31
+        ]
+      },
+      "related_lectures": [
+        "E20",
+        "E28"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-e0ddcb24512fdd90.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 31"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-28",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-6ff32c49b515b3fefe1",
+      "tested_concept": "Leptin Action & Body Weight",
+      "stem": "In an animal model lacking functional leptin receptors: Which physiological change is expected?",
+      "options": [
+        "Increased sympathetic activity and elevated thermogenesis",
+        "Reduced food intake despite increased fat storage",
+        "Increased food consumption with reduced energy expenditure",
+        "Enhanced insulin sensitivity and decreased hepatic fat accumulation",
+        "Increased satiety signaling and decreased body weight"
+      ],
+      "correct_index": 2,
+      "explanation": "The source keys increased intake and reduced energy expenditure with loss of leptin-receptor function. It contrasts stomach-derived ghrelin, which stimulates hunger via the hypothalamus, with the anorexigenic signals leptin, CCK and PYY, and notes that insulin tends to reduce appetite.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, upper slide",
+          "page": 17
+        }
+      ],
+      "source_review": {
+        "number": 28,
+        "answer_letter": "C",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 17,
+        "handout_panel": 1,
+        "split_pdf_pages": [
+          32
+        ]
+      },
+      "related_lectures": [
+        "E20",
+        "E21",
+        "E22"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-6ff32c49b515b3fe.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 32"
+        }
+      ],
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-86ccf459992d20d3939d.webp",
+            "caption": "POMC Processing",
+            "source": "Lecture E1 (p. 20)"
+          }
+        ],
+        null,
+        null
+      ]
+    },
+    {
+      "question_id": "q-e36-quiz2-29",
+      "collection": "E36",
+      "exam_block": "quiz2",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_version": "source-review-v1",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Supplied Quiz 2 review question",
+      "source_group_id": "g-f6bf05ecd4cf25dbae5",
+      "tested_concept": "Glucose Homeostasis",
+      "stem": "Following a meal of carbohydrates and proteins, which pancreatic response is most likely?",
+      "options": [
+        "Increased β-cell secretion and decreased α-cell secretion",
+        "Decreased β-cell secretion and increased α-cell secretion",
+        "Increased secretion from both α- and β-cells",
+        "Decreased secretion from both α- and β-cells",
+        "Increased α-cell secretion with suppression of β-cell activity"
+      ],
+      "correct_index": 0,
+      "explanation": "In the meal scenario shown, the review keys higher insulin and lower glucagon. It links insulin to glucose uptake, glycogen synthesis, lipogenesis and protein synthesis, and explains the fall in glucagon in terms of higher blood glucose.",
+      "citations": [
+        {
+          "document": "E36 Quiz 2 source handout, lower slide",
+          "page": 17
+        }
+      ],
+      "source_review": {
+        "number": 29,
+        "answer_letter": "A",
+        "source_document_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+        "handout_page": 17,
+        "handout_panel": 2,
+        "split_pdf_pages": [
+          33
+        ]
+      },
+      "related_lectures": [
+        "E20",
+        "E28",
+        "E31"
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/e36-f6bf05ecd4cf25db.webp",
+          "caption": "Keyed review slide",
+          "source": "E36 Quiz 2, split PDF p. 33"
+        }
       ]
     }
   ],

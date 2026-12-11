@@ -1,12 +1,13 @@
 import {LEGACY_KEY,SUPPLEMENTARY_KEY,splitLegacyProgress,mergeSupplementaryProgress} from './progress-migration.js';
 import {empty,filtered,session,item,ordered,see,answer,override,totals,canReveal,validateImport,reconcileFlags,defaultSettings,normalizeSettings,sessionSize,sortLectureIds,caseSession,allCasesSession,combinedSession,CONTENT_CATEGORIES,VISUAL_FILTERS,STUDY_SKILLS,FILTER_KINDS,normalizeFilterList,effectiveFilters,studySkillStats,distinctClues} from './engine.js';
-import {BANKS,PHARMACOLOGY,STUDY_SECTIONS,CLINICAL_CASES,COMBINED,EXAM_SCOPE_KEY,EXAM_SCOPES,inferExamBlock,resolveExamScope,matchesExamScope,resolveBankConfig} from './bank-config.js';
+import {BANKS,PHARMACOLOGY,STUDY_SECTIONS,CLINICAL_CASES,LECTURE_SUPPLIED,COMBINED,EXAM_SCOPE_KEY,EXAM_SCOPES,inferExamBlock,resolveExamScope,matchesExamScope,resolveBankConfig,lectureSuppliedGroup,studySectionCounts} from './bank-config.js';
 const query=new URLSearchParams(window.location.search);
 const CONFIG=resolveBankConfig(window.location.search);
 const thirdPartyLink=CONFIG.id==='pathology'&&(query.get('bank')==='supplementary'||query.get('origin')==='third_party');
 const sourceTypes=[['all','All sources'],['lecture','Lecture'],['third_party','3rd Party']];
 const caseMode=CONFIG===CLINICAL_CASES;
 const combinedMode=CONFIG===COMBINED;
+const lectureSuppliedMode=CONFIG===LECTURE_SUPPLIED;
 const sectionLabels=Object.fromEntries(STUDY_SECTIONS.map(section=>[section.id,section.label]));
 const combinedLengths=['10','20','40','all','endless'];
 const combinedFilters=[['unseen','Unseen sources'],['incorrect','Previously incorrect'],['marked','Marked for review']];
@@ -94,6 +95,8 @@ function syncNavExamLinks(){
 function renderExamScopeBar(){
     const bar=$('#exam-scope-bar');
     if(!bar)return;
+    bar.hidden=lectureSuppliedMode;
+    if(lectureSuppliedMode)return;
     const activeMeta=EXAM_SCOPES.find(s=>s.id===examScope)||EXAM_SCOPES[0];
     bar.innerHTML=`<div class="exam-scope-inner">
         <span class="exam-scope-label">Exam</span>
@@ -107,14 +110,13 @@ function renderExamScopeBar(){
 function renderNavCounts(){
     if(!allCountsPayload)return;
     const countsMap=allCountsPayload.by_scope?.[examScope]||allCountsPayload;
-    let totalAll=0;
+    const totalAll=countsMap.total;
     for(const sec of STUDY_SECTIONS){
-        const n=countsMap[sec.id];
+        const n=sec.id===LECTURE_SUPPLIED.id?allCountsPayload[sec.id]:countsMap[sec.id];
         const link=document.querySelector(`#bank-switch a[data-nav-bank="${sec.id}"]`);
         if(!link||typeof n!=='number')continue;
         link.querySelector('.tab-count')?.remove();
         if(n>0){
-            totalAll+=n;
             link.classList.remove('tab-empty');
             link.removeAttribute('title');
             link.insertAdjacentHTML('beforeend',` <span class="tab-count">${n}</span>`);
@@ -140,7 +142,7 @@ function applyExamScope(nextScope,{reRender=true,updateUrl=true}={}){
         url.searchParams.set('exam',examScope);
         window.history.replaceState(null,'',url);
     }
-    bank=allBank.filter(q=>matchesExamScope(q,examScope));
+    bank=lectureSuppliedMode?allBank:allBank.filter(q=>matchesExamScope(q,examScope));
     const scopedIds=new Set(bank.map(q=>q.question_id));
     cases=allCases.filter(c=>c.question_ids.every(id=>scopedIds.has(id)));
     if(Array.isArray(settings.collection)){
@@ -375,7 +377,7 @@ function caseHome() {
 function withGlobalSeen(progress){
     const questions={...(progress?.questions||{})};
     const groups={...(progress?.groups||{})};
-    const keys=[...Object.values(BANKS).map(b=>b.progressKey),PHARMACOLOGY.progressKey,CLINICAL_CASES.progressKey,COMBINED.progressKey,LEGACY_KEY];
+    const keys=[...Object.values(BANKS).map(b=>b.progressKey),PHARMACOLOGY.progressKey,CLINICAL_CASES.progressKey,LECTURE_SUPPLIED.progressKey,COMBINED.progressKey,LEGACY_KEY];
     for(const key of keys){
         try{
             const raw=localStorage.getItem(key);
@@ -672,8 +674,9 @@ function home(){
  const count=sessionSize(pool.length,settings.length),weakest=weakestSkillInfo(),weakestLec=weakestLectureInfo();
  const sectionTitle=sectionLabels[CONFIG.id]||CONFIG.title;
  const activeMore=(settings.filter!=='all'?1:0)+(settings.category!=='all'&&chosenCategories.length<categories.length?1:0)+(settings.origin!=='all'?1:0)+(settings.skill!=='all'?1:0)+(!settings.resurface?1:0);
- const coreLectures=lectures.filter(id=>!id.startsWith('EX.')),exLectures=lectures.filter(id=>id.startsWith('EX.'));
- const renderLectureBox=id=>{const tot=bank.filter(q=>q.collection===id).length;const n=lectureFiltered?filtered(bank,gp,{...settings,collection:[id]}).length:tot;const sub=EX_TITLES[id]?`${EX_TITLES[id]} · `:'';return `<label class="select-box"><input type="checkbox" name="lecture" value="${esc(id)}" aria-label="${esc(id)}" ${chosenLectures.includes(id)?'checked':''}><span class="box-face"><strong>${esc(id)}</strong><small>${esc(sub)}${lectureFiltered?`${n}/${tot}`:`${tot} ${tot===1?'Q':'Qs'}`}</small></span></label>`;};
+ const exLectures=lectures.filter(id=>id==='EX'||id.startsWith('EX.'));
+ const coreLectures=lectures.filter(id=>!exLectures.includes(id));
+ const renderLectureBox=id=>{const tot=bank.filter(q=>q.collection===id).length;const n=lectureFiltered?filtered(bank,gp,{...settings,collection:[id]}).length:tot;const label=id==='EX'?'EX RxBricks':id;const sub=EX_TITLES[id]?`${EX_TITLES[id]} · `:'';return `<label class="select-box"><input type="checkbox" name="lecture" value="${esc(id)}" aria-label="${esc(label)}" ${chosenLectures.includes(id)?'checked':''}><span class="box-face"><strong>${esc(label)}</strong><small>${esc(sub)}${lectureFiltered?`${n}/${tot}`:`${tot} ${tot===1?'Q':'Qs'}`}</small></span></label>`;};
  root.innerHTML=`<section class="summary home-summary">
   <div class="home-header">
    <div>
@@ -704,7 +707,7 @@ function home(){
     </fieldset>
    </div>
    ${lectures.length?`<details class="lecture-picker mt" id="home-lectures" ${lecturesOpen?'open':''}>
-    <summary>Lectures &amp; EX RxBricks · ${settings.collection==='all'||chosenLectures.length===lectures.length?'all selected':`${chosenLectures.length} of ${lectures.length} selected`}</summary>
+    <summary>${lectureSuppliedMode?'Question sets':'Lectures &amp; EX RxBricks'} · ${settings.collection==='all'||chosenLectures.length===lectures.length?'all selected':`${chosenLectures.length} of ${lectures.length} selected`}</summary>
     <div class="lecture-boxes mt">${lectures.map(renderLectureBox).join('')}</div>
     <div class="row mt">
      <button id="all-lectures-home" class="quiet" ${settings.collection==='all'||chosenLectures.length===lectures.length?'disabled':''}>Select all</button>
@@ -942,11 +945,11 @@ function choiceFeedback(q,it){
  return it.order.map((k,position)=>{
   const correct=k===q.correct_index;
   const status=correct?'Correct':'Incorrect';
-  return `<div class="rationale"><p class="rationale-status ${correct?'correct-text':'wrong-text'}">${status}${k===it.draft?' · Your choice':''}</p><strong>${q.case_id?'ABCDE'[position]:position+1}. ${esc(q.options[k])}</strong><p>${esc(q.choice_rationales[k])}</p>${choiceImages(q,k)}</div>`;
+  return `<div class="rationale"><p class="rationale-status ${correct?'correct-text':'wrong-text'}">${status}${k===it.draft?' · Your choice':''}</p><strong>${q.case_id||q.source_review?.fixed_order?'ABCDEF'[position]:position+1}. ${esc(q.options[k])}</strong>${q.choice_rationales?.[k]?`<p>${esc(q.choice_rationales[k])}</p>`:''}${choiceImages(q,k)}</div>`;
  }).join('');
 }
-function explainHtml(t){const parts=String(t||'').split(/\s(?=Step \d+\.\s)/).filter(Boolean);return parts.map(x=>`<p>${esc(x)}</p>`).join('');}
-function feedback(q,it){const clues=distinctClues(q),result=!it.locked?'Unanswered':it.overridden?'Corrected with Keanne Button':it.correct?'Correct':'Not quite',keanneCtrl=it.locked&&!it.correct?'<button id="keanne" class="keanne-btn" title="Count this locked answer as correct without changing your selected option or adding an attempt.">Keanne Button</button>':'';return `<section class="feedback" id="feedback"><div class="row spread feedback-head"><p class="result ${it.overridden?'override-text':it.locked&&!it.correct?'wrong-text':''}">${result}</p>${keanneCtrl}</div>${explainHtml(q.explanation)}${q.condition_overview?`<h3>About ${esc(q.condition_name)}</h3><p class="condition-overview">${esc(q.condition_overview)}</p>${aboutImages(q)}`:aboutImages(q)}${clues.length?`<h3>What to notice</h3><ul>${clues.map(c=>`<li>${esc(c)}</li>`).join('')}</ul>`:''}${visualFeedback(q)}${distractorCompareMarkup(q,it)}<h3>Every option explained</h3>${choiceFeedback(q,it)}<p class="citation mt">${q.citations.map(c=>c.page==null?esc(c.document):`${esc(c.document)}, p. ${c.page}`).join('<br>')}</p>${q.visual_kind==='table'||q.visual_kind==='text'?'':`<details><summary>Image provenance</summary><p class="citation">${esc(q.original_filename)}<br>${esc(q.source_id)}<br>${esc(q.source_origin==='lecture'?'Lecture':'Third party')} · ${esc(q.collection)}</p></details>`}</section>`;}
+function explainHtml(t){const parts=String(t||'').split(/\n{2,}|\s(?=Step \d+\.\s)/).filter(Boolean);return parts.map(x=>`<p>${esc(x)}</p>`).join('');}
+function feedback(q,it){const clues=distinctClues(q),result=!it.locked?'Unanswered':it.overridden?'Corrected with Keanne Button':it.correct?'Correct':'Not quite',keanneCtrl=it.locked&&!it.correct?'<button id="keanne" class="keanne-btn" title="Count this locked answer as correct without changing your selected option or adding an attempt.">Keanne Button</button>':'';return `<section class="feedback" id="feedback"><div class="row spread feedback-head"><p class="result ${it.overridden?'override-text':it.locked&&!it.correct?'wrong-text':''}">${result}</p>${keanneCtrl}</div>${explainHtml(q.explanation)}${q.condition_overview?`<h3>About ${esc(q.condition_name)}</h3><p class="condition-overview">${esc(q.condition_overview)}</p>${aboutImages(q)}`:aboutImages(q)}${clues.length?`<h3>What to notice</h3><ul>${clues.map(c=>`<li>${esc(c)}</li>`).join('')}</ul>`:''}${visualFeedback(q)}${distractorCompareMarkup(q,it)}<h3>${q.choice_rationales?.length?'Every option explained':'Answer choices'}</h3>${choiceFeedback(q,it)}${q.related_lectures?.length?`<p class="fine">Related lectures · ${esc(q.related_lectures.join(', '))}</p>`: ''}<p class="citation mt">${q.citations.map(c=>c.page==null?esc(c.document):`${esc(c.document)}, p. ${c.page}`).join('<br>')}</p>${q.visual_kind==='table'||q.visual_kind==='text'?'':`<details><summary>Image provenance</summary><p class="citation">${esc(q.original_filename)}<br>${esc(q.source_id)}<br>${esc(q.source_origin==='lecture'?'Lecture':'Third party')} · ${esc(q.collection)}</p></details>`}</section>`;}
 const mobileLayout=window.matchMedia('(max-width:850px)');
 function positionQuestion(){const heading=$('#question-heading');if(!heading)return;if(mobileLayout.matches)document.querySelector('.quiz-layout').prepend(heading);else document.querySelector('.question').prepend(heading);}
 mobileLayout.addEventListener('change',positionQuestion);
@@ -1002,8 +1005,9 @@ function quiz(){screen='quiz';const s=p.session;if(!s?.items.length)return home(
  const scenario=caseQuestion?q.scenario:q.case_context;
  const section=combinedMode?(caseQuestion?cases.find(c=>c.case_id===q.case_id)?.title:sectionLabels[q.studySection]):(caseMode&&s.case_id==='all'?cases.find(c=>c.case_id===q.case_id)?.title:'');
  const isMarked=Boolean(p.questions[q.question_id]?.marked);
- const keyRange=caseQuestion?`A–${'ABCDE'[it.order.length-1]}`:`1–${it.order.length}`;
- root.innerHTML=`<div class="quiz-meta"><span>${s.complete?'Session review':caseMode?`Clinical Cases · ${s.mode==='learn'?'Learn':'Exam'}`:s.mode==='learn'?'Learn mode':'Exam mode'} · ${section?esc(section)+' · ':''}${esc(q.collection)}</span><span>${s.index+1} / ${s.items.length} ${s.endless?'· Endless':''}</span><progress max="${s.items.length}" value="${s.index+1}"></progress><button id="finish" class="pill-btn">${s.complete?'Back to results':caseMode&&s.case_id!=='all'?'Finish case':'Finish session'}</button></div><section class="quiz-layout${textQuestion?' text-only':''}">${tableQuestion?tableMarkup(q.context_table,reveal):textQuestion?'':imageMarkup(q,reveal)}<div class="card question"><div class="question-heading" id="question-heading"><p class="eyebrow">${esc(q.category)} · ${caseQuestion?(textQuestion?'Clinical Case':'Clinical Case · Visual'):textQuestion?(CONFIG.id==='pharmacology'?'Pharmacology':'Concept question'):'Visual practical'}</p>${scenario?`<p class="case-scenario">${esc(scenario)}</p>`:''}<h1 class="quiz-stem">${esc(caseQuestion?q.lead_in:q.stem)}</h1></div><div class="choices">${it.order.map((k,pos)=>`<button class="choice ${it.draft===k?'selected':''} ${it.struck.includes(k)?'struck':''} ${reveal&&k===q.correct_index?'correct':''} ${reveal&&it.draft===k&&!it.correct?'wrong':''} ${reveal&&it.draft===k&&it.overridden?'overridden':''}" data-choice="${k}" aria-pressed="${it.draft===k}" ${it.locked||s.complete?'disabled':''}><span class="letter">${caseQuestion?'ABCDE'[pos]:pos+1}</span><span class="choice-text">${esc(q.options[k])}</span></button>`).join('')}</div><div class="controls"><button id="back" ${s.index===0?'disabled':''} aria-keyshortcuts="ArrowLeft">← Back</button><button id="submit" class="primary" ${it.draft===null||it.locked||s.complete?'disabled':''}>${it.locked?'Answer locked':'Submit answer'}</button><button id="next" aria-keyshortcuts="ArrowRight">${s.index===s.items.length-1&&!s.endless?'Finish':'Next'} →</button></div><div class="row mt"><button id="mark" class="pill-btn" aria-pressed="${isMarked}">${isMarked?'★ Marked':'☆ Mark for review'}</button>${tableQuestion||textQuestion?'':`<button id="flag" class="pill-btn">${p.flags[q.question_id]?.status==='open'?'Image flagged':'Flag image'}</button>`}</div><p class="fine">${keyRange} choose · Right-click or Shift+${keyRange} strike out · Enter submit/next · ←/→ navigate · M mark${tableQuestion||textQuestion?'':' · F flag · Z zoom'}${reveal&&!tableQuestion&&!textQuestion?' · O original':''}<br>You can skip and return without losing a draft.</p>${!reveal&&it.locked?`<p class="notice">Answer saved. Feedback appears after ${caseMode&&s.case_id!=='all'?'the case':combinedMode?'the session':'the exam'}.</p>`:''}${reveal?feedback(q,it):''}</div></section>`;
+ const lettered=caseQuestion||q.source_review?.fixed_order;
+ const keyRange=lettered?`A–${'ABCDEF'[it.order.length-1]}`:`1–${it.order.length}`;
+ root.innerHTML=`<div class="quiz-meta"><span>${s.complete?'Session review':caseMode?`Clinical Cases · ${s.mode==='learn'?'Learn':'Exam'}`:s.mode==='learn'?'Learn mode':'Exam mode'} · ${section?esc(section)+' · ':''}${esc(q.source_collection||q.collection)}</span><span>${s.index+1} / ${s.items.length} ${s.endless?'· Endless':''}</span><progress max="${s.items.length}" value="${s.index+1}"></progress><button id="finish" class="pill-btn">${s.complete?'Back to results':caseMode&&s.case_id!=='all'?'Finish case':'Finish session'}</button></div><section class="quiz-layout${textQuestion?' text-only':''}">${tableQuestion?tableMarkup(q.context_table,reveal):textQuestion?'':imageMarkup(q,reveal)}<div class="card question"><div class="question-heading" id="question-heading"><p class="eyebrow">${esc(q.category)} · ${caseQuestion?(textQuestion?'Clinical Case':'Clinical Case · Visual'):textQuestion?(CONFIG.id==='pharmacology'?'Pharmacology':'Concept question'):'Visual practical'}</p>${scenario?`<p class="case-scenario">${esc(scenario)}</p>`:''}<h1 class="quiz-stem">${esc(caseQuestion?q.lead_in:q.stem)}</h1></div><div class="choices">${it.order.map((k,pos)=>`<button class="choice ${it.draft===k?'selected':''} ${it.struck.includes(k)?'struck':''} ${reveal&&k===q.correct_index?'correct':''} ${reveal&&it.draft===k&&!it.correct?'wrong':''} ${reveal&&it.draft===k&&it.overridden?'overridden':''}" data-choice="${k}" aria-pressed="${it.draft===k}" ${it.locked||s.complete?'disabled':''}><span class="letter">${lettered?'ABCDEF'[pos]:pos+1}</span><span class="choice-text">${esc(q.options[k])}</span></button>`).join('')}</div><div class="controls"><button id="back" ${s.index===0?'disabled':''} aria-keyshortcuts="ArrowLeft">← Back</button><button id="submit" class="primary" ${it.draft===null||it.locked||s.complete?'disabled':''}>${it.locked?'Answer locked':'Submit answer'}</button><button id="next" aria-keyshortcuts="ArrowRight">${s.index===s.items.length-1&&!s.endless?'Finish':'Next'} →</button></div><div class="row mt"><button id="mark" class="pill-btn" aria-pressed="${isMarked}">${isMarked?'★ Marked':'☆ Mark for review'}</button>${tableQuestion||textQuestion?'':`<button id="flag" class="pill-btn">${p.flags[q.question_id]?.status==='open'?'Image flagged':'Flag image'}</button>`}</div><p class="fine">${keyRange} choose · Right-click or Shift+${keyRange} strike out · Enter submit/next · ←/→ navigate · M mark${tableQuestion||textQuestion?'':' · F flag · Z zoom'}${reveal&&!tableQuestion&&!textQuestion?' · O original':''}<br>You can skip and return without losing a draft.</p>${!reveal&&it.locked?`<p class="notice">Answer saved. Feedback appears after ${caseMode&&s.case_id!=='all'?'the case':combinedMode?'the session':'the exam'}.</p>`:''}${reveal?feedback(q,it):''}</div></section>`;
  document.querySelectorAll('[data-choice]').forEach(el=>{
     el.onclick=()=>{
         if(it.locked||s.complete)return;
@@ -1234,7 +1238,7 @@ async function review(page=0){
  });
 }
 
-const shiftDigits={'!':1,'@':2,'#':3,'$':4,'%':5};
+const shiftDigits={'!':1,'@':2,'#':3,'$':4,'%':5,'^':6};
 
 document.addEventListener('keydown', event => {
     const { key, target } = event;
@@ -1270,13 +1274,14 @@ document.addEventListener('keydown', event => {
     const activeSession = p.session;
     const activeItem = activeSession?.items[activeSession.index];
     const activeQuestion = activeItem ? byId[activeItem.id] : null;
-    const isCaseQ = Boolean(activeQuestion?.case_id);
-    const letterPos = /^[a-e]$/i.test(key) ? key.toLowerCase().charCodeAt(0) - 97 : -1;
+    const lettered = Boolean(activeQuestion?.case_id || activeQuestion?.source_review?.fixed_order);
+    const requestedLetter = /^[a-f]$/i.test(key) ? key.toLowerCase().charCodeAt(0) - 97 : -1;
+    const letterPos = requestedLetter < (activeItem?.order.length || 0) ? requestedLetter : -1;
 
-    if (event.shiftKey && (/^[1-5]$/.test(key) || Object.hasOwn(shiftDigits, key) || (isCaseQ && letterPos >= 0))) {
+    if (event.shiftKey && (/^[1-6]$/.test(key) || Object.hasOwn(shiftDigits, key) || (lettered && letterPos >= 0))) {
         if (!activeItem || activeItem.locked || activeSession.complete) return;
         event.preventDefault();
-        const pos = /^[1-5]$/.test(key) ? Number(key) - 1 : Object.hasOwn(shiftDigits, key) ? shiftDigits[key] - 1 : letterPos;
+        const pos = /^[1-6]$/.test(key) ? Number(key) - 1 : Object.hasOwn(shiftDigits, key) ? shiftDigits[key] - 1 : letterPos;
         if (pos >= 0 && pos < activeItem.order.length) toggleChoiceStrike(activeItem, activeItem.order[pos]);
         return;
     }
@@ -1289,9 +1294,9 @@ document.addEventListener('keydown', event => {
         return;
     }
 
-    if (/^[1-5]$/.test(key)) {
+    if (/^[1-6]$/.test(key)) {
         document.querySelectorAll('[data-choice]')[Number(key) - 1]?.click();
-    } else if (isCaseQ && letterPos >= 0) {
+    } else if (lettered && letterPos >= 0) {
         document.querySelectorAll('[data-choice]')[letterPos]?.click();
     } else if (key === 'Enter') {
         if (target.closest?.('a, summary, button:not([data-choice])')) return;
@@ -1320,7 +1325,7 @@ async function fetchData(section,name){
 function getManifest(){
     if(manifest)return Promise.resolve(manifest);
     if(!manifestRequest){
-        const sections=combinedMode?STUDY_SECTIONS:[CONFIG];
+        const sections=combinedMode||lectureSuppliedMode?STUDY_SECTIONS:[CONFIG];
         manifestRequest=Promise.all(sections.map(section=>fetchData(section,'source-manifest'))).then(manifests=>{
             const sources=new Map();
             for(const {sources: entries} of manifests){
@@ -1331,7 +1336,9 @@ function getManifest(){
                     sources.set(source.source_id,{...previous,...source,variants:[...variants.values()]});
                 }
             }
-            manifest={sources:[...sources.values()]};
+            const usedSources=lectureSuppliedMode?new Set(allBank.map(q=>q.source_id)):null;
+            manifest={sources:[...sources.values()].filter(source=>!usedSources||usedSources.has(source.source_id))
+                .map(source=>lectureSuppliedMode?{...source,lecture_id:lectureSuppliedGroup({collection:source.lecture_id})||source.lecture_id}:source)};
             return manifest;
         }).finally(()=>{manifestRequest=undefined;});
     }
@@ -1339,27 +1346,59 @@ function getManifest(){
 }
 
 function getCoverage(){
-    coverageRequest??=fetchData(CONFIG,'coverage').then(data=>{coverage=data;})
+    coverageRequest??=fetchData(CONFIG,'coverage').then(data=>{
+        if(lectureSuppliedMode){
+            for(const id of ['E13','E36','EX']){
+                data.lectures[id]={status:'Existing lecture question set',basis:'Questions are shared with their original banks.'};
+            }
+        }
+        coverage=data;
+    })
         .catch(error=>{coverageRequest=undefined;throw error;});
     return coverageRequest;
 }
 
-async function loadCombined(){
-    const sections=await Promise.all(STUDY_SECTIONS.map(async section=>[section,await fetchData(section,'question-bank')]));
+let storedBanks;
+function getStoredBanks(){
+    return storedBanks??=Promise.all(STUDY_SECTIONS.map(async section=>[section,await fetchData(section,'question-bank')]));
+}
+
+async function loadSharedBank(){
+    const sections=await getStoredBanks();
+    const questions=[];
+    for(const [section,bank] of sections){
+        for(const question of bank.questions){
+            const group=lectureSuppliedGroup(question,section.id);
+            if(lectureSuppliedMode){
+                if(group)questions.push({...question,source_collection:question.collection,collection:group});
+            }else{
+                questions.push({...question,studySection:group?LECTURE_SUPPLIED.id:section.id});
+            }
+        }
+    }
     return {
-        questions:sections.flatMap(([section,bank])=>bank.questions.map(q=>({...q,studySection:section.id}))),
+        questions,
         cases:sections.flatMap(([,bank])=>bank.cases||[]),
         retired_questions:sections.flatMap(([,bank])=>bank.retired_questions||[]),
         bank_version:DATA_VERSION,
     };
 }
 
+async function getSectionCounts(){
+    const sections=await getStoredBanks();
+    return studySectionCounts(Object.fromEntries(sections.map(([section,bank])=>[section.id,bank.questions])));
+}
+
 function combinedSettings(saved){
     const ids=STUDY_SECTIONS.map(section=>section.id);
     const previous=Array.isArray(saved?.sections)?saved.sections:null;
     const selected=previous?.map(id=>id==='supplementary'?'pathology':id);
+    if(selected&&!saved.lectureSuppliedReady&&ids.every(id=>id===LECTURE_SUPPLIED.id||selected.includes(id))) {
+        selected.push(LECTURE_SUPPLIED.id);
+    }
     return {
         sections:selected?ids.filter(id=>selected.includes(id)):ids,
+        lectureSuppliedReady:true,
         origin:sourceTypes.some(([value])=>value===saved?.origin)?saved.origin:
             previous?.length===1&&previous[0]==='supplementary'?'third_party':'all',
         visual:['all','pictures','text'].includes(saved?.visual)?saved.visual:'all',
@@ -1376,8 +1415,8 @@ function combinedSettings(saved){
 
 try{
  const [b,rem]=await Promise.all([
-    combinedMode?loadCombined():fetchData(CONFIG,'question-bank'),
-    caseMode||combinedMode?null:fetchData(CONFIG,'flag-remediation').catch(()=>null),
+    combinedMode||lectureSuppliedMode?loadSharedBank():fetchData(CONFIG,'question-bank'),
+    caseMode||combinedMode||lectureSuppliedMode?null:fetchData(CONFIG,'flag-remediation').catch(()=>null),
  ]);
  document.title=CONFIG.title;document.querySelector('.brand-sub').textContent=CONFIG.brand;document.querySelector('.brand').href=withExamParam(CONFIG.homeUrl,examScope);const footerTitle=document.querySelector('#footer-title');if(footerTitle)footerTitle.textContent=CONFIG.footer;remediation=rem;allBank=b.questions;allCases=b.cases||[];retired=b.retired_questions||[];bankVersion=DATA_VERSION==='dev'?b.bank_version:DATA_VERSION;
  byId=Object.fromEntries(allBank.map(q=>[q.question_id,q]));
@@ -1390,7 +1429,7 @@ try{
     const oldSupplementary=CONFIG.id==='pathology'?localStorage.getItem(SUPPLEMENTARY_KEY):null;
     if(raw){
         p=validateImport(JSON.parse(raw),allBank,caseMode?allCases:[],retired);
-    }else if(!caseMode&&!combinedMode){
+    }else if(!caseMode&&!combinedMode&&!lectureSuppliedMode){
         const previous=localStorage.getItem(LEGACY_KEY);
         const legacyBank=oldSupplementary?allBank.filter(q=>q.source_origin==='lecture'):allBank;
         if(previous)p=splitLegacyProgress(JSON.parse(previous),legacyBank,(await getManifest()).sources);
@@ -1404,31 +1443,14 @@ try{
     reconcileFlags(p,remediation);save();
  }catch{storageLocked=true;toast('Saved data could not be loaded. Export or reset it before saving new progress.');}
  applyExamScope(examScope,{reRender:false,updateUrl:false});
- const buildCountsFromBanks=sectionQuestionsMap=>{
-    const byScope=Object.fromEntries(EXAM_SCOPES.map(sc=>[sc.id,{total:0}]));
-    for(const sec of STUDY_SECTIONS){
-        const qs=sectionQuestionsMap[sec.id]||[];
-        for(const sc of EXAM_SCOPES){
-            const n=sc.id==='all'?qs.length:qs.filter(q=>matchesExamScope(q,sc.id)).length;
-            byScope[sc.id][sec.id]=n;
-            byScope[sc.id].total+=n;
-        }
-    }
-    return {...byScope.all,by_scope:byScope};
- };
- if(combinedMode){
-    const secMap=Object.fromEntries(STUDY_SECTIONS.map(sec=>[sec.id,allBank.filter(q=>q.studySection===sec.id)]));
-    allCountsPayload=buildCountsFromBanks(secMap);
+ const countsRequest=combinedMode||lectureSuppliedMode
+    ? getSectionCounts()
+    : fetch(`./data/section-counts.json?v=${DATA_VERSION}`).then(response=>{
+        if(!response.ok)throw Error('Section counts could not load.');
+        return response.json();
+    }).catch(getSectionCounts);
+ countsRequest.then(counts=>{
+    allCountsPayload=counts;
     renderNavCounts();
- }else{
-    fetch(`./data/section-counts.json?v=${DATA_VERSION}`).then(r=>r.ok?r.json():Promise.reject()).then(payload=>{
-        allCountsPayload=payload;
-        renderNavCounts();
-    }).catch(()=>{
-        Promise.all(STUDY_SECTIONS.map(sec=>fetchData(sec,'question-bank').then(d=>[sec.id,d?.questions||[]]).catch(()=>[sec.id,[]]))).then(entries=>{
-            allCountsPayload=buildCountsFromBanks(Object.fromEntries(entries));
-            renderNavCounts();
-        });
-    });
- }
+ }).catch(()=>{});
 bind('home',()=>{home();window.scrollTo(0,0);});bind('review',()=>{review();window.scrollTo(0,0);});bind('progress',()=>{progress();window.scrollTo(0,0);});bind('theme-toggle',toggleTheme);home();}catch(e){root.innerHTML=`<div class="notice warning"><h2>The quiz could not load</h2><p>${esc(e.message)}</p><p>Use Start Quiz.command or serve this folder locally. Do not open index.html directly with a file URL.</p></div>`;}
