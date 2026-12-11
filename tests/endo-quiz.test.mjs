@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { empty, filtered, session, see, answer, override, totals, canReveal, validateImport, ordered, caseSession, allCasesSession, combinedSession, CONTENT_CATEGORIES } from '../engine.js';
+import { empty, filtered, session, see, answer, override, totals, canReveal, validateImport, ordered, caseSession, allCasesSession, combinedSession, CONTENT_CATEGORIES, VISUAL_FILTERS, defaultSettings, normalizeSettings } from '../engine.js';
 import { BANKS, CLINICAL_CASES, PHARMACOLOGY, COMBINED, STUDY_SECTIONS, EXAM_SCOPES, DEFAULT_EXAM_SCOPE, inferExamBlock, resolveExamScope, matchesExamScope, resolveBankConfig } from '../bank-config.js';
 
 const base = path.resolve(import.meta.dirname, '..');
@@ -331,4 +331,18 @@ test('Quiz 1 (E1-E9 + EX.1-EX.5), Quiz 2 (E10-E23 + EX.6-EX.12), and Post Quiz (
     const crossLectureQs = allCore.filter(q => /Cross-Lecture/i.test(q.question_type || ''));
     assert.ok(crossLectureQs.length >= 46, `expected at least 46 integrated cross-lecture items across Physio/Patho/Pharm, got ${crossLectureQs.length}`);
     assert.equal(allCore.filter(q => matchesExamScope(q, 'all')).length, allCore.length);
+});
+
+test('visual format filter cleanly separates With pictures vs Text-only questions', () => {
+    assert.equal(defaultSettings().visual, 'all');
+    assert.deepEqual(VISUAL_FILTERS.map(([id]) => id), ['all', 'pictures', 'text']);
+    assert.equal(normalizeSettings({ visual: 'pictures' }, bank).visual, 'pictures');
+    assert.equal(normalizeSettings({ visual: 'text' }, bank).visual, 'text');
+    assert.equal(normalizeSettings({ visual: 'bogus' }, bank).visual, 'all');
+    const pics = filtered(bank, empty(), { visual: 'pictures' });
+    const texts = filtered(bank, empty(), { visual: 'text' });
+    assert.ok(pics.length > 0 && texts.length > 0);
+    assert.ok(pics.every(q => q.visual_kind !== 'text'));
+    assert.ok(texts.every(q => q.visual_kind === 'text'));
+    assert.equal(pics.length + texts.length, bank.length);
 });

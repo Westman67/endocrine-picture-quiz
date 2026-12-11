@@ -1,5 +1,6 @@
 export const VERSION=1;
 export const CONTENT_CATEGORIES = ['Imaging', 'Diagrams/Graphs/Tables', 'Questions'];
+export const VISUAL_FILTERS = [['all', 'All'], ['pictures', 'With pictures'], ['text', 'Text-only']];
 export const STUDY_SKILLS = {
     morphology: 'Morphology and identification',
     interpretation: 'Visual and data interpretation',
@@ -8,8 +9,8 @@ export const STUDY_SKILLS = {
     management: 'Diagnosis and management',
 };
 export function sortLectureIds(ids){return [...new Set(ids)].sort((a,b)=>a.localeCompare(b,undefined,{numeric:true,sensitivity:'base'}));}
-export function defaultSettings(){return {category:'all',skill:'all',origin:'all',collection:'all',filter:'all',mode:'learn',length:'all',resurface:true};}
-export function normalizeSettings(raw,bank){const s=defaultSettings();if(!raw||typeof raw!=='object')return s;for(const [key,allowed] of Object.entries({skill:['all',...Object.keys(STUDY_SKILLS)],origin:['all','lecture','third_party'],mode:['learn','exam'],length:['10','20','40','all','endless'],filter:['all','unseen','incorrect','marked']}))if(allowed.includes(raw[key]))s[key]=raw[key];const cats=new Set([...CONTENT_CATEGORIES,...bank.map(q=>q.category)]);if(Array.isArray(raw.category)){const valid=[...new Set(raw.category.filter(x=>cats.has(x)))];s.category=raw.category.length&&!valid.length?'all':valid;}else if(raw.category==='all')s.category='all';else if(cats.has(raw.category))s.category=[raw.category];s.resurface=raw.resurface!==false;const lectures=new Set(bank.map(q=>q.collection));if(Array.isArray(raw.collection)){const valid=[...new Set(raw.collection.filter(x=>lectures.has(x)))];s.collection=raw.collection.length&&!valid.length?'all':valid;}else if(lectures.has(raw.collection))s.collection=[raw.collection];return s;}
+export function defaultSettings(){return {category:'all',skill:'all',origin:'all',collection:'all',filter:'all',visual:'all',mode:'learn',length:'all',resurface:true};}
+export function normalizeSettings(raw,bank){const s=defaultSettings();if(!raw||typeof raw!=='object')return s;for(const [key,allowed] of Object.entries({skill:['all',...Object.keys(STUDY_SKILLS)],origin:['all','lecture','third_party'],visual:['all','pictures','text'],mode:['learn','exam'],length:['10','20','40','all','endless'],filter:['all','unseen','incorrect','marked']}))if(allowed.includes(raw[key]))s[key]=raw[key];const cats=new Set([...CONTENT_CATEGORIES,...bank.map(q=>q.category)]);if(Array.isArray(raw.category)){const valid=[...new Set(raw.category.filter(x=>cats.has(x)))];s.category=raw.category.length&&!valid.length?'all':valid;}else if(raw.category==='all')s.category='all';else if(cats.has(raw.category))s.category=[raw.category];s.resurface=raw.resurface!==false;const lectures=new Set(bank.map(q=>q.collection));if(Array.isArray(raw.collection)){const valid=[...new Set(raw.collection.filter(x=>lectures.has(x)))];s.collection=raw.collection.length&&!valid.length?'all':valid;}else if(lectures.has(raw.collection))s.collection=[raw.collection];return s;}
 export function sessionSize(available,length){return ['all','endless'].includes(length)?available:Math.min(available,Number(length));}
 export function empty(){return {schema_version:VERSION,questions:{},groups:{},concepts:{},flags:{},decisions:{},exams:[],session:null,applied_remediation_batches:[]};}
 export function reconcileFlags(p,batch){
@@ -30,9 +31,9 @@ export function shuffle(a,rng=Math.random){a=[...a];for(let i=a.length-1;i>0;i--
 export const FILTER_KINDS=['unseen','incorrect','marked'];
 export function normalizeFilterList(raw){const list=Array.isArray(raw)?raw:typeof raw==='string'?[raw]:[];return FILTER_KINDS.filter(kind=>list.includes(kind));}
 export function effectiveFilters(settings,sectionId){const own=settings?.sectionFilters;return own&&Object.hasOwn(own,sectionId)?own[sectionId]:settings?.filters??[];}
-export function filtered(bank,p,{category='all',origin='all',collection='all',filter='all',skill='all'}={}){
+export function filtered(bank,p,{category='all',origin='all',collection='all',filter='all',skill='all',visual='all'}={}){
  const kinds=Array.isArray(filter)?filter:[filter],everything=!kinds.length||kinds.includes('all');
- return bank.filter(q=>(skill==='all'||q.study_skill===skill)&&(origin==='all'||q.source_origin===origin||origin==='lecture'&&q.source_origin==='lecture-table')&&(category==='all'||(Array.isArray(category)?category.includes(q.category):q.category===category))&&(origin==='third_party'||collection==='all'||(Array.isArray(collection)?collection.includes(q.collection):q.collection===collection))).filter(q=>{
+ return bank.filter(q=>(skill==='all'||q.study_skill===skill)&&(visual==='all'||(visual==='pictures'?q.visual_kind!=='text':q.visual_kind==='text'))&&(origin==='all'||q.source_origin===origin||origin==='lecture'&&q.source_origin==='lecture-table')&&(category==='all'||(Array.isArray(category)?category.includes(q.category):q.category===category))&&(origin==='third_party'||collection==='all'||(Array.isArray(collection)?collection.includes(q.collection):q.collection===collection))).filter(q=>{
  const x=p.questions[q.question_id]||{};return everything||kinds.some(kind=>kind==='unseen'&&!p.groups[q.source_group_id]?.times_seen||kind==='incorrect'&&x.last_result==='incorrect'||kind==='marked'&&x.marked);});
 }
 export function ordered(pool,rng=Math.random,previous=null){const groups=new Map(),used=new Map(),out=[];for(const q of shuffle(pool,rng)){const id=q.source_group_id;if(!groups.has(id)){groups.set(id,[]);used.set(id,0);}groups.get(id).push(q);}while(groups.size){const eligible=[...groups.keys()].filter(id=>id!==previous),choices=eligible.length?eligible:[...groups.keys()],minimum=Math.min(...choices.map(id=>used.get(id))),tied=choices.filter(id=>used.get(id)===minimum),id=tied[Math.floor(rng()*tied.length)],q=groups.get(id).shift();out.push(q);used.set(id,used.get(id)+1);if(!groups.get(id).length)groups.delete(id);previous=id;}return out;}

@@ -1,5 +1,5 @@
 import {LEGACY_KEY,SUPPLEMENTARY_KEY,splitLegacyProgress,mergeSupplementaryProgress} from './progress-migration.js';
-import {empty,filtered,session,item,ordered,see,answer,override,totals,canReveal,validateImport,reconcileFlags,defaultSettings,normalizeSettings,sessionSize,sortLectureIds,caseSession,allCasesSession,combinedSession,CONTENT_CATEGORIES,STUDY_SKILLS,FILTER_KINDS,normalizeFilterList,effectiveFilters,studySkillStats,distinctClues} from './engine.js';
+import {empty,filtered,session,item,ordered,see,answer,override,totals,canReveal,validateImport,reconcileFlags,defaultSettings,normalizeSettings,sessionSize,sortLectureIds,caseSession,allCasesSession,combinedSession,CONTENT_CATEGORIES,VISUAL_FILTERS,STUDY_SKILLS,FILTER_KINDS,normalizeFilterList,effectiveFilters,studySkillStats,distinctClues} from './engine.js';
 import {BANKS,PHARMACOLOGY,STUDY_SECTIONS,CLINICAL_CASES,COMBINED,EXAM_SCOPE_KEY,EXAM_SCOPES,inferExamBlock,resolveExamScope,matchesExamScope,resolveBankConfig} from './bank-config.js';
 const query=new URLSearchParams(window.location.search);
 const CONFIG=resolveBankConfig(window.location.search);
@@ -14,7 +14,7 @@ let allBank=[],allCases=[],allCountsPayload=null,cases=[],retired=[];
 let examScope=resolveExamScope(window.location.search,(()=>{try{return localStorage.getItem(EXAM_SCOPE_KEY);}catch{return null;}})());
 const KEY=CONFIG.progressKey, PREF_KEY=CONFIG.preferencesKey, $=s=>document.querySelector(s), esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let bank=[],bankVersion,manifest,manifestRequest,coverageRequest,remediation=null,coverage={lectures:{}},p=empty(),screen='home',zoom=1,original=false,imageTone='normal',settings=defaultSettings();
-let storageLocked=false,lecturesOpen=false,exLecturesOpen=false,sectionFiltersOpen=false,reviewFilter='all',triageMode=false,triageIndex=0;
+let storageLocked=false,lecturesOpen=false,exLecturesOpen=false,moreFiltersOpen=false,sectionFiltersOpen=false,reviewFilter='all',triageMode=false,triageIndex=0;
 const EX_TITLES={'EL':'Lento review','EX.1':'Development','EX.2':'Histology','EX.3':'Receptors','EX.4':'Hypothal-Pit','EX.5':'AVP & SIADH','EX.6':'Thyroid','EX.7':'Ca²⁺ & PO₄³⁻','EX.8':'Adrenal & CAH','EX.9':'MEN & NETs','EX.10':'Meds & Labs','EX.11':'Appetite','EX.12':'Diabetes','Q1':'Group Quiz 1'};let byId={};const root=$('#app');let timer;
 
 const IMAGE_TONES=[['normal','Tone: Normal'],['contrast','Tone: High Contrast'],['brighten','Tone: Brighten']];
@@ -294,9 +294,17 @@ function caseHome() {
     }
     const gp=withGlobalSeen(p);
     const current=p.session?(p.session.case_id==='all'?{title:'All clinical cases'}:cases.find(c=>c.case_id===p.session.case_id)):null;
-    const matchingCases=settings.skill==='all'?cases:
-        cases.filter(c=>c.question_ids.some(id=>byId[id]?.study_skill===settings.skill));
+    const matchingCases=cases.filter(c=>{
+        const skillOk=settings.skill==='all'||c.question_ids.some(id=>byId[id]?.study_skill===settings.skill);
+        const visOk=settings.visual==='all'||(settings.visual==='pictures'?c.question_ids.some(id=>byId[id]?.visual_kind!=='text'):c.question_ids.every(id=>byId[id]?.visual_kind==='text'));
+        return skillOk&&visOk;
+    });
     const totalMatchingQs=matchingCases.reduce((sum,c)=>sum+c.question_ids.length,0);
+    const caseVisualCount=v=>cases.filter(c=>{
+        const skillOk=settings.skill==='all'||c.question_ids.some(id=>byId[id]?.study_skill===settings.skill);
+        const visOk=v==='all'||(v==='pictures'?c.question_ids.some(id=>byId[id]?.visual_kind!=='text'):c.question_ids.every(id=>byId[id]?.visual_kind==='text'));
+        return skillOk&&visOk;
+    }).length;
     const caseStatus=c=>{
         const answered=c.question_ids.filter(id=>gp.questions[id]?.times_answered>0);
         if(!answered.length)return '<span class="tag">Unseen</span>';
@@ -305,26 +313,34 @@ function caseHome() {
         return `<span class="tag ${correct===c.question_ids.length?'tag-done':''}">${correct}/${c.question_ids.length} correct</span>`;
     };
     root.innerHTML=`<section class="summary">
-        <p class="eyebrow">${esc(CONFIG.eyebrow)}</p>
-        <h1>Clinical Cases</h1>
-        <p class="muted">Work through each clinical case vignette and any companion diagrams. Choose Learn mode for immediate per-question feedback or Exam mode to review after finishing.</p>
-        <div class="card mt">
+        <div class="home-header">
+            <div>
+                <p class="eyebrow">${esc(CONFIG.eyebrow)}</p>
+                <h1>Clinical Cases</h1>
+                <p class="muted">${cases.length} linked cases · Learn mode gives immediate feedback, Exam mode reviews at the end.</p>
+            </div>
+        </div>
+        <div class="card mt practice-panel">
             <fieldset class="box-group">
-                <legend>Feedback mode</legend>
-                <div class="mode-boxes">${[['learn','Learn','Feedback after each question'],['exam','Exam','Feedback after finishing the case']].map(([value,title,desc])=>`<label class="select-box"><input type="radio" name="case-mode" value="${value}" ${settings.mode===value?'checked':''}><span class="box-face"><strong>${title}</strong><small>${desc}</small></span></label>`).join('')}</div>
+                <legend>Question format</legend>
+                <div class="format-boxes">${VISUAL_FILTERS.map(([value,label])=>{const n=caseVisualCount(value);return `<label class="select-box"><input type="radio" name="case-visual" value="${value}" ${settings.visual===value?'checked':''}><span class="box-face"><strong>${label}</strong><small>${n} ${n===1?'case':'cases'}</small></span></label>`;}).join('')}</div>
             </fieldset>
-            ${skillPicker('case-skill')}
+            <div class="form-grid">
+                <div><label for="case-mode-select">Feedback mode</label>
+                    <select id="case-mode-select">${option('learn','Learn (immediate feedback)',settings.mode)}${option('exam','Exam (feedback at end)',settings.mode)}</select></div>
+                ${skillPicker('case-skill')}
+            </div>
             <div class="row mt">
                 <button id="practice-all-cases" class="primary" ${!matchingCases.length?'disabled':''}>Practice all ${matchingCases.length===cases.length?'cases':`${matchingCases.length} matching cases`} (${totalMatchingQs} questions)</button>
                 ${current?`<button id="resume">${p.session.complete?'Review':'Resume'} ${esc(current.title)}</button>`:''}
             </div>
         </div>
-        ${matchingCases.length?'':'<p class="muted mt">No cases cover this study skill.</p>'}
+        ${matchingCases.length?'':'<p class="muted mt">No cases match these filters.</p>'}
         <div class="grid case-grid mt">
             ${matchingCases.map(c=>{const vis=c.question_ids.filter(id=>byId[id]?.visual_kind==='image').length;return `<article class="card">
                 <div class="case-card-head"><p class="eyebrow">${esc(c.lecture)}</p>${caseStatus(c)}</div>
                 <h2>${esc(c.title)}</h2>
-                <p class="fine">${c.question_ids.length} ${c.question_ids.length===1?'question':'questions'}${vis?` · ${vis} ${vis===1?'visual':'visuals'}`:''}</p>
+                <p class="fine">${c.question_ids.length} ${c.question_ids.length===1?'question':'questions'}${vis?` · ${vis} ${vis===1?'picture':'pictures'}`:' · Text-only'}</p>
                 <button data-case="${esc(c.case_id)}">Start case<span class="sr-only">: ${esc(c.title)}</span></button>
             </article>`;}).join('')}
         </div>
@@ -335,9 +351,15 @@ function caseHome() {
         if(p.session.complete)results();else quiz();
         window.scrollTo(0,0);
     });
-    root.querySelectorAll('input[name="case-mode"]').forEach(el=>el.onchange=()=>{
-        settings.mode=el.value;
+    $('#case-mode-select').onchange=event=>{
+        settings.mode=event.target.value;
         saveSettings();
+    };
+    root.querySelectorAll('input[name="case-visual"]').forEach(el=>el.onchange=()=>{
+        settings.visual=el.value;
+        saveSettings();
+        caseHome();
+        root.querySelector(`input[name="case-visual"][value="${el.value}"]`)?.focus({preventScroll:true});
     });
     $('#case-skill').onchange=event=>{
         settings.skill=event.target.value;
@@ -396,7 +418,7 @@ function withGlobalSeen(progress){
     return {...progress,questions,groups};
 }
 function combinedPool(s,progress=withGlobalSeen(p)){
-    const scope=filtered(bank,progress,{origin:s.origin,collection:s.collection});
+    const scope=filtered(bank,progress,{origin:s.origin,collection:s.collection,visual:s.visual||'all'});
     const ok=q=>(s.skill==='all'||q.study_skill===s.skill)&&filtered([q],progress,{category:s.category||'all',filter:effectiveFilters(s,q.studySection)}).length>0;
     const matchingCases=new Set(scope.filter(q=>q.case_id&&ok(q)).map(q=>q.case_id));
     return scope.filter(q=>q.case_id?matchingCases.has(q.case_id):ok(q));
@@ -404,6 +426,7 @@ function combinedPool(s,progress=withGlobalSeen(p)){
 
 function combinedHome() {
     screen='home';
+    setPageTitle('');
     const selected=new Set(settings.sections);
     const categories=CONTENT_CATEGORIES;
     const chosenCategories=settings.category==='all'||!settings.category?categories:(Array.isArray(settings.category)?settings.category:[settings.category]);
@@ -412,13 +435,19 @@ function combinedHome() {
     const sectionPool=selected.size?bank.filter(q=>selected.has(q.studySection)):bank;
     const lectures=sortLectureIds(sectionPool.map(q=>q.collection));
     const chosenLectures=settings.collection==='all'?lectures:settings.collection.filter(id=>lectures.includes(id));
-    const lectureFiltered=settings.origin!=='all'||settings.skill!=='all'||(settings.category&&settings.category!=='all'&&chosenCategories.length<categories.length)||settings.filters.length>0||Object.keys(settings.sectionFilters).length>0;
+    const lectureFiltered=settings.origin!=='all'||settings.skill!=='all'||settings.visual!=='all'||(settings.category&&settings.category!=='all'&&chosenCategories.length<categories.length)||settings.filters.length>0||Object.keys(settings.sectionFilters).length>0;
     const combinedSkillPool=combinedPool({...settings,skill:'all'}).filter(q=>selected.has(q.studySection));
     const weakest=weakestSkillInfo();
     const weakestLec=weakestLectureInfo();
+    const activeMore=(settings.filters.length>0||Object.keys(settings.sectionFilters).length>0?1:0)+(settings.category!=='all'&&chosenCategories.length<categories.length?1:0)+(settings.origin!=='all'?1:0)+(settings.skill!=='all'?1:0)+(!settings.resurface?1:0);
     root.innerHTML=`<section class="summary combined-summary">
-        <h1>Combined Practice</h1>
-        <p class="muted">Choose one or more sections. Clinical cases always stay together as complete contiguous sets whenever any of their questions match your filters.</p>
+        <div class="home-header">
+            <div>
+                <p class="eyebrow">Endocrine · Combined</p>
+                <h1>Combined Practice</h1>
+                <p class="muted">Mix sections together — linked clinical cases always stay intact.</p>
+            </div>
+        </div>
         <div class="card practice-panel">
             <fieldset class="box-group">
                 <legend>Study sections</legend>
@@ -427,49 +456,29 @@ function combinedHome() {
                         const count=skillPool.filter(q=>q.studySection===section.id).length;
                         return `<label class="select-box">
                             <input type="checkbox" name="study-section" value="${section.id}" ${selected.has(section.id)?'checked':''}>
-                            <span class="box-face"><strong>${section.label}</strong><small>${count} questions</small></span>
+                            <span class="box-face"><strong>${section.label}</strong><small>${count} ${count===1?'Q':'Qs'}</small></span>
                         </label>`;
                     }).join('')}
                 </div>
                 <div class="row mt">
-                    <button id="select-sections" class="quiet" ${selected.size===STUDY_SECTIONS.length?'disabled':''}>Select all sections</button>
-                    <button id="clear-sections" class="quiet" ${!selected.size?'disabled':''}>Clear selection</button>
+                    <button id="select-sections" class="quiet" ${selected.size===STUDY_SECTIONS.length?'disabled':''}>Select all</button>
+                    <button id="clear-sections" class="quiet" ${!selected.size?'disabled':''}>Clear</button>
                 </div>
             </fieldset>
             <fieldset class="box-group">
-                <legend>Question selection</legend>
-                <div class="filter-boxes">
-                    ${combinedFilters.map(([value,label])=>`<label class="select-box"><input type="checkbox" name="global-filter" value="${value}" ${settings.filters.includes(value)?'checked':''}><span class="box-face"><strong>${label}</strong><small>${combinedPool({...settings,filters:[value],sectionFilters:{}}).filter(q=>selected.has(q.studySection)).length} questions</small></span></label>`).join('')}
-                </div>
-                <p class="fine mt">${settings.filters.length?'Questions that match any selected type are included.':'None selected, so every question is included (mixed practice).'}</p>
-                <details class="mt" id="section-filters" ${sectionFiltersOpen?'open':''}>
-                    <summary>Different selection for each section${Object.keys(settings.sectionFilters).length?` · ${Object.keys(settings.sectionFilters).length} customized`:''}</summary>
-                    ${STUDY_SECTIONS.map(section=>{
-                        const custom=Object.hasOwn(settings.sectionFilters,section.id),list=effectiveFilters(settings,section.id);
-                        return `<div class="section-filter"><strong>${section.label}</strong>
-                            <label class="check-row"><input type="checkbox" name="section-filter-global" value="${section.id}" ${custom?'':'checked'}>Use the global selection</label>
-                            <div class="filter-boxes">${combinedFilters.map(([value,label])=>`<label class="select-box"><input type="checkbox" name="section-filter" data-section="${section.id}" value="${value}" ${list.includes(value)?'checked':''} ${custom?'':'disabled'}><span class="box-face"><strong>${label}</strong><small>${combinedPool({...settings,filters:[value],sectionFilters:{}}).filter(q=>q.studySection===section.id).length} questions</small></span></label>`).join('')}</div>
-                        </div>`;
-                    }).join('')}
-                </details>
-            </fieldset>
-            <fieldset class="box-group category-picker">
-                <legend>Content type</legend>
-                <div class="category-boxes">
-                    ${categories.map(cat=>{const n=combinedPool({...settings,category:[cat]}).filter(q=>selected.has(q.studySection)).length;return `<label class="select-box"><input type="checkbox" name="combined-category" value="${esc(cat)}" aria-label="${esc(cat)}" ${chosenCategories.includes(cat)?'checked':''}><span class="box-face"><strong>${esc(cat).replaceAll('/','/<wbr>')}</strong><small>${n} ${n===1?'item':'items'}</small></span></label>`;}).join('')}
+                <legend>Question format</legend>
+                <div class="format-boxes">
+                    ${VISUAL_FILTERS.map(([value,label])=>{const n=combinedPool({...settings,visual:value}).filter(q=>selected.has(q.studySection)).length;return `<label class="select-box"><input type="radio" name="combined-visual" value="${value}" ${settings.visual===value?'checked':''}><span class="box-face"><strong>${label}</strong><small>${n} ${n===1?'Q':'Qs'}</small></span></label>`;}).join('')}
                 </div>
             </fieldset>
             <div class="form-grid">
-                <div><label for="combined-origin">Source type</label>
-                    <select id="combined-origin">${sourceTypes.map(([value,label])=>option(value,`${label} (${combinedPool({...settings,origin:value}).filter(q=>selected.has(q.studySection)).length})`,settings.origin)).join('')}</select></div>
-                ${skillPicker('combined-skill',combinedSkillPool)}
                 <div><label for="combined-mode">Feedback mode</label>
-                    <select id="combined-mode">${option('learn','Learn',settings.mode)}${option('exam','Exam',settings.mode)}</select></div>
+                    <select id="combined-mode">${option('learn','Learn (immediate)',settings.mode)}${option('exam','Exam (at end)',settings.mode)}</select></div>
                 <div><label for="combined-length">Session length</label>
                     <select id="combined-length">${combinedLengths.map(length=>option(length,length==='all'?'All available':length==='endless'?'Endless practice':`Up to ${length} questions`,settings.length)).join('')}</select></div>
             </div>
             <details class="lecture-picker mt" id="combined-lectures" ${lecturesOpen?'open':''}>
-                <summary>Lectures &amp; EX RxBricks · ${settings.collection==='all'?'all selected':`${chosenLectures.length} of ${lectures.length} selected`}${settings.origin==='third_party'?' (not used for 3rd Party sources)':''}</summary>
+                <summary>Lectures &amp; EX RxBricks · ${settings.collection==='all'?'all selected':`${chosenLectures.length} of ${lectures.length} selected`}${settings.origin==='third_party'?' (not used for 3rd Party)':''}</summary>
                 <div class="lecture-boxes mt">${lectures.map(id=>{const tot=sectionPool.filter(q=>q.collection===id).length;const n=lectureFiltered?combinedPool({...settings,collection:[id]}).filter(q=>!selected.size||selected.has(q.studySection)).length:tot;const sub=EX_TITLES[id]?`${EX_TITLES[id]} · `:'';return `<label class="select-box"><input type="checkbox" name="lecture" value="${esc(id)}" aria-label="${esc(id)}" ${chosenLectures.includes(id)?'checked':''}><span class="box-face"><strong>${esc(id)}</strong><small>${esc(sub)}${lectureFiltered?`${n}/${tot}`:`${tot} ${tot===1?'Q':'Qs'}`}</small></span></label>`;}).join('')}</div>
                 <div class="row mt">
                     <button id="all-lectures" class="quiet" ${settings.collection==='all'||chosenLectures.length===lectures.length?'disabled':''}>Select all</button>
@@ -479,14 +488,54 @@ function combinedHome() {
                     <button id="clear-lectures" class="quiet" ${!chosenLectures.length?'disabled':''}>Clear</button>
                 </div>
             </details>
-            <label class="check-row mt"><input type="checkbox" id="combined-resurface" ${settings.resurface?'checked':''}>Favor recently missed and marked questions when the session is shorter than the pool</label>
-            <p class="fine mt" id="combined-count" role="status">${total?`${total} questions available`:'No questions match the selected sections, source type and filters.'}</p>
-            <button id="start" class="primary full" ${!total?'disabled':''}>Start practice</button>
-            ${weakest?`<button id="drill-weakest" class="full mt">Drill weakest skill: ${esc(weakest.label)} (${weakest.pct}%)</button>`:''}
-            ${weakestLec?`<button id="drill-weakest-lecture" class="full mt">Drill weakest lecture: ${esc(weakestLec.id)} (${weakestLec.pct}%)</button>`:''}
+            <details class="more-filters mt" id="combined-more-filters" ${moreFiltersOpen?'open':''}>
+                <summary>More filters${activeMore?` <span class="filter-badge">${activeMore} active</span>`:''}</summary>
+                <div class="more-filters-body">
+                    <fieldset class="box-group">
+                        <legend>Question selection</legend>
+                        <div class="filter-boxes">
+                            ${combinedFilters.map(([value,label])=>`<label class="select-box"><input type="checkbox" name="global-filter" value="${value}" ${settings.filters.includes(value)?'checked':''}><span class="box-face"><strong>${label}</strong><small>${combinedPool({...settings,filters:[value],sectionFilters:{}}).filter(q=>selected.has(q.studySection)).length} Qs</small></span></label>`).join('')}
+                        </div>
+                        <p class="fine mt">${settings.filters.length?'Questions matching any selected type are included.':'None selected — mixed practice across all questions.'}</p>
+                        <details class="mt" id="section-filters" ${sectionFiltersOpen?'open':''}>
+                            <summary>Per-section selection${Object.keys(settings.sectionFilters).length?` · ${Object.keys(settings.sectionFilters).length} customized`:''}</summary>
+                            ${STUDY_SECTIONS.map(section=>{
+                                const custom=Object.hasOwn(settings.sectionFilters,section.id),list=effectiveFilters(settings,section.id);
+                                return `<div class="section-filter"><strong>${section.label}</strong>
+                                    <label class="check-row"><input type="checkbox" name="section-filter-global" value="${section.id}" ${custom?'':'checked'}>Use global selection</label>
+                                    <div class="filter-boxes">${combinedFilters.map(([value,label])=>`<label class="select-box"><input type="checkbox" name="section-filter" data-section="${section.id}" value="${value}" ${list.includes(value)?'checked':''} ${custom?'':'disabled'}><span class="box-face"><strong>${label}</strong><small>${combinedPool({...settings,filters:[value],sectionFilters:{}}).filter(q=>q.studySection===section.id).length} Qs</small></span></label>`).join('')}</div>
+                                </div>`;
+                            }).join('')}
+                        </details>
+                    </fieldset>
+                    <fieldset class="box-group category-picker">
+                        <legend>Content type</legend>
+                        <div class="category-boxes">
+                            ${categories.map(cat=>{const n=combinedPool({...settings,category:[cat]}).filter(q=>selected.has(q.studySection)).length;return `<label class="select-box"><input type="checkbox" name="combined-category" value="${esc(cat)}" aria-label="${esc(cat)}" ${chosenCategories.includes(cat)?'checked':''}><span class="box-face"><strong>${esc(cat).replaceAll('/','/<wbr>')}</strong><small>${n} ${n===1?'item':'items'}</small></span></label>`;}).join('')}
+                        </div>
+                    </fieldset>
+                    <div class="form-grid">
+                        <div><label for="combined-origin">Source type</label>
+                            <select id="combined-origin">${sourceTypes.map(([value,label])=>option(value,`${label} (${combinedPool({...settings,origin:value}).filter(q=>selected.has(q.studySection)).length})`,settings.origin)).join('')}</select></div>
+                        ${skillPicker('combined-skill',combinedSkillPool)}
+                    </div>
+                    <label class="check-row mt"><input type="checkbox" id="combined-resurface" ${settings.resurface?'checked':''}>Favor recently missed and marked questions in shorter sessions</label>
+                </div>
+            </details>
+            <p class="fine mt session-availability" id="combined-count" role="status">${total?`${total} questions available`:'No questions match the selected sections and filters.'}</p>
+            <button id="start" class="primary full" ${!total?'disabled':''}>${total?`Start practice (${settings.length==='all'||settings.length==='endless'?total:Math.min(total,Number(settings.length))} questions)`:'Start practice'}</button>
             ${p.session?`<button id="resume" class="full mt">${p.session.complete?'Review last session':'Resume saved session'}</button>`:''}
+            ${weakest||weakestLec?`<div class="row mt">${weakest?`<button id="drill-weakest" class="quiet">Drill weakest skill: ${esc(weakest.label)} (${weakest.pct}%)</button>`:''}${weakestLec?`<button id="drill-weakest-lecture" class="quiet">Drill weakest lecture: ${esc(weakestLec.id)} (${weakestLec.pct}%)</button>`:''}</div>`:''}
         </div>
     </section>`;
+
+    $('#combined-more-filters').addEventListener('toggle',event=>{moreFiltersOpen=event.target.open;});
+    root.querySelectorAll('input[name="combined-visual"]').forEach(el=>el.onchange=()=>{
+        settings.visual=el.value;
+        saveSettings();
+        combinedHome();
+        root.querySelector(`input[name="combined-visual"][value="${el.value}"]`)?.focus({preventScroll:true});
+    });
 
     for(const input of root.querySelectorAll('[name=study-section]')){
         input.onchange=()=>{
@@ -609,17 +658,81 @@ function combinedHome() {
     });
 }
 
-function home(){if(caseMode)return caseHome();if(combinedMode)return combinedHome();screen='home';setPageTitle('');if(!bank.length){root.innerHTML=`<section class="summary"><p class="eyebrow">${esc(CONFIG.eyebrow)}</p><h1>${esc(CONFIG.title)}</h1><div class="card mt"><h2>Coming soon</h2><p class="muted">${esc(CONFIG.description)}</p><p class="mt"><a href="?bank=physiology" class="button primary">Practice Physiology</a> <a href="?bank=pathology" class="button">Practice Pathology</a></p></div></section>`;return;}const gp=withGlobalSeen(p),pool=filtered(bank,gp,settings),scopePool=filtered(bank,gp,{...settings,filter:'all'}),seen=scopePool.filter(q=>gp.groups[q.source_group_id]?.times_seen).length,unseen=filtered(bank,gp,{...settings,filter:'unseen'}).length,missed=filtered(bank,gp,{...settings,filter:'incorrect'}).length,lectures=sortLectureIds(bank.filter(q=>q.source_origin==='lecture').map(q=>q.collection)),chosenLectures=settings.collection==='all'?lectures:settings.collection,categories=CONTENT_CATEGORIES,chosenCategories=settings.category==='all'?categories:(Array.isArray(settings.category)?settings.category:[settings.category]),lectureFiltered=settings.filter!=='all'||settings.origin!=='all'||(settings.category!=='all'&&chosenCategories.length<categories.length)||settings.skill!=='all',count=sessionSize(pool.length,settings.length),weakest=weakestSkillInfo(),weakestLec=weakestLectureInfo();
- root.innerHTML=`<section class="hero"><div class="intro"><p class="eyebrow">${esc(CONFIG.eyebrow)}</p><h1>Look closely.<br>Learn what matters.</h1><p class="muted">${esc(CONFIG.description)} ${bank.some(q=>q.visual_kind==='text')?'Every visual question starts with the image.':'Every question starts with the image.'}</p><div class="stats"><div class="card stat"><strong>${scopePool.length}</strong><span>${scopePool.length===bank.length?'Verified questions':'Selected questions'}</span></div><div class="card stat"><strong>${new Set(scopePool.map(q=>q.source_group_id)).size}</strong><span>Source groups</span></div><div class="card stat"><strong>${missed}</strong><span>To revisit</span></div></div><span class="tag">${seen} / ${scopePool.length} from seen sources · ${unseen} unseen</span>${weakest||weakestLec?`<div class="row mt">${weakest?`<button id="drill-weakest" class="quiet">Drill weakest skill: ${esc(weakest.label)} (${weakest.pct}%)</button>`:''}${weakestLec?`<button id="drill-weakest-lecture" class="quiet">Drill weakest lecture: ${esc(weakestLec.id)} (${weakestLec.pct}%)</button>`:''}</div>`:''}<p class="fine mt">Reviewed images from the selected Endocrine collection. See coverage below for included topics and remaining gaps. Related questions share source history.</p></div><div class="card practice-panel"><p class="eyebrow">Make this session yours</p><h2>Choose your practice</h2><fieldset class="box-group"><legend>Mode</legend><div class="mode-boxes">${[['learn','Learn','Feedback after each answer'],['exam','Exam','Feedback at the end']].map(([value,title,description])=>`<label class="select-box"><input type="radio" name="mode" value="${value}" aria-label="${title}" ${settings.mode===value?'checked':''}><span class="box-face"><strong>${title}</strong><small>${description}</small></span></label>`).join('')}</div></fieldset><fieldset class="box-group"><legend>Session length</legend><div class="length-boxes">${[['10','10','10 questions'],['20','20','20 questions'],['40','40','40 questions'],['all','All available','All available'],['endless','Endless','Endless practice']].map(([value,title,label])=>`<label class="select-box ${value==='all'||value==='endless'?'wide':''}"><input type="radio" name="length" value="${value}" aria-label="${label}" ${settings.length===value?'checked':''}><span class="box-face"><strong>${title}</strong></span></label>`).join('')}</div></fieldset>${(()=>{
-    const coreLectures=lectures.filter(id=>!id.startsWith('EX.'));
-    const exLectures=lectures.filter(id=>id.startsWith('EX.'));
-    const chosenCore=coreLectures.filter(id=>chosenLectures.includes(id));
-    const chosenEx=exLectures.filter(id=>chosenLectures.includes(id));
-    const renderBox=id=>{const tot=bank.filter(q=>q.collection===id).length;const n=lectureFiltered?filtered(bank,gp,{...settings,collection:[id]}).length:tot;const sub=EX_TITLES[id]?`${EX_TITLES[id]} · `:'';return `<label class="select-box"><input type="checkbox" name="lecture" value="${esc(id)}" aria-label="${esc(id)}" ${chosenLectures.includes(id)?'checked':''}><span class="box-face"><strong>${esc(id)}</strong><small>${esc(sub)}${lectureFiltered?`${n}/${tot}`:`${tot} ${tot===1?'Q':'Qs'}`}</small></span></label>`;};
-    const coreHtml=coreLectures.length?`<fieldset class="box-group lecture-picker"><legend>Lectures</legend><div class="lecture-boxes">${coreLectures.map(renderBox).join('')}</div><div class="row mt"><button id="all-core-lectures" class="quiet" ${chosenCore.length===coreLectures.length?'disabled':''}>Select all lectures</button><button id="clear-core-lectures" class="quiet" ${!chosenCore.length?'disabled':''}>Clear lectures</button></div></fieldset>`:'';
-    const exHtml=exLectures.length?`<details class="lecture-picker ex-picker mt" id="ex-lectures" ${exLecturesOpen?'open':''}><summary>EX RxBricks · ${chosenEx.length} of ${exLectures.length} selected</summary><div class="lecture-boxes mt">${exLectures.map(renderBox).join('')}</div><div class="row mt"><button id="all-ex-lectures" class="quiet" ${chosenEx.length===exLectures.length?'disabled':''}>Select all EX</button><button id="clear-ex-lectures" class="quiet" ${!chosenEx.length?'disabled':''}>Clear EX</button></div></details>`:'';
-    return coreHtml+exHtml;
-})()}<fieldset class="box-group category-picker"><legend>Content type</legend><div class="category-boxes">${categories.map(cat=>{const n=filtered(bank,gp,{...settings,category:[cat]}).length;return `<label class="select-box"><input type="checkbox" name="category" value="${esc(cat)}" aria-label="${esc(cat)}" ${chosenCategories.includes(cat)?'checked':''}><span class="box-face"><strong>${esc(cat).replaceAll('/','/<wbr>')}</strong><small>${n} ${n===1?'item':'items'}</small></span></label>`;}).join('')}</div></fieldset><div class="form-grid"><div><label for="origin">Source type</label><select id="origin">${sourceTypes.filter(([v])=>v!=='third_party'||bank.some(q=>q.source_origin==='third_party')).map(([v,t])=>option(v,`${t} (${filtered(bank,gp,{...settings,origin:v}).length})`,settings.origin)).join('')}</select></div>${skillPicker('skill',filtered(bank,gp,{...settings,skill:'all'}))}<div><label for="filter">Question selection</label><select id="filter">${[['all','Mixed practice'],['unseen','Unseen sources'],['incorrect','Previously incorrect'],['marked','Marked for review']].map(([v,t])=>option(v,`${t} (${filtered(bank,gp,{...settings,filter:v}).length})`,settings.filter)).join('')}</select></div></div><label class="check-row mt"><input type="checkbox" id="resurface" ${settings.resurface?'checked':''}>Favor recently missed and marked questions in shorter sessions</label><p class="fine mt session-availability">${pool.length?`${pool.length} available · ${settings.length==='endless'?'Repeats the selected pool':`${count} in this session`}`:'No questions match. Select a lecture or change your filters.'}</p><button id="start" class="primary full" ${!pool.length?'disabled':''}>${settings.length==='endless'?`Start endless · ${count} questions`:`Start ${count} ${count===1?'question':'questions'}`}</button>${p.session&&!p.session.complete?'<button id="resume" class="full mt">Resume saved session</button>':''}${p.parkedSession?`<button id="resume-parked" class="full mt">${p.parkedSession.items.every(entry=>byId[entry.id].source_origin==='third_party')?'Resume saved 3rd Party session':'Resume other saved session'}</button>`:''}<p class="fine mt no-margin">Progress stays in this browser. No account or network connection is needed for local use.</p></div></section><details class="mt" id="lecture-coverage"><summary>Lecture coverage</summary><div id="coverage-content"></div></details>`;
+function home(){
+ if(caseMode)return caseHome();
+ if(combinedMode)return combinedHome();
+ screen='home';setPageTitle('');
+ if(!bank.length){root.innerHTML=`<section class="summary"><p class="eyebrow">${esc(CONFIG.eyebrow)}</p><h1>${esc(CONFIG.title)}</h1><div class="card mt"><h2>Coming soon</h2><p class="muted">${esc(CONFIG.description)}</p><p class="mt"><a href="?bank=physiology" class="button primary">Practice Physiology</a> <a href="?bank=pathology" class="button">Practice Pathology</a></p></div></section>`;return;}
+ const gp=withGlobalSeen(p),pool=filtered(bank,gp,settings),scopePool=filtered(bank,gp,{...settings,filter:'all'}),seen=scopePool.filter(q=>gp.groups[q.source_group_id]?.times_seen).length,unseen=filtered(bank,gp,{...settings,filter:'unseen'}).length,missed=filtered(bank,gp,{...settings,filter:'incorrect'}).length;
+ const lectures=sortLectureIds(bank.filter(q=>q.source_origin==='lecture').map(q=>q.collection)),chosenLectures=settings.collection==='all'?lectures:settings.collection;
+ const categories=CONTENT_CATEGORIES,chosenCategories=settings.category==='all'?categories:(Array.isArray(settings.category)?settings.category:[settings.category]);
+ const lectureFiltered=settings.filter!=='all'||settings.origin!=='all'||settings.visual!=='all'||(settings.category!=='all'&&chosenCategories.length<categories.length)||settings.skill!=='all';
+ const count=sessionSize(pool.length,settings.length),weakest=weakestSkillInfo(),weakestLec=weakestLectureInfo();
+ const sectionTitle=sectionLabels[CONFIG.id]||CONFIG.title;
+ const activeMore=(settings.filter!=='all'?1:0)+(settings.category!=='all'&&chosenCategories.length<categories.length?1:0)+(settings.origin!=='all'?1:0)+(settings.skill!=='all'?1:0)+(!settings.resurface?1:0);
+ const coreLectures=lectures.filter(id=>!id.startsWith('EX.')),exLectures=lectures.filter(id=>id.startsWith('EX.'));
+ const renderLectureBox=id=>{const tot=bank.filter(q=>q.collection===id).length;const n=lectureFiltered?filtered(bank,gp,{...settings,collection:[id]}).length:tot;const sub=EX_TITLES[id]?`${EX_TITLES[id]} · `:'';return `<label class="select-box"><input type="checkbox" name="lecture" value="${esc(id)}" aria-label="${esc(id)}" ${chosenLectures.includes(id)?'checked':''}><span class="box-face"><strong>${esc(id)}</strong><small>${esc(sub)}${lectureFiltered?`${n}/${tot}`:`${tot} ${tot===1?'Q':'Qs'}`}</small></span></label>`;};
+ root.innerHTML=`<section class="summary home-summary">
+  <div class="home-header">
+   <div>
+    <p class="eyebrow">${esc(CONFIG.eyebrow)}</p>
+    <h1>${esc(sectionTitle)}</h1>
+    <div class="compact-stats">
+     <span><strong>${scopePool.length}</strong> questions</span>
+     <span aria-hidden="true">·</span>
+     <span><strong>${seen}</strong> seen (${unseen} unseen)</span>
+     <span aria-hidden="true">·</span>
+     <span><strong>${missed}</strong> to revisit</span>
+    </div>
+   </div>
+  </div>
+  <div class="card practice-panel">
+   <fieldset class="box-group">
+    <legend>Question format</legend>
+    <div class="format-boxes">${VISUAL_FILTERS.map(([value,label])=>{const n=filtered(bank,gp,{...settings,visual:value}).length;return `<label class="select-box"><input type="radio" name="visual" value="${value}" aria-label="${label}" ${settings.visual===value?'checked':''}><span class="box-face"><strong>${label}</strong><small>${n} ${n===1?'Q':'Qs'}</small></span></label>`;}).join('')}</div>
+   </fieldset>
+   <div class="setup-row">
+    <fieldset class="box-group">
+     <legend>Mode</legend>
+     <div class="mode-boxes">${[['learn','Learn','Instant feedback'],['exam','Exam','End feedback']].map(([value,title,description])=>`<label class="select-box"><input type="radio" name="mode" value="${value}" aria-label="${title}" ${settings.mode===value?'checked':''}><span class="box-face"><strong>${title}</strong><small>${description}</small></span></label>`).join('')}</div>
+    </fieldset>
+    <fieldset class="box-group">
+     <legend>Length</legend>
+     <div class="length-boxes">${[['10','10','10 questions'],['20','20','20 questions'],['40','40','40 questions'],['all','All','All available'],['endless','∞','Endless practice']].map(([value,title,label])=>`<label class="select-box"><input type="radio" name="length" value="${value}" aria-label="${label}" ${settings.length===value?'checked':''}><span class="box-face"><strong>${title}</strong></span></label>`).join('')}</div>
+    </fieldset>
+   </div>
+   ${lectures.length?`<details class="lecture-picker mt" id="home-lectures" ${lecturesOpen?'open':''}>
+    <summary>Lectures &amp; EX RxBricks · ${settings.collection==='all'||chosenLectures.length===lectures.length?'all selected':`${chosenLectures.length} of ${lectures.length} selected`}</summary>
+    <div class="lecture-boxes mt">${lectures.map(renderLectureBox).join('')}</div>
+    <div class="row mt">
+     <button id="all-lectures-home" class="quiet" ${settings.collection==='all'||chosenLectures.length===lectures.length?'disabled':''}>Select all</button>
+     ${coreLectures.length&&exLectures.length?`<button id="core-only-home" class="quiet">Core only</button><button id="ex-only-home" class="quiet">EX RxBricks only</button>`:''}
+     <button id="clear-lectures-home" class="quiet" ${!chosenLectures.length?'disabled':''}>Clear</button>
+    </div>
+   </details>`:''}
+   <details class="more-filters mt" id="home-more-filters" ${moreFiltersOpen?'open':''}>
+    <summary>More filters${activeMore?` <span class="filter-badge">${activeMore} active</span>`:''}</summary>
+    <div class="more-filters-body">
+     <div class="form-grid">
+      <div><label for="filter">Question selection</label><select id="filter">${[['all','Mixed practice'],['unseen','Unseen sources'],['incorrect','Previously incorrect'],['marked','Marked for review']].map(([v,t])=>option(v,`${t} (${filtered(bank,gp,{...settings,filter:v}).length})`,settings.filter)).join('')}</select></div>
+      ${skillPicker('skill',filtered(bank,gp,{...settings,skill:'all'}))}
+      <div><label for="origin">Source type</label><select id="origin">${sourceTypes.filter(([v])=>v!=='third_party'||bank.some(q=>q.source_origin==='third_party')).map(([v,t])=>option(v,`${t} (${filtered(bank,gp,{...settings,origin:v}).length})`,settings.origin)).join('')}</select></div>
+     </div>
+     <fieldset class="box-group category-picker mt">
+      <legend>Content type</legend>
+      <div class="category-boxes">${categories.map(cat=>{const n=filtered(bank,gp,{...settings,category:[cat]}).length;return `<label class="select-box"><input type="checkbox" name="category" value="${esc(cat)}" aria-label="${esc(cat)}" ${chosenCategories.includes(cat)?'checked':''}><span class="box-face"><strong>${esc(cat).replaceAll('/','/<wbr>')}</strong><small>${n} ${n===1?'item':'items'}</small></span></label>`;}).join('')}</div>
+     </fieldset>
+     <label class="check-row mt"><input type="checkbox" id="resurface" ${settings.resurface?'checked':''}>Favor recently missed and marked questions in shorter sessions</label>
+    </div>
+   </details>
+   <p class="fine mt session-availability">${pool.length?`${pool.length} available · ${settings.length==='endless'?'Repeats selected pool':`${count} in this session`}`:'No questions match. Adjust your filters or lectures.'}</p>
+   <button id="start" class="primary full" ${!pool.length?'disabled':''}>${settings.length==='endless'?`Start endless (${count} questions)`:`Start ${count} ${count===1?'question':'questions'}`}</button>
+   ${p.session&&!p.session.complete?'<button id="resume" class="full mt">Resume saved session</button>':''}
+   ${p.parkedSession?`<button id="resume-parked" class="full mt">${p.parkedSession.items.every(entry=>byId[entry.id].source_origin==='third_party')?'Resume saved 3rd Party session':'Resume other saved session'}</button>`:''}
+   ${weakest||weakestLec?`<div class="row mt">${weakest?`<button id="drill-weakest" class="quiet">Drill weakest skill: ${esc(weakest.label)} (${weakest.pct}%)</button>`:''}${weakestLec?`<button id="drill-weakest-lecture" class="quiet">Drill weakest lecture: ${esc(weakestLec.id)} (${weakestLec.pct}%)</button>`:''}</div>`:''}
+  </div>
+  <details class="mt" id="lecture-coverage"><summary>Lecture coverage</summary><div id="coverage-content"></div></details>
+ </section>`;
  const coveragePanel=$('#lecture-coverage');
  coveragePanel.ontoggle=async ()=>{
     const content=coveragePanel.querySelector('#coverage-content');
@@ -645,19 +758,19 @@ function home(){if(caseMode)return caseHome();if(combinedMode)return combinedHom
         save();resetZoom();quiz();window.scrollTo(0,0);
     });
  }
- $('#resurface').onchange=event=>{settings.resurface=event.target.checked;saveSettings();};
+ $('#home-more-filters')?.addEventListener('toggle',event=>{moreFiltersOpen=event.target.open;});
+ $('#home-lectures')?.addEventListener('toggle',event=>{lecturesOpen=event.target.open;});
+ $('#resurface').onchange=event=>{settings.resurface=event.target.checked;saveSettings();home();};
  for(const id of ['filter','origin','skill'])$('#'+id).onchange=e=>{settings[id]=e.target.value;saveSettings();home();$('#'+id).focus({preventScroll:true});};
  document.querySelectorAll('input[name=category]').forEach((el,index)=>el.onchange=()=>{const chosen=new Set(settings.category==='all'?categories:(Array.isArray(settings.category)?settings.category:[settings.category]));el.checked?chosen.add(el.value):chosen.delete(el.value);settings.category=chosen.size===categories.length?'all':[...chosen];saveSettings();home();document.querySelectorAll('input[name=category]')[index].focus({preventScroll:true});});
- document.querySelectorAll('.select-box input[type=radio]').forEach(el=>el.onchange=()=>{const {name,value}=el;settings[name]=value;saveSettings();home();document.querySelector(`input[name="${name}"][value="${value}"]`).focus({preventScroll:true});});
- document.querySelectorAll('input[name=lecture]').forEach((el,index)=>el.onchange=()=>{const chosen=new Set(settings.collection==='all'?lectures:settings.collection);el.checked?chosen.add(el.value):chosen.delete(el.value);settings.collection=[...chosen];saveSettings();home();document.querySelectorAll('input[name=lecture]')[index].focus({preventScroll:true});});
- const exDetails=$('#ex-lectures');if(exDetails)exDetails.addEventListener('toggle',event=>{exLecturesOpen=event.target.open;});
- const coreIds=lectures.filter(id=>!id.startsWith('EX.')),exIds=lectures.filter(id=>id.startsWith('EX.'));
- const setGroup=(ids,add)=>{const chosen=new Set(settings.collection==='all'?lectures:settings.collection);for(const id of ids){if(add)chosen.add(id);else chosen.delete(id);}settings.collection=chosen.size===lectures.length?'all':[...chosen];saveSettings();home();};
- bind('all-core-lectures',()=>{setGroup(coreIds,true);$('#all-core-lectures')?.focus({preventScroll:true});});
- bind('clear-core-lectures',()=>{setGroup(coreIds,false);$('#clear-core-lectures')?.focus({preventScroll:true});});
- bind('all-ex-lectures',()=>{exLecturesOpen=true;setGroup(exIds,true);$('#all-ex-lectures')?.focus({preventScroll:true});});
- bind('clear-ex-lectures',()=>{exLecturesOpen=true;setGroup(exIds,false);$('#clear-ex-lectures')?.focus({preventScroll:true});});
- bind('start',async ()=>{if(p.session&&!p.session.complete&&!(await confirmDialog('Start a new session?','Your scored progress is kept, but the unfinished session will be replaced.','Start session')))return;p.session=session(pool,settings.mode,settings.length,Math.random,settings.resurface?{progress:withGlobalSeen(p)}:{});save();resetZoom();quiz();window.scrollTo(0,0);});bind('resume',()=>{resetZoom();quiz();window.scrollTo(0,0);});
+ document.querySelectorAll('.select-box input[type=radio]').forEach(el=>el.onchange=()=>{const {name,value}=el;settings[name]=value;saveSettings();home();document.querySelector(`input[name="${name}"][value="${value}"]`)?.focus({preventScroll:true});});
+ document.querySelectorAll('input[name=lecture]').forEach((el,index)=>el.onchange=()=>{const chosen=new Set(settings.collection==='all'?lectures:settings.collection);el.checked?chosen.add(el.value):chosen.delete(el.value);settings.collection=chosen.size===lectures.length?'all':[...chosen];saveSettings();home();document.querySelectorAll('input[name=lecture]')[index]?.focus({preventScroll:true});});
+ bind('all-lectures-home',()=>{settings.collection='all';saveSettings();home();$('#home-lectures summary')?.focus({preventScroll:true});});
+ bind('core-only-home',()=>{settings.collection=coreLectures;saveSettings();home();$('#home-lectures summary')?.focus({preventScroll:true});});
+ bind('ex-only-home',()=>{settings.collection=exLectures;saveSettings();home();$('#home-lectures summary')?.focus({preventScroll:true});});
+ bind('clear-lectures-home',()=>{settings.collection=[];saveSettings();home();$('#home-lectures summary')?.focus({preventScroll:true});});
+ bind('start',async ()=>{if(p.session&&!p.session.complete&&!(await confirmDialog('Start a new session?','Your scored progress is kept, but the unfinished session will be replaced.','Start session')))return;p.session=session(pool,settings.mode,settings.length,Math.random,settings.resurface?{progress:withGlobalSeen(p)}:{});save();resetZoom();quiz();window.scrollTo(0,0);});
+ bind('resume',()=>{resetZoom();quiz();window.scrollTo(0,0);});
  bind('resume-parked',()=>{
     const active=p.session&&!p.session.complete?p.session:null;
     p.session=p.parkedSession;
@@ -1247,6 +1360,7 @@ function combinedSettings(saved){
         sections:selected?ids.filter(id=>selected.includes(id)):ids,
         origin:sourceTypes.some(([value])=>value===saved?.origin)?saved.origin:
             previous?.length===1&&previous[0]==='supplementary'?'third_party':'all',
+        visual:['all','pictures','text'].includes(saved?.visual)?saved.visual:'all',
         category:Array.isArray(saved?.category)?(saved.category.filter(c=>CONTENT_CATEGORIES.includes(c)).length===CONTENT_CATEGORIES.length?'all':saved.category.filter(c=>CONTENT_CATEGORIES.includes(c))):'all',
         skill:Object.hasOwn(STUDY_SKILLS,saved?.skill)?saved.skill:'all',
         mode:saved?.mode==='exam'?'exam':'learn',
