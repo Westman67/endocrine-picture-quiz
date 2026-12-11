@@ -15,7 +15,7 @@ let examScope=resolveExamScope(window.location.search,(()=>{try{return localStor
 const KEY=CONFIG.progressKey, PREF_KEY=CONFIG.preferencesKey, $=s=>document.querySelector(s), esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let bank=[],bankVersion,manifest,manifestRequest,coverageRequest,remediation=null,coverage={lectures:{}},p=empty(),screen='home',zoom=1,original=false,imageTone='normal',settings=defaultSettings();
 let storageLocked=false,lecturesOpen=false,exLecturesOpen=false,moreFiltersOpen=false,sectionFiltersOpen=false,reviewFilter='all',triageMode=false,triageIndex=0;
-const EX_TITLES={'EL':'Lento review','EX.1':'Development','EX.2':'Histology','EX.3':'Receptors','EX.4':'Hypothal-Pit','EX.5':'AVP & SIADH','EX.6':'Thyroid','EX.7':'Ca²⁺ & PO₄³⁻','EX.8':'Adrenal & CAH','EX.9':'MEN & NETs','EX.10':'Meds & Labs','EX.11':'Appetite','EX.12':'Diabetes','Q1':'Group Quiz 1'};let byId={};const root=$('#app');let timer;
+const EX_TITLES={'EL':'Lento review (supplementary)','EX.1':'Development','EX.2':'Histology','EX.3':'Receptors','EX.4':'Hypothal-Pit','EX.5':'AVP & SIADH','EX.6':'Thyroid','EX.7':'Ca²⁺ & PO₄³⁻','EX.8':'Adrenal & CAH','EX.9':'MEN & NETs','EX.10':'Meds & Labs','EX.11':'Appetite','EX.12':'Diabetes','Q1':'Group Quiz 1'};let byId={};const root=$('#app');let timer;
 
 const IMAGE_TONES=[['normal','Tone: Normal'],['contrast','Tone: High Contrast'],['brighten','Tone: Brighten']];
 const THEME_KEY='endo-quiz-color-scheme';
