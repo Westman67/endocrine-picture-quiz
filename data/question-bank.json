@@ -3064,20 +3064,20 @@
       "study_skill": "mechanism",
       "question_type": "Pathway & Receptor Mechanism",
       "tested_concept": "FGF23 phosphatonin action with α-Klotho coreceptor inhibiting renal NaPi-2a/2c and 1α-hydroxylase/calcitriol vs. PTH",
-      "stem": "In this bone-kidney-intestine pathway, osteocyte-derived Hormone X (FGF23) requires renal α-Klotho as a coreceptor to lower proximal tubular NaPi-2a and NaPi-2c transporters. Which action occurs at Effect B and distinguishes FGF23 from PTH?",
+      "stem": "In this bone-kidney-intestine pathway, osteocyte-derived Hormone X (FGF23) requires renal α-Klotho as a coreceptor to lower proximal tubular NaPi-2a and NaPi-2c transporters. Which indirect mechanism at Effect B (dashed arrow) lowers intestinal phosphate absorption and distinguishes FGF23 from PTH?",
       "options": [
-        "Stimulation of renal 1α-hydroxylase and calcitriol synthesis",
-        "Inhibition of renal 1α-hydroxylase and calcitriol synthesis",
-        "Activation of distal tubular calcium reabsorption",
-        "Suppression of osteoclastic bone resorption directly"
+        "Stimulation of renal 1α-hydroxylase and calcitriol synthesis, indirectly raising gut phosphate uptake",
+        "Inhibition of renal 1α-hydroxylase and calcitriol synthesis, indirectly lowering gut phosphate uptake",
+        "Direct blockade of intestinal phosphate transporters without changing renal calcitriol synthesis",
+        "Activation of distal tubular calcium reabsorption and suppression of osteoclastic bone resorption"
       ],
       "correct_index": 1,
-      "explanation": "Step 1. Hormone X secreted from bone osteocytes/osteoblasts in response to high phosphate or calcitriol is FGF23 (a phosphatonin requiring the transmembrane coreceptor α-Klotho in the kidney and parathyroid glands). Step 2. While both FGF23 and PTH increase urinary phosphate excretion by downregulating proximal tubular NaPi-2a/NaPi-2c cotransporters, FGF23 inhibits renal 1α-hydroxylase to lower calcitriol (Effect B) and reduce gut phosphate absorption—directly opposing PTH's stimulation of 1α-hydroxylase.",
+      "explanation": "Step 1. Hormone X secreted from bone osteocytes/osteoblasts in response to high phosphate or calcitriol is FGF23 (a phosphatonin requiring the transmembrane coreceptor α-Klotho in the kidney and parathyroid glands). Step 2. Although Effect B sits above the intestine in the diagram, the dashed arrow indicates an indirect gut effect: FGF23 inhibits renal 1α-hydroxylase to lower active calcitriol (1,25-dihydroxyvitamin D), which removes the primary stimulus for intestinal phosphate absorption—directly opposing PTH, which stimulates 1α-hydroxylase.",
       "choice_rationales": [
-        "Incorrect: parathyroid hormone (PTH)—not FGF23—stimulates renal proximal tubular 1α-hydroxylase to increase calcitriol synthesis and enhance intestinal Ca²⁺/PO₄³⁻ absorption.",
-        "Correct: although both FGF23 and PTH promote renal phosphaturia by downregulating NaPi-2a/2c, osteocyte-derived FGF23 (with α-Klotho) inhibits renal 1α-hydroxylase (Effect B) to lower calcitriol and curb gut phosphate uptake.",
-        "Incorrect: activating distal tubular calcium reabsorption (via TRPV5) is a classic renal action of PTH rather than the bone-derived phosphatonin FGF23.",
-        "Incorrect: directly suppressing osteoclastic bone resorption is the physiologic action of thyroid C-cell calcitonin rather than osteocyte FGF23."
+        "Incorrect: parathyroid hormone (PTH)—not FGF23—stimulates renal proximal tubular 1α-hydroxylase to increase calcitriol synthesis, which indirectly raises rather than lowers intestinal phosphate and calcium absorption.",
+        "Correct: the dashed arrow above the intestine represents an indirect mechanism—osteocyte-derived FGF23 (with renal α-Klotho) inhibits renal 1α-hydroxylase to lower calcitriol (Effect B), reducing gut phosphate absorption and opposing PTH.",
+        "Incorrect: FGF23 does not lower gut phosphate absorption by directly blocking enterocyte transporters; instead, the dashed arrow signifies an indirect drop in intestinal uptake secondary to reduced renal calcitriol synthesis.",
+        "Incorrect: activating distal tubular calcium reabsorption is a renal action of PTH and directly suppressing osteoclastic bone resorption is an action of calcitonin, neither of which explains FGF23's indirect gut phosphate effect."
       ],
       "visual_clues": [
         "Hormone X originates directly from bone osteocytes/osteoblasts",
