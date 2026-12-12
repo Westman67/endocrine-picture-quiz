@@ -14519,7 +14519,7 @@
       "condition_overview": "The dorsal endodermal pancreatic bud forms the body, tail, and insulin-producing islets (agenesis causes early-onset diabetes), while the ventral bud forms the uncinate process and mostly exocrine tissue.",
       "slide_image": "assets/display/slide-558d6732e3572cb49108.webp",
       "final_topic": "diabetes_adrenal",
-      "final_focus": false
+      "final_focus": true
     },
     {
       "question_id": "q-e13-desmopressin-v2-clotting",
@@ -14588,7 +14588,7 @@
         ]
       ],
       "final_topic": "pituitary",
-      "final_focus": false
+      "final_focus": true
     },
     {
       "question_id": "q-e13-open-vs-closed-loop-feedback",
@@ -14643,7 +14643,7 @@
       "condition_name": "Open-Loop vs. Closed-Loop Endocrine Feedback",
       "condition_overview": "Most endocrine axes use closed-loop negative feedback (e.g., IGF-1 suppressing GH/GHRH); open-loop control occurs when an external signal drives secretion without end-effect feedback (e.g., pubertal growth spurt).",
       "final_topic": "diabetes_adrenal",
-      "final_focus": false
+      "final_focus": true
     },
     {
       "question_id": "q-e13-levothyroxine-steady-state",
@@ -14712,7 +14712,7 @@
         null
       ],
       "final_topic": "thyroid",
-      "final_focus": false
+      "final_focus": true
     },
     {
       "question_id": "q-e13-tki-endocrine-side-effects",
@@ -14767,7 +14767,7 @@
       "condition_name": "Tyrosine Kinase Inhibitors & Endocrine Toxicity",
       "condition_overview": "Tyrosine kinase receptors are expressed across many endocrine organs, so oncology TKIs commonly produce off-target thyroid and endocrine dysfunction.",
       "final_topic": "thyroid",
-      "final_focus": false
+      "final_focus": true
     },
     {
       "question_id": "q-e13-paracrine-insulin-glucagon",
@@ -15806,7 +15806,7 @@
       "original_filename": "Energy Utilization in the Fasting Phase - Diagram.png",
       "slide_image": "assets/display/slide-2ae12601ce214b90ebe6.webp",
       "final_topic": "energy_obesity",
-      "final_focus": false
+      "final_focus": true
     },
     {
       "question_id": "q-e20-prolonged-exercise-respiratory-quotient",
@@ -15871,7 +15871,7 @@
       "original_filename": "Respiratory Quotient and Fuel Use in Prolonged Exercise - Diagram.png",
       "slide_image": "assets/display/slide-6101b84267bea25836db.webp",
       "final_topic": "energy_obesity",
-      "final_focus": false
+      "final_focus": true
     },
     {
       "question_id": "q-e20-cortisol-permissive-synergy",
@@ -16035,7 +16035,7 @@
         null
       ],
       "final_topic": "energy_obesity",
-      "final_focus": false
+      "final_focus": true
     },
     {
       "question_id": "q-e20-prolonged-fasting-ketone-sparing",
@@ -16094,7 +16094,7 @@
         }
       ],
       "final_topic": "energy_obesity",
-      "final_focus": false
+      "final_focus": true
     },
     {
       "question_id": "q-e20-growth-hormone-protein-anabolism",
@@ -16161,7 +16161,7 @@
         null
       ],
       "final_topic": "energy_obesity",
-      "final_focus": false
+      "final_focus": true
     },
     {
       "question_id": "q-e20-renal-gluconeogenesis-acidosis",
@@ -16217,7 +16217,7 @@
       "condition_name": "Renal Gluconeogenesis in Acidosis",
       "condition_overview": "In prolonged fasting and acidosis, the kidney couples amino acid–derived gluconeogenesis with NH₃ generation to defend both glycemia and acid–base balance.",
       "final_topic": "energy_obesity",
-      "final_focus": false
+      "final_focus": true
     },
     {
       "question_id": "q-e20-epinephrine-vs-glucagon-specificity",
@@ -16360,7 +16360,7 @@
         null
       ],
       "final_topic": "energy_obesity",
-      "final_focus": false
+      "final_focus": true
     },
     {
       "question_id": "q-e20-cortisol-essential-24h",
@@ -17535,7 +17535,7 @@
         null
       ],
       "final_topic": "energy_obesity",
-      "final_focus": false
+      "final_focus": true
     },
     {
       "question_id": "q-e22-appetite-stimulators-npy-mch-galanin",
@@ -25981,6 +25981,186 @@
       "final_topic": "diabetes_adrenal",
       "final_focus": true,
       "source_group_id": "g-9e14cc2437507a2b6b72"
+    },
+    {
+      "question_id": "q-e20-final-decreased-insulin-lipolysis-ketogenesis",
+      "collection": "E20",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Fasting Catabolism & Ketogenesis",
+      "tested_concept": "Declining plasma insulin is a primary catabolic signal during fasting that removes inhibition of adipose lipolysis, releasing free fatty acids for hepatic ketogenesis",
+      "stem": "After 36 hours of fasting, a healthy volunteer shows elevated plasma free fatty acids and rising serum β-hydroxybutyrate while plasma glucose remains stable. Which primary hormonal shift initiates this adipose-to-liver fuel cascade?",
+      "options": [
+        "Decreased plasma insulin releasing adipose lipolysis and hepatic ketogenesis",
+        "Elevated plasma insulin stimulating hepatic triglyceride export to brain",
+        "Suppressed plasma glucagon driving skeletal muscle fatty acid synthesis",
+        "Elevated plasma somatostatin activating adipose triglyceride storage"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Insulin is the dominant anabolic brake that inhibits adipose lipolysis and hepatic ketogenesis; during fasting, a fall in basal insulin is itself a primary catabolic signal (as emphasized in E20 Slide 23 and Notes p. 3). Step 2. Removing insulin's brake allows adipose tissue to mobilize stored triglycerides into free fatty acids (E20 Slide 9), which travel to the liver for mitochondrial β-oxidation and conversion into ketone bodies (β-hydroxybutyrate and acetoacetate) that spare glucose for the brain.",
+      "choice_rationales": [
+        "Declining insulin removes the anabolic brake on adipose lipolysis, flooding the liver with free fatty acids that undergo β-oxidation and ketogenesis during fasting.",
+        "Insulin falls rather than rises during fasting; elevated insulin would suppress lipolysis and ketogenesis while promoting hepatic lipid storage.",
+        "Glucagon rises rather than falls during fasting to defend blood glucose via hepatic glycogenolysis and gluconeogenesis, not muscle fatty acid synthesis.",
+        "Somatostatin is a paracrine islet inhibitor and does not drive adipose triglyceride storage during prolonged fasting."
+      ],
+      "condition_name": "Low-Insulin Lipolysis & Hepatic Ketogenesis",
+      "condition_overview": "Falling insulin during fasting is a primary catabolic signal: it permits adipose lipolysis → free fatty acid delivery → hepatic ketogenesis (β-hydroxybutyrate/acetoacetate) to spare glucose.",
+      "citations": [
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 9
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 23
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism Notes.pdf",
+          "page": 3
+        }
+      ],
+      "final_topic": "energy_obesity",
+      "final_focus": true,
+      "source_group_id": "g-089c61792bae442524eb"
+    },
+    {
+      "question_id": "q-e20-final-glycogen-phosphorylase-phosphorylated-fasting",
+      "collection": "E20",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Fasting Enzyme Regulation (cAMP–PKA)",
+      "tested_concept": "During fasting, glucagon and epinephrine signal via Gs–cAMP–PKA to phosphorylate and activate glycogen phosphorylase, driving hepatic glycogenolysis",
+      "stem": "After an overnight fast, a patient's hepatic glycogenolysis is actively maintaining euglycemia through glucagon-driven Gs–cAMP–PKA signaling. What is the covalent modification and activity state of hepatic glycogen phosphorylase in this fasting state?",
+      "options": [
+        "Dephosphorylated and active to cleave glycogen branches",
+        "Phosphorylated and active via cAMP–PKA cascade",
+        "Phosphorylated and inactive to preserve hepatic glycogen",
+        "Dephosphorylated and inactive via receptor tyrosine kinase"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. In the fasting state, falling blood glucose stimulates glucagon release, which binds hepatic Gs-coupled GPCRs to activate adenylyl cyclase, raise intracellular cAMP, and activate protein kinase A (PKA). Step 2. PKA triggers phosphorylation of glycogen phosphorylase (via phosphorylase kinase), converting glycogen phosphorylase into its phosphorylated, ACTIVE form to break down hepatic glycogen into glucose, while simultaneously phosphorylating and inactivating glycogen synthase.",
+      "choice_rationales": [
+        "Dephosphorylation (promoted by insulin in the fed state) activates glycogen synthase while inactivating glycogen phosphorylase, the opposite of fasting glycogenolysis.",
+        "Glucagon and epinephrine act through cAMP–PKA to phosphorylate and activate glycogen phosphorylase during fasting, mobilizing hepatic glycogen to defend plasma glucose.",
+        "Phosphorylation inactivates glycogen synthase during fasting, whereas it activates—rather than inactivates—glycogen phosphorylase.",
+        "Dephosphorylation and inactivation of glycogen phosphorylase occurs in the fed (postprandial) state under insulin RTK signaling, not during an overnight fast."
+      ],
+      "condition_name": "Glycogen Phosphorylase Activation in Fasting",
+      "condition_overview": "Fasting (glucagon/epinephrine → Gs–cAMP–PKA): glycogen phosphorylase is phosphorylated and ACTIVE (glycogenolysis), while glycogen synthase is phosphorylated and inactive.",
+      "citations": [
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 9
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism Notes.pdf",
+          "page": 3
+        }
+      ],
+      "final_topic": "energy_obesity",
+      "final_focus": true,
+      "source_group_id": "g-79847a37d1617c7126e4"
+    },
+    {
+      "question_id": "q-e20-final-hormone-sensitive-lipase-epi-vs-insulin",
+      "collection": "E20",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Hormone-Sensitive Lipase Regulation",
+      "tested_concept": "Adipose hormone-sensitive lipase (HSL) mobilizes stored triglycerides into free fatty acids when activated by epinephrine during fasting/exercise and is suppressed by insulin in the fed state",
+      "stem": "During moderate endurance exercise, a runner mobilizes adipose triglycerides to spare muscle glycogen, whereas ingesting a sugary snack right before the race blunts free fatty acid release. Which adipose enzyme and paired hormonal regulation explain this switch?",
+      "options": [
+        "Lipoprotein lipase: activated by glucagon and inhibited by epinephrine",
+        "Pyruvate kinase: activated by cortisol and inhibited by thyroid hormone",
+        "Hormone-sensitive lipase: activated by epinephrine and suppressed by insulin",
+        "Glucose-6-phosphatase: activated by insulin and inhibited by epinephrine"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Adipose tissue stores triglycerides as the body's largest fuel reserve; during exercise or fasting, epinephrine binds adipocyte β-adrenergic receptors (cAMP–PKA) to phosphorylate and activate hormone-sensitive lipase (HSL), cleaving triglycerides into free fatty acids and glycerol (E20 Slide 26). Step 2. Ingesting glucose before exercise triggers insulin release, which potently suppresses adipose HSL activity (E20 Notes p. 5), cutting off free fatty acid mobilization and forcing heavier reliance on limited carbohydrate stores.",
+      "choice_rationales": [
+        "Lipoprotein lipase sits on capillary endothelium to clear circulating chylomicrons/VLDL into tissues (stimulated by insulin), rather than mobilizing intracellular adipocyte triglycerides.",
+        "Pyruvate kinase is a glycolytic enzyme rather than the hormone-regulated adipose lipase controlling triglyceride mobilization during exercise.",
+        "Epinephrine activates adipose hormone-sensitive lipase to release free fatty acids during exercise/fasting, whereas pre-exercise glucose raises insulin and suppresses HSL activity.",
+        "Glucose-6-phosphatase exports free glucose from the liver during fasting (absent in muscle and not the adipocyte lipolysis enzyme) and is inhibited rather than activated by insulin."
+      ],
+      "condition_name": "Hormone-Sensitive Lipase (Epinephrine vs. Insulin)",
+      "condition_overview": "Adipose hormone-sensitive lipase (HSL) hydrolyzes stored triglycerides into free fatty acids: activated by epinephrine/cAMP–PKA in fasting and exercise, suppressed by insulin in the fed state.",
+      "citations": [
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 26
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism Notes.pdf",
+          "page": 5
+        }
+      ],
+      "final_topic": "energy_obesity",
+      "final_focus": true,
+      "source_group_id": "g-be8af3f7a6280104f660"
+    },
+    {
+      "question_id": "q-e20-final-fed-vs-fasting-enzymes-hormones",
+      "collection": "E20",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Fed vs. Fasting State Integration",
+      "tested_concept": "In the fed (digestive) state high insulin drives GLUT4 uptake, glycogen synthesis, and adipose glycerol-backbone triglyceride storage while inhibiting HSL; in the fasting state low insulin plus high glucagon/epinephrine activates glycogen phosphorylase, HSL, gluconeogenesis, and ketogenesis",
+      "stem": "A medical student compares a healthy adult 1 hour after a carbohydrate-rich meal (fed state) with the same adult after a 24-hour fast (fasting state). Which pairing accurately contrasts the dominant hormonal and enzymatic profile between these two states?",
+      "options": [
+        "Fed: active HSL and ketogenesis; Fasting: GLUT4 translocation and glycogen synthesis",
+        "Fed: phosphorylated glycogen phosphorylase; Fasting: high insulin and lipogenesis",
+        "Fed: hepatic gluconeogenesis from muscle protein; Fasting: suppressed glucagon",
+        "Fed: high insulin, GLUT4 uptake, inhibited HSL; Fasting: active glycogen phosphorylase and HSL"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. During the fed (digestive) phase, rising insulin recruits GLUT4 to skeletal muscle and adipose membranes (supplying glucose for glycogen and the glycerol-3-phosphate backbone needed for triglyceride storage) while dephosphorylating/activating glycogen synthase and suppressing adipose hormone-sensitive lipase (HSL). Step 2. During the fasting (postabsorptive) phase, insulin falls while glucagon and epinephrine rise, activating phosphorylated glycogen phosphorylase in liver, activating adipose HSL to release free fatty acids, and supporting hepatic gluconeogenesis and ketogenesis.",
+      "choice_rationales": [
+        "Active HSL and ketogenesis belong to the low-insulin fasting state, whereas GLUT4 translocation and glycogen synthesis occur in the high-insulin fed state.",
+        "Phosphorylated (active) glycogen phosphorylase drives fasting glycogenolysis, while high insulin and lipogenesis characterize the postprandial fed state.",
+        "Muscle proteolysis feeding hepatic gluconeogenesis occurs in prolonged fasting/starvation rather than 1 hour after a meal, and glucagon rises rather than falls during fasting.",
+        "The fed state is driven by high insulin (GLUT4 uptake, glycogen/triglyceride storage, suppressed HSL), whereas the fasting state activates hepatic glycogen phosphorylase and adipose HSL."
+      ],
+      "condition_name": "Fed vs. Fasting Hormones & Key Enzymes",
+      "condition_overview": "Fed state: ↑insulin → GLUT4 uptake, active (dephosphorylated) glycogen synthase, adipose triglyceride storage, suppressed HSL. Fasting: ↓insulin + ↑glucagon/epi → active (phosphorylated) glycogen phosphorylase, active HSL, gluconeogenesis, ketogenesis.",
+      "citations": [
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 9
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+          "page": 23
+        }
+      ],
+      "final_topic": "energy_obesity",
+      "final_focus": true,
+      "source_group_id": "g-7c14cbed1db7629b4489"
     }
   ],
   "cases": [],

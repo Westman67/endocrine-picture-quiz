@@ -25,7 +25,9 @@ def bucket(q):
     for b, rx in KW:
         if re.search(rx, t, re.I): return b
     return PIT if c in ('E34','EL','Q1','E13') else EMB
-def focus(q): return bool(FOCUS.search(' '.join(str(q.get(k) or '') for k in ('tested_concept','condition_name')))) if bucket(q) in (DM, CA, EN) else False
+def focus(q):
+    if q.get('collection') in ('E13', 'E20') or '-final-' in (q.get('question_id') or ''): return True
+    return bool(FOCUS.search(' '.join(str(q.get(k) or '') for k in ('tested_concept','condition_name')))) if bucket(q) in (DM, CA, EN) else False
 def main():
     write = '--write' in sys.argv
     cnt = collections.Counter(); fc = collections.Counter(); files = glob.glob(os.path.join(ROOT, 'data/**/question-bank.json'), recursive=True)
