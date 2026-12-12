@@ -57,7 +57,9 @@
         "Incorrect: Hyperplastic parathyroid glands show heightened parenchymal proliferation that elevates overall cellular density. Decreased cellularity would point toward glandular atrophy or fatty involution rather than hyperplasia.",
         "Correct: Proliferation of chief and oxyphil cells expands parenchymal sheets and disrupts the normal delicate cord-like architecture. This structural remodeling alongside diminished stromal fat distinguishes hyperplasia from normal tissue.",
         "Incorrect: Extensive coagulative necrosis is an atypical, concerning feature seen in high-grade parathyroid carcinoma or infarcted adenomas. Diffuse benign hyperplasia expands glandular cords without large necrotic zones."
-      ]
+      ],
+      "final_topic": "calcium_bone",
+      "final_focus": false
     },
     {
       "question_id": "q-e17-supplied-parathyroid-02",
@@ -125,7 +127,9 @@
         "Incorrect: A 40–50% proportion substantially underestimates how frequently a solitary benign neoplasm drives primary hyperparathyroidism. Most sporadic presentations involve a single autonomous adenoma rather than a balanced split.",
         "Correct: Sporadic solitary parathyroid adenomas cause roughly 80–85% of primary hyperparathyroidism by autonomously secreting PTH despite elevated serum Ca²⁺. Multiglandular hyperplasia and carcinoma make up the remainder.",
         "Incorrect: Less than 1% of primary hyperparathyroidism cases are attributable to parathyroid carcinoma, which presents with marked hypercalcemia. Benign sporadic adenomas are by far the predominant etiology."
-      ]
+      ],
+      "final_topic": "calcium_bone",
+      "final_focus": false
     },
     {
       "question_id": "q-e17-supplied-parathyroid-03",
@@ -193,7 +197,9 @@
         "Incorrect: Activating RET proto-oncogene mutations drive MEN2A, where parathyroid disease typically manifests as benign hyperplasia or adenoma alongside medullary thyroid carcinoma. RET is not the primary driver of sporadic carcinoma.",
         "Incorrect: Loss-of-function MEN1 mutations impair menin-mediated chromatin regulation and typically cause multiglandular benign parathyroid hyperplasia or adenomas. Sporadic parathyroid carcinoma rarely harbors MEN1 loss as its key event.",
         "Incorrect: Germline CDKN1B mutations impair the p27 cell-cycle inhibitor and underlie MEN4, which predominantly produces benign single parathyroid adenomas. Parathyroid carcinoma is characteristically linked to CDC73 loss instead."
-      ]
+      ],
+      "final_topic": "calcium_bone",
+      "final_focus": false
     },
     {
       "question_id": "q-e17-supplied-parathyroid-04",
@@ -249,7 +255,9 @@
         "Incorrect: Broad intratumoral fibrous bands are a suggestive morphologic clue in parathyroid carcinoma, yet fibrotic scarring can also follow hemorrhage in benign adenomas. Architecture alone cannot confirm malignancy without invasion.",
         "Incorrect: Elevated mitotic figures raise suspicion for malignancy but overlap with proliferative benign adenomas and secondary hyperplasia. Histologic confirmation of carcinoma relies on unequivocal tissue or vessel invasion.",
         "Correct: Unequivocal vascular, lymphatic, perineural, or adjacent soft-tissue invasion directly demonstrates malignant biologic potential. Without invasion or metastasis, cytologic atypia alone cannot distinguish carcinoma from adenoma."
-      ]
+      ],
+      "final_topic": "calcium_bone",
+      "final_focus": false
     },
     {
       "question_id": "q-e17-supplied-parathyroid-05",
@@ -317,7 +325,9 @@
         "Correct: Loss of menin in MEN1 disrupts tumor suppression across the parathyroid glands, pancreatic islet cells, and anterior pituitary. This classic 3-P triad commonly presents first with primary hyperparathyroidism.",
         "Incorrect: Hepatic neoplasms are not a defining component of the MEN1 tumor spectrum, although metastatic pancreatic neuroendocrine tumors can spread to the liver. Primary MEN1 lesions arise in parathyroid, pancreas, and pituitary.",
         "Incorrect: Renal and thyroid malignancies are not part of the classic MEN1 endocrine triad driven by menin deficiency. MEN1 selectively predisposes to parathyroid, pancreatic islet, and anterior pituitary tumors."
-      ]
+      ],
+      "final_topic": "calcium_bone",
+      "final_focus": true
     },
     {
       "question_id": "q-e17-supplied-parathyroid-06",
@@ -371,7 +381,9 @@
         "Incorrect: Parathyroid carcinoma is exceedingly uncommon in MEN4 and is instead strongly associated with CDC73-related hyperparathyroidism-jaw tumor syndrome. MEN4 parathyroid lesions follow a benign course.",
         "Incorrect: Multiglandular hyperplasia is the hallmark parathyroid pattern in MEN1, whereas MEN4 typically involves a solitary gland. Loss of p27 in MEN4 favors focal adenoma formation over diffuse four-gland hyperplasia.",
         "Correct: Germline CDKN1B mutations reduce p27 inhibition of cyclin-dependent kinases and most frequently yield a benign single parathyroid adenoma. Roughly three-quarters of MEN4 parathyroid cases present as solitary adenomas."
-      ]
+      ],
+      "final_topic": "calcium_bone",
+      "final_focus": false
     },
     {
       "question_id": "q-e17-supplied-parathyroid-07",
@@ -439,7 +451,9 @@
         "Incorrect: CDC73 encodes parafibromin, a transcriptional regulator mutated in hyperparathyroidism-jaw tumor syndrome and parathyroid carcinoma. It does not encode the p27 cell-cycle inhibitor lost in MEN4.",
         "Correct: CDKN1B encodes p27, which binds cyclin-CDK complexes to halt progression from G1 into S phase. Loss-of-function mutations in MEN4 remove this G1/S checkpoint brake and promote endocrine tumorigenesis.",
         "Incorrect: MEN1 encodes menin, a nuclear scaffold protein involved in histone methylation and chromatin remodeling in MEN1 syndrome. MEN4 instead results from defective CDKN1B-mediated cell-cycle arrest."
-      ]
+      ],
+      "final_topic": "calcium_bone",
+      "final_focus": false
     },
     {
       "question_id": "q-e17-supplied-parathyroid-08",
@@ -518,7 +532,9 @@
         "Incorrect: MEN2A is driven by gain-of-function mutations in the RET proto-oncogene, predisposing to medullary thyroid carcinoma and pheochromocytoma. It is not caused by loss of the CDKN1B tumor suppressor.",
         "Correct: MEN4 is an autosomal-dominant MEN1-like syndrome specifically caused by germline CDKN1B mutations that impair p27 cell-cycle control. Primary hyperparathyroidism is its most frequent and often earliest manifestation.",
         "Incorrect: Hyperparathyroidism-jaw tumor syndrome (HPT-JT) stems from inactivating CDC73 mutations and carries high risk for parathyroid carcinoma and ossifying jaw fibromas. It is genetically distinct from CDKN1B-related disease."
-      ]
+      ],
+      "final_topic": "calcium_bone",
+      "final_focus": false
     },
     {
       "question_id": "q-e17-supplied-parathyroid-09",
@@ -586,7 +602,9 @@
         "Incorrect: MEN1 mutations impair menin and predominantly produce benign multiglandular parathyroid neoplasms with intact parafibromin staining. Parathyroid carcinoma with parafibromin loss points to a different tumor suppressor.",
         "Correct: Inactivating CDC73 mutations abolish nuclear parafibromin expression, a signature immunohistochemical finding in parathyroid carcinoma and HPT-JT. Severe hypercalcemia, palpable mass, and vascular invasion match this biology.",
         "Incorrect: Although decreased p27 can occur secondarily in proliferative carcinomas, germline CDKN1B mutations cause MEN4 with benign single adenomas. Loss of parafibromin specifically implicates CDC73 inactivation."
-      ]
+      ],
+      "final_topic": "calcium_bone",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-moderate-01",
@@ -669,7 +687,9 @@
         "Correct: The outermost zona glomerulosa expresses aldosterone synthase (CYP11B2) and lacks 17α-hydroxylase, funneling pregnenolone directly into aldosterone. Angiotensin II and extracellular K⁺ regulate its mineralocorticoid output.",
         "Incorrect: The adrenal medulla consists of neural crest-derived chromaffin cells that synthesize and secrete epinephrine and norepinephrine. It does not perform cortical steroidogenesis or produce aldosterone.",
         "Incorrect: The fibrous adrenal capsule encloses the gland and houses the subcapsular vascular plexus for structural support and perfusion. Its connective tissue cells lack steroidogenic enzymes and produce no hormones."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-moderate-02",
@@ -758,7 +778,9 @@
         "Incorrect: The zona reticularis specializes in adrenal androgen precursors like DHEA and androstenedione using 17,20-lyase. Aldosterone is synthesized in the outer zona glomerulosa instead.",
         "Correct: The zona fasciculata possesses 17α-hydroxylase, 21-hydroxylase, and 11β-hydroxylase to synthesize cortisol in response to ACTH. This middle cortical layer accounts for the bulk of circulating glucocorticoid output.",
         "Incorrect: Chromaffin cells of the adrenal medulla convert tyrosine into norepinephrine and epinephrine during sympathetic activation. Adrenal androgens originate from the cortical zona reticularis rather than the medulla."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-moderate-03",
@@ -816,7 +838,9 @@
         "Incorrect: Epinephrine secretion from medullary chromaffin cells is triggered by preganglionic sympathetic acetylcholine release. Serum K⁺ fluctuations in renal failure do not serve as its primary direct secretagogue.",
         "Correct: Elevated extracellular K⁺ depolarizes zona glomerulosa cells, opening voltage-gated Ca²⁺ channels to stimulate aldosterone synthesis and release. Aldosterone then enhances renal K⁺ excretion to restore homeostasis.",
         "Incorrect: Pituitary ACTH secretion is regulated by hypothalamic CRH and cortisol negative feedback rather than extracellular K⁺ concentration. Hyperkalemia acts directly at the adrenal cortex instead."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-moderate-04",
@@ -893,7 +917,9 @@
         "Incorrect: The JAK/STAT cascade mediates signaling for cytokine-family hormones such as growth hormone and prolactin. ACTH uses a G-protein-coupled receptor linked to cAMP rather than tyrosine kinase-associated JAKs.",
         "Incorrect: Nitric oxide activation of guanylyl cyclase and cGMP regulates vascular smooth muscle relaxation rather than adrenocortical steroidogenesis. ACTH does not depend on cGMP to stimulate cortisol output.",
         "Incorrect: While MAP kinase signaling can play minor modulatory roles in cell growth, it is not the primary acute pathway driving ACTH-induced steroidogenesis. Gs-mediated cAMP/PKA activation is the principal mechanism."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-moderate-05",
@@ -970,7 +996,9 @@
         "Incorrect: CYP11A1 side-chain cleavage converts cholesterol into pregnenolone inside mitochondria, yet this enzymatic reaction depends on upstream substrate delivery and downstream ACTH-regulated enzymes.",
         "Incorrect: ACTH-stimulated induction of mitochondrial and smooth ER steroidogenic enzymes sustains hormone output, but cholesterol uptake, StAR translocation, and pregnenolone formation are equally essential.",
         "Correct: Adrenal steroidogenesis requires lipoprotein cholesterol uptake, rate-limiting StAR mitochondrial import, CYP11A1 conversion to pregnenolone, and ACTH-driven enzyme expression across mitochondria and smooth ER."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-moderate-06",
@@ -1028,7 +1056,9 @@
         "Incorrect: Renin is a renal protease that cleaves angiotensinogen to initiate RAAS activation and aldosterone release. It does not directly govern cortisol secretion from the zona fasciculata.",
         "Incorrect: Norepinephrine mediates sympathetic signaling and vasoconstriction rather than directly driving adrenocortical glucocorticoid biosynthesis. Cortisol output is governed by humoral ACTH from the pituitary.",
         "Incorrect: Aldosterone is a mineralocorticoid end-product regulating renal Na⁺ and K⁺ transport rather than a tropic regulator of cortisol. Cortisol secretion is controlled by hypothalamic CRH and pituitary ACTH."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
     },
     {
       "question_id": "q-e24-supplied-moderate-07",
@@ -1086,7 +1116,9 @@
         "Correct: Circulating cortisol binds glucocorticoid receptors in the hypothalamus and anterior pituitary to inhibit CRH and POMC/ACTH transcription. This classic negative feedback loop maintains glucocorticoid homeostasis.",
         "Incorrect: Although neural stress pathways can stimulate hypothalamic CRH release, cortisol suppression of CRH and ACTH is a direct humoral endocrine mechanism rather than a purely neural reflex.",
         "Incorrect: Circadian entrainment sets the diurnal morning peak and evening nadir of HPA-axis activity via the suprachiasmatic nucleus. Acute suppression by high cortisol levels operates through negative feedback."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-moderate-08",
@@ -1157,7 +1189,9 @@
         "Incorrect: Hyperkalemia directly depolarizes zona glomerulosa cells to promote aldosterone-mediated K⁺ excretion. Medullary chromaffin cells are instead directly activated by cholinergic sympathetic innervation.",
         "Correct: Preganglionic sympathetic fibers release acetylcholine onto nicotinic receptors on chromaffin cells, causing depolarization and Ca²⁺-dependent exocytosis. This neural pathway rapidly mobilizes epinephrine and norepinephrine.",
         "Incorrect: Ghrelin is a gastric orexigenic peptide that stimulates appetite and growth hormone release from the pituitary. It does not directly drive acute catecholamine secretion from the adrenal medulla."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-moderate-09",
@@ -1215,7 +1249,9 @@
         "Incorrect: Monoamine oxidase (MAO) oxidatively deaminates catecholamines for metabolic inactivation. Cortisol promotes epinephrine synthesis rather than accelerating catecholamine breakdown.",
         "Correct: High local cortisol delivered via adrenal portal veins induces phenylethanolamine N-methyltransferase (PNMT) in chromaffin cells. PNMT methylates norepinephrine into epinephrine, linking cortical and medullary function.",
         "Incorrect: Dopamine β-hydroxylase converts dopamine to norepinephrine inside chromaffin granules. Cortisol acts one step later by upregulating PNMT to convert norepinephrine into epinephrine."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-moderate-10",
@@ -1273,7 +1309,9 @@
         "Incorrect: Aldosterone stimulates luminal ROMK channels and creates a lumen-negative potential that drives K⁺ secretion into urine. Increased K⁺ reabsorption is the opposite of its physiological action.",
         "Correct: Aldosterone induces basolateral Na⁺/K⁺-ATPase along with apical ENaC and ROMK in collecting-duct principal cells. This pump maintains the electrochemical gradient driving Na⁺ retention and K⁺ excretion.",
         "Incorrect: In α-intercalated cells of the collecting duct, aldosterone stimulates apical H⁺-ATPase to increase H⁺ secretion. Reduced acid secretion would cause metabolic acidosis rather than aldosterone-induced alkalosis."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-moderate-11",
@@ -1344,7 +1382,9 @@
         "Correct: Cortisol upregulates hepatic gluconeogenic enzymes such as PEPCK while mobilizing amino acids and glycerol from peripheral tissues. This sustained gluconeogenesis defends blood glucose during fasting and stress.",
         "Incorrect: Cortisol increases skeletal muscle proteolysis rather than decreasing protein breakdown, releasing gluconeogenic amino acids into plasma. Prolonged excess therefore leads to muscle wasting and thin skin.",
         "Incorrect: Cortisol induces peripheral insulin resistance by antagonizing insulin-receptor signaling and elevating free fatty acids. Enhanced insulin sensitivity is contrary to glucocorticoid physiology."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-moderate-12",
@@ -1415,7 +1455,9 @@
         "Incorrect: Glucocorticoids antagonize GLUT4-mediated glucose transport in skeletal muscle to spare glucose for neural tissues. Chronic excess therefore lowers rather than increases muscle glucose uptake.",
         "Correct: Sustained hypercortisolism accelerates skeletal muscle proteolysis, causing proximal limb wasting, while simultaneously impairing insulin signaling. Together these catabolic actions produce myopathy and hyperglycemia.",
         "Incorrect: Chronic cortisol excess suppresses hypothalamic GnRH and pituitary LH/FSH secretion, causing menstrual irregularity, hypogonadism, and reduced fertility. Reproductive capacity is impaired rather than enhanced."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-moderate-13",
@@ -1473,7 +1515,9 @@
         "Correct: Adrenal androgens exert systemic anabolic actions by stimulating cellular protein synthesis, supporting lean muscle mass, and promoting erythropoiesis and bone mineral density. They also drive pubic and axillary hair growth.",
         "Incorrect: Androgens stimulate renal erythropoietin production and bone marrow erythroid progenitors, increasing red blood cell mass. Inhibition of erythropoiesis is the opposite of their physiologic effect.",
         "Incorrect: Adrenal androgens support sexual hair development and help maintain libido, particularly in females where adrenal output is a major androgen source. Suppression of libido is not an androgenic effect."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-moderate-14",
@@ -1568,7 +1612,9 @@
         "Incorrect: Although 11β-hydroxylase deficiency lowers cortisol and raises androgens, it accumulates 11-deoxycorticosterone with mineralocorticoid activity. It therefore causes hypertension rather than pure mineralocorticoid deficiency.",
         "Correct: Loss of 21-hydroxylase blocks progesterone and 17-hydroxyprogesterone conversion, lowering both cortisol and aldosterone. Accumulated precursors shunt into excess androgens, causing neonatal virilization.",
         "Incorrect: Pheochromocytoma is a catecholamine-secreting tumor of the adrenal medulla presenting with paroxysmal hypertension and tachycardia. It does not cause cortical enzyme failure or ambiguous genitalia."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
     },
     {
       "question_id": "q-e24-supplied-moderate-15",
@@ -1645,7 +1691,9 @@
         "Incorrect: Blocking 11β-hydroxylase occurs distal to 17α- and 21-hydroxylase, so 11-deoxycorticosterone and androgens both accumulate. Low androgens and low DOC instead suggest earlier blocks like StAR or CYP11A1.",
         "Incorrect: Because 11β-hydroxylase deficiency impairs cortisol synthesis, loss of negative feedback elevates ACTH, while aldosterone synthesis itself is blocked and remains low. High aldosterone with low ACTH is incompatible.",
         "Incorrect: Catecholamine excess arises from medullary chromaffin tumors such as pheochromocytoma rather than cortical steroidogenic enzyme defects. 11β-hydroxylase deficiency alters cortical steroids, not medullary catecholamines."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
     },
     {
       "question_id": "q-e24-supplied-hard-01",
@@ -1772,7 +1820,9 @@
         "Incorrect: Row C fails to reflect selective zona glomerulosa oversecretion, which elevates aldosterone and depletes serum K⁺ without altering ACTH-regulated cortisol levels. Its parameter combination indicates a different endocrine state.",
         "Incorrect: Row D does not capture the simultaneous presence of high aldosterone, renal K⁺ wasting, and intact zona fasciculata cortisol output. Primary hyperaldosteronism selectively drives mineralocorticoid excess.",
         "Correct: Row E accurately pairs elevated plasma aldosterone with hypokalemia and normal cortisol. In Conn syndrome, an autonomous zona glomerulosa adenoma drives renal K⁺ excretion while leaving zona fasciculata cortisol synthesis intact."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-hard-02",
@@ -1893,7 +1943,9 @@
         "Correct: Row C reflects hypertension with modest ECF volume expansion and near-normal steady-state Na⁺ balance. Rising arterial pressure and ANP induce pressure natriuresis, offsetting collecting-duct Na⁺ retention in Conn syndrome.",
         "Incorrect: Row D misrepresents the steady-state hemodynamic and electrolyte profile of chronic primary hyperaldosteronism. Aldosterone escape limits ECF expansion while hypertension and K⁺ wasting persist.",
         "Incorrect: Row E fails to match the physiologic adaptations of Conn syndrome, in which elevated renal perfusion pressure counteracts sustained distal Na⁺ reabsorption. Its profile deviates from the aldosterone-escape steady state."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-hard-03",
@@ -1964,7 +2016,9 @@
         "Incorrect: A cortisol-secreting adrenal adenoma elevates glucocorticoid levels while sparing or suppressing aldosterone via volume expansion. Cortisol and aldosterone therefore diverge rather than changing together.",
         "Incorrect: Dietary Na⁺ restriction activates the renin-angiotensin system to boost aldosterone secretion without stimulating the HPA axis. Consequently, aldosterone increases while cortisol remains unchanged.",
         "Incorrect: ACE inhibitors block angiotensin II formation, selectively lowering zona glomerulosa aldosterone output. Because ACTH-driven cortisol synthesis is independent of ACE, cortisol does not fall in parallel."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-hard-04",
@@ -2022,7 +2076,9 @@
         "Correct: Glucocorticoid administration stimulates hepatic gluconeogenesis and induces peripheral insulin resistance, raising blood glucose. Pancreatic β-cells respond by increasing insulin secretion to counteract hyperglycemia.",
         "Incorrect: Glucocorticoids promote skeletal muscle protein catabolism to supply gluconeogenic amino acids to the liver. Chronic cortisone therapy therefore causes muscle wasting rather than hypertrophy.",
         "Incorrect: By enhancing gluconeogenesis and antagonizing peripheral glucose uptake, glucocorticoids elevate fasting and postprandial glucose. Hypoglycemia between meals is instead seen in glucocorticoid deficiency."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
     },
     {
       "question_id": "q-e24-supplied-hard-05",
@@ -2080,7 +2136,9 @@
         "Incorrect: Aldosterone is formed in the zona glomerulosa when pregnenolone is converted to progesterone and then sequentially hydroxylated by 21-hydroxylase and CYP11B2. Pregnenolone is required at the start.",
         "Incorrect: DHEA is generated directly from pregnenolone via sequential 17α-hydroxylase and 17,20-lyase actions of CYP17A1 in the zona reticularis. Pregnenolone is its immediate upstream precursor.",
         "Correct: Every steroid hormone—including cortisol, aldosterone, DHEA, and estrogens—derives from cholesterol via CYP11A1 conversion to pregnenolone. Pregnenolone serves as the universal branch-point precursor of steroidogenesis."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-hard-06",
@@ -2148,7 +2206,9 @@
         "Incorrect: Intravascular volume expansion and elevated renal perfusion pressure suppress renin release, lowering—not raising—angiotensin II levels. Reduced angiotensin II decreases proximal Na⁺ reabsorption during escape.",
         "Incorrect: High circulating aldosterone sustains enhanced ENaC-mediated Na⁺ reabsorption in the collecting tubules. Sodium escape occurs because upstream proximal and pressure-driven natriuresis offsets distal retention.",
         "Correct: Aldosterone-induced volume expansion raises systemic arterial pressure, which drives pressure natriuresis in the kidneys. Together with elevated ANP and suppressed angiotensin II, this restores daily Na⁺ balance."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-hard-07",
@@ -2206,7 +2266,9 @@
         "Incorrect: Volume expansion and elevated arterial pressure from apparent mineralocorticoid excess inhibit juxtaglomerular renin secretion. Plasma renin activity is therefore suppressed rather than increased.",
         "Incorrect: Because suppressed renin lowers angiotensin II and hypokalemia further inhibits the zona glomerulosa, endogenous aldosterone secretion falls markedly. Plasma aldosterone is low despite the aldosterone-like phenotype.",
         "Incorrect: Loss of renal 11β-HSD2 causes local mineralocorticoid receptor activation without elevating systemic circulating cortisol concentrations. It therefore produces hypertension and hypokalemia rather than systemic hyperglycemia."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
     },
     {
       "question_id": "q-e24-supplied-hard-08",
@@ -2327,7 +2389,9 @@
         "Incorrect: Row D mismatches the cortical and metabolic profile of nondiabetic Cushing disease. Pituitary ACTH excess selectively elevates cortisol without stimulating RAAS-governed aldosterone secretion.",
         "Incorrect: Row E does not capture the combination of high cortisol, normal aldosterone, and increased insulin secretion that restrains fasting glucose in early nondiabetic Cushing disease.",
         "Correct: Row F accurately depicts elevated cortisol with normal aldosterone and increased insulin secretion. In nondiabetic Cushing disease, compensatory hyperinsulinemia counteracts cortisol-induced gluconeogenesis and insulin resistance."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
     },
     {
       "question_id": "q-e24-supplied-hard-09",
@@ -2416,7 +2480,9 @@
         "Incorrect: An autonomous cortisol-secreting adrenal adenoma elevates plasma cortisol, which feeds back to profoundly suppress pituitary ACTH. Thus, ACTH is low rather than elevated alongside cortisol.",
         "Incorrect: Primary adrenal destruction in Addison disease raises ACTH via loss of negative feedback, but cortisol secretion remains critically low. Both hormones are not simultaneously elevated.",
         "Incorrect: Conn syndrome involves autonomous aldosterone production from the zona glomerulosa without disturbing the HPA axis. Consequently, morning or evening ACTH and cortisol values follow normal patterns."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-hard-10",
@@ -2493,7 +2559,9 @@
         "Incorrect: Ectopic ACTH-secreting tumors cause severe hypercortisolism that overwhelms renal 11β-HSD2, expanding volume and suppressing aldosterone. Cortisol rises while aldosterone falls rather than moving in parallel.",
         "Incorrect: A high-sodium diet expands extracellular volume and suppresses RAAS-driven aldosterone secretion without affecting HPA-axis cortisol output. Aldosterone decreases while cortisol stays normal.",
         "Incorrect: Converting enzyme inhibitors reduce angiotensin II generation and selectively lower aldosterone secretion from the zona glomerulosa. Cortisol secretion remains governed by ACTH and does not change in parallel."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
     },
     {
       "question_id": "q-e24-supplied-hard-11",
@@ -2570,7 +2638,9 @@
         "Incorrect: Chronic ectopic or hypothalamic CRH hypersecretion stimulates pituitary corticotroph hyperplasia and produces pituitary enlargement on MRI. A normal-sized pituitary argues against CRH-driven disease.",
         "Incorrect: A cortisol-secreting adrenal adenoma suppresses pituitary POMC and ACTH through negative feedback. Because ACTH and MSH are low, hyperpigmentation does not occur with primary adrenal adenomas.",
         "Incorrect: Addison disease produces hyperpigmentation from elevated ACTH, but cortisol deficiency causes hypotension and weight loss rather than hypertension, hirsutism, and glucocorticoid-induced osteoporosis."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
     },
     {
       "question_id": "q-e24-supplied-hard-12",
@@ -2628,7 +2698,9 @@
         "Correct: Low cortisol removes negative feedback on the anterior pituitary, driving excessive synthesis of the shared POMC precursor. Cleavage of POMC yields excess ACTH and α-MSH, which activate melanocortin-1 receptors on melanocytes.",
         "Incorrect: Mineralocorticoid receptor signaling is diminished in Addison disease due to low aldosterone and regulates renal electrolyte transport rather than cutaneous pigmentation. It does not explain hyperpigmentation.",
         "Incorrect: Adrenal medullary catecholamines mediate sympathetic cardiovascular and metabolic responses rather than stimulating melanogenesis. Generalized hyperpigmentation in Addison disease is driven by POMC-derived peptides."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-hard-13",
@@ -2710,7 +2782,9 @@
         "Incorrect: Cortisol-induced PNMT expression occurs in adrenal medullary chromaffin cells to convert norepinephrine into epinephrine. It has no role in zona glomerulosa K⁺ sensing or aldosterone secretion.",
         "Incorrect: Although β-adrenergic signaling stimulates renal juxtaglomerular renin release, it is not the direct cellular mechanism by which hyperkalemia activates zona glomerulosa cells. K⁺ directly depolarizes cortical membranes.",
         "Incorrect: Hypothalamic CRH regulates pituitary ACTH and zona fasciculata cortisol release via the HPA axis. Chronic hyperkalemia stimulates aldosterone directly at the zona glomerulosa without requiring CRH."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
     },
     {
       "question_id": "q-e24-supplied-hard-14",
@@ -2781,7 +2855,9 @@
         "Incorrect: Conversion of pregnenolone to progesterone is catalyzed by 3β-HSD in the smooth endoplasmic reticulum downstream of mitochondrial cleavage. While eventually reduced, it is not the most immediate step blocked.",
         "Incorrect: Cytosolic glucocorticoid receptor activation occurs in peripheral target tissues only after cortisol is synthesized and secreted. It is a late systemic consequence rather than the immediate mitochondrial blockade.",
         "Incorrect: Conversion of DHEA to androstenedione is also catalyzed by smooth-ER 3β-HSD downstream of pregnenolone generation. Blocking StAR impairs mitochondrial cholesterol import before this step is reached."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-hard-15",
@@ -2869,7 +2945,9 @@
         "Incorrect: Hyperfunction of the innermost zona reticularis leads to excess adrenal androgens such as DHEA, causing virilization or hirsutism. It does not produce aldosterone-mediated hypokalemic hypertension.",
         "Incorrect: Overactivity of the adrenal medulla (pheochromocytoma) secretes excess catecholamines, causing episodic hypertension, palpitations, and diaphoresis. It does not cause primary hyperaldosteronism with low renin.",
         "Incorrect: The subcapsular plexus is a microvascular network supplying blood to the adrenal capsule and cortex rather than a hormone-secreting endocrine layer. It cannot autonomously secrete aldosterone."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-hard-16",
@@ -2927,7 +3005,9 @@
         "Correct: Cortisol acts as a catabolic stress hormone that stimulates adipose lipolysis and skeletal muscle proteolysis. The resulting free fatty acids, glycerol, and amino acids fuel hepatic gluconeogenesis and systemic energy demand.",
         "Incorrect: Elevated cortisol induces peripheral insulin resistance by inhibiting insulin-receptor signaling cascades and elevating plasma free fatty acids. Insulin sensitivity falls rather than rises.",
         "Incorrect: By activating hormone-sensitive lipase and permissive catecholamine lipolysis in adipocytes, cortisol raises circulating free fatty acids. A decline in fatty acids contradicts glucocorticoid mobilization."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-hard-17",
@@ -3004,7 +3084,9 @@
         "Correct: Prolonged exogenous glucocorticoids suppress hypothalamic CRH and pituitary ACTH via negative feedback. Deprived of ACTH tropic stimulation, both the zona fasciculata and zona reticularis undergo bilateral atrophy.",
         "Incorrect: Aldosterone production remains under RAAS and K⁺ control and is not stimulated by exogenous glucocorticoids. In fact, any mineralocorticoid cross-reactivity tends to suppress rather than raise aldosterone.",
         "Incorrect: Exogenous glucocorticoids bind pituitary and hypothalamic glucocorticoid receptors to inhibit POMC transcription. Consequently, ACTH secretion declines markedly rather than increasing."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
     },
     {
       "question_id": "q-e24-supplied-hard-18",
@@ -3067,7 +3149,9 @@
         "Correct: Preganglionic sympathetic fibers release acetylcholine onto chromaffin nicotinic receptors, causing depolarization and voltage-gated Ca²⁺ influx. Intracellular Ca²⁺ triggers rapid exocytosis of stored epinephrine.",
         "Incorrect: Cholesterol availability is a substrate requirement for cortical steroid hormone synthesis rather than catecholamine release. Epinephrine is a pre-formed tyrosine derivative stored in secretory vesicles.",
         "Incorrect: Glucocorticoid receptor activation modulates nuclear transcription of enzymes such as PNMT over longer timescales. It cannot mediate the instantaneous secretory burst of epinephrine during acute trauma."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-hard-19",
@@ -3156,7 +3240,9 @@
         "Correct: Loss of 21-hydroxylase blocks cortisol and aldosterone synthesis, causing hyponatremia, hyperkalemia, and hypotension. High ACTH shunts precursors into androgens, producing ambiguous genitalia in newborn females.",
         "Incorrect: Aromatase deficiency prevents conversion of androgens to estrogens and can virilize female fetuses, but it does not impair adrenal cortisol or aldosterone pathways. Electrolyte balance remains intact.",
         "Incorrect: Cholesterol desmolase (CYP11A1) deficiency halts the first step of all steroid synthesis, causing severe deficiency of cortisol, aldosterone, and androgens alike. Androgen levels would be low rather than elevated."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
     },
     {
       "question_id": "q-e24-supplied-hard-20",
@@ -3256,7 +3342,9 @@
         "Correct: Loss of 17α-hydroxylase blocks entry into both glucocorticoid and sex-steroid pathways, yielding low cortisol and low androgens. Precursors shunt into 11-deoxycorticosterone, causing mineralocorticoid hypertension and hypokalemia.",
         "Incorrect: Deficiency of 3β-HSD blocks conversion of Δ⁵ to Δ⁴ steroids across all cortical zones, severely lowering cortisol and aldosterone. It produces salt-wasting hypotension rather than mineralocorticoid hypertension.",
         "Incorrect: Loss of CYP11A1 prevents cholesterol cleavage into pregnenolone, abolishing mineralocorticoid, glucocorticoid, and androgen production altogether. Patients develop severe salt-wasting crisis rather than hypertension."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-hard-21",
@@ -3327,7 +3415,9 @@
         "Correct: CYP11A1 encodes inner-mitochondrial cholesterol desmolase (side-chain cleavage enzyme), which catalyzes the first enzymatic step converting cholesterol into pregnenolone. Its loss directly halts all downstream steroidogenesis.",
         "Incorrect: Conversion of DHEA into androstenedione is performed downstream by 3β-HSD rather than CYP11A1. Although DHEA supply eventually falls, this reaction is not directly catalyzed by cholesterol desmolase.",
         "Incorrect: Conversion of norepinephrine to epinephrine occurs in adrenal medullary cytosol via PNMT within the tyrosine-derived catecholamine pathway. It is entirely independent of mitochondrial CYP11A1."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-hard-22",
@@ -3390,7 +3480,9 @@
         "Incorrect: DHEA is the direct product of 17,20-lyase cleaving 17-hydroxypregnenolone in the zona reticularis. Inhibiting 17,20-lyase therefore lowers DHEA concentration rather than increasing it.",
         "Correct: The 17,20-lyase activity of CYP17A1 cleaves 17-hydroxypregnenolone and 17-hydroxyprogesterone into DHEA and androstenedione. Selectively blocking this step directly impairs adrenal androgen synthesis while sparing cortisol.",
         "Incorrect: Catecholamine synthesis takes place in adrenal medullary chromaffin cells from tyrosine via tyrosine hydroxylase and PNMT. It does not depend on cortical cytochrome P450 enzymes such as CYP17A1."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-hard-23",
@@ -3479,7 +3571,9 @@
         "Incorrect: Loss of 17α-hydroxylase prevents formation of 17-hydroxypregnenolone and 17-hydroxyprogesterone, eliminating 11-deoxycortisol synthesis. It accumulates 11-deoxycorticosterone alone rather than both intermediates.",
         "Incorrect: Deficiency of 3β-HSD blocks conversion of Δ⁵ steroids into Δ⁴ steroids early in steroidogenesis, preventing downstream formation of progesterone and 17-hydroxyprogesterone. Neither 11-deoxy intermediate accumulates.",
         "Incorrect: Aldosterone synthase (CYP11B2) acts in the zona glomerulosa to convert corticosterone into aldosterone. Its deficiency accumulates corticosterone without blocking 11β-hydroxylase-mediated cortisol synthesis."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
     },
     {
       "question_id": "q-e24-supplied-hard-24",
@@ -3537,7 +3631,9 @@
         "Incorrect: Cortisol synthesis requires HSD3B2-mediated conversion of pregnenolone and 17-hydroxypregnenolone into Δ⁴ intermediates. Blocking HSD3B2 impairs the glucocorticoid pathway and lowers cortisol output.",
         "Incorrect: Aldosterone synthesis depends on progesterone generated from pregnenolone by HSD3B2 in the zona glomerulosa. Inhibiting this enzyme restricts substrate flow and decreases aldosterone production.",
         "Incorrect: Epinephrine is synthesized from tyrosine in medullary chromaffin cells via catecholamine enzymes unrelated to cortical steroid dehydrogenases. Inhibiting HSD3B2 does not stimulate epinephrine synthesis."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-hard-25",
@@ -3600,7 +3696,9 @@
         "Incorrect: DHEA is synthesized in the zona reticularis through CYP17A1 17α-hydroxylase and 17,20-lyase activities. It operates independently of zona glomerulosa CYP11B2.",
         "Incorrect: Epinephrine is a catecholamine produced from tyrosine in adrenal medullary chromaffin cells via PNMT. Cortical cytochrome P450 defects like CYP11B2 loss do not affect medullary epinephrine.",
         "Incorrect: Norepinephrine is synthesized inside chromaffin cells by dopamine β-hydroxylase along the sympathetic catecholamine pathway. It is unaffected by loss of cortical aldosterone synthase."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e24-supplied-hard-26",
@@ -3671,7 +3769,9 @@
         "Correct: StAR mediates the rate-limiting transfer of cholesterol from the outer to the inner mitochondrial membrane for CYP11A1 cleavage. Impaired mitochondrial cholesterol import is thus the earliest biochemical defect.",
         "Incorrect: Intracellular cAMP generation is an upstream event triggered when ACTH binds Gs-coupled MC2R at the plasma membrane. It occurs prior to and independently of mitochondrial StAR function.",
         "Incorrect: Reduced androgen receptor binding in target tissues is a late peripheral consequence of diminished circulating sex steroids. It does not represent the earliest intracellular defect in adrenocortical cells."
-      ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     }
   ],
   "cases": [],

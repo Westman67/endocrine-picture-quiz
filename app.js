@@ -775,7 +775,7 @@ function home(){
  bind('core-only-home',()=>{settings.collection=coreLectures;saveSettings();home();$('#home-lectures summary')?.focus({preventScroll:true});});
  bind('ex-only-home',()=>{settings.collection=exLectures;saveSettings();home();$('#home-lectures summary')?.focus({preventScroll:true});});
  bind('clear-lectures-home',()=>{settings.collection=[];saveSettings();home();$('#home-lectures summary')?.focus({preventScroll:true});});
- bind('start',async ()=>{if(p.session&&!p.session.complete&&!(await confirmDialog('Start a new session?','Your scored progress is kept, but the unfinished session will be replaced.','Start session')))return;p.session=session(pool,settings.mode,settings.length,Math.random,settings.resurface?{progress:withGlobalSeen(p)}:{});save();resetZoom();quiz();window.scrollTo(0,0);});
+ bind('start',async ()=>{if(p.session&&!p.session.complete&&!(await confirmDialog('Start a new session?','Your scored progress is kept, but the unfinished session will be replaced.','Start session')))return;p.session=session(pool,settings.mode,settings.length,Math.random,{...(settings.resurface?{progress:withGlobalSeen(p)}:{}),...(examScope==='final'?{finalWeights:true}:{})});save();resetZoom();quiz();window.scrollTo(0,0);});
  bind('resume',()=>{resetZoom();quiz();window.scrollTo(0,0);});
  bind('resume-parked',()=>{
     const active=p.session&&!p.session.complete?p.session:null;

@@ -2,8 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { empty, filtered, session, see, answer, override, totals, canReveal, validateImport, ordered, caseSession, allCasesSession, combinedSession, CONTENT_CATEGORIES, VISUAL_FILTERS, defaultSettings, normalizeSettings } from '../engine.js';
-import { BANKS, CLINICAL_CASES, PHARMACOLOGY, LECTURE_SUPPLIED, COMBINED, STUDY_SECTIONS, lectureSuppliedGroup, studySectionCounts, EXAM_SCOPES, DEFAULT_EXAM_SCOPE, inferExamBlock, resolveExamScope, matchesExamScope, resolveBankConfig } from '../bank-config.js';
+import { FINAL_WEIGHTS, finalWeightedSelect, empty, filtered, session, see, answer, override, totals, canReveal, validateImport, ordered, caseSession, allCasesSession, combinedSession, CONTENT_CATEGORIES, VISUAL_FILTERS, defaultSettings, normalizeSettings } from '../engine.js';
+import { BANKS, CLINICAL_CASES, PHARMACOLOGY, LECTURE_SUPPLIED, COMBINED, STUDY_SECTIONS, lectureSuppliedGroup, studySectionForQuestion, studySectionCounts, EXAM_SCOPES, DEFAULT_EXAM_SCOPE, inferExamBlock, resolveExamScope, matchesExamScope, resolveBankConfig } from '../bank-config.js';
 
 const base = path.resolve(import.meta.dirname, '..');
 const physBankPayload = JSON.parse(fs.readFileSync(path.join(base, 'data/physiology/question-bank.json'), 'utf8'));
@@ -282,7 +282,7 @@ test('combinedSession keeps every multi-question clinical case contiguous and ne
 
 test('Quiz 1 (E1-E9 + EX.1-EX.5), Quiz 2 (E10-E23 + EX.6-EX.12), and Post Quiz (E24+) exam_block scoping stay consistent', () => {
     assert.equal(DEFAULT_EXAM_SCOPE, 'postquiz');
-    assert.deepEqual(EXAM_SCOPES.map(s => s.id), ['quiz1', 'quiz2', 'postquiz', 'all']);
+    assert.deepEqual(EXAM_SCOPES.map(s => s.id), ['quiz1', 'quiz2', 'postquiz', 'final', 'all']);
     assert.equal(resolveExamScope(''), 'postquiz');
     assert.equal(resolveExamScope('', 'quiz1'), 'quiz1');
     assert.equal(resolveExamScope('?bank=pathology&exam=all', 'quiz2'), 'all');
@@ -380,10 +380,38 @@ test('Lecture Supplied uses original IDs and groups every EX item in one block',
     assert.equal(new Set(grouped.map(([q]) => q.question_id)).size, 233);
     const counts = studySectionCounts(stored);
     assert.equal(counts['lecture-supplied'], 233);
-    assert.equal(counts.total, Object.values(stored).reduce((count, qs) => count + qs.length, 0));
+    const combined = Object.entries(stored).flatMap(([section, questions]) =>
+        questions.map(question => [question, studySectionForQuestion(question, section)])
+    );
+    for (const [scope, scopeCounts] of Object.entries(counts.by_scope)) {
+        const scoped = combined.filter(([question]) => matchesExamScope(question, scope));
+        assert.equal(scopeCounts.total, scoped.length);
+        for (const section of STUDY_SECTIONS) {
+            assert.equal(scopeCounts[section.id], scoped.filter(([, destination]) => destination === section.id).length);
+        }
+        assert.equal(scopeCounts.total, STUDY_SECTIONS.reduce((sum, { id }) => sum + scopeCounts[id], 0));
+    }
+    assert.equal(new Set(combined.map(([q]) => q.question_id)).size, counts.total);
+    assert.ok(combined.some(([q, section]) => q.collection === 'E17' && section === 'pathology'));
+    assert.ok(combined.some(([q, section]) => q.collection === 'E24' && section === 'physiology'));
     for (const q of supplied) {
         const sessionItem = session([q], 'learn', 'all').items[0];
         assert.deepEqual(sessionItem.order, q.options.map((_, i) => i));
     }
     assert.equal(supplied.filter(q => q.visual_kind === 'table').length, 3);
+});
+
+test('Final Exam scope tags every question and weights sessions toward diabetes/adrenal', () => {
+    const banks = ['physiology', 'pathology', 'pharmacology', 'clinical-cases', 'lecture-supplied']
+        .flatMap(s => JSON.parse(fs.readFileSync(path.join(base, 'data', s, 'question-bank.json'), 'utf8')).questions);
+    for (const q of banks) {
+        assert.ok(Object.hasOwn(FINAL_WEIGHTS, q.final_topic), q.question_id);
+        assert.equal(typeof q.final_focus, 'boolean');
+        assert.ok(matchesExamScope(q, 'final'));
+    }
+    const picked = finalWeightedSelect(banks, 40, () => 0.5);
+    assert.equal(picked.length, 40);
+    const share = picked.filter(q => q.final_topic === 'diabetes_adrenal').length / 40;
+    assert.ok(share >= 0.5 && share <= 0.56, String(share));
+    assert.ok(picked.filter(q => q.final_topic === 'embryo_signaling').length <= 2);
 });

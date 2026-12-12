@@ -13,8 +13,8 @@ export const BANKS = Object.fromEntries(BANK_OPTIONS.map(({ id, label, href }) =
     brand: `${label.toUpperCase()} PICTURE QUIZ`,
     eyebrow: `Endocrine · ${label}`,
     description: id === 'physiology'
-        ? 'Practice E1–E4, E7–E10, E13, E14, E16, E20–E24, E28, E31, E32, and E34 lectures plus EX RxBricks (EX.1–EX.5, EX.7, EX.11) covering embryology, histology, hormone physiology, receptor signaling, hypothalamic-pituitary axes, posterior pituitary water balance, thyroid physiology, PTH/calcium/vitamin D/CaSR/FHH, appetite & body weight control, GH/prolactin, energy homeostasis & integration of metabolism, adrenal gland physiology, endocrine pancreas physiology, clinical diabetes, hyperprolactinemia/osteoporosis mechanisms, E9 mini-case review, and E13 Quiz 1 review.'
-        : 'Practice E5 pituitary pathology, E12 non-neoplastic thyroid pathology, E17 parathyroid pathology & MEN syndromes, E18 thyroid neoplasms & molecular genetics, E23, E25 adrenal pathology, E34 pituitary macroadenoma MRI, and supplementary Dr. Lento review (EL, reframing core lectures only) plus EX RxBricks (EX.4–EX.6, EX.8, EX.9, EX.12).',
+        ? 'Practice E1–E4, E7–E10, E14, E16, E20–E24, E28, E31, E32, and E34 lectures covering embryology, histology, hormone physiology, receptor signaling, hypothalamic-pituitary axes, posterior pituitary water balance, thyroid physiology, PTH/calcium/vitamin D/CaSR/FHH, appetite & body weight control, GH/prolactin, energy homeostasis & integration of metabolism, adrenal gland physiology, endocrine pancreas physiology, clinical diabetes, hyperprolactinemia/osteoporosis mechanisms, and E9 mini-case review.'
+        : 'Practice E5 pituitary pathology, E12 non-neoplastic thyroid pathology, E17 parathyroid pathology & MEN syndromes, E18 thyroid neoplasms & molecular genetics, E23, E25 adrenal pathology, E34 pituitary macroadenoma MRI, and supplementary Dr. Lento review (EL, reframing core lectures only).',
     footer: `Endocrine · ${label} · Local picture quiz`,
     homeUrl: href,
 }]));
@@ -42,7 +42,7 @@ export const PHARMACOLOGY = {
     title: 'Endocrine · Pharmacology Quiz',
     brand: 'PHARMACOLOGY QUIZ',
     eyebrow: 'Endocrine · Pharmacology',
-    description: 'Practice E6 pituitary pharmacology, E15 thyroid pharmacology, E19 metabolic bone disease pharmacology, E23, E27 corticosteroids & medical treatment of hypercortisolism, and E29 medical treatment of diabetes plus EX RxBricks (EX.4, EX.5, EX.10).',
+    description: 'Practice E6 pituitary pharmacology, E15 thyroid pharmacology, E19 metabolic bone disease pharmacology, E23, E27 corticosteroids & medical treatment of hypercortisolism, and E29 medical treatment of diabetes.',
     footer: 'Endocrine · Pharmacology · Local quiz',
     homeUrl: '?bank=pharmacology',
 };
@@ -85,6 +85,7 @@ export const EXAM_SCOPES = [
     { id: 'quiz1', label: 'Quiz 1', detail: 'E1–E9 · EX.1–EX.5 · Q1' },
     { id: 'quiz2', label: 'Quiz 2', detail: 'E10–E20 · E23 · E36 · EL · EX.6,7,9,10' },
     { id: 'postquiz', label: 'Post Quiz', detail: 'E21–E22 · E24+ · EX.8,11,12' },
+    { id: 'final', label: 'Final Exam', detail: 'All lectures · weighted 50–55% diabetes/adrenal' },
     { id: 'all', label: 'All', detail: 'Cumulative' },
 ];
 
@@ -121,7 +122,7 @@ export function resolveExamScope(search = '', saved = null) {
 }
 
 export function matchesExamScope(itemOrCollection, scope = DEFAULT_EXAM_SCOPE) {
-    if (scope === 'all') return true;
+    if (scope === 'all' || scope === 'final') return true;
     return inferExamBlock(itemOrCollection) === scope;
 }
 
@@ -134,18 +135,21 @@ export function lectureSuppliedGroup(question, storedSection) {
     return null;
 }
 
+export function studySectionForQuestion(question, storedSection) {
+    return lectureSuppliedGroup(question, storedSection) ? LECTURE_SUPPLIED.id : storedSection;
+}
+
 export function studySectionCounts(storedQuestions) {
     const byScope = Object.fromEntries(EXAM_SCOPES.map(({ id }) => [
         id, { total: 0, ...Object.fromEntries(STUDY_SECTIONS.map(section => [section.id, 0])) },
     ]));
     for (const section of STUDY_SECTIONS) {
         for (const question of storedQuestions[section.id] || []) {
-            const supplied = lectureSuppliedGroup(question, section.id) !== null;
-            for (const id of ['all', inferExamBlock(question)]) {
+            const destination = studySectionForQuestion(question, section.id);
+            for (const id of new Set(['all', 'final', inferExamBlock(question)])) {
                 const counts = byScope[id];
                 counts.total++;
-                counts[section.id]++;
-                if (supplied && section.id !== LECTURE_SUPPLIED.id) counts[LECTURE_SUPPLIED.id]++;
+                counts[destination]++;
             }
         }
     }

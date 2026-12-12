@@ -61,7 +61,18 @@ export function resurfaceSelect(pool,count,p,rng=Math.random,now=Date.now()){
     if(pool.length<=count)return pool;
     return weightedOrder(pool,q=>resurfaceWeight(p,q,now),rng).slice(0,count);
 }
-export function session(pool,mode='learn',length='all',rng=Math.random,options={}){const limited=length!=='all'&&length!=='endless';const chosen=limited&&options.progress?resurfaceSelect(pool,Number(length),options.progress,rng,options.now):pool;let qs=ordered(chosen,rng);if(limited)qs=qs.slice(0,Number(length));return {mode,items:qs.map(q=>item(q,rng)),index:0,complete:false,endless:length==='endless',pool:pool.map(q=>q.question_id)};}
+export const FINAL_WEIGHTS={diabetes_adrenal:0.525,calcium_bone:0.135,pituitary:0.10,thyroid:0.10,energy_obesity:0.10,embryo_signaling:0.025};
+export function finalWeightedSelect(pool,count,rng=Math.random,progress=null,now=Date.now(),weights=FINAL_WEIGHTS){
+    if(pool.length<=count)return pool;
+    const groups=new Map();for(const q of pool){const k=Object.hasOwn(weights,q.final_topic)?q.final_topic:'embryo_signaling';if(!groups.has(k))groups.set(k,[]);groups.get(k).push(q);}
+    const total=[...groups.keys()].reduce((a,k)=>a+weights[k],0),quota=new Map();let given=0;
+    for(const [k,g] of groups){const n=Math.min(g.length,Math.floor(count*weights[k]/total));quota.set(k,n);given+=n;}
+    const order=[...groups.keys()].sort((a,b)=>weights[b]-weights[a]);
+    while(given<count){let moved=false;for(const k of order){if(given>=count)break;if(quota.get(k)<groups.get(k).length){quota.set(k,quota.get(k)+1);given++;moved=true;}}if(!moved)break;}
+    const out=[];for(const [k,g] of groups){const n=quota.get(k);out.push(...(progress?resurfaceSelect(g,n,progress,rng,now):shuffle(g,rng).slice(0,n)));}
+    return out;
+}
+export function session(pool,mode='learn',length='all',rng=Math.random,options={}){const limited=length!=='all'&&length!=='endless';const chosen=limited&&options.finalWeights?finalWeightedSelect(pool,Number(length),rng,options.progress,options.now):limited&&options.progress?resurfaceSelect(pool,Number(length),options.progress,rng,options.now):pool;let qs=ordered(chosen,rng);if(limited)qs=qs.slice(0,Number(length));return {mode,items:qs.map(q=>item(q,rng)),index:0,complete:false,endless:length==='endless',pool:pool.map(q=>q.question_id)};}
 function visualKeys(question) {
     return [question.source_group_id, question.image].filter(Boolean);
 }
