@@ -103,7 +103,7 @@
         "Normal morning cortisol with markedly elevated plasma renin"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Central (secondary) adrenal insufficiency stems from pituitary ACTH deficiency rather than intrinsic adrenal destruction, so morning serum cortisol is low (≤ 3 μg/dL) paired with a low or inappropriately normal ACTH. Step 2. The cosyntropin stimulation test administers synthetic ACTH to probe adrenal cortisol reserve; in chronic central AI, the unstimulated adrenal zona fasciculata atrophies over weeks and fails to mount a normal peak cortisol (≥ 18 μg/dL). Step 3. Because zona glomerulosa aldosterone secretion is driven primarily by the renin–angiotensin–aldosterone system (not ACTH) and pituitary POMC/MSH is not elevated, central AI lacks the hyperkalemia, salt wasting, and hyperpigmentation of primary adrenal insufficiency.",
+      "explanation": "Step 1. Central (secondary) adrenal insufficiency stems from pituitary ACTH deficiency rather than intrinsic adrenal destruction, so morning serum cortisol is low (≤ 3 μg/dL) paired with a low or inappropriately normal ACTH. Step 2. The cosyntropin stimulation test administers synthetic ACTH to probe adrenal cortisol reserve. In chronic central AI, the unstimulated adrenal zona fasciculata atrophies over weeks and fails to mount a normal peak cortisol (≥ 18 μg/dL). Step 3. Because zona glomerulosa aldosterone secretion is driven primarily by the renin–angiotensin–aldosterone system (not ACTH) and pituitary POMC/MSH is not elevated, central AI lacks the hyperkalemia, salt wasting, and hyperpigmentation of primary adrenal insufficiency.",
       "choice_rationales": [
         "Correct. Central adrenal insufficiency presents with low cortisol (≤ 3 μg/dL), low or inappropriately normal ACTH, and absence of hyperkalemia, salt wasting, or hyperpigmentation.",
         "High ACTH and mucosal/skin hyperpigmentation are hallmarks of primary adrenal insufficiency (Addison disease), not pituitary failure.",
@@ -185,12 +185,12 @@
         "Start fludrocortisone prior to hydrocortisone for salt wasting"
       ],
       "correct_index": 1,
-      "explanation": "Step 1. In suspected or confirmed hypopituitarism, glucocorticoid replacement (e.g., hydrocortisone or prednisone) must always be initiated before levothyroxine. Step 2. Why this is essential: thyroid hormone raises basal metabolic rate and accelerates hepatic metabolism/clearance of cortisol; starting levothyroxine first rapidly depletes marginal endogenous cortisol reserves and increases tissue cortisol demand, precipitating life-threatening acute adrenal crisis (hypotension, shock, hypoglycemia). Step 3. Once levothyroxine is safely added after glucocorticoids, dosing is titrated to keep free T₄ in the upper normal range—not by following TSH, because the damaged pituitary cannot mount a compensatory TSH rise.",
+      "explanation": "Step 1. In suspected or confirmed hypopituitarism, glucocorticoid replacement (e.g., hydrocortisone or prednisone) must always be initiated before levothyroxine. Step 2. Why this is essential — thyroid hormone raises basal metabolic rate and accelerates hepatic metabolism/clearance of cortisol. Starting levothyroxine first rapidly depletes marginal endogenous cortisol reserves and increases tissue cortisol demand, precipitating life-threatening acute adrenal crisis (hypotension, shock, hypoglycemia). Step 3. Once levothyroxine is safely added after glucocorticoids, dosing is titrated to keep free T₄ in the upper normal range—not by following TSH, because the damaged pituitary cannot mount a compensatory TSH rise.",
       "choice_rationales": [
-        "Incorrect: levothyroxine first speeds cortisol clearance and can trigger crisis. TSH also cannot guide dosing in central hypothyroidism.",
-        "Correct: glucocorticoid first covers the cortisol deficit. Levothyroxine can then raise metabolic rate without precipitating adrenal crisis.",
-        "Incorrect: estrogen addresses gonadal deficiency but leaves life-threatening cortisol deficiency untreated.",
-        "Incorrect: central adrenal insufficiency mainly spares aldosterone, which is controlled by renin-angiotensin, so fludrocortisone is not the priority."
+        "Incorrect. levothyroxine first speeds cortisol clearance and can trigger crisis. TSH also cannot guide dosing in central hypothyroidism.",
+        "Correct. glucocorticoid first covers the cortisol deficit. Levothyroxine can then raise metabolic rate without precipitating adrenal crisis.",
+        "Incorrect. estrogen addresses gonadal deficiency but leaves life-threatening cortisol deficiency untreated.",
+        "Incorrect. central adrenal insufficiency mainly spares aldosterone, which is controlled by renin-angiotensin, so fludrocortisone is not the priority."
       ],
       "visual_clues": [],
       "visual_target": "Text-only clinical case reasoning item",
@@ -265,7 +265,7 @@
       "study_skill": "interpretation",
       "question_type": "Neuroimaging & Neuro-Ophthalmology",
       "tested_concept": "Pituitary macroadenoma suprasellar extension compressing the optic chiasm causes bitemporal hemianopsia",
-      "scenario": "A 62-year-old woman presents with several months of progressive peripheral vision loss and worsening headaches. Visual field testing demonstrates bitemporal hemianopsia, and pituitary MRI reveals a 1.7 cm sellar mass compressing the optic chiasm. Baseline ACTH, cortisol, TSH, free T₄, prolactin, IGF-1, and postmenopausal FSH are normal.",
+      "scenario": "A 62-year-old woman presents with several months of progressive peripheral vision loss and worsening headaches.\nExam — Visual field testing demonstrates bitemporal hemianopsia, and pituitary MRI reveals a 1.7 cm sellar mass compressing the optic chiasm.\nLabs — Baseline ACTH, cortisol, TSH, free T₄, prolactin, IGF-1, and postmenopausal FSH are normal.",
       "lead_in": "Based on the coronal (A) and sagittal (B) pituitary MRI shown, compression of the structure marked by the yellow arrowhead explains which visual finding?",
       "stem": "Based on the coronal (A) and sagittal (B) pituitary MRI shown, compression of the structure marked by the yellow arrowhead explains which visual finding?",
       "options": [
@@ -337,7 +337,7 @@
       "study_skill": "management",
       "question_type": "Clinical Management",
       "tested_concept": "Transsphenoidal resection is first-line treatment for nonfunctioning pituitary macroadenoma with visual field deficits",
-      "scenario": "A 62-year-old woman presents with several months of progressive peripheral vision loss and worsening headaches. Visual field testing demonstrates bitemporal hemianopsia, and pituitary MRI reveals a 1.7 cm sellar mass compressing the optic chiasm. Baseline ACTH, cortisol, TSH, free T₄, prolactin, IGF-1, and postmenopausal FSH are normal.",
+      "scenario": "A 62-year-old woman presents with several months of progressive peripheral vision loss and worsening headaches.\nExam — Visual field testing demonstrates bitemporal hemianopsia, and pituitary MRI reveals a 1.7 cm sellar mass compressing the optic chiasm.\nLabs — Baseline ACTH, cortisol, TSH, free T₄, prolactin, IGF-1, and postmenopausal FSH are normal.",
       "lead_in": "What is the standard first-line treatment for this patient's nonfunctioning pituitary macroadenoma with visual field deficits?",
       "stem": "What is the standard first-line treatment for this patient's nonfunctioning pituitary macroadenoma with visual field deficits?",
       "options": [
@@ -349,10 +349,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Nonfunctioning pituitary adenomas typically arise from gonadotroph cells without clinically relevant FSH/LH hypersecretion and present with mass effects such as bitemporal hemianopsia and headaches. Step 2. Because the mass is compressing the optic chiasm and causing visual field deficits, transsphenoidal resection is the standard first-line treatment.",
       "choice_rationales": [
-        "Incorrect: cabergoline shrinks prolactinomas by activating lactotroph D₂ receptors, which lowers prolactin and induces tumor regression. Because her prolactin is normal, a nonfunctioning adenoma lacks this therapeutic target and will not decompress.",
-        "Incorrect: octreotide activates somatostatin receptors mainly to suppress GH secretion in acromegaly. It does not reliably shrink or rapidly decompress a nonfunctioning macroadenoma threatening the optic chiasm.",
-        "Correct: transsphenoidal resection physically removes the sellar mass compressing the optic chiasm, offering the fastest and most reliable route to preserve and recover peripheral vision.",
-        "Incorrect: expectant observation with serial annual MRI is appropriate only for small asymptomatic tumors without visual compromise; leaving an active chiasmal compression untreated risks permanent vision loss."
+        "Incorrect. cabergoline shrinks prolactinomas by activating lactotroph D₂ receptors, which lowers prolactin and induces tumor regression. Because her prolactin is normal, a nonfunctioning adenoma lacks this therapeutic target and will not decompress.",
+        "Incorrect. octreotide activates somatostatin receptors mainly to suppress GH secretion in acromegaly. It does not reliably shrink or rapidly decompress a nonfunctioning macroadenoma threatening the optic chiasm.",
+        "Correct. transsphenoidal resection physically removes the sellar mass compressing the optic chiasm, offering the fastest and most reliable route to preserve and recover peripheral vision.",
+        "Incorrect. expectant observation with serial annual MRI is appropriate only for small asymptomatic tumors without visual compromise. Leaving an active chiasmal compression untreated risks permanent vision loss."
       ],
       "visual_clues": [],
       "visual_target": "Text-only clinical case reasoning item",
@@ -430,7 +430,7 @@
       "study_skill": "interpretation",
       "question_type": "Diagnostic Interpretation",
       "tested_concept": "Post-pituitary surgery AVP-D (central DI) diagnosis via water deprivation test: dilute urine with high plasma osmolality and low copeptin",
-      "scenario": "A 62-year-old woman presents with several months of progressive peripheral vision loss and worsening headaches. Visual field testing demonstrates bitemporal hemianopsia, and pituitary MRI reveals a 1.7 cm sellar mass compressing the optic chiasm. Baseline ACTH, cortisol, TSH, free T₄, prolactin, IGF-1, and postmenopausal FSH are normal. On postoperative day 2 after transsphenoidal surgery, she develops marked polyuria of 500 mL/hr with intense thirst.",
+      "scenario": "A 62-year-old woman presents with several months of progressive peripheral vision loss and worsening headaches.\nExam — Visual field testing demonstrates bitemporal hemianopsia, and pituitary MRI reveals a 1.7 cm sellar mass compressing the optic chiasm.\nLabs — Baseline ACTH, cortisol, TSH, free T₄, prolactin, IGF-1, and postmenopausal FSH are normal.\nPost-op — On postoperative day 2 after transsphenoidal surgery, she develops marked polyuria of 500 mL/hr with intense thirst.",
       "lead_in": "Which diagnostic test result confirms the most likely postoperative complication?",
       "stem": "Which diagnostic test result confirms the most likely postoperative complication?",
       "options": [
@@ -440,7 +440,7 @@
         "Concentrated urine with elevated plasma copeptin after fluid restriction"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Acute dilute polyuria (up to 500 mL/hr) and polydipsia after pituitary surgery signify arginine vasopressin deficiency (AVP-D, formerly central diabetes insipidus), caused by surgical disruption of hypothalamic–posterior pituitary AVP release. Step 2. What the water deprivation test does: withholding free water raises plasma osmolality, which physiologically triggers endogenous AVP secretion to insert collecting-duct aquaporin-2 channels and concentrate urine; in AVP-D, urine stays inappropriately dilute despite rising plasma osmolality and plasma copeptin (the stable C-terminal fragment co-secreted 1:1 with AVP) remains low. Step 3. Unreplaced free water losses rapidly drive hypernatremia unless water intake or AVP replacement keeps pace.",
+      "explanation": "Step 1. Acute dilute polyuria (up to 500 mL/hr) and polydipsia after pituitary surgery signify arginine vasopressin deficiency (AVP-D, formerly central diabetes insipidus), caused by surgical disruption of hypothalamic–posterior pituitary AVP release. Step 2. What the water deprivation test does — withholding free water raises plasma osmolality, which physiologically triggers endogenous AVP secretion to insert collecting-duct aquaporin-2 channels and concentrate urine. In AVP-D, urine stays inappropriately dilute despite rising plasma osmolality and plasma copeptin (the stable C-terminal fragment co-secreted 1-to-1 with AVP) remains low. Step 3. Unreplaced free water losses rapidly drive hypernatremia unless water intake or AVP replacement keeps pace.",
       "choice_rationales": [
         "Correct. In AVP-D (central DI), lack of AVP prevents urine concentration during water deprivation, leaving urine dilute despite high plasma osmolality and low plasma copeptin.",
         "Concentrated urine with low plasma osmolality and hyponatremia characterizes SIADH (excess AVP), the opposite of AVP-D.",
@@ -503,7 +503,7 @@
       "study_skill": "management",
       "question_type": "Pharmacology & Management",
       "tested_concept": "Desmopressin (synthetic AVP analog) is the treatment of choice for AVP-D",
-      "scenario": "A 62-year-old woman presents with several months of progressive peripheral vision loss and worsening headaches. Visual field testing demonstrates bitemporal hemianopsia, and pituitary MRI reveals a 1.7 cm sellar mass compressing the optic chiasm. Baseline ACTH, cortisol, TSH, free T₄, prolactin, IGF-1, and postmenopausal FSH are normal. Postoperative evaluation confirms arginine vasopressin deficiency (central diabetes insipidus).",
+      "scenario": "A 62-year-old woman presents with several months of progressive peripheral vision loss and worsening headaches.\nExam — Visual field testing demonstrates bitemporal hemianopsia, and pituitary MRI reveals a 1.7 cm sellar mass compressing the optic chiasm.\nLabs — Baseline ACTH, cortisol, TSH, free T₄, prolactin, IGF-1, and postmenopausal FSH are normal.\nPost-op — Postoperative evaluation confirms arginine vasopressin deficiency (central diabetes insipidus).",
       "lead_in": "Which pharmacologic agent is the treatment of choice for this postoperative complication?",
       "stem": "Which pharmacologic agent is the treatment of choice for this postoperative complication?",
       "options": [
@@ -513,12 +513,12 @@
         "Subcutaneous octreotide"
       ],
       "correct_index": 1,
-      "explanation": "Step 1. Arginine vasopressin deficiency (AVP-D) results from inadequate endogenous AVP secretion from the posterior pituitary/hypothalamus, leaving renal collecting ducts impermeable to water and causing massive dilute polyuria. Step 2. How desmopressin (DDAVP) works: it is a synthetic, selective V₂-receptor agonist that binds basolateral V₂ receptors on renal collecting-duct principal cells, activating Gs/cAMP signaling to translocate aquaporin-2 (AQP2) water channels to the apical membrane and restore water reabsorption. Step 3. Because DDAVP selectively targets renal V₂ receptors with minimal V₁ activity, it corrects polyuria and hypernatremia without causing systemic vasoconstriction.",
+      "explanation": "Step 1. Arginine vasopressin deficiency (AVP-D) results from inadequate endogenous AVP secretion from the posterior pituitary/hypothalamus, leaving renal collecting ducts impermeable to water and causing massive dilute polyuria. Step 2. How desmopressin (DDAVP) works — it is a synthetic, selective V₂-receptor agonist that binds basolateral V₂ receptors on renal collecting-duct principal cells, activating Gs/cAMP signaling to translocate aquaporin-2 (AQP2) water channels to the apical membrane and restore water reabsorption. Step 3. Because DDAVP selectively targets renal V₂ receptors with minimal V₁ activity, it corrects polyuria and hypernatremia without causing systemic vasoconstriction.",
       "choice_rationales": [
-        "Incorrect: tolvaptan is a collecting-duct V₂ receptor antagonist used to promote free-water excretion in SIADH or euvolemic hyponatremia; giving it in postoperative AVP deficiency would worsen polyuria and hypernatremia.",
-        "Correct: desmopressin (DDAVP) is a selective V₂ receptor agonist that replaces missing posterior pituitary AVP, restoring cAMP/PKA-mediated aquaporin-2 insertion so the collecting duct concentrates urine and curbs polyuria.",
-        "Incorrect: intravenous hydrocortisone replaces deficient glucocorticoids in central adrenal insufficiency, but it does not bind collecting-duct V₂ receptors or restore aquaporin-2–mediated water reabsorption.",
-        "Incorrect: subcutaneous octreotide activates somatostatin receptors to inhibit GH, VIP, or insulin release, and has no antidiuretic effect on renal collecting-duct water channels."
+        "Incorrect. tolvaptan is a collecting-duct V₂ receptor antagonist used to promote free-water excretion in SIADH or euvolemic hyponatremia. Giving it in postoperative AVP deficiency would worsen polyuria and hypernatremia.",
+        "Correct. desmopressin (DDAVP) is a selective V₂ receptor agonist that replaces missing posterior pituitary AVP, restoring cAMP/PKA-mediated aquaporin-2 insertion so the collecting duct concentrates urine and curbs polyuria.",
+        "Incorrect. intravenous hydrocortisone replaces deficient glucocorticoids in central adrenal insufficiency, but it does not bind collecting-duct V₂ receptors or restore aquaporin-2–mediated water reabsorption.",
+        "Incorrect. subcutaneous octreotide activates somatostatin receptors to inhibit GH, VIP, or insulin release, and has no antidiuretic effect on renal collecting-duct water channels."
       ],
       "visual_clues": [],
       "visual_target": "Text-only clinical case reasoning item",
@@ -604,12 +604,12 @@
         "Suppression of pituitary TSH; severe hypercalcemia"
       ],
       "correct_index": 1,
-      "explanation": "Step 1. Elevated prolactin suppresses pulsatile hypothalamic GnRH release, lowering pituitary LH/FSH and causing central hypogonadism (oligomenorrhea/amenorrhea and infertility in premenopausal women; decreased libido and erectile dysfunction in men). Step 2. Chronic hypoestrogenism/hypogonadism from hyperprolactinemia also leads to low bone mineral density in both women and men, alongside galactorrhea primarily in premenopausal women.",
+      "explanation": "Step 1. Elevated prolactin suppresses pulsatile hypothalamic GnRH release, lowering pituitary LH/FSH and causing central hypogonadism (oligomenorrhea/amenorrhea and infertility in premenopausal women, decreased libido and erectile dysfunction in men). Step 2. Chronic hypoestrogenism/hypogonadism from hyperprolactinemia also leads to low bone mineral density in both women and men, alongside galactorrhea primarily in premenopausal women.",
       "choice_rationales": [
-        "Prolactin does not destroy ovarian follicles directly; it causes reversible central hypogonadism via GnRH suppression.",
+        "Prolactin does not destroy ovarian follicles directly. It causes reversible central hypogonadism via GnRH suppression.",
         "Correct. Hyperprolactinemia inhibits hypothalamic GnRH release (causing central hypogonadism and menstrual irregularity) and reduces bone mineral density.",
         "The patient has no hirsutism or acne, and hyperprolactinemia causes hypogonadism rather than adrenal androgen excess.",
-        "Prolactin does not suppress TSH to cause hypercalcemia; primary hypothyroidism can instead raise TRH and elevate prolactin."
+        "Prolactin does not suppress TSH to cause hypercalcemia. Primary hypothyroidism can instead raise TRH and elevate prolactin."
       ],
       "visual_clues": [],
       "visual_target": "Text-only clinical case reasoning item",
@@ -679,10 +679,10 @@
       "correct_index": 2,
       "explanation": "Step 1. The chart demonstrates that stress typically stays near mild elevations (< 50 ng/mL), whereas drugs, lactotroph microadenomas, and other pituitary/hypothalamic stalk-compressing lesions generally remain below ~200 ng/mL. Step 2. Serum prolactin levels above 200 ng/mL—especially extending into the thousands—characterize a lactotroph macroadenoma (Cause A), matching this patient's 262 ng/mL level and 1.5 cm mass.",
       "choice_rationales": [
-        "Incorrect: dopamine-antagonist medications (such as antipsychotics or metoclopramide) typically produce modest prolactin elevations below ~200 ng/mL rather than spanning 200 to >10,000 ng/mL, and she takes no offending drugs.",
-        "Incorrect: stalk compression from a nonfunctioning sellar mass interrupts tonic dopamine delivery but typically raises prolactin below ~200 ng/mL, whereas 262 ng/mL with a 1.5 cm mass strongly favors autonomous secretion.",
-        "Correct: Cause A corresponds to a lactotroph macroadenoma, which characteristically secretes prolactin above 200 ng/mL and up to >10,000 ng/mL in proportion to tumor size.",
-        "Incorrect: physiologic stress (such as venipuncture, exercise, or acute illness) causes only mild transient prolactin elevations, far lower than 262 ng/mL with a 1.5 cm pituitary mass."
+        "Incorrect. dopamine-antagonist medications (such as antipsychotics or metoclopramide) typically produce modest prolactin elevations below ~200 ng/mL rather than spanning 200 to >10,000 ng/mL, and she takes no offending drugs.",
+        "Incorrect. stalk compression from a nonfunctioning sellar mass interrupts tonic dopamine delivery but typically raises prolactin below ~200 ng/mL, whereas 262 ng/mL with a 1.5 cm mass strongly favors autonomous secretion.",
+        "Correct. Cause A corresponds to a lactotroph macroadenoma, which characteristically secretes prolactin above 200 ng/mL and up to >10,000 ng/mL in proportion to tumor size.",
+        "Incorrect. physiologic stress (such as venipuncture, exercise, or acute illness) causes only mild transient prolactin elevations, far lower than 262 ng/mL with a 1.5 cm pituitary mass."
       ],
       "visual_clues": [
         "Cause A is the leftmost bar starting at ~200 ng/mL and extending above 10,000 ng/mL",
@@ -738,12 +738,12 @@
         "Monthly depot somatostatin analog injections"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Prolactinomas—including large macroadenomas compressing the optic chiasm—are uniquely responsive to primary medical therapy rather than requiring immediate surgical resection. Step 2. How dopamine agonists (cabergoline, bromocriptine) work: they mimic tonic hypothalamic dopamine by binding Gi-coupled D₂ receptors on lactotroph tumor cells, decreasing intracellular cAMP to suppress prolactin gene transcription/secretion and induce lactotroph cell shrinkage and apoptosis. Step 3. As demonstrated across the serial MRIs (A → B → C), cabergoline both normalizes serum prolactin and shrinks the tumor enough to decompress the optic chiasm.",
+      "explanation": "Step 1. Prolactinomas—including large macroadenomas compressing the optic chiasm—are uniquely responsive to primary medical therapy rather than requiring immediate surgical resection. Step 2. How dopamine agonists (cabergoline, bromocriptine) work — they mimic tonic hypothalamic dopamine by binding Gi-coupled D₂ receptors on lactotroph tumor cells, decreasing intracellular cAMP to suppress prolactin gene transcription/secretion and induce lactotroph cell shrinkage and apoptosis. Step 3. As demonstrated across the serial MRIs (A → B → C), cabergoline both normalizes serum prolactin and shrinks the tumor enough to decompress the optic chiasm.",
       "choice_rationales": [
-        "Correct: a dopamine agonist activates tumor D₂ receptors, reducing prolactin production and tumor cell size, which gives the serial shrinkage seen.",
-        "Incorrect: surgical resection removes tumor at once rather than producing this medical response, and it is reserved for failure or intolerance.",
-        "Incorrect: radiation acts slowly and is not first-line for a prolactinoma that can respond to a drug.",
-        "Incorrect: somatostatin analogs mainly suppress GH and do not supply the dopamine signal prolactin cells respond to."
+        "Correct. a dopamine agonist activates tumor D₂ receptors, reducing prolactin production and tumor cell size, which gives the serial shrinkage seen.",
+        "Incorrect. surgical resection removes tumor at once rather than producing this medical response, and it is reserved for failure or intolerance.",
+        "Incorrect. radiation acts slowly and is not first-line for a prolactinoma that can respond to a drug.",
+        "Incorrect. somatostatin analogs mainly suppress GH and do not supply the dopamine signal prolactin cells respond to."
       ],
       "visual_clues": [
         "Panel A shows a large enhancing suprasellar lactotroph macroadenoma (yellow arrow)",
@@ -812,7 +812,7 @@
       "study_skill": "morphology",
       "question_type": "Clinical Recognition",
       "tested_concept": "Craniofacial features of acromegaly (macrognathia, prognathism, frontal bossing, coarsened features)",
-      "scenario": "A 58-year-old man with hypertension and obstructive sleep apnea presents with new-onset diabetes mellitus, headaches, increased sweating, arthralgias, finger paresthesias, an increase in shoe size from 10 to 12, and a wedding ring that no longer fits. Pituitary MRI reveals a 2.0 cm adenoma compressing the optic chiasm.",
+      "scenario": "A 58-year-old man with hypertension and obstructive sleep apnea presents with new-onset diabetes mellitus, headaches, increased sweating, arthralgias, finger paresthesias, and an increased ring and shoe size over 5 years.\nExam — Frontal bossing, prognathism, macroglossia, coarse facial features, and spade-like hands.",
       "lead_in": "Which combination of physical examination findings shown in these clinical photographs is most characteristic of this patient's pituitary disorder?",
       "stem": "Which combination of physical examination findings shown in these clinical photographs is most characteristic of this patient's pituitary disorder?",
       "options": [
@@ -824,10 +824,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Chronic growth hormone excess in adults after epiphyseal closure causes acromegaly, manifesting with acral enlargement (increasing shoe/ring size), diabetes mellitus, hypertension, and obstructive sleep apnea. Step 2. Typical craniofacial signs shown in the clinical photos include enlargement and projection of the jaw (macrognathia and prognathism), frontal bone/nasal enlargement, coarsened facial features, tooth separation, macroglossia, and thickened skin.",
       "choice_rationales": [
-        "Incorrect: moon facies, supraclavicular/dorsocervical fat pads, and violaceous abdominal striae reflect chronic glucocorticoid excess (Cushing syndrome) rather than GH/IGF-1–mediated bony and soft-tissue overgrowth.",
-        "Correct: chronic adult GH and IGF-1 excess stimulates periosteal bone apposition and soft-tissue hypertrophy after epiphyseal closure, producing macrognathia, prognathism, frontal bossing, tooth spacing, and coarse facial features.",
-        "Incorrect: periorbital non-pitting edema, lateral eyebrow thinning, and coarse dry skin are classic mucopolysaccharide-driven manifestations of hypothyroidism (myxedema), not acromegaly.",
-        "Incorrect: exophthalmos (proptosis), lid retraction, and pretibial myxedema reflect TSH-receptor autoantibody stimulation of orbital and dermal fibroblasts in Graves disease rather than GH excess."
+        "Incorrect. moon facies, supraclavicular/dorsocervical fat pads, and violaceous abdominal striae reflect chronic glucocorticoid excess (Cushing syndrome) rather than GH/IGF-1–mediated bony and soft-tissue overgrowth.",
+        "Correct. chronic adult GH and IGF-1 excess stimulates periosteal bone apposition and soft-tissue hypertrophy after epiphyseal closure, producing macrognathia, prognathism, frontal bossing, tooth spacing, and coarse facial features.",
+        "Incorrect. periorbital non-pitting edema, lateral eyebrow thinning, and coarse dry skin are classic mucopolysaccharide-driven manifestations of hypothyroidism (myxedema), not acromegaly.",
+        "Incorrect. exophthalmos (proptosis), lid retraction, and pretibial myxedema reflect TSH-receptor autoantibody stimulation of orbital and dermal fibroblasts in Graves disease rather than GH excess."
       ],
       "visual_clues": [
         "Prominent supraorbital ridges/frontal bossing and broadened nose",
@@ -902,7 +902,7 @@
       "study_skill": "interpretation",
       "question_type": "Diagnostic Testing Strategy",
       "tested_concept": "Initial IGF-1 screen (age/sex-specific) followed by gold-standard 75 g OGTT failure to suppress GH (<1.0 ng/mL) in acromegaly",
-      "scenario": "A 58-year-old man with hypertension and obstructive sleep apnea presents with new-onset diabetes mellitus, headaches, increased sweating, arthralgias, finger paresthesias, an increase in shoe size from 10 to 12, and a wedding ring that no longer fits. Pituitary MRI reveals a 2.0 cm adenoma compressing the optic chiasm.",
+      "scenario": "A 58-year-old man with hypertension and obstructive sleep apnea presents with new-onset diabetes mellitus, headaches, increased sweating, arthralgias, finger paresthesias, and an increased ring and shoe size over 5 years.\nExam — Frontal bossing, prognathism, macroglossia, coarse facial features, and spade-like hands.",
       "lead_in": "Which two-step laboratory strategy is recommended to screen for and then confirm this diagnosis?",
       "stem": "Which two-step laboratory strategy is recommended to screen for and then confirm this diagnosis?",
       "options": [
@@ -912,7 +912,7 @@
         "Fasting serum prolactin screen, followed by TRH stimulation test"
       ],
       "correct_index": 1,
-      "explanation": "Step 1. Why age- and sex-specific serum IGF-1 is the screening test: pituitary GH is secreted in erratic spikes with a ~20-minute half-life (so a random GH can look normal or falsely high), whereas hepatic IGF-1 has a long half-life that integrates 24-hour GH exposure steadily. Step 2. What the 75 g oral glucose tolerance test (OGTT) actually does and tests for: ingesting 75 g of glucose induces acute hyperglycemia, which physiologically stimulates hypothalamic somatostatin to suppress normal pituitary GH secretion to < 0.4–1 ng/mL. Step 3. In acromegaly, the autonomous somatotroph adenoma ignores glucose-induced somatostatin feedback and fails to suppress GH during the OGTT, confirming autonomous GH hypersecretion.",
+      "explanation": "Step 1. Why age- and sex-specific serum IGF-1 is the screening test — pituitary GH is secreted in erratic spikes with a ~20-minute half-life (so a random GH can look normal or falsely high), whereas hepatic IGF-1 has a long half-life that integrates 24-hour GH exposure steadily. Step 2. What the 75 g oral glucose tolerance test (OGTT) actually does and tests for — ingesting 75 g of glucose induces acute hyperglycemia, which physiologically stimulates hypothalamic somatostatin to suppress normal pituitary GH secretion to < 0.4–1 ng/mL. Step 3. In acromegaly, the autonomous somatotroph adenoma ignores glucose-induced somatostatin feedback and fails to suppress GH during the OGTT, confirming autonomous GH hypersecretion.",
       "choice_rationales": [
         "Random GH fluctuates too widely to serve as the diagnostic screen, and insulin-induced hypoglycemia is a stimulation test for GH deficiency, not GH excess.",
         "Correct. Screen with age- and sex-adjusted serum IGF-1, then confirm autonomous GH secretion by failure to suppress GH (< 1.0 ng/mL) during a 75 g OGTT.",
@@ -989,7 +989,7 @@
       "study_skill": "management",
       "question_type": "Clinical Management",
       "tested_concept": "Transsphenoidal resection is first-line for acromegaly; adjuvant somatostatin analogs, dopamine agonists, and GH receptor antagonists",
-      "scenario": "A 58-year-old man with hypertension and obstructive sleep apnea presents with new-onset diabetes mellitus, headaches, increased sweating, arthralgias, finger paresthesias, an increase in shoe size from 10 to 12, and a wedding ring that no longer fits. Pituitary MRI reveals a 2.0 cm adenoma compressing the optic chiasm.",
+      "scenario": "A 58-year-old man with hypertension and obstructive sleep apnea presents with new-onset diabetes mellitus, headaches, increased sweating, arthralgias, finger paresthesias, and an increased ring and shoe size over 5 years.\nExam — Frontal bossing, prognathism, macroglossia, coarse facial features, and spade-like hands.",
       "lead_in": "What is the first-line treatment for this patient's 2.0 cm GH-secreting macroadenoma?",
       "stem": "What is the first-line treatment for this patient's 2.0 cm GH-secreting macroadenoma?",
       "options": [
@@ -999,12 +999,12 @@
         "Bilateral adrenalectomy"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Transsphenoidal surgical resection is first-line therapy for acromegaly because removing the somatotroph adenoma immediately decompresses the optic chiasm and offers the only chance for definitive biochemical cure (~40–50% for macroadenomas vs. > 85% for microadenomas). Step 2. When GH/IGF-1 excess persists postoperatively, adjuvant medical agents act at distinct sites: somatostatin analogs (octreotide, lanreotide) bind somatotroph SSTR receptors to suppress GH release, dopamine agonists (cabergoline) inhibit GH via D₂ receptors, and pegvisomant blocks peripheral GH receptors to prevent hepatic IGF-1 synthesis. Step 3. Radiation therapy is reserved for refractory residual tumor when surgery and medical therapy fail to normalize IGF-1.",
+      "explanation": "Step 1. Transsphenoidal surgical resection is first-line therapy for acromegaly because removing the somatotroph adenoma immediately decompresses the optic chiasm and offers the only chance for definitive biochemical cure (~40–50% for macroadenomas vs. > 85% for microadenomas). Step 2. When GH/IGF-1 excess persists postoperatively, adjuvant medical agents act at distinct sites — somatostatin analogs (octreotide, lanreotide) bind somatotroph SSTR receptors to suppress GH release, dopamine agonists (cabergoline) inhibit GH via D₂ receptors, and pegvisomant blocks peripheral GH receptors to prevent hepatic IGF-1 synthesis. Step 3. Radiation therapy is reserved for refractory residual tumor when surgery and medical therapy fail to normalize IGF-1.",
       "choice_rationales": [
-        "Correct: transsphenoidal resection is first-line therapy for a 2.0 cm GH-secreting macroadenoma because it removes the autonomous GH source directly, lowers IGF-1 rapidly, and decompresses the optic chiasm.",
-        "Incorrect: cabergoline has only modest GH-lowering efficacy (mostly in co-secreting GH/prolactin tumors) and is reserved as adjunctive medical therapy rather than primary decompression of a 2.0 cm macroadenoma.",
-        "Incorrect: external pituitary radiation lowers GH slowly over years, carries a high risk of delayed hypopituitarism, and fails to provide timely decompression of the optic chiasm.",
-        "Incorrect: bilateral adrenalectomy removes cortisol production (used as a last resort in refractory Cushing disease), does nothing to a pituitary somatotroph tumor, and would cause permanent primary adrenal insufficiency."
+        "Correct. transsphenoidal resection is first-line therapy for a 2.0 cm GH-secreting macroadenoma because it removes the autonomous GH source directly, lowers IGF-1 rapidly, and decompresses the optic chiasm.",
+        "Incorrect. cabergoline has only modest GH-lowering efficacy (mostly in co-secreting GH/prolactin tumors) and is reserved as adjunctive medical therapy rather than primary decompression of a 2.0 cm macroadenoma.",
+        "Incorrect. external pituitary radiation lowers GH slowly over years, carries a high risk of delayed hypopituitarism, and fails to provide timely decompression of the optic chiasm.",
+        "Incorrect. bilateral adrenalectomy removes cortisol production (used as a last resort in refractory Cushing disease), does nothing to a pituitary somatotroph tumor, and would cause permanent primary adrenal insufficiency."
       ],
       "visual_clues": [],
       "visual_target": "Text-only clinical case reasoning item",
@@ -1069,7 +1069,7 @@
       "study_skill": "mechanism",
       "question_type": "Cross-Lecture Clinical Case (E10 + E12 + E15)",
       "tested_concept": "Graves disease combines TSH-receptor stimulating antibodies driving autonomous thyroid hormone excess with orbital fibroblast GAG deposition causing proptosis",
-      "stem": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min after an upper respiratory infection. Exam shows a diffuse bruit over the thyroid; TSH is < 0.01 mIU/L and free T₄ is markedly elevated. What immune mechanism explains both her diffuse thyroid hyperactivity and her bilateral eye findings?",
+      "stem": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min after an upper respiratory infection. Exam shows a diffuse bruit over the thyroid. TSH is < 0.01 mIU/L and free T₄ is markedly elevated. What immune mechanism explains both her diffuse thyroid hyperactivity and her bilateral eye findings?",
       "options": [
         "Cytotoxic T-cell destruction of follicles with passive hormone leak",
         "TSH-receptor stimulating IgG activating follicular cells and orbital fibroblasts",
@@ -1102,8 +1102,8 @@
       "condition_name": "Graves Disease Pathogenesis",
       "condition_overview": "TSH-receptor stimulating IgG drives both diffuse hyperthyroidism and orbital fibroblast GAG accumulation in Graves disease.",
       "case_id": "case-e15-thyroid-storm",
-      "scenario": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min after an upper respiratory infection. Exam shows a diffuse thyroid bruit; TSH is < 0.01 mIU/L and free T₄ is markedly elevated.",
-      "lead_in": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min after an upper respiratory infection. Exam shows a diffuse bruit over the thyroid; TSH is < 0.01 mIU/L and free T₄ is markedly elevated. What immune mechanism explains both her diffuse thyroid hyperactivity and her bilateral eye findings?",
+      "scenario": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min.\nLabs — Undetectable TSH (<0.01 mIU/L) and markedly elevated free T₄.",
+      "lead_in": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min after an upper respiratory infection. Exam shows a diffuse bruit over the thyroid. TSH is < 0.01 mIU/L and free T₄ is markedly elevated. What immune mechanism explains both her diffuse thyroid hyperactivity and her bilateral eye findings?",
       "about_images": [
         {
           "image": "assets/originals/fb266527cb10dd2a.png",
@@ -1156,10 +1156,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Thyroid hormone upregulates beta-adrenergic receptors, amplifying catecholamine-driven tachycardia and arrhythmia risk during thyroid storm. Step 2. Propranolol rapidly blocks beta-adrenergic receptors to control heart rate and agitation while additionally inhibiting peripheral deiodinase-mediated T₄→T₃ conversion. Step 3. This dual action makes propranolol a cornerstone of immediate thyroid storm stabilization.",
       "choice_rationales": [
-        "Correct: propranolol rapidly blocks β-adrenergic receptors to slow heart rate, blunt tremor, and curb hyperadrenergic crisis, while high doses also inhibit peripheral 5'-deiodinase conversion of T₄ to active T₃.",
-        "Incorrect: levothyroxine supplies exogenous T₄ to treat hypothyroidism; administering it during thyroid storm would fuel circulating thyroid hormone excess and worsen hemodynamic collapse.",
-        "Incorrect: radioactive iodine (¹³¹I) ablates thyroid tissue slowly over weeks to months and can acutely release preformed colloid hormone, making it unsafe and ineffective for immediate thyroid storm stabilization.",
-        "Incorrect: teprotumumab is an anti-IGF-1R monoclonal antibody used for chronic Graves orbitopathy; it has no rapid β-adrenergic blocking or deiodinase-inhibiting action in acute thyroid storm."
+        "Correct. propranolol rapidly blocks β-adrenergic receptors to slow heart rate, blunt tremor, and curb hyperadrenergic crisis, while high doses also inhibit peripheral 5'-deiodinase conversion of T₄ to active T₃.",
+        "Incorrect. levothyroxine supplies exogenous T₄ to treat hypothyroidism. Administering it during thyroid storm would fuel circulating thyroid hormone excess and worsen hemodynamic collapse.",
+        "Incorrect. radioactive iodine (¹³¹I) ablates thyroid tissue slowly over weeks to months and can acutely release preformed colloid hormone, making it unsafe and ineffective for immediate thyroid storm stabilization.",
+        "Incorrect. teprotumumab is an anti-IGF-1R monoclonal antibody used for chronic Graves orbitopathy. It has no rapid β-adrenergic blocking or deiodinase-inhibiting action in acute thyroid storm."
       ],
       "citations": [
         {
@@ -1179,7 +1179,7 @@
       "condition_name": "Adrenergic Blockade in Thyroid Storm",
       "condition_overview": "Propranolol controls severe beta-adrenergic manifestations and inhibits peripheral T₄→T₃ conversion in thyroid storm.",
       "case_id": "case-e15-thyroid-storm",
-      "scenario": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min after an upper respiratory infection. Exam shows a diffuse thyroid bruit; TSH is < 0.01 mIU/L and free T₄ is markedly elevated.",
+      "scenario": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min.\nLabs — Undetectable TSH (<0.01 mIU/L) and markedly elevated free T₄.",
       "lead_in": "To immediately stabilize this patient's severe tachycardia, tremor, and adrenergic hyperresponsiveness while also blunting peripheral conversion of T₄ to active T₃, which agent is most appropriate?",
       "about_images": [
         {
@@ -1239,10 +1239,10 @@
       "correct_index": 1,
       "explanation": "Step 1. High-dose iodide (SSKI/Lugol solution) rapidly inhibits thyroid hormone proteolysis and release from colloid (Wolff-Chaikoff / release blockade). Step 2. However, if excess iodide is supplied before thioamide blockade of thyroid peroxidase (TPO), autonomous Graves follicles can incorporate the iodide substrate into additional T₄ and T₃ (Jod-Basedow phenomenon). Step 3. Giving PTU first blocks TPO organification and coupling, allowing subsequent iodide to safely halt hormone release.",
       "choice_rationales": [
-        "Incorrect: high-dose potassium iodide (SSKI) does not form an insoluble gastric complex with PTU; the mandatory 1-hour spacing relates to intrathyroidal hormone synthesis rather than GI absorption.",
-        "Correct: PTU must first inhibit thyroid peroxidase (TPO) so the incoming high-dose iodide load cannot be organified into new thyroid hormone; SSKI then safely blocks proteolysis and colloid release (while PTU also blunts T₄-to-T₃ conversion).",
-        "Incorrect: PTU inhibits thyroid peroxidase inside the follicular lumen rather than upregulating basolateral sodium–iodide symporter (NIS) channels, which already transport iodide efficiently.",
-        "Incorrect: potassium iodide acts intrathyroidally to inhibit colloid proteolysis and hormone release; it does not bind peripheral β-adrenergic receptors or interfere with propranolol."
+        "Incorrect. high-dose potassium iodide (SSKI) does not form an insoluble gastric complex with PTU. The mandatory 1-hour spacing relates to intrathyroidal hormone synthesis rather than GI absorption.",
+        "Correct. PTU must first inhibit thyroid peroxidase (TPO) so the incoming high-dose iodide load cannot be organified into new thyroid hormone. SSKI then safely blocks proteolysis and colloid release (while PTU also blunts T₄-to-T₃ conversion).",
+        "Incorrect. PTU inhibits thyroid peroxidase inside the follicular lumen rather than upregulating basolateral sodium–iodide symporter (NIS) channels, which already transport iodide efficiently.",
+        "Incorrect. potassium iodide acts intrathyroidally to inhibit colloid proteolysis and hormone release. It does not bind peripheral β-adrenergic receptors or interfere with propranolol."
       ],
       "citations": [
         {
@@ -1262,7 +1262,7 @@
       "condition_name": "Thioamide-Before-Iodide Sequencing",
       "condition_overview": "Blocking TPO with PTU before administering high-dose iodide prevents iodide-fueled hormone synthesis while enabling rapid release blockade.",
       "case_id": "case-e15-thyroid-storm",
-      "scenario": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min after an upper respiratory infection. Exam shows a diffuse thyroid bruit; TSH is < 0.01 mIU/L and free T₄ is markedly elevated.",
+      "scenario": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min.\nLabs — Undetectable TSH (<0.01 mIU/L) and markedly elevated free T₄.",
       "lead_in": "The team initiates PTU and plans to add high-dose potassium iodide (SSKI) to rapidly halt colloid hormone release. Why must PTU be administered at least one hour before SSKI?",
       "about_images": [
         {
@@ -1328,7 +1328,7 @@
       "choice_rationales": [
         "Incorrect. Normocalcemia on uncorrected total calcium is misleading when serum albumin is low, so autonomous parathyroid hormone excess is not ruled out.",
         "Correct. Adjusting for hypoalbuminemia (albumin 2.5 g/dL adds ~1.2 mg/dL) reveals true hypercalcemia (~11.3 mg/dL) paired with elevated PTH.",
-        "Incorrect. Hypoalbuminemia lowers protein-bound calcium rather than causing true hypocalcemia or compensatory secondary hyperparathyroidism; corrected calcium is elevated.",
+        "Incorrect. Hypoalbuminemia lowers protein-bound calcium rather than causing true hypocalcemia or compensatory secondary hyperparathyroidism. Corrected calcium is elevated.",
         "Incorrect. Low albumin reduces rather than increases protein-bound calcium, masking true hypercalcemia rather than creating pseudohypercalcemia."
       ],
       "citations": [
@@ -1398,7 +1398,7 @@
       "choice_rationales": [
         "Correct. Calculating 24-hour urinary calcium / FeCa cleanly separates hypocalciuric FHH (< 0.01) from primary hyperparathyroidism (> 0.02).",
         "Incorrect. Serum 25(OH)D and alkaline phosphatase assess vitamin D status and bone turnover but cannot distinguish FHH from primary HPT.",
-        "Incorrect. Anatomical imaging localizes a parathyroid adenoma after biochemical diagnosis; it cannot exclude FHH.",
+        "Incorrect. Anatomical imaging localizes a parathyroid adenoma after biochemical diagnosis. It cannot exclude FHH.",
         "Incorrect. Oral glucose tolerance testing evaluates acromegaly or diabetes rather than parathyroid CaSR handling."
       ],
       "citations": [
@@ -1466,10 +1466,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Continuous PTH elevation (as in her prior parathyroid adenoma) is net catabolic on bone via sustained RANKL upregulation, whereas once-daily intermittent PTH(1–34) (teriparatide) shifts signaling toward osteoblast survival and new bone formation (E14/E19). Step 2. In severe postmenopausal osteoporosis with very low T-score and multiple fragility fractures, an osteoanabolic agent is preferred to rapidly rebuild trabecular bone mass. Step 3. Unlike antiresorptive drugs (bisphosphonates, raloxifene, calcitonin), teriparatide directly increases osteoblastic bone formation.",
       "choice_rationales": [
-        "Correct: once-daily teriparatide gives brief PTH1R activation that favors osteoblast formation, building new bone. An antiresorptive follows to keep the gain.",
-        "Incorrect: calcitonin acts on osteoclasts to slow resorption. It does not stimulate formation and is weak.",
-        "Incorrect: raloxifene slows resorption through estrogen receptor action and does not drive new formation.",
-        "Incorrect: zoledronic acid disables osteoclasts to reduce resorption. It preserves bone rather than stimulating osteoblasts."
+        "Correct. once-daily teriparatide gives brief PTH1R activation that favors osteoblast formation, building new bone. An antiresorptive follows to keep the gain.",
+        "Incorrect. calcitonin acts on osteoclasts to slow resorption. It does not stimulate formation and is weak.",
+        "Incorrect. raloxifene slows resorption through estrogen receptor action and does not drive new formation.",
+        "Incorrect. zoledronic acid disables osteoclasts to reduce resorption. It preserves bone rather than stimulating osteoblasts."
       ],
       "citations": [
         {
@@ -1563,10 +1563,10 @@
       "correct_index": 0,
       "explanation": "Step 1. The oral photo demonstrates patchy dark hyperpigmentation of the tongue and inner lip, reflecting markedly elevated POMC-derived ACTH and α-MSH. Step 2. Combined deficiency of aldosterone (hyponatremia, hyperkalemia), cortisol (hypoglycemia, loss of feedback driving extreme ACTH), and adrenal androgens (loss of axillary/pubic hair) establishes primary adrenal cortical destruction (Addison disease).",
       "choice_rationales": [
-        "Correct: Primary adrenal cortical destruction (Addison disease) lowers aldosterone, cortisol, and adrenal androgens together while removing negative feedback, producing extreme ACTH and POMC-driven mucosal hyperpigmentation.",
-        "Incorrect: Secondary (pituitary) adrenal insufficiency has low ACTH (no hyperpigmentation) and typically spares aldosterone because zona glomerulosa is driven mainly by angiotensin II and K⁺.",
-        "Incorrect: Classic 21-hydroxylase deficiency causes elevated rather than low adrenal androgens and presents with adrenal hyperplasia rather than pan-cortical loss of androgens.",
-        "Incorrect: Cushing syndrome reflects cortisol excess (hyperglycemia, hypertension, hypokalemia), the opposite of Patient A's cortisol deficiency."
+        "Correct. Primary adrenal cortical destruction (Addison disease) lowers aldosterone, cortisol, and adrenal androgens together while removing negative feedback, producing extreme ACTH and POMC-driven mucosal hyperpigmentation.",
+        "Incorrect. Secondary (pituitary) adrenal insufficiency has low ACTH (no hyperpigmentation) and typically spares aldosterone because zona glomerulosa is driven mainly by angiotensin II and K⁺.",
+        "Incorrect. Classic 21-hydroxylase deficiency causes elevated rather than low adrenal androgens and presents with adrenal hyperplasia rather than pan-cortical loss of androgens.",
+        "Incorrect. Cushing syndrome reflects cortisol excess (hyperglycemia, hypertension, hypokalemia), the opposite of Patient A's cortisol deficiency."
       ],
       "condition_name": "Addison Disease (Primary Adrenal Insufficiency)",
       "condition_overview": "Primary adrenal insufficiency (most commonly autoimmune or infectious destruction of the cortex) produces low aldosterone, cortisol, and adrenal androgens with markedly elevated ACTH and POMC-driven hyperpigmentation.",
@@ -1589,7 +1589,7 @@
         }
       ],
       "case_id": "case-e24-patient-a-addison",
-      "scenario": "A 43-year-old man (Patient A) presents with a 15-lb weight loss, extreme fatigue, loss of axillary and pubic hair, and progressive darkening of his skin without sun exposure.\nExam: Supine BP 90/60 mmHg, dropping to 70/35 mmHg on standing.\nLabs: Na⁺ 126 mEq/L, K⁺ 5.7 mEq/L, fasting glucose 50 mg/dL, low aldosterone, low cortisol, low adrenal androgens, and extremely high ACTH.",
+      "scenario": "A 43-year-old man (Patient A) presents with a 15-lb weight loss, extreme fatigue, loss of axillary and pubic hair, and progressive darkening of his skin without sun exposure.\nExam — Supine BP 90/60 mmHg, dropping to 70/35 mmHg on standing.\nLabs — Na⁺ 126 mEq/L, K⁺ 5.7 mEq/L, fasting glucose 50 mg/dL, low aldosterone, low cortisol, low adrenal androgens, and extremely high ACTH.",
       "lead_in": "Oral examination reveals the mucosal findings shown. Which diagnosis best explains his presentation?",
       "choice_images": [
         [
@@ -1639,12 +1639,12 @@
         "Excess renal potassium retention alone; high epinephrine and high norepinephrine"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Two independent hormonal deficits drive hypotension in primary adrenal insufficiency: low aldosterone impairs renal Na⁺ reabsorption (causing hypovolemia and hyponatremia), and low cortisol reduces vascular α1-adrenergic receptor upregulation and catecholamine responsiveness. Step 2. In addition, loss of high-concentration cortical cortisol reaching the medulla lowers PNMT induction, reducing epinephrine while norepinephrine stays relatively preserved.",
+      "explanation": "Step 1. Two independent hormonal deficits drive hypotension in primary adrenal insufficiency — low aldosterone impairs renal Na⁺ reabsorption (causing hypovolemia and hyponatremia), and low cortisol reduces vascular α1-adrenergic receptor upregulation and catecholamine responsiveness. Step 2. In addition, loss of high-concentration cortical cortisol reaching the medulla lowers PNMT induction, reducing epinephrine while norepinephrine stays relatively preserved.",
       "choice_rationales": [
-        "Correct: Both hypovolemia from aldosterone deficiency and impaired α1-mediated vasoconstriction from cortisol deficiency produce severe orthostatic hypotension, while absent cortisol reduces medullary PNMT and lowers epinephrine relative to norepinephrine.",
-        "Incorrect: Cortisol deficiency reduces rather than upregulates α1 receptors, and epinephrine falls rather than rises when cortisol is absent.",
-        "Incorrect: Hypotension involves both aldosterone loss and cortisol loss (not cortisol alone), and sympathetic nerves plus upstream medullary enzymes preserve norepinephrine.",
-        "Incorrect: Hyperkalemia itself is not the sole cause of orthostatic hypotension, and epinephrine decreases rather than increases in cortisol deficiency."
+        "Correct. Both hypovolemia from aldosterone deficiency and impaired α1-mediated vasoconstriction from cortisol deficiency produce severe orthostatic hypotension, while absent cortisol reduces medullary PNMT and lowers epinephrine relative to norepinephrine.",
+        "Incorrect. Cortisol deficiency reduces rather than upregulates α1 receptors, and epinephrine falls rather than rises when cortisol is absent.",
+        "Incorrect. Hypotension involves both aldosterone loss and cortisol loss (not cortisol alone), and sympathetic nerves plus upstream medullary enzymes preserve norepinephrine.",
+        "Incorrect. Hyperkalemia itself is not the sole cause of orthostatic hypotension, and epinephrine decreases rather than increases in cortisol deficiency."
       ],
       "condition_name": "Hemodynamic & Medullary Consequences of Addison Disease",
       "condition_overview": "Severe hypotension in Addison disease reflects both volume depletion (aldosterone loss) and impaired vascular α1-adrenergic responsiveness (cortisol loss). Absent cortical cortisol also lowers medullary PNMT, decreasing epinephrine while preserving norepinephrine.",
@@ -1663,7 +1663,7 @@
         }
       ],
       "case_id": "case-e24-patient-a-addison",
-      "scenario": "A 43-year-old man (Patient A) presents with a 15-lb weight loss, extreme fatigue, loss of axillary and pubic hair, and progressive darkening of his skin without sun exposure.\nExam: Supine BP 90/60 mmHg, dropping to 70/35 mmHg on standing.\nLabs: Na⁺ 126 mEq/L, K⁺ 5.7 mEq/L, fasting glucose 50 mg/dL, low aldosterone, low cortisol, low adrenal androgens, and extremely high ACTH.",
+      "scenario": "A 43-year-old man (Patient A) presents with a 15-lb weight loss, extreme fatigue, loss of axillary and pubic hair, and progressive darkening of his skin without sun exposure.\nExam — Supine BP 90/60 mmHg, dropping to 70/35 mmHg on standing.\nLabs — Na⁺ 126 mEq/L, K⁺ 5.7 mEq/L, fasting glucose 50 mg/dL, low aldosterone, low cortisol, low adrenal androgens, and extremely high ACTH.",
       "lead_in": "What dual mechanism explains his orthostatic hypotension, and how do his catecholamines shift?",
       "choice_images": [
         [
@@ -1703,10 +1703,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Primary adrenal cortical destruction abolishes both cortisol and aldosterone production, so lifelong therapy must replace both pathways. Step 2. Hydrocortisone (pharmaceutical cortisol) restores glucocorticoid receptor signaling (correcting hypoglycemia, vascular α1 responsiveness, and ACTH feedback), while fludrocortisone provides potent mineralocorticoid receptor activation in renal principal cells (restoring ENaC-mediated Na⁺ retention and K⁺ excretion).",
       "choice_rationales": [
-        "Correct: Hydrocortisone replaces physiologic glucocorticoid activity to restore glucose homeostasis and suppress excess ACTH, while fludrocortisone activates renal mineralocorticoid receptors to correct hyponatremia, hyperkalemia, and hypovolemia.",
-        "Incorrect: Dexamethasone is a potent glucocorticoid receptor agonist with negligible mineralocorticoid activity, so monotherapy would leave aldosterone deficiency, salt wasting, and hyperkalemia uncorrected.",
-        "Incorrect: Spironolactone is a mineralocorticoid receptor antagonist that blocks aldosterone action in the collecting duct, which would dangerously worsen Patient A's hyponatremia, hyperkalemia, and hypotension.",
-        "Incorrect: Fludrocortisone replaces mineralocorticoid activity, but blocking cortisol synthesis (rather than replacing glucocorticoids) would worsen Patient A's severe cortisol deficiency and hypoglycemia."
+        "Correct. Hydrocortisone replaces physiologic glucocorticoid activity to restore glucose homeostasis and suppress excess ACTH, while fludrocortisone activates renal mineralocorticoid receptors to correct hyponatremia, hyperkalemia, and hypovolemia.",
+        "Incorrect. Dexamethasone is a potent glucocorticoid receptor agonist with negligible mineralocorticoid activity, so monotherapy would leave aldosterone deficiency, salt wasting, and hyperkalemia uncorrected.",
+        "Incorrect. Spironolactone is a mineralocorticoid receptor antagonist that blocks aldosterone action in the collecting duct, which would dangerously worsen Patient A's hyponatremia, hyperkalemia, and hypotension.",
+        "Incorrect. Fludrocortisone replaces mineralocorticoid activity, but blocking cortisol synthesis (rather than replacing glucocorticoids) would worsen Patient A's severe cortisol deficiency and hypoglycemia."
       ],
       "condition_name": "Replacement Therapy in Primary Adrenal Insufficiency",
       "condition_overview": "Addison disease is managed with physiologic glucocorticoid replacement (hydrocortisone) plus mineralocorticoid replacement (fludrocortisone) to restore volume, electrolytes, glycemia, and hypothalamic–pituitary feedback.",
@@ -1721,7 +1721,7 @@
         }
       ],
       "case_id": "case-e24-patient-a-addison",
-      "scenario": "A 43-year-old man (Patient A) presents with a 15-lb weight loss, extreme fatigue, loss of axillary and pubic hair, and progressive darkening of his skin without sun exposure.\nExam: Supine BP 90/60 mmHg, dropping to 70/35 mmHg on standing.\nLabs: Na⁺ 126 mEq/L, K⁺ 5.7 mEq/L, fasting glucose 50 mg/dL, low aldosterone, low cortisol, low adrenal androgens, and extremely high ACTH.",
+      "scenario": "A 43-year-old man (Patient A) presents with a 15-lb weight loss, extreme fatigue, loss of axillary and pubic hair, and progressive darkening of his skin without sun exposure.\nExam — Supine BP 90/60 mmHg, dropping to 70/35 mmHg on standing.\nLabs — Na⁺ 126 mEq/L, K⁺ 5.7 mEq/L, fasting glucose 50 mg/dL, low aldosterone, low cortisol, low adrenal androgens, and extremely high ACTH.",
       "lead_in": "Which chronic replacement regimen addresses both deficient cortical axes?",
       "choice_images": [
         [
@@ -1779,10 +1779,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Central adiposity, thin limbs, purple striae, hypertension, hypokalemia, and fasting hyperglycemia with high cortisol establish Cushing syndrome. Step 2. Because plasma ACTH is high rather than suppressed (and adrenal androgens are also elevated), the cortisol excess is driven by ACTH—identifying ACTH-dependent Cushing syndrome (such as a pituitary corticotrope adenoma or ectopic ACTH source).",
       "choice_rationales": [
-        "Correct: High cortisol alongside high ACTH proves ACTH-dependent Cushing syndrome, where excess ACTH stimulates both zona fasciculata (cortisol) and zona reticularis (androgens).",
-        "Incorrect: A primary cortisol-secreting adrenal adenoma exerts negative feedback on the pituitary and therefore suppresses plasma ACTH to low levels.",
-        "Incorrect: Exogenous glucocorticoid therapy suppresses hypothalamic CRH and pituitary ACTH, causing low ACTH and atrophy of the zona fasciculata and reticularis.",
-        "Incorrect: Primary hyperaldosteronism (Conn syndrome) presents with elevated aldosterone and suppressed renin, whereas Patient C has normal aldosterone and markedly elevated cortisol and ACTH."
+        "Correct. High cortisol alongside high ACTH proves ACTH-dependent Cushing syndrome, where excess ACTH stimulates both zona fasciculata (cortisol) and zona reticularis (androgens).",
+        "Incorrect. A primary cortisol-secreting adrenal adenoma exerts negative feedback on the pituitary and therefore suppresses plasma ACTH to low levels.",
+        "Incorrect. Exogenous glucocorticoid therapy suppresses hypothalamic CRH and pituitary ACTH, causing low ACTH and atrophy of the zona fasciculata and reticularis.",
+        "Incorrect. Primary hyperaldosteronism (Conn syndrome) presents with elevated aldosterone and suppressed renin, whereas Patient C has normal aldosterone and markedly elevated cortisol and ACTH."
       ],
       "condition_name": "ACTH-Dependent vs. ACTH-Independent Cushing Syndrome",
       "condition_overview": "Pairing cortisol with ACTH separates ACTH-dependent Cushing syndrome (high ACTH from pituitary Cushing disease or ectopic ACTH) from ACTH-independent causes (primary adrenal tumor or exogenous steroids, where ACTH is suppressed).",
@@ -1801,7 +1801,7 @@
         }
       ],
       "case_id": "case-e24-patient-c-cushing",
-      "scenario": "A 45-year-old man (Patient C) presents with 30 lb of weight gain over 2 years concentrated in his face and torso, thin arms and legs, progressive proximal weakness, and wide purple abdominal striae.\nExam: BP 165/105 mmHg.\nLabs: Na⁺ 140 mEq/L, K⁺ 3.0 mEq/L, fasting glucose 155 mg/dL, normal aldosterone, high cortisol, high adrenal androgens, and high ACTH.",
+      "scenario": "A 45-year-old man (Patient C) presents with 30 lb of weight gain over 2 years concentrated in his face and torso, thin arms and legs, progressive proximal weakness, and wide purple abdominal striae.\nExam — BP 165/105 mmHg.\nLabs — Na⁺ 140 mEq/L, K⁺ 3.0 mEq/L, fasting glucose 155 mg/dL, normal aldosterone, high cortisol, high adrenal androgens, and high ACTH.",
       "lead_in": "Which etiologic classification is established by his cortisol and ACTH pairing?",
       "choice_images": [
         [
@@ -1851,12 +1851,12 @@
         "Normal aldosterone acquires tenfold higher affinity for the mineralocorticoid receptor during hyperglycemia"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Aldosterone remains near normal in ACTH-dependent Cushing syndrome because zona glomerulosa is regulated primarily by angiotensin II and K⁺ rather than ACTH. Step 2. However, cortisol binds the renal mineralocorticoid receptor with the same affinity as aldosterone; at very high cortisol concentrations, renal 11β-HSD2 is overwhelmed, allowing cortisol to stimulate collecting duct Na⁺ retention and K⁺ excretion (hypokalemia), while cortisol's upregulation of vascular α1 receptors further elevates blood pressure.",
+      "explanation": "Step 1. Aldosterone remains near normal in ACTH-dependent Cushing syndrome because zona glomerulosa is regulated primarily by angiotensin II and K⁺ rather than ACTH. Step 2. However, cortisol binds the renal mineralocorticoid receptor with the same affinity as aldosterone. At very high cortisol concentrations, renal 11β-HSD2 is overwhelmed, allowing cortisol to stimulate collecting duct Na⁺ retention and K⁺ excretion (hypokalemia), while cortisol's upregulation of vascular α1 receptors further elevates blood pressure.",
       "choice_rationales": [
-        "Correct: High cortisol saturates renal 11β-HSD2 and directly activates mineralocorticoid receptors (driving hypokalemia and volume expansion), compounded by cortisol-mediated α1-receptor upregulation.",
-        "Incorrect: ACTH acts on adrenal cortical MC2R receptors rather than directly opening renal collecting duct ENaC channels.",
-        "Incorrect: Adrenal androgens do not block renal Na⁺/K⁺-ATPase to produce hypokalemic hypertension.",
-        "Incorrect: Hyperglycemia does not increase aldosterone's binding affinity for the mineralocorticoid receptor."
+        "Correct. High cortisol saturates renal 11β-HSD2 and directly activates mineralocorticoid receptors (driving hypokalemia and volume expansion), compounded by cortisol-mediated α1-receptor upregulation.",
+        "Incorrect. ACTH acts on adrenal cortical MC2R receptors rather than directly opening renal collecting duct ENaC channels.",
+        "Incorrect. Adrenal androgens do not block renal Na⁺/K⁺-ATPase to produce hypokalemic hypertension.",
+        "Incorrect. Hyperglycemia does not increase aldosterone's binding affinity for the mineralocorticoid receptor."
       ],
       "condition_name": "Cortisol-Mediated Mineralocorticoid Excess in Cushing Syndrome",
       "condition_overview": "In Cushing syndrome, high cortisol overwhelms renal 11β-HSD2 and activates mineralocorticoid receptors (causing hypokalemia and Na⁺ retention) while upregulating vascular α1 receptors, producing hypertension and hypokalemia despite normal aldosterone.",
@@ -1875,7 +1875,7 @@
         }
       ],
       "case_id": "case-e24-patient-c-cushing",
-      "scenario": "A 45-year-old man (Patient C) presents with 30 lb of weight gain over 2 years concentrated in his face and torso, thin arms and legs, progressive proximal weakness, and wide purple abdominal striae.\nExam: BP 165/105 mmHg.\nLabs: Na⁺ 140 mEq/L, K⁺ 3.0 mEq/L, fasting glucose 155 mg/dL, normal aldosterone, high cortisol, high adrenal androgens, and high ACTH.",
+      "scenario": "A 45-year-old man (Patient C) presents with 30 lb of weight gain over 2 years concentrated in his face and torso, thin arms and legs, progressive proximal weakness, and wide purple abdominal striae.\nExam — BP 165/105 mmHg.\nLabs — Na⁺ 140 mEq/L, K⁺ 3.0 mEq/L, fasting glucose 155 mg/dL, normal aldosterone, high cortisol, high adrenal androgens, and high ACTH.",
       "lead_in": "Why do hypertension and hypokalemia occur despite a normal serum aldosterone?",
       "choice_images": [
         [
@@ -1915,10 +1915,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Cortisol stimulates skeletal muscle protein breakdown (proteolysis), causing proximal muscle wasting and thin arms and legs while releasing amino acids into the circulation. Step 2. Those amino acids fuel cortisol-stimulated hepatic gluconeogenesis, and concurrent cortisol inhibition of peripheral GLUT4 glucose uptake creates insulin resistance and fasting hyperglycemia.",
       "choice_rationales": [
-        "Correct: Cortisol breaks down skeletal muscle protein (weakness and thin limbs) to supply amino acids for hepatic gluconeogenesis while inhibiting GLUT4 translocation (insulin resistance and hyperglycemia).",
-        "Incorrect: Cortisol has a permissive effect on glucagon, causes muscle wasting rather than hypertrophy, and decreases rather than increases GLUT4-mediated glucose uptake.",
-        "Incorrect: Cortisol increases circulating glucose via gluconeogenesis and insulin resistance (initially with compensatory hyperinsulinemia) rather than direct β-cell destruction.",
-        "Incorrect: Cortisol stimulates lipolysis and muscle catabolism rather than suppressing lipolysis or enhancing muscle protein synthesis."
+        "Correct. Cortisol breaks down skeletal muscle protein (weakness and thin limbs) to supply amino acids for hepatic gluconeogenesis while inhibiting GLUT4 translocation (insulin resistance and hyperglycemia).",
+        "Incorrect. Cortisol has a permissive effect on glucagon, causes muscle wasting rather than hypertrophy, and decreases rather than increases GLUT4-mediated glucose uptake.",
+        "Incorrect. Cortisol increases circulating glucose via gluconeogenesis and insulin resistance (initially with compensatory hyperinsulinemia) rather than direct β-cell destruction.",
+        "Incorrect. Cortisol stimulates lipolysis and muscle catabolism rather than suppressing lipolysis or enhancing muscle protein synthesis."
       ],
       "condition_name": "Metabolic & Catabolic Manifestations of Cushing Syndrome",
       "condition_overview": "Chronic cortisol excess promotes skeletal muscle proteolysis (thin limbs, proximal weakness), hepatic gluconeogenesis, and GLUT4 inhibition (insulin resistance, fasting hyperglycemia), paired with central fat redistribution.",
@@ -1937,7 +1937,7 @@
         }
       ],
       "case_id": "case-e24-patient-c-cushing",
-      "scenario": "A 45-year-old man (Patient C) presents with 30 lb of weight gain over 2 years concentrated in his face and torso, thin arms and legs, progressive proximal weakness, and wide purple abdominal striae.\nExam: BP 165/105 mmHg.\nLabs: Na⁺ 140 mEq/L, K⁺ 3.0 mEq/L, fasting glucose 155 mg/dL, normal aldosterone, high cortisol, high adrenal androgens, and high ACTH.",
+      "scenario": "A 45-year-old man (Patient C) presents with 30 lb of weight gain over 2 years concentrated in his face and torso, thin arms and legs, progressive proximal weakness, and wide purple abdominal striae.\nExam — BP 165/105 mmHg.\nLabs — Na⁺ 140 mEq/L, K⁺ 3.0 mEq/L, fasting glucose 155 mg/dL, normal aldosterone, high cortisol, high adrenal androgens, and high ACTH.",
       "lead_in": "Which metabolic actions connect his fasting hyperglycemia to his proximal muscle weakness?",
       "choice_images": [
         [
@@ -1983,10 +1983,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Using the standard albumin correction formula, Corrected Ca²⁺ = measured Ca + 0.8 × (4.0 − albumin). Step 2. For Case 2C, 7.2 + 0.8 × (4.0 − 1.8) = 8.96 mg/dL (normal), corroborated by her completely normal serum phosphate (3.2) and normal PTH (32)—confirming pseudohypocalcemia from malnutrition/hypoalbuminemia.",
       "choice_rationales": [
-        "Correct: Case 2C's albumin-corrected calcium is ~9.0 mg/dL (normal) with normal phosphate and PTH, confirming pseudohypocalcemia rather than true hypocalcemia.",
-        "Incorrect: Even after correcting Case 2B's albumin (6.0 + 0.8 × 1.5 = 7.2 mg/dL), she remains genuinely hypocalcemic with secondary hyperparathyroidism (PTH 77) and hypophosphatemia.",
-        "Incorrect: Case 2A has normal albumin (4.0 g/dL) and severe true hypocalcemia (5.5 mg/dL) with undetectable PTH after thyroidectomy.",
-        "Incorrect: Case 2D has true severe hypocalcemia (corrected ~5.9 mg/dL) with hyperphosphatemia and massive secondary hyperparathyroidism from end-stage kidney disease."
+        "Correct. Case 2C's albumin-corrected calcium is ~9.0 mg/dL (normal) with normal phosphate and PTH, confirming pseudohypocalcemia rather than true hypocalcemia.",
+        "Incorrect. Even after correcting Case 2B's albumin (6.0 + 0.8 × 1.5 = 7.2 mg/dL), she remains genuinely hypocalcemic with secondary hyperparathyroidism (PTH 77) and hypophosphatemia.",
+        "Incorrect. Case 2A has normal albumin (4.0 g/dL) and severe true hypocalcemia (5.5 mg/dL) with undetectable PTH after thyroidectomy.",
+        "Incorrect. Case 2D has true severe hypocalcemia (corrected ~5.9 mg/dL) with hyperphosphatemia and massive secondary hyperparathyroidism from end-stage kidney disease."
       ],
       "condition_name": "Pseudohypocalcemia from Hypoalbuminemia (Case 2C)",
       "condition_overview": "Albumin-corrected Ca²⁺ = measured Ca + 0.8 × (4.0 − albumin). Normal corrected calcium with normal PO₄³⁻ and PTH distinguishes pseudohypocalcemia from true hypocalcemia.",
@@ -2101,12 +2101,12 @@
         "Hypoalbuminemia lowers serum phosphate in Case 2B while normal albumin raises phosphate in Case 2D"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. In Case 2B, malabsorption of fat-soluble vitamin D reduces gut Ca²⁺ and PO₄³⁻ uptake and triggers secondary hyperparathyroidism (PTH 77); because her kidneys function normally, elevated PTH drives proximal tubular phosphaturia, lowering PO₄³⁻ to 2.0 mg/dL. Step 2. In Case 2D (ESRD), impaired GFR prevents renal phosphate excretion (raising PO₄³⁻ to 5.6 mg/dL) and eliminates renal 1α-hydroxylase activation of vitamin D, driving severe secondary hyperparathyroidism (PTH 483).",
+      "explanation": "Step 1. In Case 2B, malabsorption of fat-soluble vitamin D reduces gut Ca²⁺ and PO₄³⁻ uptake and triggers secondary hyperparathyroidism (PTH 77). Because her kidneys function normally, elevated PTH drives proximal tubular phosphaturia, lowering PO₄³⁻ to 2.0 mg/dL. Step 2. In Case 2D (ESRD), impaired GFR prevents renal phosphate excretion (raising PO₄³⁻ to 5.6 mg/dL) and eliminates renal 1α-hydroxylase activation of vitamin D, driving severe secondary hyperparathyroidism (PTH 483).",
       "choice_rationales": [
-        "Correct: Working kidneys in vitamin D deficiency/celiac disease (Case 2B) respond to elevated PTH with phosphaturia (low PO₄³⁻), whereas failing kidneys in ESRD (Case 2D) cannot excrete phosphate (high PO₄³⁻).",
-        "Incorrect: Celiac disease impairs intestinal fat/vitamin D absorption rather than directly damaging renal tubules, and ESRD reduces calcitriol-driven gut absorption rather than enhancing it.",
-        "Incorrect: PTH promotes renal phosphate excretion (inhibiting proximal Na⁺–PO₄³⁻ cotransport) rather than inhibiting phosphate excretion.",
-        "Incorrect: Serum albumin binds calcium rather than dictating the opposite phosphate directions between vitamin D deficiency and ESRD."
+        "Correct. Working kidneys in vitamin D deficiency/celiac disease (Case 2B) respond to elevated PTH with phosphaturia (low PO₄³⁻), whereas failing kidneys in ESRD (Case 2D) cannot excrete phosphate (high PO₄³⁻).",
+        "Incorrect. Celiac disease impairs intestinal fat/vitamin D absorption rather than directly damaging renal tubules, and ESRD reduces calcitriol-driven gut absorption rather than enhancing it.",
+        "Incorrect. PTH promotes renal phosphate excretion (inhibiting proximal Na⁺–PO₄³⁻ cotransport) rather than inhibiting phosphate excretion.",
+        "Incorrect. Serum albumin binds calcium rather than dictating the opposite phosphate directions between vitamin D deficiency and ESRD."
       ],
       "condition_name": "Phosphate Divergence in Secondary Hyperparathyroidism (Cases 2B vs. 2D)",
       "condition_overview": "Vitamin D deficiency with intact kidneys yields low Ca²⁺, low PO₄³⁻, and high PTH (phosphaturia); CKD/ESRD yields low Ca²⁺, high PO₄³⁻, and very high PTH (impaired renal excretion and 1α-hydroxylation).",
@@ -2221,12 +2221,12 @@
         "Calcitriol stimulates residual parathyroid glands to resume autonomous PTH synthesis"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Case 2A has severe hypocalcemia (5.5 mg/dL), hyperphosphatemia (5.6 mg/dL), and undetectable PTH (<1 pg/mL) following total thyroidectomy—classic post-surgical hypoparathyroidism. Step 2. Because PTH is a primary stimulator of renal 1α-hydroxylase (and hyperphosphatemia further suppresses 1α-hydroxylase), endogenous calcitriol synthesis fails; supplying calcitriol plus oral calcium restores intestinal Ca²⁺ absorption.",
+      "explanation": "Step 1. Case 2A has severe hypocalcemia (5.5 mg/dL), hyperphosphatemia (5.6 mg/dL), and undetectable PTH (<1 pg/mL) following total thyroidectomy—classic post-surgical hypoparathyroidism. Step 2. Because PTH is a primary stimulator of renal 1α-hydroxylase (and hyperphosphatemia further suppresses 1α-hydroxylase), endogenous calcitriol synthesis fails. Supplying calcitriol plus oral calcium restores intestinal Ca²⁺ absorption.",
       "choice_rationales": [
-        "Correct: Without PTH to stimulate renal 1α-hydroxylase (compounded by high PO₄³⁻), 25(OH)D cannot be efficiently converted to active 1,25(OH)₂D, so calcitriol is paired with calcium.",
-        "Incorrect: Total thyroidectomy removes or devascularizes the parathyroid glands rather than affecting hepatic 25-hydroxylase.",
-        "Incorrect: Hyperphosphatemia reflects lost PTH-mediated phosphaturia rather than gastric destruction of oral calcium.",
-        "Incorrect: Calcitriol suppresses rather than stimulates PTH synthesis and acts by driving intestinal Ca²⁺ absorption."
+        "Correct. Without PTH to stimulate renal 1α-hydroxylase (compounded by high PO₄³⁻), 25(OH)D cannot be efficiently converted to active 1,25(OH)₂D, so calcitriol is paired with calcium.",
+        "Incorrect. Total thyroidectomy removes or devascularizes the parathyroid glands rather than affecting hepatic 25-hydroxylase.",
+        "Incorrect. Hyperphosphatemia reflects lost PTH-mediated phosphaturia rather than gastric destruction of oral calcium.",
+        "Incorrect. Calcitriol suppresses rather than stimulates PTH synthesis and acts by driving intestinal Ca²⁺ absorption."
       ],
       "condition_name": "Post-Surgical Hypoparathyroidism Management (Case 2A)",
       "condition_overview": "Post-thyroidectomy hypoparathyroidism (low Ca²⁺, high PO₄³⁻, low PTH) is managed with oral calcium plus calcitriol to bypass impaired PTH-dependent renal 1α-hydroxylation.",
@@ -2349,10 +2349,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Case 2E displays the classic Albright hereditary osteodystrophy (AHO) phenotype—short stature, round face, learning disabilities, and a dimple over the 4th knuckle (shortened 4th metacarpal)—identifying pseudohypoparathyroidism. Step 2. Because renal proximal tubules resist PTH signaling, neither phosphaturia nor 1α-hydroxylation occurs, yielding the exact same low Ca²⁺, high PO₄³⁻, and very high PTH pattern seen in ESRD (Case 2D).",
       "choice_rationales": [
-        "Correct: pseudohypoparathyroidism (PTH receptor Gsα resistance with Albright hereditary osteodystrophy) blocks renal PTH-mediated Ca²⁺ reabsorption, phosphate excretion, and 1α-hydroxylase activation, reproducing ESRD labs (↓ Ca²⁺, ↑ PO₄³⁻, ↑↑ PTH) despite normal GFR.",
-        "Incorrect: parathyroid carcinoma autonomously secretes massive amounts of biologically active PTH, producing severe hypercalcemia and hypophosphatemia rather than hypocalcemia and hyperphosphatemia.",
-        "Incorrect: autoimmune or surgical destruction of all four parathyroid glands eliminates PTH synthesis, yielding undetectable or very low PTH (as in Case 2A) rather than a markedly elevated PTH of 483 pg/mL.",
-        "Incorrect: activating mutations of the calcium-sensing receptor (CaSR) shift the parathyroid set point downward so normal or low Ca²⁺ suppresses PTH (autosomal dominant hypocalcemia) rather than raising PTH to 483 pg/mL."
+        "Correct. pseudohypoparathyroidism (PTH receptor Gsα resistance with Albright hereditary osteodystrophy) blocks renal PTH-mediated Ca²⁺ reabsorption, phosphate excretion, and 1α-hydroxylase activation, reproducing ESRD labs (↓ Ca²⁺, ↑ PO₄³⁻, ↑↑ PTH) despite normal GFR.",
+        "Incorrect. parathyroid carcinoma autonomously secretes massive amounts of biologically active PTH, producing severe hypercalcemia and hypophosphatemia rather than hypocalcemia and hyperphosphatemia.",
+        "Incorrect. autoimmune or surgical destruction of all four parathyroid glands eliminates PTH synthesis, yielding undetectable or very low PTH (as in Case 2A) rather than a markedly elevated PTH of 483 pg/mL.",
+        "Incorrect. activating mutations of the calcium-sensing receptor (CaSR) shift the parathyroid set point downward so normal or low Ca²⁺ suppresses PTH (autosomal dominant hypocalcemia) rather than raising PTH to 483 pg/mL."
       ],
       "condition_name": "ESRD (Case 2D) vs. Pseudohypoparathyroidism (Case 2E)",
       "condition_overview": "Both ESRD and pseudohypoparathyroidism produce low Ca²⁺, high PO₄³⁻, and markedly high PTH; clinical history (renal failure vs. AHO skeletal phenotype with 4th-metacarpal dimple) distinguishes them.",
@@ -2481,10 +2481,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Weight gain, hypertension, and irregular menses overlap widely with simple obesity and PCOS. Step 2. Discriminating high-specificity clues for Cushing syndrome include wide (>1 cm) reddish-purple striae, facial plethora, proximal myopathy, spontaneous bruising, and premature osteoporosis or hypertension.",
       "choice_rationales": [
-        "Correct: Wide (>1 cm) violaceous striae, facial plethora, proximal muscle weakness, and spontaneous bruising have high specificity for Cushing syndrome.",
-        "Incorrect: Narrow silvery striae and isolated weight gain are common in simple obesity rather than specific for hypercortisolism.",
-        "Incorrect: Palmar crease and mucosal hyperpigmentation with orthostatic hypotension point to primary adrenal insufficiency (Addison disease).",
-        "Incorrect: Acanthosis nigricans and skin tags reflect insulin resistance rather than specific glucocorticoid-catabolic Cushing signs."
+        "Correct. Wide (>1 cm) violaceous striae, facial plethora, proximal muscle weakness, and spontaneous bruising have high specificity for Cushing syndrome.",
+        "Incorrect. Narrow silvery striae and isolated weight gain are common in simple obesity rather than specific for hypercortisolism.",
+        "Incorrect. Palmar crease and mucosal hyperpigmentation with orthostatic hypotension point to primary adrenal insufficiency (Addison disease).",
+        "Incorrect. Acanthosis nigricans and skin tags reflect insulin resistance rather than specific glucocorticoid-catabolic Cushing signs."
       ],
       "condition_name": "Discriminating Clinical Clues for Cushing Syndrome",
       "condition_overview": "Specific Cushing clues: reddish-purple striae >1 cm, facial plethora, proximal weakness, easy bruising, and unusually early hypertension or osteoporosis.",
@@ -2499,7 +2499,7 @@
         }
       ],
       "case_id": "case-e30-cushing-incidentaloma",
-      "scenario": "A 29-year-old woman presents with a 25-lb weight gain over 1 year despite diet and daily walking, worsening depression, and irregular menstrual cycles. She takes no prescription oral glucocorticoids. During subsequent evaluation, an abdominal CT also identifies an incidental 2.8-cm adrenal mass.",
+      "scenario": "A 29-year-old woman presents with a 25-lb weight gain over 1 year despite diet and daily walking, worsening depression, and irregular menstrual cycles. She takes no prescription or over-the-counter medications.\nExam — BP 148/92 mmHg, facial plethora, wide (>1 cm) purple abdominal striae, and proximal thigh weakness.",
       "lead_in": "Which exam findings most specifically distinguish Cushing syndrome from simple obesity?",
       "choice_images": [
         [
@@ -2543,12 +2543,12 @@
         "Perform a cosyntropin stimulation test and measure morning aldosterone-to-renin ratio"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Exogenous glucocorticoids are the most common cause of Cushing syndrome and must always be excluded first. Step 2. Endogenous hypercortisolism is established biochemically via 24-hr urine free cortisol, late-night salivary cortisol, or 1-mg overnight dexamethasone suppression; only after biochemical confirmation does plasma ACTH split ACTH-dependent from ACTH-independent disease to guide imaging.",
+      "explanation": "Step 1. Exogenous glucocorticoids are the most common cause of Cushing syndrome and must always be excluded first. Step 2. Endogenous hypercortisolism is established biochemically via 24-hr urine free cortisol, late-night salivary cortisol, or 1-mg overnight dexamethasone suppression. Only after biochemical confirmation does plasma ACTH split ACTH-dependent from ACTH-independent disease to guide imaging.",
       "choice_rationales": [
-        "Correct: Biochemical confirmation (24-hr UFC, late-night salivary cortisol, or 1-mg DST) must precede ACTH measurement and targeted pituitary or adrenal imaging.",
-        "Incorrect: Random afternoon cortisol fluctuates widely and cannot establish Cushing syndrome or justify adrenalectomy.",
-        "Incorrect: Imaging before biochemical confirmation risks misattributing incidental pituitary or adrenal adenomas.",
-        "Incorrect: Cosyntropin testing evaluates adrenal insufficiency, and ARR screens for primary hyperaldosteronism."
+        "Correct. Biochemical confirmation (24-hr UFC, late-night salivary cortisol, or 1-mg DST) must precede ACTH measurement and targeted pituitary or adrenal imaging.",
+        "Incorrect. Random afternoon cortisol fluctuates widely and cannot establish Cushing syndrome or justify adrenalectomy.",
+        "Incorrect. Imaging before biochemical confirmation risks misattributing incidental pituitary or adrenal adenomas.",
+        "Incorrect. Cosyntropin testing evaluates adrenal insufficiency, and ARR screens for primary hyperaldosteronism."
       ],
       "condition_name": "Biochemical-First Cushing Screening Sequence",
       "condition_overview": "Exclude exogenous steroids → confirm endogenous hypercortisolism (24-hr UFC, late-night salivary cortisol, or 1-mg DST) → measure ACTH to direct localization.",
@@ -2563,7 +2563,7 @@
         }
       ],
       "case_id": "case-e30-cushing-incidentaloma",
-      "scenario": "A 29-year-old woman presents with a 25-lb weight gain over 1 year despite diet and daily walking, worsening depression, and irregular menstrual cycles. She takes no prescription oral glucocorticoids. During subsequent evaluation, an abdominal CT also identifies an incidental 2.8-cm adrenal mass.",
+      "scenario": "A 29-year-old woman presents with a 25-lb weight gain over 1 year despite diet and daily walking, worsening depression, and irregular menstrual cycles. She takes no prescription or over-the-counter medications.\nExam — BP 148/92 mmHg, facial plethora, wide (>1 cm) purple abdominal striae, and proximal thigh weakness.",
       "lead_in": "Which initial diagnostic sequence confirms endogenous hypercortisolism?",
       "choice_images": [
         [
@@ -2615,10 +2615,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Adrenal incidentalomas require imaging assessment (benign lipid-rich vs suspicious) and hormonal evaluation (cortisol, pheochromocytoma, and aldosterone if hypertensive/hypokalemic). Step 2. Biopsy is rarely indicated for primary adrenal tumors, and whenever biopsy is contemplated (such as suspected metastasis), **pheochromocytoma must be excluded first** because needle puncture can trigger a life-threatening catecholamine hypertensive crisis.",
       "choice_rationales": [
-        "Correct: Excluding pheochromocytoma biochemically is mandatory before any adrenal biopsy to prevent a catastrophic catecholamine surge.",
-        "Incorrect: 21-hydroxylase deficiency causes bilateral hyperplasia rather than triggering biopsy-induced catecholamine crisis.",
-        "Incorrect: Primary hyperaldosteronism does not cause fatal catecholamine crisis upon biopsy.",
-        "Incorrect: High-dose dexamethasone tests Cushing syndrome, not adrenal insufficiency or pheochromocytoma."
+        "Correct. Excluding pheochromocytoma biochemically is mandatory before any adrenal biopsy to prevent a catastrophic catecholamine surge.",
+        "Incorrect. 21-hydroxylase deficiency causes bilateral hyperplasia rather than triggering biopsy-induced catecholamine crisis.",
+        "Incorrect. Primary hyperaldosteronism does not cause fatal catecholamine crisis upon biopsy.",
+        "Incorrect. High-dose dexamethasone tests Cushing syndrome, not adrenal insufficiency or pheochromocytoma."
       ],
       "condition_name": "Mandatory Pheochromocytoma Exclusion Before Adrenal Biopsy",
       "condition_overview": "Evaluate adrenal incidentalomas for imaging features and hormonal function; always exclude pheochromocytoma biochemically before any contemplated biopsy.",
@@ -2633,7 +2633,7 @@
         }
       ],
       "case_id": "case-e30-cushing-incidentaloma",
-      "scenario": "A 29-year-old woman presents with a 25-lb weight gain over 1 year despite diet and daily walking, worsening depression, and irregular menstrual cycles. She takes no prescription oral glucocorticoids. During subsequent evaluation, an abdominal CT also identifies an incidental 2.8-cm adrenal mass.",
+      "scenario": "A 29-year-old woman presents with a 25-lb weight gain over 1 year despite diet and daily walking, worsening depression, and irregular menstrual cycles. She takes no prescription or over-the-counter medications.\nExam — BP 148/92 mmHg, facial plethora, wide (>1 cm) purple abdominal striae, and proximal thigh weakness.",
       "lead_in": "Which diagnosis must be excluded before any contemplated adrenal biopsy?",
       "choice_images": [
         [
@@ -2691,10 +2691,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Undertreated 21-hydroxylase deficiency lacks cortisol negative feedback, causing sustained high pituitary ACTH secretion. Step 2. Chronically elevated ACTH drives hypertrophy of ectopic adrenal cortical rest cells within the testes, forming benign bilateral **testicular adrenal rest tumors (TARTs)** that can obstruct seminiferous tubules and impair fertility if untreated.",
       "choice_rationales": [
-        "Correct: chronically elevated pituitary ACTH from undertreated 21-hydroxylase deficiency stimulates ectopic adrenal cortical rest cells within the rete testis, producing benign bilateral testicular adrenal rest tumors (TARTs) that can impair fertility.",
-        "Incorrect: bilateral painless testicular masses in poorly controlled male CAH are benign ACTH-responsive adrenal rest tumors rather than retrograde venous metastases from adrenocortical carcinoma.",
-        "Incorrect: 21-hydroxylase deficiency is an autosomal recessive congenital enzyme block in steroidogenesis (CYP21A2) rather than an autoimmune inflammatory orchitis.",
-        "Incorrect: exogenous fludrocortisone is a synthetic oral mineralocorticoid that replaces deficient aldosterone in salt-wasting CAH; it does not accumulate or deposit inside seminiferous tubules."
+        "Correct. chronically elevated pituitary ACTH from undertreated 21-hydroxylase deficiency stimulates ectopic adrenal cortical rest cells within the rete testis, producing benign bilateral testicular adrenal rest tumors (TARTs) that can impair fertility.",
+        "Incorrect. bilateral painless testicular masses in poorly controlled male CAH are benign ACTH-responsive adrenal rest tumors rather than retrograde venous metastases from adrenocortical carcinoma.",
+        "Incorrect. 21-hydroxylase deficiency is an autosomal recessive congenital enzyme block in steroidogenesis (CYP21A2) rather than an autoimmune inflammatory orchitis.",
+        "Incorrect. exogenous fludrocortisone is a synthetic oral mineralocorticoid that replaces deficient aldosterone in salt-wasting CAH. It does not accumulate or deposit inside seminiferous tubules."
       ],
       "condition_name": "Testicular Adrenal Rest Tumors (TARTs) in Undertreated CAH",
       "condition_overview": "Undertreated men with 21-hydroxylase deficiency develop high ACTH that stimulates intratesticular adrenal rest cells, forming benign bilateral TARTs that can threaten fertility.",
@@ -2767,10 +2767,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Because TARTs are ACTH-dependent benign adrenal rest tissue (not malignant germ-cell tumors), restoring physiologic/optimized glucocorticoid therapy re-establishes negative feedback on the pituitary. Step 2. Lowering ACTH shrinks TARTs, reduces 17-hydroxyprogesterone, and stops shunting into excess adrenal androgens.",
       "choice_rationales": [
-        "Correct: Optimizing glucocorticoid replacement suppresses pituitary ACTH via negative feedback, shrinking ACTH-driven TARTs and lowering 17-OHP.",
-        "Incorrect: TARTs are benign ACTH-responsive lesions; radical orchiectomy is unnecessary and permanently sacrifices fertility.",
-        "Incorrect: Metyrapone inhibits 11β-hydroxylase and would lower cortisol even further, driving ACTH and TART growth higher.",
-        "Incorrect: Spironolactone blocks mineralocorticoid/androgen receptors without replacing cortisol or suppressing ACTH."
+        "Correct. Optimizing glucocorticoid replacement suppresses pituitary ACTH via negative feedback, shrinking ACTH-driven TARTs and lowering 17-OHP.",
+        "Incorrect. TARTs are benign ACTH-responsive lesions. Radical orchiectomy is unnecessary and permanently sacrifices fertility.",
+        "Incorrect. Metyrapone inhibits 11β-hydroxylase and would lower cortisol even further, driving ACTH and TART growth higher.",
+        "Incorrect. Spironolactone blocks mineralocorticoid/androgen receptors without replacing cortisol or suppressing ACTH."
       ],
       "condition_name": "Glucocorticoid Suppression of ACTH & TARTs in CAH",
       "condition_overview": "Optimizing glucocorticoid replacement restores negative feedback, suppresses ACTH, shrinks benign TARTs, and lowers 17-OHP and excess adrenal androgens.",
@@ -2833,10 +2833,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Primary adrenal cortical destruction removes both cortisol and aldosterone, causing high ACTH/α-MSH (hyperpigmentation), hyperkalemia, and salt wasting. Step 2. Central (secondary/tertiary) insufficiency has low ACTH (no hyperpigmentation) and typically preserves zona glomerulosa aldosterone secretion via RAAS/K⁺ (no hyperkalemia).",
       "choice_rationales": [
-        "Correct: Primary AI features high ACTH, hyperkalemia (aldosterone loss), and hyperpigmentation, whereas central AI features low ACTH, preserved aldosterone (normal K⁺), and no hyperpigmentation.",
-        "Incorrect: This reverses the ACTH, potassium, and pigmentation findings of primary versus central adrenal insufficiency.",
-        "Incorrect: Central adrenal insufficiency usually preserves aldosterone because zona glomerulosa is driven mainly by angiotensin II and K⁺.",
-        "Incorrect: Primary adrenal insufficiency elevates ACTH markedly due to lost cortisol negative feedback."
+        "Correct. Primary AI features high ACTH, hyperkalemia (aldosterone loss), and hyperpigmentation, whereas central AI features low ACTH, preserved aldosterone (normal K⁺), and no hyperpigmentation.",
+        "Incorrect. This reverses the ACTH, potassium, and pigmentation findings of primary versus central adrenal insufficiency.",
+        "Incorrect. Central adrenal insufficiency usually preserves aldosterone because zona glomerulosa is driven mainly by angiotensin II and K⁺.",
+        "Incorrect. Primary adrenal insufficiency elevates ACTH markedly due to lost cortisol negative feedback."
       ],
       "condition_name": "Primary vs. Central Adrenal Insufficiency Comparison",
       "condition_overview": "Primary AI: low cortisol & aldosterone, high ACTH, hyperpigmentation, hyperkalemia. Central AI: low cortisol & ACTH, preserved aldosterone (no hyperkalemia), no hyperpigmentation.",
@@ -2884,7 +2884,7 @@
       "condition_name": "Type 2 diabetes baseline complication workup",
       "condition_overview": "Because type 2 diabetes is insidious with years of compensated hyperinsulinemia, occult microvascular and macrovascular injury (including silent MI) may already be present at diagnosis.",
       "tested_concept": "Baseline EKG, urine microalbumin, lipids, renal/liver panels, and foot/fundus/sensory exams are ordered at diagnosis of type 2 diabetes because insidious onset allows occult organ damage and silent MI",
-      "scenario": "A man with obesity (BMI 31 kg/m², waist 39 in, BP 135/80 mmHg) is followed across three visits:\n• Age 40 (Screening): Fasting glucose 112 mg/dL, 2-hr postprandial glucose 165 mg/dL, HbA1c 6.2% (briefly normalizes with lifestyle change).\n• Age 50 (Follow-up): Weight regain, nocturia, thirst; random glucose 295 mg/dL, HbA1c 9.8%, LDL 131 mg/dL, HDL 35 mg/dL, triglycerides 256 mg/dL.\n• Age 58 (ED Collapse): Purulent left foot ulcer; BP 90/60 mmHg, HR 112/min; glucose 842 mg/dL, HCO₃⁻ 23 mEq/L, ketones 2.3 mg/dL (normal <3.0), BUN 57 mg/dL, creatinine 2.4 mg/dL, serum osmolality 340 mOsm/kg.",
+      "scenario": "A man with obesity (BMI 31 kg/m², waist 39 in, BP 135/80 mmHg) is followed across three visits.\n• Age 40 (Screening) — Fasting glucose 112 mg/dL, 2-hr postprandial glucose 165 mg/dL, HbA1c 6.2% (briefly normalizes with lifestyle change).\n• Age 50 (Follow-up) — Weight regain, nocturia, thirst. Random glucose 295 mg/dL, HbA1c 9.8%, LDL 131 mg/dL, HDL 35 mg/dL, triglycerides 256 mg/dL.\n• Age 58 (ED Collapse) — Purulent left foot ulcer. BP 90/60 mmHg, HR 112/min. Glucose 842 mg/dL, HCO₃⁻ 23 mEq/L, ketones 2.3 mg/dL (normal <3.0), BUN 57 mg/dL, creatinine 2.4 mg/dL, serum osmolality 340 mOsm/kg.",
       "lead_in": "When this patient is first diagnosed with symptomatic type 2 diabetes at age 50, why are a baseline EKG and urine microalbumin test ordered immediately despite no chest pain or edema?",
       "stem": "When this patient is first diagnosed with symptomatic type 2 diabetes at age 50, why are a baseline EKG and urine microalbumin test ordered immediately despite no chest pain or edema?",
       "options": [
@@ -2896,10 +2896,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Unlike abrupt-onset type 1 diabetes, type 2 diabetes progresses silently for years under compensatory hyperinsulinemia, so hidden vascular injury may already exist at diagnosis. Step 2. Autonomic neuropathy can blunt ischemic chest pain (producing silent MI with Q waves), and routine urine dipsticks miss microalbuminuria, so immediate baseline EKG, urine microalbumin, lipids, renal/liver panels, and foot/fundus/sensory exams are essential.",
       "choice_rationales": [
-        "Correct: unlike abrupt-onset type 1 diabetes, type 2 diabetes progresses silently under years of compensatory hyperinsulinemia, so occult silent MI (blunted by autonomic neuropathy) and early glomerular microalbuminuria may already exist at diagnosis.",
-        "Incorrect: routine urine protein dipsticks are negative at the microalbuminuria stage because they miss small amounts of ordinary albumin; a dedicated urine microalbumin assay is required regardless of the 180 mg/dL glycosuria threshold.",
-        "Incorrect: silent myocardial ischemia and Q-wave infarction can precede diabetes diagnosis entirely and do not require proliferative diabetic retinopathy to develop first.",
-        "Incorrect: metabolic syndrome is diagnosed from clinical and metabolic traits (waist circumference, triglycerides, HDL, blood pressure, and fasting glucose), not from an EKG or before starting metformin."
+        "Correct. unlike abrupt-onset type 1 diabetes, type 2 diabetes progresses silently under years of compensatory hyperinsulinemia, so occult silent MI (blunted by autonomic neuropathy) and early glomerular microalbuminuria may already exist at diagnosis.",
+        "Incorrect. routine urine protein dipsticks are negative at the microalbuminuria stage because they miss small amounts of ordinary albumin. A dedicated urine microalbumin assay is required regardless of the 180 mg/dL glycosuria threshold.",
+        "Incorrect. silent myocardial ischemia and Q-wave infarction can precede diabetes diagnosis entirely and do not require proliferative diabetic retinopathy to develop first.",
+        "Incorrect. metabolic syndrome is diagnosed from clinical and metabolic traits (waist circumference, triglycerides, HDL, blood pressure, and fasting glucose), not from an EKG or before starting metformin."
       ],
       "citations": [
         {
@@ -2958,7 +2958,7 @@
       "condition_name": "Renoprotective and cardioprotective therapy in diabetes",
       "condition_overview": "ACE inhibitors and ARBs dilate the efferent glomerular arteriole to reduce intraglomerular pressure; switching from an ACE inhibitor to an ARB preserves renoprotection without bradykinin-mediated cough.",
       "tested_concept": "ACE inhibitor-induced cough is managed by switching to an ARB (e.g., losartan) to maintain efferent arteriolar dilation and glomerular protection without raising bradykinin, alongside critical statin therapy",
-      "scenario": "A man with obesity (BMI 31 kg/m², waist 39 in, BP 135/80 mmHg) is followed across three visits:\n• Age 40 (Screening): Fasting glucose 112 mg/dL, 2-hr postprandial glucose 165 mg/dL, HbA1c 6.2% (briefly normalizes with lifestyle change).\n• Age 50 (Follow-up): Weight regain, nocturia, thirst; random glucose 295 mg/dL, HbA1c 9.8%, LDL 131 mg/dL, HDL 35 mg/dL, triglycerides 256 mg/dL.\n• Age 58 (ED Collapse): Purulent left foot ulcer; BP 90/60 mmHg, HR 112/min; glucose 842 mg/dL, HCO₃⁻ 23 mEq/L, ketones 2.3 mg/dL (normal <3.0), BUN 57 mg/dL, creatinine 2.4 mg/dL, serum osmolality 340 mOsm/kg.",
+      "scenario": "A man with obesity (BMI 31 kg/m², waist 39 in, BP 135/80 mmHg) is followed across three visits.\n• Age 40 (Screening) — Fasting glucose 112 mg/dL, 2-hr postprandial glucose 165 mg/dL, HbA1c 6.2% (briefly normalizes with lifestyle change).\n• Age 50 (Follow-up) — Weight regain, nocturia, thirst. Random glucose 295 mg/dL, HbA1c 9.8%, LDL 131 mg/dL, HDL 35 mg/dL, triglycerides 256 mg/dL.\n• Age 58 (ED Collapse) — Purulent left foot ulcer. BP 90/60 mmHg, HR 112/min. Glucose 842 mg/dL, HCO₃⁻ 23 mEq/L, ketones 2.3 mg/dL (normal <3.0), BUN 57 mg/dL, creatinine 2.4 mg/dL, serum osmolality 340 mOsm/kg.",
       "lead_in": "After starting ramipril for hypertension and renal protection at age 50, he develops a persistent dry cough. Which adjustment best preserves his glomerular protection?",
       "stem": "After starting ramipril for hypertension and renal protection at age 50, he develops a persistent dry cough. Which adjustment best preserves his glomerular protection?",
       "options": [
@@ -2970,10 +2970,10 @@
       "correct_index": 1,
       "explanation": "Step 1. ACE inhibitors protect diabetic glomeruli by dilating the efferent arteriole and lowering intraglomerular pressure, but they also accumulate bradykinin and can cause a dry cough. Step 2. Switching to an angiotensin receptor blocker (ARB, such as losartan) maintains efferent arteriolar dilation and kidney protection without increasing bradykinin, while statins remain critical for accelerated atherogenesis.",
       "choice_rationales": [
-        "Incorrect: gabapentin modulates neuropathic pain signaling to relieve burning paresthesias symptomatically, but it neither lowers systemic blood pressure nor dilates the efferent glomerular arteriole.",
-        "Correct: switching from an ACE inhibitor to an ARB (such as losartan) maintains angiotensin II blockade to dilate the efferent arteriole and reduce intraglomerular pressure while avoiding bradykinin accumulation that triggers cough.",
-        "Incorrect: stopping renin-angiotensin blockade forfeits proven diabetic renoprotection, and routine urine protein dipsticks are insensitive to early microalbuminuria.",
-        "Incorrect: aspirin targets heightened platelet stickiness (weighed against GI bleeding risk) and has no direct hemodynamic effect on efferent glomerular arteriolar tone."
+        "Incorrect. gabapentin modulates neuropathic pain signaling to relieve burning paresthesias symptomatically, but it neither lowers systemic blood pressure nor dilates the efferent glomerular arteriole.",
+        "Correct. switching from an ACE inhibitor to an ARB (such as losartan) maintains angiotensin II blockade to dilate the efferent arteriole and reduce intraglomerular pressure while avoiding bradykinin accumulation that triggers cough.",
+        "Incorrect. stopping renin-angiotensin blockade forfeits proven diabetic renoprotection, and routine urine protein dipsticks are insensitive to early microalbuminuria.",
+        "Incorrect. aspirin targets heightened platelet stickiness (weighed against GI bleeding risk) and has no direct hemodynamic effect on efferent glomerular arteriolar tone."
       ],
       "citations": [
         {
@@ -3004,7 +3004,7 @@
       "condition_name": "Hyperosmolar hyperglycemic state (HHS)",
       "condition_overview": "HHS presents in type 2 diabetes with extreme hyperglycemia, hyperosmolality, dehydration/prerenal azotemia, and normal bicarbonate and ketones because residual endogenous insulin restrains lipolysis and ketogenesis.",
       "tested_concept": "At age 58, normal bicarbonate (23 mEq/L) and normal ketones (2.3 mg/dL) with glucose 842 mg/dL and osmolality 340 mOsm/kg confirm HHS rather than DKA because residual insulin suppresses ketosis",
-      "scenario": "A man with obesity (BMI 31 kg/m², waist 39 in, BP 135/80 mmHg) is followed across three visits:\n• Age 40 (Screening): Fasting glucose 112 mg/dL, 2-hr postprandial glucose 165 mg/dL, HbA1c 6.2% (briefly normalizes with lifestyle change).\n• Age 50 (Follow-up): Weight regain, nocturia, thirst; random glucose 295 mg/dL, HbA1c 9.8%, LDL 131 mg/dL, HDL 35 mg/dL, triglycerides 256 mg/dL.\n• Age 58 (ED Collapse): Purulent left foot ulcer; BP 90/60 mmHg, HR 112/min; glucose 842 mg/dL, HCO₃⁻ 23 mEq/L, ketones 2.3 mg/dL (normal <3.0), BUN 57 mg/dL, creatinine 2.4 mg/dL, serum osmolality 340 mOsm/kg.",
+      "scenario": "A man with obesity (BMI 31 kg/m², waist 39 in, BP 135/80 mmHg) is followed across three visits.\n• Age 40 (Screening) — Fasting glucose 112 mg/dL, 2-hr postprandial glucose 165 mg/dL, HbA1c 6.2% (briefly normalizes with lifestyle change).\n• Age 50 (Follow-up) — Weight regain, nocturia, thirst. Random glucose 295 mg/dL, HbA1c 9.8%, LDL 131 mg/dL, HDL 35 mg/dL, triglycerides 256 mg/dL.\n• Age 58 (ED Collapse) — Purulent left foot ulcer. BP 90/60 mmHg, HR 112/min. Glucose 842 mg/dL, HCO₃⁻ 23 mEq/L, ketones 2.3 mg/dL (normal <3.0), BUN 57 mg/dL, creatinine 2.4 mg/dL, serum osmolality 340 mOsm/kg.",
       "lead_in": "During his collapse at age 58, which physiologic factor explains why his serum bicarbonate (23 mEq/L) and ketones (2.3 mg/dL) remain normal despite a glucose of 842 mg/dL?",
       "stem": "During his collapse at age 58, which physiologic factor explains why his serum bicarbonate (23 mEq/L) and ketones (2.3 mg/dL) remain normal despite a glucose of 842 mg/dL?",
       "options": [
@@ -3014,12 +3014,12 @@
         "Serum osmolality above 320 mOsm/kg buffers metabolic acidemia"
       ],
       "correct_index": 2,
-      "explanation": "Step 1. Glucose 842 mg/dL, serum osmolality 340 mOsm/kg, hypovolemia with BUN/creatinine ratio ~24:1 (prerenal azotemia), normal bicarbonate (23 mEq/L), and normal ketones (2.3 mg/dL) define hyperosmolar hyperglycemic state (HHS) rather than diabetic ketoacidosis. Step 2. In type 2 diabetes, enough residual endogenous insulin remains to inhibit uncontrolled fatty-acid mobilization and ketone body synthesis, even though it cannot control severe stress-induced hyperglycemia triggered by his foot osteomyelitis.",
+      "explanation": "Step 1. Glucose 842 mg/dL, serum osmolality 340 mOsm/kg, hypovolemia with BUN/creatinine ratio ~24-to-1 (prerenal azotemia), normal bicarbonate (23 mEq/L), and normal ketones (2.3 mg/dL) define hyperosmolar hyperglycemic state (HHS) rather than diabetic ketoacidosis. Step 2. In type 2 diabetes, enough residual endogenous insulin remains to inhibit uncontrolled fatty-acid mobilization and ketone body synthesis, even though it cannot control severe stress-induced hyperglycemia triggered by his foot osteomyelitis.",
       "choice_rationales": [
-        "Incorrect: acute foot infection precipitates hyperglycemic crisis by driving a counter-regulatory surge (glucagon, cortisol, catecholamines, GH) rather than metabolically consuming circulating ketone bodies.",
-        "Incorrect: prerenal azotemia (BUN/creatinine ratio ~24:1) reflects severe hypovolemia from glycosuric osmotic diuresis and does not inhibit hepatic fatty-acid β-oxidation or ketogenesis.",
-        "Correct: in type 2 diabetes, residual endogenous insulin remains sufficient to restrain adipose lipolysis and hepatic ketogenesis, preventing ketoacidosis (normal HCO₃⁻ and ketones) even when extreme hyperglycemia causes HHS.",
-        "Incorrect: serum osmolality of 340 mOsm/kg reflects profound free-water loss and extreme hyperglycemia; osmolality itself provides no acid-base buffer against organic ketoacids."
+        "Incorrect. acute foot infection precipitates hyperglycemic crisis by driving a counter-regulatory surge (glucagon, cortisol, catecholamines, GH) rather than metabolically consuming circulating ketone bodies.",
+        "Incorrect. prerenal azotemia (BUN/creatinine ratio ~24-to-1) reflects severe hypovolemia from glycosuric osmotic diuresis and does not inhibit hepatic fatty-acid β-oxidation or ketogenesis.",
+        "Correct. in type 2 diabetes, residual endogenous insulin remains sufficient to restrain adipose lipolysis and hepatic ketogenesis, preventing ketoacidosis (normal HCO₃⁻ and ketones) even when extreme hyperglycemia causes HHS.",
+        "Incorrect. serum osmolality of 340 mOsm/kg reflects profound free-water loss and extreme hyperglycemia. Osmolality itself provides no acid-base buffer against organic ketoacids."
       ],
       "citations": [
         {
@@ -3066,7 +3066,7 @@
       "condition_name": "Prolactin-secreting pituitary microadenoma",
       "condition_overview": "A 0.6 cm pituitary mass without stalk deviation in a medication-free patient with negative hCG and normal TSH/testosterone/IGF-1 establishes a prolactin-secreting microadenoma.",
       "tested_concept": "Absence of pituitary stalk compression/deviation on MRI rules out stalk-effect loss of hypothalamic dopamine delivery, supporting autonomous secretion by a prolactin-secreting microadenoma",
-      "scenario": "A 29-year-old woman presents with 2 years of inability to conceive, irregular heavy anovulatory cycles, and 1 month of bilateral whitish nipple discharge. She takes no medications and has intact visual fields by confrontation.\nLabs: Serum prolactin 95 μg/L (normal 2–29), negative hCG, normal TSH, testosterone, and IGF-1.\nMRI: 0.6 cm hypoenhancing pituitary mass with no compression or deviation of the pituitary stalk.",
+      "scenario": "A 29-year-old woman presents with 2 years of inability to conceive, irregular heavy anovulatory cycles, and 1 month of bilateral whitish nipple discharge. She takes no medications and has intact visual fields by confrontation.\nLabs — Serum prolactin 95 μg/L (normal 2–29), negative hCG, normal TSH, testosterone, and IGF-1.\nMRI — 0.6 cm hypoenhancing pituitary mass with no compression or deviation of the pituitary stalk.",
       "lead_in": "Why does the MRI finding of no pituitary stalk compression or deviation help establish a prolactin-secreting microadenoma over a non-functioning adenoma?",
       "stem": "Why does the MRI finding of no pituitary stalk compression or deviation help establish a prolactin-secreting microadenoma over a non-functioning adenoma?",
       "options": [
@@ -3078,10 +3078,10 @@
       "correct_index": 3,
       "explanation": "Step 1. A non-functioning pituitary mass raises prolactin indirectly via the stalk effect by compressing the infundibulum and blocking tonic hypothalamic dopamine transport to normal lactotrophs. Step 2. Because this 0.6 cm mass causes no stalk deviation, she takes no dopamine antagonists, hCG is negative, and TSH/testosterone/IGF-1 are normal, the elevated prolactin (95 μg/L) is autonomously secreted by a prolactin-secreting microadenoma.",
       "choice_rationales": [
-        "Incorrect: the MRI describes a 0.6 cm intrasellar hypoenhancing microadenoma rather than a calcified or cystic suprasellar craniopharyngioma arising above the sella.",
-        "Incorrect: TRH-driven hyperprolactinemia from severe primary hypothyroidism is excluded by her normal serum TSH, not by the anatomic position of the pituitary stalk on MRI.",
-        "Incorrect: absence of stalk deviation on MRI cannot exclude autosomal dominant MEN-1, which is evaluated by family history and screening for the three main endocrine components.",
-        "Correct: a non-functioning sellar mass raises prolactin indirectly via the stalk effect by compressing the infundibulum and blocking tonic dopamine delivery; an undeviated stalk excludes stalk effect and points to autonomous microprolactinoma secretion."
+        "Incorrect. the MRI describes a 0.6 cm intrasellar hypoenhancing microadenoma rather than a calcified or cystic suprasellar craniopharyngioma arising above the sella.",
+        "Incorrect. TRH-driven hyperprolactinemia from severe primary hypothyroidism is excluded by her normal serum TSH, not by the anatomic position of the pituitary stalk on MRI.",
+        "Incorrect. absence of stalk deviation on MRI cannot exclude autosomal dominant MEN-1, which is evaluated by family history and screening for the three main endocrine components.",
+        "Correct. a non-functioning sellar mass raises prolactin indirectly via the stalk effect by compressing the infundibulum and blocking tonic dopamine delivery. An undeviated stalk excludes stalk effect and points to autonomous microprolactinoma secretion."
       ],
       "citations": [
         {
@@ -3120,7 +3120,7 @@
       "condition_name": "Multiple endocrine neoplasia type 1 (MEN-1)",
       "condition_overview": "MEN-1 is an autosomal dominant MEN1 loss-of-function syndrome presenting with primary hyperparathyroidism (90%, multigland/recurrent stones), enteropancreatic NETs (30–40%, e.g., gastrinoma), and pituitary adenomas (30–40%), plus cutaneous angiofibromas, collagenomas, and lipomas.",
       "tested_concept": "Familial prolactinoma suggests autosomal dominant MEN-1, whose highest-penetrance component (90%) is early-onset multigland primary hyperparathyroidism with recurrent kidney stones",
-      "scenario": "A 29-year-old woman presents with 2 years of inability to conceive, irregular heavy anovulatory cycles, and 1 month of bilateral whitish nipple discharge. She takes no medications and has intact visual fields by confrontation.\nLabs: Serum prolactin 95 μg/L (normal 2–29), negative hCG, normal TSH, testosterone, and IGF-1.\nMRI: 0.6 cm hypoenhancing pituitary mass with no compression or deviation of the pituitary stalk.",
+      "scenario": "A 29-year-old woman presents with 2 years of inability to conceive, irregular heavy anovulatory cycles, and 1 month of bilateral whitish nipple discharge. She takes no medications and has intact visual fields by confrontation.\nLabs — Serum prolactin 95 μg/L (normal 2–29), negative hCG, normal TSH, testosterone, and IGF-1.\nMRI — 0.6 cm hypoenhancing pituitary mass with no compression or deviation of the pituitary stalk.",
       "lead_in": "If her brother and father also had pituitary adenomas and recurrent kidney stones, which associated endocrine feature has the highest penetrance in the suspected hereditary syndrome?",
       "stem": "If her brother and father also had pituitary adenomas and recurrent kidney stones, which associated endocrine feature has the highest penetrance in the suspected hereditary syndrome?",
       "options": [
@@ -3130,12 +3130,12 @@
         "Enteropancreatic carcinoid syndrome"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Familial prolactinomas raise suspicion for autosomal dominant MEN-1 (loss-of-function MEN1 mutation), clinically diagnosed by at least two of the three main endocrine components plus at least one in a relative. Step 2. Primary hyperparathyroidism has the highest penetrance (~90%), starts earlier than sporadic disease, typically involves multiple adenomas or four-gland hyperplasia, and frequently presents with recurrent nephrolithiasis; enteropancreatic NETs (e.g., gastrinoma) and pituitary adenomas each occur in 30–40%.",
+      "explanation": "Step 1. Familial prolactinomas raise suspicion for autosomal dominant MEN-1 (loss-of-function MEN1 mutation), clinically diagnosed by at least two of the three main endocrine components plus at least one in a relative. Step 2. Primary hyperparathyroidism has the highest penetrance (~90%), starts earlier than sporadic disease, typically involves multiple adenomas or four-gland hyperplasia, and frequently presents with recurrent nephrolithiasis. Enteropancreatic NETs (e.g., gastrinoma) and pituitary adenomas each occur in 30–40%.",
       "choice_rationales": [
-        "Correct: primary hyperparathyroidism has the highest penetrance (~90%) in autosomal dominant MEN-1, presenting earlier than sporadic disease with multigland hyperplasia or multiple adenomas and recurrent nephrolithiasis.",
-        "Incorrect: medullary thyroid carcinoma arises from calcitonin-secreting C cells and is the defining hallmark of RET-mutated MEN-2A and MEN-2B rather than MEN-1.",
-        "Incorrect: bilateral adrenal pheochromocytoma is characteristic of MEN-2 syndromes (RET), whereas MEN-1 features non-medullary adrenal cortical adenomas (~40%) alongside the three Ps.",
-        "Incorrect: carcinoid tumors occur in under 10% of MEN-1 cases, far less frequently than the ~90% penetrance of primary hyperparathyroidism or the 30–40% penetrance of enteropancreatic NETs and pituitary adenomas."
+        "Correct. primary hyperparathyroidism has the highest penetrance (~90%) in autosomal dominant MEN-1, presenting earlier than sporadic disease with multigland hyperplasia or multiple adenomas and recurrent nephrolithiasis.",
+        "Incorrect. medullary thyroid carcinoma arises from calcitonin-secreting C cells and is the defining hallmark of RET-mutated MEN-2A and MEN-2B rather than MEN-1.",
+        "Incorrect. bilateral adrenal pheochromocytoma is characteristic of MEN-2 syndromes (RET), whereas MEN-1 features non-medullary adrenal cortical adenomas (~40%) alongside the three Ps.",
+        "Incorrect. carcinoid tumors occur in under 10% of MEN-1 cases, far less frequently than the ~90% penetrance of primary hyperparathyroidism or the 30–40% penetrance of enteropancreatic NETs and pituitary adenomas."
       ],
       "citations": [
         {
@@ -3188,7 +3188,7 @@
       "condition_name": "Medical treatment of prolactinoma",
       "condition_overview": "Dopamine agonists (cabergoline or bromocriptine) are first-line therapy for prolactinomas because they both inhibit prolactin secretion and shrink tumor volume dramatically.",
       "tested_concept": "Serial post-gadolinium MRIs (A baseline, B 2 months, C 12 months) show dramatic macroprolactinoma shrinkage in response to first-line dopamine agonist therapy (cabergoline)",
-      "scenario": "A 29-year-old woman presents with 2 years of inability to conceive, irregular heavy anovulatory cycles, and 1 month of bilateral whitish nipple discharge. She takes no medications and has intact visual fields by confrontation.\nLabs: Serum prolactin 95 μg/L (normal 2–29), negative hCG, normal TSH, testosterone, and IGF-1.\nMRI: 0.6 cm hypoenhancing pituitary mass with no compression or deviation of the pituitary stalk.",
+      "scenario": "A 29-year-old woman presents with 2 years of inability to conceive, irregular heavy anovulatory cycles, and 1 month of bilateral whitish nipple discharge. She takes no medications and has intact visual fields by confrontation.\nLabs — Serum prolactin 95 μg/L (normal 2–29), negative hCG, normal TSH, testosterone, and IGF-1.\nMRI — 0.6 cm hypoenhancing pituitary mass with no compression or deviation of the pituitary stalk.",
       "lead_in": "The serial coronal MRIs (A baseline, B at 2 months, C at 12 months) illustrate the typical response of a large lactotroph adenoma to first-line medical therapy. Which drug class produces both prolactin normalization and this marked tumor shrinkage?",
       "stem": "The serial coronal MRIs (A baseline, B at 2 months, C at 12 months) illustrate the typical response of a large lactotroph adenoma to first-line medical therapy. Which drug class produces both prolactin normalization and this marked tumor shrinkage?",
       "options": [
@@ -3200,10 +3200,10 @@
       "correct_index": 1,
       "explanation": "Step 1. The serial MRIs demonstrate profound shrinkage of an enormous sellar mass over 2 and 12 months of medical therapy alone. Step 2. Dopamine agonists (cabergoline or bromocriptine) are first-line therapy for both micro- and macroprolactinomas because activating lactotroph D₂ receptors directly inhibits prolactin synthesis/release and induces tumor shrinkage, reserving surgery for the small minority refractory to medical therapy.",
       "choice_rationales": [
-        "Incorrect: somatostatin analogs such as octreotide primarily inhibit GH-secreting somatotroph adenomas (acromegaly) and are not first-line therapy for shrinking lactotroph adenomas.",
-        "Correct: dopamine D₂ agonists (cabergoline or bromocriptine) mimic tonic hypothalamic dopamine to suppress prolactin synthesis and induce marked tumor shrinkage, making medical therapy first-line even for giant macroprolactinomas.",
-        "Incorrect: combination oral contraceptive pills regulate menses and protect bone density in women with microprolactinomas not seeking pregnancy, but they do not lower prolactin or shrink macroprolactinomas.",
-        "Incorrect: pegvisomant antagonizes peripheral hepatic GH receptors to lower IGF-1 in acromegaly; it neither lowers serum prolactin nor shrinks pituitary adenomas."
+        "Incorrect. somatostatin analogs such as octreotide primarily inhibit GH-secreting somatotroph adenomas (acromegaly) and are not first-line therapy for shrinking lactotroph adenomas.",
+        "Correct. dopamine D₂ agonists (cabergoline or bromocriptine) mimic tonic hypothalamic dopamine to suppress prolactin synthesis and induce marked tumor shrinkage, making medical therapy first-line even for giant macroprolactinomas.",
+        "Incorrect. combination oral contraceptive pills regulate menses and protect bone density in women with microprolactinomas not seeking pregnancy, but they do not lower prolactin or shrink macroprolactinomas.",
+        "Incorrect. pegvisomant antagonizes peripheral hepatic GH receptors to lower IGF-1 in acromegaly. It neither lowers serum prolactin nor shrinks pituitary adenomas."
       ],
       "citations": [
         {
@@ -3269,7 +3269,7 @@
       "condition_name": "Prolactinoma management in pregnancy",
       "condition_overview": "Normal ovulation resumes on dopamine agonists; once pregnancy is confirmed, cabergoline or bromocriptine is stopped and tumor enlargement is monitored by visual/headache symptoms rather than serum prolactin.",
       "tested_concept": "Stop dopamine agonists once pregnancy is confirmed due to unestablished fetal safety, and monitor for pregnancy-associated lactotroph enlargement using visual fields and headaches rather than serum prolactin",
-      "scenario": "A 29-year-old woman presents with 2 years of inability to conceive, irregular heavy anovulatory cycles, and 1 month of bilateral whitish nipple discharge. She takes no medications and has intact visual fields by confrontation.\nLabs: Serum prolactin 95 μg/L (normal 2–29), negative hCG, normal TSH, testosterone, and IGF-1.\nMRI: 0.6 cm hypoenhancing pituitary mass with no compression or deviation of the pituitary stalk.",
+      "scenario": "A 29-year-old woman presents with 2 years of inability to conceive, irregular heavy anovulatory cycles, and 1 month of bilateral whitish nipple discharge. She takes no medications and has intact visual fields by confrontation.\nLabs — Serum prolactin 95 μg/L (normal 2–29), negative hCG, normal TSH, testosterone, and IGF-1.\nMRI — 0.6 cm hypoenhancing pituitary mass with no compression or deviation of the pituitary stalk.",
       "lead_in": "After starting cabergoline, her menses normalize and she has a positive pregnancy test 4 months later. What is the most appropriate next step in managing her microprolactinoma during pregnancy?",
       "stem": "After starting cabergoline, her menses normalize and she has a positive pregnancy test 4 months later. What is the most appropriate next step in managing her microprolactinoma during pregnancy?",
       "options": [
@@ -3279,12 +3279,12 @@
         "Perform urgent transsphenoidal resection during the first trimester"
       ],
       "correct_index": 2,
-      "explanation": "Step 1. Because safety of continued dopamine agonist exposure in pregnancy is not established (potential teratogenic risk), cabergoline or bromocriptine should be discontinued once pregnancy is confirmed. Step 2. Physiologic lactotroph hyperplasia raises serum prolactin markedly in normal pregnancy, making prolactin levels unhelpful for tracking tumor growth; instead, patients are monitored clinically for compressive neurologic symptoms (headaches, bitemporal hemianopsia), resuming medical therapy only rarely if symptomatic enlargement occurs.",
+      "explanation": "Step 1. Because safety of continued dopamine agonist exposure in pregnancy is not established (potential teratogenic risk), cabergoline or bromocriptine should be discontinued once pregnancy is confirmed. Step 2. Physiologic lactotroph hyperplasia raises serum prolactin markedly in normal pregnancy, making prolactin levels unhelpful for tracking tumor growth. Instead, patients are monitored clinically for compressive neurologic symptoms (headaches, bitemporal hemianopsia), resuming medical therapy only rarely if symptomatic enlargement occurs.",
       "choice_rationales": [
-        "Incorrect: combination oral contraceptive pills are contraindicated during pregnancy and are only an alternative for women with microprolactinomas who do not desire fertility.",
-        "Incorrect: serum prolactin rises physiologically throughout normal pregnancy due to estrogen-driven lactotroph hyperplasia, making serial prolactin measurements unreliable for detecting tumor enlargement.",
-        "Correct: dopamine agonists should be stopped once pregnancy is confirmed because fetal safety is unestablished; patients are followed clinically for compressive symptoms (headaches, bitemporal hemianopsia) rather than prolactin levels.",
-        "Incorrect: transsphenoidal resection is reserved for dopamine-agonist-refractory or locally invasive tumors and is unnecessary for an uncomplicated microprolactinoma responding well to cabergoline."
+        "Incorrect. combination oral contraceptive pills are contraindicated during pregnancy and are only an alternative for women with microprolactinomas who do not desire fertility.",
+        "Incorrect. serum prolactin rises physiologically throughout normal pregnancy due to estrogen-driven lactotroph hyperplasia, making serial prolactin measurements unreliable for detecting tumor enlargement.",
+        "Correct. dopamine agonists should be stopped once pregnancy is confirmed because fetal safety is unestablished. Patients are followed clinically for compressive symptoms (headaches, bitemporal hemianopsia) rather than prolactin levels.",
+        "Incorrect. transsphenoidal resection is reserved for dopamine-agonist-refractory or locally invasive tumors and is unnecessary for an uncomplicated microprolactinoma responding well to cabergoline."
       ],
       "citations": [
         {
@@ -3329,7 +3329,7 @@
       "condition_name": "Pituitary gigantism (GH-secreting macroadenoma)",
       "condition_overview": "GH excess before epiphyseal plate fusion causes gigantism mediated by IGF-1, with systemic complications including acromegalic cardiomyopathy, obstructive sleep apnea, and arthropathy that often persists despite treatment.",
       "tested_concept": "GH-secreting macroadenoma before epiphyseal closure produces gigantism mediated by IGF-1, accompanied by cardiomyopathy, obstructive sleep apnea, and often treatment-refractory arthropathy",
-      "scenario": "A 17-year-old girl presents with 6 years of excessive height gain (now 7 ft 3 in, weight 95 kg, BMI 19.63 kg/m²), tightening shoes, large hands and feet, hyperhidrosis, mild headache, and progressive blurred vision. ROS is negative for menstrual irregularities, heat/cold intolerance, galactorrhea, and vomiting.\nExam: Frontal bossing, prominent jaw, macroglossia, gaps between teeth, and bitemporal hemianopsia.\nMRI: Pituitary macroadenoma compressing the optic chiasm.",
+      "scenario": "A 17-year-old girl presents with 6 years of excessive height gain (now 7 ft 3 in, weight 95 kg, BMI 19.63 kg/m²), tightening shoes, large hands and feet, hyperhidrosis, mild headache, and progressive blurred vision. ROS is negative for menstrual irregularities, heat/cold intolerance, galactorrhea, and vomiting.\nExam — Frontal bossing, prominent jaw, macroglossia, gaps between teeth, and bitemporal hemianopsia.\nMRI — Pituitary macroadenoma compressing the optic chiasm.",
       "lead_in": "Which pairing correctly identifies the primary downstream hormone mediating her skeletal overgrowth and a chronic systemic complication that often fails to resolve fully even after treatment?",
       "stem": "Which pairing correctly identifies the primary downstream hormone mediating her skeletal overgrowth and a chronic systemic complication that often fails to resolve fully even after treatment?",
       "options": [
@@ -3341,10 +3341,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Because growth hormone excess began at age 11 before epiphyseal growth plate fusion, she developed pituitary gigantism (7 ft 3 in) alongside acromegalic facial/acral changes, mediated primarily by hepatic IGF-1. Step 2. Systemic complications of GH excess include acromegalic cardiomyopathy, obstructive sleep apnea (pharyngeal soft-tissue hypertrophy), and severe arthropathy—which the lecturer highlighted as one of the worst symptoms because it tends not to respond fully even after GH normalization.",
       "choice_rationales": [
-        "Incorrect: TSH excess causes secondary hyperthyroidism (tachycardia, weight loss, heat intolerance) rather than 7 ft 3 in linear overgrowth, frontal bossing, macroglossia, or obstructive sleep apnea.",
-        "Incorrect: excess prolactin suppresses Kiss1/GnRH/LH/FSH to cause hypogonadotropic hypogonadism and accelerated osteoporosis (bone loss), not tall stature or osteoblastic bone sclerosis.",
-        "Incorrect: ACTH excess causes Cushing disease, which actually arrests linear growth in children through glucocorticoid inhibition of bone formation rather than producing pituitary gigantism.",
-        "Correct: hepatic IGF-1 mediates GH-driven linear overgrowth before epiphyseal closure (gigantism) and soft-tissue/acral changes, while GH-excess degenerative arthropathy often persists even after biochemical cure."
+        "Incorrect. TSH excess causes secondary hyperthyroidism (tachycardia, weight loss, heat intolerance) rather than 7 ft 3 in linear overgrowth, frontal bossing, macroglossia, or obstructive sleep apnea.",
+        "Incorrect. excess prolactin suppresses Kiss1/GnRH/LH/FSH to cause hypogonadotropic hypogonadism and accelerated osteoporosis (bone loss), not tall stature or osteoblastic bone sclerosis.",
+        "Incorrect. ACTH excess causes Cushing disease, which actually arrests linear growth in children through glucocorticoid inhibition of bone formation rather than producing pituitary gigantism.",
+        "Correct. hepatic IGF-1 mediates GH-driven linear overgrowth before epiphyseal closure (gigantism) and soft-tissue/acral changes, while GH-excess degenerative arthropathy often persists even after biochemical cure."
       ],
       "citations": [
         {
@@ -3387,7 +3387,7 @@
       "condition_name": "Pituitary macroadenoma pertinent negatives",
       "condition_overview": "Absence of menstrual irregularities, thermal intolerance, galactorrhea, and vomiting argues against central hypogonadism, central hypothyroidism, stalk-effect hyperprolactinemia, and central adrenal insufficiency.",
       "tested_concept": "Negative ROS for menstrual irregularities, heat/cold intolerance, galactorrhea, and vomiting argues against central hypogonadism, central hypothyroidism, hyperprolactinemia, and central adrenal insufficiency",
-      "scenario": "A 17-year-old girl presents with 6 years of excessive height gain (now 7 ft 3 in, weight 95 kg, BMI 19.63 kg/m²), tightening shoes, large hands and feet, hyperhidrosis, mild headache, and progressive blurred vision. ROS is negative for menstrual irregularities, heat/cold intolerance, galactorrhea, and vomiting.\nExam: Frontal bossing, prominent jaw, macroglossia, gaps between teeth, and bitemporal hemianopsia.\nMRI: Pituitary macroadenoma compressing the optic chiasm.",
+      "scenario": "A 17-year-old girl presents with 6 years of excessive height gain (now 7 ft 3 in, weight 95 kg, BMI 19.63 kg/m²), tightening shoes, large hands and feet, hyperhidrosis, mild headache, and progressive blurred vision. ROS is negative for menstrual irregularities, heat/cold intolerance, galactorrhea, and vomiting.\nExam — Frontal bossing, prominent jaw, macroglossia, gaps between teeth, and bitemporal hemianopsia.\nMRI — Pituitary macroadenoma compressing the optic chiasm.",
       "lead_in": "Her review of systems specifically notes no menstrual irregularities, no heat or cold intolerance, no galactorrhea, and no vomiting. What do these pertinent negatives collectively argue against?",
       "stem": "Her review of systems specifically notes no menstrual irregularities, no heat or cold intolerance, no galactorrhea, and no vomiting. What do these pertinent negatives collectively argue against?",
       "options": [
@@ -3399,10 +3399,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Large pituitary macroadenomas frequently compress normal anterior pituitary cells and the stalk, impairing gonadotropes, thyrotropes, and corticotropes while raising prolactin. Step 2. Regular menses argue against central hypogonadism (surprisingly preserved here), absent thermal intolerance argues against central hypothyroidism, absent galactorrhea argues against hyperprolactinemia, and absent vomiting/nausea argues against central adrenal insufficiency.",
       "choice_rationales": [
-        "Correct: absent menstrual irregularity argues against central hypogonadism, absent thermal intolerance against central hypothyroidism, absent galactorrhea against stalk-effect hyperprolactinemia, and absent vomiting/nausea against central adrenal insufficiency.",
-        "Incorrect: she already displays bitemporal hemianopsia on exam and MRI optic chiasm compression, confirming suprasellar tumor extension is present despite these negative ROS items.",
-        "Incorrect: her 7 ft 3 in stature, rapid shoe-size growth, frontal bossing, and macroglossia directly confirm excessive IGF-1 activity before epiphyseal growth plate fusion.",
-        "Incorrect: obstructive sleep apnea from pharyngeal soft-tissue hypertrophy is evaluated by snoring, daytime somnolence, and sleep study rather than by absence of galactorrhea, vomiting, or menstrual changes."
+        "Correct. absent menstrual irregularity argues against central hypogonadism, absent thermal intolerance against central hypothyroidism, absent galactorrhea against stalk-effect hyperprolactinemia, and absent vomiting/nausea against central adrenal insufficiency.",
+        "Incorrect. she already displays bitemporal hemianopsia on exam and MRI optic chiasm compression, confirming suprasellar tumor extension is present despite these negative ROS items.",
+        "Incorrect. her 7 ft 3 in stature, rapid shoe-size growth, frontal bossing, and macroglossia directly confirm excessive IGF-1 activity before epiphyseal growth plate fusion.",
+        "Incorrect. obstructive sleep apnea from pharyngeal soft-tissue hypertrophy is evaluated by snoring, daytime somnolence, and sleep study rather than by absence of galactorrhea, vomiting, or menstrual changes."
       ],
       "citations": [
         {
@@ -3453,7 +3453,7 @@
       "condition_name": "GH-excess-associated diabetes mellitus",
       "condition_overview": "Growth hormone is a potent counter-regulatory hormone that induces insulin resistance, causing type 2 diabetes mellitus in up to 40% of patients with untreated GH excess.",
       "tested_concept": "Polyuria, polydipsia, and polyphagia in a patient with a GH-secreting macroadenoma indicate secondary type 2 diabetes mellitus from GH-induced insulin resistance (seen in up to 40% of untreated cases)",
-      "scenario": "A 17-year-old girl presents with 6 years of excessive height gain (now 7 ft 3 in, weight 95 kg, BMI 19.63 kg/m²), tightening shoes, large hands and feet, hyperhidrosis, mild headache, and progressive blurred vision. ROS is negative for menstrual irregularities, heat/cold intolerance, galactorrhea, and vomiting.\nExam: Frontal bossing, prominent jaw, macroglossia, gaps between teeth, and bitemporal hemianopsia.\nMRI: Pituitary macroadenoma compressing the optic chiasm.",
+      "scenario": "A 17-year-old girl presents with 6 years of excessive height gain (now 7 ft 3 in, weight 95 kg, BMI 19.63 kg/m²), tightening shoes, large hands and feet, hyperhidrosis, mild headache, and progressive blurred vision. ROS is negative for menstrual irregularities, heat/cold intolerance, galactorrhea, and vomiting.\nExam — Frontal bossing, prominent jaw, macroglossia, gaps between teeth, and bitemporal hemianopsia.\nMRI — Pituitary macroadenoma compressing the optic chiasm.",
       "lead_in": "If she also developed progressive polyuria, polydipsia, and polyphagia over the past 6 months, what is the most likely associated endocrine diagnosis and its underlying mechanism?",
       "stem": "If she also developed progressive polyuria, polydipsia, and polyphagia over the past 6 months, what is the most likely associated endocrine diagnosis and its underlying mechanism?",
       "options": [
@@ -3465,10 +3465,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Polyuria, polydipsia, and polyphagia (increased appetite) represent the classic triad of diabetes mellitus rather than pure water diuresis. Step 2. Growth hormone antagonizes insulin action and drives insulin resistance, leading to type 2 diabetes mellitus in up to 40% of patients with untreated GH excess.",
       "choice_rationales": [
-        "Incorrect: central diabetes insipidus produces dilute polyuria and polydipsia without polyphagia (excess hunger), and posterior pituitary ADH deficiency is very rare in anterior pituitary macroadenomas.",
-        "Correct: growth hormone is a counter-regulatory hormone that induces peripheral and hepatic insulin resistance, causing secondary type 2 diabetes mellitus (polyuria, polydipsia, polyphagia) in up to 40% of untreated GH-excess patients.",
-        "Incorrect: GH excess drives insulin resistance (type 2 diabetes) rather than autoimmune or IGF-1–mediated beta-cell destruction (type 1 diabetes).",
-        "Incorrect: hypercalcemia from primary hyperparathyroidism can induce nephrogenic polyuria and thirst, but it classically causes anorexia, nausea, and constipation rather than increased appetite (polyphagia)."
+        "Incorrect. central diabetes insipidus produces dilute polyuria and polydipsia without polyphagia (excess hunger), and posterior pituitary ADH deficiency is very rare in anterior pituitary macroadenomas.",
+        "Correct. growth hormone is a counter-regulatory hormone that induces peripheral and hepatic insulin resistance, causing secondary type 2 diabetes mellitus (polyuria, polydipsia, polyphagia) in up to 40% of untreated GH-excess patients.",
+        "Incorrect. GH excess drives insulin resistance (type 2 diabetes) rather than autoimmune or IGF-1–mediated beta-cell destruction (type 1 diabetes).",
+        "Incorrect. hypercalcemia from primary hyperparathyroidism can induce nephrogenic polyuria and thirst, but it classically causes anorexia, nausea, and constipation rather than increased appetite (polyphagia)."
       ],
       "citations": [
         {
@@ -3529,7 +3529,7 @@
       "condition_name": "Diabetic ketoacidosis (DKA)",
       "condition_overview": "DKA combines hyperglycemia, ketonemia/ketonuria, and high anion gap metabolic acidosis (Na⁺ − [Cl⁻ + HCO₃⁻] = 27 mEq/L here) with hypovolemic prerenal azotemia.",
       "tested_concept": "Admission labs show anion gap 27 mEq/L (132 − [96 + 9]), BUN/Cr ~21 prerenal azotemia from osmotic diuresis, and require searching for an acute precipitating infection",
-      "scenario": "A 9-year-old boy with no significant medical history presents with 1 day of diffuse abdominal pain, nausea, and two episodes of vomiting after weeks of polyuria, polydipsia, polyphagia, and weight loss.\nExam: Alert, afebrile, mildly low BP, HR 116/min, RR 24/min, dry mucous membranes.\nLabs: Glucose 415 mg/dL, Na⁺ 132 mEq/L, K⁺ 4.2 mEq/L, Cl⁻ 96 mEq/L, HCO₃⁻ 9 mEq/L, venous pH 7.2, β-hydroxybutyrate 5 mmol/L, BUN 25 mg/dL, creatinine 1.2 mg/dL, urine glucose and ketones positive.",
+      "scenario": "A 9-year-old boy with no significant medical history presents with 1 day of diffuse abdominal pain, nausea, and two episodes of vomiting after weeks of polyuria, polydipsia, polyphagia, and weight loss.\nExam — Alert, afebrile, mildly low BP, HR 116/min, RR 24/min, dry mucous membranes.\nLabs — Glucose 415 mg/dL, Na⁺ 132 mEq/L, K⁺ 4.2 mEq/L, Cl⁻ 96 mEq/L, HCO₃⁻ 9 mEq/L, venous pH 7.2, β-hydroxybutyrate 5 mmol/L, BUN 25 mg/dL, creatinine 1.2 mg/dL, urine glucose and ketones positive.",
       "lead_in": "What is this patient's calculated serum anion gap, and what underlying process drives his BUN-to-creatinine ratio of ~21?",
       "stem": "What is this patient's calculated serum anion gap, and what underlying process drives his BUN-to-creatinine ratio of ~21?",
       "options": [
@@ -3539,12 +3539,12 @@
         "21 mEq/L; diabetic nephropathy with early microalbuminuria"
       ],
       "correct_index": 2,
-      "explanation": "Step 1. Anion gap = Na⁺ − (Cl⁻ + HCO₃⁻) = 132 − (96 + 9) = 27 mEq/L, confirming high anion gap metabolic acidosis from β-hydroxybutyrate and acetoacetate accumulation. Step 2. Blood glucose exceeding the ~180 mg/dL renal threshold causes glycosuria and osmotic diuresis, leading to hypovolemia (low BP, tachycardia, dry membranes) and prerenal azotemia (BUN/creatinine ratio ~21); clinicians must also search for a precipitating infection such as a UTI.",
+      "explanation": "Step 1. Anion gap = Na⁺ − (Cl⁻ + HCO₃⁻) = 132 − (96 + 9) = 27 mEq/L, confirming high anion gap metabolic acidosis from β-hydroxybutyrate and acetoacetate accumulation. Step 2. Blood glucose exceeding the ~180 mg/dL renal threshold causes glycosuria and osmotic diuresis, leading to hypovolemia (low BP, tachycardia, dry membranes) and prerenal azotemia (BUN/creatinine ratio ~21). Clinicians must also search for a precipitating infection such as a UTI.",
       "choice_rationales": [
-        "Incorrect: 36 mEq/L equals Na⁺ − Cl⁻ (132 − 96) and forgets to subtract HCO₃⁻ (9 mEq/L); moreover, DKA causes severe hypovolemia from osmotic diuresis rather than euvolemic free-water retention (SIADH).",
-        "Incorrect: 15 mEq/L miscalculates the anion gap, and a BUN-to-creatinine ratio above 20 paired with hypotension, tachycardia, and dry mucous membranes indicates prerenal hypovolemia rather than intrinsic ATN.",
-        "Correct: Na⁺ − (Cl⁻ + HCO₃⁻) = 132 − (96 + 9) = 27 mEq/L confirms high-anion-gap ketoacidosis, while glucose >180 mg/dL triggers glycosuric osmotic diuresis, volume depletion, and prerenal azotemia (BUN/Cr ~21).",
-        "Incorrect: 21 is his BUN/creatinine ratio rather than the anion gap, and chronic microvascular diabetic nephropathy takes years of hyperglycemia rather than appearing at new-onset pediatric type 1 presentation."
+        "Incorrect. 36 mEq/L equals Na⁺ − Cl⁻ (132 − 96) and forgets to subtract HCO₃⁻ (9 mEq/L). Moreover, DKA causes severe hypovolemia from osmotic diuresis rather than euvolemic free-water retention (SIADH).",
+        "Incorrect. 15 mEq/L miscalculates the anion gap, and a BUN-to-creatinine ratio above 20 paired with hypotension, tachycardia, and dry mucous membranes indicates prerenal hypovolemia rather than intrinsic ATN.",
+        "Correct. Na⁺ − (Cl⁻ + HCO₃⁻) = 132 − (96 + 9) = 27 mEq/L confirms high-anion-gap ketoacidosis, while glucose >180 mg/dL triggers glycosuric osmotic diuresis, volume depletion, and prerenal azotemia (BUN/Cr ~21).",
+        "Incorrect. 21 is his BUN/creatinine ratio rather than the anion gap, and chronic microvascular diabetic nephropathy takes years of hyperglycemia rather than appearing at new-onset pediatric type 1 presentation."
       ],
       "citations": [
         {
@@ -3599,7 +3599,7 @@
       "condition_name": "Pediatric DKA acute treatment sequence",
       "condition_overview": "Pediatric DKA treatment begins with aggressive IV fluids for at least 1 hour and electrolyte/K⁺ assessment before starting continuous IV regular insulin with NO bolus in children.",
       "tested_concept": "Start IV fluids first (≥1 hour), verify K⁺ is not severely low because insulin drives K⁺ into cells via Na⁺/H⁺ exchange risking arrhythmias, and infuse IV regular insulin without a bolus in children",
-      "scenario": "A 9-year-old boy with no significant medical history presents with 1 day of diffuse abdominal pain, nausea, and two episodes of vomiting after weeks of polyuria, polydipsia, polyphagia, and weight loss.\nExam: Alert, afebrile, mildly low BP, HR 116/min, RR 24/min, dry mucous membranes.\nLabs: Glucose 415 mg/dL, Na⁺ 132 mEq/L, K⁺ 4.2 mEq/L, Cl⁻ 96 mEq/L, HCO₃⁻ 9 mEq/L, venous pH 7.2, β-hydroxybutyrate 5 mmol/L, BUN 25 mg/dL, creatinine 1.2 mg/dL, urine glucose and ketones positive.",
+      "scenario": "A 9-year-old boy with no significant medical history presents with 1 day of diffuse abdominal pain, nausea, and two episodes of vomiting after weeks of polyuria, polydipsia, polyphagia, and weight loss.\nExam — Alert, afebrile, mildly low BP, HR 116/min, RR 24/min, dry mucous membranes.\nLabs — Glucose 415 mg/dL, Na⁺ 132 mEq/L, K⁺ 4.2 mEq/L, Cl⁻ 96 mEq/L, HCO₃⁻ 9 mEq/L, venous pH 7.2, β-hydroxybutyrate 5 mmol/L, BUN 25 mg/dL, creatinine 1.2 mg/dL, urine glucose and ketones positive.",
       "lead_in": "Which initial treatment sequence and electrolyte precaution is most appropriate for this 9-year-old boy?",
       "stem": "Which initial treatment sequence and electrolyte precaution is most appropriate for this 9-year-old boy?",
       "options": [
@@ -3609,12 +3609,12 @@
         "IV fluids ≥1 hour, check/replace K⁺, then IV regular insulin without bolus"
       ],
       "correct_index": 3,
-      "explanation": "Step 1. Aggressive IV fluid resuscitation is always the first priority in DKA, followed by measuring and aggressively replacing electrolytes (especially K⁺ and phosphate) after confirming K⁺ is not severely low. Step 2. Continuous IV regular insulin begins after at least 1 hour of fluids with NO insulin bolus in children; because insulin shifts K⁺ into cells (via Na⁺/H⁺ exchange), failing to replace K⁺ even when admission K⁺ looks normal (4.2 mEq/L) risks life-threatening hypokalemia and arrhythmias.",
+      "explanation": "Step 1. Aggressive IV fluid resuscitation is always the first priority in DKA, followed by measuring and aggressively replacing electrolytes (especially K⁺ and phosphate) after confirming K⁺ is not severely low. Step 2. Continuous IV regular insulin begins after at least 1 hour of fluids with NO insulin bolus in children. Because insulin shifts K⁺ into cells (via Na⁺/H⁺ exchange), failing to replace K⁺ even when admission K⁺ looks normal (4.2 mEq/L) risks life-threatening hypokalemia and arrhythmias.",
       "choice_rationales": [
-        "Incorrect: routine bicarbonate is not initial first-line therapy here, and oral sulfonylureas fail completely in type 1 diabetes because autoimmune islet destruction leaves virtually no functional beta cells to stimulate.",
-        "Incorrect: insulin boluses are avoided in pediatric DKA, and starting insulin before at least 1 hour of IV fluids and K⁺ evaluation risks circulatory collapse and sudden hypokalemic arrhythmias.",
-        "Incorrect: peripheral vasoconstriction in hypovolemia traps subcutaneous insulin as an erratic depot (risking delayed hypoglycemia), and withholding K⁺ until <2.5 mEq/L invites fatal ventricular arrhythmias once insulin shifts K⁺ intracellularly.",
-        "Correct: pediatric DKA management prioritizes aggressive IV fluids for ≥1 hour first, confirms K⁺ is not severely low and replaces K⁺/phosphate proactively (since insulin drives K⁺ into cells via Na⁺/H⁺ exchange), then infuses IV regular insulin without a bolus."
+        "Incorrect. routine bicarbonate is not initial first-line therapy here, and oral sulfonylureas fail completely in type 1 diabetes because autoimmune islet destruction leaves virtually no functional beta cells to stimulate.",
+        "Incorrect. insulin boluses are avoided in pediatric DKA, and starting insulin before at least 1 hour of IV fluids and K⁺ evaluation risks circulatory collapse and sudden hypokalemic arrhythmias.",
+        "Incorrect. peripheral vasoconstriction in hypovolemia traps subcutaneous insulin as an erratic depot (risking delayed hypoglycemia), and withholding K⁺ until <2.5 mEq/L invites fatal ventricular arrhythmias once insulin shifts K⁺ intracellularly.",
+        "Correct. pediatric DKA management prioritizes aggressive IV fluids for ≥1 hour first, confirms K⁺ is not severely low and replaces K⁺/phosphate proactively (since insulin drives K⁺ into cells via Na⁺/H⁺ exchange), then infuses IV regular insulin without a bolus."
       ],
       "citations": [
         {
@@ -3673,7 +3673,7 @@
       "condition_name": "DKA transition to subcutaneous insulin and pump safety",
       "condition_overview": "Transition from IV regular insulin to subcutaneous basal-bolus therapy occurs when the child is alert with pH >7.3, HCO₃⁻ >18 mEq/L, and β-hydroxybutyrate <10 mg/dL; insulin pumps use only rapid-acting insulin so pump failure triggers rapid DKA.",
       "tested_concept": "DKA resolution criteria for switching to SC insulin (alert, pH >7.3, HCO₃⁻ >18 mEq/L, β-hydroxybutyrate <10 mg/dL) and why insulin pump failure causes rapid DKA (no long-acting basal depot on board)",
-      "scenario": "A 9-year-old boy with no significant medical history presents with 1 day of diffuse abdominal pain, nausea, and two episodes of vomiting after weeks of polyuria, polydipsia, polyphagia, and weight loss.\nExam: Alert, afebrile, mildly low BP, HR 116/min, RR 24/min, dry mucous membranes.\nLabs: Glucose 415 mg/dL, Na⁺ 132 mEq/L, K⁺ 4.2 mEq/L, Cl⁻ 96 mEq/L, HCO₃⁻ 9 mEq/L, venous pH 7.2, β-hydroxybutyrate 5 mmol/L, BUN 25 mg/dL, creatinine 1.2 mg/dL, urine glucose and ketones positive.",
+      "scenario": "A 9-year-old boy with no significant medical history presents with 1 day of diffuse abdominal pain, nausea, and two episodes of vomiting after weeks of polyuria, polydipsia, polyphagia, and weight loss.\nExam — Alert, afebrile, mildly low BP, HR 116/min, RR 24/min, dry mucous membranes.\nLabs — Glucose 415 mg/dL, Na⁺ 132 mEq/L, K⁺ 4.2 mEq/L, Cl⁻ 96 mEq/L, HCO₃⁻ 9 mEq/L, venous pH 7.2, β-hydroxybutyrate 5 mmol/L, BUN 25 mg/dL, creatinine 1.2 mg/dL, urine glucose and ketones positive.",
       "lead_in": "Once he is alert with pH >7.3, HCO₃⁻ >18 mEq/L, and β-hydroxybutyrate <10 mg/dL, his parents ask about an insulin pump for home therapy. Why can pump failure precipitate DKA much faster than basal-bolus injections?",
       "stem": "Once he is alert with pH >7.3, HCO₃⁻ >18 mEq/L, and β-hydroxybutyrate <10 mg/dL, his parents ask about an insulin pump for home therapy. Why can pump failure precipitate DKA much faster than basal-bolus injections?",
       "options": [
@@ -3683,12 +3683,12 @@
         "Pump users lose counter-regulatory glucagon protection during sleep"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Switching from IV regular insulin to subcutaneous therapy is safe once the patient is alert with pH >7.3, serum bicarbonate >18 mEq/L, and β-hydroxybutyrate <10 mg/dL. Step 2. An insulin pump delivers continuous micro-doses of rapid-acting insulin (3–5 hour duration) rather than a once-daily long-acting basal analog; if the infusion set kinks or the pump fails, insulin levels fall to zero within hours with no basal depot on board, rapidly triggering lipolysis and DKA.",
+      "explanation": "Step 1. Switching from IV regular insulin to subcutaneous therapy is safe once the patient is alert with pH >7.3, serum bicarbonate >18 mEq/L, and β-hydroxybutyrate <10 mg/dL. Step 2. An insulin pump delivers continuous micro-doses of rapid-acting insulin (3–5 hour duration) rather than a once-daily long-acting basal analog. If the infusion set kinks or the pump fails, insulin levels fall to zero within hours with no basal depot on board, rapidly triggering lipolysis and DKA.",
       "choice_rationales": [
-        "Correct: insulin pumps infuse only rapid-acting insulin (3–5 hour duration) with no long-acting basal depot; if tubing kinks or delivery stops, circulating insulin vanishes within hours and triggers rapid lipolysis and DKA.",
-        "Incorrect: outpatient insulin pumps deliver subcutaneous rapid-acting insulin analogs (lispro, aspart, or glulisine), not intravenous regular insulin, and do not cause DKA by depleting hepatic glycogen.",
-        "Incorrect: engineered rapid-acting insulin analogs do not chemically revert to proinsulin inside pump tubing; simple mechanical interruption of rapid-acting delivery without basal backup drives DKA.",
-        "Incorrect: insulin pump therapy does not impair pancreatic alpha-cell glucagon secretion; unopposed glucagon plus absent circulating insulin after pump disconnection precipitates rapid ketogenesis."
+        "Correct. insulin pumps infuse only rapid-acting insulin (3–5 hour duration) with no long-acting basal depot. If tubing kinks or delivery stops, circulating insulin vanishes within hours and triggers rapid lipolysis and DKA.",
+        "Incorrect. outpatient insulin pumps deliver subcutaneous rapid-acting insulin analogs (lispro, aspart, or glulisine), not intravenous regular insulin, and do not cause DKA by depleting hepatic glycogen.",
+        "Incorrect. engineered rapid-acting insulin analogs do not chemically revert to proinsulin inside pump tubing. Simple mechanical interruption of rapid-acting delivery without basal backup drives DKA.",
+        "Incorrect. insulin pump therapy does not impair pancreatic alpha-cell glucagon secretion. Unopposed glucagon plus absent circulating insulin after pump disconnection precipitates rapid ketogenesis."
       ],
       "citations": [
         {
@@ -3737,7 +3737,7 @@
       "condition_name": "Basal-bolus analog insulin therapy",
       "condition_overview": "Pairing a peakless long-acting basal analog (glargine or degludec) with a rapid-acting mealtime analog (lispro, aspart, or glulisine) mimics physiologic 24-hour secretion more safely than obsolete 70/30 mixtures.",
       "tested_concept": "Curve A (rapid-acting: onset 5–15 min, peak 1 h, duration 3–5 h) paired with peakless Basal Curves D (glargine/degludec, >24 h) provides flexible basal-bolus control superior to NPH/regular mixtures",
-      "scenario": "A 25-year-old woman with childhood-onset type 1 diabetes weighing 64 kg (normal BMI, no complications, intact hypoglycemia awareness) has been using older over-the-counter insulin regimens. She now has insurance covering injectable insulin analogs (no pump or CGM) and wants tighter glycemic control. She eats three structured meals daily, each containing 60 g of carbohydrate, and uses an insulin-to-carbohydrate ratio of 1 unit per 15 g of carbohydrate.",
+      "scenario": "A 25-year-old woman with childhood-onset type 1 diabetes weighing 64 kg (normal BMI, no complications, intact hypoglycemia awareness) has been using older over-the-counter insulin and now has insurance covering injectable insulin analogs (no pump or CGM).\nPresentation — She wants tighter glycemic control, plans to conceive within 2 years, and asks about basal-bolus insulin options, carbohydrate counting, and emergency hypoglycemia safety.",
       "lead_in": "Based on the insulin time-action curves shown, which combination best mimics physiologic 24-hour insulin secretion while allowing her to inject mealtime doses immediately before eating?",
       "stem": "Based on the insulin time-action curves shown, which combination best mimics physiologic 24-hour insulin secretion while allowing her to inject mealtime doses immediately before eating?",
       "options": [
@@ -3747,12 +3747,12 @@
         "Curve A every 8 hours alone without any basal insulin coverage"
       ],
       "correct_index": 1,
-      "explanation": "Step 1. Curve A represents rapid-acting analogs (lispro, aspart, glulisine; onset 5–15 min, peak ~1 h, duration 3–5 h) that dissociate rapidly into monomers and can be injected right before meals, avoiding hypoglycemia if a meal is delayed. Step 2. Pairing Curve A with a peakless long-acting analog from Basal Curves (D) (glargine or degludec, duration >24 h) replicates physiologic basal-plus-meal secretion far more safely than obsolete fixed 70/30 NPH (Curve C) and regular (Curve B) mixtures.",
+      "explanation": "Step 1. Curve A represents rapid-acting analogs (lispro, aspart, glulisine, onset 5–15 min, peak ~1 h, duration 3–5 h) that dissociate rapidly into monomers and can be injected right before meals, avoiding hypoglycemia if a meal is delayed. Step 2. Pairing Curve A with a peakless long-acting analog from Basal Curves (D) (glargine or degludec, duration >24 h) replicates physiologic basal-plus-meal secretion far more safely than obsolete fixed 70/30 NPH (Curve C) and regular (Curve B) mixtures.",
       "choice_rationales": [
-        "Incorrect: Curve B (regular insulin) peaks at 2–3 hours and lasts 5–10 hours, creating high risk of nocturnal hypoglycemia if dosed at bedtime, while Curve C (NPH) peaks erratically rather than matching lunch.",
-        "Correct: pairing rapid-acting Curve A (onset 5–15 min, peak 1 h, duration 3–5 h; injected right before meals) with peakless long-acting Basal Curves (D) (glargine/degludec, >24 h) replicates physiologic 24-hour insulin secretion safely.",
-        "Incorrect: fixed 70/30 NPH (Curve C) and regular (Curve B) mixtures require rigid meal timing, carry unpredictable overlapping peaks with hypoglycemia risk, and are considered obsolete for intensive type 1 therapy.",
-        "Incorrect: rapid-acting Curve A wears off within 3–5 hours, leaving prolonged insulin-free intervals overnight and between meals that rapidly trigger hyperglycemia and DKA without basal coverage."
+        "Incorrect. Curve B (regular insulin) peaks at 2–3 hours and lasts 5–10 hours, creating high risk of nocturnal hypoglycemia if dosed at bedtime, while Curve C (NPH) peaks erratically rather than matching lunch.",
+        "Correct. pairing rapid-acting Curve A (onset 5–15 min, peak 1 h, duration 3–5 h, injected right before meals) with peakless long-acting Basal Curves (D) (glargine/degludec, >24 h) replicates physiologic 24-hour insulin secretion safely.",
+        "Incorrect. fixed 70/30 NPH (Curve C) and regular (Curve B) mixtures require rigid meal timing, carry unpredictable overlapping peaks with hypoglycemia risk, and are considered obsolete for intensive type 1 therapy.",
+        "Incorrect. rapid-acting Curve A wears off within 3–5 hours, leaving prolonged insulin-free intervals overnight and between meals that rapidly trigger hyperglycemia and DKA without basal coverage."
       ],
       "citations": [
         {
@@ -3790,7 +3790,7 @@
       "condition_name": "Carbohydrate counting and insulin titration",
       "condition_overview": "Mealtime rapid-acting dose equals meal carbohydrates divided by the insulin-to-carb ratio (60 g / 15 = 4 units/meal, 12 units/day); fasting glucose guides basal dosing while 1–2 h postprandial glucose guides mealtime dosing.",
       "tested_concept": "60 g carbohydrate at 1 U per 15 g requires 4 units per meal (12 units/day); judge basal insulin by fasting/premeal glucose and mealtime bolus by 1–2 h postprandial glucose",
-      "scenario": "A 25-year-old woman with childhood-onset type 1 diabetes weighing 64 kg (normal BMI, no complications, intact hypoglycemia awareness) has been using older over-the-counter insulin regimens. She now has insurance covering injectable insulin analogs (no pump or CGM) and wants tighter glycemic control. She eats three structured meals daily, each containing 60 g of carbohydrate, and uses an insulin-to-carbohydrate ratio of 1 unit per 15 g of carbohydrate.",
+      "scenario": "A 25-year-old woman with childhood-onset type 1 diabetes weighing 64 kg (normal BMI, no complications, intact hypoglycemia awareness) has been using older over-the-counter insulin and now has insurance covering injectable insulin analogs (no pump or CGM).\nPresentation — She wants tighter glycemic control, plans to conceive within 2 years, and asks about basal-bolus insulin options, carbohydrate counting, and emergency hypoglycemia safety.",
       "lead_in": "How many units of rapid-acting insulin should she take before each 60 g carbohydrate meal, and which fingerstick timing specifically assesses whether that mealtime dose is appropriate?",
       "stem": "How many units of rapid-acting insulin should she take before each 60 g carbohydrate meal, and which fingerstick timing specifically assesses whether that mealtime dose is appropriate?",
       "options": [
@@ -3802,10 +3802,10 @@
       "correct_index": 2,
       "explanation": "Step 1. At an insulin-to-carbohydrate ratio of 1 unit per 15 g, each 60 g meal requires 60 ÷ 15 = 4 units of rapid-acting insulin (12 mealtime units total across three meals). Step 2. Mealtime bolus adequacy is judged by capillary glucose 1–2 hours after the start of the meal (ADA goal <180 mg/dL), whereas basal insulin adequacy is judged by fasting and premeal glucose (ADA goal 80–130 mg/dL).",
       "choice_rationales": [
-        "Incorrect: 12 units is her total daily mealtime sum across all three 60 g meals (3 × 4 units); injecting 12 units before a single 60 g meal would triple the required dose and cause severe hypoglycemia.",
-        "Incorrect: fasting morning glucose reflects overnight hepatic glucose output and guides adjustment of her long-acting basal insulin, whereas mealtime bolus dosing is judged 1–2 hours after eating.",
-        "Correct: dividing 60 g carbohydrate by 15 g/unit yields 4 units of rapid-acting insulin per meal (12 units/day), and checking capillary glucose 1–2 hours after starting the meal (goal <180 mg/dL) directly assesses bolus adequacy.",
-        "Incorrect: 2 units covers only 30 g of carbohydrate (underdosing a 60 g meal by half), and weekly HbA1c cannot detect acute dose changes because glycation reflects the 90–120 day red cell lifespan."
+        "Incorrect. 12 units is her total daily mealtime sum across all three 60 g meals (3 × 4 units). Injecting 12 units before a single 60 g meal would triple the required dose and cause severe hypoglycemia.",
+        "Incorrect. fasting morning glucose reflects overnight hepatic glucose output and guides adjustment of her long-acting basal insulin, whereas mealtime bolus dosing is judged 1–2 hours after eating.",
+        "Correct. dividing 60 g carbohydrate by 15 g/unit yields 4 units of rapid-acting insulin per meal (12 units/day), and checking capillary glucose 1–2 hours after starting the meal (goal <180 mg/dL) directly assesses bolus adequacy.",
+        "Incorrect. 2 units covers only 30 g of carbohydrate (underdosing a 60 g meal by half), and weekly HbA1c cannot detect acute dose changes because glycation reflects the 90–120 day red cell lifespan."
       ],
       "citations": [
         {
@@ -3852,7 +3852,7 @@
       "condition_name": "Type 1 diabetes safety and self-care",
       "condition_overview": "Hypoglycemia is the main limit on tight control; patients need fast oral sugar, trained family glucagon rescue if unresponsive, medical ID, and injection-site rotation to prevent lipohypertrophy.",
       "tested_concept": "Rotate injection sites to prevent lipohypertrophy, carry fast oral sugar and medical ID, train family to administer glucagon if unresponsive, and expect aerobic exercise to lower insulin need via GLUT4",
-      "scenario": "A 25-year-old woman with childhood-onset type 1 diabetes weighing 64 kg (normal BMI, no complications, intact hypoglycemia awareness) has been using older over-the-counter insulin regimens. She now has insurance covering injectable insulin analogs (no pump or CGM) and wants tighter glycemic control. She eats three structured meals daily, each containing 60 g of carbohydrate, and uses an insulin-to-carbohydrate ratio of 1 unit per 15 g of carbohydrate.",
+      "scenario": "A 25-year-old woman with childhood-onset type 1 diabetes weighing 64 kg (normal BMI, no complications, intact hypoglycemia awareness) has been using older over-the-counter insulin and now has insurance covering injectable insulin analogs (no pump or CGM).\nPresentation — She wants tighter glycemic control, plans to conceive within 2 years, and asks about basal-bolus insulin options, carbohydrate counting, and emergency hypoglycemia safety.",
       "lead_in": "Before starting her intensive regimen, which counseling point accurately addresses both severe outpatient hypoglycemia rescue and a local complication of repeated insulin injections?",
       "stem": "Before starting her intensive regimen, which counseling point accurately addresses both severe outpatient hypoglycemia rescue and a local complication of repeated insulin injections?",
       "options": [
@@ -3862,12 +3862,12 @@
         "Train family to give glucagon if unresponsive, and rotate sites to prevent lipohypertrophy"
       ],
       "correct_index": 3,
-      "explanation": "Step 1. Hypoglycemia is the primary factor limiting tight glycemic control: mild episodes are treated with fast oral sugar, whereas an unresponsive outpatient requires injectable or intranasal glucagon given by trained family or friends (or IV 50% glucose in hospital). Step 2. Rotating subcutaneous injection sites prevents and slowly reverses lipohypertrophy (which otherwise causes erratic insulin absorption), while exercise increases insulin-independent GLUT4 uptake and may lower insulin requirements.",
+      "explanation": "Step 1. Hypoglycemia is the primary factor limiting tight glycemic control — mild episodes are treated with fast oral sugar, whereas an unresponsive outpatient requires injectable or intranasal glucagon given by trained family or friends (or IV 50% glucose in hospital). Step 2. Rotating subcutaneous injection sites prevents and slowly reverses lipohypertrophy (which otherwise causes erratic insulin absorption), while exercise increases insulin-independent GLUT4 uptake and may lower insulin requirements.",
       "choice_rationales": [
-        "Incorrect: annual microvascular screening in type 1 diabetes begins 5 years after diagnosis (not waiting until age 40), and pregnancy planning requires stricter preconception glycemic targets rather than deferring until A1c is 9%.",
-        "Incorrect: giving oral juice to an unresponsive patient risks pulmonary aspiration, and repeatedly injecting into the exact same abdominal spot induces subcutaneous lipohypertrophy with erratic insulin absorption.",
-        "Incorrect: basal insulin must never be omitted during acute illness because counter-regulatory hormones can trigger DKA within a day, and exercise raises insulin-independent GLUT4 uptake to lower rather than increase insulin need.",
-        "Correct: training family or friends to give injectable or intranasal glucagon safely rescues an unresponsive outpatient without aspiration risk, and rotating subcutaneous injection sites prevents and reverses lipohypertrophy."
+        "Incorrect. annual microvascular screening in type 1 diabetes begins 5 years after diagnosis (not waiting until age 40), and pregnancy planning requires stricter preconception glycemic targets rather than deferring until A1c is 9%.",
+        "Incorrect. giving oral juice to an unresponsive patient risks pulmonary aspiration, and repeatedly injecting into the exact same abdominal spot induces subcutaneous lipohypertrophy with erratic insulin absorption.",
+        "Incorrect. basal insulin must never be omitted during acute illness because counter-regulatory hormones can trigger DKA within a day, and exercise raises insulin-independent GLUT4 uptake to lower rather than increase insulin need.",
+        "Correct. training family or friends to give injectable or intranasal glucagon safely rescues an unresponsive outpatient without aspiration risk, and rotating subcutaneous injection sites prevents and reverses lipohypertrophy."
       ],
       "citations": [
         {
@@ -3914,7 +3914,7 @@
       "condition_name": "Moderately increased albuminuria (microalbuminuria)",
       "condition_overview": "A spot UACR of 30–299 mg/g defines moderately increased albuminuria, a screening marker of diabetic nephropathy that should be confirmed with at least two additional samples over 3–6 months.",
       "tested_concept": "UACR 158 mg/g falls in the moderately increased albuminuria range (30–299 mg/g), is missed by routine dipsticks, and requires confirmation with at least two more samples over 3–6 months",
-      "scenario": "A 62-year-old woman with type 2 diabetes diagnosed 3 years ago (previously stopped metformin), hypertension, hyperlipidemia, and BMI 36.6 kg/m² presents for her annual visit taking amlodipine 10 mg, hydrochlorothiazide 12.5 mg, and aspirin 81 mg daily. She is asymptomatic and does not smoke. Exam: BP 144/95 mmHg, normal monofilament, tuning fork, and pedal pulses. Labs: HbA1c 10.1%, random glucose 302 mg/dL, creatinine 1.0 mg/dL, LDL 176 mg/dL, HDL 37 mg/dL, triglycerides 302 mg/dL, and spot urine albumin-to-creatinine ratio (UACR) 158 mg/g (normal <30).",
+      "scenario": "A 62-year-old woman with type 2 diabetes diagnosed 3 years ago (previously stopped metformin), hypertension, hyperlipidemia, and BMI 36.6 kg/m² presents for her annual visit taking lisinopril, atorvastatin, and aspirin 81 mg daily. She is asymptomatic and does not smoke.\nExam — BP 144/95 mmHg, with normal monofilament, tuning fork, and pedal pulses.\nLabs — HbA1c 10.1%, random glucose 302 mg/dL, creatinine 1.0 mg/dL, LDL 176 mg/dL, HDL 37 mg/dL, triglycerides 302 mg/dL, and spot urine albumin-to-creatinine ratio (UACR) 158 mg/g (normal <30).",
       "lead_in": "How should her spot urine albumin-to-creatinine ratio of 158 mg/g be classified and confirmed?",
       "stem": "How should her spot urine albumin-to-creatinine ratio of 158 mg/g be classified and confirmed?",
       "options": [
@@ -3926,10 +3926,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Spot UACR between 30 and 299 mg/g (her value is 158 mg/g) classifies as moderately increased albuminuria (microalbuminuria), an early marker of diabetic nephropathy that routine protein dipsticks miss. Step 2. Because transient factors can elevate urinary albumin, confirm persistent albuminuria with at least two additional samples over 3–6 months, alongside checking eGFR, liver tests, baseline EKG, and annual dilated eye and foot exams from diagnosis.",
       "choice_rationales": [
-        "Correct: a spot UACR of 158 mg/g sits squarely in moderately increased albuminuria (30–299 mg/g), an early marker of diabetic nephropathy that must be confirmed with at least two additional samples over 3–6 months.",
-        "Incorrect: severely increased albuminuria starts at ≥300 mg/g, and routine screening or confirmation of diabetic nephropathy relies on repeat UACR and eGFR rather than an invasive renal biopsy.",
-        "Incorrect: high-normal urinary albumin excretion is 10–29 mg/24 h; 158 mg/g is clearly abnormal and requires confirmation over 3–6 months plus annual nephropathy monitoring from diagnosis in type 2 diabetes.",
-        "Incorrect: routine urine protein dipsticks remain negative at the microalbuminuria stage because they miss small amounts of ordinary albumin; dipsticks cannot confirm or exclude moderately increased albuminuria."
+        "Correct. a spot UACR of 158 mg/g sits squarely in moderately increased albuminuria (30–299 mg/g), an early marker of diabetic nephropathy that must be confirmed with at least two additional samples over 3–6 months.",
+        "Incorrect. severely increased albuminuria starts at ≥300 mg/g, and routine screening or confirmation of diabetic nephropathy relies on repeat UACR and eGFR rather than an invasive renal biopsy.",
+        "Incorrect. high-normal urinary albumin excretion is 10–29 mg/24 h. 158 mg/g is clearly abnormal and requires confirmation over 3–6 months plus annual nephropathy monitoring from diagnosis in type 2 diabetes.",
+        "Incorrect. routine urine protein dipsticks remain negative at the microalbuminuria stage because they miss small amounts of ordinary albumin. Dipsticks cannot confirm or exclude moderately increased albuminuria."
       ],
       "citations": [
         {
@@ -3974,7 +3974,7 @@
       "condition_name": "Cardiorenal-guided T2DM therapy and metformin eGFR limits",
       "condition_overview": "In type 2 diabetes with obesity, high CV risk, and albuminuria, GLP-1 agonists and SGLT2 inhibitors provide cardiovascular, renal, and weight benefits, while metformin is contraindicated at eGFR <30 and not initiated at 30–44 mL/min/1.73 m².",
       "tested_concept": "Choose a GLP-1 receptor agonist and/or SGLT2 inhibitor (plus metformin if eGFR permits: do not initiate at 30–44, contraindicated <30) rather than sulfonylureas or pioglitazone",
-      "scenario": "A 62-year-old woman with type 2 diabetes diagnosed 3 years ago (previously stopped metformin), hypertension, hyperlipidemia, and BMI 36.6 kg/m² presents for her annual visit taking amlodipine 10 mg, hydrochlorothiazide 12.5 mg, and aspirin 81 mg daily. She is asymptomatic and does not smoke. Exam: BP 144/95 mmHg, normal monofilament, tuning fork, and pedal pulses. Labs: HbA1c 10.1%, random glucose 302 mg/dL, creatinine 1.0 mg/dL, LDL 176 mg/dL, HDL 37 mg/dL, triglycerides 302 mg/dL, and spot urine albumin-to-creatinine ratio (UACR) 158 mg/g (normal <30).",
+      "scenario": "A 62-year-old woman with type 2 diabetes diagnosed 3 years ago (previously stopped metformin), hypertension, hyperlipidemia, and BMI 36.6 kg/m² presents for her annual visit taking lisinopril, atorvastatin, and aspirin 81 mg daily. She is asymptomatic and does not smoke.\nExam — BP 144/95 mmHg, with normal monofilament, tuning fork, and pedal pulses.\nLabs — HbA1c 10.1%, random glucose 302 mg/dL, creatinine 1.0 mg/dL, LDL 176 mg/dL, HDL 37 mg/dL, triglycerides 302 mg/dL, and spot urine albumin-to-creatinine ratio (UACR) 158 mg/g (normal <30).",
       "lead_in": "Alongside lifestyle counseling, which glucose-lowering strategy best aligns with her obesity, high cardiovascular risk, and albuminuria while respecting renal safety limits?",
       "stem": "Alongside lifestyle counseling, which glucose-lowering strategy best aligns with her obesity, high cardiovascular risk, and albuminuria while respecting renal safety limits?",
       "options": [
@@ -3984,12 +3984,12 @@
         "High-dose metformin regardless of eGFR because creatinine is 1.0 mg/dL"
       ],
       "correct_index": 1,
-      "explanation": "Step 1. With HbA1c 10.1%, BMI 36.6, metabolic syndrome, and albuminuria, ADA Standards prioritize agents with proven cardiovascular, kidney, and weight benefits—specifically a GLP-1 receptor agonist (e.g., semaglutide) and/or an SGLT2 inhibitor (e.g., empagliflozin, dapagliflozin, canagliflozin). Step 2. Metformin is weight-neutral and lowers macrovascular events, LDL, and triglycerides, but eGFR must be checked first (contraindicated if <30 mL/min/1.73 m²; do not initiate at 30–44 due to lactic acidosis risk); sulfonylureas and pioglitazone (weight gain, fluid retention, heart failure) are not preferred.",
+      "explanation": "Step 1. With HbA1c 10.1%, BMI 36.6, metabolic syndrome, and albuminuria, ADA Standards prioritize agents with proven cardiovascular, kidney, and weight benefits—specifically a GLP-1 receptor agonist (e.g., semaglutide) and/or an SGLT2 inhibitor (e.g., empagliflozin, dapagliflozin, canagliflozin). Step 2. Metformin is weight-neutral and lowers macrovascular events, LDL, and triglycerides, but eGFR must be checked first (contraindicated if <30 mL/min/1.73 m², do not initiate at 30–44 due to lactic acidosis risk). Sulfonylureas and pioglitazone (weight gain, fluid retention, heart failure) are not preferred.",
       "choice_rationales": [
-        "Incorrect: pioglitazone promotes PPAR-γ–mediated fluid retention, weight gain, and heart failure decompensation, while sulfonylureas cause hypoglycemia and weight gain without cardiovascular or renal protection.",
-        "Correct: ADA Standards prioritize GLP-1 receptor agonists and/or SGLT2 inhibitors for proven cardiovascular, renal (albuminuria), and weight benefits, adding metformin only after verifying eGFR safety (contraindicated <30; do not initiate at 30–44).",
-        "Incorrect: exogenous insulin is rarely first-line in type 2 diabetes because early disease reflects insulin resistance with compensatory hyperinsulinemia, and insulin adds hypoglycemia and weight-gain risks.",
-        "Incorrect: a serum creatinine of 1.0 mg/dL alone does not establish renal safety in a 62-year-old; eGFR must be calculated because metformin is contraindicated below 30 mL/min/1.73 m² due to lactic acidosis risk."
+        "Incorrect. pioglitazone promotes PPAR-γ–mediated fluid retention, weight gain, and heart failure decompensation, while sulfonylureas cause hypoglycemia and weight gain without cardiovascular or renal protection.",
+        "Correct. ADA Standards prioritize GLP-1 receptor agonists and/or SGLT2 inhibitors for proven cardiovascular, renal (albuminuria), and weight benefits, adding metformin only after verifying eGFR safety (contraindicated <30, do not initiate at 30–44).",
+        "Incorrect. exogenous insulin is rarely first-line in type 2 diabetes because early disease reflects insulin resistance with compensatory hyperinsulinemia, and insulin adds hypoglycemia and weight-gain risks.",
+        "Incorrect. a serum creatinine of 1.0 mg/dL alone does not establish renal safety in a 62-year-old. EGFR must be calculated because metformin is contraindicated below 30 mL/min/1.73 m² due to lactic acidosis risk."
       ],
       "citations": [
         {
@@ -4040,7 +4040,7 @@
       "condition_name": "Comprehensive cardiovascular and renal risk reduction in T2DM",
       "condition_overview": "Diabetes is a coronary disease equivalent; comprehensive management includes a statin for dyslipidemia, an ACE inhibitor or ARB for hypertension with albuminuria, reassessment of primary-prevention aspirin against GI bleeding risk, and consideration of finerenone for diabetic kidney disease.",
       "tested_concept": "Start a statin (CAD equivalent, LDL 176), add an ACE inhibitor or ARB for HTN + albuminuria (with finerenone as an additional kidney-protective MRA option), and reassess aspirin benefit against GI bleeding risk",
-      "scenario": "A 62-year-old woman with type 2 diabetes diagnosed 3 years ago (previously stopped metformin), hypertension, hyperlipidemia, and BMI 36.6 kg/m² presents for her annual visit taking amlodipine 10 mg, hydrochlorothiazide 12.5 mg, and aspirin 81 mg daily. She is asymptomatic and does not smoke. Exam: BP 144/95 mmHg, normal monofilament, tuning fork, and pedal pulses. Labs: HbA1c 10.1%, random glucose 302 mg/dL, creatinine 1.0 mg/dL, LDL 176 mg/dL, HDL 37 mg/dL, triglycerides 302 mg/dL, and spot urine albumin-to-creatinine ratio (UACR) 158 mg/g (normal <30).",
+      "scenario": "A 62-year-old woman with type 2 diabetes diagnosed 3 years ago (previously stopped metformin), hypertension, hyperlipidemia, and BMI 36.6 kg/m² presents for her annual visit taking lisinopril, atorvastatin, and aspirin 81 mg daily. She is asymptomatic and does not smoke.\nExam — BP 144/95 mmHg, with normal monofilament, tuning fork, and pedal pulses.\nLabs — HbA1c 10.1%, random glucose 302 mg/dL, creatinine 1.0 mg/dL, LDL 176 mg/dL, HDL 37 mg/dL, triglycerides 302 mg/dL, and spot urine albumin-to-creatinine ratio (UACR) 158 mg/g (normal <30).",
       "lead_in": "Beyond glucose-lowering drugs, which comprehensive cardiovascular and renal regimen is most appropriate for her hypertension (144/95 mmHg), LDL 176 mg/dL, albuminuria, and current daily aspirin?",
       "stem": "Beyond glucose-lowering drugs, which comprehensive cardiovascular and renal regimen is most appropriate for her hypertension (144/95 mmHg), LDL 176 mg/dL, albuminuria, and current daily aspirin?",
       "options": [
@@ -4052,10 +4052,10 @@
       "correct_index": 2,
       "explanation": "Step 1. Diabetes is a coronary artery disease equivalent with accelerated atherogenesis, making a statin essential for her LDL of 176 mg/dL, while hypertension (144/95) plus albuminuria (158 mg/g) strongly indicates an ACE inhibitor (or ARB if cough occurs) to dilate the efferent arteriole and lower glomerular pressure (with finerenone also able to slow diabetic kidney disease). Step 2. Although diabetes creates sticky platelets, routine primary-prevention aspirin remains controversial and must be weighed against peptic ulcer and GI bleeding risk.",
       "choice_rationales": [
-        "Incorrect: uncontrolled hypertension (144/95 mmHg) multiplies both macrovascular and microvascular diabetic injury; blood pressure must be strictly controlled rather than stopping antihypertensives.",
-        "Incorrect: diabetes is a coronary artery disease equivalent warranting statin therapy well below LDL 190 mg/dL, and escalating aspirin to 325 mg increases GI bleeding without proven primary-prevention benefit.",
-        "Correct: a statin targets accelerated atherogenesis (CAD equivalent, LDL 176), an ACE inhibitor or ARB lowers intraglomerular pressure in hypertension with albuminuria (with finerenone as another CKD option), and daily aspirin requires weighing bleeding risk.",
-        "Incorrect: ACE inhibitors and ARBs—not thiazide diuretics—dilate the efferent glomerular arteriole to reduce intraglomerular filtration pressure and slow diabetic nephropathy."
+        "Incorrect. uncontrolled hypertension (144/95 mmHg) multiplies both macrovascular and microvascular diabetic injury. Blood pressure must be strictly controlled rather than stopping antihypertensives.",
+        "Incorrect. diabetes is a coronary artery disease equivalent warranting statin therapy well below LDL 190 mg/dL, and escalating aspirin to 325 mg increases GI bleeding without proven primary-prevention benefit.",
+        "Correct. a statin targets accelerated atherogenesis (CAD equivalent, LDL 176), an ACE inhibitor or ARB lowers intraglomerular pressure in hypertension with albuminuria (with finerenone as another CKD option), and daily aspirin requires weighing bleeding risk.",
+        "Incorrect. ACE inhibitors and ARBs—not thiazide diuretics—dilate the efferent glomerular arteriole to reduce intraglomerular filtration pressure and slow diabetic nephropathy."
       ],
       "citations": [
         {

@@ -792,10 +792,10 @@ function formatRichText(text){
     const lines=String(text||'').split('\n').map(l=>l.trim()).filter(Boolean);
     if(!lines.length)return '';
     const out=[];let bullets=[];
-    const flush=()=>{if(bullets.length){out.push(`<ul class="scenario-list">${bullets.map(item=>{const m=item.match(/^([^:]{2,48}):\s*(.+)$/);return m?`<li><strong>${esc(m[1])}:</strong> ${esc(m[2])}</li>`:`<li>${esc(item)}</li>`;}).join('')}</ul>`);bullets=[];}};
+    const flush=()=>{if(bullets.length){out.push(`<ul class="scenario-list">${bullets.map(item=>{const m=item.match(/^([^—:]{2,48})(?:\s+—\s+|:\s*)(.+)$/);return m?`<li><strong>${esc(m[1])}</strong> — ${esc(m[2])}</li>`:`<li>${esc(item)}</li>`;}).join('')}</ul>`);bullets=[];}};
     for(const line of lines){
         if(line.startsWith('• ')){bullets.push(line.slice(2).trim());}
-        else{flush();const m=line.match(/^(Exam|Labs|Vitals|Imaging|MRI|History|Presentation):\s*(.+)$/);out.push(m?`<p><strong>${esc(m[1])}:</strong> ${esc(m[2])}</p>`:`<p>${esc(line)}</p>`);}
+        else{flush();const m=line.match(/^(Exam|Labs|Vitals|Imaging|MRI|History|Presentation|Post-op|Workup)(?:\s+—\s+|:\s*)(.+)$/);out.push(m?`<p><strong>${esc(m[1])}</strong> — ${esc(m[2])}</p>`:`<p>${esc(line)}</p>`);}
     }
     flush();
     return out.join('');
