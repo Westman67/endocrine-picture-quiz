@@ -23903,7 +23903,7 @@
         "Increased insulin and decreased glucagon stimulate ketogenesis."
       ],
       "correct_index": 3,
-      "explanation": "Insulin falls and glucagon rises. Hormone-sensitive lipase activation increases lipolysis and free-fatty-acid delivery to liver. Hepatic β-oxidation generates excess acetyl-CoA, producing acetoacetate and β-hydroxybutyrate as brain fuel. Insulin normally restrains lipolysis and supports fetal growth. The review links uncontrolled maternal diabetes to large-for-gestational-age infants and flags the pathway in diabetes and hypoglycemia.",
+      "explanation": "During fasting, falling insulin is a key catabolic signal. It releases the brake on adipose lipolysis, increasing free fatty acid delivery to the liver. With glucagon rising, hepatic β-oxidation supplies acetyl-CoA for production of acetoacetate and β-hydroxybutyrate. The Dec 2 lecture and the ScholarRx Energy Homeostasis Brick both link low insulin to ketogenesis.\n\nThe review links uncontrolled maternal diabetes to large-for-gestational-age infants and flags the pathway in diabetes and hypoglycemia.",
       "citations": [
         {
           "document": "E36 Quiz 2 source handout, lower slide",
@@ -23912,6 +23912,22 @@
         {
           "document": "E36 Quiz 2 source handout, upper slide",
           "page": 6
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis (Dec 2), slides 9 and 23",
+          "page": null
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis lecture notes",
+          "page": 3
+        },
+        {
+          "document": "ScholarRx Energy Homeostasis Brick (cited in the Quiz 2 follow-up)",
+          "page": null
+        },
+        {
+          "document": "Pushpa Viswanathan, Quiz 2 review Follow up and Good news! (Dec 11, 2026)",
+          "page": null
         }
       ],
       "source_review": {
@@ -24061,7 +24077,7 @@
         "Glycogen phosphorylase is phosphorylated and inhibited."
       ],
       "correct_index": 2,
-      "explanation": "Glucagon and epinephrine increase cAMP and activate PKA. PKA activates phosphorylase kinase, which phosphorylates glycogen phosphorylase and promotes glycogenolysis. Fasting favors phosphorylation, active phosphorylase and reduced synthase activity. Fed-state insulin favors dephosphorylation, lower phosphorylase activity and active synthase.",
+      "explanation": "Glucagon and epinephrine increase cAMP and activate PKA. PKA activates phosphorylase kinase, which phosphorylates glycogen phosphorylase. The phosphorylated enzyme is active during fasting and promotes glycogen breakdown. Fasting reduces glycogen synthase activity. In the fed state, insulin favors dephosphorylation, lower phosphorylase activity and active glycogen synthase.\n\nThe Dec 2 lecture and the Energy Homeostasis Brick describe fasting glycogenolysis through cAMP signaling. The Nov 20 and 24 signaling lectures supply the link between cAMP–PKA signaling and phosphorylation-dependent activation.",
       "citations": [
         {
           "document": "E36 Quiz 2 source handout, lower slide",
@@ -24070,6 +24086,22 @@
         {
           "document": "E36 Quiz 2 source handout, upper slide",
           "page": 10
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis lecture notes (Dec 2)",
+          "page": 3
+        },
+        {
+          "document": "Nov 20 and Nov 24 signaling lectures (cited in the Quiz 2 follow-up)",
+          "page": null
+        },
+        {
+          "document": "ScholarRx Energy Homeostasis Brick (cited in the Quiz 2 follow-up)",
+          "page": null
+        },
+        {
+          "document": "Pushpa Viswanathan, Quiz 2 review Follow up and Good news! (Dec 11, 2026)",
+          "page": null
         }
       ],
       "source_review": {
@@ -24130,11 +24162,23 @@
         "Phospholipase A₂"
       ],
       "correct_index": 2,
-      "explanation": "The review keys HSL in this PKA-regulated fasting scenario. It links low insulin and high catecholamines to mobilization of stored lipid, and contrasts that with LPL acting on circulating chylomicrons and VLDL. This reproduces the source key rather than assigning the first hydrolysis step.",
+      "explanation": "In the course review, hormone-sensitive lipase (HSL) is the enzyme keyed for this PKA-regulated fasting scenario. Epinephrine stimulates adipose lipolysis, and falling insulin relieves suppression of adipose lipase activity. Adipose triglyceride lipase (ATGL) catalyzes the first hydrolysis step. Lipoprotein lipase (LPL) acts on circulating triglycerides in chylomicrons and VLDL.",
       "citations": [
         {
           "document": "E36 Quiz 2 source handout, lower slide",
           "page": 11
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis (Dec 2), slide 26",
+          "page": null
+        },
+        {
+          "document": "E20 Physiology of Energy Homeostasis lecture notes",
+          "page": 5
+        },
+        {
+          "document": "Pushpa Viswanathan, Quiz 2 review Follow up and Good news! (Dec 11, 2026)",
+          "page": null
         }
       ],
       "source_review": {
