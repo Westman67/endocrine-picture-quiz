@@ -66,7 +66,7 @@
         }
       ],
       "choice_images": [
-        null,
+        [],
         [
           {
             "image": "assets/display/slide-c4c84ea64deedf6b51c2.webp",
@@ -74,8 +74,8 @@
             "source": "Lecture E5 (p. 31)"
           }
         ],
-        null,
-        null
+        [],
+        []
       ],
       "final_topic": "pituitary",
       "final_focus": false
@@ -155,9 +155,9 @@
             "source": "Lecture E9 (p. 15)"
           }
         ],
-        null,
-        null,
-        null
+        [],
+        [],
+        []
       ],
       "final_topic": "pituitary",
       "final_focus": false
@@ -240,7 +240,7 @@
             "source": "Lecture E15"
           }
         ],
-        null,
+        [],
         [
           {
             "image": "assets/display/exp-26e932d89bcd.webp",
@@ -406,13 +406,13 @@
         ],
         [
           {
-            "image": "assets/display/slide-41506fd1c26b0500.webp",
-            "caption": "Pancreatic Islet Cell Types & Paracrine Somatostatin",
-            "source": "Lecture E28 (p. 4)"
+            "image": "assets/display/exp-93dd3454d859.webp",
+            "caption": "Somatostatin Peptides and Octreotide",
+            "source": "Lecture E6"
           }
         ],
-        null,
-        null
+        [],
+        []
       ],
       "final_topic": "pituitary",
       "final_focus": false
@@ -483,9 +483,9 @@
             "source": "Lecture E1 (p. 13)"
           }
         ],
-        null,
-        null,
-        null
+        [],
+        [],
+        []
       ],
       "final_topic": "pituitary",
       "final_focus": false
@@ -572,9 +572,9 @@
         ],
         [
           {
-            "image": "assets/display/slide-41506fd1c26b0500.webp",
-            "caption": "Pancreatic Islet Cell Types & Paracrine Somatostatin",
-            "source": "Lecture E28 (p. 4)"
+            "image": "assets/display/exp-93dd3454d859.webp",
+            "caption": "Somatostatin Peptides and Octreotide",
+            "source": "Lecture E6"
           }
         ]
       ],
@@ -640,7 +640,7 @@
         }
       ],
       "choice_images": [
-        null,
+        [],
         [
           {
             "image": "assets/display/slide-c9b0d15e9dc1545f5277.webp",
@@ -648,8 +648,8 @@
             "source": "Lecture E11 (p. 27)"
           }
         ],
-        null,
-        null
+        [],
+        []
       ],
       "final_topic": "pituitary",
       "final_focus": false
@@ -785,14 +785,14 @@
       ],
       "slide_image": "assets/display/slide-78bd4eb05e14daa78421.webp",
       "choice_images": [
-        null,
-        null,
-        null,
+        [],
+        [],
+        [],
         [
           {
-            "image": "assets/display/slide-41506fd1c26b0500.webp",
-            "caption": "Pancreatic Islet Cell Types & Paracrine Somatostatin",
-            "source": "Lecture E28 (p. 4)"
+            "image": "assets/display/exp-93dd3454d859.webp",
+            "caption": "Somatostatin Peptides and Octreotide",
+            "source": "Lecture E6"
           }
         ]
       ],
@@ -876,8 +876,8 @@
             "source": "Lecture E9 (p. 13)"
           }
         ],
-        null,
-        null,
+        [],
+        [],
         [
           {
             "image": "assets/display/slide-e78869589ac2cb9d9391.webp",
@@ -956,12 +956,12 @@
         }
       ],
       "choice_images": [
-        null,
+        [],
         [
           {
-            "image": "assets/display/slide-ec0c94fe7d49b1c93385.webp",
-            "caption": "Insulin / IGF1 Signaling",
-            "source": "Lecture E3 (p. 11)"
+            "image": "assets/display/slide-0f330a1fbdc378093285.webp",
+            "caption": "Acromegaly Diagnosis (IGF-1 & OGTT)",
+            "source": "Lecture E5 (p. 11)"
           }
         ],
         [
@@ -971,7 +971,7 @@
             "source": "Lecture E24"
           }
         ],
-        null
+        []
       ],
       "final_topic": "pituitary",
       "final_focus": false
@@ -1050,8 +1050,8 @@
             "source": "Lecture E11 (p. 28)"
           }
         ],
-        null,
-        null
+        [],
+        []
       ],
       "final_topic": "pituitary",
       "final_focus": false
@@ -1119,7 +1119,7 @@
         }
       ],
       "choice_images": [
-        null,
+        [],
         [
           {
             "image": "assets/display/slide-4b6e75a063688afbbbf0.webp",
@@ -1127,8 +1127,8 @@
             "source": "Lecture E15 (p. 20)"
           }
         ],
-        null,
-        null
+        [],
+        []
       ],
       "final_topic": "thyroid",
       "final_focus": false
@@ -1211,7 +1211,7 @@
             "source": "Lecture E12 (p. 15)"
           }
         ],
-        null
+        []
       ],
       "final_topic": "thyroid",
       "final_focus": false
@@ -1298,7 +1298,7 @@
             "source": "Lecture E15"
           }
         ],
-        null
+        []
       ],
       "final_topic": "thyroid",
       "final_focus": false
@@ -1359,8 +1359,8 @@
         }
       ],
       "choice_images": [
-        null,
-        null,
+        [],
+        [],
         [
           {
             "image": "assets/display/slide-051daf0529e7b5a4908f.webp",
@@ -1368,7 +1368,7 @@
             "source": "Lecture E17 (p. 8)"
           }
         ],
-        null
+        []
       ],
       "final_topic": "calcium_bone",
       "final_focus": false
@@ -1427,18 +1427,6 @@
           "caption": "Diagnostic serum Ca²⁺ vs. PTH quadrants across hypercalcemic disorders",
           "source": "Endo Pictures · E16/E17"
         }
-      ],
-      "choice_images": [
-        [
-          {
-            "image": "assets/display/slide-aa6922d6158fec9df10c.webp",
-            "caption": "Sporadic Parathyroid Adenoma",
-            "source": "Lecture E17 (p. 12)"
-          }
-        ],
-        null,
-        null,
-        null
       ],
       "final_topic": "calcium_bone",
       "final_focus": true
@@ -1522,12 +1510,12 @@
         ],
         [
           {
-            "image": "assets/display/slide-2f45d34f2883e689e70c.webp",
-            "caption": "GH, Mecasermin & Pegvisomant Pharmacology",
-            "source": "Lecture E6 (p. 11)"
+            "image": "assets/display/exp-1c268f72652e.webp",
+            "caption": "SERMs and Calcitonin",
+            "source": "Lecture E19"
           }
         ],
-        null
+        []
       ],
       "final_topic": "calcium_bone",
       "final_focus": true
@@ -1599,7 +1587,7 @@
             "source": "Lecture E24"
           }
         ],
-        null,
+        [],
         [
           {
             "image": "assets/display/exp-715f859e7830.webp",
@@ -1673,9 +1661,9 @@
             "source": "Lecture E24 (p. 4)"
           }
         ],
-        null,
-        null,
-        null
+        [],
+        [],
+        []
       ],
       "final_topic": "diabetes_adrenal",
       "final_focus": true
@@ -1738,13 +1726,7 @@
             "source": "Lecture E27"
           }
         ],
-        [
-          {
-            "image": "assets/display/exp-26e932d89bcd.webp",
-            "caption": "Synthetic Corticosteroid Relative Potency Table",
-            "source": "Lecture E24"
-          }
-        ],
+        [],
         [
           {
             "image": "assets/display/exp-e24e794e35e3.webp",
@@ -1811,7 +1793,7 @@
             "source": "Lecture E24 (p. 80)"
           }
         ],
-        null,
+        [],
         [
           {
             "image": "assets/display/exp-53d306308226.webp",
@@ -1885,9 +1867,9 @@
             "source": "Lecture E24 (p. 31)"
           }
         ],
-        null,
-        null,
-        null
+        [],
+        [],
+        []
       ],
       "final_topic": "diabetes_adrenal",
       "final_focus": true
@@ -1954,8 +1936,8 @@
             "source": "Lecture E29"
           }
         ],
-        null,
-        null
+        [],
+        []
       ],
       "final_topic": "diabetes_adrenal",
       "final_focus": true
@@ -2011,9 +1993,9 @@
             "source": "Lecture E23"
           }
         ],
-        null,
-        null,
-        null
+        [],
+        [],
+        []
       ],
       "final_topic": "calcium_bone",
       "final_focus": false,
@@ -2131,9 +2113,9 @@
             "source": "Lecture E17 (p. 8)"
           }
         ],
-        null,
-        null,
-        null
+        [],
+        [],
+        []
       ],
       "final_topic": "calcium_bone",
       "final_focus": true,
@@ -2251,13 +2233,13 @@
             "source": "Lecture E23"
           }
         ],
-        null,
-        null,
+        [],
+        [],
         [
           {
-            "image": "assets/display/slide-1376e84c296acfd8c2dc.webp",
-            "caption": "Rickets — Pediatric Wrist Radiograph",
-            "source": "Lecture E16 (p. 13)"
+            "image": "assets/display/exp-0d8d09c37ca5.webp",
+            "caption": "Vitamin D Synthesis Pathway",
+            "source": "Lecture E14"
           }
         ]
       ],
@@ -2377,7 +2359,7 @@
             "source": "Lecture E23"
           }
         ],
-        null,
+        [],
         [
           {
             "image": "assets/display/exp-731217bd0870.webp",
@@ -2509,8 +2491,8 @@
             "source": "Lecture E30"
           }
         ],
-        null,
-        null,
+        [],
+        [],
         [
           {
             "image": "assets/display/slide-f707369a3172e65e.webp",
@@ -2573,7 +2555,7 @@
             "source": "Lecture E30"
           }
         ],
-        null,
+        [],
         [
           {
             "image": "assets/display/exp-695238d1bd91.webp",
@@ -2791,7 +2773,7 @@
             "source": "Lecture E30"
           }
         ],
-        null,
+        [],
         [
           {
             "image": "assets/display/exp-e24e794e35e3.webp",
@@ -2861,9 +2843,9 @@
             "source": "Lecture E30"
           }
         ],
-        null,
-        null,
-        null
+        [],
+        [],
+        []
       ],
       "final_topic": "diabetes_adrenal",
       "final_focus": true
@@ -2923,7 +2905,7 @@
             "source": "Lecture E32 (p. 7)"
           }
         ],
-        null,
+        [],
         [
           {
             "image": "assets/display/slide-d0eb94df1bfe5efc.webp",
@@ -3036,8 +3018,8 @@
         }
       ],
       "choice_images": [
-        null,
-        null,
+        [],
+        [],
         [
           {
             "image": "assets/display/exp-fe118ceea9e4.webp",
@@ -3045,7 +3027,7 @@
             "source": "3rd party (Boards & Beyond)"
           }
         ],
-        null
+        []
       ],
       "final_topic": "diabetes_adrenal",
       "final_focus": true
@@ -3092,14 +3074,14 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/slide-f5d982f02347651ba887.webp",
-            "caption": "Rathke Cleft Cyst",
-            "source": "Lecture E5 (p. 27)"
+            "image": "assets/display/slide-44614e045a44de668d70.webp",
+            "caption": "Adamantinomatous vs. Papillary Craniopharyngioma",
+            "source": "Lecture E5 (p. 49)"
           }
         ],
-        null,
-        null,
-        null
+        [],
+        [],
+        []
       ],
       "final_topic": "diabetes_adrenal",
       "final_focus": true
@@ -3150,9 +3132,9 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/slide-aa6922d6158fec9df10c.webp",
-            "caption": "Sporadic Parathyroid Adenoma",
-            "source": "Lecture E17 (p. 12)"
+            "image": "assets/display/slide-051daf0529e7b5a4908f.webp",
+            "caption": "Parathyroid Hyperplasia",
+            "source": "Lecture E17 (p. 8)"
           }
         ],
         [
@@ -3169,7 +3151,7 @@
             "source": "Lecture E1 (p. 48)"
           }
         ],
-        null
+        []
       ],
       "final_topic": "calcium_bone",
       "final_focus": false
@@ -3229,9 +3211,9 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/slide-41506fd1c26b0500.webp",
-            "caption": "Pancreatic Islet Cell Types & Paracrine Somatostatin",
-            "source": "Lecture E28 (p. 4)"
+            "image": "assets/display/exp-93dd3454d859.webp",
+            "caption": "Somatostatin Peptides and Octreotide",
+            "source": "Lecture E6"
           }
         ],
         [
@@ -3241,12 +3223,12 @@
             "source": "Lecture E34"
           }
         ],
-        null,
+        [],
         [
           {
-            "image": "assets/display/slide-ec0c94fe7d49b1c93385.webp",
-            "caption": "Insulin / IGF1 Signaling",
-            "source": "Lecture E3 (p. 11)"
+            "image": "assets/display/slide-2f45d34f2883e689e70c.webp",
+            "caption": "GH, Mecasermin & Pegvisomant Pharmacology",
+            "source": "Lecture E6 (p. 11)"
           }
         ]
       ],
@@ -3293,7 +3275,7 @@
         }
       ],
       "choice_images": [
-        null,
+        [],
         [
           {
             "image": "assets/display/slide-2c530faed3d4806a.webp",
@@ -3308,7 +3290,7 @@
             "source": "Lecture E34"
           }
         ],
-        null
+        []
       ],
       "final_topic": "pituitary",
       "final_focus": false
@@ -3357,14 +3339,14 @@
         }
       ],
       "choice_images": [
-        null,
-        null,
-        null,
+        [],
+        [],
+        [],
         [
           {
-            "image": "assets/display/slide-ec0c94fe7d49b1c93385.webp",
-            "caption": "Insulin / IGF1 Signaling",
-            "source": "Lecture E3 (p. 11)"
+            "image": "assets/display/slide-0f330a1fbdc378093285.webp",
+            "caption": "Acromegaly Diagnosis (IGF-1 & OGTT)",
+            "source": "Lecture E5 (p. 11)"
           }
         ]
       ],
@@ -3427,12 +3409,12 @@
         ],
         [
           {
-            "image": "assets/display/slide-ec0c94fe7d49b1c93385.webp",
-            "caption": "Insulin / IGF1 Signaling",
-            "source": "Lecture E3 (p. 11)"
+            "image": "assets/display/slide-0f330a1fbdc378093285.webp",
+            "caption": "Acromegaly Diagnosis (IGF-1 & OGTT)",
+            "source": "Lecture E5 (p. 11)"
           }
         ],
-        null
+        []
       ],
       "final_topic": "diabetes_adrenal",
       "final_focus": false
@@ -3495,18 +3477,12 @@
             "source": "Lecture E21 (p. 17)"
           }
         ],
+        [],
         [
           {
-            "image": "assets/display/slide-ec0c94fe7d49b1c93385.webp",
-            "caption": "Insulin / IGF1 Signaling",
-            "source": "Lecture E3 (p. 11)"
-          }
-        ],
-        [
-          {
-            "image": "assets/display/slide-aa6922d6158fec9df10c.webp",
-            "caption": "Sporadic Parathyroid Adenoma",
-            "source": "Lecture E17 (p. 12)"
+            "image": "assets/display/slide-051daf0529e7b5a4908f.webp",
+            "caption": "Parathyroid Hyperplasia",
+            "source": "Lecture E17 (p. 8)"
           }
         ]
       ],
@@ -3564,7 +3540,7 @@
             "source": "3rd party (EX.5)"
           }
         ],
-        null,
+        [],
         [
           {
             "image": "assets/display/exp-0430053a78ce.webp",
@@ -3638,7 +3614,7 @@
             "source": "Lecture E29"
           }
         ],
-        null,
+        [],
         [
           {
             "image": "assets/display/slide-746384c9d4f97706.webp",
@@ -3704,7 +3680,7 @@
             "source": "Lecture E35 (p. 9)"
           }
         ],
-        null,
+        [],
         [
           {
             "image": "assets/display/slide-1007e5f8f8b62f69e359.webp",
@@ -3822,8 +3798,8 @@
         }
       ],
       "choice_images": [
-        null,
-        null,
+        [],
+        [],
         [
           {
             "image": "assets/display/slide-746384c9d4f97706.webp",
@@ -3831,7 +3807,7 @@
             "source": "Lecture E35 (p. 9)"
           }
         ],
-        null
+        []
       ],
       "final_topic": "diabetes_adrenal",
       "final_focus": true
@@ -3884,9 +3860,9 @@
         }
       ],
       "choice_images": [
-        null,
-        null,
-        null,
+        [],
+        [],
+        [],
         [
           {
             "image": "assets/display/exp-50b01925a071.webp",
@@ -3952,8 +3928,8 @@
             "source": "Lecture E35"
           }
         ],
-        null,
-        null
+        [],
+        []
       ],
       "final_topic": "diabetes_adrenal",
       "final_focus": false
@@ -4012,7 +3988,7 @@
             "source": "Lecture E35"
           }
         ],
-        null,
+        [],
         [
           {
             "image": "assets/display/exp-0ede68fecd80.webp",
@@ -4068,8 +4044,8 @@
         }
       ],
       "choice_images": [
-        null,
-        null,
+        [],
+        [],
         [
           {
             "image": "assets/display/exp-93638de0c988.webp",
@@ -4077,7 +4053,7 @@
             "source": "Lecture E35"
           }
         ],
-        null
+        []
       ],
       "final_topic": "diabetes_adrenal",
       "final_focus": false
