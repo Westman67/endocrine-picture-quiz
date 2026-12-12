@@ -80,7 +80,7 @@ export const COMBINED = {
 };
 
 export const EXAM_SCOPE_KEY = 'endocrine-exam-scope-v1';
-export const DEFAULT_EXAM_SCOPE = 'postquiz';
+export const DEFAULT_EXAM_SCOPE = 'final';
 export const EXAM_SCOPES = [
     { id: 'quiz1', label: 'Quiz 1', detail: 'E1–E9 · EX.1–EX.5 · Q1' },
     { id: 'quiz2', label: 'Quiz 2', detail: 'E10–E20 · E23 · E36 · EL · EX.6,7,9,10' },

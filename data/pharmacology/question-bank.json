@@ -10065,6 +10065,342 @@
       ],
       "final_topic": "calcium_bone",
       "final_focus": false
+    },
+    {
+      "question_id": "q-e27-final-stress-dosing-crisis-hydrocortisone",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Adrenal Insufficiency Stress Dosing",
+      "tested_concept": "Acute illness or surgery in primary adrenal insufficiency requires stress-dose IV hydrocortisone, which provides both glucocorticoid and mineralocorticoid coverage at high doses",
+      "stem": "A 41-year-old woman with primary adrenal insufficiency maintained on oral hydrocortisone and fludrocortisone develops high fever, persistent vomiting, and hypotension (BP 82/48 mm Hg). In addition to IV isotonic saline with dextrose, which corticosteroid adjustment is most appropriate?",
+      "options": [
+        "Switch to high-dose IV hydrocortisone alone until hemodynamically stable",
+        "Double her oral fludrocortisone dose while holding oral hydrocortisone",
+        "Give a single IV dose of dexamethasone plus oral spironolactone",
+        "Continue her home oral hydrocortisone dose and add IV potassium"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Acute physiologic stress (fever, vomiting, surgery) sharply increases cortisol demand, and vomiting prevents reliable oral absorption, precipitating life-threatening adrenal crisis. Step 2. High-dose IV hydrocortisone (100 mg IV four times daily in the lecture regimen) restores glucocorticoid vascular responsiveness and hepatic gluconeogenesis while also saturating mineralocorticoid receptors (1:1 GC/MC activity), covering both hormone needs until the patient stabilizes and transitions back to oral hydrocortisone plus fludrocortisone.",
+      "choice_rationales": [
+        "High-dose IV hydrocortisone bypasses vomiting and provides full glucocorticoid plus sufficient mineralocorticoid activity to restore blood pressure and volume during acute adrenal crisis.",
+        "Oral medications are unreliable during persistent vomiting, and fludrocortisone lacks adequate glucocorticoid potency to reverse vasoplegic shock and hypoglycemia in adrenal crisis.",
+        "Dexamethasone has negligible mineralocorticoid activity, and spironolactone blocks mineralocorticoid receptors, which would dangerously worsen sodium wasting and hyperkalemia.",
+        "Maintenance oral hydrocortisone fails to meet stress cortisol requirements and cannot be absorbed with vomiting; furthermore, IV potassium would exacerbate primary adrenal hyperkalemia."
+      ],
+      "condition_name": "Adrenal Crisis Stress Dosing",
+      "condition_overview": "Physiologic stress (illness, trauma, surgery) requires increased glucocorticoid dosing; acute adrenal crisis is treated with IV saline with dextrose and high-dose IV hydrocortisone, which covers both GC and MC needs.",
+      "citations": [
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 14
+        },
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 15
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-696e923f5d81fae4ef91"
+    },
+    {
+      "question_id": "q-e27-final-exogenous-steroid-withdrawal-secondary-ai",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Secondary Adrenal Insufficiency & HPA Suppression",
+      "tested_concept": "Abrupt cessation of chronic prednisone causes secondary adrenal insufficiency with low ACTH and cortisol but preserved aldosterone and normal serum potassium",
+      "stem": "A 52-year-old man who took prednisone 40 mg daily for 4 months stops the drug abruptly without tapering. Four days later he presents with fever, myalgias, malaise, and orthostatic hypotension (BP 94/58 mm Hg) without skin hyperpigmentation. Which laboratory profile best matches his condition?",
+      "options": [
+        "Low cortisol, elevated ACTH, and marked hyperkalemia",
+        "Low cortisol, low ACTH, and normal serum potassium",
+        "Elevated cortisol, low ACTH, and metabolic alkalosis",
+        "Low cortisol, elevated ACTH, and elevated plasma renin"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Prolonged supraphysiologic prednisone suppresses hypothalamic CRH and pituitary ACTH via negative feedback, causing secondary adrenal insufficiency when stopped abruptly; HPA axis recovery can take weeks to months. Step 2. Because pituitary ACTH is suppressed, POMC-derived MSH does not rise (no hyperpigmentation), and because the zona glomerulosa is regulated mainly by the renin–angiotensin–aldosterone system rather than ACTH, aldosterone and serum K⁺ are preserved.",
+      "choice_rationales": [
+        "Low cortisol with elevated ACTH and hyperkalemia defines primary adrenal insufficiency (Addison disease), where adrenal destruction eliminates both cortisol and aldosterone.",
+        "Chronic exogenous glucocorticoids suppress CRH and ACTH, causing low endogenous cortisol and low ACTH while RAAS-regulated aldosterone and serum potassium remain intact.",
+        "Elevated endogenous cortisol with low ACTH describes ACTH-independent Cushing syndrome (such as an adrenal adenoma), not acute glucocorticoid withdrawal.",
+        "Elevated ACTH and elevated plasma renin reflect primary loss of both cortisol and mineralocorticoid feedback, which does not occur in exogenous steroid withdrawal."
+      ],
+      "condition_name": "Exogenous Steroid-Induced Secondary Adrenal Insufficiency",
+      "condition_overview": "Abrupt withdrawal after >1 week of chronic glucocorticoid therapy causes secondary AI (low cortisol, low ACTH, preserved aldosterone/K⁺, no hyperpigmentation) while HPA recovery takes weeks to months.",
+      "citations": [
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 20
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 10
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-f63abe13bd39066d2890"
+    },
+    {
+      "question_id": "q-e27-final-postop-cushing-disease-hpa-suppression",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Postoperative HPA Axis Suppression",
+      "tested_concept": "Resection of an ACTH-secreting pituitary adenoma causes temporary postoperative adrenal insufficiency because chronic hypercortisolism suppressed normal corticotrophs",
+      "stem": "A 36-year-old woman undergoes successful transsphenoidal resection of an ACTH-secreting pituitary microadenoma for Cushing disease. Why is she placed on perioperative IV hydrocortisone followed by an oral glucocorticoid taper after tumor removal?",
+      "options": [
+        "Transsphenoidal surgery permanently destroys the zona glomerulosa",
+        "Residual tumor cells convert endogenous cortisol into inactive cortisone",
+        "Chronic hypercortisolism suppressed normal corticotrophs, delaying recovery",
+        "Postoperative pituitary edema blocks hepatic cortisol-binding globulin synthesis"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Prolonged cortisol excess from an ACTH-secreting pituitary tumor exerts chronic negative feedback on the surrounding normal hypothalamic–pituitary corticotrophs. Step 2. Once the autonomous adenoma is removed, the suppressed normal corticotrophs cannot immediately resume adequate ACTH secretion, leaving the patient temporarily cortisol-deficient and requiring IV hydrocortisone tapered to oral replacement until the HPA axis recovers.",
+      "choice_rationales": [
+        "Transsphenoidal surgery targets the anterior pituitary rather than the adrenal cortex, and the zona glomerulosa remains independently regulated by RAAS.",
+        "Inactivation of cortisol to cortisone by 11β-HSD2 occurs in renal mineralocorticoid target tissues rather than residual pituitary adenoma cells.",
+        "Sustained hypercortisolism suppresses normal non-tumorous corticotrophs, so abrupt tumor removal precipitates temporary central adrenal insufficiency until HPA function recovers.",
+        "Corticosteroid-binding globulin is synthesized by the liver and alters total rather than free cortisol; it does not explain postoperative cortisol deficiency."
+      ],
+      "condition_name": "Post-Resection Adrenal Insufficiency in Cushing Disease",
+      "condition_overview": "Successful resection of a Cushing disease pituitary adenoma leaves suppressed normal corticotrophs unable to secrete adequate ACTH immediately, requiring perioperative IV hydrocortisone and a gradual oral taper.",
+      "citations": [
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 17
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-bdf0b52b9357971b2aec"
+    },
+    {
+      "question_id": "q-e27-final-gc-diabetogenic-muscle-wasting-bone",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Glucocorticoid Physiology & Chronic Toxicity",
+      "tested_concept": "Glucocorticoids raise blood glucose via hepatic gluconeogenesis and amino acid mobilization while causing skeletal muscle wasting and osteoporosis via osteoblast inhibition and reduced gut Ca²⁺ absorption",
+      "stem": "A 64-year-old woman taking chronic oral prednisone for polymyalgia rheumatica develops new fasting hyperglycemia (148 mg/dL), difficulty rising from a chair, and a thoracic vertebral compression fracture. Which combined mechanism explains these three findings?",
+      "options": [
+        "Increased hepatic gluconeogenesis, muscle proteolysis, and osteoblast inhibition",
+        "Stimulated β-cell apoptosis, myocyte glycogen overload, and PTH suppression",
+        "Enhanced GLUT4 translocation, dermal collagen synthesis, and gut Ca²⁺ uptake",
+        "Inhibited hepatic lipogenesis, neuromuscular blockade, and renal Ca²⁺ retention"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Glucocorticoids are diabetogenic and catabolic: they mobilize peripheral amino acids from skeletal muscle (causing proximal muscle wasting and weakness) to fuel hepatic gluconeogenesis and lower peripheral insulin sensitivity, raising blood glucose. Step 2. In bone, chronic glucocorticoids inhibit osteoblasts, reduce intestinal Ca²⁺ absorption, increase renal Ca²⁺ excretion, and trigger secondary PTH-driven resorption, causing glucocorticoid-induced osteoporosis and fractures.",
+      "choice_rationales": [
+        "Glucocorticoids mobilize muscle amino acids for hepatic gluconeogenesis (hyperglycemia and proximal myopathy) and inhibit osteoblasts while impairing gut Ca²⁺ absorption (osteoporosis).",
+        "Glucocorticoids cause insulin resistance rather than direct β-cell apoptosis, promote muscle protein catabolism rather than glycogen overload, and raise rather than suppress PTH.",
+        "Glucocorticoids oppose GLUT4-mediated glucose uptake, impair collagen synthesis (causing thin skin and striae), and decrease intestinal calcium absorption.",
+        "Glucocorticoids do not act as neuromuscular blockers and increase rather than decrease urinary calcium excretion, promoting negative calcium balance."
+      ],
+      "condition_name": "Glucocorticoid Metabolic & Skeletal Toxicity",
+      "condition_overview": "Chronic glucocorticoids cause hyperglycemia (gluconeogenesis + insulin resistance), proximal muscle/skin wasting (proteolysis), and osteoporosis (osteoblast inhibition, low gut Ca²⁺ absorption, high urine Ca²⁺).",
+      "citations": [
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 20
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-0a18621a1cb27cc7535d"
+    },
+    {
+      "question_id": "q-e27-final-fludrocortisone-renin-monitoring",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Mineralocorticoid Replacement Monitoring",
+      "tested_concept": "In primary adrenal insufficiency on fludrocortisone, elevated plasma renin with postural hypotension, salt craving, and hyperkalemia indicates mineralocorticoid underreplacement",
+      "stem": "A 38-year-old man with Addison disease taking oral hydrocortisone and fludrocortisone reports new salt craving, lightheadedness on standing, and fatigue. His BP drops from 108/68 mm Hg seated to 88/54 mm Hg standing, serum Na⁺ is 134 mEq/L, and K⁺ is 5.3 mEq/L. Which additional laboratory finding best confirms the cause of his symptoms?",
+      "options": [
+        "Suppressed plasma renin activity with metabolic alkalosis",
+        "Undetectable plasma ACTH with suppressed morning cortisol",
+        "Elevated plasma renin activity with volume contraction",
+        "Elevated serum aldosterone with hypernatremia"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Salt craving, orthostatic hypotension, mild hyponatremia, and hyperkalemia in a patient with primary adrenal insufficiency point to inadequate mineralocorticoid (fludrocortisone) replacement. Step 2. Volume contraction and renal Na⁺ loss stimulate juxtaglomerular renin release, making elevated plasma renin activity/concentration a sensitive marker of mineralocorticoid underreplacement (often rising even before severe electrolyte shifts).",
+      "choice_rationales": [
+        "Suppressed plasma renin with hypertension, hypokalemia, and metabolic alkalosis reflects mineralocorticoid overtreatment rather than undertreatment.",
+        "Undetectable ACTH indicates excessive glucocorticoid feedback or central disease rather than insufficient mineralocorticoid replacement in Addison disease.",
+        "Inadequate fludrocortisone causes renal sodium wasting and volume contraction, which removes negative feedback on the juxtaglomerular apparatus and elevates plasma renin.",
+        "Addison disease destroys the zona glomerulosa, preventing endogenous aldosterone elevation, and undertreatment causes sodium loss rather than hypernatremia."
+      ],
+      "condition_name": "Fludrocortisone Monitoring in Primary Adrenal Insufficiency",
+      "condition_overview": "Underreplacement of mineralocorticoid presents with postural hypotension, salt craving, hyperkalemia, and elevated plasma renin; overreplacement causes hypertension, edema, hypokalemia, and suppressed renin.",
+      "citations": [
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 14
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-2b0bcd861f082980f81a"
+    },
+    {
+      "question_id": "q-e27-final-cah-gc-suppresses-acth-androgens",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "CAH Glucocorticoid Feedback Mechanism",
+      "tested_concept": "Glucocorticoid therapy in 21-hydroxylase CAH not only replaces cortisol but also suppresses pituitary ACTH, reducing androgen shunting and shrinking testicular adrenal rest tumors",
+      "stem": "A 34-year-old man with classic 21-hydroxylase deficiency who stopped taking his hydrocortisone develops bilateral firm, tender testicular masses (testicular adrenal rest tumors) and azoospermia. How does resuming daily glucocorticoid therapy directly address these masses and restore fertility?",
+      "options": [
+        "Directly inhibits 17,20-lyase inside Leydig cells",
+        "Suppresses pituitary ACTH, reducing adrenal androgen shunting and mass growth",
+        "Stimulates pituitary LH and FSH secretion to enlarge seminiferous tubules",
+        "Converts excess 17-hydroxyprogesterone directly into aldosterone"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. In undertreated 21-hydroxylase deficiency, low cortisol removes negative feedback on the pituitary, causing chronically high ACTH that drives adrenal hyperplasia, shunts precursors into excess adrenal androgens (which suppress gonadotropins), and stimulates ectopic adrenal rest tissue in the testes. Step 2. Restoring adequate glucocorticoid replacement re-establishes negative feedback to suppress ACTH, lowering adrenal androgen excess and shrinking ACTH-dependent testicular adrenal rest tumors.",
+      "choice_rationales": [
+        "Glucocorticoids act via hypothalamic–pituitary negative feedback rather than directly inhibiting testicular 17,20-lyase; ketoconazole is the drug that inhibits CYP17 enzymes.",
+        "Replacing cortisol suppresses excess pituitary ACTH, which halts precursor shunting into adrenal androgens, relieves gonadotropin suppression, and shrinks ACTH-driven adrenal rest tumors.",
+        "Glucocorticoids do not directly stimulate LH or FSH; gonadotropins recover indirectly once excess adrenal androgens fall after ACTH suppression.",
+        "21-hydroxylase deficiency is a fixed genetic enzyme block; glucocorticoids cannot bypass the enzyme defect to synthesize aldosterone from 17-hydroxyprogesterone."
+      ],
+      "condition_name": "Glucocorticoid ACTH Suppression in 21-Hydroxylase CAH",
+      "condition_overview": "In 21-hydroxylase deficiency, glucocorticoid therapy replaces cortisol and suppresses elevated ACTH, preventing adrenal hyperplasia, androgen excess, and ACTH-driven testicular adrenal rest tumors.",
+      "citations": [
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 16
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 30
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-f7179903bebdf74e8bb1"
+    },
+    {
+      "question_id": "q-e21-final-obesity-pharmacology-selection",
+      "collection": "E21",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Obesity Pharmacotherapy Mechanisms",
+      "tested_concept": "GLP-1/GIP receptor agonists promote weight loss via hypothalamic satiety and delayed gastric emptying with glycemic/CV benefits, contrasting with GI lipase inhibition (orlistat) and sympathomimetic appetite suppression (phentermine)",
+      "stem": "A 49-year-old man with BMI 36 kg/m², type 2 diabetes, and poorly controlled hypertension (BP 158/96 mm Hg) asks for weight-loss medication. Compared with phentermine or orlistat, why is a GLP-1 receptor agonist (such as semaglutide) particularly well suited here?",
+      "options": [
+        "Blocks pancreatic lipase to prevent intestinal triglyceride absorption",
+        "Stimulates sympathetic norepinephrine release to raise basal metabolic rate",
+        "Enhances central satiety and glucose-dependent insulin without raising blood pressure",
+        "Inhibits renal SGLT2 transporters to excrete excess dietary fat in urine"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. GLP-1 receptor agonists act on hypothalamic appetite centers to promote satiety, slow gastric emptying, and enhance glucose-dependent insulin secretion while suppressing glucagon, yielding substantial weight loss plus glycemic and cardiovascular benefits. Step 2. By contrast, phentermine is a sympathomimetic that can worsen uncontrolled hypertension, and orlistat inhibits gastrointestinal lipases (causing steatorrhea/fat-soluble vitamin malabsorption) with smaller weight loss and no direct incretin benefit.",
+      "choice_rationales": [
+        "Inhibiting gastric and pancreatic lipases to block dietary fat absorption is the mechanism of orlistat, not GLP-1 receptor agonists.",
+        "Sympathomimetic norepinephrine release describes phentermine, which is avoided in poorly controlled hypertension because it can further elevate blood pressure and heart rate.",
+        "GLP-1 receptor agonists increase central satiety, slow gastric emptying, and improve T2DM glycemia without sympathomimetic blood pressure elevation.",
+        "SGLT2 inhibitors promote urinary glucose (not dietary fat) excretion and are a separate class from GLP-1 receptor agonists."
+      ],
+      "condition_name": "Obesity Pharmacotherapy Selection",
+      "condition_overview": "GLP-1/GIP agonists reduce appetite centrally and improve T2DM/CV outcomes; orlistat blocks GI lipase; phentermine is a sympathomimetic avoided in uncontrolled hypertension or CVD.",
+      "citations": [
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 12
+        }
+      ],
+      "final_topic": "energy_obesity",
+      "final_focus": true,
+      "source_group_id": "g-f0c261957f973d4a61d4"
+    },
+    {
+      "question_id": "q-e19-final-osteoporosis-anabolic-vs-antiresorptive",
+      "collection": "E19",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Osteoporosis Pharmacotherapy Mechanisms",
+      "tested_concept": "Intermittent PTH analog (teriparatide) is osteoanabolic via osteoblast stimulation, whereas bisphosphonates and denosumab are antiresorptive agents that inhibit osteoclast-mediated bone breakdown",
+      "stem": "A 68-year-old woman with severe glucocorticoid-induced osteoporosis (lumbar T-score −3.2 and two vertebral fractures) is started on daily subcutaneous teriparatide instead of oral alendronate. Which mechanism distinguishes teriparatide from bisphosphonates and denosumab?",
+      "options": [
+        "Binds hydroxyapatite crystals to trigger osteoclast apoptosis",
+        "Neutralizes RANKL to prevent osteoclast precursor maturation",
+        "Activates estrogen receptors on bone while antagonizing breast tissue",
+        "Intermittently stimulates PTH receptors to promote osteoblast bone formation"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Teriparatide is a recombinant human PTH(1–34) analog given as a brief once-daily subcutaneous pulse; unlike continuous PTH elevation (which favors bone resorption), intermittent dosing preferentially stimulates osteoblast survival and new bone formation (osteoanabolic). Step 2. Bisphosphonates (alendronate) and denosumab are antiresorptive agents that suppress osteoclast activity rather than directly rebuilding osteoblast-depleted bone in severe glucocorticoid-induced osteoporosis.",
+      "choice_rationales": [
+        "Binding bone mineral hydroxyapatite and inhibiting farnesyl pyrophosphate synthase to induce osteoclast apoptosis is the antiresorptive mechanism of nitrogen-containing bisphosphonates.",
+        "Monoclonal antibody binding and neutralization of RANKL to block osteoclast differentiation is the mechanism of denosumab, not teriparatide.",
+        "Selective estrogen receptor modulation (agonist in bone, antagonist in breast) describes raloxifene rather than intermittent PTH analog therapy.",
+        "Daily pulsatile teriparatide activates osteoblast PTH1R signaling to drive net bone formation, distinguishing it from purely antiresorptive drugs."
+      ],
+      "condition_name": "Osteoanabolic vs. Antiresorptive Osteoporosis Therapy",
+      "condition_overview": "Teriparatide (intermittent PTH analog) stimulates osteoblast bone formation; bisphosphonates induce osteoclast apoptosis; denosumab blocks RANKL; raloxifene is a bone-agonist SERM.",
+      "citations": [
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 13
+        },
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 18
+        }
+      ],
+      "final_topic": "calcium_bone",
+      "final_focus": true,
+      "source_group_id": "g-892ad255628afe1559da"
     }
   ],
   "cases": [],

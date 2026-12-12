@@ -13744,6 +13744,135 @@
       ],
       "final_topic": "thyroid",
       "final_focus": false
+    },
+    {
+      "question_id": "q-e25-final-primary-vs-secondary-ai-msh-aldosterone",
+      "collection": "E25",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Primary vs. Secondary Adrenal Insufficiency",
+      "tested_concept": "Primary adrenal insufficiency (Addison disease) causes hyperpigmentation (high ACTH/MSH) and hyperkalemia/salt wasting (low aldosterone), whereas secondary/central AI spares aldosterone and lacks hyperpigmentation",
+      "stem": "Two women present with fatigue, weight loss, and morning serum cortisol of 1.9 μg/dL. Patient A has palmar crease hyperpigmentation, salt craving, and K⁺ 5.8 mEq/L, whereas Patient B has pale skin, normal K⁺ (4.1 mEq/L), and a history of severe postpartum hemorrhage. What accounts for the difference in serum potassium and skin pigmentation?",
+      "options": [
+        "Primary adrenal loss raises ACTH/MSH and drops aldosterone; pituitary loss spares RAAS",
+        "Pituitary infarction raises POMC cleavage while selectively destroying zona glomerulosa",
+        "Autoimmune Addison disease spares zona glomerulosa but blocks renal ADH receptors",
+        "Secondary adrenal insufficiency causes hyperkalemia whenever ACTH exceeds 100 pg/mL"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Patient A has primary adrenal insufficiency (Addison disease): destruction of all three cortical zones lowers both cortisol and aldosterone (causing salt wasting and hyperkalemia) while loss of cortisol feedback raises pituitary POMC cleavage into ACTH and α-MSH (causing hyperpigmentation). Step 2. Patient B has secondary (central) adrenal insufficiency from Sheehan syndrome (pituitary infarction): low ACTH lowers cortisol without raising MSH (no hyperpigmentation), and intact RAAS maintains zona glomerulosa aldosterone secretion (normal K⁺).",
+      "choice_rationales": [
+        "Adrenal cortical destruction lowers aldosterone (hyperkalemia) and elevates POMC-derived ACTH/MSH (hyperpigmentation), whereas pituitary failure lowers ACTH while leaving RAAS-driven aldosterone intact.",
+        "Pituitary infarction reduces rather than increases POMC/ACTH production and does not directly destroy the RAAS-regulated zona glomerulosa.",
+        "Autoimmune Addison disease destroys all three adrenal cortical zones including the zona glomerulosa; hyponatremia reflects elevated vasopressin rather than ADH receptor blockade.",
+        "Secondary adrenal insufficiency is defined by low (not elevated) ACTH and typically lacks hyperkalemia because aldosterone secretion is preserved."
+      ],
+      "condition_name": "Primary vs. Secondary Adrenal Insufficiency",
+      "condition_overview": "Primary AI (Addison): low cortisol, low aldosterone, high ACTH/MSH → hyperpigmentation, salt craving, hyperkalemia. Secondary AI (hypopituitarism, exogenous steroids): low cortisol, low ACTH, preserved aldosterone → no hyperpigmentation, normal K⁺.",
+      "citations": [
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 20
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 22
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-85e5359a04d1842f0d8c"
+    },
+    {
+      "question_id": "q-e25-final-exogenous-gc-vs-aldo-adenoma-atrophy",
+      "collection": "E25",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "morphology",
+      "question_type": "Adrenal Cortical Trophic Atrophy",
+      "tested_concept": "Adrenal cortical atrophy depends on ACTH suppression: exogenous steroids or cortisol adenomas atrophy zona fasciculata and reticularis while sparing RAAS-regulated zona glomerulosa, and aldosterone adenomas do not atrophy adjacent cortex",
+      "stem": "At autopsy, a patient who took high-dose prednisone for years has bilaterally thinned adrenal cortices, whereas a resected adrenal gland containing a solitary 1.5-cm aldosterone-producing adenoma shows normal-thickness adjacent cortex. Which regulatory principle explains this morphologic contrast?",
+      "options": [
+        "Aldosterone adenomas secrete ectopic ACTH that maintains adjacent cortical thickness",
+        "Zona fasciculata and reticularis depend on ACTH, whereas aldosterone suppresses renin",
+        "Prednisone directly necroses zona glomerulosa while sparing inner cortical layers",
+        "Angiotensin II maintains trophic support for all three adrenal cortical zones equally"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Adrenal cortical mass depends on trophic ACTH stimulation of the zona fasciculata and zona reticularis; chronic exogenous glucocorticoids (or a cortisol-secreting adenoma) suppress pituitary ACTH, producing atrophy of those zones while sparing the RAAS-regulated zona glomerulosa. Step 2. An aldosterone-producing adenoma suppresses plasma renin rather than ACTH, so circulating ACTH stays normal and the adjacent and contralateral adrenal cortex does not atrophy.",
+      "choice_rationales": [
+        "Aldosterone-producing adenomas secrete aldosterone autonomously without producing ectopic ACTH; normal pituitary ACTH keeps the adjacent cortex intact.",
+        "ACTH provides trophic support to the fasciculata and reticularis (atrophied by prednisone), whereas an aldosterone adenoma suppresses renin without lowering ACTH.",
+        "Prednisone suppresses ACTH and atrophies the ACTH-dependent fasciculata and reticularis while sparing the RAAS-regulated zona glomerulosa, not the reverse.",
+        "Angiotensin II regulates the zona glomerulosa rather than providing trophic maintenance to the zona fasciculata and reticularis."
+      ],
+      "condition_name": "ACTH-Dependent Adrenal Atrophy vs. Aldosterone Adenoma",
+      "condition_overview": "Exogenous steroids and cortisol adenomas suppress ACTH → atrophy of zona fasciculata/reticularis (glomerulosa spared). Aldosterone adenomas suppress renin, not ACTH → no adjacent cortical atrophy.",
+      "citations": [
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 12
+        },
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 16
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-5008a0983ec25835f75d"
+    },
+    {
+      "question_id": "q-e17-final-men-syndromes-ret-menin-congo-orphan",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "stain",
+      "question_type": "MEN Syndromes & Thyroid Histologic Clues",
+      "tested_concept": "MEN 2A and MEN 2B are caused by RET gain-of-function mutations featuring medullary thyroid carcinoma (Congo red amyloid, calcitonin) and pheochromocytoma, distinct from MEN 1 (MENIN) and papillary thyroid carcinoma (Orphan Annie nuclei)",
+      "stem": "A 26-year-old man with marfanoid body habitus, mucosal neuromas of the tongue, and episodic hypertension undergoes thyroidectomy for a firm nodule. Histology shows nests of polygonal cells in a pink extracellular stroma that demonstrates apple-green birefringence on Congo red stain. Which germline mutation explains his syndrome?",
+      "options": [
+        "Loss-of-function mutation in the MEN1 tumor suppressor gene (menin)",
+        "Gain-of-function mutation in the RET proto-oncogene",
+        "Sporadic BRAF V600E point mutation with Orphan Annie nuclei",
+        "Activating mutation in the calcium-sensing receptor (CaSR) gene"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Mucosal neuromas, marfanoid habitus, pheochromocytoma (episodic hypertension), and medullary thyroid carcinoma (calcitonin-derived amyloid showing apple-green birefringence on Congo red stain) define MEN 2B. Step 2. Both MEN 2A (parathyroid hyperplasia, MTC, pheochromocytoma) and MEN 2B are caused by activating germline mutations in the RET proto-oncogene, whereas MEN 1 (pituitary adenoma, parathyroid hyperplasia, pancreatic NETs) is caused by MEN1 (menin) loss, and Orphan Annie eye nuclei belong to papillary thyroid carcinoma.",
+      "choice_rationales": [
+        "MEN1 (menin) mutations cause MEN 1 (parathyroid, pituitary, and pancreatic tumors), which does not feature medullary thyroid carcinoma, mucosal neuromas, or pheochromocytoma.",
+        "Activating RET proto-oncogene mutations drive MEN 2B, producing Congo red–positive calcitonin amyloid in medullary thyroid carcinoma alongside pheochromocytoma and mucosal neuromas.",
+        "Orphan Annie eye optically clear nuclei and BRAF V600E mutations are classic for papillary thyroid carcinoma rather than Congo red–positive medullary thyroid carcinoma in MEN 2B.",
+        "CaSR mutations alter parathyroid calcium sensing (as in FHH) and do not cause medullary thyroid carcinoma or adrenal medullary tumors."
+      ],
+      "condition_name": "MEN 1 vs. MEN 2A vs. MEN 2B (MENIN, RET, Congo Red, Orphan Annie)",
+      "condition_overview": "MEN 1 (MENIN): pituitary, parathyroid, pancreas. MEN 2A (RET): parathyroid, MTC, pheochromocytoma. MEN 2B (RET): MTC (Congo red amyloid), pheochromocytoma, mucosal neuromas, marfanoid habitus. Orphan Annie nuclei = papillary thyroid carcinoma.",
+      "citations": [
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 18
+        },
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 25
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-95b3a62e1c981c3ae167"
     }
   ],
   "cases": [],

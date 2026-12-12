@@ -281,9 +281,9 @@ test('combinedSession keeps every multi-question clinical case contiguous and ne
 });
 
 test('Quiz 1 (E1-E9 + EX.1-EX.5), Quiz 2 (E10-E23 + EX.6-EX.12), and Post Quiz (E24+) exam_block scoping stay consistent', () => {
-    assert.equal(DEFAULT_EXAM_SCOPE, 'postquiz');
+    assert.equal(DEFAULT_EXAM_SCOPE, 'final');
     assert.deepEqual(EXAM_SCOPES.map(s => s.id), ['quiz1', 'quiz2', 'postquiz', 'final', 'all']);
-    assert.equal(resolveExamScope(''), 'postquiz');
+    assert.equal(resolveExamScope(''), 'final');
     assert.equal(resolveExamScope('', 'quiz1'), 'quiz1');
     assert.equal(resolveExamScope('?bank=pathology&exam=all', 'quiz2'), 'all');
     assert.equal(resolveExamScope('?exam=invalid', 'quiz1'), 'quiz1');
@@ -322,19 +322,19 @@ test('Quiz 1 (E1-E9 + EX.1-EX.5), Quiz 2 (E10-E23 + EX.6-EX.12), and Post Quiz (
         ['E14', 14, 'quiz2'],
         ['E15', 26, 'quiz2'],
         ['E16', 21, 'quiz2'],
-        ['E17', 23, 'quiz2'],
+        ['E17', 24, 'quiz2'],
         ['E18', 17, 'quiz2'],
-        ['E19', 17, 'quiz2'],
+        ['E19', 18, 'quiz2'],
         ['E20', 15, 'quiz2'],
-        ['E21', 17, 'postquiz'],
+        ['E21', 18, 'postquiz'],
         ['E22', 22, 'postquiz'],
-        ['E24', 27, 'postquiz'],
-        ['E25', 18, 'postquiz'],
-        ['E27', 12, 'postquiz'],
-        ['E28', 11, 'postquiz'],
+        ['E24', 30, 'postquiz'],
+        ['E25', 20, 'postquiz'],
+        ['E27', 18, 'postquiz'],
+        ['E28', 14, 'postquiz'],
         ['E29', 20, 'postquiz'],
         ['E30', 6, 'postquiz'],
-        ['E31', 11, 'postquiz'],
+        ['E31', 18, 'postquiz'],
         ['E32', 11, 'postquiz'],
         ['E34', 12, 'postquiz'],
         ['E35', 9, 'postquiz'],
@@ -414,4 +414,11 @@ test('Final Exam scope tags every question and weights sessions toward diabetes/
     const share = picked.filter(q => q.final_topic === 'diabetes_adrenal').length / 40;
     assert.ok(share >= 0.5 && share <= 0.56, String(share));
     assert.ok(picked.filter(q => q.final_topic === 'embryo_signaling').length <= 2);
+    const focused = filtered(banks, empty(), { focusOnly: true });
+    assert.ok(focused.length >= 250 && focused.every(q => q.final_focus === true));
+    const pools = ['physiology', 'pathology', 'pharmacology'].map(s =>
+        JSON.parse(fs.readFileSync(path.join(base, 'data', s, 'question-bank.json'), 'utf8')).questions
+    );
+    const comb = combinedSession(pools, 'learn', '40', () => 0.5, { finalWeights: true });
+    assert.equal(comb.items.length, 40);
 });

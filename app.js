@@ -421,7 +421,7 @@ function withGlobalSeen(progress){
     return {...progress,questions,groups};
 }
 function combinedPool(s,progress=withGlobalSeen(p)){
-    const scope=filtered(bank,progress,{origin:s.origin,collection:s.collection,visual:s.visual||'all'});
+    const scope=filtered(bank,progress,{origin:s.origin,collection:s.collection,visual:s.visual||'all',focusOnly:Boolean(s.focusOnly)});
     const ok=q=>(s.skill==='all'||q.study_skill===s.skill)&&filtered([q],progress,{category:s.category||'all',filter:effectiveFilters(s,q.studySection)}).length>0;
     const matchingCases=new Set(scope.filter(q=>q.case_id&&ok(q)).map(q=>q.case_id));
     return scope.filter(q=>q.case_id?matchingCases.has(q.case_id):ok(q));
@@ -442,7 +442,7 @@ function combinedHome() {
     const combinedSkillPool=combinedPool({...settings,skill:'all'}).filter(q=>selected.has(q.studySection));
     const weakest=weakestSkillInfo();
     const weakestLec=weakestLectureInfo();
-    const activeMore=(settings.filters.length>0||Object.keys(settings.sectionFilters).length>0?1:0)+(settings.category!=='all'&&chosenCategories.length<categories.length?1:0)+(settings.origin!=='all'?1:0)+(settings.skill!=='all'?1:0)+(!settings.resurface?1:0);
+    const activeMore=(settings.filters.length>0||Object.keys(settings.sectionFilters).length>0?1:0)+(settings.category!=='all'&&chosenCategories.length<categories.length?1:0)+(settings.origin!=='all'?1:0)+(settings.skill!=='all'?1:0)+(settings.focusOnly?1:0)+(!settings.resurface?1:0);
     root.innerHTML=`<section class="summary combined-summary">
         <div class="home-header">
             <div>
@@ -522,6 +522,7 @@ function combinedHome() {
                             <select id="combined-origin">${sourceTypes.map(([value,label])=>option(value,`${label} (${combinedPool({...settings,origin:value}).filter(q=>selected.has(q.studySection)).length})`,settings.origin)).join('')}</select></div>
                         ${skillPicker('combined-skill',combinedSkillPool)}
                     </div>
+                    <label class="check-row mt"><input type="checkbox" id="combined-focus-only" ${settings.focusOnly?'checked':''}>High-Yield Final Focus only (${combinedPool({...settings,focusOnly:true}).filter(q=>selected.has(q.studySection)).length})</label>
                     <label class="check-row mt"><input type="checkbox" id="combined-resurface" ${settings.resurface?'checked':''}>Favor recently missed and marked questions in shorter sessions</label>
                 </div>
             </details>
@@ -601,6 +602,7 @@ function combinedHome() {
         combinedHome();
         root.querySelector(`input[name=section-filter][data-section="${id}"][value="${input.value}"]`).focus({preventScroll:true});
     });
+    $('#combined-focus-only').onchange=event=>{settings.focusOnly=event.target.checked;saveSettings();combinedHome();};
     $('#combined-resurface').onchange=event=>{settings.resurface=event.target.checked;saveSettings();};
     $('#combined-lectures').addEventListener('toggle',event=>{lecturesOpen=event.target.open;});
     root.querySelectorAll('input[name=lecture]').forEach((input,index)=>input.onchange=()=>{
@@ -632,7 +634,7 @@ function combinedHome() {
         if(p.session&&!p.session.complete&&!(await confirmDialog('Start a new session?','Your scored progress is kept, but the unfinished session will be replaced.','Start session')))return;
         const pools=STUDY_SECTIONS.filter(section=>selected.has(section.id))
             .map(section=>skillPool.filter(q=>q.studySection===section.id));
-        p.session=combinedSession(pools,settings.mode,settings.length,Math.random,settings.resurface?{progress:withGlobalSeen(p)}:{});
+        p.session=combinedSession(pools,settings.mode,settings.length,Math.random,{...(settings.resurface?{progress:withGlobalSeen(p)}:{}),...(examScope==='final'?{finalWeights:true}:{})});
         save();
         resetZoom();
         quiz();
@@ -674,7 +676,7 @@ function home(){
  const lectureFiltered=settings.filter!=='all'||settings.origin!=='all'||settings.visual!=='all'||(settings.category!=='all'&&chosenCategories.length<categories.length)||settings.skill!=='all';
  const count=sessionSize(pool.length,settings.length),weakest=weakestSkillInfo(),weakestLec=weakestLectureInfo();
  const sectionTitle=sectionLabels[CONFIG.id]||CONFIG.title;
- const activeMore=(settings.filter!=='all'?1:0)+(settings.category!=='all'&&chosenCategories.length<categories.length?1:0)+(settings.origin!=='all'?1:0)+(settings.skill!=='all'?1:0)+(!settings.resurface?1:0);
+ const activeMore=(settings.filter!=='all'?1:0)+(settings.category!=='all'&&chosenCategories.length<categories.length?1:0)+(settings.origin!=='all'?1:0)+(settings.skill!=='all'?1:0)+(settings.focusOnly?1:0)+(!settings.resurface?1:0);
  const exLectures=lectures.filter(id=>id==='EX'||id.startsWith('EX.'));
  const coreLectures=lectures.filter(id=>!exLectures.includes(id));
  const renderLectureBox=id=>{const tot=bank.filter(q=>q.collection===id).length;const n=lectureFiltered?filtered(bank,gp,{...settings,collection:[id]}).length:tot;const label=id==='EX'?'EX RxBricks':id;const sub=EX_TITLES[id]?`${EX_TITLES[id]} · `:'';return `<label class="select-box"><input type="checkbox" name="lecture" value="${esc(id)}" aria-label="${esc(label)}" ${chosenLectures.includes(id)?'checked':''}><span class="box-face"><strong>${esc(label)}</strong><small>${esc(sub)}${lectureFiltered?`${n}/${tot}`:`${tot} ${tot===1?'Q':'Qs'}`}</small></span></label>`;};
@@ -728,6 +730,7 @@ function home(){
       <legend>Content type</legend>
       <div class="category-boxes">${categories.map(cat=>{const n=filtered(bank,gp,{...settings,category:[cat]}).length;return `<label class="select-box"><input type="checkbox" name="category" value="${esc(cat)}" aria-label="${esc(cat)}" ${chosenCategories.includes(cat)?'checked':''}><span class="box-face"><strong>${esc(cat).replaceAll('/','/<wbr>')}</strong><small>${n} ${n===1?'item':'items'}</small></span></label>`;}).join('')}</div>
      </fieldset>
+     <label class="check-row mt"><input type="checkbox" id="focus-only" ${settings.focusOnly?'checked':''}>High-Yield Final Focus only (${filtered(bank,gp,{...settings,focusOnly:true}).length})</label>
      <label class="check-row mt"><input type="checkbox" id="resurface" ${settings.resurface?'checked':''}>Favor recently missed and marked questions in shorter sessions</label>
     </div>
    </details>
@@ -766,6 +769,7 @@ function home(){
  }
  $('#home-more-filters')?.addEventListener('toggle',event=>{moreFiltersOpen=event.target.open;});
  $('#home-lectures')?.addEventListener('toggle',event=>{lecturesOpen=event.target.open;});
+ $('#focus-only').onchange=event=>{settings.focusOnly=event.target.checked;saveSettings();home();};
  $('#resurface').onchange=event=>{settings.resurface=event.target.checked;saveSettings();home();};
  for(const id of ['filter','origin','skill'])$('#'+id).onchange=e=>{settings[id]=e.target.value;saveSettings();home();$('#'+id).focus({preventScroll:true});};
  document.querySelectorAll('input[name=category]').forEach((el,index)=>el.onchange=()=>{const chosen=new Set(settings.category==='all'?categories:(Array.isArray(settings.category)?settings.category:[settings.category]));el.checked?chosen.add(el.value):chosen.delete(el.value);settings.category=chosen.size===categories.length?'all':[...chosen];saveSettings();home();document.querySelectorAll('input[name=category]')[index].focus({preventScroll:true});});
@@ -1448,6 +1452,7 @@ function combinedSettings(saved){
         sectionFilters:Object.fromEntries(Object.entries(saved?.sectionFilters&&typeof saved.sectionFilters==='object'?saved.sectionFilters:{}).filter(([id,list])=>ids.includes(id)&&Array.isArray(list)).map(([id,list])=>[id,normalizeFilterList(list)])),
         collection:Array.isArray(saved?.collection)?[...new Set(saved.collection.filter(id=>allBank.some(q=>q.collection===id)))]:'all',
         resurface:saved?.resurface!==false,
+        focusOnly:Boolean(saved?.focusOnly),
     };
 }
 
