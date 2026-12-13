@@ -1567,7 +1567,13 @@
           }
         ],
         [],
-        [],
+        [
+          {
+            "image": "assets/display/tp-c76f7e6c7b32.webp",
+            "caption": "Proinsulin insulin and C peptide",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
         []
       ],
       "exam_block": "quiz1",
@@ -2055,7 +2061,13 @@
       "condition_overview": "Seven-pass transmembrane GPCRs are the targets of roughly 34% of FDA-approved drugs, and both free Gα-GTP and free Gβγ can activate distinct downstream effectors.",
       "choice_images": [
         [],
-        [],
+        [
+          {
+            "image": "assets/display/tp-f90df0c0c62b.webp",
+            "caption": "Insulin receptor autophosphorylation",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
         [
           {
             "image": "assets/display/75a8f57e8f2e6489f9681a8af95e1b1ad354a901a187e540dbea8cee57bf0c96.webp",
@@ -3385,7 +3397,13 @@
       "exam_block": "quiz1",
       "slide_image": "assets/display/slide-c5563b698e723c9ec03d.webp",
       "choice_images": [
-        [],
+        [
+          {
+            "image": "assets/display/tp-4d3c479ed9d3.webp",
+            "caption": "Glycoprotein hormone subunits and cAMP",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
         [],
         [],
         [
@@ -3686,7 +3704,13 @@
           }
         ],
         [],
-        []
+        [
+          {
+            "image": "assets/display/tp-508a74bda054.webp",
+            "caption": "Thyroid iodide transport",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ]
       ],
       "final_topic": "pituitary",
       "final_focus": false
@@ -3817,7 +3841,13 @@
       "condition_overview": "Recognizing structural families explains cross-reactivity and clinical overlap—for example, somatomammotropin homology accounts for why high GH can occasionally exert weak lactogenic activity, and glycoprotein homology explains hCG binding to LH receptors.",
       "exam_block": "quiz1",
       "choice_images": [
-        [],
+        [
+          {
+            "image": "assets/display/tp-4d3c479ed9d3.webp",
+            "caption": "Glycoprotein hormone subunits and cAMP",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
         [],
         [
           {
@@ -6199,7 +6229,13 @@
       "condition_name": "Parathyroid Embryology & Post-Surgical Hypoparathyroidism",
       "condition_overview": "Inferior parathyroids descend with the thymus (3rd pouch). Post-thyroidectomy hypoparathyroidism requires oral calcitriol + calcium to bypass impaired renal 1α-hydroxylase.",
       "choice_images": [
-        [],
+        [
+          {
+            "image": "assets/display/lec-b234c939bd519bfee5e1c5.webp",
+            "caption": "Parathyroid embryology",
+            "source": "Lecture E1 (p. 37)"
+          }
+        ],
         [],
         [],
         [
@@ -9668,7 +9704,13 @@
             "source": "Lecture E14 (p. 34)"
           }
         ],
-        [],
+        [
+          {
+            "image": "assets/display/tp-d76d01341511.webp",
+            "caption": "Vitamin D",
+            "source": "3rd party (Rx Bricks)"
+          }
+        ],
         [
           {
             "image": "assets/display/slide-0b19caadc416c88192b0.webp",
@@ -10543,7 +10585,19 @@
       "ground_truth_basis": "Course-adapted EX.1 Scholar Rx Brick practice question and keyed explanation",
       "exam_block": "quiz1",
       "final_topic": "diabetes_adrenal",
-      "final_focus": false
+      "final_focus": false,
+      "choice_images": [
+        [],
+        [],
+        [
+          {
+            "image": "assets/display/tp-1e14d43a8856.webp",
+            "caption": "Tongue and foramen cecum",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        []
+      ]
     },
     {
       "question_id": "q-ex1-rq-not-endoderm-somatotrophs",
@@ -10651,7 +10705,13 @@
           }
         ],
         [],
-        [],
+        [
+          {
+            "image": "assets/display/tp-9a73eeac04c2.webp",
+            "caption": "Testis Leydig cells",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
         []
       ],
       "final_topic": "diabetes_adrenal",
@@ -11400,7 +11460,13 @@
             "source": "Lecture E3 (p. 8)"
           }
         ],
-        [],
+        [
+          {
+            "image": "assets/display/tp-79f957c72af1.webp",
+            "caption": "Cyclic GMP synthesis",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
         [
           {
             "image": "assets/display/slide-010a4d79639ef6c6.webp",
@@ -13407,7 +13473,13 @@
       "condition_overview": "Prolactin produces milk (secretory epithelial cells). Oxytocin ejects milk (myoepithelial cells) and is inhibited by alcohol and stress.",
       "choice_images": [
         [],
-        [],
+        [
+          {
+            "image": "assets/display/tp-7c663438d875.webp",
+            "caption": "Prolactin",
+            "source": "3rd party (Rx Bricks)"
+          }
+        ],
         [
           {
             "image": "assets/display/exp-f83227506b95.webp",
@@ -13870,7 +13942,13 @@
             "source": "Lecture E1 (p. 51)"
           }
         ],
-        []
+        [
+          {
+            "image": "assets/display/slide-5f6a867a739c2145c7bb.webp",
+            "caption": "Intracellular Nuclear Receptors",
+            "source": "Lecture E3 (p. 14)"
+          }
+        ]
       ]
     },
     {
@@ -27277,7 +27355,19 @@
         "Incorrect. Thyroid parafollicular C-cells secrete calcitonin in response to elevated serum Ca²⁺ to restrain osteoclast resorption. They neither respond to PTH nor activate vitamin D."
       ],
       "final_topic": "diabetes_adrenal",
-      "final_focus": false
+      "final_focus": false,
+      "choice_images": [
+        [],
+        [],
+        [],
+        [
+          {
+            "image": "assets/display/slide-0b19caadc416c88192b0.webp",
+            "caption": "Parafollicular (C) Cells",
+            "source": "Lecture E1 (p. 36)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e36-quiz2-11",
