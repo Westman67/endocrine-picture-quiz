@@ -746,7 +746,7 @@ textarea { min-height: 70px; }
   background: var(--surface-soft);
   overflow: hidden;
 }
-.choice-image a { display: block; background: #fafbf9; padding: 6px; cursor: zoom-in; }
+.choice-image-trigger { display: block; background: #fafbf9; padding: 6px; cursor: zoom-in; }
 .choice-image img {
   display: block;
   width: 100%;
@@ -761,6 +761,7 @@ textarea { min-height: 70px; }
   color: var(--muted);
   border-top: 1px solid var(--line);
 }
+.choice-image figcaption a { color: inherit; text-decoration: underline; }
 
 .compare-panel {
   margin-top: 0.75rem;

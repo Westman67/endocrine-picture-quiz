@@ -946,9 +946,14 @@ root.addEventListener('click',e=>{
     e.preventDefault();
     openImageLightbox(trigger.dataset.lightboxSrc||trigger.href,trigger.dataset.lightboxTitle||'Teaching visual',trigger.dataset.lightboxSource||'');
 });
-function choiceImageFigure({image:figure,slide_image,caption,source}){
+function choiceImageFigure({image:figure,slide_image,caption,source,source_url,license,license_url,adaptation}){
     const image=slide_image||figure;
-    return `<figure class="choice-image"><a href="${esc(image)}" class="choice-image-trigger" data-lightbox-src="${esc(image)}" data-lightbox-title="${esc(caption)}" data-lightbox-source="${esc(source)}" title="Click to zoom"><img src="${esc(image)}" alt="${esc(caption)}" loading="lazy" onerror="this.closest('figure').hidden=true"></a><figcaption>${esc(caption)}<span class="fine"> · ${esc(source)}</span></figcaption></figure>`;
+    const creditLink=(label,url)=>/^https:\/\//i.test(url||'')
+        ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`
+        : esc(label);
+    const credit=[creditLink(source,source_url),license&&creditLink(license,license_url),adaptation&&esc(adaptation)]
+        .filter(Boolean).join(' · ');
+    return `<figure class="choice-image"><a href="${esc(image)}" class="choice-image-trigger" data-lightbox-src="${esc(image)}" data-lightbox-title="${esc(caption)}" data-lightbox-source="${esc(source)}" title="Click to zoom"><img src="${esc(image)}" alt="${esc(caption)}" loading="lazy" onerror="this.closest('figure').hidden=true"></a><figcaption>${esc(caption)}<span class="fine"> · ${credit}</span></figcaption></figure>`;
 }
 function choiceImages(q,k){
  const pics=q.choice_images?.[k];
