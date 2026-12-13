@@ -381,12 +381,12 @@ test('Quiz 1 (E1-E9 + EX.1-EX.5), Quiz 2 (E10-E23 + EX.6-EX.12), and Post Quiz (
         ['E13', 6, 'quiz1'],
         ['E14', 14, 'quiz2'],
         ['E15', 26, 'quiz2'],
-        ['E16', 21, 'quiz2'],
+        ['E16', 20, 'quiz2'],
         ['E17', 24, 'quiz2'],
-        ['E18', 17, 'quiz2'],
+        ['E18', 16, 'quiz2'],
         ['E19', 18, 'quiz2'],
         ['E20', 19, 'quiz2'],
-        ['E21', 18, 'postquiz'],
+        ['E21', 17, 'postquiz'],
         ['E22', 22, 'postquiz'],
         ['E24', 30, 'postquiz'],
         ['E25', 20, 'postquiz'],
@@ -397,7 +397,7 @@ test('Quiz 1 (E1-E9 + EX.1-EX.5), Quiz 2 (E10-E23 + EX.6-EX.12), and Post Quiz (
         ['E31', 18, 'postquiz'],
         ['E32', 11, 'postquiz'],
         ['E34', 12, 'postquiz'],
-        ['E35', 9, 'postquiz'],
+        ['E35', 8, 'postquiz'],
     ]) {
         const qs = allCore.filter(q => q.collection === lec);
         assert.equal(qs.length, expectedCount, `expected ${expectedCount} ${lec} questions, got ${qs.length}`);
@@ -434,13 +434,13 @@ test('Lecture Supplied uses original IDs and groups every EX item in one block',
     const grouped = Object.entries(stored).flatMap(([section, qs]) =>
         qs.map(q => [q, lectureSuppliedGroup(q, section)]).filter(([, group]) => group)
     );
-    const expected = { E13: 6, E17: 9, E24: 40, E36: 27, EX: 150 };
+    const expected = { E13: 6, E17: 9, E24: 39, E36: 27, EX: 150 };
     for (const [group, count] of Object.entries(expected)) {
         assert.equal(grouped.filter(([, found]) => found === group).length, count);
     }
-    assert.equal(new Set(grouped.map(([q]) => q.question_id)).size, 232);
+    assert.equal(new Set(grouped.map(([q]) => q.question_id)).size, 231);
     const counts = studySectionCounts(stored);
-    assert.equal(counts['lecture-supplied'], 232);
+    assert.equal(counts['lecture-supplied'], 231);
     const combined = Object.entries(stored).flatMap(([section, questions]) =>
         questions.map(question => [question, studySectionForQuestion(question, section)])
     );

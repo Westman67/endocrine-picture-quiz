@@ -1457,13 +1457,7 @@
             "source": "3rd party (EX.5)"
           }
         ],
-        [
-          {
-            "image": "assets/display/slide-9389ba19968c6c9631c5.webp",
-            "caption": "Addison Disease Etiology Flowchart & Clues",
-            "source": "Lecture E9 (p. 15)"
-          }
-        ]
+        []
       ],
       "final_topic": "diabetes_adrenal",
       "final_focus": false
@@ -1916,7 +1910,23 @@
         }
       ],
       "final_topic": "thyroid",
-      "final_focus": false
+      "final_focus": false,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/tp-2e1472715cd5cd8f036c40717d6324488057a96cbabdf253875c48a83a854b20.webp",
+            "source": "Wikimedia Commons (Ultrasound of grade 2 fatty right liver lobe)",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ultrasound_of_grade_2_fatty_right_liver_lobe.jpg",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "adaptation": "Converted to WebP",
+            "caption": "Ultrasound of hepatic steatosis (diffuse increased liver echogenicity). Resmetirom selectively targets hepatic TRβ receptors to reduce liver fat in MASH without cardiac TRα stimulation."
+          }
+        ],
+        [],
+        [],
+        []
+      ]
     },
     {
       "question_id": "q-e15-levothyroxine-interactions",
@@ -6053,13 +6063,7 @@
         }
       ],
       "choice_images": [
-        [
-          {
-            "image": "assets/display/slide-c8b995a7ed3e7613.webp",
-            "caption": "Naltrexone–Bupropion Action on POMC Neurons",
-            "source": "Lecture E21 (p. 39)"
-          }
-        ],
+        [],
         [
           {
             "image": "assets/display/slide-9e3f289df4119227.webp",
@@ -6220,67 +6224,6 @@
           }
         ]
       ]
-    },
-    {
-      "question_id": "q-e21-pipeline-dual-triple-incretin-amylin",
-      "source_group_id": "g-d4881824ea768e3b0bc6",
-      "collection": "E21",
-      "exam_block": "postquiz",
-      "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
-      "format_type": "matching",
-      "reasoning_order": 2,
-      "study_skill": "mechanism",
-      "question_type": "Emerging Obesity Pharmacotherapy",
-      "tested_concept": "Emerging obesity pipeline classes include retatrutide (GLP-1/GIP/glucagon triple agonist), CagriSema (GLP-1 + amylin dual), survodutide/mazdutide/pemvidutide (GLP-1/glucagon dual), petrelintide/eloralintide (amylin agonists), and orforglipron/danuglipron (oral nonpeptide GLP-1 agonists)",
-      "stem": "Several next-generation incretin and amylin agents are advancing through clinical trials for obesity. Which agent-to-receptor-class pairing is accurate?",
-      "options": [
-        "Retatrutide (GLP-1/GIP/glucagon triple agonist) and CagriSema (GLP-1 plus amylin agonist)",
-        "Survodutide (pancreatic lipase inhibitor) and petrelintide (Schedule IV sympathomimetic)",
-        "Retatrutide (pure amylin antagonist) and danuglipron (injectable MC4R agonist)",
-        "CagriSema (GLP-1/GIP/glucagon triple agonist) and pemvidutide (μ-opioid antagonist)"
-      ],
-      "correct_index": 0,
-      "explanation": "Step 1. Emerging obesity therapies combine complementary satiety and energy-expenditure pathways — retatrutide activates GLP-1, GIP, and glucagon receptors (triple agonist), while CagriSema pairs a GLP-1 agonist with an amylin agonist. Step 2. Other pipeline classes include GLP-1/glucagon dual agonists (survodutide, mazdutide, pemvidutide), selective amylin agonists (petrelintide, eloralintide), and oral nonpeptide GLP-1 agonists (orforglipron, danuglipron).",
-      "choice_rationales": [
-        "Correct. Retatrutide is a GLP-1/GIP/glucagon triple receptor agonist and CagriSema combines a GLP-1 receptor agonist with an amylin receptor agonist.",
-        "Incorrect. Survodutide is a GLP-1/glucagon dual agonist (not a lipase inhibitor) and petrelintide is an amylin agonist (not a sympathomimetic).",
-        "Incorrect. Retatrutide is a triple GLP-1/GIP/glucagon agonist and danuglipron is an oral nonpeptide GLP-1 agonist (setmelanotide is the MC4R agonist).",
-        "Incorrect. CagriSema is a GLP-1/amylin combination (not a triple agonist) and pemvidutide is a GLP-1/glucagon dual agonist (naltrexone is the μ-opioid antagonist)."
-      ],
-      "condition_name": "Emerging Multi-Receptor Obesity Pipeline (Retatrutide, CagriSema, Amylin, Oral GLP-1)",
-      "condition_overview": "Pipeline classes: retatrutide (GLP-1/GIP/glucagon triple), CagriSema (GLP-1 + amylin), survodutide/mazdutide/pemvidutide (GLP-1/glucagon dual), petrelintide/eloralintide (amylin), and orforglipron/danuglipron (oral nonpeptide GLP-1).",
-      "citations": [
-        {
-          "document": "E21 Obesity Medicine RLS.pdf",
-          "page": 48
-        },
-        {
-          "document": "E21 Obesity Medicine RLS.pdf",
-          "page": 49
-        }
-      ],
-      "choice_images": [
-        [
-          {
-            "image": "assets/display/slide-9e3f289df4119227.webp",
-            "caption": "GLP-1 Receptor Agonist Signaling",
-            "source": "Lecture E22 (p. 6)"
-          }
-        ],
-        [],
-        [],
-        [
-          {
-            "image": "assets/display/exp-6a95c584c557.webp",
-            "caption": "Incretins",
-            "source": "Lecture E29"
-          }
-        ]
-      ],
-      "final_topic": "energy_obesity",
-      "final_focus": true
     },
     {
       "question_id": "q-e21-treatment-escalation-case-plan",
@@ -6587,13 +6530,7 @@
         }
       ],
       "choice_images": [
-        [
-          {
-            "image": "assets/display/exp-1994e81ab6b8.webp",
-            "caption": "Classification and Therapeutic Overview Some glucocorticoids (ex prednisone, cortisol) have mineralocorticoid activity",
-            "source": "Lecture E27"
-          }
-        ],
+        [],
         [
           {
             "image": "assets/display/lec-b83df19bc5157a28c27725.webp",
@@ -6660,13 +6597,7 @@
         }
       ],
       "choice_images": [
-        [
-          {
-            "image": "assets/display/exp-cef1d3c6845e.webp",
-            "caption": "Dexamethasone suppression test",
-            "source": "Lecture E27"
-          }
-        ],
+        [],
         [
           {
             "image": "assets/display/lec-c6f3c37d743b3022c11361.webp",
@@ -10651,5 +10582,73 @@
     }
   ],
   "cases": [],
-  "retired_questions": []
+  "retired_questions": [
+    {
+      "question_id": "q-e21-pipeline-dual-triple-incretin-amylin",
+      "option_count": 4,
+      "tested_concept": "Emerging obesity pipeline classes include retatrutide (GLP-1/GIP/glucagon triple agonist), CagriSema (GLP-1 + amylin dual), survodutide/mazdutide/pemvidutide (GLP-1/glucagon dual), petrelintide/eloralintide (amylin agonists), and orforglipron/danuglipron (oral nonpeptide GLP-1 agonists)",
+      "reason": "Retired per user request: investigational/pipeline obesity drugs not required to know unless specifically tested.",
+      "original_question": {
+        "question_id": "q-e21-pipeline-dual-triple-incretin-amylin",
+        "source_group_id": "g-d4881824ea768e3b0bc6",
+        "collection": "E21",
+        "exam_block": "postquiz",
+        "source_origin": "lecture",
+        "category": "Questions",
+        "visual_kind": "text",
+        "format_type": "matching",
+        "reasoning_order": 2,
+        "study_skill": "mechanism",
+        "question_type": "Emerging Obesity Pharmacotherapy",
+        "tested_concept": "Emerging obesity pipeline classes include retatrutide (GLP-1/GIP/glucagon triple agonist), CagriSema (GLP-1 + amylin dual), survodutide/mazdutide/pemvidutide (GLP-1/glucagon dual), petrelintide/eloralintide (amylin agonists), and orforglipron/danuglipron (oral nonpeptide GLP-1 agonists)",
+        "stem": "Several next-generation incretin and amylin agents are advancing through clinical trials for obesity. Which agent-to-receptor-class pairing is accurate?",
+        "options": [
+          "Retatrutide (GLP-1/GIP/glucagon triple agonist) and CagriSema (GLP-1 plus amylin agonist)",
+          "Survodutide (pancreatic lipase inhibitor) and petrelintide (Schedule IV sympathomimetic)",
+          "Retatrutide (pure amylin antagonist) and danuglipron (injectable MC4R agonist)",
+          "CagriSema (GLP-1/GIP/glucagon triple agonist) and pemvidutide (μ-opioid antagonist)"
+        ],
+        "correct_index": 0,
+        "explanation": "Step 1. Emerging obesity therapies combine complementary satiety and energy-expenditure pathways — retatrutide activates GLP-1, GIP, and glucagon receptors (triple agonist), while CagriSema pairs a GLP-1 agonist with an amylin agonist. Step 2. Other pipeline classes include GLP-1/glucagon dual agonists (survodutide, mazdutide, pemvidutide), selective amylin agonists (petrelintide, eloralintide), and oral nonpeptide GLP-1 agonists (orforglipron, danuglipron).",
+        "choice_rationales": [
+          "Correct. Retatrutide is a GLP-1/GIP/glucagon triple receptor agonist and CagriSema combines a GLP-1 receptor agonist with an amylin receptor agonist.",
+          "Incorrect. Survodutide is a GLP-1/glucagon dual agonist (not a lipase inhibitor) and petrelintide is an amylin agonist (not a sympathomimetic).",
+          "Incorrect. Retatrutide is a triple GLP-1/GIP/glucagon agonist and danuglipron is an oral nonpeptide GLP-1 agonist (setmelanotide is the MC4R agonist).",
+          "Incorrect. CagriSema is a GLP-1/amylin combination (not a triple agonist) and pemvidutide is a GLP-1/glucagon dual agonist (naltrexone is the μ-opioid antagonist)."
+        ],
+        "condition_name": "Emerging Multi-Receptor Obesity Pipeline (Retatrutide, CagriSema, Amylin, Oral GLP-1)",
+        "condition_overview": "Pipeline classes: retatrutide (GLP-1/GIP/glucagon triple), CagriSema (GLP-1 + amylin), survodutide/mazdutide/pemvidutide (GLP-1/glucagon dual), petrelintide/eloralintide (amylin), and orforglipron/danuglipron (oral nonpeptide GLP-1).",
+        "citations": [
+          {
+            "document": "E21 Obesity Medicine RLS.pdf",
+            "page": 48
+          },
+          {
+            "document": "E21 Obesity Medicine RLS.pdf",
+            "page": 49
+          }
+        ],
+        "choice_images": [
+          [
+            {
+              "image": "assets/display/slide-9e3f289df4119227.webp",
+              "caption": "GLP-1 Receptor Agonist Signaling",
+              "source": "Lecture E22 (p. 6)"
+            }
+          ],
+          [],
+          [],
+          [
+            {
+              "image": "assets/display/exp-6a95c584c557.webp",
+              "caption": "Incretins",
+              "source": "Lecture E29"
+            }
+          ]
+        ],
+        "final_topic": "energy_obesity",
+        "final_focus": true
+      }
+    }
+  ]
 }

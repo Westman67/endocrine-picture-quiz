@@ -813,7 +813,13 @@
       ],
       "slide_image": "assets/display/slide-78bd4eb05e14daa78421.webp",
       "choice_images": [
-        [],
+        [
+          {
+            "image": "assets/display/exp-tp-94343d5398d7.png",
+            "caption": "Dopamine agonist D2 Gi signaling suppressing prolactin",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
         [],
         [],
         [
@@ -1514,7 +1520,7 @@
         },
         {
           "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
-          "page": 28
+          "page": 19
         }
       ],
       "ground_truth_confidence": "high",
@@ -4124,73 +4130,6 @@
       ]
     },
     {
-      "question_id": "q-e35-c16-carb-ratio-fasting-vs-postprandial",
-      "case_id": "case-e35-t1dm-basal-bolus",
-      "collection": "E35",
-      "exam_block": "postquiz",
-      "category": "Questions",
-      "source_origin": "lecture",
-      "visual_kind": "text",
-      "format_type": "vignette",
-      "reasoning_order": 2,
-      "study_skill": "management",
-      "question_type": "management",
-      "source_group_id": "g-abeb0f435535c54f6d54",
-      "condition_name": "Carbohydrate counting and insulin titration",
-      "condition_overview": "Mealtime rapid-acting dose equals meal carbohydrates divided by the insulin-to-carb ratio (60 g / 15 = 4 units/meal, 12 units/day). Fasting glucose guides basal dosing while 1–2 h postprandial glucose guides mealtime dosing.",
-      "tested_concept": "60 g carbohydrate at 1 U per 15 g requires 4 units per meal (12 units/day); judge basal insulin by fasting/premeal glucose and mealtime bolus by 1–2 h postprandial glucose",
-      "scenario": "A 25-year-old woman with childhood-onset type 1 diabetes weighing 64 kg (normal BMI, no complications, intact hypoglycemia awareness) has been using older over-the-counter insulin and now has insurance covering injectable insulin analogs (no pump or CGM).\nPresentation — She wants tighter glycemic control, plans to conceive within 2 years, and asks about basal-bolus insulin options, carbohydrate counting, and emergency hypoglycemia safety.",
-      "lead_in": "How many units of rapid-acting insulin should she take before each 60 g carbohydrate meal, and which fingerstick timing specifically assesses whether that mealtime dose is appropriate?",
-      "stem": "How many units of rapid-acting insulin should she take before each 60 g carbohydrate meal, and which fingerstick timing specifically assesses whether that mealtime dose is appropriate?",
-      "options": [
-        "12 units per meal. Check 1–2 hours after starting the meal",
-        "4 units per meal. Check fasting glucose upon waking the next morning",
-        "4 units per meal. Check 1–2 hours after starting the meal",
-        "2 units per meal. Check weekly HbA1c before adjusting the dose"
-      ],
-      "correct_index": 2,
-      "explanation": "Step 1. At an insulin-to-carbohydrate ratio of 1 unit per 15 g, each 60 g meal requires 60 ÷ 15 = 4 units of rapid-acting insulin (12 mealtime units total across three meals). Step 2. Mealtime bolus adequacy is judged by capillary glucose 1–2 hours after the start of the meal (ADA goal <180 mg/dL), whereas basal insulin adequacy is judged by fasting and premeal glucose (ADA goal 80–130 mg/dL).",
-      "choice_rationales": [
-        "Incorrect. 12 units is her total daily mealtime sum across all three 60 g meals (3 × 4 units). Injecting 12 units before a single 60 g meal would triple the required dose and cause severe hypoglycemia.",
-        "Incorrect. Fasting morning glucose reflects overnight hepatic glucose output and guides adjustment of her long-acting basal insulin, whereas mealtime bolus dosing is judged 1–2 hours after eating.",
-        "Correct. Dividing 60 g carbohydrate by 15 g/unit yields 4 units of rapid-acting insulin per meal (12 units/day), and checking capillary glucose 1–2 hours after starting the meal (goal <180 mg/dL) directly assesses bolus adequacy.",
-        "Incorrect. 2 units covers only 30 g of carbohydrate (underdosing a 60 g meal by half), and weekly HbA1c cannot detect acute dose changes because glycation reflects the 90–120 day red cell lifespan."
-      ],
-      "citations": [
-        {
-          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
-          "page": 10
-        },
-        {
-          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
-          "page": 11
-        },
-        {
-          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
-          "page": 13
-        }
-      ],
-      "choice_images": [
-        [],
-        [],
-        [
-          {
-            "image": "assets/display/lec-8e4926e692bdeb0541c9.webp",
-            "caption": "A 60 g meal at one unit per 15 g requires four units",
-            "source": "Lecture E35 (p. 11, prandial calculation panel)"
-          },
-          {
-            "image": "assets/display/lec-df17063725735c44771a.webp",
-            "caption": "Assess basal dosing with fasting glucose and mealtime dosing with postmeal checks",
-            "source": "Lecture E35 (p. 12, left panel)"
-          }
-        ],
-        []
-      ],
-      "final_topic": "diabetes_adrenal",
-      "final_focus": true
-    },
-    {
       "question_id": "q-e35-c16-hypoglycemia-rescue-lipohypertrophy",
       "case_id": "case-e35-t1dm-basal-bolus",
       "collection": "E35",
@@ -4597,7 +4536,6 @@
       "title": "Case 16: Keanne Wants Tight Control & Quick Action Before Every Round (E35)",
       "question_ids": [
         "q-e35-c16-insulin-curves-basal-bolus",
-        "q-e35-c16-carb-ratio-fasting-vs-postprandial",
         "q-e35-c16-hypoglycemia-rescue-lipohypertrophy"
       ]
     },
@@ -4766,6 +4704,79 @@
       "option_count": 4,
       "tested_concept": "Prolactin inhibition of Kiss1 neurons/kisspeptin lowering pulsatile GnRH and LH/FSH (amenorrhea), optic chiasm compression, and non-tumor causes (dopamine blockers, stalk damage, pregnancy)",
       "reason": "Moved E9 integrated case review into Physiology (after E8)."
+    },
+    {
+      "question_id": "q-e35-c16-carb-ratio-fasting-vs-postprandial",
+      "option_count": 4,
+      "tested_concept": "60 g carbohydrate at 1 U per 15 g requires 4 units per meal (12 units/day); judge basal insulin by fasting/premeal glucose and mealtime bolus by 1–2 h postprandial glucose",
+      "reason": "Retired per user request: dosing/unit-calculation question not needed.",
+      "original_question": {
+        "question_id": "q-e35-c16-carb-ratio-fasting-vs-postprandial",
+        "case_id": "case-e35-t1dm-basal-bolus",
+        "collection": "E35",
+        "exam_block": "postquiz",
+        "category": "Questions",
+        "source_origin": "lecture",
+        "visual_kind": "text",
+        "format_type": "vignette",
+        "reasoning_order": 2,
+        "study_skill": "management",
+        "question_type": "management",
+        "source_group_id": "g-abeb0f435535c54f6d54",
+        "condition_name": "Carbohydrate counting and insulin titration",
+        "condition_overview": "Mealtime rapid-acting dose equals meal carbohydrates divided by the insulin-to-carb ratio (60 g / 15 = 4 units/meal, 12 units/day). Fasting glucose guides basal dosing while 1–2 h postprandial glucose guides mealtime dosing.",
+        "tested_concept": "60 g carbohydrate at 1 U per 15 g requires 4 units per meal (12 units/day); judge basal insulin by fasting/premeal glucose and mealtime bolus by 1–2 h postprandial glucose",
+        "scenario": "A 25-year-old woman with childhood-onset type 1 diabetes weighing 64 kg (normal BMI, no complications, intact hypoglycemia awareness) has been using older over-the-counter insulin and now has insurance covering injectable insulin analogs (no pump or CGM).\nPresentation — She wants tighter glycemic control, plans to conceive within 2 years, and asks about basal-bolus insulin options, carbohydrate counting, and emergency hypoglycemia safety.",
+        "lead_in": "Using an insulin-to-carbohydrate ratio of 1 unit per 15 g, how many units of rapid-acting insulin should she take before each 60 g carbohydrate meal, and which fingerstick timing specifically assesses whether that mealtime dose is appropriate?",
+        "stem": "Using an insulin-to-carbohydrate ratio of 1 unit per 15 g, how many units of rapid-acting insulin should she take before each 60 g carbohydrate meal, and which fingerstick timing specifically assesses whether that mealtime dose is appropriate?",
+        "options": [
+          "12 units per meal. Check 1–2 hours after starting the meal",
+          "4 units per meal. Check fasting glucose upon waking the next morning",
+          "4 units per meal. Check 1–2 hours after starting the meal",
+          "2 units per meal. Check weekly HbA1c before adjusting the dose"
+        ],
+        "correct_index": 2,
+        "explanation": "Step 1. At an insulin-to-carbohydrate ratio of 1 unit per 15 g, each 60 g meal requires 60 ÷ 15 = 4 units of rapid-acting insulin (12 mealtime units total across three meals). Step 2. Mealtime bolus adequacy is judged by capillary glucose 1–2 hours after the start of the meal (ADA goal <180 mg/dL), whereas basal insulin adequacy is judged by fasting and premeal glucose (ADA goal 80–130 mg/dL).",
+        "choice_rationales": [
+          "Incorrect. 12 units is her total daily mealtime sum across all three 60 g meals (3 × 4 units). Injecting 12 units before a single 60 g meal would triple the required dose and cause severe hypoglycemia.",
+          "Incorrect. Fasting morning glucose reflects overnight hepatic glucose output and guides adjustment of her long-acting basal insulin, whereas mealtime bolus dosing is judged 1–2 hours after eating.",
+          "Correct. Dividing 60 g carbohydrate by 15 g/unit yields 4 units of rapid-acting insulin per meal (12 units/day), and checking capillary glucose 1–2 hours after starting the meal (goal <180 mg/dL) directly assesses bolus adequacy.",
+          "Incorrect. 2 units covers only 30 g of carbohydrate (underdosing a 60 g meal by half), and weekly HbA1c cannot detect acute dose changes because glycation reflects the 90–120 day red cell lifespan."
+        ],
+        "citations": [
+          {
+            "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+            "page": 10
+          },
+          {
+            "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+            "page": 11
+          },
+          {
+            "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+            "page": 13
+          }
+        ],
+        "choice_images": [
+          [],
+          [],
+          [
+            {
+              "image": "assets/display/lec-8e4926e692bdeb0541c9.webp",
+              "caption": "A 60 g meal at one unit per 15 g requires four units",
+              "source": "Lecture E35 (p. 11, prandial calculation panel)"
+            },
+            {
+              "image": "assets/display/lec-df17063725735c44771a.webp",
+              "caption": "Assess basal dosing with fasting glucose and mealtime dosing with postmeal checks",
+              "source": "Lecture E35 (p. 12, left panel)"
+            }
+          ],
+          []
+        ],
+        "final_topic": "diabetes_adrenal",
+        "final_focus": true
+      }
     }
   ]
 }

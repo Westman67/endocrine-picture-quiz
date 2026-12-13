@@ -4379,91 +4379,6 @@
         ],
         []
       ]
-    },
-    {
-      "question_id": "q-e24-supplied-hard-26",
-      "collection": "E24",
-      "exam_block": "postquiz",
-      "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
-      "format_version": "source-review-v1",
-      "format_type": "vignette",
-      "reasoning_order": 2,
-      "study_skill": "mechanism",
-      "question_type": "Lecture-supplied hard practice question",
-      "source_group_id": "g-17d2b1e2996bd761a6b",
-      "tested_concept": "Earliest effect of reduced StAR activity",
-      "stem": "A mutation reduces StAR protein activity. Which of the following would be the earliest biochemical consequence?",
-      "options": [
-        "Decreased cortisol secretion",
-        "Decreased expression of steroidogenic enzymes",
-        "Impaired transport of cholesterol into mitochondria",
-        "Decreased cAMP production in adrenal cortex",
-        "Reduced androgen receptor binding"
-      ],
-      "correct_index": 2,
-      "explanation": "The correct answer is C because the Steroidogenic Acute Regulatory (StAR) protein is specifically responsible for the rate-limiting step of steroidogenesis, which is the physical transport of hydrophobic cholesterol across the aqueous intermembrane space from the outer to the inner mitochondrial membrane. Reducing StAR activity directly halts this necessary translocation step, making the lack of mitochondrial cholesterol entry the absolute earliest biochemical consequence in the pathway. \n\nOption A is incorrect because a decrease in cortisol secretion is a downstream physiological result of the blocked pathway rather than the earliest biochemical mechanism. \n\nOption B is incorrect because StAR functions strictly as a transport protein. Its mutation does not cause a decrease in the baseline genetic or cellular expression of other steroidogenic enzymes. \n\nOption D is incorrect because cyclic adenosine monophosphate (cAMP) production is an upstream signaling event initiated by ACTH binding to its G-protein coupled receptor on the cell membrane, which occurs prior to and independent of mitochondrial StAR protein function. \n\nOption E is incorrect because a reduction in androgen receptor binding is a systemic downstream effect caused by a lack of circulating target hormones rather than an immediate cellular biochemical event within the adrenal cortex.",
-      "citations": [
-        {
-          "document": "E24 Physiology of the Adrenal Glands Hard PQs no Answers.pdf",
-          "page": 7
-        },
-        {
-          "document": "E24 Physiology of the Adrenal Glands Hard PQs with Answers.pdf",
-          "page": 8
-        }
-      ],
-      "source_review": {
-        "number": 26,
-        "answer_letter": "C",
-        "fixed_order": true,
-        "difficulty": "hard",
-        "handout_page": 7,
-        "handout_panel": 1,
-        "handout_pages": [
-          7
-        ],
-        "source_document_sha256": "a6423115c686af5f98fa882be17c5363e5b2583d4499d668f65c17ef1f071bfd",
-        "answer_document_sha256": "97483b7fc8d514f2b518136bd7f72ea64a042fd89773daf2c036e48b7dff5778",
-        "answer_pages": [
-          8
-        ]
-      },
-      "choice_images": [
-        [
-          {
-            "image": "assets/display/lec-8301244345a756dd184df3.webp",
-            "caption": "Cortisol Synthesis Pathway in Zona Fasciculata",
-            "source": "Lecture E24 (p. 34)"
-          }
-        ],
-        [],
-        [
-          {
-            "image": "assets/display/lec-1ca84fef40d93f47aeb053.webp",
-            "caption": "ACTH Signaling in Adrenocortical Cell",
-            "source": "Lecture E24 (p. 18)"
-          }
-        ],
-        [],
-        [
-          {
-            "image": "assets/display/lec-5545927d77bd4bfe10432a.webp",
-            "caption": "Glucocorticoid Receptor Mechanism of Action",
-            "source": "Lecture E27"
-          }
-        ]
-      ],
-      "choice_rationales": [
-        "Incorrect. Decreased cortisol secretion is a downstream endocrine consequence that follows depletion of intramitochondrial pregnenolone. It occurs after the initial defect in mitochondrial cholesterol transport.",
-        "Incorrect. StAR functions as an acute lipid-transfer protein rather than a transcription factor regulating steroidogenic gene expression. Reducing its activity does not initially suppress enzyme transcription.",
-        "Correct. StAR mediates the rate-limiting transfer of cholesterol from the outer to the inner mitochondrial membrane for CYP11A1 cleavage. Impaired mitochondrial cholesterol import is thus the earliest biochemical defect.",
-        "Incorrect. Intracellular cAMP generation is an upstream event triggered when ACTH binds Gs-coupled MC2R at the plasma membrane. It occurs prior to and independently of mitochondrial StAR function.",
-        "Incorrect. Reduced androgen receptor binding in target tissues is a late peripheral consequence of diminished circulating sex steroids. It does not represent the earliest intracellular defect in adrenocortical cells."
-      ],
-      "final_topic": "diabetes_adrenal",
-      "final_focus": false
     }
   ],
   "cases": [],
@@ -4564,6 +4479,98 @@
         ],
         "final_topic": "diabetes_adrenal",
         "final_focus": true
+      }
+    },
+    {
+      "question_id": "q-e24-supplied-hard-26",
+      "option_count": 5,
+      "tested_concept": "Earliest effect of reduced StAR activity",
+      "reason": "Retired duplicate of q-e24-supplied-hard-14 (same StAR mitochondrial cholesterol-transport defect). Prior attempts are retained.",
+      "replacement_question_id": "q-e24-supplied-hard-14",
+      "original_question": {
+        "question_id": "q-e24-supplied-hard-26",
+        "collection": "E24",
+        "exam_block": "postquiz",
+        "source_origin": "lecture",
+        "category": "Questions",
+        "visual_kind": "text",
+        "format_version": "source-review-v1",
+        "format_type": "vignette",
+        "reasoning_order": 2,
+        "study_skill": "mechanism",
+        "question_type": "Lecture-supplied hard practice question",
+        "source_group_id": "g-17d2b1e2996bd761a6b",
+        "tested_concept": "Earliest effect of reduced StAR activity",
+        "stem": "A mutation reduces StAR protein activity. Which of the following would be the earliest biochemical consequence?",
+        "options": [
+          "Decreased cortisol secretion",
+          "Decreased expression of steroidogenic enzymes",
+          "Impaired transport of cholesterol into mitochondria",
+          "Decreased cAMP production in adrenal cortex",
+          "Reduced androgen receptor binding"
+        ],
+        "correct_index": 2,
+        "explanation": "The correct answer is C because the Steroidogenic Acute Regulatory (StAR) protein is specifically responsible for the rate-limiting step of steroidogenesis, which is the physical transport of hydrophobic cholesterol across the aqueous intermembrane space from the outer to the inner mitochondrial membrane. Reducing StAR activity directly halts this necessary translocation step, making the lack of mitochondrial cholesterol entry the absolute earliest biochemical consequence in the pathway. \n\nOption A is incorrect because a decrease in cortisol secretion is a downstream physiological result of the blocked pathway rather than the earliest biochemical mechanism. \n\nOption B is incorrect because StAR functions strictly as a transport protein. Its mutation does not cause a decrease in the baseline genetic or cellular expression of other steroidogenic enzymes. \n\nOption D is incorrect because cyclic adenosine monophosphate (cAMP) production is an upstream signaling event initiated by ACTH binding to its G-protein coupled receptor on the cell membrane, which occurs prior to and independent of mitochondrial StAR protein function. \n\nOption E is incorrect because a reduction in androgen receptor binding is a systemic downstream effect caused by a lack of circulating target hormones rather than an immediate cellular biochemical event within the adrenal cortex.",
+        "citations": [
+          {
+            "document": "E24 Physiology of the Adrenal Glands Hard PQs no Answers.pdf",
+            "page": 7
+          },
+          {
+            "document": "E24 Physiology of the Adrenal Glands Hard PQs with Answers.pdf",
+            "page": 8
+          }
+        ],
+        "source_review": {
+          "number": 26,
+          "answer_letter": "C",
+          "fixed_order": true,
+          "difficulty": "hard",
+          "handout_page": 7,
+          "handout_panel": 1,
+          "handout_pages": [
+            7
+          ],
+          "source_document_sha256": "a6423115c686af5f98fa882be17c5363e5b2583d4499d668f65c17ef1f071bfd",
+          "answer_document_sha256": "97483b7fc8d514f2b518136bd7f72ea64a042fd89773daf2c036e48b7dff5778",
+          "answer_pages": [
+            8
+          ]
+        },
+        "choice_images": [
+          [
+            {
+              "image": "assets/display/lec-8301244345a756dd184df3.webp",
+              "caption": "Cortisol Synthesis Pathway in Zona Fasciculata",
+              "source": "Lecture E24 (p. 34)"
+            }
+          ],
+          [],
+          [
+            {
+              "image": "assets/display/lec-1ca84fef40d93f47aeb053.webp",
+              "caption": "ACTH Signaling in Adrenocortical Cell",
+              "source": "Lecture E24 (p. 18)"
+            }
+          ],
+          [],
+          [
+            {
+              "image": "assets/display/lec-5545927d77bd4bfe10432a.webp",
+              "caption": "Glucocorticoid Receptor Mechanism of Action",
+              "source": "Lecture E27"
+            }
+          ]
+        ],
+        "choice_rationales": [
+          "Incorrect. Decreased cortisol secretion is a downstream endocrine consequence that follows depletion of intramitochondrial pregnenolone. It occurs after the initial defect in mitochondrial cholesterol transport.",
+          "Incorrect. StAR functions as an acute lipid-transfer protein rather than a transcription factor regulating steroidogenic gene expression. Reducing its activity does not initially suppress enzyme transcription.",
+          "Correct. StAR mediates the rate-limiting transfer of cholesterol from the outer to the inner mitochondrial membrane for CYP11A1 cleavage. Impaired mitochondrial cholesterol import is thus the earliest biochemical defect.",
+          "Incorrect. Intracellular cAMP generation is an upstream event triggered when ACTH binds Gs-coupled MC2R at the plasma membrane. It occurs prior to and independently of mitochondrial StAR function.",
+          "Incorrect. Reduced androgen receptor binding in target tissues is a late peripheral consequence of diminished circulating sex steroids. It does not represent the earliest intracellular defect in adrenocortical cells."
+        ],
+        "final_topic": "diabetes_adrenal",
+        "final_focus": false
       }
     }
   ]

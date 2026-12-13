@@ -58,7 +58,17 @@
       "condition_name": "Bitemporal Hemianopia (Pituitary Mass Effect)",
       "condition_overview": "Local mass effects of sellar tumors also include headache from diaphragma sellae stretching, cavernous sinus invasion (CN III, IV, V₁/V₂, VI palsies), and hypopituitarism from compression of normal residual gland.",
       "choice_images": [
-        [],
+        [
+          {
+            "image": "assets/display/tp-353f8614051f17ed5340ae4c8cf25f590c2bd2ac7b2280b14cb99f1628ab0933.webp",
+            "source": "RobertB3009, Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Visual_field_bitemporal_hemianopia.png",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "adaptation": "Converted to WebP",
+            "caption": "Goldmann visual field perimetry showing symmetric loss of both temporal (outer) visual fields in bitemporal hemianopia."
+          }
+        ],
         [],
         [],
         []
@@ -1402,13 +1412,7 @@
       "choice_images": [
         [],
         [],
-        [
-          {
-            "image": "assets/display/exp-f83227506b95.webp",
-            "caption": "Posterior Pituitary Impaired Oxytocin Callout",
-            "source": "Lecture E5"
-          }
-        ],
+        [],
         [
           {
             "image": "assets/display/slide-1ec4cc02bf43a908.webp",
@@ -1886,13 +1890,7 @@
       "exam_block": "quiz1",
       "choice_images": [
         [],
-        [
-          {
-            "image": "assets/display/exp-f83227506b95.webp",
-            "caption": "Posterior Pituitary Impaired Oxytocin Callout",
-            "source": "Lecture E5"
-          }
-        ],
+        [],
         [],
         [
           {
@@ -2334,13 +2332,7 @@
             "source": "Lecture E24"
           }
         ],
-        [
-          {
-            "image": "assets/display/slide-9389ba19968c6c9631c5.webp",
-            "caption": "Addison Disease Etiology Flowchart & Clues",
-            "source": "Lecture E9 (p. 15)"
-          }
-        ],
+        [],
         [
           {
             "image": "assets/display/exp-1994e81ab6b8.webp",
@@ -3113,15 +3105,19 @@
       "exam_block": "quiz1",
       "choice_images": [
         [],
-        [],
-        [],
         [
           {
-            "image": "assets/display/exp-f83227506b95.webp",
-            "caption": "Posterior Pituitary Impaired Oxytocin Callout",
-            "source": "Lecture E5"
+            "image": "assets/display/tp-25005b3639c8393ff2bf6298b7885a3b328122bbb2cdd5abbdd3da7d78df54ea.webp",
+            "source": "Nevit Dilmen, Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brain_MRI_0077_25_-_Annotation.jpg",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "adaptation": "Converted to WebP",
+            "caption": "Coronal brain MRI showing an empty sella (yellow circle), a classic late imaging finding after postpartum pituitary necrosis in Sheehan syndrome."
           }
-        ]
+        ],
+        [],
+        []
       ],
       "final_topic": "pituitary",
       "final_focus": false
@@ -3510,7 +3506,13 @@
             "slide_image": "assets/display/slide-1a0333f5bf4411c2c3ab.webp"
           }
         ],
-        [],
+        [
+          {
+            "image": "assets/display/exp-tp-e8df5d2515dd.png",
+            "caption": "Graves disease hyperplastic thyroid follicles with scalloping",
+            "source": "3rd party (Bootcamp)"
+          }
+        ],
         [
           {
             "image": "assets/originals/d5a8ac5b6d2705e7.png",
@@ -3595,7 +3597,13 @@
             "slide_image": "assets/display/slide-7e3c6a6f45ea1284be96.webp"
           }
         ],
-        [],
+        [
+          {
+            "image": "assets/display/exp-tp-dab644c0ec97.png",
+            "caption": "Hashimoto thyroiditis lymphoid follicles and germinal centers",
+            "source": "3rd party (Bootcamp)"
+          }
+        ],
         [
           {
             "image": "assets/originals/af73df78ae686bdf.png",
@@ -4011,13 +4019,7 @@
             "source": "Lecture E15 (p. 10)"
           }
         ],
-        [
-          {
-            "image": "assets/display/exp-72d55e18eb26.webp",
-            "caption": "Pretibial myxedema",
-            "source": "3rd party (First Aid)"
-          }
-        ],
+        [],
         []
       ],
       "final_topic": "thyroid",
@@ -5777,7 +5779,13 @@
       "condition_name": "Papillary Thyroid Carcinoma (PTC)",
       "condition_overview": "Most common thyroid cancer. Defined by optically clear nuclei, grooves, and pseudoinclusions (psammoma bodies optional) with lymphatic spread to cervical nodes.",
       "choice_images": [
-        [],
+        [
+          {
+            "image": "assets/display/exp-tp-4de41fb368e1.png",
+            "caption": "Papillary thyroid carcinoma nuclear groove",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
         [
           {
             "image": "assets/originals/cfa2d7e9a56c137c.png",
@@ -5859,7 +5867,13 @@
       "condition_name": "Follicular Thyroid Carcinoma (FTC)",
       "condition_overview": "Follicular architecture without PTC nuclei. Requires histologic capsular/vascular invasion (FNA cannot separate from adenoma) and spreads hematogenously to bone and lung.",
       "choice_images": [
-        [],
+        [
+          {
+            "image": "assets/display/exp-tp-6d110181d544.png",
+            "caption": "Follicular thyroid carcinoma capsular invasion",
+            "source": "3rd party (Bootcamp)"
+          }
+        ],
         [
           {
             "image": "assets/originals/74876d81c0235d5b.png",
@@ -6648,7 +6662,23 @@
       "condition_name": "Thyroid Nodule Ultrasound & Risk Assessment",
       "condition_overview": "High-resolution ultrasound is first-line imaging. Assess irregular margins, punctate foci, taller-than-wide shape, and cervical nodes individually regardless of nodule count.",
       "final_topic": "thyroid",
-      "final_focus": false
+      "final_focus": false,
+      "choice_images": [
+        [],
+        [
+          {
+            "image": "assets/display/tp-445565a360f35d494a27490cd4bce305a877742f88cbd3ff55e196779a1c1f42.webp",
+            "source": "Cerevisae, Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ultrasound_of_thyroid_showing_right_lower_pole_cyst_and_a_calcified_nodule.jpg",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "adaptation": "Converted to WebP",
+            "caption": "Thyroid ultrasound demonstrating a nodule with calcifications and posterior acoustic shadowing alongside a benign lower-pole cyst."
+          }
+        ],
+        [],
+        []
+      ]
     },
     {
       "question_id": "q-e18-targeted-therapy-matching",
@@ -6806,93 +6836,6 @@
             "image": "assets/display/exp-37e42dd2719a.webp",
             "caption": "Factors Influencing Oral Levothyroxine Therapy Table",
             "source": "Lecture E15"
-          }
-        ]
-      ],
-      "final_topic": "thyroid",
-      "final_focus": false
-    },
-    {
-      "question_id": "q-e18-xlec-men2-pheo-before-thyroidectomy",
-      "source_group_id": "g-07927ac59f93fc6a4a41",
-      "collection": "E18",
-      "exam_block": "quiz2",
-      "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
-      "format_type": "vignette",
-      "reasoning_order": 3,
-      "study_skill": "management",
-      "question_type": "Cross-Lecture Synthesis (E18 + E24 + E25 + E30 + EX.8)",
-      "tested_concept": "Before thyroidectomy for RET-associated medullary thyroid carcinoma (MEN2), clinicians must screen for pheochromocytoma (plasma/urine metanephrines) to avoid catastrophic intraoperative hypertensive crisis",
-      "stem": "A 36-year-old man is diagnosed with medullary thyroid carcinoma showing Congo red–positive amyloid stroma, elevated calcitonin, and a germline RET proto-oncogene mutation. Which preoperative evaluation is essential before proceeding to total thyroidectomy?",
-      "options": [
-        "Plasma or urinary fractionated metanephrines for pheochromocytoma",
-        "High-dose dexamethasone suppression test for pituitary Cushing disease",
-        "Serum gastrin and vasoactive intestinal peptide for pancreatic tumors",
-        "Radioactive iodine uptake scan to plan postoperative ablation"
-      ],
-      "correct_index": 0,
-      "explanation": "Step 1. Germline RET gain-of-function mutations cause MEN2A and MEN2B, both of which pair medullary thyroid carcinoma (MTC, E18) with adrenal medullary pheochromocytoma (EX.8). Step 2. Operating on an unrecognized pheochromocytoma can trigger massive catecholamine release and fatal intraoperative hypertensive crisis. Step 3. Therefore, biochemical screening with plasma or 24-hour urinary fractionated metanephrines must precede thyroid surgery, and if present, pheochromocytoma is resected first after alpha-blockade. Cross-lecture link — in MEN-2 pheochromocytoma (Zellballen nests with S100-positive sustentacular cells), α-adrenergic blockade must always precede β-blockade before adrenalectomy to prevent unopposed α₁-mediated hypertensive crisis.",
-      "choice_rationales": [
-        "Correct. Germline RET mutations indicate MEN2. Ruling out pheochromocytoma with metanephrines before thyroidectomy prevents lethal intraoperative catecholamine crisis.",
-        "Incorrect. Pituitary Cushing disease is not a defining feature of RET-associated MEN2 syndromes.",
-        "Incorrect. Pancreatic neuroendocrine tumors (gastrinoma, VIPoma) characterize MEN1 (menin mutation), not RET-associated MEN2.",
-        "Incorrect. Medullary thyroid carcinoma arises from parafollicular C cells, which do not express NIS or concentrate radioactive iodine."
-      ],
-      "citations": [
-        {
-          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
-          "page": 32
-        },
-        {
-          "document": "EX.8 Adrenal Gland Pathology (Scholar Rx Brick)",
-          "page": 1
-        },
-        {
-          "document": "E25 Adrenal Pathology Merged RLS.pdf",
-          "page": 52
-        },
-        {
-          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
-          "page": 14
-        }
-      ],
-      "ground_truth_confidence": "high",
-      "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and transcripts.",
-      "accepted_synonyms": [],
-      "review_status": "verified",
-      "case_context": "",
-      "condition_name": "MEN2 Preoperative Pheochromocytoma Gate",
-      "condition_overview": "Germline RET-mutated medullary thyroid carcinoma requires preoperative pheochromocytoma screening before thyroidectomy.",
-      "about_images": [
-        {
-          "image": "assets/display/teach-pheo-diagram-a8fa9df19b758a8a.webp",
-          "caption": "Pheochromocytoma catecholamine excess & α-before-β blockade physiology",
-          "source": "Endo Pictures · E17/E18"
-        }
-      ],
-      "choice_images": [
-        [
-          {
-            "image": "assets/display/lec-596f9348d1e7b24cecc4d4.webp",
-            "caption": "Pheochromocytoma Evaluation",
-            "source": "Lecture E25 · Merged RLS (p. 55)"
-          }
-        ],
-        [
-          {
-            "image": "assets/display/slide-9c2caf2a6a70caca580a.webp",
-            "caption": "ACTH-Independent Cushing Syndrome",
-            "source": "Lecture E9 (p. 13)"
-          }
-        ],
-        [],
-        [
-          {
-            "image": "assets/display/lec-f936a098a92b64bb6d82f2.webp",
-            "caption": "Risk-Adapted Management of Differentiated Thyroid Cancer",
-            "source": "Lecture E18 (p. 27)"
           }
         ]
       ],
@@ -8078,13 +8021,7 @@
       ],
       "choice_images": [
         [],
-        [
-          {
-            "image": "assets/display/exp-f83227506b95.webp",
-            "caption": "Posterior Pituitary Impaired Oxytocin Callout",
-            "source": "Lecture E5"
-          }
-        ],
+        [],
         [],
         [
           {
@@ -10376,7 +10313,19 @@
       ],
       "joint_panels": true,
       "final_topic": "diabetes_adrenal",
-      "final_focus": true
+      "final_focus": true,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-tp-1199a794a59b.png",
+            "caption": "Adrenal cortex zones, medulla, and hormone regulation",
+            "source": "3rd party (First Aid 2023)"
+          }
+        ],
+        [],
+        [],
+        []
+      ]
     },
     {
       "question_id": "q-e25-crooke-hyaline-change-pas",
@@ -13464,13 +13413,7 @@
         "."
       ],
       "choice_images": [
-        [
-          {
-            "image": "assets/display/exp-f83227506b95.webp",
-            "caption": "Posterior Pituitary Impaired Oxytocin Callout",
-            "source": "Lecture E5"
-          }
-        ],
+        [],
         [
           {
             "image": "assets/display/slide-44614e045a44de668d70.webp",
@@ -13479,7 +13422,13 @@
           }
         ],
         [],
-        []
+        [
+          {
+            "image": "assets/display/exp-tp-c500800f11cd.png",
+            "caption": "Pituitary tumor compressing the optic chiasm",
+            "source": "3rd party (Bootcamp)"
+          }
+        ]
       ],
       "final_topic": "pituitary",
       "final_focus": false
@@ -14178,9 +14127,9 @@
         [],
         [
           {
-            "image": "assets/display/slide-597824e127c0f000fa1b.webp",
-            "caption": "CaSR & 1,25(OH)₂D₃ Feedback on Chief Cells",
-            "source": "Lecture E14 (p. 25)"
+            "image": "assets/display/exp-tp-0d3108cfa771.png",
+            "caption": "Calcium-sensing receptor negative feedback on PTH",
+            "source": "3rd party (Boards & Beyond)"
           }
         ],
         [],
@@ -14869,5 +14818,100 @@
     }
   ],
   "cases": [],
-  "retired_questions": []
+  "retired_questions": [
+    {
+      "question_id": "q-e18-xlec-men2-pheo-before-thyroidectomy",
+      "option_count": 4,
+      "tested_concept": "Before thyroidectomy for RET-associated medullary thyroid carcinoma (MEN2), clinicians must screen for pheochromocytoma (plasma/urine metanephrines) to avoid catastrophic intraoperative hypertensive crisis",
+      "reason": "Retired duplicate of q-e18-mtc-no-rai-pheo-screen (same pre-thyroidectomy metanephrine screening in medullary thyroid carcinoma). Prior attempts are retained.",
+      "replacement_question_id": "q-e18-mtc-no-rai-pheo-screen",
+      "original_question": {
+        "question_id": "q-e18-xlec-men2-pheo-before-thyroidectomy",
+        "source_group_id": "g-07927ac59f93fc6a4a41",
+        "collection": "E18",
+        "exam_block": "quiz2",
+        "source_origin": "lecture",
+        "category": "Questions",
+        "visual_kind": "text",
+        "format_type": "vignette",
+        "reasoning_order": 3,
+        "study_skill": "management",
+        "question_type": "Cross-Lecture Synthesis (E18 + E24 + E25 + E30 + EX.8)",
+        "tested_concept": "Before thyroidectomy for RET-associated medullary thyroid carcinoma (MEN2), clinicians must screen for pheochromocytoma (plasma/urine metanephrines) to avoid catastrophic intraoperative hypertensive crisis",
+        "stem": "A 36-year-old man is diagnosed with medullary thyroid carcinoma showing Congo red–positive amyloid stroma, elevated calcitonin, and a germline RET proto-oncogene mutation. Which preoperative evaluation is essential before proceeding to total thyroidectomy?",
+        "options": [
+          "Plasma or urinary fractionated metanephrines for pheochromocytoma",
+          "High-dose dexamethasone suppression test for pituitary Cushing disease",
+          "Serum gastrin and vasoactive intestinal peptide for pancreatic tumors",
+          "Radioactive iodine uptake scan to plan postoperative ablation"
+        ],
+        "correct_index": 0,
+        "explanation": "Step 1. Germline RET gain-of-function mutations cause MEN2A and MEN2B, both of which pair medullary thyroid carcinoma (MTC, E18) with adrenal medullary pheochromocytoma (EX.8). Step 2. Operating on an unrecognized pheochromocytoma can trigger massive catecholamine release and fatal intraoperative hypertensive crisis. Step 3. Therefore, biochemical screening with plasma or 24-hour urinary fractionated metanephrines must precede thyroid surgery, and if present, pheochromocytoma is resected first after alpha-blockade. Cross-lecture link — in MEN-2 pheochromocytoma (Zellballen nests with S100-positive sustentacular cells), α-adrenergic blockade must always precede β-blockade before adrenalectomy to prevent unopposed α₁-mediated hypertensive crisis.",
+        "choice_rationales": [
+          "Correct. Germline RET mutations indicate MEN2. Ruling out pheochromocytoma with metanephrines before thyroidectomy prevents lethal intraoperative catecholamine crisis.",
+          "Incorrect. Pituitary Cushing disease is not a defining feature of RET-associated MEN2 syndromes.",
+          "Incorrect. Pancreatic neuroendocrine tumors (gastrinoma, VIPoma) characterize MEN1 (menin mutation), not RET-associated MEN2.",
+          "Incorrect. Medullary thyroid carcinoma arises from parafollicular C cells, which do not express NIS or concentrate radioactive iodine."
+        ],
+        "citations": [
+          {
+            "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+            "page": 32
+          },
+          {
+            "document": "EX.8 Adrenal Gland Pathology (Scholar Rx Brick)",
+            "page": 1
+          },
+          {
+            "document": "E25 Adrenal Pathology Merged RLS.pdf",
+            "page": 52
+          },
+          {
+            "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+            "page": 14
+          }
+        ],
+        "ground_truth_confidence": "high",
+        "ground_truth_basis": "Verified directly against authorized Endocrine Quiz 2 RLS slides and transcripts.",
+        "accepted_synonyms": [],
+        "review_status": "verified",
+        "case_context": "",
+        "condition_name": "MEN2 Preoperative Pheochromocytoma Gate",
+        "condition_overview": "Germline RET-mutated medullary thyroid carcinoma requires preoperative pheochromocytoma screening before thyroidectomy.",
+        "about_images": [
+          {
+            "image": "assets/display/teach-pheo-diagram-a8fa9df19b758a8a.webp",
+            "caption": "Pheochromocytoma catecholamine excess & α-before-β blockade physiology",
+            "source": "Endo Pictures · E17/E18"
+          }
+        ],
+        "choice_images": [
+          [
+            {
+              "image": "assets/display/lec-596f9348d1e7b24cecc4d4.webp",
+              "caption": "Pheochromocytoma Evaluation",
+              "source": "Lecture E25 · Merged RLS (p. 55)"
+            }
+          ],
+          [
+            {
+              "image": "assets/display/slide-9c2caf2a6a70caca580a.webp",
+              "caption": "ACTH-Independent Cushing Syndrome",
+              "source": "Lecture E9 (p. 13)"
+            }
+          ],
+          [],
+          [
+            {
+              "image": "assets/display/lec-f936a098a92b64bb6d82f2.webp",
+              "caption": "Risk-Adapted Management of Differentiated Thyroid Cancer",
+              "source": "Lecture E18 (p. 27)"
+            }
+          ]
+        ],
+        "final_topic": "thyroid",
+        "final_focus": false
+      }
+    }
+  ]
 }
