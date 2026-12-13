@@ -153,9 +153,9 @@
         [],
         [
           {
-            "image": "assets/display/exp-1c268f72652e.webp",
-            "caption": "SERMs and Calcitonin",
-            "source": "Lecture E19"
+            "image": "assets/display/lec-eaffddcf524bdfe624c7.webp",
+            "caption": "The course indication for mecasermin covers low IGF-1 unresponsive to exogenous GH",
+            "source": "Lecture E6 (p. 12, indication line)"
           }
         ],
         [],
@@ -10077,7 +10077,7 @@
       "question_type": "Supplied Quiz 2 review question",
       "source_group_id": "g-fa9bef2ba6111998b0d",
       "tested_concept": "Paget Disease & Calcitonin",
-      "stem": "Patient receives high-dose calcitonin therapy for Paget disease. Which serum changes are most likely?",
+      "stem": "A patient with Paget disease receives a high dose of calcitonin. Which early change in serum levels is most likely?",
       "options": [
         "Increased serum calcium and phosphate",
         "Increased serum calcium, decreased phosphate",
@@ -10086,7 +10086,7 @@
         "Decreased serum calcium and albumin"
       ],
       "correct_index": 3,
-      "explanation": "The source attributes the marked decrease in both serum calcium and phosphate to inhibition of bone resorption by calcitonin.",
+      "explanation": "Calcitonin suppresses osteoclast-mediated bone resorption. As less calcium and phosphate are released from bone, both serum levels can fall early in treatment. This is the change emphasized in the course handout.",
       "citations": [
         {
           "document": "E36 Quiz 2 source handout, upper slide",
@@ -10101,7 +10101,13 @@
         "handout_panel": 1,
         "split_pdf_pages": [
           34
-        ]
+        ],
+        "adaptation": {
+          "reason": "Specified the early response taught in the source handout.",
+          "original_wording": {
+            "stem": "Patient receives high-dose calcitonin therapy for Paget disease. Which serum changes are most likely?"
+          }
+        }
       },
       "related_lectures": [
         "E14",
@@ -10115,11 +10121,11 @@
         }
       ],
       "choice_rationales": [
-        "Incorrect. Elevating both serum Ca²⁺ and PO₄³⁻ would require increased bone resorption or vitamin D excess. High-dose calcitonin instead inhibits osteoclasts and lowers both minerals.",
-        "Incorrect. Raising Ca²⁺ while lowering PO₄³⁻ is the classic effect of PTH via bone resorption and renal phosphaturia. Calcitonin opposes bone resorption and decreases serum Ca²⁺ as well as PO₄³⁻.",
-        "Incorrect. Chronic calcitonin therapy can eventually undergo receptor desensitization. However, high-dose calcitonin in high-turnover Paget disease acutely suppresses osteoclasts to lower Ca²⁺ and PO₄³⁻.",
-        "Correct. Calcitonin binds osteoclast receptors to suppress ruffled-border bone resorption and reduces renal reabsorption of both ions. Together, these actions lower serum Ca²⁺ and PO₄³⁻ in Paget disease.",
-        "Incorrect. Calcitonin lowers serum Ca²⁺ by inhibiting osteoclast-mediated mineral release. It does not suppress hepatic albumin synthesis or promote albumin loss to reduce serum albumin levels."
+        "Incorrect. Calcitonin reduces mineral release by inhibiting osteoclasts, so the early response is a fall in both calcium and phosphate.",
+        "Incorrect. Higher calcium with lower phosphate fits PTH action. Calcitonin suppresses bone resorption, which lowers both minerals in the early course example.",
+        "Incorrect. The question asks about the early response. Osteoclast inhibition reduces mineral release before any loss of responsiveness with continued therapy.",
+        "Correct. Calcitonin inhibits osteoclasts and reduces release of calcium and phosphate from bone. Both serum levels can fall early in treatment.",
+        "Incorrect. Reduced bone resorption limits calcium and phosphate release. Serum albumin is outside this mechanism."
       ],
       "final_topic": "calcium_bone",
       "final_focus": false

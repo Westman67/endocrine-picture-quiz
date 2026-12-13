@@ -1,5 +1,5 @@
 import {LEGACY_KEY,SUPPLEMENTARY_KEY,splitLegacyProgress,mergeSupplementaryProgress} from './progress-migration.js';
-import {empty,filtered,session,item,ordered,see,answer,override,totals,canReveal,validateImport,reconcileFlags,defaultSettings,normalizeSettings,sessionSize,sortLectureIds,caseSession,allCasesSession,combinedSession,CONTENT_CATEGORIES,VISUAL_FILTERS,STUDY_SKILLS,FILTER_KINDS,normalizeFilterList,effectiveFilters,studySkillStats,distinctClues} from './engine.js';
+import {empty,filtered,session,item,ordered,see,answer,override,totals,canReveal,validateImport,reconcileFlags,defaultSettings,normalizeSettings,sessionSize,sortLectureIds,caseSession,allCasesSession,combinedSession,matchesCaseFormat,selectCombinedQuestions,CONTENT_CATEGORIES,VISUAL_FILTERS,STUDY_SKILLS,FILTER_KINDS,normalizeFilterList,effectiveFilters,studySkillStats,distinctClues} from './engine.js';
 import {BANKS,PHARMACOLOGY,STUDY_SECTIONS,CLINICAL_CASES,LECTURE_SUPPLIED,COMBINED,EXAM_SCOPE_KEY,EXAM_SCOPES,inferExamBlock,resolveExamScope,matchesExamScope,resolveBankConfig,lectureSuppliedGroup,studySectionForQuestion,studySectionCounts} from './bank-config.js';
 const query=new URLSearchParams(window.location.search);
 const CONFIG=resolveBankConfig(window.location.search);
@@ -297,17 +297,14 @@ function caseHome() {
         return;
     }
     const gp=withGlobalSeen(p);
-    const matchingCases=cases.filter(c=>{
-        const skillOk=settings.skill==='all'||c.question_ids.some(id=>byId[id]?.study_skill===settings.skill);
-        const visOk=settings.visual==='all'||(settings.visual==='pictures'?c.question_ids.some(id=>byId[id]?.visual_kind!=='text'):c.question_ids.every(id=>byId[id]?.visual_kind==='text'));
-        return skillOk&&visOk;
-    });
+    const matchesCase=(c,visual)=>{
+        const members=c.question_ids.map(id=>byId[id]);
+        return matchesCaseFormat(members,visual)&&
+            (settings.skill==='all'||members.some(q=>q.study_skill===settings.skill));
+    };
+    const matchingCases=cases.filter(c=>matchesCase(c,settings.visual));
     const totalMatchingQs=matchingCases.reduce((sum,c)=>sum+c.question_ids.length,0);
-    const caseVisualCount=v=>cases.filter(c=>{
-        const skillOk=settings.skill==='all'||c.question_ids.some(id=>byId[id]?.study_skill===settings.skill);
-        const visOk=v==='all'||(v==='pictures'?c.question_ids.some(id=>byId[id]?.visual_kind!=='text'):c.question_ids.every(id=>byId[id]?.visual_kind==='text'));
-        return skillOk&&visOk;
-    }).length;
+    const caseVisualCount=v=>cases.filter(c=>matchesCase(c,v)).length;
     const caseStatus=c=>{
         const answered=c.question_ids.filter(id=>gp.questions[id]?.times_answered>0);
         if(!answered.length)return '<span class="tag">Unseen</span>';
@@ -421,10 +418,13 @@ function withGlobalSeen(progress){
     return {...progress,questions,groups};
 }
 function combinedPool(s,progress=withGlobalSeen(p)){
-    const scope=filtered(bank,progress,{origin:s.origin,collection:s.collection,visual:s.visual||'all',focusOnly:Boolean(s.focusOnly)});
-    const ok=q=>(s.skill==='all'||q.study_skill===s.skill)&&filtered([q],progress,{category:s.category||'all',filter:effectiveFilters(s,q.studySection)}).length>0;
-    const matchingCases=new Set(scope.filter(q=>q.case_id&&ok(q)).map(q=>q.case_id));
-    return scope.filter(q=>q.case_id?matchingCases.has(q.case_id):ok(q));
+    const candidates=filtered(bank,progress,{
+        origin:s.origin,collection:s.collection,focusOnly:s.focusOnly,skill:s.skill,category:s.category,
+    });
+    const matches=new Set(candidates
+        .filter(q=>filtered([q],progress,{filter:effectiveFilters(s,q.studySection)}).length)
+        .map(q=>q.question_id));
+    return selectCombinedQuestions(bank,cases,q=>matches.has(q.question_id),s.visual);
 }
 
 function combinedHome() {
@@ -435,6 +435,8 @@ function combinedHome() {
     const chosenCategories=settings.category==='all'||!settings.category?categories:(Array.isArray(settings.category)?settings.category:[settings.category]);
     const skillPool=combinedPool(settings);
     const total=skillPool.filter(q=>selected.has(q.studySection)).length;
+    const limited=settings.length!=='all'&&settings.length!=='endless';
+    const startCount=limited?Math.min(total,Number(settings.length)):total;
     const sectionPool=selected.size?bank.filter(q=>selected.has(q.studySection)):bank;
     const lectures=sortLectureIds(sectionPool.map(q=>q.collection));
     const chosenLectures=settings.collection==='all'?lectures:settings.collection.filter(id=>lectures.includes(id));
@@ -448,7 +450,7 @@ function combinedHome() {
             <div>
                 <p class="eyebrow">Endocrine · Combined</p>
                 <h1>Combined Practice</h1>
-                <p class="muted">Mix sections together — linked clinical cases always stay intact.</p>
+                <p class="muted">Linked clinical cases stay together. With pictures includes cases with a picture. Text-only includes cases made entirely of text.</p>
             </div>
         </div>
         <div class="card practice-panel">
@@ -527,7 +529,7 @@ function combinedHome() {
                 </div>
             </details>
             <p class="fine mt session-availability" id="combined-count" role="status">${total?`${total} questions available`:'No questions match the selected sections and filters.'}</p>
-            <button id="start" class="primary full" ${!total?'disabled':''}>${total?`Start practice (${settings.length==='all'||settings.length==='endless'?total:Math.min(total,Number(settings.length))} questions)`:'Start practice'}</button>
+            <button id="start" class="primary full" ${!total?'disabled':''}>${total?`Start practice (${limited?'up to ':''}${startCount} ${startCount===1?'question':'questions'})`:'Start practice'}</button>
             ${p.session?`<button id="resume" class="full mt">${p.session.complete?'Review last session':'Resume saved session'}</button>`:''}
             ${weakest||weakestLec?`<div class="row mt">${weakest?`<button id="drill-weakest" class="quiet">Drill weakest skill: ${esc(weakest.label)} (${weakest.pct}%)</button>`:''}${weakestLec?`<button id="drill-weakest-lecture" class="quiet">Drill weakest lecture: ${esc(weakestLec.id)} (${weakestLec.pct}%)</button>`:''}</div>`:''}
         </div>
@@ -643,8 +645,8 @@ function combinedHome() {
     if(weakest){
         bind('drill-weakest',async ()=>{
             if(p.session&&!p.session.complete&&!(await confirmDialog('Start a new session?','Your scored progress is kept, but the unfinished session will be replaced.','Start drill')))return;
-            const weakMatchingCases=new Set(bank.filter(q=>q.case_id&&q.study_skill===weakest.key).map(q=>q.case_id));
-            const pools=STUDY_SECTIONS.map(section=>bank.filter(q=>q.studySection===section.id&&(q.case_id?weakMatchingCases.has(q.case_id):q.study_skill===weakest.key)));
+            const pool=selectCombinedQuestions(bank,cases,q=>q.study_skill===weakest.key);
+            const pools=STUDY_SECTIONS.map(section=>pool.filter(q=>q.studySection===section.id));
             p.session=combinedSession(pools,'learn','10',Math.random,{progress:withGlobalSeen(p)});
             save();resetZoom();quiz();window.scrollTo(0,0);
         });
@@ -652,8 +654,8 @@ function combinedHome() {
     if(weakestLec){
         bind('drill-weakest-lecture',async ()=>{
             if(p.session&&!p.session.complete&&!(await confirmDialog('Start a new session?','Your scored progress is kept, but the unfinished session will be replaced.','Start drill')))return;
-            const weakMatchingCases=new Set(bank.filter(q=>q.case_id&&q.collection===weakestLec.id).map(q=>q.case_id));
-            const pools=STUDY_SECTIONS.map(section=>bank.filter(q=>q.studySection===section.id&&(q.case_id?weakMatchingCases.has(q.case_id):q.collection===weakestLec.id)));
+            const pool=selectCombinedQuestions(bank,cases,q=>q.collection===weakestLec.id);
+            const pools=STUDY_SECTIONS.map(section=>pool.filter(q=>q.studySection===section.id));
             p.session=combinedSession(pools,'learn','10',Math.random,{progress:withGlobalSeen(p)});
             save();resetZoom();quiz();window.scrollTo(0,0);
         });
@@ -1116,23 +1118,44 @@ function quiz(){screen='quiz';const s=p.session;if(!s?.items.length)return home(
  const nextQ=nextItem?byId[nextItem.id]:null;
  if(nextQ?.image&&nextQ.visual_kind!=='table'&&nextQ.visual_kind!=='text'){const pre=new Image();pre.src=nextQ.image;}
 }
-function move(delta){const s=p.session;if(s.index+delta<0)return;if(s.index+delta>=s.items.length){if(s.endless&&!s.complete){if(combinedMode){const wanted=new Set(s.pool);s.items.push(...combinedSession(STUDY_SECTIONS.map(section=>bank.filter(q=>q.studySection===section.id&&wanted.has(q.question_id))),s.mode,'all').items);}else{const prior=byId[s.items.at(-1).id].source_group_id;s.items.push(...ordered(bank.filter(q=>s.pool.includes(q.question_id)),Math.random,prior).map(q=>item(q)));}}else{return s.complete?results():finish();}}s.index+=delta;resetZoom();save();window.scrollTo({top:0,left:0,behavior:'instant'});quiz();window.scrollTo({top:0,left:0,behavior:'instant'});}
+function move(delta){
+    const s=p.session;
+    const next=s.index+delta;
+    if(next<0)return;
+    if(next>=s.items.length){
+        if(!s.endless||s.complete)return s.complete?results():finish();
+        if(combinedMode){
+            const wanted=new Set(s.pool);
+            const pool=selectCombinedQuestions(allBank,allCases,q=>wanted.has(q.question_id));
+            const pools=STUDY_SECTIONS.map(section=>pool.filter(q=>q.studySection===section.id));
+            s.items.push(...combinedSession(pools,s.mode,'all').items);
+        }else{
+            const prior=byId[s.items.at(-1).id].source_group_id;
+            s.items.push(...ordered(bank.filter(q=>s.pool.includes(q.question_id)),Math.random,prior).map(q=>item(q)));
+        }
+    }
+    s.index=next;
+    resetZoom();
+    save();
+    window.scrollTo({top:0,left:0,behavior:'instant'});
+    quiz();
+    window.scrollTo({top:0,left:0,behavior:'instant'});
+}
 function finish(){const s=p.session;if(!s.complete){s.complete=true;s.result_index=p.exams.length;p.exams.push({date:new Date().toISOString(),mode:s.mode,...(caseMode?{case_id:s.case_id}:{}),...totals(s)});save();}results();}
 function scoreBreakdown(s,keyFor){const out={};s.items.filter(it=>byId[it.id]).forEach(it=>{const q=byId[it.id],key=keyFor(q);let b=out[key]??={correct:0,answered:0};if(it.locked){b.answered++;if(it.correct)b.correct++;}});return out;}
 function results(){screen='results';setPageTitle('Results');const s=p.session,validItems=s.items.filter(it=>byId[it.id]),t=totals(s),categories=scoreBreakdown(s,q=>q.category),concepts=scoreBreakdown(s,q=>q.tested_concept),
 skills=studySkillStats(validItems.map(it=>({...it,study_skill:byId[it.id].study_skill})),it=>({
     correct:Number(it.locked&&!!it.correct),answered:Number(it.locked),
 })),focus=s.items.map((it,i)=>({it,i,q:byId[it.id]})).filter(({it,q})=>q&&(it.locked&&!it.correct||p.questions[q.question_id]?.marked));
-const caseTitle=s.case_id==='all'?'All clinical cases':cases.find(c=>c.case_id===s.case_id)?.title;
+const caseTitle=s.case_id==='all'?'All clinical cases':allCases.find(c=>c.case_id===s.case_id)?.title;
 const answeredCount=t.total-t.unanswered;
 root.innerHTML=`<section class="summary"><p class="eyebrow">${caseMode&&s.case_id!=='all'?'Case complete':'Session complete'}</p><h1>${caseMode?esc(caseTitle):'A closer look,<br>a stronger memory.'}</h1><p class="muted">${answeredCount?Math.round((t.correct/answeredCount)*100):0}% of answered questions correct (${t.correct}/${answeredCount}). Unanswered questions are not scored.</p><div class="stats"><div class="card stat"><strong>${t.correct}</strong><span>Correct</span></div><div class="card stat"><strong>${t.incorrect}</strong><span>Incorrect</span></div><div class="card stat"><strong>${t.unanswered}</strong><span>Unanswered</span></div></div><div class="card"><h2>${caseMode&&s.case_id!=='all'?'Review your case':'Review your session'}</h2>${skillReport(skills)}<h3>Performance by content category</h3><p class="fine">${Object.entries(categories).map(([k,v])=>`${esc(k)}: ${v.correct}/${v.answered} correct`).join(' · ')}</p><details><summary>Performance by tested concept · ${Object.keys(concepts).length} concepts</summary>${Object.entries(concepts).map(([k,v])=>`<p class="fine">${esc(k)} · ${v.correct}/${v.answered} correct</p>`).join('')}</details><div class="row mt">${caseMode?'':`<button id="retry" ${!t.incorrect?'disabled':''}>${combinedMode?'Retry missed questions and cases':'Retry missed questions'}</button>`}<button id="again" class="primary">${caseMode?'All cases':'New practice'}</button></div><h3 class="mt">Missed and marked questions</h3>${focus.length?focus.map(({it,i,q})=>`<p class="row spread"><span>${i+1}. ${esc(q.tested_concept)}${p.questions[q.question_id]?.marked?' ★':''}</span><button data-review="${i}" class="pill-btn">${it.overridden?'Corrected':it.correct?'Marked':'Incorrect'} · Review</button></p>`).join(''):'<p class="fine">No missed or marked questions in this session.</p>'}<details class="mt" ${caseMode?'open':''}><summary>Review every question</summary>${s.items.map((it,i)=>byId[it.id]?`<p class="row spread"><span>${i+1}. ${esc(byId[it.id].tested_concept)}${p.questions[it.id]?.marked?' ★':''}</span><button data-review="${i}" class="pill-btn">${!it.locked?'Unanswered':it.overridden?'Corrected':it.correct?'Correct':'Incorrect'} · Review</button></p>`:'').join('')}</details></div></section>`;
  document.querySelectorAll('[data-review]').forEach(el=>el.onclick=()=>{s.index=Number(el.dataset.review);resetZoom();quiz();});bind('again',home);bind('retry',()=>{
     const missed=s.items.filter(i=>i.locked&&!i.correct&&byId[i.id]).map(i=>byId[i.id]);
     const ids=new Set(missed.map(q=>q.question_id));
     if(combinedMode){
-        const missedCases=new Set(missed.filter(q=>q.case_id).map(q=>q.case_id));
-        const pools=STUDY_SECTIONS.map(section=>bank.filter(q=>q.studySection===section.id&&
-            (ids.has(q.question_id)||missedCases.has(q.case_id))));
+        const pool=selectCombinedQuestions(allBank,allCases,q=>ids.has(q.question_id));
+        const pools=STUDY_SECTIONS.map(section=>pool.filter(q=>q.studySection===section.id));
         p.session=combinedSession(pools,'learn','all');
     }else{
         p.session=session(bank.filter(q=>ids.has(q.question_id)),'learn','all');
@@ -1167,8 +1190,8 @@ function progress(){screen='progress';setPageTitle('Your progress');const scoped
     if(!pool.length)return;
     if(p.session&&!p.session.complete&&!(await confirmDialog('Start a new session?','Your scored progress is kept, but the unfinished session will be replaced.','Start session')))return;
     if(combinedMode){
-        const matchingCases=new Set(pool.filter(q=>q.case_id).map(q=>q.case_id));
-        const pools=STUDY_SECTIONS.map(section=>bank.filter(q=>q.studySection===section.id&&(q.collection===lectureId||matchingCases.has(q.case_id))));
+        const combined=selectCombinedQuestions(bank,cases,q=>q.collection===lectureId);
+        const pools=STUDY_SECTIONS.map(section=>combined.filter(q=>q.studySection===section.id));
         p.session=combinedSession(pools,'learn','10',Math.random,{progress:withGlobalSeen(p)});
     }else{
         p.session=session(pool,'learn','10',Math.random,{progress:withGlobalSeen(p)});

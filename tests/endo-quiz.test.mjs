@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { FINAL_WEIGHTS, finalWeightedSelect, empty, filtered, session, see, answer, override, totals, canReveal, validateImport, ordered, caseSession, allCasesSession, combinedSession, CONTENT_CATEGORIES, VISUAL_FILTERS, defaultSettings, normalizeSettings } from '../engine.js';
+import { FINAL_WEIGHTS, finalWeightedSelect, empty, filtered, session, see, answer, override, totals, canReveal, validateImport, ordered, caseSession, allCasesSession, combinedSession, selectCombinedQuestions, CONTENT_CATEGORIES, VISUAL_FILTERS, defaultSettings, normalizeSettings } from '../engine.js';
 import { BANKS, CLINICAL_CASES, PHARMACOLOGY, LECTURE_SUPPLIED, COMBINED, STUDY_SECTIONS, lectureSuppliedGroup, studySectionForQuestion, studySectionCounts, EXAM_SCOPES, DEFAULT_EXAM_SCOPE, inferExamBlock, resolveExamScope, matchesExamScope, resolveBankConfig } from '../bank-config.js';
 
 const base = path.resolve(import.meta.dirname, '..');
@@ -277,6 +277,25 @@ test('clinical cases support Learn/Exam modes and Practice All Cases session val
     const pAll = empty();
     pAll.session = allS;
     assert.deepEqual(validateImport(JSON.parse(JSON.stringify(pAll)), activeQuestions, activeCases), pAll);
+});
+
+test('Combined Practice selects complete linked cases for format and question filters', () => {
+    const byId = new Map(casesBank.map(q => [q.question_id, q]));
+    const members = (predicate) => casesList.filter(c => c.question_ids.map(id => byId.get(id)).some(predicate));
+    const ids = items => items.map(q => q.question_id);
+    const pick = (predicate, format) => ids(selectCombinedQuestions(casesBank, casesList, predicate, format));
+    const mixed = casesList.find(c => c.case_id === 'case-e11-4');
+    const pictured = q => q.visual_kind !== 'text';
+    const focus = q => q.final_focus;
+    assert.equal(mixed.question_ids.map(id => byId.get(id)).filter(pictured).length, 1);
+    assert.deepEqual(pick(() => true, 'pictures'), members(pictured).flatMap(c => c.question_ids));
+    assert.deepEqual(pick(() => true, 'text'), casesList
+        .filter(c => c.question_ids.every(id => !pictured(byId.get(id))))
+        .flatMap(c => c.question_ids));
+    assert.deepEqual(pick(focus, 'all'), members(focus).flatMap(c => c.question_ids));
+    assert.deepEqual(pick(q => q.question_id === mixed.question_ids[1], 'pictures'), mixed.question_ids);
+    assert.deepEqual(selectCombinedQuestions(casesBank.filter(q => q.question_id !== mixed.question_ids[0]),
+        [mixed], () => true), []);
 });
 
 test('combinedSession keeps every multi-question clinical case contiguous and never truncates mid-case', () => {

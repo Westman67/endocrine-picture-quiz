@@ -90,6 +90,26 @@ export function studySkillStats(questions, getCounts) {
     return counts;
 }
 
+export function matchesCaseFormat(questions, visual) {
+    if (visual === 'pictures') return questions.some(q => q.visual_kind !== 'text');
+    if (visual === 'text') return questions.every(q => q.visual_kind === 'text');
+    return true;
+}
+
+export function selectCombinedQuestions(bank, cases, matches, visual = 'all') {
+    const byId = new Map(bank.map(q => [q.question_id, q]));
+    const selectedCases = new Set();
+    for (const definition of cases) {
+        const members = definition.question_ids.map(id => byId.get(id));
+        if (members.every(Boolean) && matchesCaseFormat(members, visual) && members.some(matches)) {
+            selectedCases.add(definition.case_id);
+        }
+    }
+    return bank.filter(q => q.case_id
+        ? selectedCases.has(q.case_id)
+        : matches(q) && matchesCaseFormat([q], visual));
+}
+
 export function combinedSession(sectionPools, mode, length, rng = Math.random, options = {}) {
     const limit = length === 'all' || length === 'endless' ? Infinity : Number(length);
     const progress = limit !== Infinity ? options.progress : null;

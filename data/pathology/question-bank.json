@@ -4420,9 +4420,9 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/slide-8eae56af651800112c0f.webp",
-            "caption": "Hashimoto Thyroiditis — Gross Pathology",
-            "source": "Lecture E12 (p. 35)"
+            "image": "assets/display/lec-01d0a67e524554328a96.webp",
+            "caption": "Hashimoto comparison showing germinal centers, which are generally absent in postpartum thyroiditis",
+            "source": "Lecture E12 (p. 37)"
           }
         ],
         [
@@ -5962,12 +5962,12 @@
         "PAX8::PPARG rearrangement panel"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Markedly pleomorphic, multinucleated giant and spindle cells in an older adult with a rapidly enlarging fixed neck mass and airway compromise define anaplastic thyroid carcinoma (ATC)—a true pathology and airway emergency. Step 2. Urgent multidisciplinary airway/oncology care and rapid BRAF V600E testing are mandatory because BRAF V600E–mutant advanced ATC can be treated rapidly with combined dabrafenib plus trametinib.",
+      "explanation": "Markedly pleomorphic giant and spindle cells in an older patient with an enlarging thyroid mass support anaplastic thyroid carcinoma. Assess the airway promptly because this cancer can compromise it. Rapid BRAF V600E testing can identify patients with advanced disease who may benefit from dabrafenib plus trametinib.",
       "choice_rationales": [
         "Correct. Urgent BRAF V600E testing is required in anaplastic thyroid carcinoma because BRAF V600E–positive advanced ATC responds to combined dabrafenib and trametinib.",
         "Calcitonin and CEA are diagnostic and surveillance biomarkers for C-cell medullary thyroid carcinoma, not ATC.",
         "Anti-thyroglobulin antibodies assist with thyroglobulin surveillance in differentiated thyroid cancer rather than urgent ATC targeted therapy.",
-        "PAX8PPARG rearrangements are classic molecular drivers of follicular thyroid carcinoma rather than urgent targeted therapy for ATC."
+        "PAX8::PPARG rearrangements are associated with follicular thyroid carcinoma. Rapid testing for BRAF V600E can guide targeted treatment in anaplastic thyroid carcinoma."
       ],
       "visual_clues": [
         "Bizarre, markedly pleomorphic multinucleated giant tumor cells",
@@ -5992,6 +5992,10 @@
         {
           "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
           "page": 30
+        },
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 28
         }
       ],
       "ground_truth_confidence": "high",
@@ -6004,9 +6008,9 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/slide-890ec755a65a58540899.webp",
-            "caption": "Papillary Thyroid Carcinoma (PTC)",
-            "source": "Lecture E18 (p. 9)"
+            "image": "assets/display/lec-3825dea42e7751275f71.webp",
+            "caption": "Rapid mutation testing and BRAF-targeted treatment in anaplastic thyroid cancer",
+            "source": "Lecture E18 (p. 28, ATC panel)"
           }
         ],
         [
@@ -6026,10 +6030,9 @@
         ],
         [
           {
-            "image": "assets/originals/cfa2d7e9a56c137c.png",
-            "caption": "Follicular thyroid carcinoma (PAX8::PPARG / RAS)",
-            "source": "E18 Lecture RLS",
-            "slide_image": "assets/display/slide-2f84b1c02cae44e01eb6.webp"
+            "image": "assets/display/lec-de4199e9880b1b9f62b1.webp",
+            "source": "Lecture E18 (p. 8, FTC panel)",
+            "caption": "Follicular thyroid carcinoma driver panel showing PAX8::PPARG"
           }
         ]
       ],
@@ -6060,7 +6063,7 @@
         "Somatic BRAF V600E testing"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Nests of neuroendocrine cells with 'salt and pepper' chromatin, Congo red–positive extracellular amyloid (Deposit X), and secretory diarrhea are diagnostic of medullary thyroid carcinoma (MTC) arising from calcitonin-producing parafollicular C cells. Step 2. Because hereditary MEN2 accounts for a substantial fraction of cases (and can be multifocal/bilateral), germline RET testing must be offered to every newly diagnosed MTC patient—even without a family history.",
+      "explanation": "The H&E section shows nests of tumor cells with stippled chromatin and a homogeneous pink stromal deposit. These findings support medullary thyroid carcinoma. The deposit is consistent with amyloid, which Congo red staining can confirm. Offer germline RET testing to every newly diagnosed patient because hereditary MEN2 can be present even without a known family history.",
       "choice_rationales": [
         "Correct. Every patient newly diagnosed with medullary thyroid carcinoma should be offered germline RET mutation testing to identify hereditary MEN2 and screen relatives.",
         "PAX8::PPARG fusion is associated with follicular thyroid carcinoma. Medullary thyroid carcinoma arises from C cells, and germline RET testing can identify hereditary disease.",
@@ -6068,9 +6071,8 @@
         "BRAF V600E is a somatic driver of papillary and anaplastic thyroid carcinomas rather than hereditary MTC."
       ],
       "visual_clues": [
-        "Nests of tumor cells displaying neuroendocrine stippled 'salt and pepper' chromatin (inset)",
-        "Homogeneous pink extracellular stromal Deposit X (amyloid, Congo red–positive)",
-        "Classic microscopic triad of parafollicular C-cell medullary thyroid carcinoma"
+        "Nests of tumor cells with stippled chromatin in the inset",
+        "Homogeneous pink extracellular material at Deposit X"
       ],
       "visual_target": "Nests of neuroendocrine cells with salt-and-pepper chromatin and stromal amyloid (Deposit X) in MTC",
       "joint_panels": [],
@@ -6094,6 +6096,10 @@
         {
           "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
           "page": 8
+        },
+        {
+          "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+          "page": 22
         }
       ],
       "ground_truth_confidence": "high",
@@ -6102,9 +6108,14 @@
       "review_status": "approved",
       "case_context": null,
       "condition_name": "Medullary Thyroid Carcinoma (MTC)",
-      "condition_overview": "Parafollicular C-cell tumor with neuroendocrine nests, salt-and-pepper chromatin, Congo red amyloid, calcitonin/CEA markers, secretory diarrhea, and mandatory germline RET testing.",
+      "condition_overview": "Medullary thyroid carcinoma arises from calcitonin-producing C cells and often has amyloid in its stroma. Congo red can confirm amyloid. Calcitonin and CEA are useful markers, and germline RET testing is offered at diagnosis.",
       "choice_images": [
         [
+          {
+            "image": "assets/display/lec-691864194ceb24448975.webp",
+            "caption": "Offer germline RET testing in confirmed medullary thyroid carcinoma",
+            "source": "Lecture E18 (p. 22, RET testing panel)"
+          },
           {
             "image": "assets/display/lec-4f600233c9dc7c4b8afcf5.webp",
             "caption": "RET Mutation Signaling",
@@ -6759,9 +6770,9 @@
         [],
         [
           {
-            "image": "assets/display/slide-890ec755a65a58540899.webp",
-            "caption": "Papillary Thyroid Carcinoma (PTC)",
-            "source": "Lecture E18 (p. 9)"
+            "image": "assets/display/lec-82f3a75f8b19fac6b65a.webp",
+            "caption": "Calcitonin and CEA help evaluate medullary thyroid carcinoma",
+            "source": "Lecture E18 (p. 22, Calcitonin and CEA panel)"
           }
         ],
         [
@@ -10655,7 +10666,7 @@
         "Spironolactone bodies on H&E, with cosyntropin as the systemic drug"
       ],
       "correct_index": 0,
-      "explanation": "Panels A and B show diffuse sheets with necrosis, marked nuclear pleomorphism, prominent nucleoli, and frequent mitoses. These features, a high Weiss score, and disruption of the reticulin network support adrenocortical carcinoma. Either local invasion or distant metastasis establishes malignancy. Mitotane is used in systemic treatment.",
+      "explanation": "Panels A and B show diffuse sheets with necrosis, marked nuclear pleomorphism, prominent nucleoli, and frequent mitoses. These H&E findings support adrenocortical carcinoma. Weiss scoring and reticulin assessment are additional tools. Either local invasion or distant metastasis establishes malignancy. Mitotane is used in systemic treatment.",
       "choice_rationales": [
         "Correct. Either local invasion or distant metastasis establishes malignancy in this adrenal cortical tumor. The Weiss criteria and reticulin pattern also help assess the tumor. Mitotane is the adrenolytic drug used in systemic treatment.",
         "Incorrect. Bright yellow lipid-rich appearance favors benign adenoma, and fludrocortisone is mineralocorticoid replacement rather than carcinoma therapy.",
@@ -13872,7 +13883,7 @@
       "question_type": "Supplied Quiz 2 review question",
       "source_group_id": "g-11661a4130d5ac9a149",
       "tested_concept": "Thyroid Disease",
-      "stem": "Man on a 3-year mission trip with fatigue, hair loss, trouble staying awake for training and difficulty with executive function. Diet — “healthy,” organic, vegan, no processed foods, cauliflower rice, gluten free. Sea salt used for cooking. Which would you expect on physical exam?",
+      "stem": "A man on a three-year mission follows a restrictive vegan diet and cooks with noniodized sea salt. He develops fatigue, hair loss, and difficulty concentrating. Which physical finding reflects the thyroid’s response to inadequate iodine intake?",
       "options": [
         "Myxedema",
         "Violaceous striae over the body with central obesity",
@@ -13881,11 +13892,15 @@
         "Exophthalmos"
       ],
       "correct_index": 3,
-      "explanation": "The restrictive diet raises the possibility of inadequate iodine intake, especially if the sea salt is uniodized and little iodine comes from other foods. When iodine intake is too low to sustain thyroid hormone synthesis, reduced feedback increases TSH. Chronic TSH stimulation enlarges the thyroid and can cause a goiter.",
+      "explanation": "Inadequate dietary iodine limits thyroid hormone synthesis. Reduced thyroid hormone feedback raises TSH, which stimulates thyroid growth and can produce a goiter.",
       "citations": [
         {
           "document": "E36 Quiz 2 source handout, upper slide",
           "page": 2
+        },
+        {
+          "document": "EX.6 All About the Thyroid Detailed Notes, Thyroid synthesis, feedback, and iodine deficiency",
+          "page": null
         }
       ],
       "source_review": {
@@ -13896,7 +13911,13 @@
         "handout_panel": 1,
         "split_pdf_pages": [
           3
-        ]
+        ],
+        "adaptation": {
+          "reason": "Made the intended iodine clue explicit and focused the lead-in on thyroid compensation.",
+          "original_wording": {
+            "stem": "Man on a 3-year mission trip with fatigue, hair loss, trouble staying awake for training and difficulty with executive function. Diet — “healthy,” organic, vegan, no processed foods, cauliflower rice, gluten free. Sea salt used for cooking. Which would you expect on physical exam?"
+          }
+        }
       },
       "related_lectures": [
         "E10",
@@ -13929,10 +13950,10 @@
         ]
       ],
       "choice_rationales": [
-        "Myxedema can occur in severe, longstanding hypothyroidism. With a diet suggesting inadequate iodine intake, chronic TSH stimulation and thyroid enlargement are the expected clues in this case.",
+        "Myxedema can occur in severe longstanding hypothyroidism. A goiter reflects growth of the thyroid under sustained TSH stimulation.",
         "Incorrect. Violaceous striae and central obesity reflect glucocorticoid excess (Cushing syndrome) causing protein catabolism and visceral fat redistribution. They are unrelated to iodine deficiency.",
         "Incorrect. Papilledema indicates elevated intracranial pressure from mass lesions or idiopathic intracranial hypertension. Dietary iodine deficiency alters thyroid axis feedback rather than CSF pressure.",
-        "If the sea salt is uniodized and the rest of the diet provides little iodine, thyroid hormone synthesis can fall. Rising TSH stimulates the gland and can produce a goiter.",
+        "Correct. Inadequate iodine limits thyroid hormone synthesis. Reduced feedback increases TSH and stimulates growth of the gland.",
         "Incorrect. Exophthalmos results from TSH-receptor autoantibodies stimulating orbital fibroblasts and glycosaminoglycan deposition in Graves disease. Iodine deficiency does not cause autoimmune orbitopathy."
       ],
       "final_topic": "thyroid",
@@ -14294,7 +14315,7 @@
         "Graves disease antibodies mimic TSH, increasing T3/T4 and lowering TSH. This does not match the labs or symptoms.",
         "The micrograph shows lymphocytes and small, atrophic thyroid follicles. In Hashimoto thyroiditis, cytotoxic T cells injure follicular cells and thyroid output can gradually fall. Anti-TPO antibodies support the autoimmune diagnosis.",
         "The Wolff–Chaikoff effect is transient inhibition of organification and hormone release with high iodine exposure, such as surgical preparation or contrast. It does not account for anti-TPO antibodies.",
-        "A TSH-secreting adenoma is very rare and causes high TSH with high T4. Keep it in the differential when TSH is not suppressed.",
+        "A TSH-secreting adenoma causes central hyperthyroidism with elevated free T₄ and inappropriately nonsuppressed TSH. This patient’s low free T₄ supports primary hypothyroidism.",
         "A TPO mutation occurs in congenital hypothyroidism. The case is acquired autoimmune disease."
       ],
       "choice_images": [

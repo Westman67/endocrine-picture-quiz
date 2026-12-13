@@ -1579,7 +1579,7 @@
       "correct_index": 1,
       "explanation": "The thyroid descends in the midline from the foramen cecum and passes the hyoid on its way to the anterior neck. Arrest can leave thyroid tissue at the tongue base or another point along that route. The clinical result depends on how much hormone the ectopic tissue produces.",
       "choice_rationales": [
-        "Medullary thyroid carcinoma arises from parafollicular C cells (which lecture notes are now considered endodermal, not neural crest).",
+        "Medullary thyroid carcinoma arises from parafollicular C cells. The lecture describes these cells as endodermal. Arrested descent instead leaves ectopic thyroid tissue along its migration path.",
         "Arrested descent leaves thyroid tissue along its normal migration route. The ectopic tissue can retain function. Congenital hypothyroidism can develop if it produces too little thyroid hormone.",
         "Primary hyperparathyroidism from ectopic chief cell hyperplasia involves parathyroid glands derived from the 3rd and 4th pharyngeal pouches, not thyroid descent from the foramen cecum.",
         "Central diabetes insipidus reflects impaired hypothalamic-neurohypophyseal vasopressin synthesis rather than thyroid descent arrest."
@@ -10591,9 +10591,9 @@
         [],
         [
           {
-            "image": "assets/display/slide-0d16b94ed2303081acc4.webp",
-            "caption": "Acute Hypocalcemia — Trousseau & Chvostek Signs",
-            "source": "Lecture E16 (p. 10)"
+            "image": "assets/display/lec-b234c939bd519bfee5e1c5.webp",
+            "caption": "Third and fourth pharyngeal pouch derivatives, including thymus and parathyroids",
+            "source": "Lecture E1 (p. 37)"
           }
         ],
         []
@@ -18959,15 +18959,15 @@
       "tested_concept": "Serotonin suppresses food intake via hypothalamic 5-HT2C receptors, and insulin acts centrally in the hypothalamus to inhibit orexigenic NPY-sensitive neurons",
       "stem": "In central hypothalamic appetite control, through which respective mechanisms do serotonin and insulin suppress food intake?",
       "options": [
-        "Serotonin activates hypothalamic 5-HT2C receptors and insulin inhibits NPY-sensitive neurons",
+        "Serotonin activates hypothalamic 5-HT2C receptors and insulin may inhibit NPY-sensitive neurons",
         "Serotonin stimulates gastric ghrelin release and insulin activates lateral hypothalamic MCH",
         "Serotonin blocks arcuate POMC firing and insulin upregulates hypothalamic galanin",
         "Serotonin inhibits intestinal PYY release and insulin stimulates orexigenic NPY neurons"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Multiple central signals converge on the hypothalamus to inhibit food intake during and after meals. Step 2. Serotonin acts through hypothalamic 5-HT2C receptors to reduce food intake (the pathway targeted by serotonergic anorectic agents). Step 3. Insulin crosses into the CNS and acts centrally to inhibit orexigenic neuropeptide Y (NPY)–sensitive neurons, reinforcing satiety.",
+      "explanation": "Serotonin acts through hypothalamic 5-HT2C receptors to reduce food intake. The lecture also describes a proposed central effect of insulin that inhibits appetite-stimulating NPY-sensitive neurons.",
       "choice_rationales": [
-        "Correct. Serotonin reduces food intake via hypothalamic 5-HT2C receptors, and insulin acts centrally to inhibit orexigenic NPY-sensitive neurons.",
+        "Correct. Hypothalamic 5-HT2C signaling suppresses food intake. Insulin may reinforce satiety by inhibiting NPY-sensitive neurons.",
         "Incorrect. Stimulating gastric ghrelin or activating MCH would increase appetite rather than suppress food intake.",
         "Incorrect. Blocking POMC or upregulating galanin would promote hunger rather than central appetite suppression.",
         "Incorrect. Inhibiting intestinal PYY or stimulating NPY neurons would stimulate feeding rather than suppress it."
@@ -18984,7 +18984,7 @@
       "review_status": "verified",
       "case_context": "",
       "condition_name": "Central Serotonin & Insulin Satiety",
-      "condition_overview": "Hypothalamic 5-HT2C serotonin signaling and central insulin inhibition of NPY-sensitive neurons suppress food intake.",
+      "condition_overview": "Serotonin suppresses food intake through hypothalamic 5-HT2C receptors. Central inhibition of NPY-sensitive neurons is a proposed appetite-suppressing action of insulin.",
       "about_images": [
         {
           "image": "assets/display/teach-hypothal-nuclei-300f9e8eb11cc6b6.webp",
@@ -18993,13 +18993,7 @@
         }
       ],
       "choice_images": [
-        [
-          {
-            "image": "assets/display/exp-14e2431e1b1b.webp",
-            "caption": "Leptin Actions Network",
-            "source": "Lecture E22"
-          }
-        ],
+        [],
         [
           {
             "image": "assets/display/slide-ee397d3c0b65c57b7308.webp",

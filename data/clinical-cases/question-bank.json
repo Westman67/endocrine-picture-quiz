@@ -985,13 +985,7 @@
       ],
       "choice_images": [
         [],
-        [
-          {
-            "image": "assets/display/lec-0595c7f0b6df4133b503bb.webp",
-            "caption": "Acromegaly Management Algorithm",
-            "source": "Lecture E5 (p. 47)"
-          }
-        ],
+        [],
         [
           {
             "image": "assets/display/lec-789e17c1f8f684399838.webp",
@@ -1215,9 +1209,9 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/lec-e895a037e95e141ff518aa.webp",
-            "caption": "Thyroid Storm Drugs and Doses Table",
-            "source": "Lecture E15 (p. 22)"
+            "image": "assets/display/lec-e8d52cc1008df3aee8de.webp",
+            "caption": "Propranolol in thyroid storm and its effect on T₄ to T₃ conversion",
+            "source": "Lecture E15 (p. 22, propranolol row)"
           }
         ],
         [
@@ -1839,9 +1833,9 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/slide-677032dcd81dba2c.webp",
-            "caption": "Cushing Syndrome Violaceous Striae",
-            "source": "Lecture E24 (p. 80)"
+            "image": "assets/display/lec-a1f8e8142009d999b5d8.webp",
+            "caption": "High cortisol and high ACTH in Patient C",
+            "source": "Lecture E24 (p. 80, cortisol and ACTH results)"
           }
         ],
         [],
@@ -2558,9 +2552,9 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/exp-89ed06594ba8.webp",
-            "caption": "Tests for Cushing’s Syndrome",
-            "source": "Lecture E30"
+            "image": "assets/display/lec-a11159936a94d462b291.webp",
+            "caption": "Wide purple striae and facial plethora in Cushing syndrome",
+            "source": "Lecture E30 (p. 9)"
           }
         ],
         [],
@@ -3130,7 +3124,7 @@
       "question_type": "diagnosis",
       "source_group_id": "g-405193e04012f420b590",
       "condition_name": "Prolactin-secreting pituitary microadenoma",
-      "condition_overview": "A 0.6 cm pituitary mass without stalk deviation in a medication-free patient with negative hCG and normal TSH/testosterone/IGF-1 establishes a prolactin-secreting microadenoma.",
+      "condition_overview": "The small intrasellar lesion, lack of stalk deviation, negative hCG, normal TSH, and medication history favor a prolactin-secreting microadenoma.",
       "tested_concept": "Absence of pituitary stalk compression/deviation on MRI rules out stalk-effect loss of hypothalamic dopamine delivery, supporting autonomous secretion by a prolactin-secreting microadenoma",
       "scenario": "A 29-year-old woman presents with 2 years of inability to conceive, irregular heavy anovulatory cycles, and 1 month of bilateral whitish nipple discharge. She takes no medications and has intact visual fields by confrontation.\nLabs — Serum prolactin 95 μg/L (normal 2–29), negative hCG, normal TSH, testosterone, and IGF-1.\nMRI — 0.6 cm hypoenhancing pituitary mass with no compression or deviation of the pituitary stalk.",
       "lead_in": "Why does the MRI finding of no pituitary stalk compression or deviation help establish a prolactin-secreting microadenoma over a non-functioning adenoma?",
@@ -3139,15 +3133,15 @@
         "It proves the mass is a suprasellar craniopharyngioma sparing the sella",
         "It confirms that hypothalamic TRH secretion is suppressed by cortisol",
         "It rules out autosomal dominant MEN-1 syndrome in the patient's family",
-        "It excludes stalk-effect interruption of hypothalamic dopamine delivery"
+        "It makes stalk compression a less likely cause of the elevated prolactin"
       ],
       "correct_index": 3,
-      "explanation": "Step 1. A non-functioning pituitary mass raises prolactin indirectly via the stalk effect by compressing the infundibulum and blocking tonic hypothalamic dopamine transport to normal lactotrophs. Step 2. Because this 0.6 cm mass causes no stalk deviation, she takes no dopamine antagonists, hCG is negative, and TSH/testosterone/IGF-1 are normal, the elevated prolactin (95 μg/L) is autonomously secreted by a prolactin-secreting microadenoma.",
+      "explanation": "A mass that compresses the infundibulum can block tonic hypothalamic dopamine delivery and raise prolactin indirectly. This small intrasellar lesion shows no stalk deviation or compression. Together with the medication history, negative hCG, and normal TSH, the findings favor autonomous secretion by a prolactin-secreting microadenoma.",
       "choice_rationales": [
         "Incorrect. The MRI describes a 0.6 cm intrasellar hypoenhancing microadenoma rather than a calcified or cystic suprasellar craniopharyngioma arising above the sella.",
         "Incorrect. TRH-driven hyperprolactinemia from severe primary hypothyroidism is excluded by her normal serum TSH, not by the anatomic position of the pituitary stalk on MRI.",
         "Incorrect. Absence of stalk deviation on MRI cannot exclude autosomal dominant MEN-1, which is evaluated by family history and screening for the three main endocrine components.",
-        "Correct. A non-functioning sellar mass raises prolactin indirectly via the stalk effect by compressing the infundibulum and blocking tonic dopamine delivery. An undeviated stalk excludes stalk effect and points to autonomous microprolactinoma secretion."
+        "Correct. Stalk compression can interrupt dopamine delivery and raise prolactin. With an undeviated stalk and the rest of this workup, a prolactin-secreting microadenoma is more likely."
       ],
       "citations": [
         {
@@ -3479,9 +3473,9 @@
         [],
         [
           {
-            "image": "assets/display/exp-1c9602fbb1c1.webp",
-            "caption": "Lactotroph Macroadenoma Shrinkage with Cabergoline - Radiograph",
-            "source": "Lecture E34"
+            "image": "assets/display/lec-b901dfb2ba6202271473.webp",
+            "caption": "Peripheral field loss can signal optic chiasm compression",
+            "source": "Lecture E34 (p. 24)"
           }
         ],
         []
@@ -4161,9 +4155,14 @@
         [],
         [
           {
-            "image": "assets/display/slide-746384c9d4f97706.webp",
-            "caption": "Basal-bolus analog insulin therapy",
-            "source": "Lecture E35 (p. 9)"
+            "image": "assets/display/lec-8e4926e692bdeb0541c9.webp",
+            "caption": "A 60 g meal at one unit per 15 g requires four units",
+            "source": "Lecture E35 (p. 11, prandial calculation panel)"
+          },
+          {
+            "image": "assets/display/lec-df17063725735c44771a.webp",
+            "caption": "Assess basal dosing with fasting glucose and mealtime dosing with postmeal checks",
+            "source": "Lecture E35 (p. 12, left panel)"
           }
         ],
         []
@@ -4224,9 +4223,9 @@
         [],
         [
           {
-            "image": "assets/display/exp-50b01925a071.webp",
-            "caption": "Glucagon and FFA Effects on Liver",
-            "source": "Lecture E28"
+            "image": "assets/display/lec-984c1ee619b5e91cd376.webp",
+            "caption": "Train family in glucagon rescue and rotate injection sites",
+            "source": "Lecture E35 (p. 12, risks and precautions panel)"
           }
         ]
       ],
@@ -4249,7 +4248,7 @@
       "condition_name": "Moderately increased albuminuria (microalbuminuria)",
       "condition_overview": "A spot UACR of 30–299 mg/g defines moderately increased albuminuria, a screening marker of diabetic nephropathy that should be confirmed with at least two additional samples over 3–6 months.",
       "tested_concept": "UACR 158 mg/g falls in the moderately increased albuminuria range (30–299 mg/g), is missed by routine dipsticks, and requires confirmation with at least two more samples over 3–6 months",
-      "scenario": "A 62-year-old woman with type 2 diabetes diagnosed 3 years ago (previously stopped metformin), hypertension, hyperlipidemia, and BMI 36.6 kg/m² presents for her annual visit taking lisinopril, atorvastatin, and aspirin 81 mg daily. She is asymptomatic and does not smoke.\nExam — BP 144/95 mmHg, with normal monofilament, tuning fork, and pedal pulses.\nLabs — HbA1c 10.1%, random glucose 302 mg/dL, creatinine 1.0 mg/dL, LDL 176 mg/dL, HDL 37 mg/dL, triglycerides 302 mg/dL, and spot urine albumin-to-creatinine ratio (UACR) 158 mg/g (normal <30).",
+      "scenario": "A 62-year-old woman with type 2 diabetes diagnosed 3 years ago (previously stopped metformin), hypertension, hyperlipidemia, and BMI 36.6 kg/m² presents for her annual visit taking amlodipine 10 mg, hydrochlorothiazide 12.5 mg, and aspirin 81 mg daily. She is asymptomatic and does not smoke.\nExam — BP 144/95 mmHg, with normal monofilament, tuning fork, and pedal pulses.\nLabs — HbA1c 10.1%, random glucose 302 mg/dL, creatinine 1.0 mg/dL, LDL 176 mg/dL, HDL 37 mg/dL, triglycerides 302 mg/dL, and spot urine albumin-to-creatinine ratio (UACR) 158 mg/g (normal <30).",
       "lead_in": "How should her spot urine albumin-to-creatinine ratio of 158 mg/g be classified and confirmed?",
       "stem": "How should her spot urine albumin-to-creatinine ratio of 158 mg/g be classified and confirmed?",
       "options": [
@@ -4303,7 +4302,7 @@
       "condition_name": "Cardiorenal-guided T2DM therapy and metformin eGFR limits",
       "condition_overview": "In type 2 diabetes with obesity, high CV risk, and albuminuria, GLP-1 agonists and SGLT2 inhibitors provide cardiovascular, renal, and weight benefits, while metformin is contraindicated at eGFR <30 and not initiated at 30–44 mL/min/1.73 m².",
       "tested_concept": "Choose a GLP-1 receptor agonist and/or SGLT2 inhibitor (plus metformin if eGFR permits: do not initiate at 30–44, contraindicated <30) rather than sulfonylureas or pioglitazone",
-      "scenario": "A 62-year-old woman with type 2 diabetes diagnosed 3 years ago (previously stopped metformin), hypertension, hyperlipidemia, and BMI 36.6 kg/m² presents for her annual visit taking lisinopril, atorvastatin, and aspirin 81 mg daily. She is asymptomatic and does not smoke.\nExam — BP 144/95 mmHg, with normal monofilament, tuning fork, and pedal pulses.\nLabs — HbA1c 10.1%, random glucose 302 mg/dL, creatinine 1.0 mg/dL, LDL 176 mg/dL, HDL 37 mg/dL, triglycerides 302 mg/dL, and spot urine albumin-to-creatinine ratio (UACR) 158 mg/g (normal <30).",
+      "scenario": "A 62-year-old woman with type 2 diabetes diagnosed 3 years ago (previously stopped metformin), hypertension, hyperlipidemia, and BMI 36.6 kg/m² presents for her annual visit taking amlodipine 10 mg, hydrochlorothiazide 12.5 mg, and aspirin 81 mg daily. She is asymptomatic and does not smoke.\nExam — BP 144/95 mmHg, with normal monofilament, tuning fork, and pedal pulses.\nLabs — HbA1c 10.1%, random glucose 302 mg/dL, creatinine 1.0 mg/dL, LDL 176 mg/dL, HDL 37 mg/dL, triglycerides 302 mg/dL, and spot urine albumin-to-creatinine ratio (UACR) 158 mg/g (normal <30).",
       "lead_in": "Alongside lifestyle counseling, which glucose-lowering strategy best aligns with her obesity, high cardiovascular risk, and albuminuria while respecting renal safety limits?",
       "stem": "Alongside lifestyle counseling, which glucose-lowering strategy best aligns with her obesity, high cardiovascular risk, and albuminuria while respecting renal safety limits?",
       "options": [
@@ -4375,7 +4374,7 @@
       "condition_name": "Comprehensive cardiovascular and renal risk reduction in T2DM",
       "condition_overview": "Diabetes is a coronary disease equivalent. Comprehensive management includes a statin for dyslipidemia, an ACE inhibitor or ARB for hypertension with albuminuria, reassessment of primary-prevention aspirin against GI bleeding risk, and consideration of finerenone for diabetic kidney disease.",
       "tested_concept": "Start a statin (CAD equivalent, LDL 176), add an ACE inhibitor or ARB for HTN + albuminuria (with finerenone as an additional kidney-protective MRA option), and reassess aspirin benefit against GI bleeding risk",
-      "scenario": "A 62-year-old woman with type 2 diabetes diagnosed 3 years ago (previously stopped metformin), hypertension, hyperlipidemia, and BMI 36.6 kg/m² presents for her annual visit taking lisinopril, atorvastatin, and aspirin 81 mg daily. She is asymptomatic and does not smoke.\nExam — BP 144/95 mmHg, with normal monofilament, tuning fork, and pedal pulses.\nLabs — HbA1c 10.1%, random glucose 302 mg/dL, creatinine 1.0 mg/dL, LDL 176 mg/dL, HDL 37 mg/dL, triglycerides 302 mg/dL, and spot urine albumin-to-creatinine ratio (UACR) 158 mg/g (normal <30).",
+      "scenario": "A 62-year-old woman with type 2 diabetes diagnosed 3 years ago (previously stopped metformin), hypertension, hyperlipidemia, and BMI 36.6 kg/m² presents for her annual visit taking amlodipine 10 mg, hydrochlorothiazide 12.5 mg, and aspirin 81 mg daily. She is asymptomatic and does not smoke.\nExam — BP 144/95 mmHg, with normal monofilament, tuning fork, and pedal pulses.\nLabs — HbA1c 10.1%, random glucose 302 mg/dL, creatinine 1.0 mg/dL, LDL 176 mg/dL, HDL 37 mg/dL, triglycerides 302 mg/dL, and spot urine albumin-to-creatinine ratio (UACR) 158 mg/g (normal <30).",
       "lead_in": "Beyond glucose-lowering drugs, which comprehensive cardiovascular and renal regimen is most appropriate for her hypertension (144/95 mmHg), LDL 176 mg/dL, albuminuria, and current daily aspirin?",
       "stem": "Beyond glucose-lowering drugs, which comprehensive cardiovascular and renal regimen is most appropriate for her hypertension (144/95 mmHg), LDL 176 mg/dL, albuminuria, and current daily aspirin?",
       "options": [
@@ -4385,11 +4384,11 @@
         "Use hydrochlorothiazide monotherapy because thiazides dilate efferent arterioles"
       ],
       "correct_index": 2,
-      "explanation": "Step 1. Diabetes is a coronary artery disease equivalent with accelerated atherogenesis, making a statin essential for her LDL of 176 mg/dL, while hypertension (144/95) plus albuminuria (158 mg/g) strongly indicates an ACE inhibitor (or ARB if cough occurs) to dilate the efferent arteriole and lower glomerular pressure (with finerenone also able to slow diabetic kidney disease). Step 2. Although diabetes creates sticky platelets, routine primary-prevention aspirin remains controversial and must be weighed against peptic ulcer and GI bleeding risk.",
+      "explanation": "Her LDL and cardiovascular risk support starting a statin. Hypertension with albuminuria supports adding an ACE inhibitor or ARB to lower intraglomerular pressure. Reassess aspirin for primary prevention by weighing cardiovascular benefit against gastrointestinal bleeding risk. The lecture also discusses finerenone as a kidney-protective option.",
       "choice_rationales": [
         "Incorrect. Uncontrolled hypertension (144/95 mmHg) multiplies both macrovascular and microvascular diabetic injury. Blood pressure must be strictly controlled rather than stopping antihypertensives.",
         "Incorrect. Diabetes is a coronary artery disease equivalent warranting statin therapy well below LDL 190 mg/dL, and escalating aspirin to 325 mg increases GI bleeding without proven primary-prevention benefit.",
-        "Correct. A statin targets accelerated atherogenesis (CAD equivalent, LDL 176), an ACE inhibitor or ARB lowers intraglomerular pressure in hypertension with albuminuria (with finerenone as another CKD option), and daily aspirin requires weighing bleeding risk.",
+        "Correct. Her current regimen contains amlodipine, hydrochlorothiazide, and aspirin. Adding a statin addresses dyslipidemia and cardiovascular risk. An ACE inhibitor or ARB addresses hypertension with albuminuria. Reassess the risks and benefits of aspirin.",
         "Incorrect. ACE inhibitors and ARBs (not thiazide diuretics) dilate the efferent glomerular arteriole to reduce intraglomerular filtration pressure and slow diabetic nephropathy."
       ],
       "citations": [
@@ -4407,9 +4406,9 @@
         [],
         [
           {
-            "image": "assets/display/exp-93638de0c988.webp",
-            "caption": "Case 3 CV Risk and Albuminuria",
-            "source": "Lecture E35"
+            "image": "assets/display/lec-87e477e36b71886f2b2c.webp",
+            "caption": "Cardiovascular and kidney protection with lipid treatment, ACE inhibitors or ARBs, and aspirin reassessment",
+            "source": "Lecture E35 (p. 17)"
           }
         ],
         []
