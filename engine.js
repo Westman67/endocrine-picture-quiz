@@ -239,6 +239,20 @@ export function validateImport(p,bank,cases=[],retired=[]){
     }
   }
  }
+ const renamed = bank.filter(q => q.previous_tested_concept &&
+    q.previous_tested_concept !== q.tested_concept && Object.hasOwn(p.concepts,q.previous_tested_concept));
+ if(renamed.length){
+  const concepts={...p.concepts};
+  for(const {previous_tested_concept:previous,tested_concept:current} of renamed){
+   const prior=concepts[previous],latest=concepts[current];
+   concepts[current]={
+    correct:prior.correct+(latest?.correct??0),
+    incorrect:prior.incorrect+(latest?.incorrect??0),
+   };
+   delete concepts[previous];
+  }
+  p={...p,concepts};
+ }
  return p;
 }
 

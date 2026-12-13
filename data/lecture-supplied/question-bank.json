@@ -59,7 +59,25 @@
         "Incorrect. Extensive coagulative necrosis is an atypical, concerning feature seen in high-grade parathyroid carcinoma or infarcted adenomas. Diffuse benign hyperplasia expands glandular cords without large necrotic zones."
       ],
       "final_topic": "calcium_bone",
-      "final_focus": false
+      "final_focus": false,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-c40940ed5219c5964fcaf9.webp",
+            "caption": "Parathyroid Gland Low Power",
+            "source": "Lecture E17 (p. 4)"
+          }
+        ],
+        [],
+        [
+          {
+            "image": "assets/display/lec-867db82c5c11371d99a5e3.webp",
+            "caption": "Diffuse Hyperplasia",
+            "source": "Lecture E17 (p. 9)"
+          }
+        ],
+        []
+      ]
     },
     {
       "question_id": "q-e17-supplied-parathyroid-02",
@@ -111,16 +129,28 @@
         ]
       },
       "choice_images": [
-        null,
-        null,
         [
           {
-            "image": "assets/display/slide-aa6922d6158fec9df10c.webp",
-            "caption": "Sporadic Parathyroid Adenoma",
-            "source": "Lecture E17 (p. 12)"
+            "image": "assets/display/lec-43189c982903cc73da5b06.webp",
+            "caption": "Primary Hyperparathyroidism Causes Overview",
+            "source": "Lecture E17 (p. 7)"
           }
         ],
-        null
+        [],
+        [
+          {
+            "image": "assets/display/lec-34536ac6570d159d07e50e.webp",
+            "caption": "Parathyroid Adenoma Pathology 1",
+            "source": "Lecture E17 (p. 13)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-a079eb6897ce33dd5b22b4.webp",
+            "caption": "Parathyroid Carcinoma Histopathology",
+            "source": "Lecture E17 (p. 17)"
+          }
+        ]
       ],
       "choice_rationales": [
         "Incorrect. Roughly 10–15% of primary hyperparathyroidism cases stem from multiglandular parathyroid hyperplasia rather than a solitary adenoma. Sporadic adenomas account for a much larger majority of clinical cases.",
@@ -181,16 +211,34 @@
         ]
       },
       "choice_images": [
-        null,
-        null,
         [
           {
-            "image": "assets/display/slide-40815b981b09acaecae4.webp",
-            "caption": "MEN1 (Wermer Syndrome) — Parathyroid Pathology",
-            "source": "Lecture E17 (p. 26)"
+            "image": "assets/display/lec-6f789f0a91b5307c88cd34.webp",
+            "caption": "CDC73 Parafibromin Signaling Pathway",
+            "source": "Lecture E17 (p. 36)"
           }
         ],
-        null
+        [
+          {
+            "image": "assets/display/lec-4f600233c9dc7c4b8afcf5.webp",
+            "caption": "RET Mutation Signaling",
+            "source": "Lecture E17 (p. 30)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-f5f70d24fcebc3e3d40886.webp",
+            "caption": "MEN1 Gene Deletion and Point Mutation",
+            "source": "Lecture E17 (p. 27)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-b51e262e534d40d6f354c4.webp",
+            "caption": "CDKN1B p27 Cell Cycle Regulation",
+            "source": "Lecture E17 (p. 33)"
+          }
+        ]
       ],
       "choice_rationales": [
         "Correct. Biallelic inactivation of CDC73 eliminates parafibromin, a nuclear tumor suppressor that normally restrains cyclin D1 transcription and cell-cycle progression. Its loss drives most sporadic parathyroid carcinomas.",
@@ -223,7 +271,7 @@
         "Vascular or perineural invasion"
       ],
       "correct_index": 3,
-      "explanation": "While features like pleomorphism and fibrous bands may suggest malignancy, unequivocal evidence of invasion—vascular, lymphatic, perineural—or metastasis is required for a definitive diagnosis of parathyroid carcinoma.",
+      "explanation": "While features like pleomorphism and fibrous bands may suggest malignancy, unequivocal evidence of invasion (vascular, lymphatic, perineural) or metastasis is required for a definitive diagnosis of parathyroid carcinoma.",
       "citations": [
         {
           "document": "E17 Parathyroid Pathology and MEN 1 Syndrome PQs with answers.pdf",
@@ -257,7 +305,30 @@
         "Correct. Unequivocal vascular, lymphatic, perineural, or adjacent soft-tissue invasion directly demonstrates malignant biologic potential. Without invasion or metastasis, cytologic atypia alone cannot distinguish carcinoma from adenoma."
       ],
       "final_topic": "calcium_bone",
-      "final_focus": false
+      "final_focus": false,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-afeb531ac7921993f8c9b1.webp",
+            "caption": "Parathyroid Enlarged Pleomorphic Nuclei",
+            "source": "Lecture E17 (p. 14)"
+          }
+        ],
+        [],
+        [],
+        [
+          {
+            "image": "assets/display/lec-93e8fa9c9189d3a58276df.webp",
+            "caption": "Parathyroid Carcinoma Vessel Invasion",
+            "source": "Lecture E17 (p. 19)"
+          },
+          {
+            "image": "assets/display/lec-1a913043c43be021f2dec5.webp",
+            "caption": "Parathyroid Carcinoma Nerve Invasion",
+            "source": "Lecture E17 (p. 19)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e17-supplied-parathyroid-05",
@@ -309,16 +380,16 @@
         ]
       },
       "choice_images": [
-        null,
+        [],
         [
           {
-            "image": "assets/display/slide-40815b981b09acaecae4.webp",
-            "caption": "MEN1 (Wermer Syndrome) — Parathyroid Pathology",
+            "image": "assets/display/lec-090bf3c35e6a1bc9410dc4.webp",
+            "caption": "MEN1 Syndrome Illustration",
             "source": "Lecture E17 (p. 26)"
           }
         ],
-        null,
-        null
+        [],
+        []
       ],
       "choice_rationales": [
         "Incorrect. The triad of medullary thyroid carcinoma, adrenal pheochromocytoma, and parathyroid hyperplasia characterizes MEN2A caused by RET activation. MEN1 instead spares the thyroid C cells and adrenal medulla.",
@@ -383,7 +454,30 @@
         "Correct. Germline CDKN1B mutations reduce p27 inhibition of cyclin-dependent kinases and most frequently yield a benign single parathyroid adenoma. Roughly three-quarters of MEN4 parathyroid cases present as solitary adenomas."
       ],
       "final_topic": "calcium_bone",
-      "final_focus": false
+      "final_focus": false,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-a85e87533069dedd50cdcb.webp",
+            "caption": "Parathyroid Carcinoma Specimen",
+            "source": "Lecture E17 (p. 16)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-867db82c5c11371d99a5e3.webp",
+            "caption": "Diffuse Hyperplasia",
+            "source": "Lecture E17 (p. 9)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-02b0867b83eb5c0ac36b5a.webp",
+            "caption": "MEN4 Parathyroid Lesion",
+            "source": "Lecture E17 (p. 34)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e17-supplied-parathyroid-07",
@@ -435,14 +529,32 @@
         ]
       },
       "choice_images": [
-        null,
-        null,
-        null,
         [
           {
-            "image": "assets/display/slide-40815b981b09acaecae4.webp",
-            "caption": "MEN1 (Wermer Syndrome) — Parathyroid Pathology",
-            "source": "Lecture E17 (p. 26)"
+            "image": "assets/display/lec-4f600233c9dc7c4b8afcf5.webp",
+            "caption": "RET Mutation Signaling",
+            "source": "Lecture E17 (p. 30)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-6f789f0a91b5307c88cd34.webp",
+            "caption": "CDC73 Parafibromin Signaling Pathway",
+            "source": "Lecture E17 (p. 36)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-b51e262e534d40d6f354c4.webp",
+            "caption": "CDKN1B p27 Cell Cycle Regulation",
+            "source": "Lecture E17 (p. 33)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-f5f70d24fcebc3e3d40886.webp",
+            "caption": "MEN1 Gene Deletion and Point Mutation",
+            "source": "Lecture E17 (p. 27)"
           }
         ]
       ],
@@ -512,20 +624,32 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/slide-40815b981b09acaecae4.webp",
-            "caption": "MEN1 (Wermer Syndrome) — Parathyroid Pathology",
+            "image": "assets/display/lec-090bf3c35e6a1bc9410dc4.webp",
+            "caption": "MEN1 Syndrome Illustration",
             "source": "Lecture E17 (p. 26)"
           }
         ],
         [
           {
-            "image": "assets/display/slide-c87a7d0e1ec5cdd2.webp",
-            "caption": "Hereditary Hyperparathyroidism (HPT-JT, MEN2A, MEN4)",
-            "source": "Lecture E17 (p. 31)"
+            "image": "assets/display/lec-49b0b89d13020f69c87cba.webp",
+            "caption": "MEN2 Syndrome Illustration",
+            "source": "Lecture E17 (p. 29)"
           }
         ],
-        null,
-        null
+        [
+          {
+            "image": "assets/display/lec-b03f5c69461972c40e0938.webp",
+            "caption": "MEN4 Syndrome Illustration",
+            "source": "Lecture E17 (p. 32)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-47e687501a5b3d7c450a56.webp",
+            "caption": "HPT-JT Skull Reconstruction",
+            "source": "Lecture E17 (p. 35)"
+          }
+        ]
       ],
       "choice_rationales": [
         "Incorrect. MEN1 results from germline mutations in the MEN1 gene encoding menin, typically causing multiglandular parathyroid disease alongside pituitary and pancreatic tumors. A CDKN1B mutation defines a distinct syndrome.",
@@ -586,16 +710,34 @@
         ]
       },
       "choice_images": [
-        null,
         [
           {
-            "image": "assets/display/slide-40815b981b09acaecae4.webp",
-            "caption": "MEN1 (Wermer Syndrome) — Parathyroid Pathology",
-            "source": "Lecture E17 (p. 26)"
+            "image": "assets/display/lec-4f600233c9dc7c4b8afcf5.webp",
+            "caption": "RET Mutation Signaling",
+            "source": "Lecture E17 (p. 30)"
           }
         ],
-        null,
-        null
+        [
+          {
+            "image": "assets/display/lec-f5f70d24fcebc3e3d40886.webp",
+            "caption": "MEN1 Gene Deletion and Point Mutation",
+            "source": "Lecture E17 (p. 27)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-6f789f0a91b5307c88cd34.webp",
+            "caption": "CDC73 Parafibromin Signaling Pathway",
+            "source": "Lecture E17 (p. 36)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-b51e262e534d40d6f354c4.webp",
+            "caption": "CDKN1B p27 Cell Cycle Regulation",
+            "source": "Lecture E17 (p. 33)"
+          }
+        ]
       ],
       "choice_rationales": [
         "Incorrect. Activating RET mutations underlie MEN2 syndromes and do not cause parafibromin loss or sporadic parathyroid carcinoma. Severe hypercalcemia with vascular invasion points away from RET-driven hyperplasia.",
@@ -659,27 +801,39 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/slide-abbb9f0c8fd4e363.webp",
-            "caption": "Intra-Adrenal Cortex-to-Medulla Vascular Link",
-            "source": "Lecture E24 (p. 15)"
+            "image": "assets/display/lec-7ce4ef1b090c6d2717cd25.webp",
+            "caption": "Androgen Synthesis Pathway in Zona Reticularis",
+            "source": "Lecture E24 (p. 42)"
           }
         ],
         [
           {
-            "image": "assets/display/slide-371dcae9dbae011b.webp",
-            "caption": "Adrenal Gland Architecture (Cortex vs. Medulla)",
+            "image": "assets/display/lec-8301244345a756dd184df3.webp",
+            "caption": "Cortisol Synthesis Pathway in Zona Fasciculata",
+            "source": "Lecture E24 (p. 34)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-605c67797589f25a28d518.webp",
+            "caption": "Aldosterone from Zona Glomerulosa",
+            "source": "Lecture E24 (p. 24)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-96fe6781177a0b9c1047c3.webp",
+            "caption": "Sympathetic Control of Adrenal Medulla",
+            "source": "Lecture E24 (p. 48)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-cfb268e417201fa85a7113.webp",
+            "caption": "Adrenal Gland Capsule Cortex and Medulla Schematic",
             "source": "Lecture E24 (p. 10)"
           }
-        ],
-        [
-          {
-            "image": "assets/display/slide-0f546d47e078647f.webp",
-            "caption": "Adrenal Medullary Catecholamine Synthesis & PNMT",
-            "source": "Lecture E24 (p. 49)"
-          }
-        ],
-        null,
-        null
+        ]
       ],
       "choice_rationales": [
         "Incorrect. The innermost zona reticularis expresses 17α-hydroxylase and 17,20-lyase to generate adrenal androgens such as DHEA and androstenedione. It lacks aldosterone synthase and does not synthesize mineralocorticoids.",
@@ -744,33 +898,39 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/slide-abbb9f0c8fd4e363.webp",
-            "caption": "Intra-Adrenal Cortex-to-Medulla Vascular Link",
-            "source": "Lecture E24 (p. 15)"
+            "image": "assets/display/lec-605c67797589f25a28d518.webp",
+            "caption": "Aldosterone from Zona Glomerulosa",
+            "source": "Lecture E24 (p. 24)"
           }
         ],
         [
           {
-            "image": "assets/display/slide-371dcae9dbae011b.webp",
-            "caption": "Adrenal Gland Architecture (Cortex vs. Medulla)",
-            "source": "Lecture E24 (p. 10)"
+            "image": "assets/display/lec-8301244345a756dd184df3.webp",
+            "caption": "Cortisol Synthesis Pathway in Zona Fasciculata",
+            "source": "Lecture E24 (p. 34)"
           }
         ],
         [
           {
-            "image": "assets/display/slide-0f546d47e078647f.webp",
-            "caption": "Adrenal Medullary Catecholamine Synthesis & PNMT",
-            "source": "Lecture E24 (p. 49)"
+            "image": "assets/display/lec-7ce4ef1b090c6d2717cd25.webp",
+            "caption": "Androgen Synthesis Pathway in Zona Reticularis",
+            "source": "Lecture E24 (p. 42)"
           }
         ],
         [
           {
-            "image": "assets/display/exp-7ce1c0aacaf8.webp",
-            "caption": "Adrenal Cortex Zones Wedge",
-            "source": "Lecture E24"
+            "image": "assets/display/lec-5df88d88a7ab08e23a54f7.webp",
+            "caption": "Adrenal Zones and Hormones Released",
+            "source": "Lecture E24 (p. 13)"
           }
         ],
-        null
+        [
+          {
+            "image": "assets/display/lec-96fe6781177a0b9c1047c3.webp",
+            "caption": "Sympathetic Control of Adrenal Medulla",
+            "source": "Lecture E24 (p. 48)"
+          }
+        ]
       ],
       "choice_rationales": [
         "Incorrect. The zona glomerulosa lacks 17α-hydroxylase and cannot form 17-hydroxy intermediates needed for glucocorticoid synthesis. It produces aldosterone rather than cortisol.",
@@ -840,7 +1000,44 @@
         "Incorrect. Pituitary ACTH secretion is regulated by hypothalamic CRH and cortisol negative feedback rather than extracellular K⁺ concentration. Hyperkalemia acts directly at the adrenal cortex instead."
       ],
       "final_topic": "diabetes_adrenal",
-      "final_focus": false
+      "final_focus": false,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-8301244345a756dd184df3.webp",
+            "caption": "Cortisol Synthesis Pathway in Zona Fasciculata",
+            "source": "Lecture E24 (p. 34)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-7ce4ef1b090c6d2717cd25.webp",
+            "caption": "Androgen Synthesis Pathway in Zona Reticularis",
+            "source": "Lecture E24 (p. 42)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-fc3db2acf7b42c2f1d1fa7.webp",
+            "caption": "Catecholamine Synthesis Pathway",
+            "source": "Lecture E24 (p. 49)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-18907258a2897973da0f3e.webp",
+            "caption": "Hyperkalemia Mechanism of Aldosterone Release",
+            "source": "Lecture E24 (p. 26)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-63c3d907e9f1c8630724e9.webp",
+            "caption": "CRH ACTH Hypothalamic Pituitary Adrenal Axis",
+            "source": "Lecture E24 (p. 17)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e24-supplied-moderate-04",
@@ -895,21 +1092,27 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/slide-30e28d45fff71fee5bf6.webp",
-            "caption": "IP3 / DAG Signaling Pathway",
+            "image": "assets/display/lec-43070ebd58eae5505b4557.webp",
+            "caption": "IP3 DAG signaling pathway",
             "source": "Lecture E3 (p. 9)"
           }
         ],
-        null,
         [
           {
-            "image": "assets/display/slide-45f0e3a7628cf6f392f1.webp",
-            "caption": "JAK-STAT Pathway",
+            "image": "assets/display/lec-1ca84fef40d93f47aeb053.webp",
+            "caption": "ACTH Signaling in Adrenocortical Cell",
+            "source": "Lecture E24 (p. 18)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-79edd12b47407b8fb05013.webp",
+            "caption": "JAK STAT pathway",
             "source": "Lecture E3 (p. 12)"
           }
         ],
-        null,
-        null
+        [],
+        []
       ],
       "choice_rationales": [
         "Incorrect. The PLC → IP₃/DAG and Ca²⁺ pathway is the primary signaling cascade activated by angiotensin II in the zona glomerulosa. ACTH instead signals through a Gs-coupled receptor in the zona fasciculata.",
@@ -972,23 +1175,29 @@
         ]
       },
       "choice_images": [
-        null,
+        [],
         [
           {
-            "image": "assets/display/slide-010a4d79639ef6c6.webp",
-            "caption": "ACTH–MC2R–cAMP–PKA–StAR Steroidogenesis Cascade",
+            "image": "assets/display/lec-1ca84fef40d93f47aeb053.webp",
+            "caption": "ACTH Signaling in Adrenocortical Cell",
             "source": "Lecture E24 (p. 18)"
           }
         ],
         [
           {
-            "image": "assets/display/exp-4c2b784d9b30.webp",
+            "image": "assets/display/lec-d3e9eef0bdbf6ceb9e2c33.webp",
             "caption": "Steroidogenesis Enzyme Table",
-            "source": "Lecture E24"
+            "source": "Lecture E24 (p. 22)"
           }
         ],
-        null,
-        null
+        [],
+        [
+          {
+            "image": "assets/display/lec-94dc7407eb76f256dd73d2.webp",
+            "caption": "Adrenal Cortex Steroidogenesis Pathway",
+            "source": "Lecture E24 (p. 21)"
+          }
+        ]
       ],
       "choice_rationales": [
         "Incorrect. Lipoprotein cholesterol uptake supplies essential substrate for adrenocortical steroidogenesis, yet it represents only the initial step. Subsequent mitochondrial transport, cleavage, and enzyme induction are also required.",
@@ -1058,7 +1267,44 @@
         "Incorrect. Aldosterone is a mineralocorticoid end-product regulating renal Na⁺ and K⁺ transport rather than a tropic regulator of cortisol. Cortisol secretion is controlled by hypothalamic CRH and pituitary ACTH."
       ],
       "final_topic": "diabetes_adrenal",
-      "final_focus": true
+      "final_focus": true,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-d9ec80dcd8cc3a96812622.webp",
+            "caption": "Renin Angiotensin Aldosterone System",
+            "source": "Lecture E24 (p. 25)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-63c3d907e9f1c8630724e9.webp",
+            "caption": "CRH ACTH Hypothalamic Pituitary Adrenal Axis",
+            "source": "Lecture E24 (p. 17)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-c73abd5a9afb28024a0ae1.webp",
+            "caption": "Angiotensin II Release Triggers Box",
+            "source": "Lecture E24 (p. 25)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-fc3db2acf7b42c2f1d1fa7.webp",
+            "caption": "Catecholamine Synthesis Pathway",
+            "source": "Lecture E24 (p. 49)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-605c67797589f25a28d518.webp",
+            "caption": "Aldosterone from Zona Glomerulosa",
+            "source": "Lecture E24 (p. 24)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e24-supplied-moderate-07",
@@ -1118,7 +1364,26 @@
         "Incorrect. Circadian entrainment sets the diurnal morning peak and evening nadir of HPA-axis activity via the suprachiasmatic nucleus. Acute suppression by high cortisol levels operates through negative feedback."
       ],
       "final_topic": "diabetes_adrenal",
-      "final_focus": false
+      "final_focus": false,
+      "choice_images": [
+        [],
+        [],
+        [
+          {
+            "image": "assets/display/lec-63c3d907e9f1c8630724e9.webp",
+            "caption": "CRH ACTH Hypothalamic Pituitary Adrenal Axis",
+            "source": "Lecture E24 (p. 17)"
+          }
+        ],
+        [],
+        [
+          {
+            "image": "assets/display/lec-c6f3c37d743b3022c11361.webp",
+            "caption": "Circadian Rhythm of Cortisol and ACTH",
+            "source": "Lecture E24 (p. 33)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e24-supplied-moderate-08",
@@ -1171,15 +1436,39 @@
         ]
       },
       "choice_images": [
-        null,
-        null,
-        null,
-        null,
         [
           {
-            "image": "assets/display/slide-ee397d3c0b65c57b7308.webp",
-            "caption": "GH Axis Feedback & Ghrelin",
-            "source": "Lecture E8 (p. 4)"
+            "image": "assets/display/lec-1ca84fef40d93f47aeb053.webp",
+            "caption": "ACTH Signaling in Adrenocortical Cell",
+            "source": "Lecture E24 (p. 18)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-d9ec80dcd8cc3a96812622.webp",
+            "caption": "Renin Angiotensin Aldosterone System",
+            "source": "Lecture E24 (p. 25)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-18907258a2897973da0f3e.webp",
+            "caption": "Hyperkalemia Mechanism of Aldosterone Release",
+            "source": "Lecture E24 (p. 26)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-96fe6781177a0b9c1047c3.webp",
+            "caption": "Sympathetic Control of Adrenal Medulla",
+            "source": "Lecture E24 (p. 48)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-8aefa89e7d20142f0c0800.webp",
+            "caption": "GH Secretion Peripheral and Central Regulation",
+            "source": "Lecture E8 (p. 5)"
           }
         ]
       ],
@@ -1251,7 +1540,26 @@
         "Incorrect. Dopamine β-hydroxylase converts dopamine to norepinephrine inside chromaffin granules. Cortisol acts one step later by upregulating PNMT to convert norepinephrine into epinephrine."
       ],
       "final_topic": "diabetes_adrenal",
-      "final_focus": false
+      "final_focus": false,
+      "choice_images": [
+        [],
+        [],
+        [],
+        [
+          {
+            "image": "assets/display/lec-74a7f04fcf22cdfc75e15c.webp",
+            "caption": "Adrenal medulla blood supply and catecholamine synthesis",
+            "source": "Lecture E1 (p. 48)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-fc3db2acf7b42c2f1d1fa7.webp",
+            "caption": "Catecholamine Synthesis Pathway",
+            "source": "Lecture E24 (p. 49)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e24-supplied-moderate-10",
@@ -1304,14 +1612,27 @@
         ]
       },
       "choice_rationales": [
-        "Incorrect. Aldosterone binds intracellular mineralocorticoid receptors to increase—not decrease—apical ENaC channel transcription and membrane insertion. Reduced ENaC activity would cause natriuresis instead.",
+        "Incorrect. Aldosterone binds intracellular mineralocorticoid receptors to increase (not decrease) apical ENaC channel transcription and membrane insertion. Reduced ENaC activity would cause natriuresis instead.",
         "Incorrect. By upregulating apical ENaC and basolateral Na⁺/K⁺-ATPase in principal cells, aldosterone promotes renal Na⁺ reabsorption rather than Na⁺ excretion. Increased Na⁺ loss occurs with aldosterone deficiency.",
         "Incorrect. Aldosterone stimulates luminal ROMK channels and creates a lumen-negative potential that drives K⁺ secretion into urine. Increased K⁺ reabsorption is the opposite of its physiological action.",
         "Correct. Aldosterone induces basolateral Na⁺/K⁺-ATPase along with apical ENaC and ROMK in collecting-duct principal cells. This pump maintains the electrochemical gradient driving Na⁺ retention and K⁺ excretion.",
         "Incorrect. In α-intercalated cells of the collecting duct, aldosterone stimulates apical H⁺-ATPase to increase H⁺ secretion. Reduced acid secretion would cause metabolic acidosis rather than aldosterone-induced alkalosis."
       ],
       "final_topic": "diabetes_adrenal",
-      "final_focus": false
+      "final_focus": false,
+      "choice_images": [
+        [],
+        [],
+        [],
+        [
+          {
+            "image": "assets/display/lec-923e4588b534f590c48357.webp",
+            "caption": "Mineralocorticoid Effects in the Distal Nephron",
+            "source": "Lecture E27 · Historical Unindexed"
+          }
+        ],
+        []
+      ]
     },
     {
       "question_id": "q-e24-supplied-moderate-11",
@@ -1366,15 +1687,21 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/slide-ec0c94fe7d49b1c93385.webp",
-            "caption": "Insulin / IGF1 Signaling",
+            "image": "assets/display/lec-4224d4bd58becda0e2d311.webp",
+            "caption": "Insulin and IGF signaling pathway",
             "source": "Lecture E3 (p. 11)"
           }
         ],
-        null,
-        null,
-        null,
-        null
+        [],
+        [
+          {
+            "image": "assets/display/lec-8306ea64eedad648265227.webp",
+            "caption": "Cortisol Actions by Organ System",
+            "source": "Lecture E24 (p. 37)"
+          }
+        ],
+        [],
+        []
       ],
       "choice_rationales": [
         "Incorrect. Cortisol impairs insulin signaling and reduces GLUT4 translocation in skeletal muscle and adipose tissue. This preserves circulating glucose for the brain rather than accelerating peripheral uptake.",
@@ -1437,17 +1764,23 @@
         ]
       },
       "choice_images": [
-        null,
-        null,
-        null,
+        [],
+        [],
         [
           {
-            "image": "assets/display/slide-f707369a3172e65e.webp",
-            "caption": "Acanthosis Nigricans (Insulin Resistance)",
-            "source": "Lecture E21 (p. 17)"
+            "image": "assets/display/lec-4224d4bd58becda0e2d311.webp",
+            "caption": "Insulin and IGF signaling pathway",
+            "source": "Lecture E3 (p. 11)"
           }
         ],
-        null
+        [
+          {
+            "image": "assets/display/lec-b3fb2f093338f3c42cebc5.webp",
+            "caption": "Cushing Syndrome Mechanisms and Manifestations Table",
+            "source": "Lecture E25 (p. 15)"
+          }
+        ],
+        []
       ],
       "choice_rationales": [
         "Incorrect. Excess glucocorticoids inhibit osteoblast differentiation and promote osteoblast apoptosis while extending osteoclast survival. Chronic exposure therefore causes osteopenia and osteoporosis rather than bone formation.",
@@ -1517,7 +1850,32 @@
         "Incorrect. Adrenal androgens support sexual hair development and help maintain libido, particularly in females where adrenal output is a major androgen source. Suppression of libido is not an androgenic effect."
       ],
       "final_topic": "diabetes_adrenal",
-      "final_focus": false
+      "final_focus": false,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-8fe390540b19893a2ff762.webp",
+            "caption": "Nephron Aldosterone Target Sites",
+            "source": "Lecture E24 (p. 30)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-8301244345a756dd184df3.webp",
+            "caption": "Cortisol Synthesis Pathway in Zona Fasciculata",
+            "source": "Lecture E24 (p. 34)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-52276079922cf06f82c65b.webp",
+            "caption": "Male Adrenal and Testicular Sex Steroid Sources",
+            "source": "Lecture E24 (p. 43)"
+          }
+        ],
+        [],
+        []
+      ]
     },
     {
       "question_id": "q-e24-supplied-moderate-14",
@@ -1572,37 +1930,37 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/slide-cbf50fdfaee79c8e.webp",
-            "caption": "Addison Disease (Primary Adrenal Insufficiency)",
-            "source": "Lecture E24 (p. 4)"
+            "image": "assets/display/lec-70a712922c0579122e42a5.webp",
+            "caption": "Addison Disease Features",
+            "source": "Lecture E24 (p. 78)"
           }
         ],
         [
           {
-            "image": "assets/display/slide-677032dcd81dba2c.webp",
-            "caption": "Cushing Syndrome Violaceous Striae",
-            "source": "Lecture E24 (p. 80)"
+            "image": "assets/display/lec-6f77a0430df2b4413f1c9e.webp",
+            "caption": "Cushing Syndrome Clinical Features",
+            "source": "Lecture E25 (p. 15)"
           }
         ],
         [
           {
-            "image": "assets/display/exp-e4c03b5d64f4.webp",
+            "image": "assets/display/lec-1ee7ddba025137bd9cc956.webp",
             "caption": "11 Beta-Hydroxylase Deficiency Pathway",
-            "source": "Lecture E24"
+            "source": "Lecture E24 (p. 64)"
           }
         ],
         [
           {
-            "image": "assets/display/exp-715f859e7830.webp",
+            "image": "assets/display/lec-c1012c75aea4e3769af8a9.webp",
             "caption": "21-Hydroxylase Deficiency Pathway",
-            "source": "Lecture E24"
+            "source": "Lecture E24 (p. 63)"
           }
         ],
         [
           {
-            "image": "assets/display/slide-0f546d47e078647f.webp",
-            "caption": "Adrenal Medullary Catecholamine Synthesis & PNMT",
-            "source": "Lecture E24 (p. 49)"
+            "image": "assets/display/lec-9193fe91acd59c0b3b5595.webp",
+            "caption": "Pheochromocytoma, gross cut surface",
+            "source": "Lecture E25 · Merged RLS (p. 52)"
           }
         ]
       ],
@@ -1669,21 +2027,27 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/exp-e4c03b5d64f4.webp",
+            "image": "assets/display/lec-1ee7ddba025137bd9cc956.webp",
             "caption": "11 Beta-Hydroxylase Deficiency Pathway",
-            "source": "Lecture E24"
+            "source": "Lecture E24 (p. 64)"
           }
         ],
-        null,
+        [],
+        [],
         [
           {
-            "image": "assets/display/exp-23fccf95e0ab.webp",
-            "caption": "11 beta hydroxylase deficiency pathway",
-            "source": "3rd party (Boards & Beyond)"
+            "image": "assets/display/lec-b83df19bc5157a28c27725.webp",
+            "caption": "Primary Hyperaldosteronism Feedback Loop",
+            "source": "Lecture E25 (p. 8)"
           }
         ],
-        null,
-        null
+        [
+          {
+            "image": "assets/display/lec-fc3db2acf7b42c2f1d1fa7.webp",
+            "caption": "Catecholamine Synthesis Pathway",
+            "source": "Lecture E24 (p. 49)"
+          }
+        ]
       ],
       "choice_rationales": [
         "Correct. Loss of 11β-hydroxylase blocks cortisol and corticosterone synthesis, driving ACTH-mediated shunting into excess androgens while backing up 11-deoxycorticosterone. Elevated 11-deoxycorticosterone exerts mineralocorticoid activity.",
@@ -1802,15 +2166,15 @@
         "Compare the three values to the normal row. The cortisol unit is reproduced as printed in the source table."
       ],
       "choice_images": [
-        null,
-        null,
-        null,
-        null,
+        [],
+        [],
+        [],
+        [],
         [
           {
-            "image": "assets/display/exp-728977c6d119.webp",
-            "caption": "Nephron Aldosterone Target Sites",
-            "source": "Lecture E24"
+            "image": "assets/display/lec-3a56bbd664763cf8ca6dd8.webp",
+            "caption": "Hyperaldosteronism Clinical Features Flowchart",
+            "source": "Lecture E25 (p. 10)"
           }
         ]
       ],
@@ -1925,17 +2289,11 @@
         "Follow all three variables across each answer row."
       ],
       "choice_images": [
-        null,
-        null,
-        [
-          {
-            "image": "assets/display/exp-728977c6d119.webp",
-            "caption": "Nephron Aldosterone Target Sites",
-            "source": "Lecture E24"
-          }
-        ],
-        null,
-        null
+        [],
+        [],
+        [],
+        [],
+        []
       ],
       "choice_rationales": [
         "Incorrect. Row A does not reflect the balanced chronic physiology of Conn syndrome, where aldosterone-driven hypertension triggers pressure natriuresis. That compensatory response prevents unbounded Na⁺ retention and massive edema.",
@@ -2000,15 +2358,33 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/slide-cbf50fdfaee79c8e.webp",
-            "caption": "Addison Disease (Primary Adrenal Insufficiency)",
-            "source": "Lecture E24 (p. 4)"
+            "image": "assets/display/lec-cde357c4a566ee12456a1f.webp",
+            "caption": "Primary vs Secondary Adrenal Insufficiency Table",
+            "source": "Lecture E25 (p. 27)"
           }
         ],
-        null,
-        null,
-        null,
-        null
+        [
+          {
+            "image": "assets/display/lec-72fc8425f557b3f27ba9a8.webp",
+            "caption": "Cushing Syndrome Subtype Test Results Table",
+            "source": "Lecture E25 (p. 16)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-725fd63f0536725c55810e.webp",
+            "caption": "Cortisol-Secreting Adrenal Adenoma",
+            "source": "Lecture E25 (p. 34)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-d9ec80dcd8cc3a96812622.webp",
+            "caption": "Renin Angiotensin Aldosterone System",
+            "source": "Lecture E24 (p. 25)"
+          }
+        ],
+        []
       ],
       "choice_rationales": [
         "Correct. Primary adrenal insufficiency (Addison disease) destroys all three cortical layers simultaneously, reducing both zona fasciculata cortisol and zona glomerulosa aldosterone secretion in parallel.",
@@ -2078,7 +2454,26 @@
         "Incorrect. By enhancing gluconeogenesis and antagonizing peripheral glucose uptake, glucocorticoids elevate fasting and postprandial glucose. Hypoglycemia between meals is instead seen in glucocorticoid deficiency."
       ],
       "final_topic": "diabetes_adrenal",
-      "final_focus": true
+      "final_focus": true,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-63c3d907e9f1c8630724e9.webp",
+            "caption": "CRH ACTH Hypothalamic Pituitary Adrenal Axis",
+            "source": "Lecture E24 (p. 17)"
+          }
+        ],
+        [],
+        [
+          {
+            "image": "assets/display/lec-8306ea64eedad648265227.webp",
+            "caption": "Cortisol Actions by Organ System",
+            "source": "Lecture E24 (p. 37)"
+          }
+        ],
+        [],
+        []
+      ]
     },
     {
       "question_id": "q-e24-supplied-hard-05",
@@ -2135,10 +2530,47 @@
         "Incorrect. Estrogen synthesis proceeds from cholesterol through pregnenolone to adrenal or gonadal androgens before aromatase conversion. Removing pregnenolone would halt estrogen formation.",
         "Incorrect. Aldosterone is formed in the zona glomerulosa when pregnenolone is converted to progesterone and then sequentially hydroxylated by 21-hydroxylase and CYP11B2. Pregnenolone is required at the start.",
         "Incorrect. DHEA is generated directly from pregnenolone via sequential 17α-hydroxylase and 17,20-lyase actions of CYP17A1 in the zona reticularis. Pregnenolone is its immediate upstream precursor.",
-        "Correct. Every steroid hormone—including cortisol, aldosterone, DHEA, and estrogens—derives from cholesterol via CYP11A1 conversion to pregnenolone. Pregnenolone serves as the universal branch-point precursor of steroidogenesis."
+        "Correct. Every steroid hormone (including cortisol, aldosterone, DHEA, and estrogens) derives from cholesterol via CYP11A1 conversion to pregnenolone. Pregnenolone serves as the universal branch-point precursor of steroidogenesis."
       ],
       "final_topic": "diabetes_adrenal",
-      "final_focus": false
+      "final_focus": false,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-8301244345a756dd184df3.webp",
+            "caption": "Cortisol Synthesis Pathway in Zona Fasciculata",
+            "source": "Lecture E24 (p. 34)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-77fd7656456a0545b09b87.webp",
+            "caption": "Female Adrenal and Ovarian Sex Steroid Sources",
+            "source": "Lecture E24 (p. 44)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-60f0cccd32c5926c35a367.webp",
+            "caption": "Aldosterone Synthesis Pathway in Zona Glomerulosa",
+            "source": "Lecture E24 (p. 28)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-7ce4ef1b090c6d2717cd25.webp",
+            "caption": "Androgen Synthesis Pathway in Zona Reticularis",
+            "source": "Lecture E24 (p. 42)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-94dc7407eb76f256dd73d2.webp",
+            "caption": "Adrenal Cortex Steroidogenesis Pathway",
+            "source": "Lecture E24 (p. 21)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e24-supplied-hard-06",
@@ -2190,20 +2622,26 @@
         ]
       },
       "choice_images": [
-        null,
-        null,
-        null,
+        [],
         [
           {
-            "image": "assets/display/exp-728977c6d119.webp",
-            "caption": "Nephron Aldosterone Target Sites",
-            "source": "Lecture E24"
+            "image": "assets/display/lec-dd3b93d8da36ed11f4307d.webp",
+            "caption": "Primary vs Secondary Hyperaldosteronism Labs Table",
+            "source": "Lecture E25 (p. 11)"
           }
-        ]
+        ],
+        [
+          {
+            "image": "assets/display/lec-8fe390540b19893a2ff762.webp",
+            "caption": "Nephron Aldosterone Target Sites",
+            "source": "Lecture E24 (p. 30)"
+          }
+        ],
+        []
       ],
       "choice_rationales": [
-        "Incorrect. Volume expansion in Conn syndrome stretches cardiac atria and increases—rather than decreases—atrial natriuretic peptide release. Elevated ANP promotes natriuresis to help achieve sodium escape.",
-        "Incorrect. Intravascular volume expansion and elevated renal perfusion pressure suppress renin release, lowering—not raising—angiotensin II levels. Reduced angiotensin II decreases proximal Na⁺ reabsorption during escape.",
+        "Incorrect. Volume expansion in Conn syndrome stretches cardiac atria and increases (rather than decreases) atrial natriuretic peptide release. Elevated ANP promotes natriuresis to help achieve sodium escape.",
+        "Incorrect. Intravascular volume expansion and elevated renal perfusion pressure suppress renin release, lowering (not raising) angiotensin II levels. Reduced angiotensin II decreases proximal Na⁺ reabsorption during escape.",
         "Incorrect. High circulating aldosterone sustains enhanced ENaC-mediated Na⁺ reabsorption in the collecting tubules. Sodium escape occurs because upstream proximal and pressure-driven natriuresis offsets distal retention.",
         "Correct. Aldosterone-induced volume expansion raises systemic arterial pressure, which drives pressure natriuresis in the kidneys. Together with elevated ANP and suppressed angiotensin II, this restores daily Na⁺ balance."
       ],
@@ -2268,7 +2706,26 @@
         "Incorrect. Loss of renal 11β-HSD2 causes local mineralocorticoid receptor activation without elevating systemic circulating cortisol concentrations. It therefore produces hypertension and hypokalemia rather than systemic hyperglycemia."
       ],
       "final_topic": "diabetes_adrenal",
-      "final_focus": true
+      "final_focus": true,
+      "choice_images": [
+        [],
+        [
+          {
+            "image": "assets/display/lec-b50763422ae1cc6985dc07.webp",
+            "caption": "11β-HSD2 conversion of cortisol to cortisone",
+            "source": "Lecture E24 (p. 31)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-dd3b93d8da36ed11f4307d.webp",
+            "caption": "Primary vs Secondary Hyperaldosteronism Labs Table",
+            "source": "Lecture E25 (p. 11)"
+          }
+        ],
+        [],
+        []
+      ]
     },
     {
       "question_id": "q-e24-supplied-hard-08",
@@ -2391,7 +2848,21 @@
         "Correct. Row F accurately depicts elevated cortisol with normal aldosterone and increased insulin secretion. In nondiabetic Cushing disease, compensatory hyperinsulinemia counteracts cortisol-induced gluconeogenesis and insulin resistance."
       ],
       "final_topic": "diabetes_adrenal",
-      "final_focus": true
+      "final_focus": true,
+      "choice_images": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          {
+            "image": "assets/display/lec-b3fb2f093338f3c42cebc5.webp",
+            "caption": "Cushing Syndrome Mechanisms and Manifestations Table",
+            "source": "Lecture E25 (p. 15)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e24-supplied-hard-09",
@@ -2444,33 +2915,39 @@
         ]
       },
       "choice_images": [
-        null,
         [
           {
-            "image": "assets/display/exp-26e932d89bcd.webp",
-            "caption": "Synthetic Corticosteroid Relative Potency Table",
-            "source": "Lecture E24"
+            "image": "assets/display/lec-c6f3c37d743b3022c11361.webp",
+            "caption": "Circadian Rhythm of Cortisol and ACTH",
+            "source": "Lecture E24 (p. 33)"
           }
         ],
         [
           {
-            "image": "assets/display/slide-677032dcd81dba2c.webp",
-            "caption": "Cushing Syndrome Violaceous Striae",
-            "source": "Lecture E24 (p. 80)"
+            "image": "assets/display/lec-63c3d907e9f1c8630724e9.webp",
+            "caption": "CRH ACTH Hypothalamic Pituitary Adrenal Axis",
+            "source": "Lecture E24 (p. 17)"
           }
         ],
         [
           {
-            "image": "assets/display/slide-cbf50fdfaee79c8e.webp",
-            "caption": "Addison Disease (Primary Adrenal Insufficiency)",
-            "source": "Lecture E24 (p. 4)"
+            "image": "assets/display/lec-27c3f2f021a0a6692be85b.webp",
+            "caption": "Cushing Syndrome Etiologies",
+            "source": "Lecture E25 (p. 13)"
           }
         ],
         [
           {
-            "image": "assets/display/exp-728977c6d119.webp",
-            "caption": "Nephron Aldosterone Target Sites",
-            "source": "Lecture E24"
+            "image": "assets/display/lec-d515f6b50b5c83548c909f.webp",
+            "caption": "Primary Adrenal Insufficiency HPA Axis",
+            "source": "Lecture E25 (p. 23)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-b83df19bc5157a28c27725.webp",
+            "caption": "Primary Hyperaldosteronism Feedback Loop",
+            "source": "Lecture E25 (p. 8)"
           }
         ]
       ],
@@ -2483,85 +2960,6 @@
       ],
       "final_topic": "diabetes_adrenal",
       "final_focus": false
-    },
-    {
-      "question_id": "q-e24-supplied-hard-10",
-      "collection": "E24",
-      "exam_block": "postquiz",
-      "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
-      "format_version": "source-review-v1",
-      "format_type": "vignette",
-      "reasoning_order": 2,
-      "study_skill": "mechanism",
-      "question_type": "Lecture-supplied hard practice question",
-      "source_group_id": "g-6156d5759e00dcaee2a",
-      "tested_concept": "Parallel adrenal hormone changes in Addison disease",
-      "stem": "What would be associated with parallel changes in aldosterone and cortisol secretion?",
-      "options": [
-        "Addison's disease",
-        "Cushing’s Disease",
-        "Cushing syndrome (ectopic ACTH-producing tumor)",
-        "A high-sodium diet",
-        "Administration of a converting enzyme inhibitor"
-      ],
-      "correct_index": 0,
-      "explanation": "Adrenal gland hypofunction with Addison's disease is associated with decreased secretion of both aldosterone and cortisol. In Cushing's disease and Cushing’s syndrome associated with ectopic tumor, the mineralocorticoid-hypertension induced by high plasma levels of cortisol would suppress aldosterone secretion. Neither a high sodium diet nor administration of a converting enzyme inhibitor would affect cortisol secretion. Cushing syndrome is a broad, overarching clinical term for any condition characterized by prolonged systemic exposure to excess glucocorticoids, regardless of the source. In contrast, Cushing disease is a specific subtype of Cushing syndrome caused explicitly by an ACTH-secreting pituitary adenoma.",
-      "citations": [
-        {
-          "document": "E24 Physiology of the Adrenal Glands Hard PQs no Answers.pdf",
-          "page": 3
-        },
-        {
-          "document": "E24 Physiology of the Adrenal Glands Hard PQs with Answers.pdf",
-          "page": 2
-        }
-      ],
-      "source_review": {
-        "number": 10,
-        "answer_letter": "A",
-        "fixed_order": true,
-        "difficulty": "hard",
-        "handout_page": 3,
-        "handout_panel": 1,
-        "handout_pages": [
-          3
-        ],
-        "source_document_sha256": "a6423115c686af5f98fa882be17c5363e5b2583d4499d668f65c17ef1f071bfd",
-        "answer_document_sha256": "97483b7fc8d514f2b518136bd7f72ea64a042fd89773daf2c036e48b7dff5778",
-        "answer_pages": [
-          2
-        ]
-      },
-      "choice_images": [
-        [
-          {
-            "image": "assets/display/slide-cbf50fdfaee79c8e.webp",
-            "caption": "Addison Disease (Primary Adrenal Insufficiency)",
-            "source": "Lecture E24 (p. 4)"
-          }
-        ],
-        null,
-        [
-          {
-            "image": "assets/display/slide-677032dcd81dba2c.webp",
-            "caption": "Cushing Syndrome Violaceous Striae",
-            "source": "Lecture E24 (p. 80)"
-          }
-        ],
-        null,
-        null
-      ],
-      "choice_rationales": [
-        "Correct. Destruction of the adrenal cortex in Addison disease impairs both zona fasciculata and zona glomerulosa function simultaneously. As a result, cortisol and aldosterone secretion decline in parallel.",
-        "Incorrect. Pituitary ACTH hypersecretion in Cushing disease drives excessive cortisol release while volume-mediated mineralocorticoid effects suppress renin and aldosterone. The two hormones move in opposite directions.",
-        "Incorrect. Ectopic ACTH-secreting tumors cause severe hypercortisolism that overwhelms renal 11β-HSD2, expanding volume and suppressing aldosterone. Cortisol rises while aldosterone falls rather than moving in parallel.",
-        "Incorrect. A high-sodium diet expands extracellular volume and suppresses RAAS-driven aldosterone secretion without affecting HPA-axis cortisol output. Aldosterone decreases while cortisol stays normal.",
-        "Incorrect. Converting enzyme inhibitors reduce angiotensin II generation and selectively lower aldosterone secretion from the zona glomerulosa. Cortisol secretion remains governed by ACTH and does not change in parallel."
-      ],
-      "final_topic": "diabetes_adrenal",
-      "final_focus": true
     },
     {
       "question_id": "q-e24-supplied-hard-11",
@@ -2614,21 +3012,39 @@
         ]
       },
       "choice_images": [
-        null,
         [
           {
-            "image": "assets/display/slide-677032dcd81dba2c.webp",
-            "caption": "Cushing Syndrome Violaceous Striae",
-            "source": "Lecture E24 (p. 80)"
+            "image": "assets/display/lec-72fc8425f557b3f27ba9a8.webp",
+            "caption": "Cushing Syndrome Subtype Test Results Table",
+            "source": "Lecture E25 (p. 16)"
           }
         ],
-        null,
-        null,
         [
           {
-            "image": "assets/display/slide-cbf50fdfaee79c8e.webp",
-            "caption": "Addison Disease (Primary Adrenal Insufficiency)",
-            "source": "Lecture E24 (p. 4)"
+            "image": "assets/display/lec-27c3f2f021a0a6692be85b.webp",
+            "caption": "Cushing Syndrome Etiologies",
+            "source": "Lecture E25 (p. 13)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-63c3d907e9f1c8630724e9.webp",
+            "caption": "CRH ACTH Hypothalamic Pituitary Adrenal Axis",
+            "source": "Lecture E24 (p. 17)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-725fd63f0536725c55810e.webp",
+            "caption": "Cortisol-Secreting Adrenal Adenoma",
+            "source": "Lecture E25 (p. 34)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-70a712922c0579122e42a5.webp",
+            "caption": "Addison Disease Features",
+            "source": "Lecture E24 (p. 78)"
           }
         ]
       ],
@@ -2700,7 +3116,20 @@
         "Incorrect. Adrenal medullary catecholamines mediate sympathetic cardiovascular and metabolic responses rather than stimulating melanogenesis. Generalized hyperpigmentation in Addison disease is driven by POMC-derived peptides."
       ],
       "final_topic": "diabetes_adrenal",
-      "final_focus": false
+      "final_focus": false,
+      "choice_images": [
+        [],
+        [],
+        [
+          {
+            "image": "assets/display/lec-194eb1c97ae71352731ae5.webp",
+            "caption": "POMC processing",
+            "source": "Lecture E1 (p. 20)"
+          }
+        ],
+        [],
+        []
+      ]
     },
     {
       "question_id": "q-e24-supplied-hard-13",
@@ -2760,21 +3189,33 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/slide-010a4d79639ef6c6.webp",
-            "caption": "ACTH–MC2R–cAMP–PKA–StAR Steroidogenesis Cascade",
+            "image": "assets/display/lec-1ca84fef40d93f47aeb053.webp",
+            "caption": "ACTH Signaling in Adrenocortical Cell",
             "source": "Lecture E24 (p. 18)"
           }
         ],
         [
           {
-            "image": "assets/display/slide-abbb9f0c8fd4e363.webp",
-            "caption": "Intra-Adrenal Cortex-to-Medulla Vascular Link",
-            "source": "Lecture E24 (p. 15)"
+            "image": "assets/display/lec-18907258a2897973da0f3e.webp",
+            "caption": "Hyperkalemia Mechanism of Aldosterone Release",
+            "source": "Lecture E24 (p. 26)"
           }
         ],
-        null,
-        null,
-        null
+        [
+          {
+            "image": "assets/display/lec-74a7f04fcf22cdfc75e15c.webp",
+            "caption": "Adrenal medulla blood supply and catecholamine synthesis",
+            "source": "Lecture E1 (p. 48)"
+          }
+        ],
+        [],
+        [
+          {
+            "image": "assets/display/lec-63c3d907e9f1c8630724e9.webp",
+            "caption": "CRH ACTH Hypothalamic Pituitary Adrenal Axis",
+            "source": "Lecture E24 (p. 17)"
+          }
+        ]
       ],
       "choice_rationales": [
         "Incorrect. Gs-coupled receptor activation and cAMP elevation mediate ACTH signaling via MC2R in the adrenal cortex. Direct sensing of chronic hyperkalemia in the zona glomerulosa operates through membrane depolarization instead.",
@@ -2837,17 +3278,41 @@
         ]
       },
       "choice_images": [
-        null,
         [
           {
-            "image": "assets/display/slide-010a4d79639ef6c6.webp",
-            "caption": "ACTH–MC2R–cAMP–PKA–StAR Steroidogenesis Cascade",
+            "image": "assets/display/lec-fc3db2acf7b42c2f1d1fa7.webp",
+            "caption": "Catecholamine Synthesis Pathway",
+            "source": "Lecture E24 (p. 49)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-1ca84fef40d93f47aeb053.webp",
+            "caption": "ACTH Signaling in Adrenocortical Cell",
             "source": "Lecture E24 (p. 18)"
           }
         ],
-        null,
-        null,
-        null
+        [
+          {
+            "image": "assets/display/lec-94dc7407eb76f256dd73d2.webp",
+            "caption": "Adrenal Cortex Steroidogenesis Pathway",
+            "source": "Lecture E24 (p. 21)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-5545927d77bd4bfe10432a.webp",
+            "caption": "Glucocorticoid Receptor Mechanism of Action",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-7ce4ef1b090c6d2717cd25.webp",
+            "caption": "Androgen Synthesis Pathway in Zona Reticularis",
+            "source": "Lecture E24 (p. 42)"
+          }
+        ]
       ],
       "choice_rationales": [
         "Incorrect. Epinephrine synthesis from norepinephrine occurs in adrenal medullary cytosol via PNMT using tyrosine-derived substrates. It is completely independent of mitochondrial cholesterol transport by StAR.",
@@ -2917,27 +3382,39 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/slide-abbb9f0c8fd4e363.webp",
-            "caption": "Intra-Adrenal Cortex-to-Medulla Vascular Link",
+            "image": "assets/display/lec-605c67797589f25a28d518.webp",
+            "caption": "Aldosterone from Zona Glomerulosa",
+            "source": "Lecture E24 (p. 24)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-8301244345a756dd184df3.webp",
+            "caption": "Cortisol Synthesis Pathway in Zona Fasciculata",
+            "source": "Lecture E24 (p. 34)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-7ce4ef1b090c6d2717cd25.webp",
+            "caption": "Androgen Synthesis Pathway in Zona Reticularis",
+            "source": "Lecture E24 (p. 42)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-96fe6781177a0b9c1047c3.webp",
+            "caption": "Sympathetic Control of Adrenal Medulla",
+            "source": "Lecture E24 (p. 48)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-ff706c873a78a800fbb627.webp",
+            "caption": "Blood Flow Within the Adrenal Gland",
             "source": "Lecture E24 (p. 15)"
           }
-        ],
-        [
-          {
-            "image": "assets/display/slide-371dcae9dbae011b.webp",
-            "caption": "Adrenal Gland Architecture (Cortex vs. Medulla)",
-            "source": "Lecture E24 (p. 10)"
-          }
-        ],
-        [
-          {
-            "image": "assets/display/slide-0f546d47e078647f.webp",
-            "caption": "Adrenal Medullary Catecholamine Synthesis & PNMT",
-            "source": "Lecture E24 (p. 49)"
-          }
-        ],
-        null,
-        null
+        ]
       ],
       "choice_rationales": [
         "Correct. Autonomous zona glomerulosa overactivity causes primary hyperaldosteronism (Conn syndrome). Excess aldosterone drives collecting-duct Na⁺ retention and K⁺ wasting, yielding hypertension, hypokalemia, and low renin.",
@@ -3001,13 +3478,32 @@
       },
       "choice_rationales": [
         "Incorrect. Cortisol antagonizes insulin signaling and impairs GLUT4 translocation in skeletal muscle, reducing peripheral glucose uptake. This spares circulating glucose for central nervous system utilization during stress.",
-        "Incorrect. Cortisol strongly induces hepatic gluconeogenic enzymes such as PEPCK and glucose-6-phosphatase, increasing—not decreasing—de novo hepatic glucose production during prolonged stress.",
+        "Incorrect. Cortisol strongly induces hepatic gluconeogenic enzymes such as PEPCK and glucose-6-phosphatase, increasing (not decreasing) de novo hepatic glucose production during prolonged stress.",
         "Correct. Cortisol acts as a catabolic stress hormone that stimulates adipose lipolysis and skeletal muscle proteolysis. The resulting free fatty acids, glycerol, and amino acids fuel hepatic gluconeogenesis and systemic energy demand.",
         "Incorrect. Elevated cortisol induces peripheral insulin resistance by inhibiting insulin-receptor signaling cascades and elevating plasma free fatty acids. Insulin sensitivity falls rather than rises.",
         "Incorrect. By activating hormone-sensitive lipase and permissive catecholamine lipolysis in adipocytes, cortisol raises circulating free fatty acids. A decline in fatty acids contradicts glucocorticoid mobilization."
       ],
       "final_topic": "diabetes_adrenal",
-      "final_focus": false
+      "final_focus": false,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-4224d4bd58becda0e2d311.webp",
+            "caption": "Insulin and IGF signaling pathway",
+            "source": "Lecture E3 (p. 11)"
+          }
+        ],
+        [],
+        [
+          {
+            "image": "assets/display/lec-8306ea64eedad648265227.webp",
+            "caption": "Cortisol Actions by Organ System",
+            "source": "Lecture E24 (p. 37)"
+          }
+        ],
+        [],
+        []
+      ]
     },
     {
       "question_id": "q-e24-supplied-hard-17",
@@ -3060,23 +3556,35 @@
         ]
       },
       "choice_images": [
+        [],
         [
           {
-            "image": "assets/display/slide-abbb9f0c8fd4e363.webp",
-            "caption": "Intra-Adrenal Cortex-to-Medulla Vascular Link",
-            "source": "Lecture E24 (p. 15)"
+            "image": "assets/display/lec-fc3db2acf7b42c2f1d1fa7.webp",
+            "caption": "Catecholamine Synthesis Pathway",
+            "source": "Lecture E24 (p. 49)"
           }
         ],
-        null,
         [
           {
-            "image": "assets/display/slide-371dcae9dbae011b.webp",
-            "caption": "Adrenal Gland Architecture (Cortex vs. Medulla)",
-            "source": "Lecture E24 (p. 10)"
+            "image": "assets/display/lec-0f7096a7206a87a44a159d.webp",
+            "caption": "Adrenal Atrophy Healthy and Hyperplasia",
+            "source": "Lecture E25 (p. 14)"
           }
         ],
-        null,
-        null
+        [
+          {
+            "image": "assets/display/lec-605c67797589f25a28d518.webp",
+            "caption": "Aldosterone from Zona Glomerulosa",
+            "source": "Lecture E24 (p. 24)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-63c3d907e9f1c8630724e9.webp",
+            "caption": "CRH ACTH Hypothalamic Pituitary Adrenal Axis",
+            "source": "Lecture E24 (p. 17)"
+          }
+        ]
       ],
       "choice_rationales": [
         "Incorrect. The zona glomerulosa is primarily maintained by angiotensin II and extracellular K⁺ rather than ACTH. Long-term glucocorticoid therapy therefore spares the zona glomerulosa and does not induce hypertrophy.",
@@ -3151,7 +3659,44 @@
         "Incorrect. Glucocorticoid receptor activation modulates nuclear transcription of enzymes such as PNMT over longer timescales. It cannot mediate the instantaneous secretory burst of epinephrine during acute trauma."
       ],
       "final_topic": "diabetes_adrenal",
-      "final_focus": false
+      "final_focus": false,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-1ca84fef40d93f47aeb053.webp",
+            "caption": "ACTH Signaling in Adrenocortical Cell",
+            "source": "Lecture E24 (p. 18)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-d9ec80dcd8cc3a96812622.webp",
+            "caption": "Renin Angiotensin Aldosterone System",
+            "source": "Lecture E24 (p. 25)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-96fe6781177a0b9c1047c3.webp",
+            "caption": "Sympathetic Control of Adrenal Medulla",
+            "source": "Lecture E24 (p. 48)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-94dc7407eb76f256dd73d2.webp",
+            "caption": "Adrenal Cortex Steroidogenesis Pathway",
+            "source": "Lecture E24 (p. 21)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-5545927d77bd4bfe10432a.webp",
+            "caption": "Glucocorticoid Receptor Mechanism of Action",
+            "source": "Lecture E27"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e24-supplied-hard-19",
@@ -3206,31 +3751,37 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/exp-c8ee58230976.webp",
+            "image": "assets/display/lec-dc9d2d4e8f392270dc2b2e.webp",
             "caption": "17 Alpha-Hydroxylase Deficiency Pathway",
-            "source": "Lecture E24"
+            "source": "Lecture E24 (p. 66)"
           }
         ],
         [
           {
-            "image": "assets/display/exp-e4c03b5d64f4.webp",
+            "image": "assets/display/lec-1ee7ddba025137bd9cc956.webp",
             "caption": "11 Beta-Hydroxylase Deficiency Pathway",
-            "source": "Lecture E24"
+            "source": "Lecture E24 (p. 64)"
           }
         ],
         [
           {
-            "image": "assets/display/exp-715f859e7830.webp",
+            "image": "assets/display/lec-c1012c75aea4e3769af8a9.webp",
             "caption": "21-Hydroxylase Deficiency Pathway",
-            "source": "Lecture E24"
+            "source": "Lecture E24 (p. 63)"
           }
         ],
-        null,
         [
           {
-            "image": "assets/display/slide-010a4d79639ef6c6.webp",
-            "caption": "ACTH–MC2R–cAMP–PKA–StAR Steroidogenesis Cascade",
-            "source": "Lecture E24 (p. 18)"
+            "image": "assets/display/lec-77fd7656456a0545b09b87.webp",
+            "caption": "Female Adrenal and Ovarian Sex Steroid Sources",
+            "source": "Lecture E24 (p. 44)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-1a90d5512e387d929f1d2b.webp",
+            "caption": "StAR and Cholesterol Desmolase Deficiency",
+            "source": "Lecture E24 (p. 70)"
           }
         ]
       ],
@@ -3302,37 +3853,37 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/exp-715f859e7830.webp",
+            "image": "assets/display/lec-c1012c75aea4e3769af8a9.webp",
             "caption": "21-Hydroxylase Deficiency Pathway",
-            "source": "Lecture E24"
+            "source": "Lecture E24 (p. 63)"
           }
         ],
         [
           {
-            "image": "assets/display/exp-e4c03b5d64f4.webp",
+            "image": "assets/display/lec-1ee7ddba025137bd9cc956.webp",
             "caption": "11 Beta-Hydroxylase Deficiency Pathway",
-            "source": "Lecture E24"
+            "source": "Lecture E24 (p. 64)"
           }
         ],
         [
           {
-            "image": "assets/display/exp-c8ee58230976.webp",
+            "image": "assets/display/lec-dc9d2d4e8f392270dc2b2e.webp",
             "caption": "17 Alpha-Hydroxylase Deficiency Pathway",
-            "source": "Lecture E24"
+            "source": "Lecture E24 (p. 66)"
           }
         ],
         [
           {
-            "image": "assets/display/slide-010a4d79639ef6c6.webp",
-            "caption": "ACTH–MC2R–cAMP–PKA–StAR Steroidogenesis Cascade",
-            "source": "Lecture E24 (p. 18)"
+            "image": "assets/display/lec-94dc7407eb76f256dd73d2.webp",
+            "caption": "Adrenal Cortex Steroidogenesis Pathway",
+            "source": "Lecture E24 (p. 21)"
           }
         ],
         [
           {
-            "image": "assets/display/exp-4c2b784d9b30.webp",
-            "caption": "Steroidogenesis Enzyme Table",
-            "source": "Lecture E24"
+            "image": "assets/display/lec-1a90d5512e387d929f1d2b.webp",
+            "caption": "StAR and Cholesterol Desmolase Deficiency",
+            "source": "Lecture E24 (p. 70)"
           }
         ]
       ],
@@ -3397,17 +3948,41 @@
         ]
       },
       "choice_images": [
-        null,
-        null,
         [
           {
-            "image": "assets/display/slide-010a4d79639ef6c6.webp",
-            "caption": "ACTH–MC2R–cAMP–PKA–StAR Steroidogenesis Cascade",
-            "source": "Lecture E24 (p. 18)"
+            "image": "assets/display/lec-8301244345a756dd184df3.webp",
+            "caption": "Cortisol Synthesis Pathway in Zona Fasciculata",
+            "source": "Lecture E24 (p. 34)"
           }
         ],
-        null,
-        null
+        [
+          {
+            "image": "assets/display/lec-94dc7407eb76f256dd73d2.webp",
+            "caption": "Adrenal Cortex Steroidogenesis Pathway",
+            "source": "Lecture E24 (p. 21)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-d3e9eef0bdbf6ceb9e2c33.webp",
+            "caption": "Steroidogenesis Enzyme Table",
+            "source": "Lecture E24 (p. 22)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-7ce4ef1b090c6d2717cd25.webp",
+            "caption": "Androgen Synthesis Pathway in Zona Reticularis",
+            "source": "Lecture E24 (p. 42)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-fc3db2acf7b42c2f1d1fa7.webp",
+            "caption": "Catecholamine Synthesis Pathway",
+            "source": "Lecture E24 (p. 49)"
+          }
+        ]
       ],
       "choice_rationales": [
         "Incorrect. Converting progesterone into cortisol requires downstream 17α-hydroxylase, 21-hydroxylase, and 11β-hydroxylase steps in the smooth ER and mitochondria. CYP11A1 acts upstream before progesterone is formed.",
@@ -3482,7 +4057,38 @@
         "Incorrect. Catecholamine synthesis takes place in adrenal medullary chromaffin cells from tyrosine via tyrosine hydroxylase and PNMT. It does not depend on cortical cytochrome P450 enzymes such as CYP17A1."
       ],
       "final_topic": "diabetes_adrenal",
-      "final_focus": false
+      "final_focus": false,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-8301244345a756dd184df3.webp",
+            "caption": "Cortisol Synthesis Pathway in Zona Fasciculata",
+            "source": "Lecture E24 (p. 34)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-60f0cccd32c5926c35a367.webp",
+            "caption": "Aldosterone Synthesis Pathway in Zona Glomerulosa",
+            "source": "Lecture E24 (p. 28)"
+          }
+        ],
+        [],
+        [
+          {
+            "image": "assets/display/lec-7ce4ef1b090c6d2717cd25.webp",
+            "caption": "Androgen Synthesis Pathway in Zona Reticularis",
+            "source": "Lecture E24 (p. 42)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-fc3db2acf7b42c2f1d1fa7.webp",
+            "caption": "Catecholamine Synthesis Pathway",
+            "source": "Lecture E24 (p. 49)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e24-supplied-hard-23",
@@ -3537,33 +4143,39 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/exp-715f859e7830.webp",
+            "image": "assets/display/lec-c1012c75aea4e3769af8a9.webp",
             "caption": "21-Hydroxylase Deficiency Pathway",
-            "source": "Lecture E24"
+            "source": "Lecture E24 (p. 63)"
           }
         ],
         [
           {
-            "image": "assets/display/exp-e4c03b5d64f4.webp",
+            "image": "assets/display/lec-1ee7ddba025137bd9cc956.webp",
             "caption": "11 Beta-Hydroxylase Deficiency Pathway",
-            "source": "Lecture E24"
+            "source": "Lecture E24 (p. 64)"
           }
         ],
         [
           {
-            "image": "assets/display/exp-c8ee58230976.webp",
+            "image": "assets/display/lec-dc9d2d4e8f392270dc2b2e.webp",
             "caption": "17 Alpha-Hydroxylase Deficiency Pathway",
-            "source": "Lecture E24"
+            "source": "Lecture E24 (p. 66)"
           }
         ],
         [
           {
-            "image": "assets/display/slide-010a4d79639ef6c6.webp",
-            "caption": "ACTH–MC2R–cAMP–PKA–StAR Steroidogenesis Cascade",
-            "source": "Lecture E24 (p. 18)"
+            "image": "assets/display/lec-94dc7407eb76f256dd73d2.webp",
+            "caption": "Adrenal Cortex Steroidogenesis Pathway",
+            "source": "Lecture E24 (p. 21)"
           }
         ],
-        null
+        [
+          {
+            "image": "assets/display/lec-60f0cccd32c5926c35a367.webp",
+            "caption": "Aldosterone Synthesis Pathway in Zona Glomerulosa",
+            "source": "Lecture E24 (p. 28)"
+          }
+        ]
       ],
       "choice_rationales": [
         "Incorrect. Deficiency of 21-hydroxylase blocks conversion of progesterone and 17-hydroxyprogesterone upstream of 11-deoxycorticosterone and 11-deoxycortisol. Both 11-deoxy intermediates are therefore depleted rather than elevated.",
@@ -3633,7 +4245,44 @@
         "Incorrect. Epinephrine is synthesized from tyrosine in medullary chromaffin cells via catecholamine enzymes unrelated to cortical steroid dehydrogenases. Inhibiting HSD3B2 does not stimulate epinephrine synthesis."
       ],
       "final_topic": "diabetes_adrenal",
-      "final_focus": false
+      "final_focus": false,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-7ce4ef1b090c6d2717cd25.webp",
+            "caption": "Androgen Synthesis Pathway in Zona Reticularis",
+            "source": "Lecture E24 (p. 42)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-94dc7407eb76f256dd73d2.webp",
+            "caption": "Adrenal Cortex Steroidogenesis Pathway",
+            "source": "Lecture E24 (p. 21)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-8301244345a756dd184df3.webp",
+            "caption": "Cortisol Synthesis Pathway in Zona Fasciculata",
+            "source": "Lecture E24 (p. 34)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-60f0cccd32c5926c35a367.webp",
+            "caption": "Aldosterone Synthesis Pathway in Zona Glomerulosa",
+            "source": "Lecture E24 (p. 28)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-fc3db2acf7b42c2f1d1fa7.webp",
+            "caption": "Catecholamine Synthesis Pathway",
+            "source": "Lecture E24 (p. 49)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e24-supplied-hard-25",
@@ -3698,7 +4347,38 @@
         "Incorrect. Norepinephrine is synthesized inside chromaffin cells by dopamine β-hydroxylase along the sympathetic catecholamine pathway. It is unaffected by loss of cortical aldosterone synthase."
       ],
       "final_topic": "diabetes_adrenal",
-      "final_focus": false
+      "final_focus": false,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-8301244345a756dd184df3.webp",
+            "caption": "Cortisol Synthesis Pathway in Zona Fasciculata",
+            "source": "Lecture E24 (p. 34)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-60f0cccd32c5926c35a367.webp",
+            "caption": "Aldosterone Synthesis Pathway in Zona Glomerulosa",
+            "source": "Lecture E24 (p. 28)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-7ce4ef1b090c6d2717cd25.webp",
+            "caption": "Androgen Synthesis Pathway in Zona Reticularis",
+            "source": "Lecture E24 (p. 42)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-fc3db2acf7b42c2f1d1fa7.webp",
+            "caption": "Catecholamine Synthesis Pathway",
+            "source": "Lecture E24 (p. 49)"
+          }
+        ],
+        []
+      ]
     },
     {
       "question_id": "q-e24-supplied-hard-26",
@@ -3751,17 +4431,29 @@
         ]
       },
       "choice_images": [
-        null,
-        null,
         [
           {
-            "image": "assets/display/slide-010a4d79639ef6c6.webp",
-            "caption": "ACTH–MC2R–cAMP–PKA–StAR Steroidogenesis Cascade",
+            "image": "assets/display/lec-8301244345a756dd184df3.webp",
+            "caption": "Cortisol Synthesis Pathway in Zona Fasciculata",
+            "source": "Lecture E24 (p. 34)"
+          }
+        ],
+        [],
+        [
+          {
+            "image": "assets/display/lec-1ca84fef40d93f47aeb053.webp",
+            "caption": "ACTH Signaling in Adrenocortical Cell",
             "source": "Lecture E24 (p. 18)"
           }
         ],
-        null,
-        null
+        [],
+        [
+          {
+            "image": "assets/display/lec-5545927d77bd4bfe10432a.webp",
+            "caption": "Glucocorticoid Receptor Mechanism of Action",
+            "source": "Lecture E27"
+          }
+        ]
       ],
       "choice_rationales": [
         "Incorrect. Decreased cortisol secretion is a downstream endocrine consequence that follows depletion of intramitochondrial pregnenolone. It occurs after the initial defect in mitochondrial cholesterol transport.",
@@ -3775,5 +4467,104 @@
     }
   ],
   "cases": [],
-  "retired_questions": []
+  "retired_questions": [
+    {
+      "question_id": "q-e24-supplied-hard-10",
+      "option_count": 5,
+      "tested_concept": "Parallel adrenal hormone changes in Addison disease",
+      "reason": "Retired as a duplicate of E24 Hard Q3. Prior attempts are retained.",
+      "replacement_question_id": "q-e24-supplied-hard-03",
+      "original_question": {
+        "question_id": "q-e24-supplied-hard-10",
+        "collection": "E24",
+        "exam_block": "postquiz",
+        "source_origin": "lecture",
+        "category": "Questions",
+        "visual_kind": "text",
+        "format_version": "source-review-v1",
+        "format_type": "vignette",
+        "reasoning_order": 2,
+        "study_skill": "mechanism",
+        "question_type": "Lecture-supplied hard practice question",
+        "source_group_id": "g-6156d5759e00dcaee2a",
+        "tested_concept": "Parallel adrenal hormone changes in Addison disease",
+        "stem": "What would be associated with parallel changes in aldosterone and cortisol secretion?",
+        "options": [
+          "Addison's disease",
+          "Cushing’s Disease",
+          "Cushing syndrome (ectopic ACTH-producing tumor)",
+          "A high-sodium diet",
+          "Administration of a converting enzyme inhibitor"
+        ],
+        "correct_index": 0,
+        "explanation": "Adrenal gland hypofunction with Addison's disease is associated with decreased secretion of both aldosterone and cortisol. In Cushing's disease and Cushing’s syndrome associated with ectopic tumor, the mineralocorticoid-hypertension induced by high plasma levels of cortisol would suppress aldosterone secretion. Neither a high sodium diet nor administration of a converting enzyme inhibitor would affect cortisol secretion. Cushing syndrome is a broad, overarching clinical term for any condition characterized by prolonged systemic exposure to excess glucocorticoids, regardless of the source. In contrast, Cushing disease is a specific subtype of Cushing syndrome caused explicitly by an ACTH-secreting pituitary adenoma.",
+        "citations": [
+          {
+            "document": "E24 Physiology of the Adrenal Glands Hard PQs no Answers.pdf",
+            "page": 3
+          },
+          {
+            "document": "E24 Physiology of the Adrenal Glands Hard PQs with Answers.pdf",
+            "page": 2
+          }
+        ],
+        "source_review": {
+          "number": 10,
+          "answer_letter": "A",
+          "fixed_order": true,
+          "difficulty": "hard",
+          "handout_page": 3,
+          "handout_panel": 1,
+          "handout_pages": [
+            3
+          ],
+          "source_document_sha256": "a6423115c686af5f98fa882be17c5363e5b2583d4499d668f65c17ef1f071bfd",
+          "answer_document_sha256": "97483b7fc8d514f2b518136bd7f72ea64a042fd89773daf2c036e48b7dff5778",
+          "answer_pages": [
+            2
+          ]
+        },
+        "choice_images": [
+          [
+            {
+              "image": "assets/display/lec-cde357c4a566ee12456a1f.webp",
+              "caption": "Primary vs Secondary Adrenal Insufficiency Table",
+              "source": "Lecture E25 (p. 27)"
+            }
+          ],
+          [
+            {
+              "image": "assets/display/lec-72fc8425f557b3f27ba9a8.webp",
+              "caption": "Cushing Syndrome Subtype Test Results Table",
+              "source": "Lecture E25 (p. 16)"
+            }
+          ],
+          [
+            {
+              "image": "assets/display/lec-27c3f2f021a0a6692be85b.webp",
+              "caption": "Cushing Syndrome Etiologies",
+              "source": "Lecture E25 (p. 13)"
+            }
+          ],
+          [
+            {
+              "image": "assets/display/lec-d9ec80dcd8cc3a96812622.webp",
+              "caption": "Renin Angiotensin Aldosterone System",
+              "source": "Lecture E24 (p. 25)"
+            }
+          ],
+          []
+        ],
+        "choice_rationales": [
+          "Correct. Destruction of the adrenal cortex in Addison disease impairs both zona fasciculata and zona glomerulosa function simultaneously. As a result, cortisol and aldosterone secretion decline in parallel.",
+          "Incorrect. Pituitary ACTH hypersecretion in Cushing disease drives excessive cortisol release while volume-mediated mineralocorticoid effects suppress renin and aldosterone. The two hormones move in opposite directions.",
+          "Incorrect. Ectopic ACTH-secreting tumors cause severe hypercortisolism that overwhelms renal 11β-HSD2, expanding volume and suppressing aldosterone. Cortisol rises while aldosterone falls rather than moving in parallel.",
+          "Incorrect. A high-sodium diet expands extracellular volume and suppresses RAAS-driven aldosterone secretion without affecting HPA-axis cortisol output. Aldosterone decreases while cortisol stays normal.",
+          "Incorrect. Converting enzyme inhibitors reduce angiotensin II generation and selectively lower aldosterone secretion from the zona glomerulosa. Cortisol secretion remains governed by ACTH and does not change in parallel."
+        ],
+        "final_topic": "diabetes_adrenal",
+        "final_focus": true
+      }
+    }
+  ]
 }

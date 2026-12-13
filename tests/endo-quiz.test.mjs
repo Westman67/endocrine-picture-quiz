@@ -23,6 +23,23 @@ const casesBank = casesBankPayload.questions;
 const casesList = casesBankPayload.cases || [];
 const casesSources = JSON.parse(fs.readFileSync(path.join(base, 'data/clinical-cases/source-manifest.json'), 'utf8')).sources;
 
+test('loading saved progress merges earlier wording into the revised concept total', () => {
+    const edited = [...pathBank, ...casesBank].filter(q => q.previous_tested_concept);
+    assert.equal(edited.length, 3);
+    const progress = empty();
+    for (const q of edited) {
+        progress.concepts[q.previous_tested_concept] = { correct: 2, incorrect: 3 };
+        progress.concepts[q.tested_concept] = { correct: 1, incorrect: 1 };
+    }
+    const saved = validateImport(progress, edited);
+    for (const q of edited) {
+        assert.deepEqual(saved.concepts[q.tested_concept], { correct: 3, incorrect: 4 });
+        assert.equal(Object.hasOwn(saved.concepts, q.previous_tested_concept), false);
+        assert.deepEqual(progress.concepts[q.previous_tested_concept], { correct: 2, incorrect: 3 });
+    }
+    assert.deepEqual(validateImport(saved, edited), saved);
+});
+
 test('5-section Endocrine bank config resolves cleanly with isolated storage keys', () => {
     assert.equal(STUDY_SECTIONS.length, 5);
     assert.equal(resolveBankConfig('').id, 'physiology');
@@ -364,7 +381,8 @@ test('visual format filter cleanly separates With pictures vs Text-only question
 });
 
 test('Lecture Supplied uses original IDs and groups every EX item in one block', () => {
-    const supplied = JSON.parse(fs.readFileSync(path.join(base, 'data/lecture-supplied/question-bank.json'), 'utf8')).questions;
+    const suppliedBank = JSON.parse(fs.readFileSync(path.join(base, 'data/lecture-supplied/question-bank.json'), 'utf8'));
+    const supplied = suppliedBank.questions;
     const stored = {
         physiology: bank, pathology: pathBank, pharmacology: pharmBank, 'clinical-cases': casesBank,
         'lecture-supplied': supplied,
@@ -373,13 +391,13 @@ test('Lecture Supplied uses original IDs and groups every EX item in one block',
     const grouped = Object.entries(stored).flatMap(([section, qs]) =>
         qs.map(q => [q, lectureSuppliedGroup(q, section)]).filter(([, group]) => group)
     );
-    const expected = { E13: 6, E17: 9, E24: 41, E36: 27, EX: 150 };
+    const expected = { E13: 6, E17: 9, E24: 40, E36: 27, EX: 150 };
     for (const [group, count] of Object.entries(expected)) {
         assert.equal(grouped.filter(([, found]) => found === group).length, count);
     }
-    assert.equal(new Set(grouped.map(([q]) => q.question_id)).size, 233);
+    assert.equal(new Set(grouped.map(([q]) => q.question_id)).size, 232);
     const counts = studySectionCounts(stored);
-    assert.equal(counts['lecture-supplied'], 233);
+    assert.equal(counts['lecture-supplied'], 232);
     const combined = Object.entries(stored).flatMap(([section, questions]) =>
         questions.map(question => [question, studySectionForQuestion(question, section)])
     );
@@ -399,6 +417,22 @@ test('Lecture Supplied uses original IDs and groups every EX item in one block',
         assert.deepEqual(sessionItem.order, q.options.map((_, i) => i));
     }
     assert.equal(supplied.filter(q => q.visual_kind === 'table').length, 3);
+
+    const archived = suppliedBank.retired_questions.find(q => q.question_id === 'q-e24-supplied-hard-10');
+    assert.ok(archived);
+    const replacement = supplied.find(q => q.question_id === archived.replacement_question_id);
+    assert.ok(replacement);
+    assert.ok(!combined.some(([q]) => q.question_id === archived.question_id));
+    const progress = empty();
+    progress.session = session([archived.original_question, replacement], 'learn', 'all');
+    const attempt = progress.session.items.find(entry => entry.id === archived.question_id);
+    see(progress, archived.original_question, attempt);
+    attempt.draft = archived.original_question.correct_index;
+    assert.equal(answer(progress, archived.original_question, attempt), true);
+    const restored = validateImport(progress, supplied, [], suppliedBank.retired_questions);
+    assert.deepEqual(restored.questions[archived.question_id], progress.questions[archived.question_id]);
+    assert.deepEqual(restored.session.items.map(entry => entry.id), [replacement.question_id]);
+    assert.deepEqual(restored.session.pool, [replacement.question_id]);
 });
 
 test('Final Exam scope tags every question and weights sessions toward diabetes/adrenal', () => {
