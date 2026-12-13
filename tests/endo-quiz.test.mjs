@@ -23,6 +23,30 @@ const casesBank = casesBankPayload.questions;
 const casesList = casesBankPayload.cases || [];
 const casesSources = JSON.parse(fs.readFileSync(path.join(base, 'data/clinical-cases/source-manifest.json'), 'utf8')).sources;
 
+test('resuming an older Physiology session keeps its draft and retired attempt history', () => {
+    const retiredId = 'q-e1-3p-bitemporal-hemianopia';
+    const active = bank.find(q => q.question_id === 'q-e1-3p-thyroid-descent');
+    const prior = { question_id: retiredId, options: Array(4).fill(''), correct_index: 2 };
+    const progress = empty();
+    progress.session = session([prior, active], 'exam', 'all');
+    const retired = progress.session.items.find(attempt => attempt.id === retiredId);
+    retired.draft = prior.correct_index;
+    answer(progress, prior, retired);
+    const draft = progress.session.items.find(attempt => attempt.id === active.question_id);
+    draft.draft = active.correct_index;
+    progress.session.index = progress.session.items.indexOf(retired);
+    progress.parkedSession = structuredClone(progress.session);
+
+    const restored = validateImport(progress, bank, [], physBankPayload.retired_questions);
+    for (const session of [restored.session, restored.parkedSession]) {
+        assert.deepEqual(session.items, [draft]);
+        assert.deepEqual(session.pool, [active.question_id]);
+        assert.equal(session.index, 0);
+    }
+    assert.deepEqual(restored.questions[retiredId], progress.questions[retiredId]);
+    assert.equal(restored.questions[retiredId].times_answered, 1);
+});
+
 test('loading saved progress merges earlier wording into the revised concept total', () => {
     const edited = [...pathBank, ...casesBank].filter(q => q.previous_tested_concept);
     assert.equal(edited.length, 3);

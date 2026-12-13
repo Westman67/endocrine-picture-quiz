@@ -291,12 +291,12 @@ async function openAllCases(caseList) {
 function caseHome() {
     screen='home';
     setPageTitle('');
-    if(!cases.length){
+    const current=p.session?(p.session.case_id==='all'?{title:'All clinical cases'}:allCases.find(c=>c.case_id===p.session.case_id)):null;
+    if(!cases.length&&!current){
         root.innerHTML=`<section class="summary"><p class="eyebrow">${esc(CONFIG.eyebrow)}</p><h1>Clinical Cases</h1><div class="card mt"><h2>Coming soon</h2><p class="muted">${esc(CONFIG.description)}</p><p class="mt"><a href="?bank=physiology" class="button primary">Practice Physiology</a> <a href="?bank=pathology" class="button">Practice Pathology</a></p></div></section>`;
         return;
     }
     const gp=withGlobalSeen(p);
-    const current=p.session?(p.session.case_id==='all'?{title:'All clinical cases'}:cases.find(c=>c.case_id===p.session.case_id)):null;
     const matchingCases=cases.filter(c=>{
         const skillOk=settings.skill==='all'||c.question_ids.some(id=>byId[id]?.study_skill===settings.skill);
         const visOk=settings.visual==='all'||(settings.visual==='pictures'?c.question_ids.some(id=>byId[id]?.visual_kind!=='text'):c.question_ids.every(id=>byId[id]?.visual_kind==='text'));

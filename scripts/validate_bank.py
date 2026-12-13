@@ -191,8 +191,12 @@ def validate_cases_and_retired(
         if not isinstance(previous, list) or any(type(c) is not int or c < 1 for c in previous):
             errors.append(f"{label}: previous_question_counts must be a list of positive integers")
     for retired in payload.get("retired_questions") or []:
-        if retired.get("question_id") in active_ids:
-            errors.append(f"retired question {retired.get('question_id')} overlaps an active question")
+        question_id = retired.get("question_id")
+        if question_id in active_ids:
+            errors.append(f"retired question {question_id} overlaps an active question")
+        count = retired.get("option_count")
+        if type(count) is not int or count < 2:
+            errors.append(f"retired question {question_id} needs its original option_count for saved sessions")
 
 
 def validate(manifest_path: Path, bank_path: Path) -> list[str]:
