@@ -4254,8 +4254,20 @@
         }
       ],
       "choice_images": [
-        [],
-        [],
+        [
+          {
+            "image": "assets/display/exp-5f4ad560d664.webp",
+            "caption": "Jod Basedow effect",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-02f4f982783d.webp",
+            "caption": "Wolff Chaikoff effect",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
         [],
         [
           {
@@ -8775,7 +8787,13 @@
             "source": "Lecture E18 (p. 9)"
           }
         ],
-        [],
+        [
+          {
+            "image": "assets/display/tp-35f1e8d4167a.webp",
+            "caption": "Thyroid adenoma histology",
+            "source": "3rd party (First Aid)"
+          }
+        ],
         [
           {
             "image": "assets/display/slide-1173251e07819decd445.webp",
@@ -9509,7 +9527,13 @@
             "source": "Lecture E12 (p. 32)"
           }
         ],
-        []
+        [
+          {
+            "image": "assets/display/tp-35f1e8d4167a.webp",
+            "caption": "Thyroid adenoma histology",
+            "source": "3rd party (First Aid)"
+          }
+        ]
       ],
       "final_topic": "thyroid",
       "final_focus": false
