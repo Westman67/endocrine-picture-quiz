@@ -5338,20 +5338,20 @@
       "study_skill": "management",
       "question_type": "Clinical Case — Basal vs Mealtime Adjustment",
       "tested_concept": "Basal insulin is judged by fasting and premeal glucose, and mealtime insulin by glucose 1 to 2 hours after eating",
-      "stem": "Her fasting glucose runs high, but values 1 to 2 hours after meals are in range. Which dose should be adjusted?",
+      "stem": "At one visit, her glucose is high when she wakes up but in range 1 to 2 hours after meals. Which insulin should be adjusted?",
       "options": [
-        "Mealtime insulin, judged by 1 to 2 hour postprandial values",
-        "Basal insulin, judged by fasting and premeal values",
-        "Both doses equally, regardless of timing",
-        "Neither, because only the HbA1c guides dosing"
+        "Mealtime (rapid-acting) insulin",
+        "Basal (long-acting) insulin",
+        "Both, by the same amount",
+        "Neither until her HbA1c is rechecked"
       ],
       "correct_index": 1,
       "explanation": "Step 1. Basal insulin is judged by fasting and premeal glucose. Step 2. Mealtime insulin is judged by glucose 1 to 2 hours after eating. Her mealtime coverage works, so the fasting rise points to the basal dose.",
       "choice_rationales": [
-        "Incorrect. Mealtime insulin is judged by postprandial values, which are in range here.",
-        "Correct. Basal insulin is judged by fasting and premeal values, and these are high.",
-        "Incorrect. The pattern isolates the problem, so adjusting both would risk hypoglycemia.",
-        "Incorrect. HbA1c is a long-term average and cannot localize the time of day of a problem."
+        "Incorrect. Mealtime insulin covers the glucose rise after eating. Her values after meals are in range.",
+        "Correct. Basal insulin limits liver glucose output between meals and overnight. A high waking value points to this dose.",
+        "Incorrect. Basal insulin limits liver glucose output between meals and overnight. Mealtime insulin covers the glucose rise after eating. Only the waking value is high, so raising both risks hypoglycemia.",
+        "Incorrect. HbA1c is a long-term average and cannot show the time of day of a problem, so it should not delay adjusting her insulin."
       ],
       "condition_name": "Matching Glucose Timing to Insulin Dose",
       "condition_overview": "Judge basal insulin by fasting and premeal glucose and mealtime insulin by glucose 1 to 2 hours after eating.",
@@ -5366,8 +5366,8 @@
         }
       ],
       "case_id": "case-e35-t1dm-adjustments-screening",
-      "scenario": "A 25-year-old woman with type 1 diabetes since childhood has no complications and can sense hypoglycemia. She weighs 64 kg and wants tight control. She now has insurance that covers injectable insulin but no pump or continuous glucose monitor.",
-      "lead_in": "Her fasting glucose runs high, but values 1 to 2 hours after meals are in range. Which dose should be adjusted?",
+      "scenario": "A 25-year-old woman has had type 1 diabetes since childhood and wants tighter glucose control. She has no complications and can feel when her glucose is low. She takes insulin by injection and has no pump or continuous glucose monitor.",
+      "lead_in": "At one visit, her glucose is high when she wakes up but in range 1 to 2 hours after meals. Which insulin should be adjusted?",
       "choice_images": [
         [],
         [
@@ -5396,20 +5396,20 @@
       "study_skill": "interpretation",
       "question_type": "Clinical Case — ADA Goals Interpretation",
       "tested_concept": "ADA goals are HbA1c below 7.0%, premeal glucose 80 to 130 mg/dL, and peak after-meal glucose below 180 mg/dL, and after-meal glucose is checked when HbA1c is high despite good premeal values",
-      "stem": "Her HbA1c is 7.8% despite premeal glucose of 80 to 130 mg/dL. Where should the search for the cause focus?",
+      "stem": "At another visit, her glucose before meals is 80 to 130 mg/dL, but her HbA1c is 7.8%. What should she check next?",
       "options": [
-        "Glucose 1 to 2 hours after meals, with a goal below 180 mg/dL",
-        "Fasting glucose only, with a goal of 80 to 130 mg/dL",
-        "Weekly HbA1c repeats until it falls below 7.0%",
-        "Hypoglycemia unawareness, since premeal values are normal"
+        "Glucose 1 to 2 hours after meals",
+        "Fasting glucose on more mornings",
+        "HbA1c again in one week",
+        "Glucose before each meal on more days"
       ],
       "correct_index": 0,
       "explanation": "Step 1. The ADA goals for many nonpregnant adults are HbA1c below 7.0%, premeal glucose 80 to 130 mg/dL, and peak after-meal glucose below 180 mg/dL. Step 2. When HbA1c is high despite good premeal values, the lecture directs attention to after-meal glucose measured 1 to 2 hours after the start of the meal.",
       "choice_rationales": [
-        "Correct. Premeal values are at goal, so the excess exposure is likely after meals, where the goal is below 180 mg/dL.",
-        "Incorrect. Premeal and fasting values already meet the 80 to 130 mg/dL goal.",
-        "Incorrect. HbA1c reflects about 8 to 12 weeks of glucose, so weekly repeats tell nothing new.",
-        "Incorrect. Normal premeal values do not suggest hypoglycemia, and she can sense hypoglycemia."
+        "Correct. Premeal values are at goal, so the excess is likely after meals, where the goal is below 180 mg/dL.",
+        "Incorrect. Fasting values are premeal values, which already meet the 80 to 130 mg/dL goal.",
+        "Incorrect. HbA1c reflects about 8 to 12 weeks of glucose, so a repeat in one week adds nothing.",
+        "Incorrect. Premeal values already meet the goal, so more of them would miss rises after meals."
       ],
       "condition_name": "ADA Glycemic Goals",
       "condition_overview": "ADA goals for many nonpregnant adults are HbA1c below 7.0%, premeal glucose 80 to 130 mg/dL, and peak after-meal glucose below 180 mg/dL. High HbA1c despite good premeal values points to after-meal glucose.",
@@ -5420,8 +5420,8 @@
         }
       ],
       "case_id": "case-e35-t1dm-adjustments-screening",
-      "scenario": "A 25-year-old woman with type 1 diabetes since childhood has no complications and can sense hypoglycemia. She weighs 64 kg and wants tight control. She now has insurance that covers injectable insulin but no pump or continuous glucose monitor.",
-      "lead_in": "Her HbA1c is 7.8% despite premeal glucose of 80 to 130 mg/dL. Where should the search for the cause focus?",
+      "scenario": "A 25-year-old woman has had type 1 diabetes since childhood and wants tighter glucose control. She has no complications and can feel when her glucose is low. She takes insulin by injection and has no pump or continuous glucose monitor.",
+      "lead_in": "At another visit, her glucose before meals is 80 to 130 mg/dL, but her HbA1c is 7.8%. What should she check next?",
       "choice_images": [
         [
           {
@@ -5450,12 +5450,12 @@
       "study_skill": "mechanism",
       "question_type": "Clinical Case — HbA1c Time Window",
       "tested_concept": "HbA1c reflects about 8 to 12 weeks of glucose through irreversible glycation across the 90 to 120-day red cell life",
-      "stem": "She asks to check her HbA1c every week after each dose change. Why would a weekly HbA1c tell her nothing new?",
+      "stem": "She asks to have her HbA1c checked every week. Why is this not useful?",
       "options": [
-        "It reflects only the last 24 hours of glucose, like a fingerstick",
-        "It changes only when fasting glucose changes, not after-meal glucose",
-        "It reflects about 8 to 12 weeks of glucose through irreversible glycation",
-        "It measures insulin antibodies rather than glucose exposure"
+        "HbA1c reflects only glucose from the past day",
+        "HbA1c reflects only fasting glucose values",
+        "HbA1c reflects about 8 to 12 weeks of glucose",
+        "HbA1c measures antibodies against insulin"
       ],
       "correct_index": 2,
       "explanation": "Step 1. HbA1c is irreversible enzyme-free glycation of hemoglobin that depends on how much glucose is present. Step 2. It lasts the 90 to 120-day life of the red cell and reflects about 8 to 12 weeks of glucose. Weekly checks therefore add nothing, and meters or logs guide short-term dosing.",
@@ -5474,8 +5474,8 @@
         }
       ],
       "case_id": "case-e35-t1dm-adjustments-screening",
-      "scenario": "A 25-year-old woman with type 1 diabetes since childhood has no complications and can sense hypoglycemia. She weighs 64 kg and wants tight control. She now has insurance that covers injectable insulin but no pump or continuous glucose monitor.",
-      "lead_in": "Why does a weekly HbA1c tell her nothing new?",
+      "scenario": "A 25-year-old woman has had type 1 diabetes since childhood and wants tighter glucose control. She has no complications and can feel when her glucose is low. She takes insulin by injection and has no pump or continuous glucose monitor.",
+      "lead_in": "She asks to have her HbA1c checked every week. Why is this not useful?",
       "choice_images": [
         [],
         [],
@@ -5504,12 +5504,12 @@
       "study_skill": "management",
       "question_type": "Clinical Case — History Before Intensifying Therapy",
       "tested_concept": "Pregnancy plans are part of the pre-intensification history because pregnancy needs stricter glycemic targets",
-      "stem": "She is a woman of reproductive age planning to intensify therapy. Which history item changes her glycemic targets?",
+      "stem": "Before intensifying her insulin, which finding would call for stricter glucose targets?",
       "options": [
-        "Plans for pregnancy, because pregnancy needs stricter targets",
-        "Her normal body mass index, because normal weight loosens targets",
-        "Absence of complications, because this removes the need for screening",
-        "Her ability to sense hypoglycemia, because this removes the need for glucagon"
+        "She plans to become pregnant",
+        "She has a normal body mass index",
+        "She has no diabetes complications",
+        "She can feel when her glucose is low"
       ],
       "correct_index": 0,
       "explanation": "Step 1. Before intensifying therapy, the lecture lists current insulin, technique, glucose data, hypoglycemia history, lifestyle, access, and readiness. Step 2. It singles out pregnancy plans because pregnancy needs stricter targets, so this item changes how tightly glucose is controlled.",
@@ -5528,8 +5528,8 @@
         }
       ],
       "case_id": "case-e35-t1dm-adjustments-screening",
-      "scenario": "A 25-year-old woman with type 1 diabetes since childhood has no complications and can sense hypoglycemia. She weighs 64 kg and wants tight control. She now has insurance that covers injectable insulin but no pump or continuous glucose monitor.",
-      "lead_in": "Which history item changes her glycemic targets?",
+      "scenario": "A 25-year-old woman has had type 1 diabetes since childhood and wants tighter glucose control. She has no complications and can feel when her glucose is low. She takes insulin by injection and has no pump or continuous glucose monitor.",
+      "lead_in": "Before intensifying her insulin, which finding would call for stricter glucose targets?",
       "choice_images": [
         [],
         [],
@@ -5552,12 +5552,12 @@
       "study_skill": "management",
       "question_type": "Clinical Case — Complication Screening Timing",
       "tested_concept": "Yearly screening begins 5 years after diagnosis in type 1 diabetes and at diagnosis in type 2 diabetes",
-      "stem": "When does yearly microvascular complication screening begin in type 1 diabetes and in type 2 diabetes, respectively?",
+      "stem": "How soon after diagnosis should yearly screening for microvascular complications begin?",
       "options": [
-        "At diagnosis, and 5 years after diagnosis",
-        "5 years after diagnosis, and at diagnosis",
-        "5 years after diagnosis for both",
-        "At diagnosis for both"
+        "Type 1 at diagnosis, type 2 after 5 years",
+        "Type 1 after 5 years, type 2 at diagnosis",
+        "Type 1 after 5 years, type 2 after 5 years",
+        "Type 1 at diagnosis, type 2 at diagnosis"
       ],
       "correct_index": 1,
       "explanation": "Step 1. Type 1 diabetes is recognized early because of acute insulin deficiency, so yearly microvascular screening starts 5 years after diagnosis. Step 2. Type 2 diabetes is insidious, so silent infarction, nephropathy, retinopathy, or neuropathy may already be present and screening starts at diagnosis.",
@@ -5580,8 +5580,8 @@
         }
       ],
       "case_id": "case-e35-t1dm-adjustments-screening",
-      "scenario": "A 25-year-old woman with type 1 diabetes since childhood has no complications and can sense hypoglycemia. She weighs 64 kg and wants tight control. She now has insurance that covers injectable insulin but no pump or continuous glucose monitor.",
-      "lead_in": "When does yearly microvascular screening begin in type 1 versus type 2 diabetes?",
+      "scenario": "A 25-year-old woman has had type 1 diabetes since childhood and wants tighter glucose control. She has no complications and can feel when her glucose is low. She takes insulin by injection and has no pump or continuous glucose monitor.",
+      "lead_in": "How soon after diagnosis should yearly screening for microvascular complications begin?",
       "choice_images": [
         [
           {
