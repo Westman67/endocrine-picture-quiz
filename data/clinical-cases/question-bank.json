@@ -1104,7 +1104,7 @@
       "study_skill": "mechanism",
       "question_type": "Cross-Lecture Clinical Case (E10 + E12 + E15)",
       "tested_concept": "Graves disease combines TSH-receptor stimulating antibodies driving autonomous thyroid hormone excess with orbital fibroblast GAG deposition causing proptosis",
-      "stem": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min after an upper respiratory infection. Exam shows a diffuse bruit over the thyroid. TSH is < 0.01 mIU/L and free T₄ is markedly elevated. What immune mechanism explains both her diffuse thyroid hyperactivity and her bilateral eye findings?",
+      "stem": "She recently had a respiratory infection and has a thyroid bruit. What immune mechanism explains her overactive thyroid and eye findings?",
       "options": [
         "Cytotoxic T-cell destruction of follicles with passive hormone leak",
         "TSH-receptor stimulating IgG activating follicular cells and orbital fibroblasts",
@@ -1138,7 +1138,7 @@
       "condition_overview": "TSH-receptor stimulating IgG drives both diffuse hyperthyroidism and orbital fibroblast GAG accumulation in Graves disease.",
       "case_id": "case-e15-thyroid-storm",
       "scenario": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min.\nLabs — Undetectable TSH (<0.01 mIU/L) and markedly elevated free T₄.",
-      "lead_in": "A 34-year-old woman with a 6-month history of weight loss, tremor, and bilateral proptosis presents to the emergency department with fever (39.6 °C), agitation, and heart rate 148/min after an upper respiratory infection. Exam shows a diffuse bruit over the thyroid. TSH is < 0.01 mIU/L and free T₄ is markedly elevated. What immune mechanism explains both her diffuse thyroid hyperactivity and her bilateral eye findings?",
+      "lead_in": "She recently had a respiratory infection and has a thyroid bruit. What immune mechanism explains her overactive thyroid and eye findings?",
       "about_images": [
         {
           "image": "assets/originals/fb266527cb10dd2a.png",
@@ -1348,7 +1348,7 @@
       "study_skill": "interpretation",
       "question_type": "Cross-Lecture Clinical Case (E14 + E16 + E17)",
       "tested_concept": "Because ~40% of total serum calcium is albumin-bound, hypoalbuminemia masks true hypercalcemia; correcting for albumin (+0.8 mg/dL per 1 g/dL below 4.0) or measuring ionized Ca²⁺ reveals clinically significant hypercalcemia",
-      "stem": "A 64-year-old woman with chronic malnutrition and recurrent kidney stones has a total serum calcium of 10.1 mg/dL (normal 8.5–10.2), serum albumin of 2.5 g/dL, and elevated intact PTH (118 pg/mL). What is the most accurate interpretation of her calcium status?",
+      "stem": "What is the best interpretation of her calcium status?",
       "options": [
         "Normocalcemia ruling out autonomous parathyroid hormone excess",
         "Hypercalcemia masked by hypoalbuminemia (corrected Ca²⁺ ~11.3 mg/dL)",
@@ -1382,7 +1382,7 @@
       "condition_overview": "Hypoalbuminemia lowers total serum calcium and can mask true hypercalcemia. Calculate corrected Ca²⁺ or measure ionized Ca²⁺ directly.",
       "case_id": "case-e17-hypercalcemia-bone",
       "scenario": "A 64-year-old woman with chronic malnutrition and recurrent nephrolithiasis has a total serum calcium of 10.1 mg/dL (normal 8.5–10.2), serum albumin of 2.5 g/dL, and elevated intact PTH (118 pg/mL).",
-      "lead_in": "A 64-year-old woman with chronic malnutrition and recurrent kidney stones has a total serum calcium of 10.1 mg/dL (normal 8.5–10.2), serum albumin of 2.5 g/dL, and elevated intact PTH (118 pg/mL). What is the most accurate interpretation of her calcium status?",
+      "lead_in": "What is the best interpretation of her calcium status?",
       "about_images": [
         {
           "image": "assets/display/teach-protein-bound-ca-7bae35d5cc54b499.webp",
@@ -3941,21 +3941,21 @@
       "condition_overview": "Hypoglycemia is the main limit on tight control. Patients need fast oral sugar, trained family glucagon rescue if unresponsive, medical ID, and injection-site rotation to prevent lipohypertrophy.",
       "tested_concept": "Rotate injection sites to prevent lipohypertrophy, carry fast oral sugar and medical ID, train family to administer glucagon if unresponsive, and expect aerobic exercise to lower insulin need via GLUT4",
       "scenario": "A 25-year-old woman with childhood-onset type 1 diabetes weighing 64 kg (normal BMI, no complications, intact hypoglycemia awareness) has been using older over-the-counter insulin and now has insurance covering injectable insulin analogs (no pump or CGM).\nPresentation — She wants tighter glycemic control, plans to conceive within 2 years, and asks about basal-bolus insulin options, carbohydrate counting, and emergency hypoglycemia safety.",
-      "lead_in": "Before starting her intensive regimen, which counseling point accurately addresses both severe outpatient hypoglycemia rescue and a local complication of repeated insulin injections?",
-      "stem": "Before starting her intensive regimen, which counseling point accurately addresses both severe outpatient hypoglycemia rescue and a local complication of repeated insulin injections?",
+      "lead_in": "Which advice covers severe hypoglycemia and injection sites?",
+      "stem": "Which advice covers severe hypoglycemia and injection sites?",
       "options": [
-        "Screen for retinopathy only after age 40, and avoid pregnancy discussions until A1c is 9%",
-        "Give oral juice if unresponsive, and inject the same abdominal spot for steady absorption",
-        "Omit basal insulin on sick days, and expect exercise to increase mealtime insulin needs",
-        "Train family to give glucagon if unresponsive, and rotate sites to prevent lipohypertrophy"
+        "Give glucagon if unresponsive, and reuse one injection spot",
+        "Give oral juice if unresponsive, and rotate injection sites",
+        "Give oral juice if unresponsive, and reuse one injection spot",
+        "Give glucagon if unresponsive, and rotate injection sites"
       ],
       "correct_index": 3,
-      "explanation": "Step 1. Hypoglycemia is the primary factor limiting tight glycemic control — mild episodes are treated with fast oral sugar, whereas an unresponsive outpatient requires injectable or intranasal glucagon given by trained family or friends (or IV 50% glucose in hospital). Step 2. Rotating subcutaneous injection sites prevents and slowly reverses lipohypertrophy (which otherwise causes erratic insulin absorption), while exercise increases insulin-independent GLUT4 uptake and may lower insulin requirements.",
+      "explanation": "Step 1. Family should be trained to give glucagon for severe hypoglycemia. Glucagon raises glucose by releasing it from the liver. Oral juice is unsafe in an unresponsive person because it can be aspirated. Step 2. Rotating sites prevents lipohypertrophy. Reusing one spot causes lipohypertrophy, which makes insulin absorption erratic.",
       "choice_rationales": [
-        "Incorrect. Annual microvascular screening in type 1 diabetes begins 5 years after diagnosis (not waiting until age 40), and pregnancy planning requires stricter preconception glycemic targets rather than deferring until A1c is 9%.",
-        "Incorrect. Giving oral juice to an unresponsive patient risks pulmonary aspiration, and repeatedly injecting into the exact same abdominal spot induces subcutaneous lipohypertrophy with erratic insulin absorption.",
-        "Incorrect. Basal insulin must never be omitted during acute illness because counter-regulatory hormones can trigger DKA within a day, and exercise raises insulin-independent GLUT4 uptake to lower rather than increase insulin need.",
-        "Correct. Training family or friends to give injectable or intranasal glucagon safely rescues an unresponsive outpatient without aspiration risk, and rotating subcutaneous injection sites prevents and reverses lipohypertrophy."
+        "Incorrect. Glucagon raises glucose by releasing it from the liver. Reusing one spot causes lipohypertrophy, which makes insulin absorption erratic.",
+        "Incorrect. Oral juice is unsafe in an unresponsive person because it can be aspirated. Rotating sites prevents lipohypertrophy.",
+        "Incorrect. Oral juice is unsafe in an unresponsive person because it can be aspirated. Reusing one spot causes lipohypertrophy, which makes insulin absorption erratic.",
+        "Correct. Glucagon raises glucose by releasing it from the liver. Rotating sites prevents lipohypertrophy."
       ],
       "citations": [
         {
@@ -4183,7 +4183,7 @@
       "study_skill": "interpretation",
       "question_type": "Clinical Case — Exogenous Cushing Syndrome",
       "tested_concept": "Exogenous glucocorticoids are the commonest cause of Cushing syndrome and suppress the HPA axis, leaving ACTH and endogenous cortisol low",
-      "stem": "Her medication list reveals months of prednisone for a joint condition. What laboratory pattern would show that her Cushingoid features come from this exogenous glucocorticoid?",
+      "stem": "Suppose her medication list shows months of prednisone. What ACTH and cortisol pattern would you expect?",
       "options": [
         "High plasma ACTH with high endogenous cortisol",
         "Low plasma ACTH with low endogenous cortisol",
@@ -4212,7 +4212,7 @@
       ],
       "case_id": "case-e30-cushing-workup",
       "scenario": "A 29-year-old woman has gained 25 pounds over one year despite diet and walking. She reports depression, irregular menses and easy bruising. Her examination findings are shown (A, B).",
-      "lead_in": "What laboratory pattern would show that her Cushingoid features come from exogenous glucocorticoids?",
+      "lead_in": "Suppose her medication list shows months of prednisone. What ACTH and cortisol pattern would you expect?",
       "choice_images": [
         [],
         [],
@@ -4246,7 +4246,7 @@
       "study_skill": "interpretation",
       "question_type": "Clinical Case — Cushing Screening Interpretation",
       "tested_concept": "At least two unequivocally abnormal screening tests (24-hour urine free cortisol, late-night salivary cortisol, morning cortisol above 1.8 mcg/dL after 1 mg dexamethasone) establish Cushing syndrome in the lecture scheme",
-      "stem": "No exogenous glucocorticoid is found. An overnight 1-mg dexamethasone test leaves her morning serum cortisol at 4.2 mcg/dL. Which step is needed to establish Cushing syndrome?",
+      "stem": "Assume she takes no glucocorticoids. After 1 mg of dexamethasone overnight, her morning cortisol is 4.2 mcg/dL. What is needed to establish Cushing syndrome?",
       "options": [
         "Immediate adrenal CT, because one abnormal screening test is diagnostic",
         "Inferior petrosal sinus sampling, to localize the ACTH source",
@@ -4271,7 +4271,7 @@
       ],
       "case_id": "case-e30-cushing-workup",
       "scenario": "A 29-year-old woman has gained 25 pounds over one year despite diet and walking. She reports depression, irregular menses and easy bruising. Her examination findings are shown (A, B).",
-      "lead_in": "After one abnormal overnight dexamethasone result, which step is needed to establish Cushing syndrome?",
+      "lead_in": "Assume she takes no glucocorticoids. After 1 mg of dexamethasone overnight, her morning cortisol is 4.2 mcg/dL. What is needed to establish Cushing syndrome?",
       "choice_images": [
         [],
         [],
@@ -4962,7 +4962,7 @@
       "study_skill": "interpretation",
       "question_type": "Clinical Case — Primary Aldosteronism",
       "tested_concept": "Primary aldosteronism shows high aldosterone, suppressed renin, and an aldosterone-to-renin ratio above 20 to 30",
-      "stem": "Screening finds severe hypertension, hypokalemia, and an aldosterone-to-renin ratio above 30. Which laboratory pattern fits primary aldosteronism?",
+      "stem": "He also has severe hypertension, low potassium and an aldosterone to renin ratio above 30. Which pattern fits primary aldosteronism?",
       "options": [
         "High aldosterone with suppressed renin",
         "High aldosterone with high renin",
@@ -4987,7 +4987,7 @@
       ],
       "case_id": "case-e30-incidentaloma-aldosteronism-pheo",
       "scenario": "A 57-year-old man has a 2.1-cm adrenal nodule found incidentally on CT during evaluation of pneumonia.",
-      "lead_in": "Which laboratory pattern confirms primary aldosteronism?",
+      "lead_in": "He also has severe hypertension, low potassium and an aldosterone to renin ratio above 30. Which pattern fits primary aldosteronism?",
       "choice_images": [
         [
           {
@@ -5070,7 +5070,7 @@
       "study_skill": "management",
       "question_type": "Clinical Case — Pheochromocytoma Preoperative Blockade",
       "tested_concept": "Pheochromocytoma resection requires preoperative alpha-blockade, then beta-blockade and judicious fluids",
-      "stem": "Biochemical testing instead shows elevated plasma metanephrines in a patient with spells of headache, sweating, and palpitations. What preoperative sequence prevents an intraoperative hypertensive crisis?",
+      "stem": "Suppose his testing instead shows high plasma metanephrines, with spells of headache, sweating and palpitations. Which drug order should come before surgery?",
       "options": [
         "Beta-blockade first, then alpha-blockade, with judicious fluids",
         "Beta-blockade alone, with judicious fluids and no alpha-blockade",
@@ -5095,7 +5095,7 @@
       ],
       "case_id": "case-e30-incidentaloma-aldosteronism-pheo",
       "scenario": "A 57-year-old man has a 2.1-cm adrenal nodule found incidentally on CT during evaluation of pneumonia.",
-      "lead_in": "What preoperative sequence prevents an intraoperative hypertensive crisis?",
+      "lead_in": "Suppose his testing instead shows high plasma metanephrines, with spells of headache, sweating and palpitations. Which drug order should come before surgery?",
       "choice_images": [
         [],
         [],
