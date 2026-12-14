@@ -98,7 +98,8 @@
             "reason": "Clean unlabeled source preserved at natural aspect ratio."
           }
         }
-      ]
+      ],
+      "slide_asset": "assets/display/lec-acca3f5d38241c1c6bc9.webp"
     },
     {
       "asset_id": "a-b8c98bd7eef0ecc2dd72804dff707a38d87f85143c3979babc03c9432aefb2c0",
@@ -6115,8 +6116,8 @@
       "review_reason": "E34 Hyperprolactinemia-induced hypogonadism mechanism via Kiss1/kisspeptin (RLS p. 15).",
       "tested_concept": "Elevated prolactin binds PRLR on hypothalamic Kiss1 neurons, decreasing kisspeptin release, which suppresses GnRH pulsatility and pituitary LH/FSH secretion",
       "original_asset": "assets/originals/2790d24a57e3fe11.png",
-      "display_asset": "assets/display/e34-f992ddbdc5d58e23.webp",
-      "zoom_asset": "assets/zoom/e34-f992ddbdc5d58e23.webp",
+      "display_asset": "assets/display/lec-c789ab42f11fea056449.webp",
+      "zoom_asset": "assets/zoom/lec-c789ab42f11fea056449.webp",
       "slide_asset": "assets/display/slide-7e5b4e31797c7e91.webp",
       "source_document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
       "page": 15,
@@ -6126,9 +6127,29 @@
       "variants": [
         {
           "variant_id": "v-f992ddbdc5d58e23",
-          "display_asset": "assets/display/e34-f992ddbdc5d58e23.webp",
-          "zoom_asset": "assets/zoom/e34-f992ddbdc5d58e23.webp",
-          "transform": "masked"
+          "display_asset": "assets/display/lec-c789ab42f11fea056449.webp",
+          "zoom_asset": "assets/zoom/lec-c789ab42f11fea056449.webp",
+          "transform": "E34 RLS p. 15 native image with label masks",
+          "transform_details": {
+            "original_dimensions": [
+              556,
+              1033
+            ],
+            "masked_rectangles_px": [
+              [
+                89,
+                149,
+                178,
+                246
+              ],
+              [
+                242,
+                247,
+                352,
+                287
+              ]
+            ]
+          }
         }
       ]
     },
@@ -6161,6 +6182,98 @@
           "display_asset": "assets/display/e34-bc75166ea15d6dea.webp",
           "zoom_asset": "assets/zoom/e34-bc75166ea15d6dea.webp",
           "transform": "masked"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-4b560c1d63accd40dd68bb485e9eecab18636f90cd0a6f150c4bf1e5afa94c42",
+      "source_id": "s-4b560c1d63accd40dd68",
+      "source_group_id": "g-4b560c1d63accd40dd68",
+      "lecture_id": "E1",
+      "relative_path": "E1/Posterior pituitary H&E with features table - Histology.png",
+      "sha256": "4b560c1d63accd40dd68bb485e9eecab18636f90cd0a6f150c4bf1e5afa94c42",
+      "dimensions": [
+        3432,
+        1715
+      ],
+      "status": "USABLE",
+      "review_reason": "The source and the answer-safe crop were visually inspected.",
+      "tested_concept": "Posterior pituitary H&E with fibrillary axons and scattered pituicyte nuclei",
+      "original_asset": "assets/originals/4b560c1d63accd40dd68bb485e9eecab18636f90cd0a6f150c4bf1e5afa94c42.png",
+      "display_asset": "assets/display/lec-d451ccfac87f8f51fea2.webp",
+      "zoom_asset": "assets/zoom/lec-38a5e399fba081cf58c7.webp",
+      "slide_asset": "assets/display/lec-676a7f2a2fd53e989819.webp",
+      "source_origin": "lecture",
+      "source_collection": "E1 Lecture RLS",
+      "source_citation": {
+        "document": "E1 Endocrine Histology RLS.pdf",
+        "page": 17
+      },
+      "source_document_sha256": "cabd375b49d493d986836b8a2b89183371e620e2668d777d1610ac3e64338f1c",
+      "ground_truth_basis": "The supplied RLS and E1 Detailed Notes identify the tissue and the visible feature.",
+      "variants": [
+        {
+          "variant_id": "v-b012d655dccc8cd5fd27",
+          "asset": "assets/display/lec-d451ccfac87f8f51fea2.webp",
+          "zoom_asset": "assets/zoom/lec-38a5e399fba081cf58c7.webp",
+          "transform": {
+            "type": "crop",
+            "coordinate_basis": "physical RLS PDF page render",
+            "page": 17,
+            "normalized_box": [
+              0.133,
+              0.105,
+              0.803,
+              0.668
+            ],
+            "reason": "Isolate the teaching field from the neighboring text and other panel."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-465299813161bb9ac8cb6948b14068bfa44b362e6446a2d39abaf94e706f86ba",
+      "source_id": "s-465299813161bb9ac8cb",
+      "source_group_id": "g-465299813161bb9ac8cb",
+      "lecture_id": "E1",
+      "relative_path": "E1/Adrenal medulla H&E and EM - Histology.png",
+      "sha256": "465299813161bb9ac8cb6948b14068bfa44b362e6446a2d39abaf94e706f86ba",
+      "dimensions": [
+        3784,
+        1586
+      ],
+      "status": "USABLE",
+      "review_reason": "The source and the answer-safe crop were visually inspected.",
+      "tested_concept": "Chromaffin-cell secretory granules on adrenal electron microscopy",
+      "original_asset": "assets/originals/465299813161bb9ac8cb6948b14068bfa44b362e6446a2d39abaf94e706f86ba.png",
+      "display_asset": "assets/display/lec-a419035f36e73be85707.webp",
+      "zoom_asset": "assets/zoom/lec-a419035f36e73be85707.webp",
+      "slide_asset": "assets/display/lec-0f799d26af9643872c90.webp",
+      "source_origin": "lecture",
+      "source_collection": "E1 Lecture RLS",
+      "source_citation": {
+        "document": "E1 Endocrine Histology RLS.pdf",
+        "page": 47
+      },
+      "source_document_sha256": "cabd375b49d493d986836b8a2b89183371e620e2668d777d1610ac3e64338f1c",
+      "ground_truth_basis": "The supplied RLS and E1 Detailed Notes identify the tissue and the visible feature.",
+      "variants": [
+        {
+          "variant_id": "v-a419035f36e73be85707",
+          "asset": "assets/display/lec-a419035f36e73be85707.webp",
+          "zoom_asset": "assets/zoom/lec-a419035f36e73be85707.webp",
+          "transform": {
+            "type": "crop",
+            "coordinate_basis": "physical RLS PDF page render",
+            "page": 47,
+            "normalized_box": [
+              0.187,
+              0.543,
+              0.402,
+              0.847
+            ],
+            "reason": "Isolate the teaching field from the neighboring text and other panel."
+          }
         }
       ]
     }

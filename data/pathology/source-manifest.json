@@ -2936,8 +2936,8 @@
       "review_reason": "Histology completeness gate composite/micrograph for E5 (RLS p. 38).",
       "tested_concept": "WHO PitNET classification uses lineage-specific transcription factors (PIT1 for somatotroph/lactotroph/thyrotroph, TPIT for corticotroph, SF1 for gonadotroph) plus hormone IHC and cytokeratin (CAM5.2) patterns, including rare double PitNETs",
       "original_asset": "assets/originals/a6363790112e9a8d.png",
-      "display_asset": "assets/display/e5-e2d01b2f5693206a.webp",
-      "zoom_asset": "assets/zoom/e5-e2d01b2f5693206a.webp",
+      "display_asset": "assets/display/lec-7393fb30c01dcf6320ee.webp",
+      "zoom_asset": "assets/zoom/lec-7393fb30c01dcf6320ee.webp",
       "slide_asset": "assets/display/slide-c400a72b14b36e35.webp",
       "source_document": "E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
       "page": 38,
@@ -2947,9 +2947,35 @@
       "variants": [
         {
           "variant_id": "v-848f7905089908bf06f2",
-          "display_asset": "assets/display/e5-e2d01b2f5693206a.webp",
-          "zoom_asset": "assets/zoom/e5-e2d01b2f5693206a.webp",
-          "transform": "multi-panel-composite"
+          "display_asset": "assets/display/lec-7393fb30c01dcf6320ee.webp",
+          "zoom_asset": "assets/zoom/lec-7393fb30c01dcf6320ee.webp",
+          "transform": "multi-panel-composite with transcription factor label masks",
+          "transform_details": {
+            "masked_rectangles_px": [
+              [
+                389,
+                309,
+                443,
+                347
+              ],
+              [
+                282,
+                1202,
+                349,
+                1242
+              ],
+              [
+                1110,
+                980,
+                1169,
+                1019
+              ]
+            ],
+            "base_image_dimensions": [
+              1488,
+              1347
+            ]
+          }
         }
       ]
     },

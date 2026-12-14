@@ -49,7 +49,8 @@ test('resuming an older Physiology session keeps its draft and retired attempt h
 
 test('loading saved progress merges earlier wording into the revised concept total', () => {
     const edited = [...pathBank, ...casesBank].filter(q => q.previous_tested_concept);
-    assert.equal(edited.length, 3);
+    assert.equal(edited.length, 4);
+    assert(edited.some(q => q.question_id === 'q-e25-primary-hyperaldosteronism-arr-workup'));
     const progress = empty();
     for (const q of edited) {
         progress.concepts[q.previous_tested_concept] = { correct: 2, incorrect: 3 };

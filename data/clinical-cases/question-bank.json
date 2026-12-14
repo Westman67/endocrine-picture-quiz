@@ -231,28 +231,16 @@
         }
       ],
       "choice_images": [
-        [
-          {
-            "image": "assets/display/exp-37e42dd2719a.webp",
-            "caption": "Factors Influencing Oral Levothyroxine Therapy Table",
-            "source": "Lecture E15"
-          }
-        ],
-        [
-          {
-            "image": "assets/display/exp-26d7cbf49309.webp",
-            "caption": "Factors Influencing Oral Levothyroxine Therapy Tables",
-            "source": "Lecture E15"
-          }
-        ],
         [],
         [
           {
-            "image": "assets/display/exp-26e932d89bcd.webp",
-            "caption": "Synthetic Corticosteroid Relative Potency Table",
-            "source": "Lecture E24"
+            "image": "assets/display/lec-2746007c720243b09893.webp",
+            "caption": "In hypopituitarism, replace glucocorticoid before thyroid hormone.",
+            "source": "Lecture E11 (p. 36)"
           }
-        ]
+        ],
+        [],
+        []
       ],
       "final_topic": "pituitary",
       "final_focus": false
@@ -813,13 +801,7 @@
       ],
       "slide_image": "assets/display/slide-78bd4eb05e14daa78421.webp",
       "choice_images": [
-        [
-          {
-            "image": "assets/display/exp-tp-94343d5398d7.png",
-            "caption": "Dopamine agonist D2 Gi signaling suppressing prolactin",
-            "source": "3rd party (Boards & Beyond)"
-          }
-        ],
+        [],
         [],
         [],
         [
@@ -1614,7 +1596,7 @@
       "zoom_image": "assets/zoom/e24-5f134a4784a8794e.webp",
       "slide_image": "assets/display/slide-cbf50fdfaee79c8e.webp",
       "original_filename": "Addison Disease Tongue and Lip Pigmentation - Clinical Photo.png",
-      "stem": "Oral examination reveals the mucosal findings shown. Based on his clinical presentation, examination, and hormone profile, which diagnosis best accounts for his disorder?",
+      "stem": "Oral examination reveals the mucosal finding shown. Which diagnosis best explains this finding together with his symptoms?",
       "options": [
         "Primary adrenal insufficiency (Addison disease)",
         "Secondary adrenal insufficiency from pituitary adenoma",
@@ -1622,18 +1604,17 @@
         "ACTH-independent Cushing syndrome"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. The oral photo demonstrates patchy dark hyperpigmentation of the tongue and inner lip, reflecting markedly elevated POMC-derived ACTH and α-MSH. Step 2. Combined deficiency of aldosterone (hyponatremia, hyperkalemia), cortisol (hypoglycemia, loss of feedback driving extreme ACTH), and adrenal androgens (loss of axillary/pubic hair) establishes primary adrenal cortical destruction (Addison disease).",
+      "explanation": "The oral photo shows patchy dark pigmentation of the tongue and inner lip. Together with marked orthostatic hypotension and weight loss, that finding favors primary adrenal insufficiency. The subsequent workup shows low aldosterone, cortisol, and adrenal androgens with markedly elevated ACTH. Loss of cortisol feedback increases ACTH and other POMC-derived peptides, explaining the pigmentation.",
       "choice_rationales": [
         "Correct. Primary adrenal cortical destruction (Addison disease) lowers aldosterone, cortisol, and adrenal androgens together while removing negative feedback, producing extreme ACTH and POMC-driven mucosal hyperpigmentation.",
         "Incorrect. Secondary (pituitary) adrenal insufficiency has low ACTH (no hyperpigmentation) and typically spares aldosterone because zona glomerulosa is driven mainly by angiotensin II and K⁺.",
-        "Incorrect. Classic 21-hydroxylase deficiency causes elevated rather than low adrenal androgens and presents with adrenal hyperplasia rather than pan-cortical loss of androgens.",
+        "Classic 21-hydroxylase deficiency can cause salt wasting. In this case, the adult presentation and subsequent evidence of low adrenal androgens fit primary acquired adrenal insufficiency. Classic 21-hydroxylase deficiency raises adrenal androgen production.",
         "Incorrect. Cushing syndrome reflects cortisol excess (hyperglycemia, hypertension, hypokalemia), the opposite of Patient A's cortisol deficiency."
       ],
       "condition_name": "Addison Disease (Primary Adrenal Insufficiency)",
       "condition_overview": "Primary adrenal insufficiency (most commonly autoimmune or infectious destruction of the cortex) produces low aldosterone, cortisol, and adrenal androgens with markedly elevated ACTH and POMC-driven hyperpigmentation.",
       "visual_clues": [
-        "Patchy brown-black hyperpigmentation along the lateral tongue borders and inner labial mucosa",
-        "Paired with hyponatremia, hyperkalemia, hypoglycemia, and extremely high ACTH"
+        "Patchy brown-black hyperpigmentation along the lateral tongue borders and inner labial mucosa"
       ],
       "citations": [
         {
@@ -1650,8 +1631,8 @@
         }
       ],
       "case_id": "case-e24-patient-a-addison",
-      "scenario": "A 43-year-old man (Patient A) presents with a 15-lb weight loss, extreme fatigue, loss of axillary and pubic hair, and progressive darkening of his skin without sun exposure.\nExam — Supine BP 90/60 mmHg, dropping to 70/35 mmHg on standing.\nLabs — Na⁺ 126 mEq/L, K⁺ 5.7 mEq/L, fasting glucose 50 mg/dL, low aldosterone, low cortisol, low adrenal androgens, and extremely high ACTH.",
-      "lead_in": "Oral examination reveals the mucosal findings shown. Which diagnosis best explains his presentation?",
+      "scenario": "A 43-year-old man presents with a 15-lb weight loss, extreme fatigue, and dizziness on standing. His blood pressure is 90/60 mmHg supine and 70/35 mmHg on standing.",
+      "lead_in": "Oral examination reveals the mucosal finding shown. Which diagnosis best explains this finding together with his symptoms?",
       "choice_images": [
         [
           {
@@ -2052,15 +2033,15 @@
         "Case 2D (corrected Ca²⁺ ≈ 5.9 mg/dL with high PO₄³⁻ and markedly high PTH)"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Using the standard albumin correction formula, Corrected Ca²⁺ = measured Ca + 0.8 × (4.0 − albumin). Step 2. For Case 2C, 7.2 + 0.8 × (4.0 − 1.8) = 8.96 mg/dL (normal), corroborated by her completely normal serum phosphate (3.2) and normal PTH (32)—confirming pseudohypocalcemia from malnutrition/hypoalbuminemia.",
+      "explanation": "Using the lecture formula, corrected total calcium equals measured total calcium + 0.8 × (4.0 − albumin). For Case 2C, 7.2 + 0.8 × (4.0 − 1.8) gives 8.96 mg/dL. Normal phosphate and PTH support pseudohypocalcemia from low albumin. An ionized calcium measurement directly assesses the biologically active calcium when the distinction needs confirmation.",
       "choice_rationales": [
-        "Correct. Case 2C's albumin-corrected calcium is ~9.0 mg/dL (normal) with normal phosphate and PTH, confirming pseudohypocalcemia rather than true hypocalcemia.",
+        "Case 2C has a low total calcium of 7.2 mg/dL and low albumin of 1.8 g/dL. The lecture formula gives 8.96 mg/dL after correction. Normal phosphate and PTH support pseudohypocalcemia. The calculation estimates the corrected total and does not measure ionized calcium.",
         "Incorrect. Even after correcting Case 2B's albumin (6.0 + 0.8 × 1.5 = 7.2 mg/dL), she remains genuinely hypocalcemic with secondary hyperparathyroidism (PTH 77) and hypophosphatemia.",
         "Incorrect. Case 2A has normal albumin (4.0 g/dL) and severe true hypocalcemia (5.5 mg/dL) with undetectable PTH after thyroidectomy.",
         "Incorrect. Case 2D has true severe hypocalcemia (corrected ~5.9 mg/dL) with hyperphosphatemia and massive secondary hyperparathyroidism from end-stage kidney disease."
       ],
       "condition_name": "Pseudohypocalcemia from Hypoalbuminemia (Case 2C)",
-      "condition_overview": "Albumin-corrected Ca²⁺ = measured Ca + 0.8 × (4.0 − albumin). Normal corrected calcium with normal PO₄³⁻ and PTH distinguishes pseudohypocalcemia from true hypocalcemia.",
+      "condition_overview": "Low albumin can lower total calcium while ionized calcium remains normal. Albumin correction estimates the adjusted total calcium. A direct ionized calcium measurement can clarify the result.",
       "citations": [
         {
           "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Blank CS.docx",
@@ -2069,6 +2050,10 @@
         {
           "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
           "page": 5
+        },
+        {
+          "document": "E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+          "page": 14
         }
       ],
       "case_id": "case-e23-hypocalcemia-lab-differential",
@@ -2077,9 +2062,9 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/exp-731217bd0870.webp",
-            "caption": "Vitamin D Calcium Homeostasis",
-            "source": "Lecture E23"
+            "image": "assets/display/lec-92d9105a545ef053f9a5.webp",
+            "caption": "Separate lecture example showing how low albumin alters total calcium and how to estimate the corrected value.",
+            "source": "Lecture E23 (p. 14)"
           }
         ],
         [],
@@ -2884,13 +2869,7 @@
             "source": "Lecture E27"
           }
         ],
-        [
-          {
-            "image": "assets/display/exp-1b229846a2dd.webp",
-            "caption": "Spironolactone adverse effects",
-            "source": "3rd party (Boards & Beyond)"
-          }
-        ]
+        []
       ],
       "final_topic": "diabetes_adrenal",
       "final_focus": true
@@ -3141,13 +3120,7 @@
       "choice_images": [
         [],
         [],
-        [
-          {
-            "image": "assets/display/exp-fe118ceea9e4.webp",
-            "caption": "Hyperglycemic hyperosmolar syndrome pathway",
-            "source": "3rd party (Boards & Beyond)"
-          }
-        ],
+        [],
         []
       ],
       "final_topic": "diabetes_adrenal",
@@ -3329,127 +3302,7 @@
       "original_filename": "Lactotroph Macroadenoma Shrinkage with Cabergoline - Radiograph.png",
       "visual_target": "Three serial coronal post-gadolinium brain MRIs (Panels A, B, C) showing progressive shrinkage of a large sellar mass (yellow arrow).",
       "visual_clues": [
-        "P",
-        "a",
-        "n",
-        "e",
-        "l",
-        " ",
-        "A",
-        " ",
-        "s",
-        "h",
-        "o",
-        "w",
-        "s",
-        " ",
-        "a",
-        " ",
-        "m",
-        "a",
-        "s",
-        "s",
-        "i",
-        "v",
-        "e",
-        " ",
-        "s",
-        "e",
-        "l",
-        "l",
-        "a",
-        "r",
-        "/",
-        "s",
-        "u",
-        "p",
-        "r",
-        "a",
-        "s",
-        "e",
-        "l",
-        "l",
-        "a",
-        "r",
-        " ",
-        "t",
-        "u",
-        "m",
-        "o",
-        "r",
-        " ",
-        "(",
-        "a",
-        "r",
-        "r",
-        "o",
-        "w",
-        ")",
-        " ",
-        "t",
-        "h",
-        "a",
-        "t",
-        " ",
-        "s",
-        "h",
-        "r",
-        "i",
-        "n",
-        "k",
-        "s",
-        " ",
-        "m",
-        "a",
-        "r",
-        "k",
-        "e",
-        "d",
-        "l",
-        "y",
-        " ",
-        "i",
-        "n",
-        " ",
-        "P",
-        "a",
-        "n",
-        "e",
-        "l",
-        " ",
-        "B",
-        " ",
-        "a",
-        "n",
-        "d",
-        " ",
-        "n",
-        "e",
-        "a",
-        "r",
-        "l",
-        "y",
-        " ",
-        "r",
-        "e",
-        "s",
-        "o",
-        "l",
-        "v",
-        "e",
-        "s",
-        " ",
-        "b",
-        "y",
-        " ",
-        "P",
-        "a",
-        "n",
-        "e",
-        "l",
-        " ",
-        "C",
-        "."
+        "Panel A shows a massive sellar/suprasellar tumor (arrow) that shrinks markedly in Panel B and nearly resolves by Panel C."
       ],
       "choice_images": [
         [
@@ -3554,9 +3407,9 @@
       "correct_index": 3,
       "explanation": "Step 1. Because growth hormone excess began at age 11 before epiphyseal growth plate fusion, she developed pituitary gigantism (7 ft 3 in) alongside acromegalic facial/acral changes, mediated primarily by hepatic IGF-1. Step 2. Systemic complications of GH excess include acromegalic cardiomyopathy, obstructive sleep apnea (pharyngeal soft-tissue hypertrophy), and severe arthropathy, which the lecturer highlighted as one of the worst symptoms because it tends not to respond fully even after GH normalization.",
       "choice_rationales": [
-        "Incorrect. TSH excess causes secondary hyperthyroidism (tachycardia, weight loss, heat intolerance) rather than 7 ft 3 in linear overgrowth, frontal bossing, macroglossia, or obstructive sleep apnea.",
-        "Incorrect. Excess prolactin suppresses Kiss1/GnRH/LH/FSH to cause hypogonadotropic hypogonadism and accelerated osteoporosis (bone loss), not tall stature or osteoblastic bone sclerosis.",
-        "Incorrect. ACTH excess causes Cushing disease, which actually arrests linear growth in children through glucocorticoid inhibition of bone formation rather than producing pituitary gigantism.",
+        "Obstructive sleep apnea can occur in growth hormone excess. The hormone that mediates this patient’s linear overgrowth is IGF-1, so the pairing with TSH is incorrect.",
+        "Excess prolactin suppresses reproductive hormone signaling and can lead to bone loss. It does not explain the linear overgrowth or the degenerative joint disease in this case.",
+        "Excess ACTH raises cortisol, which impairs linear growth in children. This patient instead had excessive growth before her growth plates closed, with joint disease that can persist after treatment.",
         "Correct. Hepatic IGF-1 mediates GH-driven linear overgrowth before epiphyseal closure (gigantism) and soft-tissue/acral changes, while GH-excess degenerative arthropathy often persists even after biochemical cure."
       ],
       "citations": [
@@ -3575,9 +3428,9 @@
         [],
         [
           {
-            "image": "assets/display/lec-959fc8c41234b975b9a35c.webp",
-            "caption": "Acromegaly Clinical Features Body Diagram",
-            "source": "Lecture E5 (p. 45)"
+            "image": "assets/display/lec-cf0644f48e025fe67660.webp",
+            "caption": "Arthropathy is among the systemic effects of excess growth hormone. Excess before growth plate closure also causes tall stature.",
+            "source": "Lecture E34 (p. 32)"
           }
         ]
       ],
@@ -3770,28 +3623,16 @@
         }
       ],
       "choice_images": [
-        [
-          {
-            "image": "assets/display/slide-f715e7b057961a544a4d.webp",
-            "caption": "Renal Water Handling, AVP Deficiency & SIADH",
-            "source": "3rd party (EX.5)"
-          }
-        ],
+        [],
         [],
         [
           {
-            "image": "assets/display/exp-0430053a78ce.webp",
-            "caption": "Diabetic ketoacidosis pathophysiology",
-            "source": "3rd party (Boards & Beyond)"
+            "image": "assets/display/lec-601e5ac33d0f7236932b.webp",
+            "caption": "The admission lab panel shows both values. The anion gap is 27 mEq/L and the BUN-to-creatinine ratio is about 21.",
+            "source": "Lecture E35 (p. 3)"
           }
         ],
-        [
-          {
-            "image": "assets/display/exp-93638de0c988.webp",
-            "caption": "Case 3 CV Risk and Albuminuria",
-            "source": "Lecture E35"
-          }
-        ]
+        []
       ],
       "final_topic": "diabetes_adrenal",
       "final_focus": true
@@ -3860,11 +3701,6 @@
           }
         ],
         [
-          {
-            "image": "assets/display/exp-0430053a78ce.webp",
-            "caption": "Diabetic ketoacidosis pathophysiology",
-            "source": "3rd party (Boards & Beyond)"
-          },
           {
             "image": "assets/display/lec-0dc595fba0e3451f3677f2.webp",
             "caption": "Case 1 Why IV Regular Insulin",
@@ -3989,141 +3825,7 @@
       "original_filename": "Insulin Preparation Time-Action Curves - Diagram.png",
       "visual_target": "Time-action curves of insulin preparations plotting glucose infusion rate vs time (h) for Curve A (peak 1 h), Curve B (peak 3 h), Curve C (peak 4–6 h), and flat Basal Curves (D) lasting >24 h.",
       "visual_clues": [
-        "C",
-        "u",
-        "r",
-        "v",
-        "e",
-        " ",
-        "A",
-        " ",
-        "p",
-        "e",
-        "a",
-        "k",
-        "s",
-        " ",
-        "s",
-        "h",
-        "a",
-        "r",
-        "p",
-        "l",
-        "y",
-        " ",
-        "n",
-        "e",
-        "a",
-        "r",
-        " ",
-        "1",
-        " ",
-        "h",
-        " ",
-        "a",
-        "n",
-        "d",
-        " ",
-        "e",
-        "n",
-        "d",
-        "s",
-        " ",
-        "b",
-        "y",
-        " ",
-        "5",
-        " ",
-        "h",
-        ".",
-        " ",
-        "C",
-        "u",
-        "r",
-        "v",
-        "e",
-        " ",
-        "B",
-        " ",
-        "p",
-        "e",
-        "a",
-        "k",
-        "s",
-        " ",
-        "n",
-        "e",
-        "a",
-        "r",
-        " ",
-        "3",
-        " ",
-        "h",
-        ".",
-        " ",
-        "C",
-        "u",
-        "r",
-        "v",
-        "e",
-        " ",
-        "C",
-        " ",
-        "p",
-        "e",
-        "a",
-        "k",
-        "s",
-        " ",
-        "n",
-        "e",
-        "a",
-        "r",
-        " ",
-        "4",
-        "–",
-        "6",
-        " ",
-        "h",
-        ".",
-        " ",
-        "B",
-        "a",
-        "s",
-        "a",
-        "l",
-        " ",
-        "C",
-        "u",
-        "r",
-        "v",
-        "e",
-        "s",
-        " ",
-        "(",
-        "D",
-        ")",
-        " ",
-        "s",
-        "t",
-        "a",
-        "y",
-        " ",
-        "f",
-        "l",
-        "a",
-        "t",
-        " ",
-        "p",
-        "a",
-        "s",
-        "t",
-        " ",
-        "2",
-        "4",
-        " ",
-        "h",
-        "."
+        "Curve A peaks sharply near 1 h and ends by 5 h. Curve B peaks near 3 h. Curve C peaks near 4–6 h. Basal Curves (D) stay flat past 24 h."
       ],
       "final_topic": "diabetes_adrenal",
       "final_focus": false,

@@ -1452,9 +1452,9 @@
         ],
         [
           {
-            "image": "assets/display/slide-f715e7b057961a544a4d.webp",
-            "caption": "Renal Water Handling, AVP Deficiency & SIADH",
-            "source": "3rd party (EX.5)"
+            "image": "assets/display/lec-aa59df0016aa76af87ec.webp",
+            "caption": "AVP activates the collecting duct V₂ pathway and promotes aquaporin-mediated water reabsorption.",
+            "source": "Lecture E7 (p. 11)"
           }
         ],
         []
@@ -6852,13 +6852,7 @@
             "source": "Lecture E24"
           }
         ],
-        [
-          {
-            "image": "assets/display/exp-1b229846a2dd.webp",
-            "caption": "Spironolactone adverse effects",
-            "source": "3rd party (Boards & Beyond)"
-          }
-        ],
+        [],
         []
       ],
       "final_topic": "diabetes_adrenal",
@@ -7025,7 +7019,7 @@
         "Correct. Rapid monomer dissociation in lispro, aspart, and glulisine yields 5–15 min onset, 1-hr peak, and 3–5 hr duration for mealtime boluses and pumps.",
         "Incorrect. Microprecipitation creating a peakless >24-hour basal profile describes long-acting insulin glargine, not rapid-acting analogs.",
         "Protamine slows absorption in intermediate-acting NPH, NPL, and NPA preparations. Uncomplexed lispro, aspart, and glulisine dissociate rapidly to cover meals.",
-        "Detemir uses a fatty acid modification that prolongs its action through albumin binding. The question asks about rapid absorption for mealtime coverage, a different pharmacokinetic goal."
+        "The fatty acid modification is part of insulin detemir, which binds albumin reversibly and has a prolonged basal effect. This is distinct from the rapid absorption of mealtime insulin and does not eliminate the need for basal coverage in type 1 diabetes."
       ],
       "condition_name": "Rapid-Acting Insulin Analogs (Lispro, Aspart, Glulisine)",
       "condition_overview": "Insulin lispro, aspart, and glulisine dissociate rapidly into monomers (onset 5–15 min, peak 1 hr, duration 3–5 hr) for pre-meal boluses and s.c. insulin pumps.",
@@ -7047,13 +7041,25 @@
             "source": "Lecture E29"
           }
         ],
-        [],
-        [],
         [
           {
-            "image": "assets/display/exp-7b7319b62cca.webp",
-            "caption": "Type 1 Diabetes Progression Stages",
-            "source": "Lecture E31"
+            "image": "assets/display/lec-8500ce26f4c5e500c63f.webp",
+            "caption": "The long-acting analogs shown provide basal coverage. Detemir is listed alongside glargine and degludec.",
+            "source": "Lecture E29 (p. 11)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-6a37b762635b12a00ef3.webp",
+            "caption": "The intermediate-acting row shows how protamine extends the duration of insulin action.",
+            "source": "Lecture E29 (p. 11)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-c8193570bea49ab56aca.webp",
+            "caption": "The detemir row shows a prolonged basal profile with no distinct peak.",
+            "source": "Lecture E29 (p. 11)"
           }
         ]
       ],
@@ -7644,22 +7650,30 @@
         {
           "document": "E29 Medical Treatment of Diabetes RLS.pdf",
           "page": 32
+        },
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 20
+        },
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 13
         }
       ],
       "choice_images": [
         [
           {
-            "image": "assets/display/exp-93dd3454d859.webp",
-            "caption": "Somatostatin Peptides and Octreotide",
-            "source": "Lecture E6"
+            "image": "assets/display/lec-bf2f25dc5efa555626ba.webp",
+            "caption": "E6 explains how octreotide suppresses insulin release in sulfonylurea-associated hypoglycemia.",
+            "source": "Lecture E6 (p. 13)"
           }
         ],
         [],
         [
           {
-            "image": "assets/display/exp-f0a990c83e92.webp",
-            "caption": "Amylin effects",
-            "source": "3rd party (Boards & Beyond)"
+            "image": "assets/display/lec-6ad900324b83b2364ebe.webp",
+            "caption": "The pramlintide slide explains amylin’s effects on gastric emptying, glucagon, and satiety.",
+            "source": "Lecture E29 (p. 20)"
           }
         ],
         [
@@ -8976,13 +8990,7 @@
             "source": "Lecture E12 (p. 18)"
           }
         ],
-        [
-          {
-            "image": "assets/display/exp-02f4f982783d.webp",
-            "caption": "Wolff Chaikoff effect",
-            "source": "3rd party (Boards & Beyond)"
-          }
-        ],
+        [],
         []
       ],
       "final_topic": "thyroid",

@@ -232,9 +232,26 @@ def validate(manifest_path: Path, bank_path: Path) -> list[str]:
 
         is_table = question.get("visual_kind") == "table"
         is_text = question.get("visual_kind") == "text"
+        citations = question.get("citations")
+        if not isinstance(citations, list) or not citations:
+            errors.append(f"{label}: citations must be a non-empty list")
+        else:
+            for citation in citations:
+                document = citation.get("document") if isinstance(citation, dict) else citation
+                if not isinstance(document, str) or not document.strip():
+                    errors.append(f"{label}: each citation needs a non-empty source")
+                if isinstance(citation, dict) and citation.get("page") is not None:
+                    if type(citation["page"]) is not int or citation["page"] < 1:
+                        errors.append(f"{label}: citation page must be a positive integer")
+
+        clues = question.get("visual_clues")
+        if clues is not None:
+            if not isinstance(clues, list) or any(not isinstance(clue, str) or not clue.strip() for clue in clues):
+                errors.append(f"{label}: visual_clues must be a list of non-empty strings")
+            elif len(clues) > 2 and all(len(clue) == 1 for clue in clues):
+                errors.append(f"{label}: visual_clues contains individual characters instead of phrases")
+
         if is_text:
-            if not question.get("citations"):
-                errors.append(f"{label}: text question has no citations")
             if any(question.get(f) for f in ("source_id", "asset_id", "variant_id", "image", "zoom_image", "original_image")):
                 errors.append(f"{label}: text question has image lineage")
         elif is_table:
@@ -253,8 +270,6 @@ def validate(manifest_path: Path, bank_path: Path) -> list[str]:
                     v.get("variant_id") for v in variants if isinstance(v, dict)
                 }:
                     errors.append(f"{label}: variant_id {question.get('variant_id')!r} not found in source {source_id}")
-            if not question.get("citations"):
-                errors.append(f"{label}: image question has no citations")
             for field in IMAGE_FIELDS:
                 if question.get(field) is not None or app_root is not None:
                     check_image_file(app_root, label, field, question.get(field), errors)
