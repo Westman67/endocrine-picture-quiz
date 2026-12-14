@@ -10628,6 +10628,49 @@
           }
         ]
       ]
+    },
+    {
+      "question_id": "q-e19-resorption-pits-antiresorptive-coupling",
+      "collection": "E19",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Bone Remodeling & Antiresorptive Coupling",
+      "tested_concept": "Osteoclast resorption pits provide the remodeled bone surface that recruits osteoblasts to form new osteoid and mineral, so antiresorptive drugs also limit new bone formation",
+      "stem": "A 70-year-old woman with postmenopausal osteoporosis is started on oral alendronate. Although the drug suppresses osteoclast-mediated bone loss, new bone formation also declines over time. Which remodeling mechanism best explains why antiresorptive therapy limits new bone formation?",
+      "options": [
+        "Bisphosphonates directly block osteoblast RANKL synthesis and halt mineralization",
+        "Osteoclasts dig resorption pits that recruit osteoblasts to lay down new matrix",
+        "Osteoclasts secrete osteoid matrix before osteoblasts mineralize the remodeled bone",
+        "Antiresorptives increase osteocyte sclerostin release to suppress osteoblast survival"
+      ],
+      "correct_index": 1,
+      "explanation": "Normal bone remodeling is tightly coupled: osteoclasts carve acidic resorption pits beneath their ruffled border, and those resorption pits provide the exposed surface that recruits osteoblasts to deposit new osteoid and mineral. Because antiresorptive agents inhibit osteoclast activity and prevent pit formation, they secondarily blunt coupled new bone formation.",
+      "choice_rationales": [
+        "Incorrect. Bisphosphonates primarily induce osteoclast apoptosis and inhibit bone resorption rather than directly blocking osteoblast RANKL synthesis.",
+        "Correct. Resorption pits created by osteoclasts are required to recruit osteoblasts to remodeling sites, explaining why inhibiting resorption with bisphosphonates also reduces new bone formation.",
+        "Incorrect. Osteoclasts only resorb bone; osteoblasts both synthesize the organic osteoid matrix and mediate its subsequent mineralization.",
+        "Incorrect. Osteocytes release sclerostin in response to mechanical unloading to inhibit osteoblast proliferation, which is not the mechanism by which antiresorptives reduce bone formation."
+      ],
+      "condition_name": "Osteoblast-Osteoclast Coupling and Resorption Pits",
+      "condition_overview": "In adult bone remodeling, osteoclast resorption precedes and signals osteoblast bone formation; suppressing osteoclast pit formation with antiresorptives therefore reduces overall bone turnover.",
+      "citations": [
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "E36 Quiz 2.pdf",
+          "page": 17
+        }
+      ],
+      "final_topic": "calcium_bone",
+      "final_focus": true,
+      "source_group_id": "g-3c28a5df7108b3a00e9e"
     }
   ],
   "cases": [],

@@ -14761,6 +14761,84 @@
           }
         ]
       ]
+    },
+    {
+      "question_id": "q-e25-neuroblastic-spectrum-opsoclonus-myoclonus",
+      "collection": "E25",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "morphology",
+      "question_type": "Pediatric Neuroblastic Adrenal Tumors",
+      "tested_concept": "Neuroblastic tumors form a Schwannian stroma maturation spectrum (neuroblastoma stroma-poor, ganglioneuroblastoma stroma-rich, ganglioneuroma stroma-dominant), and opsoclonus-myoclonus-ataxia syndrome is an immune-mediated paraneoplastic manifestation rather than CNS metastasis",
+      "stem": "A 2-year-old child presents with a protuberant abdomen, a large adrenal mass, and sudden chaotic eye movements with myoclonus and ataxia ('dancing eyes-dancing feet'). Brain MRI shows no intracranial lesions. Which tumor histology and mechanism best explain this presentation?",
+      "options": [
+        "Schwannian stroma-poor neuroblastoma causing an immune-mediated paraneoplastic syndrome",
+        "Schwannian stroma-dominant ganglioneuroma causing direct brainstem leptomeningeal invasion",
+        "Schwannian stroma-rich ganglioneuroblastoma causing catecholamine-induced cerebellar vasospasm",
+        "Adrenocortical carcinoma causing cervical sympathetic chain compression and Horner syndrome"
+      ],
+      "correct_index": 0,
+      "explanation": "Pediatric neuroblastic tumors span a maturation spectrum defined by Schwannian stroma: neuroblastoma (stroma-poor, malignant), ganglioneuroblastoma (stroma-rich), and ganglioneuroma (stroma-dominant, benign). Opsoclonus-myoclonus-ataxia syndrome ('dancing eyes-dancing feet') is a classic immune-mediated paraneoplastic manifestation of neuroblastoma rather than direct nervous system metastasis.",
+      "choice_rationales": [
+        "Correct. Neuroblastoma is a Schwannian stroma-poor malignant neuroblastic tumor, and opsoclonus-myoclonus-ataxia syndrome is an immune-mediated paraneoplastic complication rather than CNS spread.",
+        "Incorrect. Ganglioneuroma is the benign, Schwannian stroma-dominant end of the neuroblastic spectrum and does not cause leptomeningeal invasion.",
+        "Incorrect. While ganglioneuroblastoma is Schwannian stroma-rich, opsoclonus-myoclonus-ataxia is immune-mediated rather than caused by catecholamine-induced vasospasm (catecholamines instead cause watery diarrhea syndrome).",
+        "Incorrect. Horner syndrome (miosis, ptosis, enophthalmos, anhidrosis) arises from cervical or thoracic neuroblastic tumors disrupting sympathetic pathways, not from adrenocortical carcinoma."
+      ],
+      "condition_name": "Neuroblastic Tumor Spectrum and Opsoclonus-Myoclonus-Ataxia",
+      "condition_overview": "Neuroblastic tumors mature from stroma-poor neuroblastoma to stroma-rich ganglioneuroblastoma to benign stroma-dominant ganglioneuroma; clinical signs reflect site (Horner syndrome, cord compression) or paraneoplastic immunity (opsoclonus-myoclonus-ataxia).",
+      "citations": [
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 61
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-fa030d2ecb6a6a3471e8"
+    },
+    {
+      "question_id": "q-e25-hereditary-acc-beckwith-wiedemann-lynch",
+      "collection": "E25",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Hereditary Adrenocortical Carcinoma Syndromes",
+      "tested_concept": "Beckwith-Wiedemann syndrome (11p15.5 IGF2/H19/CDKN1C) predisposes to pediatric adrenocortical carcinoma, neuroblastoma, macroglossia, hemihypertrophy, and Wilms tumor, whereas Lynch syndrome (mismatch repair genes MLH1/MSH2/MSH6/PMS2) predisposes adults to adrenocortical carcinoma alongside colorectal and endometrial cancers",
+      "stem": "Patient A is a 3-year-old with adrenocortical carcinoma, macroglossia, hemihypertrophy, and prior Wilms tumor. Patient B is a 44-year-old with adrenocortical carcinoma and a family history of early-onset colorectal and endometrial cancers. Which pair of hereditary syndromes and genetic defects best matches Patients A and B?",
+      "options": [
+        "Li-Fraumeni syndrome (17p13.1 TP53) and MEN2A (10q11.2 RET proto-oncogene)",
+        "MEN1 (11q13 menin) and von Hippel-Lindau disease (3p25 VHL tumor suppressor)",
+        "Neurofibromatosis type 1 (17q11.2 NF1) and Carney complex (17q24 PRKAR1A)",
+        "Beckwith-Wiedemann (11p15.5 IGF2/CDKN1C) and Lynch (mismatch repair genes)"
+      ],
+      "correct_index": 3,
+      "explanation": "Adrenocortical carcinoma is linked to several hereditary cancer syndromes. Beckwith-Wiedemann syndrome (11p15.5 alterations involving IGF2/H19 and CDKN1C) causes overgrowth features (macroglossia, hemihypertrophy, exomphalos) plus Wilms tumor, hepatoblastoma, cortical carcinoma/adenoma, and neuroblastic tumors. Lynch syndrome (germline mismatch repair mutations in MLH1, MSH2, MSH6, or PMS2) predisposes to adrenocortical carcinoma along with colorectal, endometrial, and ovarian cancers.",
+      "choice_rationales": [
+        "Incorrect. Although Li-Fraumeni syndrome (TP53) predisposes to adrenocortical carcinoma, it does not cause macroglossia/hemihypertrophy, and MEN2A (RET) causes pheochromocytoma rather than adrenocortical carcinoma.",
+        "Incorrect. MEN1 can produce cortical adenomas or carcinomas alongside parathyroid/pituitary/pancreatic tumors, and VHL causes pheochromocytoma and hemangioblastomas rather than colorectal/endometrial cancer.",
+        "Incorrect. NF1 predisposes to pheochromocytoma (1-3% of patients) and Carney complex causes primary pigmented nodular adrenocortical disease rather than this classic pediatric/adult carcinoma pair.",
+        "Correct. Beckwith-Wiedemann syndrome (11p15.5) explains the pediatric overgrowth, Wilms tumor, and adrenocortical carcinoma, while Lynch syndrome (mismatch repair deficiency) explains adult adrenocortical carcinoma with colorectal and endometrial cancers."
+      ],
+      "condition_name": "Hereditary Adrenocortical Carcinoma Syndromes (Beckwith-Wiedemann and Lynch)",
+      "condition_overview": "Inherited predisposition to adrenocortical carcinoma includes Beckwith-Wiedemann syndrome (11p15.5), Li-Fraumeni syndrome (TP53), Lynch syndrome (mismatch repair genes), and MEN1.",
+      "citations": [
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 65
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-30b6be47b744caa96667"
     }
   ],
   "cases": [],

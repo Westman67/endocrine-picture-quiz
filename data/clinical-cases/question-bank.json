@@ -1092,6 +1092,52 @@
       "final_focus": false
     },
     {
+      "question_id": "q-e11-c4-radiation-induced-hypopituitarism",
+      "source_group_id": "g-38ff9e60b8d262e876c8",
+      "collection": "E11",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Clinical Management",
+      "tested_concept": "Pituitary irradiation is a recognized pituitary-level cause of delayed, progressive hypopituitarism requiring long-term anterior pituitary hormone monitoring",
+      "stem": "Because residual tumor remains in the cavernous sinus after transsphenoidal surgery, the patient receives adjuvant pituitary radiation therapy. Which delayed endocrine complication requires periodic anterior pituitary hormone monitoring over the next several years?",
+      "options": [
+        "Autonomous secondary hyperparathyroidism from scatter radiation to the neck",
+        "Progressive radiation-induced hypopituitarism affecting multiple anterior pituitary axes",
+        "Primary adrenal insufficiency from direct radiation-induced adrenal cortical necrosis",
+        "Permanent syndrome of inappropriate antidiuretic hormone secretion from neurohypophyseal hypertrophy"
+      ],
+      "correct_index": 1,
+      "explanation": "Pituitary irradiation is an established pituitary-level cause of hypopituitarism. Unlike surgical injury, radiation-induced hypopituitarism often develops gradually over months to years after treatment, so patients need long-term surveillance of anterior pituitary axes (thyroid, adrenal, gonadal, and GH) and timely hormone replacement.",
+      "choice_rationales": [
+        "Incorrect. Focused sellar irradiation does not cause autonomous secondary hyperparathyroidism, which is driven by hypocalcemia or chronic kidney disease.",
+        "Correct. Pituitary irradiation damages normal anterior pituitary tissue over time, making progressive radiation-induced hypopituitarism a key long-term complication requiring periodic axis monitoring.",
+        "Incorrect. Adrenal insufficiency after sellar radiation is central (low ACTH from pituitary damage), not primary adrenal cortical necrosis.",
+        "Incorrect. Sellar radiation causes progressive anterior pituitary hormone deficiency rather than permanent SIADH from neurohypophyseal hypertrophy."
+      ],
+      "condition_name": "Radiation-Induced Hypopituitarism",
+      "condition_overview": "Pituitary irradiation—used as adjuvant therapy for residual macroadenomas such as acromegaly—is a classic pituitary-level cause of delayed anterior hypopituitarism.",
+      "citations": [
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 35
+        }
+      ],
+      "case_id": "case-e11-4",
+      "scenario": "A 58-year-old man with hypertension and obstructive sleep apnea presents with new-onset diabetes mellitus, headaches, increased sweating, arthralgias, finger paresthesias, and an increased ring and shoe size over 5 years.\nExam — Frontal bossing, prognathism, macroglossia, coarse facial features, and spade-like hands.",
+      "lead_in": "Because residual tumor remains in the cavernous sinus after transsphenoidal surgery, the patient receives adjuvant pituitary radiation therapy. Which delayed endocrine complication requires periodic anterior pituitary hormone monitoring over the next several years?",
+      "final_topic": "pituitary",
+      "final_focus": false
+    },
+    {
       "question_id": "q-e15-c5-graves-tsh-r-ab",
       "source_group_id": "g-03f4b1aaef73203a489a",
       "collection": "E15",
@@ -5955,7 +6001,8 @@
       "question_ids": [
         "q-e11-c4-acromegaly-facies",
         "q-e11-c4-igf1-ogtt-workup",
-        "q-e11-c4-acromegaly-treatment"
+        "q-e11-c4-acromegaly-treatment",
+        "q-e11-c4-radiation-induced-hypopituitarism"
       ]
     },
     {

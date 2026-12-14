@@ -27274,6 +27274,88 @@
       "final_topic": "energy_obesity",
       "final_focus": true,
       "source_group_id": "g-7c14cbed1db7629b4489"
+    },
+    {
+      "question_id": "q-e9-hyperglycemia-pseudohyponatremia-osmolality",
+      "collection": "E9",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "DKA Electrolyte Interpretation",
+      "tested_concept": "Severe hyperglycemia acts as an osmotic agent that pulls water out of cells and lowers measured serum sodium (hyperglycemia-associated pseudohyponatremia), which resolves as glucose is lowered rather than requiring hypertonic saline",
+      "stem": "A 12-year-old boy with newly diagnosed type 1 diabetes presents in diabetic ketoacidosis with a serum glucose of 450 mg/dL, measured serum sodium of 132 mEq/L, and elevated serum osmolality. How should his low measured serum sodium be interpreted and managed?",
+      "options": [
+        "True hypotonic hyponatremia from renal sodium wasting requires hypertonic saline",
+        "Acidosis drove sodium into cells, so sodium bicarbonate infusion is required first",
+        "Osmotic water shift out of cells diluted sodium, which normalizes as glucose falls",
+        "Inappropriate AVP release caused water retention, so free water restriction is needed"
+      ],
+      "correct_index": 2,
+      "explanation": "Glucose is an effective osmole in insulin deficiency; marked hyperglycemia draws water out of cells into the extracellular compartment, diluting measured serum sodium (referred to in endocrine lectures as hyperglycemia-associated pseudohyponatremia). Correcting sodium for glucose shows normal effective sodium, so measured sodium rises toward normal as IV fluids and insulin lower blood glucose.",
+      "choice_rationales": [
+        "Incorrect. Serum osmolality is elevated rather than low, so this is not true hypotonic hyponatremia and hypertonic saline would dangerously worsen hyperosmolality.",
+        "Incorrect. Acidosis and insulin deficiency shift potassium—not sodium—out of cells, and routine bicarbonate is not used to correct hyperglycemia-related hyponatremia.",
+        "Correct. High extracellular glucose pulls water out of cells and lowers measured serum sodium despite high osmolality; treating the hyperglycemia with fluids and insulin corrects the sodium without hypertonic saline.",
+        "Incorrect. Patients in DKA are profoundly volume depleted from osmotic diuresis and require aggressive IV fluid resuscitation rather than water restriction."
+      ],
+      "condition_name": "Hyperglycemia-Associated Pseudohyponatremia",
+      "condition_overview": "In DKA or HHS, elevated extracellular glucose pulls intracellular water into plasma and lowers measured serum sodium; sodium must be corrected for glucose (just as calcium is corrected for albumin and sodium for severe hypertriglyceridemia).",
+      "citations": [
+        {
+          "document": "E9 Physiologist and Clinician Mini-Case Study Review RLS.pdf",
+          "page": 6
+        },
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 4
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-f8db5c3c0846cc37c051"
+    },
+    {
+      "question_id": "q-e16-hiv-infiltrative-hypoparathyroidism",
+      "collection": "E16",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Hypoparathyroidism Etiology",
+      "tested_concept": "Non-surgical causes of hypoparathyroidism (low PTH with hypocalcemia and hyperphosphatemia) include HIV infection, parathyroid gland infiltration (iron, copper, granulomas, metastases), radiation, genetic defects, and autoimmune destruction",
+      "stem": "A 42-year-old man with poorly controlled HIV infection and no history of neck surgery or radiation develops perioral paresthesias. Labs show corrected calcium 7.8 mg/dL, serum phosphate 5.4 mg/dL, normal magnesium, and low intact PTH. Which etiology best explains this laboratory pattern?",
+      "options": [
+        "Hungry bone syndrome causing rapid skeletal mineral uptake with high PTH",
+        "Vitamin D deficiency causing impaired gut calcium absorption with high PTH",
+        "HIV-associated hypoparathyroidism impairing parathyroid hormone secretion",
+        "Acute pancreatitis causing calcium saponification with compensatory high PTH"
+      ],
+      "correct_index": 2,
+      "explanation": "Hypocalcemia paired with hyperphosphatemia and a low intact PTH confirms hypoparathyroidism. Although neck surgery is the most common cause overall, non-surgical causes taught in E16 include HIV infection (which lowers PTH secretion), autoimmune destruction (such as APS-1), genetic disorders, radiation, and parathyroid infiltration (iron overload, Wilson disease, granulomatous disease, or metastases).",
+      "choice_rationales": [
+        "Incorrect. Hungry bone syndrome follows abrupt correction of severe hyperparathyroidism or rickets and involves rapid skeletal mineral uptake rather than primary PTH deficiency.",
+        "Incorrect. Vitamin D deficiency lowers serum calcium and phosphate while triggering secondary hyperparathyroidism (elevated PTH), not low PTH with hyperphosphatemia.",
+        "Correct. HIV infection can directly impair PTH secretion, producing non-surgical hypoparathyroidism with low calcium, high phosphate, and low PTH.",
+        "Incorrect. Acute pancreatitis causes hypocalcemia via fatty-acid saponification, which normally stimulates a compensatory rise in intact PTH."
+      ],
+      "condition_name": "Non-Surgical Hypoparathyroidism (HIV and Infiltrative Causes)",
+      "condition_overview": "In addition to iatrogenic neck surgery, hypoparathyroidism can result from HIV infection, autoimmune destruction (APS-1), radiation, genetic defects, or parathyroid infiltration (iron, copper, granulomas, metastases).",
+      "citations": [
+        {
+          "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+          "page": 16
+        }
+      ],
+      "final_topic": "calcium_bone",
+      "final_focus": false,
+      "source_group_id": "g-046297436005d4f38c4b"
     }
   ],
   "cases": [],
