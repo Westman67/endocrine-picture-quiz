@@ -294,6 +294,153 @@
           "transform": "cropped+masked"
         }
       ]
+    },
+    {
+      "asset_id": "a-7a644d974facd0ce9c20fb19d26cd23212a08b2c3554a76b7f22c8e25ded3bbe",
+      "source_id": "s-7a644d974facd0ce9c20",
+      "source_group_id": "g-fb19d26cd23212a08b2c",
+      "lecture_id": "E30",
+      "relative_path": "E30/e30-adrenal-adenoma-ct.png",
+      "sha256": "7a644d974facd0ce9c20fb19d26cd23212a08b2c3554a76b7f22c8e25ded3bbe",
+      "dimensions": [
+        988,
+        764
+      ],
+      "status": "USABLE",
+      "review_reason": "Lecture images extracted from the slide without captions and inspected.",
+      "tested_concept": "CT of a well-defined adrenal mass marked by an arrow",
+      "original_asset": "assets/originals/7a644d974facd0ce.png",
+      "display_asset": "assets/display/e30-adrenal-adenoma-ct-7a644d974facd0ce.webp",
+      "source_origin": "lecture",
+      "source_collection": "E30 Adrenal Disorders",
+      "source_citation": {
+        "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+        "page": 33
+      },
+      "source_document_sha256": "75f4b4cf1741230bc8fb6c18b75101d5dd77e93815a1425cad0aa1629a08b9bd",
+      "current_document_sha256": "75f4b4cf1741230bc8fb6c18b75101d5dd77e93815a1425cad0aa1629a08b9bd",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "E30 Adrenal Disorders Blank Case Studies RLS.pdf slide 33.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-3554a76b7f22c8e25ded",
+          "asset": "assets/display/e30-adrenal-adenoma-ct-7a644d974facd0ce.webp",
+          "zoom_asset": "assets/zoom/e30-adrenal-adenoma-ct-7a644d974facd0ce.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              988,
+              764
+            ],
+            "output_dimensions": [
+              988,
+              764
+            ],
+            "reason": "Slide images without their captions."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-df34def61de82efd886fbb96353dcf165930cff1d243a0feb8d260d94da028c4",
+      "source_id": "s-df34def61de82efd886f",
+      "source_group_id": "g-bb96353dcf165930cff1",
+      "lecture_id": "E30",
+      "relative_path": "E30/e30-hyperpigmentation.png",
+      "sha256": "df34def61de82efd886fbb96353dcf165930cff1d243a0feb8d260d94da028c4",
+      "dimensions": [
+        1698,
+        472
+      ],
+      "status": "USABLE",
+      "review_reason": "Lecture images extracted from the slide without captions and inspected.",
+      "tested_concept": "Skin and mucosal hyperpigmentation of the face, hands and lip",
+      "original_asset": "assets/originals/df34def61de82efd.png",
+      "display_asset": "assets/display/e30-hyperpigmentation-df34def61de82efd.webp",
+      "source_origin": "lecture",
+      "source_collection": "E30 Adrenal Disorders",
+      "source_citation": {
+        "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+        "page": 20
+      },
+      "source_document_sha256": "75f4b4cf1741230bc8fb6c18b75101d5dd77e93815a1425cad0aa1629a08b9bd",
+      "current_document_sha256": "75f4b4cf1741230bc8fb6c18b75101d5dd77e93815a1425cad0aa1629a08b9bd",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "E30 Adrenal Disorders Blank Case Studies RLS.pdf slide 20.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-d243a0feb8d260d94da0",
+          "asset": "assets/display/e30-hyperpigmentation-df34def61de82efd.webp",
+          "zoom_asset": "assets/zoom/e30-hyperpigmentation-df34def61de82efd.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1698,
+              472
+            ],
+            "output_dimensions": [
+              1698,
+              472
+            ],
+            "reason": "Slide images without their captions."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-63bcae91bf1999983ecfa23dbbaa272a57f40bf38224a309791a74e287f72516",
+      "source_id": "s-63bcae91bf1999983ecf",
+      "source_group_id": "g-a23dbbaa272a57f40bf3",
+      "lecture_id": "E30",
+      "relative_path": "E30/e30-striae-plethora.png",
+      "sha256": "63bcae91bf1999983ecfa23dbbaa272a57f40bf38224a309791a74e287f72516",
+      "dimensions": [
+        855,
+        472
+      ],
+      "status": "USABLE",
+      "review_reason": "Lecture images extracted from the slide without captions and inspected.",
+      "tested_concept": "Wide purple striae and facial plethora",
+      "original_asset": "assets/originals/63bcae91bf199998.png",
+      "display_asset": "assets/display/e30-striae-plethora-63bcae91bf199998.webp",
+      "source_origin": "lecture",
+      "source_collection": "E30 Adrenal Disorders",
+      "source_citation": {
+        "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+        "page": 9
+      },
+      "source_document_sha256": "75f4b4cf1741230bc8fb6c18b75101d5dd77e93815a1425cad0aa1629a08b9bd",
+      "current_document_sha256": "75f4b4cf1741230bc8fb6c18b75101d5dd77e93815a1425cad0aa1629a08b9bd",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "E30 Adrenal Disorders Blank Case Studies RLS.pdf slide 9.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-8224a309791a74e287f7",
+          "asset": "assets/display/e30-striae-plethora-63bcae91bf199998.webp",
+          "zoom_asset": "assets/zoom/e30-striae-plethora-63bcae91bf199998.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              855,
+              472
+            ],
+            "output_dimensions": [
+              855,
+              472
+            ],
+            "reason": "Slide images without their captions."
+          }
+        }
+      ]
     }
   ]
 }
