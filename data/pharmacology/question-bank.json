@@ -10671,6 +10671,252 @@
       "final_topic": "calcium_bone",
       "final_focus": true,
       "source_group_id": "g-3c28a5df7108b3a00e9e"
+    },
+    {
+      "question_id": "q-e29-final-goal-first-t2d-selection-obesity-ascvd",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Goal-First Type 2 Diabetes Selection",
+      "tested_concept": "Goal-first type 2 diabetes therapy prioritizes GLP-1 receptor agonists (such as semaglutide) for patients with atherosclerotic cardiovascular disease and obesity to achieve CV risk reduction and substantial weight loss without hypoglycemia",
+      "stem": "A 58-year-old man with type 2 diabetes (HbA1c 8.1%), prior myocardial infarction, and class II obesity (BMI 36 kg/m²) wants to start a single antihyperglycemic medication that reduces major cardiovascular events and produces substantial weight loss without causing hypoglycemia. Which agent best matches these clinical goals?",
+      "options": [
+        "Glipizide, a second-generation sulfonylurea that stimulates beta-cell insulin release",
+        "Semaglutide, a weekly GLP-1 receptor agonist with proven cardiovascular and weight benefits",
+        "Sitagliptin, an oral DPP-4 inhibitor that prolongs endogenous incretin half-life safely",
+        "Pioglitazone, a nuclear PPAR-gamma agonist that improves peripheral adipose insulin sensitivity"
+      ],
+      "correct_index": 1,
+      "explanation": "Modern type 2 diabetes therapy is goal-first—matching the drug to cardiovascular, kidney, and weight priorities rather than defaulting to one agent for every patient. Semaglutide (a weekly GLP-1 receptor agonist) delivers glucose-dependent insulin secretion (minimal hypoglycemia risk), major cardiovascular event reduction in established ASCVD, and substantial weight loss.",
+      "choice_rationales": [
+        "Incorrect. Sulfonylureas such as glipizide cause weight gain and hypoglycemia and do not provide proven cardiovascular event reduction.",
+        "Correct. Semaglutide combines proven cardiovascular protection in ASCVD with substantial weight loss and glucose-dependent glycemic control.",
+        "Incorrect. DPP-4 inhibitors like sitagliptin are weight neutral with modest HbA1c lowering and do not reduce major cardiovascular events.",
+        "Incorrect. Thiazolidinediones like pioglitazone promote weight gain and fluid retention and are contraindicated in heart failure."
+      ],
+      "condition_name": "Goal-First Type 2 Diabetes Pharmacotherapy",
+      "condition_overview": "Selecting T2D medications by comorbidity prioritizes GLP-1 receptor agonists for ASCVD and weight loss and SGLT2 inhibitors for heart failure and chronic kidney disease.",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 32
+        },
+        {
+          "document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+          "page": 87
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-3b7b829e4093b7978bc0"
+    },
+    {
+      "question_id": "q-e29-final-acarbose-hypoglycemia-rescue-dextrose",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Alpha-Glucosidase Inhibitor Clinical Trap",
+      "tested_concept": "Because acarbose inhibits intestinal brush-border alpha-glucosidase breakdown of disaccharides and starches, acute hypoglycemia in a patient taking acarbose with a secretagogue must be treated with oral glucose (dextrose) rather than sucrose (table sugar)",
+      "stem": "A 63-year-old woman with type 2 diabetes taking acarbose with meals and daily glipizide develops diaphoresis, tremor, and a fingerstick glucose of 52 mg/dL. She is awake and able to swallow safely. Which oral rescue carbohydrate is specifically required, and why?",
+      "options": [
+        "Table sugar (sucrose), because acarbose only blocks complex starch digestion in the colon",
+        "Complex starch crackers, because slow absorption prevents rebound postprandial hyperglycemia",
+        "Pure glucose (dextrose) tablets, because acarbose blocks brush-border breakdown of sucrose",
+        "High-fructose milk, because acarbose selectively inhibits glucose transporters in the ileum"
+      ],
+      "correct_index": 2,
+      "explanation": "Acarbose inhibits intestinal brush-border alpha-glucosidases that cleave oligosaccharides and disaccharides (including sucrose/table sugar) into absorbable monosaccharides. While acarbose alone does not cause hypoglycemia, patients taking it alongside a sulfonylurea or insulin must treat acute hypoglycemia with pure glucose (dextrose) rather than sucrose, which cannot be rapidly hydrolyzed and absorbed.",
+      "choice_rationales": [
+        "Incorrect. Sucrose is a disaccharide that requires brush-border alpha-glucosidase cleavage into glucose and fructose, so acarbose delays its absorption.",
+        "Incorrect. Complex starches require enzymatic digestion by amylase and brush-border alpha-glucosidases, making them ineffective for urgent hypoglycemia rescue during acarbose therapy.",
+        "Correct. Monosaccharide glucose (dextrose) does not require alpha-glucosidase cleavage and is absorbed directly across the intestinal mucosa despite acarbose.",
+        "Incorrect. Acarbose inhibits brush-border carbohydrate-digesting enzymes rather than monosaccharide transporters, and lactose/milk digestion is slower than direct dextrose."
+      ],
+      "condition_name": "Alpha-Glucosidase Inhibitor Hypoglycemia Rescue",
+      "condition_overview": "Acarbose and miglitol delay carbohydrate absorption by blocking brush-border alpha-glucosidases; hypoglycemia from co-prescribed insulin or sulfonylureas requires oral dextrose (glucose), not sucrose.",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 40
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-cc2bbb689c3c098083b7"
+    },
+    {
+      "question_id": "q-e29-final-dpp4-linagliptin-ckd-incretin-pairing",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "DPP-4 Inhibitor Renal Dosing & Incretin Rules",
+      "tested_concept": "Most DPP-4 inhibitors (sitagliptin, saxagliptin, alogliptin) are renally eliminated and require dose reduction in CKD, whereas linagliptin is the exception given at normal doses in renal impairment; DPP-4 inhibitors are weight neutral",
+      "stem": "A 71-year-old woman with type 2 diabetes and stage 4 chronic kidney disease (eGFR 24 mL/min/1.73 m²) prefers an oral, weight-neutral incretin-based medication that carries minimal hypoglycemia risk and requires no renal dose adjustment. Which DPP-4 inhibitor fits this requirement?",
+      "options": [
+        "Linagliptin, which is eliminated non-renally and given at normal doses in CKD",
+        "Sitagliptin, which is cleared exclusively by hepatic CYP3A4 metabolism in CKD",
+        "Saxagliptin, which avoids renal clearance by binding tightly to serum albumin",
+        "Exenatide, which is an oral DPP-4 inhibitor requiring no adjustment at low eGFR"
+      ],
+      "correct_index": 0,
+      "explanation": "DPP-4 inhibitors (-gliptin) are orally active, weight-neutral agents that prolong endogenous GLP-1 and GIP with low hypoglycemia risk. As a class rule, most DPP-4 inhibitors (such as sitagliptin, saxagliptin, and alogliptin) undergo renal elimination and require dose reduction in renal insufficiency, whereas linagliptin is the key exception administered at its normal dose across CKD stages.",
+      "choice_rationales": [
+        "Correct. Linagliptin is the exception among DPP-4 inhibitors and does not require dose reduction in chronic kidney disease.",
+        "Incorrect. Sitagliptin is primarily eliminated renally and requires dose reduction in moderate-to-severe renal impairment.",
+        "Incorrect. Saxagliptin also undergoes significant renal elimination and requires dose reduction in renal insufficiency.",
+        "Incorrect. Exenatide is a subcutaneous GLP-1 peptide analog—not an oral DPP-4 inhibitor—and is avoided in severe renal impairment."
+      ],
+      "condition_name": "DPP-4 Inhibitor Renal Clearance Exception (Linagliptin)",
+      "condition_overview": "DPP-4 inhibitors (-gliptins) are weight-neutral oral incretin enhancers; unlike renally cleared class members, linagliptin is dosed normally in chronic kidney disease.",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 26
+        },
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 30
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-d65087cf1a37141f7f48"
+    },
+    {
+      "question_id": "q-e27-final-ketoconazole-vs-metyrapone-hirsutism",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Hypercortisolism Medical Therapy Selection",
+      "tested_concept": "In Cushing syndrome with female hirsutism, ketoconazole (CYP17/C17,20-lyase inhibition) lowers both cortisol and adrenal androgens (monitoring LFTs), whereas metyrapone (11beta-hydroxylase inhibition) shunts precursors into androgens and 11-deoxycorticosterone, worsening hirsutism and hypertension",
+      "stem": "A 34-year-old woman with Cushing disease and prominent facial hirsutism needs bridging medical therapy while awaiting pituitary surgery. Why is ketoconazole often favored over metyrapone in this patient, provided liver enzymes are monitored?",
+      "options": [
+        "Ketoconazole blocks 11-beta-hydroxylase selectively without altering adrenal androgen levels",
+        "Metyrapone inhibits glucocorticoid receptors directly without lowering circulating cortisol",
+        "Metyrapone causes severe hepatic necrosis while ketoconazole has no liver toxicity risk",
+        "Ketoconazole lowers adrenal androgens too, whereas metyrapone shunts precursors to androgens"
+      ],
+      "correct_index": 3,
+      "explanation": "Ketoconazole inhibits early steroidogenic enzymes including CYP17-alpha-hydroxylase and C17,20-lyase, reducing both cortisol and adrenal androgen synthesis—making it advantageous in women with Cushing-related hirsutism (while requiring liver function monitoring for hepatotoxicity). In contrast, metyrapone inhibits 11-beta-hydroxylase (CYP11B1), which raises ACTH and shunts upstream precursors into adrenal androgens (worsening hirsutism) and mineralocorticoid 11-deoxycorticosterone (worsening hypertension).",
+      "choice_rationales": [
+        "Incorrect. Metyrapone—not ketoconazole—selectively blocks 11-beta-hydroxylase, and that blockade increases rather than spares adrenal androgens.",
+        "Incorrect. Mifepristone is the competitive glucocorticoid receptor antagonist; metyrapone is a steroidogenesis enzyme inhibitor that lowers cortisol.",
+        "Incorrect. Hepatotoxicity is the major safety concern with ketoconazole, requiring periodic liver enzyme monitoring.",
+        "Correct. Ketoconazole suppresses adrenal androgen synthesis alongside cortisol, whereas metyrapone's 11-beta-hydroxylase blockade shunts precursors toward androgens and DOC."
+      ],
+      "condition_name": "Ketoconazole vs. Metyrapone in Hypercortisolism",
+      "condition_overview": "Ketoconazole has a slower onset and hepatotoxicity risk but lowers androgens in women with hirsutism; metyrapone acts within hours but shunts precursors into androgens and 11-deoxycorticosterone.",
+      "citations": [
+        {
+          "document": "E27 Corticosteroids Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 23
+        },
+        {
+          "document": "E27 Corticosteroids Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 24
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-3dfda5ff9b06b6bd2eb4"
+    },
+    {
+      "question_id": "q-e27-final-betamethasone-dexamethasone-zero-mc",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Synthetic Corticosteroid Potency & Selectivity",
+      "tested_concept": "Betamethasone and dexamethasone are long-acting synthetic glucocorticoids (24-72 hr) with ~30x glucocorticoid potency and zero mineralocorticoid activity, avoiding the sodium and water retention seen with hydrocortisone or fludrocortisone",
+      "stem": "A hospitalized patient with severe cerebral edema and hypertension requires a potent, long-acting parenteral glucocorticoid that produces minimal sodium retention and potassium wasting. Which corticosteroid pair from the E27 potency table best fits this pharmacologic profile?",
+      "options": [
+        "Hydrocortisone and cortisone, which provide long duration with pure glucocorticoid selectivity",
+        "Betamethasone and dexamethasone, which combine ~30x glucocorticoid potency with zero MC activity",
+        "Fludrocortisone and prednisone, which provide maximal anti-inflammatory potency without edema",
+        "Methylprednisolone and fludrocortisone, which last 72 hours with negligible mineralocorticoid effect"
+      ],
+      "correct_index": 1,
+      "explanation": "On the corticosteroid potency table, dexamethasone and betamethasone are long-acting agents (24–72 hr biologic duration) with roughly 30-fold glucocorticoid potency relative to hydrocortisone and 0 mineralocorticoid activity. That pure glucocorticoid selectivity makes them ideal when strong anti-inflammatory or anti-edema effects are needed without mineralocorticoid-mediated sodium retention or hypokalemia.",
+      "choice_rationales": [
+        "Incorrect. Hydrocortisone is short-acting (8–12 hr) with balanced 1:1 glucocorticoid and mineralocorticoid activity, so it promotes fluid retention at high doses.",
+        "Correct. Both betamethasone and dexamethasone are long-acting (24–72 hr), highly potent (~30x) glucocorticoids with zero mineralocorticoid activity.",
+        "Incorrect. Fludrocortisone has intense mineralocorticoid potency (~125x) used to retain sodium in primary adrenal insufficiency, making it inappropriate when avoiding fluid retention.",
+        "Incorrect. Methylprednisolone is intermediate-acting (12–36 hr), and fludrocortisone has very high mineralocorticoid activity."
+      ],
+      "condition_name": "Long-Acting Pure Glucocorticoids (Betamethasone and Dexamethasone)",
+      "condition_overview": "Synthetic corticosteroids differ in duration and GC/MC ratio: betamethasone and dexamethasone offer long duration and high GC potency with zero MC activity.",
+      "citations": [
+        {
+          "document": "E27 Corticosteroids Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 11
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-a9f0d1937c54aee80927"
+    },
+    {
+      "question_id": "q-e21-final-setmelanotide-mc4r-monogenic-obesity",
+      "collection": "E21",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Targeted Monogenic Obesity Pharmacology",
+      "tested_concept": "Setmelanotide is an MC4R agonist specifically approved for rare genetic obesity syndromes caused by upstream defects in the leptin-melanocortin pathway (POMC, PCSK1, LEPR deficiency, and Bardet-Biedl syndrome)",
+      "stem": "A 9-year-old child with severe early-onset hyperphagia and obesity is diagnosed by genetic testing with biallelic leptin receptor (LEPR) deficiency, which disrupts hypothalamic POMC activation upstream of the melanocortin-4 receptor. Which FDA-approved anti-obesity drug directly bypasses this defect?",
+      "options": [
+        "Orlistat, which inhibits gastrointestinal pancreatic lipase to block dietary fat absorption",
+        "Phentermine, which raises central norepinephrine for short-term appetite suppression",
+        "Setmelanotide, which directly activates hypothalamic MC4R in genetic obesity syndromes",
+        "Naltrexone-bupropion, which relies on intact upstream leptin signaling to inhibit NPY"
+      ],
+      "correct_index": 2,
+      "explanation": "Setmelanotide is a melanocortin-4 receptor (MC4R) agonist specifically approved for obesity due to rare genetic disorders upstream of MC4R—including POMC, PCSK1, and LEPR deficiency as well as Bardet-Biedl syndrome. By directly activating MC4R in the hypothalamus, it restores satiety signaling downstream of the defective leptin-POMC step.",
+      "choice_rationales": [
+        "Incorrect. Orlistat acts peripherally in the gut lumen to block pancreatic lipase and does not restore defective hypothalamic melanocortin satiety signaling.",
+        "Incorrect. Phentermine is a Schedule IV sympathomimetic approved for short-term adult weight management, not targeted monogenic LEPR deficiency.",
+        "Correct. Setmelanotide directly agonizes MC4R to bypass upstream POMC, PCSK1, or LEPR defects and restore hypothalamic satiety.",
+        "Incorrect. Naltrexone-bupropion stimulates POMC neurons and blocks beta-endorphin autoinhibition rather than serving as targeted MC4R replacement therapy for pediatric LEPR deficiency."
+      ],
+      "condition_name": "Setmelanotide in Monogenic Obesity Syndromes",
+      "condition_overview": "Setmelanotide is an MC4R agonist indicated for genetic obesity caused by POMC, PCSK1, or LEPR deficiency and Bardet-Biedl syndrome.",
+      "citations": [
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 32
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-5f71ee8fb6aef2817574"
     }
   ],
   "cases": [],
