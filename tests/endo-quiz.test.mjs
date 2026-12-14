@@ -388,7 +388,7 @@ test('Quiz 1 (E1-E9 + EX.1-EX.5), Quiz 2 (E10-E23 + EX.6-EX.12), and Post Quiz (
         ['E19', 18, 'quiz2'],
         ['E20', 19, 'quiz2'],
         ['E21', 17, 'postquiz'],
-        ['E22', 22, 'postquiz'],
+        ['E22', 21, 'postquiz'],
         ['E24', 30, 'postquiz'],
         ['E25', 20, 'postquiz'],
         ['E27', 18, 'postquiz'],

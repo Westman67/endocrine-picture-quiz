@@ -17819,50 +17819,6 @@
       "final_focus": false
     },
     {
-      "question_id": "q-e22-bmi-screening-sensitivity-specificity",
-      "source_group_id": "g-f241cc33c75ffb944bb8",
-      "collection": "E22",
-      "exam_block": "postquiz",
-      "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
-      "format_type": "vignette",
-      "reasoning_order": 2,
-      "study_skill": "interpretation",
-      "question_type": "BMI Screening Test Performance",
-      "tested_concept": "Using BMI ≥ 30 kg/m² to screen for excess body fat has low sensitivity (~43%, missing >50% of individuals with excess fat) but very high specificity (~96%)",
-      "stem": "A preventive medicine clinic evaluates BMI ≥ 30 kg/m² as a screening cutoff to detect excess body fat percentage in adults. Which diagnostic performance profile best describes this threshold?",
-      "options": [
-        "Low sensitivity with high specificity",
-        "High sensitivity with low specificity",
-        "High sensitivity with high specificity",
-        "Low sensitivity with low positive predictive value"
-      ],
-      "correct_index": 0,
-      "explanation": "Step 1. In population validation studies comparing BMI ≥ 30 kg/m² against direct body fat percentage, overall sensitivity is only ~43% (36% in men, 49% in women), meaning more than half of adults with excess body fat are missed (false negatives). Step 2. Conversely, specificity is very high at ~96% (95% in men, 99% in women), and positive predictive value is also high (87% in men, 99% in women). Step 3. Consequently, a BMI ≥ 30 kg/m² strongly predicts excess adiposity, but a BMI < 30 kg/m² does not rule out excess body fat.",
-      "choice_rationales": [
-        "BMI ≥ 30 kg/m² misses ~57% of people with excess body fat (low sensitivity ~43%) while rarely misclassifying lean adults as obese (high specificity ~96%).",
-        "High sensitivity with low specificity would imply few missed cases and many false positives, the inverse of BMI ≥ 30 kg/m² performance.",
-        "Although specificity is high (~96%), sensitivity is poor (~43%), especially in the overweight BMI 25–29.9 kg/m² range.",
-        "Positive predictive value at BMI ≥ 30 kg/m² is actually high (87% in men, 99% in women), not low."
-      ],
-      "citations": [
-        {
-          "document": "E22 Body Weight Control RLS.pdf",
-          "page": 28
-        },
-        {
-          "document": "E22 Body Weight Control RLS.pdf",
-          "page": 29
-        }
-      ],
-      "case_context": "",
-      "condition_name": "BMI Screening Sensitivity & Specificity",
-      "condition_overview": "BMI ≥ 30 kg/m² has high specificity (~96%) and high PPV for excess adiposity, but low sensitivity (~43%), missing over half of individuals with excess body fat.",
-      "final_topic": "energy_obesity",
-      "final_focus": false
-    },
-    {
       "question_id": "q-e22-essential-vs-storage-body-fat",
       "source_group_id": "g-29170a79c324c7839f95",
       "collection": "E22",
@@ -27415,6 +27371,56 @@
           []
         ],
         "final_topic": "calcium_bone",
+        "final_focus": false
+      }
+    },
+    {
+      "question_id": "q-e22-bmi-screening-sensitivity-specificity",
+      "option_count": 4,
+      "tested_concept": "Using BMI ≥ 30 kg/m² to screen for excess body fat has low sensitivity (~43%, missing >50% of individuals with excess fat) but very high specificity (~96%)",
+      "reason": "Removed by user request.",
+      "original_question": {
+        "question_id": "q-e22-bmi-screening-sensitivity-specificity",
+        "source_group_id": "g-f241cc33c75ffb944bb8",
+        "collection": "E22",
+        "exam_block": "postquiz",
+        "source_origin": "lecture",
+        "category": "Questions",
+        "visual_kind": "text",
+        "format_type": "vignette",
+        "reasoning_order": 2,
+        "study_skill": "interpretation",
+        "question_type": "BMI Screening Test Performance",
+        "tested_concept": "Using BMI ≥ 30 kg/m² to screen for excess body fat has low sensitivity (~43%, missing >50% of individuals with excess fat) but very high specificity (~96%)",
+        "stem": "A preventive medicine clinic evaluates BMI ≥ 30 kg/m² as a screening cutoff to detect excess body fat percentage in adults. Which diagnostic performance profile best describes this threshold?",
+        "options": [
+          "Low sensitivity with high specificity",
+          "High sensitivity with low specificity",
+          "High sensitivity with high specificity",
+          "Low sensitivity with low positive predictive value"
+        ],
+        "correct_index": 0,
+        "explanation": "Step 1. In population validation studies comparing BMI ≥ 30 kg/m² against direct body fat percentage, overall sensitivity is only ~43% (36% in men, 49% in women), meaning more than half of adults with excess body fat are missed (false negatives). Step 2. Conversely, specificity is very high at ~96% (95% in men, 99% in women), and positive predictive value is also high (87% in men, 99% in women). Step 3. Consequently, a BMI ≥ 30 kg/m² strongly predicts excess adiposity, but a BMI < 30 kg/m² does not rule out excess body fat.",
+        "choice_rationales": [
+          "BMI ≥ 30 kg/m² misses ~57% of people with excess body fat (low sensitivity ~43%) while rarely misclassifying lean adults as obese (high specificity ~96%).",
+          "High sensitivity with low specificity would imply few missed cases and many false positives, the inverse of BMI ≥ 30 kg/m² performance.",
+          "Although specificity is high (~96%), sensitivity is poor (~43%), especially in the overweight BMI 25–29.9 kg/m² range.",
+          "Positive predictive value at BMI ≥ 30 kg/m² is actually high (87% in men, 99% in women), not low."
+        ],
+        "citations": [
+          {
+            "document": "E22 Body Weight Control RLS.pdf",
+            "page": 28
+          },
+          {
+            "document": "E22 Body Weight Control RLS.pdf",
+            "page": 29
+          }
+        ],
+        "case_context": "",
+        "condition_name": "BMI Screening Sensitivity & Specificity",
+        "condition_overview": "BMI ≥ 30 kg/m² has high specificity (~96%) and high PPV for excess adiposity, but low sensitivity (~43%), missing over half of individuals with excess body fat.",
+        "final_topic": "energy_obesity",
         "final_focus": false
       }
     }
