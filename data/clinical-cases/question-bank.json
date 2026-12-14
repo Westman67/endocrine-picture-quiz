@@ -194,8 +194,8 @@
       "choice_rationales": [
         "Incorrect. Levothyroxine first speeds cortisol clearance and can trigger crisis. TSH also cannot guide dosing in central hypothyroidism.",
         "Correct. Glucocorticoid first covers the cortisol deficit. Levothyroxine can then raise metabolic rate without precipitating adrenal crisis.",
-        "Incorrect. Estrogen addresses gonadal deficiency but leaves life-threatening cortisol deficiency untreated.",
-        "Incorrect. Central adrenal insufficiency mainly spares aldosterone, which is controlled by renin-angiotensin, so fludrocortisone is not the priority."
+        "Estrogen can replace a gonadal hormone deficit. It does not replace cortisol in this patient with confirmed central adrenal insufficiency. Glucocorticoid replacement takes priority.",
+        "Fludrocortisone replaces mineralocorticoid activity when aldosterone is deficient. The renin-angiotensin system usually preserves aldosterone in central adrenal insufficiency. The pituitary ACTH deficit makes cortisol replacement the priority."
       ],
       "visual_clues": [],
       "visual_target": "Text-only clinical case reasoning item",
@@ -961,7 +961,7 @@
         "Random GH fluctuates too widely to serve as the diagnostic screen, and insulin-induced hypoglycemia is a stimulation test for GH deficiency, not GH excess.",
         "Correct. Screen with age- and sex-adjusted serum IGF-1. In the E11 workup, failure of GH to fall below 1.0 ng/mL during a 75 g oral glucose tolerance test supports autonomous GH secretion.",
         "Urinary free cortisol and dexamethasone suppression evaluate Cushing syndrome rather than acromegaly.",
-        "Prolactin screening evaluates hyperprolactinemia rather than GH-secreting somatotroph adenomas."
+        "Serum prolactin is useful when the clinical question is hyperprolactinemia. A prolactin screen and TRH stimulation do not assess the GH and IGF-1 axis suggested by the increasing ring and shoe size."
       ],
       "visual_clues": [],
       "visual_target": "Text-only clinical case reasoning item",
@@ -978,6 +978,10 @@
         {
           "document": "E11 Pituitary Diseases RLS.pdf",
           "page": 36
+        },
+        {
+          "document": "E11 Pituitary Diseases RLS.pdf",
+          "page": 27
         }
       ],
       "ground_truth_confidence": "high",
@@ -1019,7 +1023,13 @@
             "caption": "Low-dose dexamethasone suppression test for cortisol excess"
           }
         ],
-        []
+        [
+          {
+            "image": "assets/display/lec-24e438da4b748fc140ba780b.webp",
+            "caption": "Serum prolactin helps evaluate hyperprolactinemia. The plotted ranges compare lactotroph adenomas with other causes of elevated prolactin.",
+            "source": "Lecture E11 (p. 27)"
+          }
+        ]
       ],
       "final_topic": "pituitary",
       "final_focus": false,
@@ -2690,9 +2700,9 @@
       "explanation": "Step 1. Adrenal incidentalomas require imaging assessment (benign lipid-rich vs suspicious) and hormonal evaluation (cortisol, pheochromocytoma, and aldosterone if hypertensive/hypokalemic). Step 2. Biopsy is rarely indicated for primary adrenal tumors, and whenever biopsy is contemplated (such as suspected metastasis), **pheochromocytoma must be excluded first** because needle puncture can trigger a life-threatening catecholamine hypertensive crisis.",
       "choice_rationales": [
         "Correct. Excluding pheochromocytoma biochemically is mandatory before any adrenal biopsy to prevent a catastrophic catecholamine surge.",
-        "Incorrect. 21-hydroxylase deficiency causes bilateral hyperplasia rather than triggering biopsy-induced catecholamine crisis.",
-        "Incorrect. Primary hyperaldosteronism does not cause fatal catecholamine crisis upon biopsy.",
-        "Incorrect. High-dose dexamethasone tests Cushing syndrome, not adrenal insufficiency or pheochromocytoma."
+        "17-Hydroxyprogesterone helps evaluate suspected 21-hydroxylase deficiency. The prebiopsy concern here is a sudden release of catecholamines from a pheochromocytoma.",
+        "Primary aldosteronism is relevant to hypertension, particularly with high aldosterone and suppressed renin. Testing for it does not exclude the catecholamine surge that a biopsy could precipitate.",
+        "Dexamethasone suppression testing evaluates cortisol excess. It does not establish secondary adrenal insufficiency or exclude a catecholamine-producing adrenal mass."
       ],
       "condition_name": "Mandatory Pheochromocytoma Exclusion Before Adrenal Biopsy",
       "condition_overview": "Evaluate adrenal incidentalomas for imaging features and hormonal function. Always exclude pheochromocytoma biochemically before any contemplated biopsy.",
@@ -2704,6 +2714,10 @@
         {
           "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
           "page": 35
+        },
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 56
         }
       ],
       "case_id": "case-e30-cushing-incidentaloma",
@@ -2712,9 +2726,9 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/slide-06b284c462dd8260f904.webp",
-            "caption": "Adrenal Medulla Dual Blood Supply",
-            "source": "Lecture E1 (p. 48)"
+            "image": "assets/display/lec-596f9348d1e7b24cecc4d4.webp",
+            "caption": "The biochemical testing step lists plasma metanephrines and urinary fractionated testing for suspected pheochromocytoma.",
+            "source": "Lecture E25"
           }
         ],
         [
@@ -2838,7 +2852,7 @@
         "Correct. Optimizing glucocorticoid replacement suppresses pituitary ACTH via negative feedback, shrinking ACTH-driven TARTs and lowering 17-OHP.",
         "Incorrect. TARTs are benign ACTH-responsive lesions. Radical orchiectomy is unnecessary and permanently sacrifices fertility.",
         "Incorrect. Metyrapone inhibits 11β-hydroxylase and would lower cortisol even further, driving ACTH and TART growth higher.",
-        "Incorrect. Spironolactone blocks mineralocorticoid/androgen receptors without replacing cortisol or suppressing ACTH."
+        "Spironolactone blocks mineralocorticoid and androgen receptors. It does not replace cortisol. Without restored cortisol feedback, ACTH remains elevated and continues to stimulate the adrenal rest tissue."
       ],
       "condition_name": "Glucocorticoid Suppression of ACTH & TARTs in CAH",
       "condition_overview": "Optimizing glucocorticoid replacement restores negative feedback, suppresses ACTH, shrinks benign TARTs, and lowers 17-OHP and excess adrenal androgens.",

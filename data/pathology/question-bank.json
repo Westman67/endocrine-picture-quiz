@@ -3467,7 +3467,7 @@
         "A rock-hard fixed mass extending beyond the capsule describes Riedel thyroiditis or anaplastic carcinoma, not Graves disease.",
         "Correct. Graves disease shows hyperplastic follicles with scalloped colloid microscopically and a diffusely enlarged, smooth, soft, beefy-red vascular gland grossly.",
         "A pale tan-gray 'fish flesh' cut surface reflects dense lymphoid replacement in Hashimoto thyroiditis rather than hypervascular Graves disease.",
-        "Variably sized nodules with hemorrhage, cysts, and calcifications characterize multinodular goiter."
+        "Irregular nodules of varying size, cysts, and calcifications fit multinodular goiter. The scalloped colloid pictured here reflects diffuse follicular stimulation, which fits the smoothly enlarged Graves gland."
       ],
       "visual_clues": [
         "Crowded hyperplastic follicles lined by tall columnar epithelial cells with papillary infoldings",
@@ -3886,7 +3886,7 @@
         "Hürthle cells and germinal centers are hallmarks of Hashimoto thyroiditis and are characteristically absent in Riedel thyroiditis.",
         "Correct. Extracapsular extension of dense hyalinized fibrosis into adjacent neck soft tissues (plus IgG4+ plasma cells and absent Hürthle cells) distinguishes Riedel from fibrosing Hashimoto.",
         "Papillary infoldings with scalloped colloid characterize hyperplastic Graves disease rather than Riedel fibrosis.",
-        "Multinucleated giant cells engulfing colloid define De Quervain granulomatous thyroiditis."
+        "In de Quervain thyroiditis, multinucleated giant cells form around colloid released from disrupted follicles. The Riedel finding being tested is dense fibrosis that extends beyond the thyroid capsule."
       ],
       "visual_clues": [
         "Dense pink hyalinized collagenous fibrosis replacing normal thyroid parenchyma",
@@ -4390,7 +4390,7 @@
       "study_skill": "interpretation",
       "question_type": "Differential Diagnosis of Thyroiditis",
       "tested_concept": "Postpartum/subacute lymphocytic thyroiditis is painless, TPOAb-positive, triphasic (hyper→hypo→recovery), normal ESR, low RAIU in hyper phase, and lacks germinal centers/Hürthle cells/fibrosis",
-      "stem": "A 29-year-old woman 4 months postpartum presents with palpitations, a painless non-tender thyroid, positive anti-TPO antibodies, normal ESR, and low RAIU. Which histologic profile distinguishes this condition from Hashimoto thyroiditis?",
+      "stem": "A 29-year-old woman 4 months postpartum presents with palpitations, a nontender thyroid, positive anti-TPO antibodies, normal ESR, and low RAIU. Which histologic profile distinguishes this condition from Hashimoto thyroiditis?",
       "options": [
         "Lymphocytic infiltrate lacking prominent germinal centers, Hürthle cells, and fibrosis",
         "Granulomatous inflammation with multinucleated giant cells engulfing colloid",
@@ -4402,7 +4402,7 @@
       "choice_rationales": [
         "Correct. Postpartum/silent lymphocytic thyroiditis demonstrates lymphocytic infiltration without significant germinal centers, Hürthle cells, or fibrosis.",
         "Granulomatous inflammation with multinucleated giant cells defines painful De Quervain thyroiditis (which also has elevated ESR).",
-        "Extracapsular hyalinized fibrosis and obliterative phlebitis characterize Riedel thyroiditis.",
+        "Dense fibrosis extending past the thyroid capsule is the clue to Riedel thyroiditis. Obliterative phlebitis can accompany that fibrosis. This postpartum case fits a lymphocytic process without prominent fibrosis.",
         "Tall columnar cells and scalloped colloid characterize Graves disease (which shows high diffuse RAIU)."
       ],
       "visual_clues": [],
@@ -4420,6 +4420,10 @@
         {
           "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
           "page": 42
+        },
+        {
+          "document": "E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+          "page": 47
         }
       ],
       "ground_truth_confidence": "high",
@@ -4444,7 +4448,13 @@
             "source": "Lecture E12 (p. 44)"
           }
         ],
-        [],
+        [
+          {
+            "image": "assets/display/lec-24e08e708964b5d0939c8b.webp",
+            "caption": "Riedel thyroiditis at high power. Look for the dense pink fibrosis replacing follicles.",
+            "source": "Lecture E12 (p. 47)"
+          }
+        ],
         [
           {
             "image": "assets/display/lec-31daefdda041dc6eb3537d.webp",
@@ -4833,9 +4843,9 @@
       "explanation": "Step 1. The section demonstrates dark basophilic lobules of parathyroid tumor (left) directly infiltrating into adjacent pink colloid-filled thyroid parenchyma (right). Step 2. Definitive diagnosis of sporadic parathyroid carcinoma (< 1% of PHPT) requires at least one of five features — vascular invasion, lymphatic invasion, perineural invasion (e.g., hoarseness from recurrent laryngeal nerve palsy), invasion into adjacent anatomic structures (thyroid or skeletal muscle), or metastasis.",
       "choice_rationales": [
         "Correct. Direct invasion into adjacent anatomic structures such as the thyroid gland or skeletal muscle is one of the definitive diagnostic criteria for parathyroid carcinoma.",
-        "Chief-cell predominance is shared across normal glands, hyperplasia, adenomas, and carcinomas.",
-        "Decreased stromal fat occurs in hyperplasia, adenomas, and carcinomas alike and is non-specific for malignancy.",
-        "Mild nuclear enlargement alone is non-diagnostic without unequivocal invasion or metastasis."
+        "Chief cells are present in normal parathyroid tissue and can predominate in both benign and malignant lesions. Cell type alone cannot show invasion into the adjacent thyroid.",
+        "Loss of stromal fat can also occur in parathyroid hyperplasia and adenomas. It helps identify a hypercellular lesion but does not establish that the lesion is malignant.",
+        "Nuclear enlargement by itself is a poor discriminator. The low-power section establishes malignancy by showing tumor crossing into adjacent thyroid tissue."
       ],
       "visual_clues": [
         "Dark basophilic solid lobules of parathyroid neoplasm on the left",
@@ -5000,7 +5010,7 @@
       "choice_rationales": [
         "MEN1 (menin) causes parathyroid, pancreatic, and pituitary tumors without jaw fibro-osseous lesions or parathyroid carcinoma.",
         "RET causes MEN2A (medullary thyroid carcinoma, pheochromocytoma, and parathyroid hyperplasia/adenoma) without jaw tumors.",
-        "CDKN1B (p27) causes MEN4 (clinically resembling MEN1) without mandibular/maxillary fibro-osseous lesions.",
+        "CDKN1B encodes p27, a cell cycle inhibitor. Loss of its function causes MEN4, which has a MEN1-like endocrine pattern. A jaw fibro-osseous lesion with primary hyperparathyroidism instead points to CDC73.",
         "Correct. HPT-JT syndrome is caused by germline CDC73 (parafibromin) inactivation and features fibro-osseous jaw lesions, renal/uterine tumors, and a 10–15% risk of parathyroid carcinoma."
       ],
       "visual_clues": [
@@ -5026,6 +5036,10 @@
         {
           "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
           "page": 37
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 33
         }
       ],
       "ground_truth_confidence": "high",
@@ -6107,7 +6121,7 @@
       "choice_rationales": [
         "Correct. Every patient newly diagnosed with medullary thyroid carcinoma should be offered germline RET mutation testing to identify hereditary MEN2 and screen relatives.",
         "PAX8::PPARG fusion is associated with follicular thyroid carcinoma. Medullary thyroid carcinoma arises from C cells, and germline RET testing can identify hereditary disease.",
-        "CDKN1B causes MEN4 (parathyroid, pancreas, pituitary tumors) rather than hereditary medullary thyroid carcinoma.",
+        "CDKN1B is associated with MEN4, which resembles MEN1 and can involve the parathyroids, endocrine pancreas, and anterior pituitary. Tumor nests with a pink amyloid-like deposit point to a C-cell tumor and make germline RET the relevant test.",
         "BRAF V600E is a somatic driver of papillary and anaplastic thyroid carcinomas rather than hereditary MTC."
       ],
       "visual_clues": [
@@ -6140,6 +6154,10 @@
         {
           "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
           "page": 22
+        },
+        {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+          "page": 32
         }
       ],
       "ground_truth_confidence": "high",
@@ -6169,7 +6187,13 @@
             "caption": "Follicular thyroid carcinoma driver panel showing PAX8::PPARG"
           }
         ],
-        [],
+        [
+          {
+            "image": "assets/display/lec-b03f5c69461972c40e0938.webp",
+            "caption": "MEN4 can involve the parathyroids, pituitary, and pancreas. This is the organ pattern associated with the CDKN1B distractor.",
+            "source": "Lecture E17 (p. 32)"
+          }
+        ],
         [
           {
             "image": "assets/display/lec-81e5a4dcba65ebf7d366.webp",
@@ -10970,15 +10994,15 @@
         "24-hour urine fractionated metanephrines and catecholamines"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Once screening confirms hypercortisolism (late-night salivary cortisol, 24-hr urine free cortisol, or 1-mg low-dose dexamethasone) and plasma ACTH is elevated (ACTH-dependent), pituitary Cushing disease must be separated from ectopic ACTH secretion. Step 2. When pituitary MRI is equivocal or negative, inferior petrosal sinus sampling (IPSS) demonstrates a high central-to-peripheral ACTH ratio in pituitary Cushing disease versus a flat gradient in ectopic ACTH.",
+      "explanation": "Elevated ACTH in confirmed endogenous Cushing syndrome points to an ACTH-dependent cause. When pituitary MRI is equivocal, inferior petrosal sinus sampling compares pituitary venous ACTH with peripheral ACTH. A high central-to-peripheral gradient supports pituitary Cushing disease. Without that gradient, an ectopic ACTH source is more likely.",
       "choice_rationales": [
-        "Correct. Inferior petrosal sinus sampling (IPSS) compares pituitary venous effluent ACTH to peripheral ACTH, definitively separating pituitary Cushing disease from ectopic ACTH.",
+        "Correct. Inferior petrosal sinus sampling compares ACTH in pituitary venous drainage with ACTH in peripheral blood. A high central-to-peripheral gradient supports a pituitary source. A flat gradient favors an ectopic source.",
         "Incorrect. Adrenal vein sampling lateralizes unilateral versus bilateral aldosterone secretion in primary hyperaldosteronism, not pituitary vs. ectopic ACTH.",
-        "Incorrect. The cosyntropin stimulation test evaluates suspected adrenal insufficiency, not ACTH-dependent Cushing localization.",
-        "Incorrect. Urine fractionated metanephrines diagnose pheochromocytoma, not Cushing disease."
+        "Cosyntropin assesses whether the adrenal cortex can increase cortisol output when stimulated. Endogenous cortisol excess is already established here. The question asks where the excess ACTH originates.",
+        "Urinary fractionated metanephrines evaluate catecholamine excess in suspected pheochromocytoma. This patient has confirmed cortisol excess and elevated ACTH. Metanephrines cannot tell whether the ACTH comes from the pituitary or an ectopic tumor."
       ],
       "condition_name": "Cushing Syndrome Workup & Inferior Petrosal Sinus Sampling",
-      "condition_overview": "Screen hypercortisolism (24-hr UFC, late-night salivary cortisol, 1-mg DST) → measure ACTH → for ACTH-dependent disease with equivocal MRI, IPSS distinguishes pituitary from ectopic ACTH.",
+      "condition_overview": "First confirm cortisol excess, then measure ACTH. In ACTH-dependent disease with equivocal pituitary MRI, inferior petrosal sinus sampling helps distinguish pituitary from ectopic ACTH secretion.",
       "citations": [
         {
           "document": "E25 Adrenal Pathology RLS.pdf",
@@ -10987,6 +11011,10 @@
         {
           "document": "E25 Adrenal Pathology RLS.pdf",
           "page": 18
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 14
         }
       ],
       "choice_images": [
@@ -12250,8 +12278,8 @@
       "correct_index": 0,
       "choice_rationales": [
         "Correct. In 21-hydroxylase deficiency, impaired conversion of 17-OHP to 11-deoxycortisol causes marked buildup of serum 17-hydroxyprogesterone alongside elevated androgens and renin.",
-        "Incorrect. Both cortisol and aldosterone are deficient in salt-wasting 21-hydroxylase deficiency.",
-        "Incorrect. Volume depletion and low aldosterone drive compensatory elevation (not suppression) of plasma renin.",
+        "Salt-wasting 21-hydroxylase deficiency reduces both cortisol and aldosterone production. The infant’s volume depletion, low sodium, and high potassium fit loss of aldosterone activity.",
+        "Aldosterone deficiency causes salt loss and volume depletion, which raise renin. The elevated precursor expected from the enzyme block is 17-hydroxyprogesterone.",
         "Incorrect. Blocked cortisol/aldosterone pathways shunt steroid precursors into the androgen pathway, raising DHEA-S and androstenedione."
       ],
       "explanation": "Neonatal salt-wasting crisis with ambiguous female genitalia is diagnostic of 21-hydroxylase deficiency, confirmed by markedly elevated serum 17-hydroxyprogesterone.",
@@ -12436,7 +12464,7 @@
       "choice_rationales": [
         "Incorrect. Gastrinomas cause refractory peptic ulcers (Zollinger-Ellison syndrome), not right-sided valvular fibrosis or high 5-HIAA.",
         "Incorrect. VIPomas cause WDHA syndrome (watery diarrhea, hypokalemia, achlorhydria) without flushing, wheezing, or elevated 5-HIAA.",
-        "Incorrect. Metanephrines are catecholamine metabolites elevated in pheochromocytoma and paraganglioma.",
+        "Metanephrine and normetanephrine are catecholamine metabolites used to evaluate pheochromocytoma or paraganglioma. The elevated urinary 5-HIAA here points to serotonin metabolism and fits the flushing, diarrhea, and right-sided murmur.",
         "Correct. Carcinoid tumors secrete serotonin (5-HT), which bypasses hepatic metabolism once liver metastases form, causing flushing, diarrhea, bronchospasm, tricuspid regurgitation, and ↑ urinary 5-HIAA."
       ],
       "explanation": "Carcinoid syndrome occurs when serotonin (5-HT) from GI/bronchial NETs reaches systemic circulation (usually via liver metastases), diagnosed by 24-hour urinary 5-HIAA.",

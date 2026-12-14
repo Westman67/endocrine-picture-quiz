@@ -4181,7 +4181,7 @@
         "Focal clonal plasma-cell osteolysis (multiple myeloma) produces punched-out lytic lesions with hypercalcemia and suppressed PTH rather than a transverse scapular pseudofracture.",
         "Correct. The arrow marks a Looser zone (Milkman pseudofracture), a radiolucent band of unmineralized osteoid at a stress site characteristic of adult osteomalacia.",
         "Brown tumors occur in severe primary hyperparathyroidism with hypercalcemia rather than vitamin D–deficiency osteomalacia.",
-        "Reduced bone mass with relatively preserved mineralization defines osteoporosis, not osteomalacia."
+        "Osteoporosis reduces bone mass while preserving mineralization. The arrowed Looser zone and low phosphate point to defective mineralization of osteoid, the distinction tested here."
       ],
       "visual_clues": [
         "Black arrow pointing to a transverse radiolucent cortical band along the lateral border of the scapula",
@@ -9373,9 +9373,9 @@
       "correct_index": 1,
       "explanation": "Step 1. Fasting hypoglycemia (<50 mg/dL) with both elevated insulin and elevated C-peptide (negative drug screen) confirms endogenous hyperinsulinemia from an insulinoma, whereas exogenous commercial insulin lacks C-peptide and suppresses endogenous β-cell secretion (high insulin, low C-peptide). Step 2. His confusion/headache/visual symptoms reflect CNS neuroglycopenia, while palpitations, sweating, and tremor reflect rapid sympathetic catecholamine release.",
       "choice_rationales": [
-        "An insulinoma secretes endogenous proinsulin, producing BOTH elevated insulin and equimolar elevated C-peptide.",
+        "An insulinoma releases endogenous insulin and C-peptide together. The undetectable C-peptide during this high-insulin episode argues against an insulin-secreting tumor.",
         "Correct. Exogenous pharmaceutical insulin contains no C-peptide and suppresses endogenous β-cell output, yielding high serum insulin with suppressed C-peptide.",
-        "Sulfonylureas stimulate endogenous β-cell release, raising both insulin and C-peptide together.",
+        "Sulfonylureas stimulate the patient’s β cells. Those cells release insulin and C-peptide together, so the high insulin with undetectable C-peptide does not fit sulfonylurea exposure.",
         "Primary adrenal insufficiency causes fasting hypoglycemia with appropriately suppressed (low) insulin levels."
       ],
       "visual_clues": [],
@@ -15466,9 +15466,13 @@
         [],
         [
           {
-            "image": "assets/display/exp-tp-43dae96ed51e.png",
-            "caption": "Calcitonin inhibition of osteoclastic bone resorption",
-            "source": "3rd party (First Aid 2023)"
+            "image": "assets/display/tp-f4ce9bbcf2f0d82999cbdd37bcf375287235c15e07d7082015285580cee440b1.webp",
+            "source": "OpenStax College, Anatomy & Physiology",
+            "source_url": "https://commons.wikimedia.org/wiki/File:625_Calcium_Homeostasis.jpg",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0/",
+            "adaptation": "Reformatted",
+            "caption": "Follow the high-calcium branch to see how calcitonin inhibits osteoclasts and limits calcium release from bone."
           }
         ],
         [
@@ -21921,6 +21925,55 @@
       ]
     },
     {
+      "question_id": "q-e2-hormone-assay-competitive-binding",
+      "source_group_id": "g-34d4a3447f07836db1",
+      "collection": "E2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Hormone assay selection",
+      "tested_concept": "Hormone concentration in a native sample inferred from competitive binding",
+      "stem": "A laboratory needs to measure a hormone at low concentration in an unaltered serum sample. The hormone can displace a detectable tracer from an antibody. Which assay uses that principle?",
+      "options": [
+        "Tissue bioassay based on the response of a target organ",
+        "Chemical assay based on direct analysis of the hormone",
+        "Radioimmunoassay based on competition for antibody binding",
+        "Binding assay based on absolute binding without a competing tracer"
+      ],
+      "correct_index": 2,
+      "explanation": "In the competitive binding assay described in E2, hormone in the sample competes with the detectable tracer for antibody binding. The amount of tracer displaced indicates the hormone concentration. A bioassay instead measures a biological response, which can also be produced by another substance.",
+      "choice_rationales": [
+        "A tissue bioassay measures what a target tissue does after exposure. Another substance that produces the same response can affect the result.",
+        "A chemical assay detects the hormone by chemical determination. It does not use competition between the hormone and a tracer for antibody binding.",
+        "Correct. The hormone in the native sample competes with a labeled tracer for antibody binding. Measuring that displacement lets the laboratory infer the hormone concentration.",
+        "Some assays measure absolute binding without displacement. In this setup, the hormone and tracer compete for the same antibody binding sites."
+      ],
+      "visual_clues": [],
+      "visual_target": "Text-only interpretation of the hormone measurement approaches in E2.",
+      "joint_panels": false,
+      "citations": [
+        {
+          "document": "E2 Introduction to Endocrine Physiology RLS.pdf",
+          "page": 34
+        },
+        {
+          "document": "E2 Introduction to Endocrine Physiology Notes.pdf",
+          "page": 13
+        }
+      ],
+      "ground_truth_confidence": "high",
+      "ground_truth_basis": "E2 describes how selective competitive binding measures hormone in native samples and how substances with the same effect can confound a bioassay.",
+      "accepted_synonyms": [],
+      "review_status": "USABLE",
+      "case_context": null,
+      "exam_block": "quiz1",
+      "final_topic": "embryo_signaling",
+      "final_focus": false
+    },
+    {
       "question_id": "q-e9-incretin-glp1-gip-counterregulatory-synergism",
       "source_group_id": "g-230c9afe159b0836a78e",
       "collection": "E9",
@@ -24078,9 +24131,13 @@
       "choice_images": [
         [
           {
-            "image": "assets/display/exp-tp-43dae96ed51e.png",
-            "caption": "Calcitonin inhibition of osteoclastic bone resorption",
-            "source": "3rd party (First Aid 2023)"
+            "image": "assets/display/tp-f4ce9bbcf2f0d82999cbdd37bcf375287235c15e07d7082015285580cee440b1.webp",
+            "source": "OpenStax College, Anatomy & Physiology",
+            "source_url": "https://commons.wikimedia.org/wiki/File:625_Calcium_Homeostasis.jpg",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0/",
+            "adaptation": "Reformatted",
+            "caption": "Follow the high-calcium branch to see how calcitonin inhibits osteoclasts and limits calcium release from bone."
           }
         ],
         [
@@ -24410,21 +24467,39 @@
       ],
       "correct_index": 2,
       "choice_rationales": [
-        "Incorrect. HbA1c 6.1% indicates prediabetes (5.7–6.4%), below the ≥6.5% diabetes threshold.",
+        "HbA1c reflects longer-term glycemia. A result of 6.1% is in the prediabetes range. In this case the diagnostic clue is the random plasma glucose of 208 mg/dL together with classic symptoms.",
         "Incorrect. Fasting glucose 118 mg/dL falls in the impaired fasting glucose (prediabetes, 100–125 mg/dL) range. Diabetes requires ≥126 mg/dL on >1 occasion.",
         "Correct. A random plasma glucose ≥200 mg/dL (208 mg/dL) accompanied by classic hyperglycemic symptoms (polydipsia, nocturia/polyuria) confirms diabetes mellitus.",
-        "Incorrect. Trace urine protein is nonspecific and does not establish a diagnosis of diabetes."
+        "A urine protein dipstick measures proteinuria. It does not measure circulating glucose or HbA1c and cannot establish diabetes in this symptomatic patient."
       ],
       "explanation": "Diabetes is diagnosed by random glucose ≥200 mg/dL with classic symptoms, fasting glucose ≥126 mg/dL (confirmed), or HbA1c ≥6.5%.",
       "teaching_takeaway": "Random glucose ≥200 mg/dL + classic symptoms (polydipsia/polyuria) confirms diabetes immediately.",
       "citations": [
-        "EX.11 Diabetes Mellitus (Q5)"
+        {
+          "document": "EX.11 Diabetes Mellitus (Q5)"
+        },
+        {
+          "document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+          "page": 25
+        }
       ],
       "source_group_id": "q-ex11-rq-05-diabetes-diagnosis-random-glucose-208",
       "skill_focus": "interpretation",
       "final_topic": "diabetes_adrenal",
       "final_focus": false,
-      "study_skill": "management"
+      "study_skill": "management",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-7997ed244039b806ba96d9.webp",
+            "caption": "Read the bottom row to see why HbA1c of 6.1% falls in the prediabetes range.",
+            "source": "Lecture E31 (p. 25)"
+          }
+        ],
+        [],
+        [],
+        []
+      ]
     },
     {
       "question_id": "q-ex11-rq-07-t2dm-cv-mortality-exercise-weight-loss",
