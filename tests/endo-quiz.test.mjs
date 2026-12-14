@@ -394,17 +394,17 @@ test('Quiz 1 (E1-E9 + EX.1-EX.5), Quiz 2 (E10-E23 + EX.6-EX.12), and Post Quiz (
         ['E27', 18, 'postquiz'],
         ['E28', 14, 'postquiz'],
         ['E29', 21, 'postquiz'],
-        ['E30', 8, 'postquiz'],
+        ['E30', 26, 'postquiz'],
         ['E31', 19, 'postquiz'],
         ['E32', 11, 'postquiz'],
         ['E34', 12, 'postquiz'],
-        ['E35', 9, 'postquiz'],
+        ['E35', 21, 'postquiz'],
     ]) {
         const qs = allCore.filter(q => q.collection === lec);
         assert.equal(qs.length, expectedCount, `expected ${expectedCount} ${lec} questions, got ${qs.length}`);
         assert.ok(qs.every(q => q.exam_block === expectedBlock), `every ${lec} question must be tagged ${expectedBlock}`);
     }
-    assert.equal(casesList.length, 17, `expected 17 clinical cases (4 E11 + 2 Quiz 2 cross-lecture + 2 E24 Post Quiz + 1 E23 hypocalcemia lab differential + 2 E30 adrenal + 1 E32 diabetes/HHS + 2 E34 prolactinoma/gigantism + 3 E35 diabetes/DKA cases), got ${casesList.length}`);
+    assert.equal(casesList.length, 25, `expected 25 clinical cases (4 E11 + 2 Quiz 2 cross-lecture + 2 E24 Post Quiz + 1 E23 hypocalcemia lab differential + 6 E30 adrenal (incl. 1 E30+E35 cross-lecture) + 1 E32 diabetes/HHS + 2 E34 prolactinoma/gigantism + 6 E35 diabetes/DKA cases), got ${casesList.length}`);
     const crossLectureQs = allCore.filter(q => /Cross-Lecture/i.test(q.question_type || ''));
     assert.ok(crossLectureQs.length >= 46, `expected at least 46 integrated cross-lecture items across Physio/Patho/Pharm, got ${crossLectureQs.length}`);
     assert.equal(allCore.filter(q => matchesExamScope(q, 'all')).length, allCore.length);

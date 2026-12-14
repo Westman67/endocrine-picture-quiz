@@ -4154,6 +4154,1638 @@
       ],
       "final_topic": "diabetes_adrenal",
       "final_focus": false
+    },
+    {
+      "question_id": "q-e30-c12-exogenous-glucocorticoid-low-acth",
+      "source_group_id": "g-ebaeac89fe8377bf7a0c",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Case — Exogenous Cushing Syndrome",
+      "tested_concept": "Exogenous glucocorticoids are the commonest cause of Cushing syndrome and suppress the HPA axis, leaving ACTH and endogenous cortisol low",
+      "stem": "Her medication list reveals months of prednisone for a joint condition. What laboratory pattern would show that her Cushingoid features come from this exogenous glucocorticoid?",
+      "options": [
+        "High plasma ACTH with high endogenous cortisol",
+        "Low plasma ACTH with low endogenous cortisol",
+        "Low plasma ACTH with high endogenous cortisol",
+        "High plasma ACTH with low endogenous cortisol"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Prolonged prednisone supplies glucocorticoid from outside the body, which causes Cushingoid features. Step 2. The circulating steroid suppresses hypothalamic CRH and pituitary ACTH through negative feedback, so the adrenals stop making cortisol and endogenous cortisol falls. Exogenous glucocorticoids are the commonest cause of Cushing syndrome.",
+      "choice_rationales": [
+        "Incorrect. High ACTH with high cortisol fits endogenous ACTH-dependent disease from a pituitary or ectopic source, in which feedback fails to suppress ACTH.",
+        "Correct. Exogenous steroid suppresses the HPA axis, so ACTH and endogenous cortisol are both low even though the patient looks cushingoid.",
+        "Incorrect. Low ACTH with high cortisol fits an autonomous adrenal source, which makes cortisol without ACTH drive. Exogenous steroid lowers endogenous cortisol.",
+        "Incorrect. High ACTH with low cortisol is the pattern of primary adrenal insufficiency, in which lost cortisol feedback raises ACTH."
+      ],
+      "condition_name": "Exogenous Glucocorticoid Cushing Syndrome",
+      "condition_overview": "Exogenous glucocorticoids are the commonest cause of Cushing syndrome and leave ACTH and endogenous cortisol low because the HPA axis is suppressed.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 10
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 37
+        }
+      ],
+      "case_id": "case-e30-cushing-workup",
+      "scenario": "A 29-year-old woman has gained 25 pounds over one year despite diet and walking. She reports depression and irregular menses. Examination shows reddish-purple abdominal striae wider than 1 cm, facial plethora, and easy bruising.",
+      "lead_in": "What laboratory pattern would show that her Cushingoid features come from exogenous glucocorticoids?",
+      "choice_images": [
+        [],
+        [
+          {
+            "image": "assets/display/exp-89ed06594ba8.webp",
+            "caption": "Tests for Cushing’s Syndrome",
+            "source": "Lecture E30"
+          }
+        ],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e30-c12-two-abnormal-screens-required",
+      "source_group_id": "g-fe8d0dbc8b33af4bd97f",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Case — Cushing Screening Interpretation",
+      "tested_concept": "At least two unequivocally abnormal screening tests (24-hour urine free cortisol, late-night salivary cortisol, morning cortisol above 1.8 mcg/dL after 1 mg dexamethasone) establish Cushing syndrome in the lecture scheme",
+      "stem": "No exogenous glucocorticoid is found. An overnight 1-mg dexamethasone test leaves her morning serum cortisol at 4.2 mcg/dL. Which step is needed to establish Cushing syndrome?",
+      "options": [
+        "Immediate adrenal CT, because one abnormal screening test is diagnostic",
+        "Inferior petrosal sinus sampling, to localize the ACTH source",
+        "A second unequivocally abnormal screening test, such as late-night salivary cortisol",
+        "Repeat the dexamethasone test weekly until the cortisol falls below 1.8"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. A morning cortisol above 1.8 mcg/dL after 1 mg of dexamethasone is an abnormal overnight suppression result. Step 2. The lecture scheme requires at least two unequivocally abnormal screening tests before the diagnosis is established, so a second test such as late-night salivary cortisol or 24-hour urine free cortisol comes next. Localization testing only follows a confirmed diagnosis.",
+      "choice_rationales": [
+        "Incorrect. Imaging comes after biochemical confirmation and plasma ACTH. One abnormal screening test does not establish the diagnosis in the lecture scheme.",
+        "Incorrect. Petrosal sampling separates pituitary from ectopic ACTH sources and is used only after the diagnosis is confirmed and ACTH is above 20 pg/mL.",
+        "Correct. The lecture scheme requires at least two unequivocally abnormal screening tests, for example late-night salivary cortisol or 24-hour urine free cortisol, before localization begins.",
+        "Incorrect. A cortisol above 1.8 mcg/dL after dexamethasone is already abnormal. Repeating it weekly adds nothing, and the missing piece is a second, different screening test."
+      ],
+      "condition_name": "Cushing Syndrome Screening Interpretation",
+      "condition_overview": "Screening uses 24-hour urine free cortisol, late-night salivary cortisol, and overnight 1-mg dexamethasone suppression. At least two unequivocally abnormal tests are needed.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 11
+        }
+      ],
+      "case_id": "case-e30-cushing-workup",
+      "scenario": "A 29-year-old woman has gained 25 pounds over one year despite diet and walking. She reports depression and irregular menses. Examination shows reddish-purple abdominal striae wider than 1 cm, facial plethora, and easy bruising.",
+      "lead_in": "After one abnormal overnight dexamethasone result, which step is needed to establish Cushing syndrome?",
+      "choice_images": [
+        [],
+        [],
+        [
+          {
+            "image": "assets/display/exp-89ed06594ba8.webp",
+            "caption": "Tests for Cushing’s Syndrome",
+            "source": "Lecture E30"
+          }
+        ],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e30-c12-acth-threshold-directs-localization",
+      "source_group_id": "g-bc6381b26cf2a716d14c",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Case — ACTH-Directed Localization",
+      "tested_concept": "Plasma ACTH below 5 pg/mL points to adrenal imaging, while ACTH above 20 pg/mL points to pituitary-versus-ectopic localization",
+      "stem": "Two screening tests are now abnormal, and plasma ACTH measures 38 pg/mL. What does this result direct next?",
+      "options": [
+        "Testing to separate a pituitary source from an ectopic source",
+        "Adrenal imaging, because ACTH above 20 pg/mL indicates adrenal disease",
+        "Adrenal imaging, because ACTH is high enough to suppress the adrenals",
+        "No further localization, because ACTH above 20 pg/mL excludes a tumor"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Plasma ACTH above 20 pg/mL indicates ACTH-dependent Cushing syndrome, so the source is the pituitary (68%) or an ectopic ACTH-secreting tumor (12%). Step 2. Plasma ACTH below 5 pg/mL would indicate ACTH-independent disease and lead to adrenal imaging. With ACTH at 38 pg/mL the next step is pituitary-versus-ectopic testing.",
+      "choice_rationales": [
+        "Correct. ACTH above 20 pg/mL means ACTH-dependent disease, so the next step separates pituitary from ectopic sources with high-dose dexamethasone, CRH or desmopressin responses, and petrosal sampling.",
+        "Incorrect. Adrenal imaging follows an ACTH below 5 pg/mL. An elevated ACTH points away from an autonomous adrenal tumor, which would suppress ACTH.",
+        "Incorrect. An ACTH above 20 pg/mL does not suppress the adrenals. It is ACTH drive that stimulates them, and the adrenals are therefore not the primary source.",
+        "Incorrect. ACTH-dependent disease still has a tumor source, usually pituitary or ectopic, that must be found."
+      ],
+      "condition_name": "ACTH-Dependent Cushing Syndrome",
+      "condition_overview": "Plasma ACTH below 5 pg/mL indicates ACTH-independent disease and leads to adrenal imaging. Plasma ACTH above 20 pg/mL indicates ACTH-dependent disease and leads to pituitary-versus-ectopic testing.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 13
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 14
+        }
+      ],
+      "case_id": "case-e30-cushing-workup",
+      "scenario": "A 29-year-old woman has gained 25 pounds over one year despite diet and walking. She reports depression and irregular menses. Examination shows reddish-purple abdominal striae wider than 1 cm, facial plethora, and easy bruising.",
+      "lead_in": "What does a plasma ACTH of 38 pg/mL direct next?",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-9748b74dcf783ed212e14a.webp",
+            "caption": "Additional tests for ACTH-dependent Cushing’s syndrome",
+            "source": "Lecture E30 (p. 14)"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e30-c12-pituitary-vs-ectopic-testing-pattern",
+      "source_group_id": "g-16100ee3ca4dca163294",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Case — Pituitary vs Ectopic ACTH",
+      "tested_concept": "Pituitary ACTH adenomas show partial high-dose dexamethasone suppression, CRH or desmopressin responsiveness, and a high inferior petrosal to peripheral ACTH ratio, unlike ectopic ACTH tumors",
+      "stem": "High-dose dexamethasone partly suppresses her cortisol. Both ACTH and cortisol rise after CRH. The inferior petrosal to peripheral ACTH ratio is high. Which source best explains this pattern?",
+      "options": [
+        "An ectopic ACTH-secreting neuroendocrine tumor",
+        "A cortisol-secreting adrenal adenoma",
+        "Bilateral adrenal micronodular hyperplasia",
+        "A pituitary ACTH-secreting adenoma"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Pituitary corticotroph adenomas keep partial responsiveness to feedback and to CRH, so high-dose dexamethasone suppresses some cortisol and CRH raises ACTH and cortisol. Step 2. A high inferior petrosal to peripheral ACTH ratio shows that the ACTH is coming from the pituitary. Ectopic ACTH tumors lack these responses and have a low ratio.",
+      "choice_rationales": [
+        "Incorrect. Ectopic ACTH tumors do not respond to high-dose dexamethasone or CRH and have a low petrosal-to-peripheral ACTH ratio.",
+        "Incorrect. An autonomous adrenal adenoma is ACTH-independent, so ACTH would be below 5 pg/mL and would not rise after CRH.",
+        "Incorrect. Micronodular hyperplasia is also ACTH-independent, so it cannot give a CRH-induced ACTH rise or a high petrosal ratio.",
+        "Correct. Partial high-dose dexamethasone suppression, a CRH response, and a high petrosal-to-peripheral ratio together identify a pituitary source (Cushing disease)."
+      ],
+      "condition_name": "Cushing Disease vs Ectopic ACTH",
+      "condition_overview": "Pituitary ACTH adenomas show some high-dose dexamethasone suppression, CRH or desmopressin responses, and a high inferior petrosal to peripheral ACTH ratio. Ectopic tumors lack these.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 14
+        }
+      ],
+      "case_id": "case-e30-cushing-workup",
+      "scenario": "A 29-year-old woman has gained 25 pounds over one year despite diet and walking. She reports depression and irregular menses. Examination shows reddish-purple abdominal striae wider than 1 cm, facial plethora, and easy bruising.",
+      "lead_in": "Which source best explains the pattern of response to the localization tests?",
+      "choice_images": [
+        [],
+        [],
+        [],
+        [
+          {
+            "image": "assets/display/lec-9748b74dcf783ed212e14a.webp",
+            "caption": "Additional tests for ACTH-dependent Cushing’s syndrome",
+            "source": "Lecture E30 (p. 14)"
+          }
+        ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e30-c13-hyponatremia-hyperkalemia-mechanism",
+      "source_group_id": "g-7edea6a96504efd4c966",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Case — Electrolytes in Primary Adrenal Insufficiency",
+      "tested_concept": "Glucocorticoid deficiency raises vasopressin and causes hyponatremia, and mineralocorticoid deficiency causes hyperkalemia characteristic of primary adrenal insufficiency",
+      "stem": "Which mechanism explains her low sodium and high potassium?",
+      "options": [
+        "Aldosterone excess wastes potassium, and cortisol excess traps water through vasopressin",
+        "Low cortisol raises vasopressin and traps water, while low aldosterone retains potassium",
+        "High ACTH directly causes renal sodium loss and potassium retention through its receptor",
+        "Insulin deficiency drives sodium into cells and potassium out of cells within minutes"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Glucocorticoid deficiency raises vasopressin, so free water is retained and sodium falls. Step 2. Mineralocorticoid deficiency reduces distal potassium secretion, so potassium rises. Together with hypotension, weight loss, and weakness this pattern points to primary adrenal insufficiency.",
+      "choice_rationales": [
+        "Incorrect. This describes the opposite state. Aldosterone excess causes hypokalemia, and cortisol excess does not explain hypotension or hyperkalemia here.",
+        "Correct. Cortisol deficiency increases vasopressin and impairs free-water excretion, causing hyponatremia. Aldosterone deficiency impairs distal potassium secretion, causing hyperkalemia.",
+        "Incorrect. ACTH has no direct renal sodium or potassium effect in the lecture. The electrolyte changes follow loss of cortisol and aldosterone.",
+        "Incorrect. Insulin deficiency is not part of this case. Her hypotension, weight loss, and electrolytes follow adrenal hormone loss."
+      ],
+      "condition_name": "Primary Adrenal Insufficiency Electrolytes",
+      "condition_overview": "Hyponatremia reflects increased vasopressin and impaired free-water excretion from glucocorticoid deficiency. Hyperkalemia reflects mineralocorticoid deficiency and is characteristic of primary disease.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 21
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 22
+        }
+      ],
+      "case_id": "case-e30-postop-adrenal-crisis",
+      "scenario": "A 32-year-old woman is hypotensive on the first day after surgery despite IV fluids. Serum sodium is 133 mEq/L and potassium is 5.8 mEq/L. She reports six months of poor appetite, progressive weakness, and a 15-pound weight loss.",
+      "lead_in": "What explains her sodium of 133 mEq/L and potassium of 5.8 mEq/L?",
+      "choice_images": [
+        [],
+        [
+          {
+            "image": "assets/display/exp-d3db09738727.webp",
+            "caption": "Adrenal Insufficiency",
+            "source": "Lecture E30"
+          }
+        ],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e30-c13-acute-crisis-fluids-hydrocortisone",
+      "source_group_id": "g-0988c8ee779e6cff8f07",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Clinical Case — Acute Adrenal Crisis Management (cross-lecture E27)",
+      "tested_concept": "Acute adrenal crisis needs IV saline with dextrose and high-dose IV hydrocortisone, then a taper to oral replacement (E27 teaching applied to the E30 case)",
+      "stem": "She remains hypotensive despite fluids. What is the immediate management of her suspected adrenal crisis?",
+      "options": [
+        "IV saline with dextrose and high-dose IV hydrocortisone",
+        "Oral fludrocortisone alone, then discharge on hydrocortisone",
+        "Withhold steroids until a cosyntropin test is finished",
+        "IV vasopressor infusion without glucocorticoid until pressure normalizes"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Adrenal crisis is treated at once, so the E27 lecture teaches IV saline with dextrose and high-dose IV hydrocortisone until the patient is stable. Step 2. The dose is then tapered and the patient moves to oral replacement. Testing is done after stabilization.",
+      "choice_rationales": [
+        "Correct. E27 teaches IV saline with dextrose and high-dose IV hydrocortisone until stable, followed by a taper and oral replacement.",
+        "Incorrect. Oral fludrocortisone alone cannot replace glucocorticoid in a hypotensive patient, and it is not acute therapy.",
+        "Incorrect. Treatment is not delayed for testing. Crisis therapy starts first, and confirmatory testing follows stabilization.",
+        "Incorrect. Vasopressors without glucocorticoid fail because the hypotension comes from cortisol deficiency."
+      ],
+      "condition_name": "Adrenal Crisis Treatment",
+      "condition_overview": "Acute adrenal crisis is treated with IV saline and dextrose plus high-dose IV hydrocortisone until stable, then a taper to oral replacement (E27).",
+      "citations": [
+        {
+          "document": "E27 Corticosteroids and Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 15
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 24
+        }
+      ],
+      "case_id": "case-e30-postop-adrenal-crisis",
+      "scenario": "A 32-year-old woman is hypotensive on the first day after surgery despite IV fluids. Serum sodium is 133 mEq/L and potassium is 5.8 mEq/L. She reports six months of poor appetite, progressive weakness, and a 15-pound weight loss.",
+      "lead_in": "What is the immediate management of her crisis?",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-5671e9502e8b3c16ffb5.webp",
+            "caption": "Acute hydrocortisone treatment compared with long-term replacement",
+            "source": "Lecture E27 (p. 15)"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e30-c13-cosyntropin-confirmation",
+      "source_group_id": "g-fff6c72c9962c235ad77",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Case — Cosyntropin Stimulation Test",
+      "tested_concept": "After 250 mcg cosyntropin, cortisol below 18 mcg/dL (below 14 with newer assays) at 30 and 60 minutes is consistent with adrenal insufficiency, and recent central disease can give a false negative",
+      "stem": "After stabilization, a 250-mcg IV cosyntropin test is done with cortisol sampled at baseline, 30, and 60 minutes. Which result supports adrenal insufficiency?",
+      "options": [
+        "Cortisol above 18 mcg/dL at 30 minutes",
+        "A baseline cortisol above 20 mcg/dL",
+        "Cortisol below 18 mcg/dL at both 30 and 60 minutes",
+        "A cortisol that doubles between 30 and 60 minutes"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. A morning cortisol below 3 mcg/dL strongly suggests adrenal insufficiency, and if suspicion remains the cosyntropin test is done. Step 2. A stimulated cortisol below 18 mcg/dL at both 30 and 60 minutes, or below 14 mcg/dL with newer assays, is consistent with insufficiency. A normal result can be falsely reassuring in recent-onset central disease.",
+      "choice_rationales": [
+        "Incorrect. A stimulated cortisol above 18 mcg/dL means the adrenals respond to ACTH and argues against primary insufficiency.",
+        "Incorrect. A high baseline cortisol points away from adrenal insufficiency, since the lecture treats low morning values as the concern.",
+        "Correct. Failure of cortisol to reach 18 mcg/dL at both 30 and 60 minutes (14 with newer assays) is consistent with adrenal insufficiency.",
+        "Incorrect. A cortisol that rises well after stimulation shows adrenal reserve, which is the opposite of insufficiency."
+      ],
+      "condition_name": "Cosyntropin Stimulation Test",
+      "condition_overview": "Morning cortisol below 3 mcg/dL strongly suggests adrenal insufficiency. After 250 mcg IV cosyntropin, cortisol below 18 mcg/dL (or 14 with newer assays) at 30 and 60 minutes is consistent with insufficiency.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 23
+        }
+      ],
+      "case_id": "case-e30-postop-adrenal-crisis",
+      "scenario": "A 32-year-old woman is hypotensive on the first day after surgery despite IV fluids. Serum sodium is 133 mEq/L and potassium is 5.8 mEq/L. She reports six months of poor appetite, progressive weakness, and a 15-pound weight loss.",
+      "lead_in": "Which cosyntropin result supports adrenal insufficiency?",
+      "choice_images": [
+        [],
+        [],
+        [
+          {
+            "image": "assets/display/exp-d3db09738727.webp",
+            "caption": "Adrenal Insufficiency",
+            "source": "Lecture E30"
+          }
+        ],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e30-c13-replacement-primary-fludrocortisone",
+      "source_group_id": "g-e80b732b17d990292118",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Clinical Case — Replacement in Primary Adrenal Insufficiency",
+      "tested_concept": "Glucocorticoid replacement for all patients with adrenal insufficiency, fludrocortisone added for primary disease, stress-dose education, medical alert, and emergency IM injection",
+      "stem": "She is confirmed to have chronic primary adrenal insufficiency. Which discharge plan is correct?",
+      "options": [
+        "Hydrocortisone alone, because aldosterone is preserved in primary disease",
+        "Fludrocortisone alone, because glucocorticoid is replaced by the stress response",
+        "DHEA alone, with steroid dosing only when she feels unwell",
+        "Hydrocortisone plus fludrocortisone, stress-dose teaching, and an emergency IM injection kit"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. All patients need glucocorticoid replacement, and primary disease also needs fludrocortisone because the adrenal cortex loses aldosterone as well as cortisol. Step 2. Patients are taught stress dosing, wear medical-alert identification, and families learn emergency IM glucocorticoid injection. DHEA is only considered in women with persistent impaired well-being despite adequate replacement.",
+      "choice_rationales": [
+        "Incorrect. Aldosterone is lost in primary disease and preserved in central disease, so hydrocortisone alone is not enough here.",
+        "Incorrect. Fludrocortisone does not replace cortisol, and glucocorticoid replacement is required for everyone with adrenal insufficiency.",
+        "Incorrect. DHEA is not first-line replacement. It is considered only in women who stay unwell despite adequate glucocorticoid replacement.",
+        "Correct. Glucocorticoid is given to everyone, fludrocortisone is added for primary disease, and the patient needs stress-dose teaching, an alert bracelet, and emergency injection training."
+      ],
+      "condition_name": "Replacement Therapy in Adrenal Insufficiency",
+      "condition_overview": "All patients need glucocorticoid. Primary disease also needs fludrocortisone. Patients need stress-dose education, medical-alert identification, and emergency IM injection training.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 24
+        }
+      ],
+      "case_id": "case-e30-postop-adrenal-crisis",
+      "scenario": "A 32-year-old woman is hypotensive on the first day after surgery despite IV fluids. Serum sodium is 133 mEq/L and potassium is 5.8 mEq/L. She reports six months of poor appetite, progressive weakness, and a 15-pound weight loss.",
+      "lead_in": "Which discharge plan is correct for chronic primary adrenal insufficiency?",
+      "choice_images": [
+        [],
+        [],
+        [],
+        [
+          {
+            "image": "assets/display/exp-673cc42d917d.webp",
+            "caption": "Replacement therapy for adrenal insufficiency",
+            "source": "Lecture E27"
+          }
+        ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e30-c14-cah-virilization-shunt",
+      "source_group_id": "g-ff1ea15b6c8e8cb0c340",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Case — 21-Hydroxylase Block and Androgens",
+      "tested_concept": "21-hydroxylase deficiency lowers cortisol, raises ACTH, and shunts steroid precursors toward androgens, virilizing girls",
+      "stem": "The newborn is a girl with ambiguous genitalia. Why does the enzyme block virilize her?",
+      "options": [
+        "Low cortisol raises ACTH, and unused precursors shunt into androgens",
+        "Low cortisol lowers ACTH, so the adrenal cortex shrinks and makes less hormone",
+        "Excess aldosterone is converted directly into testosterone in the adrenal",
+        "High cortisol made behind the block stimulates the fetal gonads to make androgen"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The 21-hydroxylase block limits cortisol and aldosterone synthesis. Step 2. Low cortisol removes negative feedback, so ACTH rises and drives adrenal hyperplasia. Step 3. Precursors that cannot be completed down the cortisol or aldosterone paths are shunted toward androgen production, which virilizes an affected girl.",
+      "choice_rationales": [
+        "Correct. Low cortisol raises ACTH and adrenal hyperplasia, and the blocked precursors are shunted toward androgens.",
+        "Incorrect. Low cortisol raises ACTH because feedback is lost, so the cortex grows rather than shrinks.",
+        "Incorrect. Aldosterone is also reduced in this block and is not converted into testosterone.",
+        "Incorrect. Cortisol is low, not high, in 21-hydroxylase deficiency."
+      ],
+      "condition_name": "21-Hydroxylase Deficiency Pathway",
+      "condition_overview": "Reduced cortisol raises ACTH and adrenal hyperplasia, and precursors shunt toward androgens. Girls can be virilized with ambiguous genitalia.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 27
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 28
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 29
+        }
+      ],
+      "case_id": "case-e30-cah-neonate-fertility",
+      "scenario": "A newborn is found on screening to have a markedly elevated 17-hydroxyprogesterone, and the diagnosis is 21-hydroxylase deficiency.",
+      "lead_in": "Why does the enzyme block virilize an affected girl?",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-aa65fb1ad01e.webp",
+            "caption": "21-Hydroxylase Deficiency",
+            "source": "Lecture E30"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e30-c14-cah-first-month-salt-wasting",
+      "source_group_id": "g-d043bea38ff3ebd6e1c6",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Clinical Case — Salt-Wasting Crisis in CAH",
+      "tested_concept": "Untreated 21-hydroxylase deficiency can cause adrenal crisis in the first month of life, so daily glucocorticoid and mineralocorticoid replacement is taught",
+      "stem": "A boy with 21-hydroxylase deficiency looks normal at birth and is not treated. What is the main early danger?",
+      "options": [
+        "Pubarche or a growth spurt at ages 2 to 4 years, with no earlier danger",
+        "Adrenal crisis from cortisol and mineralocorticoid deficiency in the first month",
+        "Bilateral testicular adrenal rest tumors that cause infertility within the first month",
+        "Female infertility from impaired cervical mucus and endometrium in adulthood"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Boys may look normal at birth, so the diagnosis can be missed. Step 2. Untreated cortisol and mineralocorticoid deficiency can cause adrenal crisis in the first month of life. Daily glucocorticoid plus mineralocorticoid replacement prevents it. Pubarche or a growth spurt at ages 2 to 4 years and testicular adrenal rest tumors appear later.",
+      "choice_rationales": [
+        "Incorrect. Pubarche or a growth spurt at ages 2 to 4 years is a later feature in boys and is not the immediate danger.",
+        "Correct. Untreated cortisol and mineralocorticoid deficiency can cause adrenal crisis within the first month, so daily glucocorticoid and mineralocorticoid replacement is needed.",
+        "Incorrect. Testicular adrenal rest tumors develop later under chronic ACTH stimulation, mostly in adult men.",
+        "Incorrect. The patient is male. Cervical mucus impairment is a female infertility mechanism."
+      ],
+      "condition_name": "Salt-Wasting Crisis in CAH",
+      "condition_overview": "Girls can be virilized, and boys may appear normal at birth. Untreated cortisol and mineralocorticoid deficiency can cause adrenal crisis in the first month of life.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 29
+        }
+      ],
+      "case_id": "case-e30-cah-neonate-fertility",
+      "scenario": "A newborn is found on screening to have a markedly elevated 17-hydroxyprogesterone, and the diagnosis is 21-hydroxylase deficiency.",
+      "lead_in": "What is the main early danger of untreated deficiency in a boy who looks normal at birth?",
+      "choice_images": [
+        [],
+        [
+          {
+            "image": "assets/display/exp-aa65fb1ad01e.webp",
+            "caption": "21-Hydroxylase Deficiency",
+            "source": "Lecture E30"
+          }
+        ],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e30-c14-cah-female-infertility",
+      "source_group_id": "g-bc193a05436c2dfa897a",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Case — Female Infertility in CAH",
+      "tested_concept": "In women with CAH, adrenal progesterone impairs cervical mucus and endometrium and androgens suppress gonadotropins, causing anovulation",
+      "stem": "As an adult woman, she is infertile with poorly controlled 21-hydroxylase deficiency. Which mechanisms explain her infertility?",
+      "options": [
+        "Excess cortisol suppresses ovulation, and excess estrogen blocks implantation in the uterus",
+        "Excess aldosterone damages the ovary directly, and androgens thicken the endometrium",
+        "Excess progesterone impairs cervical mucus and endometrium, and androgens cause anovulation",
+        "Excess FSH exhausts the follicle pool, and progesterone thins the cervical mucus too far"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. In poorly controlled disease the adrenal makes excess progesterone, which impairs cervical mucus and the endometrium. Step 2. Androgen-mediated gonadotropin suppression causes anovulation. Both mechanisms reduce fertility.",
+      "choice_rationales": [
+        "Incorrect. Cortisol is low in this disease, and estrogen is not the cause of the impaired implantation described in the lecture.",
+        "Incorrect. Aldosterone is not an ovarian toxin in this pathway, and androgens do not thicken the endometrium.",
+        "Correct. Elevated adrenal progesterone impairs cervical mucus and endometrium, and androgen-mediated gonadotropin suppression causes anovulation.",
+        "Incorrect. Androgens suppress gonadotropins in this disease, so FSH is not elevated, and the cervical effect comes from excess progesterone."
+      ],
+      "condition_name": "Female Infertility in CAH",
+      "condition_overview": "In women, elevated adrenal progesterone impairs cervical mucus and endometrium, and androgen-mediated gonadotropin suppression causes anovulation.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 30
+        }
+      ],
+      "case_id": "case-e30-cah-neonate-fertility",
+      "scenario": "A newborn is found on screening to have a markedly elevated 17-hydroxyprogesterone, and the diagnosis is 21-hydroxylase deficiency.",
+      "lead_in": "Which mechanisms explain her infertility?",
+      "choice_images": [
+        [],
+        [],
+        [
+          {
+            "image": "assets/display/exp-aa65fb1ad01e.webp",
+            "caption": "21-Hydroxylase Deficiency",
+            "source": "Lecture E30"
+          }
+        ],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e30-c14-cah-male-gonadotropin-suppression",
+      "source_group_id": "g-c54566ad96461c32e7ae",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Case — Male Infertility in CAH",
+      "tested_concept": "In undertreated men with CAH, androgen-mediated gonadotropin suppression reduces testicular testosterone and spermatogenesis",
+      "stem": "An undertreated adult man has 21-hydroxylase deficiency and a low sperm count. Through what mechanism do adrenal androgens impair his fertility?",
+      "options": [
+        "They suppress gonadotropins, lowering testicular testosterone and spermatogenesis",
+        "They stimulate LH, increasing testicular testosterone and spermatogenesis",
+        "They destroy Sertoli cells directly and raise FSH",
+        "They raise cortisol, which blocks sperm maturation"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Androgen excess from the adrenal acts through negative feedback, suppressing gonadotropins. Step 2. Lower LH and FSH reduce testicular testosterone and spermatogenesis, even though circulating adrenal androgens are high. Chronic ACTH may also produce testicular adrenal rest tumors.",
+      "choice_rationales": [
+        "Correct. Androgen-mediated gonadotropin suppression reduces testicular testosterone and spermatogenesis.",
+        "Incorrect. Adrenal androgens suppress, not stimulate, gonadotropins, so testicular output falls.",
+        "Incorrect. The lecture describes feedback suppression of gonadotropins, not direct Sertoli cell destruction, and FSH is reduced rather than raised.",
+        "Incorrect. Cortisol is low in this disease, not raised."
+      ],
+      "condition_name": "Male Infertility in CAH",
+      "condition_overview": "In undertreated men, androgen-mediated gonadotropin suppression reduces testicular testosterone and spermatogenesis.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 30
+        }
+      ],
+      "case_id": "case-e30-cah-neonate-fertility",
+      "scenario": "A newborn is found on screening to have a markedly elevated 17-hydroxyprogesterone, and the diagnosis is 21-hydroxylase deficiency.",
+      "lead_in": "How do adrenal androgens impair fertility in an undertreated man?",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-aa65fb1ad01e.webp",
+            "caption": "21-Hydroxylase Deficiency",
+            "source": "Lecture E30"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e30-c15-benign-adenoma-ct-features",
+      "source_group_id": "g-57dd3afc644dd7f61bdd",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Case — Benign Adenoma CT Features",
+      "tested_concept": "Benign adrenal adenoma appears smooth, homogeneous, below 4 cm, below 10 HU unenhanced, with over 50% washout, unlike pheochromocytoma or carcinoma",
+      "stem": "Which CT description of the nodule best supports a benign adenoma?",
+      "options": [
+        "Heterogeneous vascular mass with attenuation above 10 HU and delayed washout",
+        "Smooth, homogeneous 2-cm mass with unenhanced attenuation below 10 HU",
+        "Irregular heterogeneous mass of 7 cm",
+        "Irregular heterogeneous mass with attenuation above 10 HU"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Benign adenomas are typically unilateral, smooth, homogeneous, and below 4 cm, without calcification, with unenhanced attenuation below 10 HU and over 50% contrast washout at 10 minutes. Step 2. For a small mass under 4 cm with unenhanced density below 10 HU, washout testing is not needed. Pheochromocytoma is heterogeneous and vascular with delayed washout, and carcinoma is usually far larger than 4 cm.",
+      "choice_rationales": [
+        "Incorrect. A heterogeneous vascular mass with attenuation above 10 HU and delayed washout fits pheochromocytoma.",
+        "Correct. A small, smooth, homogeneous mass with unenhanced attenuation below 10 HU is a benign adenoma, and washout testing is unnecessary at this size and density.",
+        "Incorrect. A large irregular heterogeneous mass fits adrenocortical carcinoma, which is usually much larger than 4 cm.",
+        "Incorrect. Irregular heterogeneous masses with higher attenuation raise concern for metastasis or carcinoma."
+      ],
+      "condition_name": "Adrenal Incidentaloma Imaging",
+      "condition_overview": "Benign adenomas are smooth, homogeneous, below 4 cm, below 10 HU unenhanced, with over 50% washout at 10 minutes. Pheochromocytoma is heterogeneous and vascular, with delayed washout.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 33
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 34
+        }
+      ],
+      "case_id": "case-e30-incidentaloma-aldosteronism-pheo",
+      "scenario": "A 57-year-old man has a 2.1-cm left adrenal nodule found incidentally on CT during evaluation of pneumonia.",
+      "lead_in": "Which CT description best supports a benign adenoma?",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/e30-adrenal-ct-table-p34.webp",
+            "caption": "CT features separating a benign adenoma from other adrenal masses",
+            "source": "Lecture E30 (p. 34)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-a50ab0a339b9.webp",
+            "caption": "Imaging characteristics of benign adenomas",
+            "source": "Lecture E30"
+          }
+        ],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e30-c15-primary-aldosteronism-lab-pattern",
+      "source_group_id": "g-1761d3a302927b43d4bd",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Case — Primary Aldosteronism",
+      "tested_concept": "Primary aldosteronism shows high aldosterone, suppressed renin, and an aldosterone-to-renin ratio above 20 to 30",
+      "stem": "Screening finds severe hypertension, hypokalemia, and an aldosterone-to-renin ratio above 30. Which laboratory pattern fits primary aldosteronism?",
+      "options": [
+        "High aldosterone with suppressed renin",
+        "High aldosterone with high renin",
+        "Low aldosterone with suppressed renin",
+        "Low aldosterone with high renin"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. In primary aldosteronism the adrenal makes aldosterone autonomously, causing hypertension with or without hypokalemia. Step 2. Volume expansion and hypertension suppress renin, so aldosterone is high and renin is low, giving an aldosterone-to-renin ratio above 20 to 30.",
+      "choice_rationales": [
+        "Correct. Autonomous aldosterone raises the ratio above 20 to 30 and suppresses renin, so high aldosterone with low renin is the primary pattern.",
+        "Incorrect. High aldosterone with high renin describes secondary hyperaldosteronism, in which renin drives aldosterone, not primary autonomous production.",
+        "Incorrect. Low aldosterone does not explain hypokalemia or a ratio above 30.",
+        "Incorrect. Low aldosterone with high renin fits mineralocorticoid deficiency, as in primary adrenal insufficiency."
+      ],
+      "condition_name": "Primary Aldosteronism Screening",
+      "condition_overview": "Primary aldosteronism has elevated aldosterone, suppressed renin, and an aldosterone-to-renin ratio above 20 to 30, with young or severe hypertension and sometimes hypokalemia.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 35
+        }
+      ],
+      "case_id": "case-e30-incidentaloma-aldosteronism-pheo",
+      "scenario": "A 57-year-old man has a 2.1-cm left adrenal nodule found incidentally on CT during evaluation of pneumonia.",
+      "lead_in": "Which laboratory pattern confirms primary aldosteronism?",
+      "choice_images": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e30-c15-aldosteronism-bilateral-vs-adenoma-treatment",
+      "source_group_id": "g-49587b914790115455e9",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Clinical Case — Aldosteronism Treatment by Subtype",
+      "tested_concept": "Bilateral hyperplasia is treated with spironolactone or eplerenone, and unilateral aldosterone adenoma with adrenalectomy",
+      "stem": "Which treatment matches bilateral adrenal hyperplasia and a unilateral aldosterone-producing adenoma, respectively?",
+      "options": [
+        "Adrenalectomy, then spironolactone or eplerenone",
+        "Adrenalectomy for both",
+        "Spironolactone or eplerenone, then adrenalectomy",
+        "Spironolactone or eplerenone for both"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Bilateral hyperplasia is the more common subtype and is treated medically with a mineralocorticoid receptor antagonist, either spironolactone or eplerenone. Step 2. A unilateral aldosterone-producing adenoma is treated with adrenalectomy.",
+      "choice_rationales": [
+        "Incorrect. This reverses the subtype and treatment pairing.",
+        "Incorrect. Surgery is for the unilateral adenoma. Bilateral hyperplasia cannot be cured by removing one gland and is treated medically.",
+        "Correct. Bilateral hyperplasia is treated with spironolactone or eplerenone, and a unilateral aldosterone adenoma with adrenalectomy.",
+        "Incorrect. Medical therapy is the answer for hyperplasia, but a unilateral adenoma is treated surgically."
+      ],
+      "condition_name": "Primary Aldosteronism Subtype Treatment",
+      "condition_overview": "Bilateral hyperplasia is more common and is treated with spironolactone or eplerenone. Unilateral aldosterone adenoma is treated with adrenalectomy.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 35
+        }
+      ],
+      "case_id": "case-e30-incidentaloma-aldosteronism-pheo",
+      "scenario": "A 57-year-old man has a 2.1-cm left adrenal nodule found incidentally on CT during evaluation of pneumonia.",
+      "lead_in": "Which treatment matches each subtype of primary aldosteronism?",
+      "choice_images": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e30-c15-pheochromocytoma-preoperative-blockade-order",
+      "source_group_id": "g-eecd35cda6f59e96fbcb",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Clinical Case — Pheochromocytoma Preoperative Blockade",
+      "tested_concept": "Pheochromocytoma resection requires preoperative alpha-blockade, then beta-blockade and judicious fluids",
+      "stem": "Biochemical testing instead shows elevated plasma metanephrines in a patient with spells of headache, sweating, and palpitations. What preoperative sequence prevents an intraoperative hypertensive crisis?",
+      "options": [
+        "Beta-blockade first, then alpha-blockade, with judicious fluids",
+        "Beta-blockade alone, with judicious fluids and no alpha-blockade",
+        "Immediate resection with intraoperative blockade only, if needed",
+        "Alpha-blockade first, then beta-blockade, with judicious fluids"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Resection follows preoperative alpha-blockade to control the catecholamine-driven vasoconstriction. Step 2. Beta-blockade is added after alpha-blockade, with judicious fluids, to prevent an intraoperative hypertensive crisis. Beta-blockade without alpha-blockade leaves alpha-mediated vasoconstriction unopposed.",
+      "choice_rationales": [
+        "Incorrect. Starting beta-blockade first leaves alpha-mediated vasoconstriction unopposed and can worsen hypertension.",
+        "Incorrect. Beta-blockade alone does not control alpha-adrenergic vasoconstriction.",
+        "Incorrect. Operating without blockade risks a hypertensive crisis from tumor manipulation.",
+        "Correct. Alpha-blockade comes first, then beta-blockade and judicious fluids, so catecholamine surges do not cause intraoperative hypertensive crisis."
+      ],
+      "condition_name": "Pheochromocytoma Preoperative Management",
+      "condition_overview": "Pheochromocytoma resection follows preoperative alpha-blockade, then beta-blockade and judicious fluids, to prevent an intraoperative hypertensive crisis.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 36
+        }
+      ],
+      "case_id": "case-e30-incidentaloma-aldosteronism-pheo",
+      "scenario": "A 57-year-old man has a 2.1-cm left adrenal nodule found incidentally on CT during evaluation of pneumonia.",
+      "lead_in": "What preoperative sequence prevents an intraoperative hypertensive crisis?",
+      "choice_images": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e35-c18-glucose-corrected-sodium",
+      "source_group_id": "g-38f85e695aaf083fcdc6",
+      "collection": "E35",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Case — Glucose-Corrected Sodium",
+      "tested_concept": "Sodium should be corrected for glucose because hyperglycemia draws water out of cells and lowers the measured sodium",
+      "stem": "His measured sodium is 132 mEq/L with glucose 415 mg/dL. Why is the sodium corrected for glucose before it is interpreted?",
+      "options": [
+        "High glucose draws water out of cells and dilutes the measured sodium",
+        "High glucose directly lowers renal sodium reabsorption in the proximal tubule",
+        "High glucose raises the sodium assay result by chemical interference",
+        "High glucose causes true sodium depletion that insulin will correct"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Hyperglycemia is osmotically active and pulls water out of cells into the extracellular space. Step 2. The extra water dilutes sodium, so the measured value runs lower than the true value.",
+      "choice_rationales": [
+        "Correct. Glucose draws water out of cells, which dilutes extracellular sodium. The sodium is corrected for glucose so the water shift is not mistaken for sodium loss.",
+        "Incorrect. The lecture describes a water shift from cells, not a direct proximal tubular sodium effect, as the reason for correction.",
+        "Incorrect. The measured sodium is lowered by dilution, not raised by assay interference.",
+        "Incorrect. The correction accounts for water shifts, so insulin does not need to repair a true sodium deficit."
+      ],
+      "condition_name": "Glucose-Corrected Sodium in DKA",
+      "condition_overview": "Sodium is corrected for glucose because high glucose draws water out of cells and lowers the measured sodium.",
+      "citations": [
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 4
+        }
+      ],
+      "case_id": "case-e35-dka-electrolytes-insulin",
+      "scenario": "A 9-year-old boy with new type 1 diabetes is admitted in diabetic ketoacidosis. Glucose is 415 mg/dL, sodium 132 mEq/L, potassium 4.2 mEq/L, bicarbonate 9 mEq/L, and venous pH 7.2. He has dry mucous membranes and mildly low blood pressure.",
+      "lead_in": "Why is his measured sodium corrected for glucose?",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-edb31cd0909da3e13a9c93.webp",
+            "caption": "Potassium, phosphorus, sodium, and ketosis in DKA",
+            "source": "Lecture E35 (p. 4)"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e35-c18-iv-not-subcutaneous-insulin",
+      "source_group_id": "g-5e800b76bf3cd0d05da1",
+      "collection": "E35",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Case — Why IV Insulin in DKA",
+      "tested_concept": "IV regular insulin is used in DKA because hypovolemia impairs subcutaneous absorption and a depot can cause severe hypoglycemia after rehydration",
+      "stem": "A resident proposes a subcutaneous insulin dose before fluids are finished. Why is IV regular insulin given instead?",
+      "options": [
+        "Subcutaneous insulin cannot lower glucose at all in a patient with type 1 diabetes",
+        "Hypovolemia impairs absorption, and a depot can flood the circulation after rehydration",
+        "IV insulin avoids the need to check potassium or replace electrolytes first",
+        "Subcutaneous insulin causes ketoacidosis by suppressing glucagon release"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Hypovolemia constricts peripheral vessels, so a subcutaneous dose absorbs poorly. Step 2. A depot can build up and then flood the circulation once fluids restore blood flow, causing severe hypoglycemia. Step 3. IV regular insulin is predictable and needs much smaller amounts.",
+      "choice_rationales": [
+        "Incorrect. Type 1 diabetes depends on subcutaneous insulin in the long term, so the route is chosen for DKA's hypovolemia, not for efficacy.",
+        "Correct. Hypovolemia reduces absorption, and the stored depot can flood the circulation after resuscitation, so IV regular insulin is the predictable route.",
+        "Incorrect. IV insulin still drives potassium into cells, so potassium must be checked first.",
+        "Incorrect. Insulin does not cause ketoacidosis. Insulin deficiency does."
+      ],
+      "condition_name": "IV Insulin in DKA",
+      "condition_overview": "Hypovolemia constricts peripheral vessels, so subcutaneous insulin absorbs poorly and a depot can later flood the circulation. IV regular insulin is predictable.",
+      "citations": [
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 5
+        }
+      ],
+      "case_id": "case-e35-dka-electrolytes-insulin",
+      "scenario": "A 9-year-old boy with new type 1 diabetes is admitted in diabetic ketoacidosis. Glucose is 415 mg/dL, sodium 132 mEq/L, potassium 4.2 mEq/L, bicarbonate 9 mEq/L, and venous pH 7.2. He has dry mucous membranes and mildly low blood pressure.",
+      "lead_in": "Why is IV rather than subcutaneous insulin used first?",
+      "choice_images": [
+        [],
+        [
+          {
+            "image": "assets/display/lec-0dc595fba0e3451f3677f2.webp",
+            "caption": "Why IV regular insulin is used",
+            "source": "Lecture E35 (p. 5)"
+          }
+        ],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e35-c18-insulin-stops-ketogenesis",
+      "source_group_id": "g-7cd2089db970f78be46e",
+      "collection": "E35",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Case — Insulin Actions in DKA",
+      "tested_concept": "Insulin stops ketone production by inhibiting adipose hormone-sensitive lipase and hepatic ketogenesis",
+      "stem": "Which insulin action stops production of ketone bodies?",
+      "options": [
+        "Raising GLUT4 uptake in skeletal muscle and fat",
+        "Inhibiting hepatic gluconeogenesis and glycogenolysis",
+        "Inhibiting adipose hormone-sensitive lipase and hepatic ketogenesis",
+        "Moving potassium into cells through the Na⁺/H⁺ exchanger"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. In DKA, fatty acid breakdown supplies the three ketone bodies. Step 2. Insulin inhibits adipose hormone-sensitive lipase and suppresses hepatic ketogenesis, which closes the source of ketones. The other actions lower glucose or potassium, not ketones.",
+      "choice_rationales": [
+        "Incorrect. GLUT4 uptake lowers glucose in muscle and fat but does not stop ketone formation.",
+        "Incorrect. Reduced hepatic glucose output lowers glucose, not ketones.",
+        "Correct. Insulin inhibits adipose hormone-sensitive lipase and suppresses hepatic ketogenesis, shutting off the ketone supply.",
+        "Incorrect. Potassium shifts explain hypokalemia risk during treatment, not ketone production."
+      ],
+      "condition_name": "Insulin Actions in DKA",
+      "condition_overview": "Insulin restores GLUT4 uptake, inhibits hepatic glucose output, and inhibits adipose hormone-sensitive lipase and hepatic ketogenesis.",
+      "citations": [
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 5
+        }
+      ],
+      "case_id": "case-e35-dka-electrolytes-insulin",
+      "scenario": "A 9-year-old boy with new type 1 diabetes is admitted in diabetic ketoacidosis. Glucose is 415 mg/dL, sodium 132 mEq/L, potassium 4.2 mEq/L, bicarbonate 9 mEq/L, and venous pH 7.2. He has dry mucous membranes and mildly low blood pressure.",
+      "lead_in": "Which insulin action stops ketone production?",
+      "choice_images": [
+        [],
+        [],
+        [
+          {
+            "image": "assets/display/lec-0dc595fba0e3451f3677f2.webp",
+            "caption": "Why IV regular insulin is used",
+            "source": "Lecture E35 (p. 5)"
+          }
+        ],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e35-c18-infection-impaired-chemotaxis",
+      "source_group_id": "g-a554cd7e557dd8d56d44",
+      "collection": "E35",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Case — Infection Risk in Diabetes",
+      "tested_concept": "Diabetes predisposes to infection through impaired white cell chemotaxis and opsonization, and infection precipitates DKA",
+      "stem": "A urinary tract infection is found as the trigger. Why does diabetes predispose to infection?",
+      "options": [
+        "Excess antibody production against bacteria",
+        "Low glucose in urine that starves bacteria",
+        "Overactive complement that clears pathogens too fast",
+        "Impaired white cell chemotaxis and opsonization"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. The filled handout names impaired white cell chemotaxis and opsonization as the reason diabetes predisposes to infection. Step 2. Glucose-rich urine also feeds microbes, as in a urinary tract infection. Infection then raises counter-regulatory hormones and can precipitate DKA.",
+      "choice_rationales": [
+        "Incorrect. Diabetes does not cause excess protective antibody production.",
+        "Incorrect. Urine in diabetes contains excess glucose, not too little, and it feeds microbes.",
+        "Incorrect. Overactive complement is not the described mechanism. Immune function is impaired.",
+        "Correct. The filled handout attributes infection risk to impaired white cell chemotaxis and opsonization."
+      ],
+      "condition_name": "Infection as a DKA Precipitant",
+      "condition_overview": "Infection is a major precipitant of DKA, and diabetes predisposes to infection through impaired white cell chemotaxis and opsonization.",
+      "citations": [
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis Blank Filled.pdf",
+          "page": 2
+        },
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis Blank Filled.pdf",
+          "page": 3
+        }
+      ],
+      "case_id": "case-e35-dka-electrolytes-insulin",
+      "scenario": "A 9-year-old boy with new type 1 diabetes is admitted in diabetic ketoacidosis. Glucose is 415 mg/dL, sodium 132 mEq/L, potassium 4.2 mEq/L, bicarbonate 9 mEq/L, and venous pH 7.2. He has dry mucous membranes and mildly low blood pressure.",
+      "lead_in": "Why does diabetes predispose to infection that can precipitate DKA?",
+      "choice_images": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e35-c19-fasting-high-adjust-basal",
+      "source_group_id": "g-b12eb194df37a65ebdad",
+      "collection": "E35",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Clinical Case — Basal vs Mealtime Adjustment",
+      "tested_concept": "Basal insulin is judged by fasting and premeal glucose, and mealtime insulin by glucose 1 to 2 hours after eating",
+      "stem": "Her fasting glucose values run high, but her glucose 1 to 2 hours after meals is within range. Which dose should be adjusted?",
+      "options": [
+        "Mealtime insulin, judged by 1 to 2 hour postprandial values",
+        "Basal insulin, judged by fasting and premeal values",
+        "Both doses equally, regardless of timing",
+        "Neither, because only the HbA1c guides dosing"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Basal insulin is judged by fasting and premeal glucose. Step 2. Mealtime insulin is judged by glucose 1 to 2 hours after eating. Her mealtime coverage works, so the fasting rise points to the basal dose.",
+      "choice_rationales": [
+        "Incorrect. Mealtime insulin is judged by postprandial values, which are in range here.",
+        "Correct. Basal insulin is judged by fasting and premeal values, and these are high.",
+        "Incorrect. The pattern isolates the problem, so adjusting both would risk hypoglycemia.",
+        "Incorrect. HbA1c is a long-term average and cannot localize the time of day of a problem."
+      ],
+      "condition_name": "Matching Glucose Timing to Insulin Dose",
+      "condition_overview": "Judge basal insulin by fasting and premeal glucose and mealtime insulin by glucose 1 to 2 hours after eating.",
+      "citations": [
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 11
+        },
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 12
+        }
+      ],
+      "case_id": "case-e35-t1dm-adjustments-screening",
+      "scenario": "A 25-year-old woman with type 1 diabetes since childhood has no complications and can sense hypoglycemia. She weighs 64 kg and wants tight control. She now has insurance that covers injectable insulin but no pump or continuous glucose monitor.",
+      "lead_in": "Which dose should be adjusted?",
+      "choice_images": [
+        [],
+        [
+          {
+            "image": "assets/display/lec-528f72ba630eb75dcd51c5.webp",
+            "caption": "Insulin preparation time-action curves",
+            "source": "Lecture E35 (p. 9)"
+          }
+        ],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e35-c19-postprandial-peak-high-hba1c",
+      "source_group_id": "g-4c172f2e1cb20af42a59",
+      "collection": "E35",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Case — ADA Goals Interpretation",
+      "tested_concept": "ADA goals are HbA1c below 7.0%, premeal glucose 80 to 130 mg/dL, and peak after-meal glucose below 180 mg/dL, and after-meal glucose is checked when HbA1c is high despite good premeal values",
+      "stem": "Her HbA1c is 7.8%, and premeal capillary glucose values are 80 to 130 mg/dL. Where should the search for the cause of the elevated HbA1c focus?",
+      "options": [
+        "Glucose 1 to 2 hours after meals, with a goal below 180 mg/dL",
+        "Fasting glucose only, with a goal of 80 to 130 mg/dL",
+        "Weekly HbA1c repeats until it falls below 7.0%",
+        "Hypoglycemia unawareness, since premeal values are normal"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. The ADA goals for many nonpregnant adults are HbA1c below 7.0%, premeal glucose 80 to 130 mg/dL, and peak after-meal glucose below 180 mg/dL. Step 2. When HbA1c is high despite good premeal values, the lecture directs attention to after-meal glucose measured 1 to 2 hours after the start of the meal.",
+      "choice_rationales": [
+        "Correct. Premeal values are at goal, so the excess exposure is likely after meals, where the goal is below 180 mg/dL.",
+        "Incorrect. Premeal and fasting values already meet the 80 to 130 mg/dL goal.",
+        "Incorrect. HbA1c reflects about 8 to 12 weeks of glucose, so weekly repeats tell nothing new.",
+        "Incorrect. Normal premeal values do not suggest hypoglycemia, and she can sense hypoglycemia."
+      ],
+      "condition_name": "ADA Glycemic Goals",
+      "condition_overview": "ADA goals for many nonpregnant adults are HbA1c below 7.0%, premeal glucose 80 to 130 mg/dL, and peak after-meal glucose below 180 mg/dL. High HbA1c despite good premeal values points to after-meal glucose.",
+      "citations": [
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 13
+        }
+      ],
+      "case_id": "case-e35-t1dm-adjustments-screening",
+      "scenario": "A 25-year-old woman with type 1 diabetes since childhood has no complications and can sense hypoglycemia. She weighs 64 kg and wants tight control. She now has insurance that covers injectable insulin but no pump or continuous glucose monitor.",
+      "lead_in": "Where should she look for the cause of the elevated HbA1c?",
+      "choice_images": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e35-c19-hba1c-time-window",
+      "source_group_id": "g-0e9eb6db0c3455d10cb4",
+      "collection": "E35",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Case — HbA1c Time Window",
+      "tested_concept": "HbA1c reflects about 8 to 12 weeks of glucose through irreversible glycation across the 90 to 120-day red cell life",
+      "stem": "She asks to check her HbA1c every week after each dose change. Why would a weekly HbA1c tell her nothing new?",
+      "options": [
+        "It reflects only the last 24 hours of glucose, like a fingerstick",
+        "It changes only when fasting glucose changes, not after-meal glucose",
+        "It reflects about 8 to 12 weeks of glucose through irreversible glycation",
+        "It measures insulin antibodies rather than glucose exposure"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. HbA1c is irreversible enzyme-free glycation of hemoglobin that depends on how much glucose is present. Step 2. It lasts the 90 to 120-day life of the red cell and reflects about 8 to 12 weeks of glucose. Weekly checks therefore add nothing, and meters or logs guide short-term dosing.",
+      "choice_rationales": [
+        "Incorrect. The last 24 hours of glucose is captured by meter or continuous monitor data, not by HbA1c.",
+        "Incorrect. HbA1c reflects overall glucose exposure, including after-meal glucose, not only fasting values.",
+        "Correct. HbA1c is irreversible glycation over the red cell lifespan and reflects about 8 to 12 weeks of glucose.",
+        "Incorrect. HbA1c measures glycated hemoglobin, not antibodies."
+      ],
+      "condition_name": "HbA1c Mechanism and Time Window",
+      "condition_overview": "HbA1c is irreversible enzyme-free glycation that reflects about 8 to 12 weeks of glucose and depends on the 90 to 120-day life of the red cell. Normal is 4.0 to 5.6%.",
+      "citations": [
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis Blank Filled.pdf",
+          "page": 6
+        }
+      ],
+      "case_id": "case-e35-t1dm-adjustments-screening",
+      "scenario": "A 25-year-old woman with type 1 diabetes since childhood has no complications and can sense hypoglycemia. She weighs 64 kg and wants tight control. She now has insurance that covers injectable insulin but no pump or continuous glucose monitor.",
+      "lead_in": "Why does a weekly HbA1c tell her nothing new?",
+      "choice_images": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e35-c19-pregnancy-plans-stricter-targets",
+      "source_group_id": "g-977d1978cb728fef42d7",
+      "collection": "E35",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Clinical Case — History Before Intensifying Therapy",
+      "tested_concept": "Pregnancy plans are part of the pre-intensification history because pregnancy needs stricter glycemic targets",
+      "stem": "She is a woman of reproductive age planning to intensify therapy. Which history item changes her glycemic targets?",
+      "options": [
+        "Plans for pregnancy, because pregnancy needs stricter targets",
+        "Her normal body mass index, because normal weight loosens targets",
+        "Absence of complications, because this removes the need for screening",
+        "Her ability to sense hypoglycemia, because this removes the need for glucagon"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Before intensifying therapy, the lecture lists current insulin, technique, glucose data, hypoglycemia history, lifestyle, access, and readiness. Step 2. It singles out pregnancy plans because pregnancy needs stricter targets, so this item changes how tightly glucose is controlled.",
+      "choice_rationales": [
+        "Correct. Pregnancy plans are emphasized because pregnancy requires stricter glycemic targets.",
+        "Incorrect. Normal BMI does not loosen glucose targets. Her tight-control goal suits a young patient without complications.",
+        "Incorrect. Screening for complications is still done, and absence of complications at present does not remove the need for it.",
+        "Incorrect. Intact hypoglycemia sensing is good, but glucagon rescue and a carried fast sugar remain part of the safety plan."
+      ],
+      "condition_name": "Pre-Intensification History",
+      "condition_overview": "Before intensifying therapy ask about current insulin, technique, glucose data, hypoglycemia, lifestyle, access, and pregnancy plans, which require stricter targets.",
+      "citations": [
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 8
+        }
+      ],
+      "case_id": "case-e35-t1dm-adjustments-screening",
+      "scenario": "A 25-year-old woman with type 1 diabetes since childhood has no complications and can sense hypoglycemia. She weighs 64 kg and wants tight control. She now has insurance that covers injectable insulin but no pump or continuous glucose monitor.",
+      "lead_in": "Which history item changes her glycemic targets?",
+      "choice_images": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e35-c19-screening-timing-type1-vs-type2",
+      "source_group_id": "g-af566d69158755c31ef2",
+      "collection": "E35",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Clinical Case — Complication Screening Timing",
+      "tested_concept": "Yearly screening begins 5 years after diagnosis in type 1 diabetes and at diagnosis in type 2 diabetes",
+      "stem": "When does yearly microvascular complication screening begin in type 1 diabetes and in type 2 diabetes, respectively?",
+      "options": [
+        "At diagnosis, and 5 years after diagnosis",
+        "5 years after diagnosis, and at diagnosis",
+        "5 years after diagnosis for both",
+        "At diagnosis for both"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Type 1 diabetes is recognized early because of acute insulin deficiency, so yearly microvascular screening starts 5 years after diagnosis. Step 2. Type 2 diabetes is insidious, so silent infarction, nephropathy, retinopathy, or neuropathy may already be present and screening starts at diagnosis.",
+      "choice_rationales": [
+        "Incorrect. This reverses the timing.",
+        "Correct. Screening begins 5 years after diagnosis in type 1 diabetes and at diagnosis in type 2 diabetes.",
+        "Incorrect. Type 2 diabetes is insidious, so waiting 5 years could miss complications already present.",
+        "Incorrect. The lecture delays type 1 screening until 5 years after diagnosis."
+      ],
+      "condition_name": "Complication Screening Timing",
+      "condition_overview": "In type 1 diabetes, screen yearly for microvascular disease starting 5 years after diagnosis. In type 2 diabetes, screen yearly starting at diagnosis.",
+      "citations": [
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 8
+        },
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 17
+        }
+      ],
+      "case_id": "case-e35-t1dm-adjustments-screening",
+      "scenario": "A 25-year-old woman with type 1 diabetes since childhood has no complications and can sense hypoglycemia. She weighs 64 kg and wants tight control. She now has insurance that covers injectable insulin but no pump or continuous glucose monitor.",
+      "lead_in": "When does yearly microvascular screening begin in type 1 versus type 2 diabetes?",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-c7e51cb06229fb38837236.webp",
+            "caption": "Type 2 diabetes complication screening at diagnosis",
+            "source": "Lecture E35 (p. 17)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-18547a2a21bae2c86adeeb.webp",
+            "caption": "Type 1 diabetes complication screening from five years after diagnosis",
+            "source": "Lecture E35 (p. 8)"
+          }
+        ],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e35-c20-metabolic-syndrome-three-traits",
+      "source_group_id": "g-3aed1bba8e7443aa5e55",
+      "collection": "E35",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Case — Metabolic Syndrome Criteria",
+      "tested_concept": "Metabolic syndrome needs any 3 of 5 traits, and the patient meets it on triglycerides, HDL, and blood pressure",
+      "stem": "Which three traits in her data satisfy the metabolic syndrome criteria?",
+      "options": [
+        "Waist circumference, triglycerides, and fasting glucose",
+        "LDL cholesterol, HbA1c, and albuminuria",
+        "BMI, LDL cholesterol, and waist circumference",
+        "Triglycerides, HDL cholesterol, and blood pressure"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Metabolic syndrome requires any 3 of 5 traits: waist, triglycerides, HDL, blood pressure, and fasting glucose. Step 2. In a woman the cutoffs are triglycerides 150 mg/dL or higher, HDL 50 mg/dL or lower, and blood pressure 130/85 or higher or treated. She meets all three, with triglycerides 302, HDL 37, and 144/95 on two drugs. Waist and a fasting glucose were not measured.",
+      "choice_rationales": [
+        "Incorrect. Waist circumference was not measured and no fasting glucose value is given, so these cannot be credited.",
+        "Incorrect. LDL, HbA1c, and albuminuria are not among the five metabolic syndrome traits.",
+        "Incorrect. BMI and LDL are not metabolic syndrome traits, and waist was not measured.",
+        "Correct. Triglycerides 302, HDL 37, and treated blood pressure of 144/95 meet three of the five criteria."
+      ],
+      "condition_name": "Metabolic Syndrome",
+      "condition_overview": "Metabolic syndrome is any 3 of 5: waist, triglycerides 150 or higher, HDL 50 or lower in women, blood pressure 130/85 or higher or treated, and fasting glucose 100 or higher or treated.",
+      "citations": [
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 15
+        }
+      ],
+      "case_id": "case-e35-t2dm-metabolic-syndrome-acei",
+      "scenario": "A 62-year-old woman has hypertension, hyperlipidemia, and newly confirmed type 2 diabetes. She takes amlodipine, hydrochlorothiazide, and aspirin. Her BMI is 36.6, blood pressure 144/95 mmHg, HbA1c 10.1%, HDL 37 mg/dL, LDL 176 mg/dL, triglycerides 302 mg/dL, and urine albumin-to-creatinine ratio 158 mg/g.",
+      "lead_in": "Which three traits satisfy metabolic syndrome in her data?",
+      "choice_images": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e35-c20-diabetes-coronary-equivalent-risk",
+      "source_group_id": "g-af39edaa1ecd37486991",
+      "collection": "E35",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Case — Diabetes as Coronary Equivalent",
+      "tested_concept": "Diabetes is a coronary disease equivalent, so infarction risk matches that of someone without diabetes who has already had an infarction",
+      "stem": "How does her diabetes change her risk of myocardial infarction?",
+      "options": [
+        "It matches that of a person without diabetes who has already had an infarction",
+        "It equals that of a person of her age with no diabetes or other risk factors",
+        "It is lower than average because she takes aspirin and a calcium channel blocker",
+        "It depends only on LDL, so the diabetes adds no independent risk"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Diabetes is a coronary disease equivalent. Step 2. Her infarction risk therefore matches that of someone without diabetes who has already had one, which supports statin therapy and strict blood pressure control. Adults with diabetes are twice as likely to die of heart disease or stroke.",
+      "choice_rationales": [
+        "Correct. Diabetes is a coronary disease equivalent, so infarction risk matches that of a person without diabetes who has already had an infarction.",
+        "Incorrect. Diabetes raises, not removes, cardiovascular risk.",
+        "Incorrect. Aspirin benefit for primary prevention is controversial and is weighed against GI bleeding, so it does not lower her risk to below average.",
+        "Incorrect. Diabetes carries independent vascular risk through glycation end products, dyslipidemia, hypertension, and sticky platelets."
+      ],
+      "condition_name": "Diabetes as Coronary Disease Equivalent",
+      "condition_overview": "Diabetes is a coronary disease equivalent. Adults with diabetes are twice as likely to die of heart disease or stroke.",
+      "citations": [
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 15
+        }
+      ],
+      "case_id": "case-e35-t2dm-metabolic-syndrome-acei",
+      "scenario": "A 62-year-old woman has hypertension, hyperlipidemia, and newly confirmed type 2 diabetes. She takes amlodipine, hydrochlorothiazide, and aspirin. Her BMI is 36.6, blood pressure 144/95 mmHg, HbA1c 10.1%, HDL 37 mg/dL, LDL 176 mg/dL, triglycerides 302 mg/dL, and urine albumin-to-creatinine ratio 158 mg/g.",
+      "lead_in": "How does diabetes change her coronary risk?",
+      "choice_images": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e35-c20-acei-cough-switch-to-arb",
+      "source_group_id": "g-d3f114edf77c2a020854",
+      "collection": "E35",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Clinical Case — ACE Inhibitor Cough",
+      "tested_concept": "If an ACE inhibitor causes cough, switch to an ARB to keep kidney protection without raising bradykinin",
+      "stem": "She is started on ramipril for albuminuria and hypertension. A dry cough develops. What is the best change?",
+      "options": [
+        "Stop all renin-angiotensin blockade permanently",
+        "Switch to hydrochlorothiazide monotherapy",
+        "Switch to an ARB such as losartan",
+        "Add a second ACE inhibitor"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. An ACE inhibitor widens the efferent arteriole and lowers glomerular pressure, which protects the kidney in albuminuria. Step 2. If it causes cough, switching to an ARB keeps the kidney protection without raising bradykinin.",
+      "choice_rationales": [
+        "Incorrect. Stopping blockade abandons the kidney protection that she needs for albuminuria.",
+        "Incorrect. Thiazides do not dilate the efferent arteriole and do not give the same glomerular protection.",
+        "Correct. An ARB such as losartan preserves kidney and blood pressure benefit without raising bradykinin, so the cough resolves.",
+        "Incorrect. A second ACE inhibitor would add to bradykinin and does not solve the cough."
+      ],
+      "condition_name": "ACE Inhibitor Cough and ARB Switch",
+      "condition_overview": "If an ACE inhibitor causes cough, switch to an ARB, which keeps kidney protection without raising bradykinin.",
+      "citations": [
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 17
+        }
+      ],
+      "case_id": "case-e35-t2dm-metabolic-syndrome-acei",
+      "scenario": "A 62-year-old woman has hypertension, hyperlipidemia, and newly confirmed type 2 diabetes. She takes amlodipine, hydrochlorothiazide, and aspirin. Her BMI is 36.6, blood pressure 144/95 mmHg, HbA1c 10.1%, HDL 37 mg/dL, LDL 176 mg/dL, triglycerides 302 mg/dL, and urine albumin-to-creatinine ratio 158 mg/g.",
+      "lead_in": "What is the best change if an ACE inhibitor causes cough?",
+      "choice_images": [
+        [],
+        [],
+        [
+          {
+            "image": "assets/display/lec-d113a82f3234ee8abf7049.webp",
+            "caption": "ACE inhibitor or ARB and blood pressure",
+            "source": "Lecture E35 (p. 17)"
+          }
+        ],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e30-e35-c21-t1dm-autoimmune-adrenal-insufficiency",
+      "source_group_id": "g-cbf83051eaad9c9d32f3",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Clinical Case — Autoimmune Addison Disease in Type 1 Diabetes (cross-lecture E30 + E35)",
+      "tested_concept": "Autoimmune primary adrenal insufficiency may accompany type 1 diabetes and presents with hyperpigmentation, hyperkalemia, hyponatremia, hypotension, and hypoglycemia",
+      "stem": "Which diagnosis best explains her findings?",
+      "options": [
+        "Autoimmune primary adrenal insufficiency",
+        "Central adrenal insufficiency from a pituitary mass",
+        "Lipohypertrophy at injection sites",
+        "Diabetic ketoacidosis"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Autoimmune Addison disease is the most common US cause of primary adrenal insufficiency and may accompany type 1 diabetes. Step 2. Hyperpigmentation, hyperkalemia, hyponatremia, hypotension, and weight loss favor primary disease over central disease. Cortisol deficiency also lowers glucose, so hypoglycemia can recur on a stable insulin dose.",
+      "choice_rationales": [
+        "Correct. Hyperpigmentation with hyperkalemia, hyponatremia, and hypotension in a patient with type 1 diabetes fits autoimmune primary adrenal insufficiency.",
+        "Incorrect. Central disease lacks ACTH-driven hyperpigmentation and hyperkalemia, because ACTH is low and aldosterone is preserved.",
+        "Incorrect. Lipohypertrophy changes insulin absorption but does not cause hyperpigmentation, hyperkalemia, or hypotension.",
+        "Incorrect. DKA means hyperglycemia with ketosis and acidosis, whereas she has recurrent low glucose."
+      ],
+      "condition_name": "Autoimmune Addison Disease with Type 1 Diabetes",
+      "condition_overview": "Autoimmune Addison disease is the commonest US cause of primary adrenal insufficiency and may accompany type 1 diabetes, Hashimoto thyroiditis, gonadal failure, or primary hypoparathyroidism.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 17
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 19
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 20
+        },
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 6
+        }
+      ],
+      "case_id": "case-e30-e35-t1dm-adrenal-glucose",
+      "scenario": "A 28-year-old woman with type 1 diabetes since childhood has had recurrent unexplained hypoglycemia on a stable insulin regimen. She also has fatigue, weight loss, darkened skin creases, blood pressure 92/58 mmHg, sodium 131 mEq/L, and potassium 5.6 mEq/L.",
+      "lead_in": "Which diagnosis best explains her recurrent hypoglycemia?",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-d3db09738727.webp",
+            "caption": "Adrenal Insufficiency",
+            "source": "Lecture E30"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
+    },
+    {
+      "question_id": "q-e30-e35-c21-cortisol-counterregulatory-hyperglycemia",
+      "source_group_id": "g-65b89814a98f3de6e9ce",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Clinical Case — Cortisol as a Counter-Regulatory Hormone (cross-lecture E30 + E35)",
+      "tested_concept": "Cortisol is a counter-regulatory hormone that opposes insulin, so glucocorticoid raises glucose",
+      "stem": "During a later illness she receives stress-dose glucocorticoid and her glucose rises despite usual insulin. Why?",
+      "options": [
+        "Glucocorticoid is converted directly into a ketone body",
+        "Cortisol is a counter-regulatory hormone that opposes insulin",
+        "Glucocorticoid destroys remaining beta cells within hours",
+        "Glucocorticoid lowers glucagon, which raises glucose"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. E35 lists cortisol with glucagon, catecholamines, and growth hormone as counter-regulatory hormones that surge in acute illness and outweigh insulin. Step 2. E30 also lists hyperglycemia among the signs of cortisol excess. Added glucocorticoid therefore opposes insulin action, and her insulin dose may need to rise during stress dosing.",
+      "choice_rationales": [
+        "Incorrect. Glucocorticoids are not converted into ketone bodies.",
+        "Correct. Cortisol is a counter-regulatory hormone, so glucocorticoid opposes insulin and raises glucose.",
+        "Incorrect. The mechanism is opposition to insulin action, not rapid beta-cell destruction.",
+        "Incorrect. Counter-regulatory hormones include glucagon, and glucocorticoid does not raise glucose by lowering it."
+      ],
+      "condition_name": "Cortisol as a Counter-Regulatory Hormone",
+      "condition_overview": "Glucagon, cortisol, catecholamines, and growth hormone are counter-regulatory hormones that surge in acute illness, and hyperglycemia is a feature of cortisol excess.",
+      "citations": [
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 4
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 5
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 24
+        }
+      ],
+      "case_id": "case-e30-e35-t1dm-adrenal-glucose",
+      "scenario": "A 28-year-old woman with type 1 diabetes since childhood has had recurrent unexplained hypoglycemia on a stable insulin regimen. She also has fatigue, weight loss, darkened skin creases, blood pressure 92/58 mmHg, sodium 131 mEq/L, and potassium 5.6 mEq/L.",
+      "lead_in": "Why does glucose rise when high-dose glucocorticoid is given during stress?",
+      "choice_images": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true
     }
   ],
   "cases": [
@@ -4331,6 +5963,92 @@
         "q-e35-c17-albuminuria-category-confirm",
         "q-e35-c17-glp1-sglt2-metformin-egfr",
         "q-e35-c17-statin-acei-finerenone-aspirin"
+      ]
+    },
+    {
+      "case_id": "case-e30-cushing-workup",
+      "lecture": "E30",
+      "title": "Case 12: The Striae That Spoke Up (E30)",
+      "question_ids": [
+        "q-e30-c12-exogenous-glucocorticoid-low-acth",
+        "q-e30-c12-two-abnormal-screens-required",
+        "q-e30-c12-acth-threshold-directs-localization",
+        "q-e30-c12-pituitary-vs-ectopic-testing-pattern"
+      ]
+    },
+    {
+      "case_id": "case-e30-postop-adrenal-crisis",
+      "lecture": "E30",
+      "title": "Case 13: The Pressure That Would Not Rise (E30)",
+      "question_ids": [
+        "q-e30-c13-hyponatremia-hyperkalemia-mechanism",
+        "q-e30-c13-acute-crisis-fluids-hydrocortisone",
+        "q-e30-c13-cosyntropin-confirmation",
+        "q-e30-c13-replacement-primary-fludrocortisone"
+      ]
+    },
+    {
+      "case_id": "case-e30-cah-neonate-fertility",
+      "lecture": "E30",
+      "title": "Case 14: The Precursors That Piled Up (E30)",
+      "question_ids": [
+        "q-e30-c14-cah-virilization-shunt",
+        "q-e30-c14-cah-first-month-salt-wasting",
+        "q-e30-c14-cah-female-infertility",
+        "q-e30-c14-cah-male-gonadotropin-suppression"
+      ]
+    },
+    {
+      "case_id": "case-e30-incidentaloma-aldosteronism-pheo",
+      "lecture": "E30",
+      "title": "Case 15: The Nodule Found by Accident (E30)",
+      "question_ids": [
+        "q-e30-c15-benign-adenoma-ct-features",
+        "q-e30-c15-primary-aldosteronism-lab-pattern",
+        "q-e30-c15-aldosteronism-bilateral-vs-adenoma-treatment",
+        "q-e30-c15-pheochromocytoma-preoperative-blockade-order"
+      ]
+    },
+    {
+      "case_id": "case-e35-dka-electrolytes-insulin",
+      "lecture": "E35",
+      "title": "Case 18: The Boy Who Was Dry and Acidotic (E35)",
+      "question_ids": [
+        "q-e35-c18-glucose-corrected-sodium",
+        "q-e35-c18-iv-not-subcutaneous-insulin",
+        "q-e35-c18-insulin-stops-ketogenesis",
+        "q-e35-c18-infection-impaired-chemotaxis"
+      ]
+    },
+    {
+      "case_id": "case-e35-t1dm-adjustments-screening",
+      "lecture": "E35",
+      "title": "Case 19: The Young Woman Who Wanted Tight Control (E35)",
+      "question_ids": [
+        "q-e35-c19-fasting-high-adjust-basal",
+        "q-e35-c19-postprandial-peak-high-hba1c",
+        "q-e35-c19-hba1c-time-window",
+        "q-e35-c19-pregnancy-plans-stricter-targets",
+        "q-e35-c19-screening-timing-type1-vs-type2"
+      ]
+    },
+    {
+      "case_id": "case-e35-t2dm-metabolic-syndrome-acei",
+      "lecture": "E35",
+      "title": "Case 20: The Patient Who Resisted Drugs (E35)",
+      "question_ids": [
+        "q-e35-c20-metabolic-syndrome-three-traits",
+        "q-e35-c20-diabetes-coronary-equivalent-risk",
+        "q-e35-c20-acei-cough-switch-to-arb"
+      ]
+    },
+    {
+      "case_id": "case-e30-e35-t1dm-adrenal-glucose",
+      "lecture": "E30",
+      "title": "Case 21: The Diabetic Who Kept Going Low (E30 + E35)",
+      "question_ids": [
+        "q-e30-e35-c21-t1dm-autoimmune-adrenal-insufficiency",
+        "q-e30-e35-c21-cortisol-counterregulatory-hyperglycemia"
       ]
     }
   ],

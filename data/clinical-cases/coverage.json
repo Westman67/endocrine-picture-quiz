@@ -48,10 +48,15 @@
       "status": "Reviewed and integrated (Post Quiz)",
       "tested_summary": [
         "Case 10 (3 items): Cushing syndrome specific physical clues, biochemical-first screening sequence, and mandatory pheochromocytoma exclusion before adrenal biopsy",
-        "Case 11 (3 items): Undertreated 21-hydroxylase CAH testicular adrenal rest tumors (TARTs), glucocorticoid ACTH suppression, and primary vs central adrenal insufficiency comparison"
+        "Case 11 (3 items): Undertreated 21-hydroxylase CAH testicular adrenal rest tumors (TARTs), glucocorticoid ACTH suppression, and primary vs central adrenal insufficiency comparison",
+        "Case 12 (4 items): exogenous glucocorticoid HPA suppression, two abnormal screening tests, ACTH below 5 versus above 20 pg/mL localization, and pituitary versus ectopic ACTH testing patterns",
+        "Case 13 (4 items): primary adrenal insufficiency electrolytes, acute crisis management (E27 cross-lecture), cosyntropin test interpretation, and glucocorticoid plus fludrocortisone replacement",
+        "Case 14 (4 items): 21-hydroxylase pathway virilization, first-month salt-wasting crisis, female infertility, and male gonadotropin suppression",
+        "Case 15 (4 items): benign adenoma CT features, primary aldosteronism lab pattern and subtype treatment, and pheochromocytoma alpha-then-beta blockade",
+        "Case 21 (2 items, cross-lecture with E35): autoimmune Addison disease with type 1 diabetes and cortisol as a counter-regulatory hormone"
       ],
       "gaps": [],
-      "basis": "6 schema-v2 Clinical Case items across 2 linked cases grounded in E30 Adrenal Disorders Blank Case Studies RLS and Detailed Notes."
+      "basis": "24 schema-v2 Clinical Case items across 6 linked cases grounded in E30 Adrenal Disorders Blank Case Studies RLS (pp. 5-37) and Detailed Notes, plus E27 p. 15 and E35 pp. 4, 6 for cross-lecture items."
     },
     "E32": {
       "total": 3,
@@ -66,10 +71,10 @@
       "text": 6
     },
     "E35": {
-      "total": 9,
+      "total": 21,
       "image": 1,
       "table": 0,
-      "text": 8
+      "text": 20
     }
   }
 }
