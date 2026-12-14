@@ -14586,6 +14586,140 @@
       ]
     },
     {
+      "question_id": "q-e30-incidentaloma-ct-attenuation-washout",
+      "source_group_id": "g-1f1effd103e6f9e70d3f",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "Adrenal Incidentaloma CT",
+      "tested_concept": "A benign adrenal adenoma usually has unenhanced attenuation under 10 HU and over 50% contrast washout at 10 minutes; higher attenuation with delayed washout is not typical of adenoma",
+      "stem": "A 52-year-old woman has an incidental 3 cm left adrenal mass. It measures 32 Hounsfield units on unenhanced CT and shows 35% contrast washout at 10 minutes. How should these findings be interpreted?",
+      "options": [
+        "Typical of a benign lipid-rich adenoma, so no workup for other adrenal masses is needed",
+        "Not typical of a benign adenoma, so pheochromocytoma, carcinoma, and metastasis must be considered",
+        "Benign because the mass is under 4 cm, so attenuation and washout values can be disregarded",
+        "Diagnostic of adrenocortical carcinoma, so no further test is needed to separate other tumors"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. A benign cortical adenoma usually measures under 10 HU without contrast and washes out more than 50% at 10 minutes. Step 2. This mass is above 10 HU with delayed washout, a pattern shared by pheochromocytoma, metastasis, and adrenocortical carcinoma.",
+      "choice_rationales": [
+        "Incorrect. A lipid-rich adenoma usually measures under 10 HU and washes out rapidly, unlike this mass.",
+        "Correct. High attenuation with washout under 50% does not fit a typical adenoma and does not by itself separate the other three.",
+        "Incorrect. Size under 4 cm is reassuring only together with benign imaging features.",
+        "Incorrect. These values are shared with pheochromocytoma and metastasis, and carcinoma is usually much larger than 4 cm."
+      ],
+      "condition_name": "Adrenal Incidentaloma CT Attenuation and Washout",
+      "condition_overview": "Benign adenoma pattern is under 10 HU unenhanced and over 50% washout at 10 minutes. Higher attenuation with delayed washout needs further consideration.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 34
+        }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/e30-adrenal-ct-table-p34.webp",
+            "caption": "CT features separating a benign adenoma from other adrenal masses",
+            "source": "Lecture E30 (p. 34)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/e30-adrenal-ct-table-p34.webp",
+            "caption": "CT features separating a benign adenoma from other adrenal masses",
+            "source": "Lecture E30 (p. 34)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/e30-adrenal-ct-table-p34.webp",
+            "caption": "CT features separating a benign adenoma from other adrenal masses",
+            "source": "Lecture E30 (p. 34)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/e30-adrenal-ct-table-p34.webp",
+            "caption": "CT features separating a benign adenoma from other adrenal masses",
+            "source": "Lecture E30 (p. 34)"
+          }
+        ]
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
+    },
+    {
+      "question_id": "q-e30-cortisol-adenoma-postop-replacement",
+      "source_group_id": "g-4d23658f3cd8ff54fe55",
+      "collection": "E30",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "Post-Adrenalectomy Adrenal Insufficiency",
+      "tested_concept": "A cortisol-secreting adenoma suppresses ACTH and atrophies the opposite adrenal, so temporary glucocorticoid replacement is needed after its removal",
+      "stem": "A woman has a cortisol-secreting adenoma of the right adrenal gland removed. Why does she need temporary glucocorticoid replacement after surgery?",
+      "options": [
+        "The left adrenal is atrophied because tumor cortisol has kept ACTH suppressed",
+        "Removing one adrenal gland permanently halves the maximal cortisol output",
+        "Chronically high ACTH from the tumor has exhausted the left adrenal cortex",
+        "The left zona glomerulosa can no longer respond to renin and angiotensin II"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Autonomous cortisol from the adenoma suppresses ACTH, so the normal cortex on both sides atrophies. Step 2. After removal, the remaining gland cannot make enough cortisol until the axis recovers. Aldosterone is regulated mainly by the renin system and is largely spared.",
+      "choice_rationales": [
+        "Correct. Low ACTH leaves the opposite cortex atrophic, and recovery of the axis takes time.",
+        "Incorrect. A healthy remaining adrenal can meet cortisol needs, so the problem is temporary suppression.",
+        "Incorrect. A cortisol-secreting adrenal adenoma lowers ACTH rather than raising it.",
+        "Incorrect. The zona glomerulosa is controlled mainly by renin and angiotensin II and is largely preserved."
+      ],
+      "condition_name": "Adrenal Suppression After Cortisol Adenoma Removal",
+      "condition_overview": "ACTH suppression atrophies the opposite adrenal. Glucocorticoid replacement bridges until the axis recovers.",
+      "citations": [
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 10
+        },
+        {
+          "document": "E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+          "page": 16
+        },
+        {
+          "document": "E25 Adrenal Pathology RLS.pdf",
+          "page": 16
+        }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-0f7096a7206a87a44a159d.webp",
+            "caption": "Adrenal Atrophy Healthy and Hyperplasia",
+            "source": "Lecture E25 (p. 14)"
+          }
+        ],
+        [],
+        [
+          {
+            "image": "assets/display/lec-0f7096a7206a87a44a159d.webp",
+            "caption": "Adrenal Atrophy Healthy and Hyperplasia",
+            "source": "Lecture E25 (p. 14)"
+          }
+        ],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
+    },
+    {
       "question_id": "q-e17-final-men-syndromes-ret-menin-congo-orphan",
       "collection": "E17",
       "exam_block": "quiz2",
