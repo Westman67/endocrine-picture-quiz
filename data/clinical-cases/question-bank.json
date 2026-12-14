@@ -3724,12 +3724,12 @@
       "study_skill": "management",
       "question_type": "management",
       "source_group_id": "g-40251ed7f50599c61329",
-      "condition_name": "DKA transition to subcutaneous insulin and pump safety",
-      "condition_overview": "Transition from IV regular insulin to subcutaneous basal-bolus therapy occurs when the child is alert with pH >7.3, HCO₃⁻ >18 mEq/L, and β-hydroxybutyrate <10 mg/dL. Insulin pumps use only rapid-acting insulin so pump failure triggers rapid DKA.",
-      "tested_concept": "DKA resolution criteria for switching to SC insulin (alert, pH >7.3, HCO₃⁻ >18 mEq/L, β-hydroxybutyrate <10 mg/dL) and why insulin pump failure causes rapid DKA (no long-acting basal depot on board)",
+      "condition_name": "Insulin pump safety",
+      "condition_overview": "Insulin pumps use only rapid-acting insulin, so pump failure triggers rapid DKA.",
+      "tested_concept": "Why insulin pump failure causes rapid DKA (no long-acting basal depot on board)",
       "scenario": "A 9-year-old boy with no significant medical history presents with 1 day of diffuse abdominal pain, nausea, and two episodes of vomiting after weeks of polyuria, polydipsia, polyphagia, and weight loss.\nExam — Alert, afebrile, mildly low BP, HR 116/min, RR 24/min, dry mucous membranes.\nLabs — Glucose 415 mg/dL, Na⁺ 132 mEq/L, K⁺ 4.2 mEq/L, Cl⁻ 96 mEq/L, HCO₃⁻ 9 mEq/L, venous pH 7.2, β-hydroxybutyrate 5 mmol/L, BUN 25 mg/dL, creatinine 1.2 mg/dL, urine glucose and ketones positive.",
-      "lead_in": "Once he is alert with pH >7.3, HCO₃⁻ >18 mEq/L, and β-hydroxybutyrate <10 mg/dL, his parents ask about an insulin pump for home therapy. Why can pump failure precipitate DKA much faster than basal-bolus injections?",
-      "stem": "Once he is alert with pH >7.3, HCO₃⁻ >18 mEq/L, and β-hydroxybutyrate <10 mg/dL, his parents ask about an insulin pump for home therapy. Why can pump failure precipitate DKA much faster than basal-bolus injections?",
+      "lead_in": "His parents ask about an insulin pump for home therapy. Why can pump failure precipitate DKA much faster than basal-bolus injections?",
+      "stem": "His parents ask about an insulin pump for home therapy. Why can pump failure precipitate DKA much faster than basal-bolus injections?",
       "options": [
         "Pumps deliver only rapid-acting insulin with no long-acting basal depot",
         "Pumps infuse regular insulin intravenously and deplete hepatic glycogen",
@@ -3737,7 +3737,7 @@
         "Pump users lose counter-regulatory glucagon protection during sleep"
       ],
       "correct_index": 0,
-      "explanation": "Step 1. Switching from IV regular insulin to subcutaneous therapy is safe once the patient is alert with pH >7.3, serum bicarbonate >18 mEq/L, and β-hydroxybutyrate <10 mg/dL. Step 2. An insulin pump delivers continuous micro-doses of rapid-acting insulin (3–5 hour duration) rather than a once-daily long-acting basal analog. If the infusion set kinks or the pump fails, insulin levels fall to zero within hours with no basal depot on board, rapidly triggering lipolysis and DKA.",
+      "explanation": "An insulin pump delivers continuous small doses of rapid-acting insulin and no long-acting basal analog. If the infusion set kinks or the pump fails, insulin levels fall within hours with no basal depot on board, which triggers lipolysis and DKA.",
       "choice_rationales": [
         "Correct. Insulin pumps infuse only rapid-acting insulin (3–5 hour duration) with no long-acting basal depot. If tubing kinks or delivery stops, circulating insulin vanishes within hours and triggers rapid lipolysis and DKA.",
         "Incorrect. Outpatient insulin pumps deliver subcutaneous rapid-acting insulin analogs (lispro, aspart, or glulisine), not intravenous regular insulin, and do not cause DKA by depleting hepatic glycogen.",
@@ -3775,7 +3775,68 @@
         ]
       ],
       "final_topic": "diabetes_adrenal",
-      "final_focus": true
+      "final_focus": true,
+      "previous_tested_concept": "DKA resolution criteria for switching to SC insulin (alert, pH >7.3, HCO₃⁻ >18 mEq/L, β-hydroxybutyrate <10 mg/dL) and why insulin pump failure causes rapid DKA (no long-acting basal depot on board)"
+    },
+    {
+      "question_id": "q-e35-c15-glucose-improves-dka-unresolved",
+      "collection": "E35",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "management",
+      "source_group_id": "g-ae28a67b0d8b72dc3167",
+      "condition_name": "DKA resolution monitoring",
+      "condition_overview": "Glucose can improve before ketoacidosis clears, so bicarbonate, anion gap and ketones are followed.",
+      "tested_concept": "Why improving glucose alone does not establish resolution of DKA",
+      "stem": "Consider an earlier point during his insulin infusion. His glucose has fallen from 415 to 180 mg/dL. Na⁺ is 134 mEq/L, Cl⁻ is 100 mEq/L, HCO₃⁻ is 12 mEq/L and blood ketones remain elevated. Which conclusion is most accurate?",
+      "options": [
+        "DKA has resolved because the glucose level has improved",
+        "DKA has resolved because the sodium level is near normal",
+        "DKA has changed into a primary respiratory acidosis",
+        "DKA persists because ketoacidosis has not yet cleared"
+      ],
+      "correct_index": 3,
+      "explanation": "The anion gap is still 22 mEq/L with low bicarbonate and raised ketones. Resolution is judged by bicarbonate, anion gap and ketones, not by glucose alone.",
+      "choice_rationales": [
+        "Incorrect. Falling glucose shows a response to treatment but does not show that ketoacid production has stopped and the acidosis has cleared.",
+        "Incorrect. Sodium is monitored during therapy but does not show whether ketoacidosis has resolved.",
+        "Incorrect. The low bicarbonate and raised anion gap indicate continuing metabolic acidosis.",
+        "Correct. Persistent ketones, low bicarbonate and a raised anion gap show that DKA has not resolved."
+      ],
+      "citations": [
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis Blank Filled.pdf",
+          "page": 1
+        },
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis Blank Filled.pdf",
+          "page": 2
+        },
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 5
+        },
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 6
+        }
+      ],
+      "choice_images": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false,
+      "case_id": "case-e35-pediatric-dka",
+      "scenario": "A 9-year-old boy with no significant medical history presents with 1 day of diffuse abdominal pain, nausea, and two episodes of vomiting after weeks of polyuria, polydipsia, polyphagia, and weight loss.\nExam — Alert, afebrile, mildly low BP, HR 116/min, RR 24/min, dry mucous membranes.\nLabs — Glucose 415 mg/dL, Na⁺ 132 mEq/L, K⁺ 4.2 mEq/L, Cl⁻ 96 mEq/L, HCO₃⁻ 9 mEq/L, venous pH 7.2, β-hydroxybutyrate 5 mmol/L, BUN 25 mg/dL, creatinine 1.2 mg/dL, urine glucose and ketones positive.",
+      "lead_in": "Consider an earlier point during his insulin infusion. His glucose has fallen from 415 to 180 mg/dL. Na⁺ is 134 mEq/L, Cl⁻ is 100 mEq/L, HCO₃⁻ is 12 mEq/L and blood ketones remain elevated. Which conclusion is most accurate?"
     },
     {
       "question_id": "q-e35-c16-insulin-curves-basal-bolus",
@@ -4246,7 +4307,11 @@
       "question_ids": [
         "q-e35-c15-anion-gap-dka-precipitant",
         "q-e35-c15-fluids-first-potassium-no-bolus",
-        "q-e35-c15-transition-criteria-pump-dka"
+        "q-e35-c15-transition-criteria-pump-dka",
+        "q-e35-c15-glucose-improves-dka-unresolved"
+      ],
+      "previous_question_counts": [
+        3
       ]
     },
     {

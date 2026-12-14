@@ -49,7 +49,7 @@ test('resuming an older Physiology session keeps its draft and retired attempt h
 
 test('loading saved progress merges earlier wording into the revised concept total', () => {
     const edited = [...pathBank, ...casesBank].filter(q => q.previous_tested_concept);
-    assert.equal(edited.length, 4);
+    assert.equal(edited.length, 5);
     assert(edited.some(q => q.question_id === 'q-e25-primary-hyperaldosteronism-arr-workup'));
     const progress = empty();
     for (const q of edited) {
@@ -393,12 +393,12 @@ test('Quiz 1 (E1-E9 + EX.1-EX.5), Quiz 2 (E10-E23 + EX.6-EX.12), and Post Quiz (
         ['E25', 20, 'postquiz'],
         ['E27', 18, 'postquiz'],
         ['E28', 14, 'postquiz'],
-        ['E29', 20, 'postquiz'],
+        ['E29', 21, 'postquiz'],
         ['E30', 8, 'postquiz'],
-        ['E31', 18, 'postquiz'],
+        ['E31', 19, 'postquiz'],
         ['E32', 11, 'postquiz'],
         ['E34', 12, 'postquiz'],
-        ['E35', 8, 'postquiz'],
+        ['E35', 9, 'postquiz'],
     ]) {
         const qs = allCore.filter(q => q.collection === lec);
         assert.equal(qs.length, expectedCount, `expected ${expectedCount} ${lec} questions, got ${qs.length}`);

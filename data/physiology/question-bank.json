@@ -21505,13 +21505,7 @@
         }
       ],
       "choice_images": [
-        [
-          {
-            "image": "assets/display/exp-50b01925a071.webp",
-            "caption": "Glucagon and FFA Effects on Liver",
-            "source": "Lecture E28"
-          }
-        ],
+        [],
         [],
         [
           {
@@ -21577,13 +21571,7 @@
         }
       ],
       "choice_images": [
-        [
-          {
-            "image": "assets/display/exp-50b01925a071.webp",
-            "caption": "Glucagon and FFA Effects on Liver",
-            "source": "Lecture E28"
-          }
-        ],
+        [],
         [],
         [],
         []
@@ -21632,13 +21620,7 @@
         }
       ],
       "choice_images": [
-        [
-          {
-            "image": "assets/display/exp-3e40add77729.webp",
-            "caption": "Biphasic Insulin Secretion",
-            "source": "Lecture E28"
-          }
-        ],
+        [],
         [
           {
             "image": "assets/display/lec-f58fc630e34d5c187a8292f2.webp",
@@ -21653,13 +21635,7 @@
             "source": "Lecture E28"
           }
         ],
-        [
-          {
-            "image": "assets/display/exp-a42fd9f06c68.webp",
-            "caption": "Isolated Islet Insulin Secretion Curve",
-            "source": "Lecture E28"
-          }
-        ]
+        []
       ],
       "final_topic": "diabetes_adrenal",
       "final_focus": true
@@ -24663,11 +24639,11 @@
         "Destroys fragile neovascular vessels to prevent vitreous bleeding"
       ],
       "correct_index": 3,
-      "explanation": "Step 1. The fundus photo shows sharp disc margins (no papilledema), attenuated arteries, scattered hemorrhages, exudates, and dense fragile neovascularization around the optic disc—proliferative diabetic retinopathy. Step 2. Relative retinal ischemia triggers growth of fragile new vessels that rupture into the vitreous. Laser photocoagulation destroys these abnormal vessels to prevent bleeding and preserve remaining vision, though it does not restore normal retinal blood flow.",
+      "explanation": "Step 1. The fundus photo shows scattered retinal hemorrhages, exudates, and fine abnormal vessels near the optic disc, consistent with proliferative diabetic retinopathy. Step 2. Relative retinal ischemia triggers growth of fragile new vessels that rupture into the vitreous. Laser photocoagulation destroys these abnormal vessels to prevent bleeding and preserve remaining vision, though it does not restore normal retinal blood flow.",
       "choice_rationales": [
         "Incorrect. Laser photocoagulation ablates abnormal ischemic retina and fragile neovascular tufts. It cannot reopen narrowed retinal arterioles or restore lost capillary perfusion.",
-        "Incorrect. The fundus photograph shows sharp optic disc margins with no papilledema (disc swelling), so lowering intracranial pressure is not involved.",
-        "Incorrect. hyperglycemia-induced osmotic swelling of the crystalline lens produces acute reversible refractive blurring with a normal fundus, not the proliferative disc neovascularization pictured here.",
+        "Incorrect. Optic disc swelling from raised intracranial pressure is not the problem in diabetic retinopathy, and laser photocoagulation does not treat it.",
+        "Incorrect. Hyperglycemia-induced osmotic swelling of the crystalline lens produces acute reversible refractive blurring with a normal fundus, not the proliferative retinopathy shown here.",
         "Correct. Retinal ischemia drives growth of fragile new vessels around the optic disc that rupture into the vitreous. Laser photocoagulation destroys these neovascular vessels to prevent blinding vitreous hemorrhage."
       ],
       "citations": [
@@ -27063,6 +27039,51 @@
           }
         ]
       ]
+    },
+    {
+      "question_id": "q-e31-monogenic-diabetes-genetic-testing",
+      "collection": "E31",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "diagnosis",
+      "source_group_id": "g-74704162486a9c86b221",
+      "condition_name": "Monogenic diabetes evaluation",
+      "condition_overview": "Early onset, a non-obese habitus, autosomal dominant family history and absent islet autoantibodies support genetic testing.",
+      "tested_concept": "Recognizing when family pattern and negative islet autoantibodies support genetic testing for monogenic diabetes",
+      "stem": "A 22-year-old woman with a BMI of 22 kg/m² has newly recognized diabetes. Her father and paternal grandmother developed diabetes as young adults. Testing for islet cell autoantibodies is negative. Which assessment best fits these findings?",
+      "options": [
+        "The findings establish autoimmune type 1 diabetes without further testing",
+        "The findings establish typical type 2 diabetes without further testing",
+        "The findings support genetic testing for monogenic diabetes",
+        "The findings support pancreatic imaging for pancreatogenic diabetes"
+      ],
+      "correct_index": 2,
+      "explanation": "Young onset, a non-obese habitus, diabetes in successive generations and absent islet autoantibodies together raise suspicion for a single-gene cause. Genetic testing should be considered.",
+      "choice_rationales": [
+        "Incorrect. Islet cell autoantibodies are absent, so the findings do not establish autoimmune diabetes.",
+        "Incorrect. The young onset, non-obese habitus and dominant family pattern argue against assuming typical type 2 diabetes.",
+        "Correct. These are the features that call for considering genetic testing. Many of these patients were first classified as type 1 or type 2.",
+        "Incorrect. Nothing in the history suggests disease of the exocrine pancreas. The family pattern points toward an inherited single-gene cause."
+      ],
+      "citations": [
+        {
+          "document": "E31 Diabetes from a Clinician's Perspective RLS.pdf",
+          "page": 18
+        }
+      ],
+      "choice_images": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e20-final-decreased-insulin-lipolysis-ketogenesis",

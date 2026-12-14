@@ -7891,13 +7891,7 @@
             "source": "Lecture E29"
           }
         ],
-        [
-          {
-            "image": "assets/display/slide-9389ba19968c6c9631c5.webp",
-            "caption": "Addison Disease Etiology Flowchart & Clues",
-            "source": "Lecture E9 (p. 15)"
-          }
-        ]
+        []
       ],
       "final_topic": "diabetes_adrenal",
       "final_focus": true
@@ -8134,7 +8128,7 @@
       "study_skill": "management",
       "question_type": "Central Dopamine Agonist in Type 2 Diabetes",
       "tested_concept": "Rapid-release oral bromocriptine (CYCLOSET, a D₂ agonist related to cabergoline) is FDA-approved for T2D, taken within 2 hours of waking on an empty stomach (staying upright ~30 min) to reset proposed CNS circadian/sympathetic tone; it produces modest HbA1c lowering yet showed a striking 55% 12-month MACE reduction (viewed with clinical skepticism) with nausea/headache",
-      "stem": "Rapid-release oral bromocriptine (CYCLOSET, a dopamine D₂ agonist cross-linked to cabergoline) is FDA-approved for type 2 diabetes. What specific morning administration rule and surprising cardiovascular trial finding are emphasized for this agent?",
+      "stem": "Rapid-release oral bromocriptine (CYCLOSET, a dopamine D₂ agonist) is FDA-approved for type 2 diabetes. What specific morning administration rule and surprising cardiovascular trial finding are emphasized for this agent?",
       "options": [
         "Take within 2 hr of waking fasting and modest HbA1c drop yet 55% 12-mo MACE reduction",
         "Take immediately before bedtime with a high-fat meal and 3.5% HbA1c drop with severe hypoglycemia",
@@ -8150,7 +8144,7 @@
         "Incorrect. Blocking intestinal starch digestion describes α-glucosidase inhibitors (acarbose/miglitol), and bromocriptine cannot replace exogenous insulin in absolute insulin deficiency (type 1 diabetes)."
       ],
       "condition_name": "Rapid-Release Bromocriptine (CYCLOSET) in Type 2 Diabetes",
-      "condition_overview": "Oral rapid-release bromocriptine (D₂ agonist, cross-linked to cabergoline): take within 2 hr of waking on empty stomach. Modest HbA1c drop, proposed CNS circadian reset, 55% 12-mo MACE reduction (with skepticism), nausea/headache.",
+      "condition_overview": "Oral rapid-release bromocriptine (D₂ agonist): take within 2 hr of waking on empty stomach. Modest HbA1c drop, proposed CNS circadian reset, 55% 12-mo MACE reduction (with skepticism), nausea/headache.",
       "citations": [
         {
           "document": "E29 Medical Treatment of Diabetes RLS.pdf",
@@ -9512,6 +9506,63 @@
       ],
       "final_topic": "diabetes_adrenal",
       "final_focus": true
+    },
+    {
+      "question_id": "q-e29-sglt2-ketoacidosis-modest-glucose",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "category": "Questions",
+      "source_origin": "lecture",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 2,
+      "study_skill": "interpretation",
+      "question_type": "diagnosis",
+      "source_group_id": "g-30fd5c6aa2c78baef585",
+      "condition_name": "SGLT2 inhibitor associated ketoacidosis",
+      "condition_overview": "SGLT2 inhibitors can be associated with ketoacidosis even when glucose is only modestly raised.",
+      "tested_concept": "Interpreting glucose, ketones and acid-base results together in a patient taking an SGLT2 inhibitor",
+      "stem": "A 58-year-old man with type 2 diabetes takes empagliflozin. After 2 days of vomiting and poor intake, his glucose is 182 mg/dL, β-hydroxybutyrate is 5.2 mmol/L, venous pH is 7.18, Na⁺ is 136 mEq/L, Cl⁻ is 101 mEq/L and HCO₃⁻ is 11 mEq/L. Which interpretation is most accurate?",
+      "options": [
+        "The modest glucose value excludes diabetic ketoacidosis",
+        "The results indicate ketoacidosis despite modest hyperglycemia",
+        "The results indicate a hyperosmolar state without ketoacidosis",
+        "The results indicate respiratory acidosis with incidental ketones"
+      ],
+      "correct_index": 1,
+      "explanation": "Raised ketones, a low pH, low bicarbonate and an anion gap of 24 mEq/L show ketoacidosis. Urinary glucose loss from SGLT2 inhibition can keep glucose from rising markedly while ketone production continues.",
+      "choice_rationales": [
+        "Incorrect. A near-normal or modestly raised glucose does not exclude ketoacidosis in a patient taking an SGLT2 inhibitor.",
+        "Correct. Ketones and acid-base results establish ketoacidosis. Vomiting and poor intake provide a plausible precipitating setting.",
+        "Incorrect. A hyperosmolar state features marked hyperglycemia and does not explain this degree of ketosis and acidosis.",
+        "Incorrect. The low bicarbonate with a high anion gap indicates a metabolic acidosis."
+      ],
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes Lecture Slides.pdf",
+          "page": 38
+        },
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 3
+        },
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 4
+        },
+        {
+          "document": "E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+          "page": 5
+        }
+      ],
+      "choice_images": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": false
     },
     {
       "question_id": "q-e27-xlec-hpa-suppression-steroid-taper-thyroid-order",
