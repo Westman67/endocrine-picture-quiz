@@ -4380,7 +4380,7 @@
       "study_skill": "interpretation",
       "question_type": "Clinical Case — Pituitary vs Ectopic ACTH",
       "tested_concept": "Pituitary ACTH adenomas show partial high-dose dexamethasone suppression, CRH or desmopressin responsiveness, and a high inferior petrosal to peripheral ACTH ratio, unlike ectopic ACTH tumors",
-      "stem": "High-dose dexamethasone partly suppresses her cortisol. Both ACTH and cortisol rise after CRH. The inferior petrosal to peripheral ACTH ratio is high. Which source best explains this pattern?",
+      "stem": "High-dose dexamethasone partly suppresses her cortisol, ACTH and cortisol rise after CRH, and the petrosal to peripheral ACTH ratio is high. Which source best explains this?",
       "options": [
         "An ectopic ACTH-secreting neuroendocrine tumor",
         "A cortisol-secreting adrenal adenoma",
@@ -4405,7 +4405,7 @@
       ],
       "case_id": "case-e30-cushing-workup",
       "scenario": "A 29-year-old woman has gained 25 pounds over one year despite diet and walking. She reports depression, irregular menses and easy bruising. Her examination findings are shown (A, B).",
-      "lead_in": "Which source best explains the pattern of response to the localization tests?",
+      "lead_in": "High-dose dexamethasone partly suppresses her cortisol, ACTH and cortisol rise after CRH, and the petrosal to peripheral ACTH ratio is high. Which source best explains this?",
       "choice_images": [
         [],
         [],
@@ -5016,20 +5016,20 @@
       "study_skill": "management",
       "question_type": "Clinical Case — Aldosteronism Treatment by Subtype",
       "tested_concept": "Bilateral hyperplasia is treated with spironolactone or eplerenone, and unilateral aldosterone adenoma with adrenalectomy",
-      "stem": "Which treatment matches bilateral adrenal hyperplasia and a unilateral aldosterone-producing adenoma, respectively?",
+      "stem": "His workup shows primary aldosteronism. Which treatment plan correctly matches each subtype?",
       "options": [
-        "Adrenalectomy, then spironolactone or eplerenone",
-        "Adrenalectomy for both",
-        "Spironolactone or eplerenone, then adrenalectomy",
-        "Spironolactone or eplerenone for both"
+        "Spironolactone or eplerenone for unilateral adenoma, adrenalectomy for bilateral hyperplasia",
+        "Adrenalectomy for both unilateral adenoma and bilateral hyperplasia",
+        "Adrenalectomy for unilateral adenoma, spironolactone or eplerenone for bilateral hyperplasia",
+        "Spironolactone or eplerenone for both, as preferred long-term therapy"
       ],
       "correct_index": 2,
-      "explanation": "Step 1. Bilateral hyperplasia is the more common subtype and is treated medically with a mineralocorticoid receptor antagonist, either spironolactone or eplerenone. Step 2. A unilateral aldosterone-producing adenoma is treated with adrenalectomy.",
+      "explanation": "Step 1. Bilateral hyperplasia is the more common subtype and is treated medically with spironolactone or eplerenone. Spironolactone and eplerenone block the mineralocorticoid receptor, which opposes the effects of excess aldosterone. Step 2. A unilateral aldosterone-producing adenoma is treated with adrenalectomy. Adrenalectomy removes the source of excess aldosterone.",
       "choice_rationales": [
-        "Incorrect. This reverses the subtype and treatment pairing.",
-        "Incorrect. Surgery is for the unilateral adenoma. Bilateral hyperplasia cannot be cured by removing one gland and is treated medically.",
-        "Correct. Bilateral hyperplasia is treated with spironolactone or eplerenone, and a unilateral aldosterone adenoma with adrenalectomy.",
-        "Incorrect. Medical therapy is the answer for hyperplasia, but a unilateral adenoma is treated surgically."
+        "Incorrect. This reverses the pairing. Spironolactone and eplerenone block the mineralocorticoid receptor, which opposes the effects of excess aldosterone. Adrenalectomy removes the source of excess aldosterone. Surgery suits a unilateral source, while bilateral disease is treated medically.",
+        "Incorrect. Adrenalectomy removes the source of excess aldosterone. That works for a unilateral adenoma, but removing one gland leaves the other hyperplastic gland secreting aldosterone.",
+        "Correct. Adrenalectomy removes the source of excess aldosterone. This treats a unilateral adenoma. Spironolactone and eplerenone block the mineralocorticoid receptor, which opposes the effects of excess aldosterone. This treats bilateral hyperplasia.",
+        "Incorrect. Spironolactone and eplerenone block the mineralocorticoid receptor, which opposes the effects of excess aldosterone. This treats bilateral hyperplasia, but it leaves a unilateral adenoma in place when surgery can remove the source."
       ],
       "condition_name": "Primary Aldosteronism Subtype Treatment",
       "condition_overview": "Bilateral hyperplasia is more common and is treated with spironolactone or eplerenone. Unilateral aldosterone adenoma is treated with adrenalectomy.",
@@ -5041,7 +5041,7 @@
       ],
       "case_id": "case-e30-incidentaloma-aldosteronism-pheo",
       "scenario": "A 57-year-old man has a 2.1-cm adrenal nodule found incidentally on CT during evaluation of pneumonia.",
-      "lead_in": "Which treatment matches each subtype of primary aldosteronism?",
+      "lead_in": "His workup shows primary aldosteronism. Which treatment plan correctly matches each subtype?",
       "choice_images": [
         [],
         [],
@@ -5338,7 +5338,7 @@
       "study_skill": "management",
       "question_type": "Clinical Case — Basal vs Mealtime Adjustment",
       "tested_concept": "Basal insulin is judged by fasting and premeal glucose, and mealtime insulin by glucose 1 to 2 hours after eating",
-      "stem": "Her fasting glucose values run high, but her glucose 1 to 2 hours after meals is within range. Which dose should be adjusted?",
+      "stem": "Her fasting glucose runs high, but values 1 to 2 hours after meals are in range. Which dose should be adjusted?",
       "options": [
         "Mealtime insulin, judged by 1 to 2 hour postprandial values",
         "Basal insulin, judged by fasting and premeal values",
@@ -5367,7 +5367,7 @@
       ],
       "case_id": "case-e35-t1dm-adjustments-screening",
       "scenario": "A 25-year-old woman with type 1 diabetes since childhood has no complications and can sense hypoglycemia. She weighs 64 kg and wants tight control. She now has insurance that covers injectable insulin but no pump or continuous glucose monitor.",
-      "lead_in": "Which dose should be adjusted?",
+      "lead_in": "Her fasting glucose runs high, but values 1 to 2 hours after meals are in range. Which dose should be adjusted?",
       "choice_images": [
         [],
         [
@@ -5396,7 +5396,7 @@
       "study_skill": "interpretation",
       "question_type": "Clinical Case — ADA Goals Interpretation",
       "tested_concept": "ADA goals are HbA1c below 7.0%, premeal glucose 80 to 130 mg/dL, and peak after-meal glucose below 180 mg/dL, and after-meal glucose is checked when HbA1c is high despite good premeal values",
-      "stem": "Her HbA1c is 7.8%, and premeal capillary glucose values are 80 to 130 mg/dL. Where should the search for the cause of the elevated HbA1c focus?",
+      "stem": "Her HbA1c is 7.8% despite premeal glucose of 80 to 130 mg/dL. Where should the search for the cause focus?",
       "options": [
         "Glucose 1 to 2 hours after meals, with a goal below 180 mg/dL",
         "Fasting glucose only, with a goal of 80 to 130 mg/dL",
@@ -5421,7 +5421,7 @@
       ],
       "case_id": "case-e35-t1dm-adjustments-screening",
       "scenario": "A 25-year-old woman with type 1 diabetes since childhood has no complications and can sense hypoglycemia. She weighs 64 kg and wants tight control. She now has insurance that covers injectable insulin but no pump or continuous glucose monitor.",
-      "lead_in": "Where should she look for the cause of the elevated HbA1c?",
+      "lead_in": "Her HbA1c is 7.8% despite premeal glucose of 80 to 130 mg/dL. Where should the search for the cause focus?",
       "choice_images": [
         [
           {
