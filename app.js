@@ -1,6 +1,6 @@
 import {LEGACY_KEY,SUPPLEMENTARY_KEY,splitLegacyProgress,mergeSupplementaryProgress} from './progress-migration.js';
 import {empty,filtered,session,item,ordered,see,answer,override,totals,canReveal,validateImport,reconcileFlags,defaultSettings,normalizeSettings,sessionSize,sortLectureIds,caseSession,allCasesSession,combinedSession,matchesCaseFormat,selectCombinedQuestions,CONTENT_CATEGORIES,VISUAL_FILTERS,STUDY_SKILLS,FILTER_KINDS,normalizeFilterList,effectiveFilters,studySkillStats,distinctClues} from './engine.js';
-import {BANKS,PHARMACOLOGY,STUDY_SECTIONS,CLINICAL_CASES,LECTURE_SUPPLIED,COMBINED,EXAM_SCOPE_KEY,EXAM_SCOPES,inferExamBlock,resolveExamScope,matchesExamScope,resolveBankConfig,lectureSuppliedGroup,studySectionForQuestion,studySectionCounts} from './bank-config.js';
+import {BANKS,PHARMACOLOGY,STUDY_SECTIONS,CLINICAL_CASES,LECTURE_SUPPLIED,COMBINED,EXAM_SCOPE_KEY,EXAM_SCOPES,inferExamBlock,resolveExamScope,matchesExamScope,resolveBankConfig,lectureSuppliedGroup,studySectionForQuestion,studySectionCounts,studySectionUnseenCounts} from './bank-config.js';
 const query=new URLSearchParams(window.location.search);
 const CONFIG=resolveBankConfig(window.location.search);
 const thirdPartyLink=CONFIG.id==='pathology'&&(query.get('bank')==='supplementary'||query.get('origin')==='third_party');
@@ -11,7 +11,7 @@ const lectureSuppliedMode=CONFIG===LECTURE_SUPPLIED;
 const sectionLabels=Object.fromEntries(STUDY_SECTIONS.map(section=>[section.id,section.label]));
 const combinedLengths=['10','20','40','all','endless'];
 const combinedFilters=[['unseen','Unseen sources'],['incorrect','Previously incorrect'],['marked','Marked for review']];
-let allBank=[],allCases=[],allCountsPayload=null,cases=[],retired=[],progressArchive=[];
+let allBank=[],allCases=[],allStoredQuestions=null,allCountsPayload=null,unseenCountsPayload=null,cases=[],retired=[],progressArchive=[];
 let movedQuestionIds=new Set(),movedSourceIds=new Set();
 let examScope=resolveExamScope(window.location.search,(()=>{try{return localStorage.getItem(EXAM_SCOPE_KEY);}catch{return null;}})());
 const KEY=CONFIG.progressKey, PREF_KEY=CONFIG.preferencesKey, $=s=>document.querySelector(s), esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -44,7 +44,8 @@ function toggleTheme(){
         meta.content=target;
     }
 }
-window.addEventListener('storage',event=>{if(event.key===THEME_KEY)applyStoredTheme();});
+window.addEventListener('storage',event=>{if(event.key===THEME_KEY)applyStoredTheme();if(!event.key||event.key.startsWith('endocrine-'))refreshNavCounts();});
+window.addEventListener('pageshow',()=>{if(allStoredQuestions)refreshNavCounts();});
 
 function confirmDialog(title,message,confirmLabel='Continue',cancelLabel='Cancel'){
     return new Promise(resolve=>{
@@ -108,29 +109,45 @@ function renderExamScopeBar(){
     </div>`;
     bar.querySelectorAll('[data-exam-scope]').forEach(btn=>btn.onclick=()=>applyExamScope(btn.dataset.examScope));
 }
+function refreshNavCounts(){
+    if(allStoredQuestions){
+        unseenCountsPayload=studySectionUnseenCounts(allStoredQuestions,withGlobalSeen(p));
+    }
+    renderNavCounts();
+}
 function renderNavCounts(){
     if(!allCountsPayload)return;
-    const countsMap=allCountsPayload.by_scope?.[examScope]||allCountsPayload;
-    const totalAll=countsMap.total;
+    const totalMap=allCountsPayload.by_scope?.[examScope]||allCountsPayload;
+    const displayPayload=unseenCountsPayload||allCountsPayload;
+    const displayMap=displayPayload.by_scope?.[examScope]||displayPayload;
+    const totalAll=totalMap.total;
+    const unseenAll=displayMap.total;
     for(const sec of STUDY_SECTIONS){
-        const n=sec.id===LECTURE_SUPPLIED.id?allCountsPayload[sec.id]:countsMap[sec.id];
+        const total=sec.id===LECTURE_SUPPLIED.id?allCountsPayload[sec.id]:totalMap[sec.id];
+        const unseen=sec.id===LECTURE_SUPPLIED.id?displayPayload[sec.id]:displayMap[sec.id];
         const link=document.querySelector(`#bank-switch a[data-nav-bank="${sec.id}"]`);
-        if(!link||typeof n!=='number')continue;
+        if(!link||typeof total!=='number'||typeof unseen!=='number')continue;
         link.querySelector('.tab-count')?.remove();
-        if(n>0){
+        if(total>0){
             link.classList.remove('tab-empty');
-            link.removeAttribute('title');
-            link.insertAdjacentHTML('beforeend',` <span class="tab-count">${n}</span>`);
+            link.title=unseenCountsPayload?`${unseen} unseen of ${total}`:`${total} questions`;
+            link.insertAdjacentHTML('beforeend',` <span class="tab-count">${unseen}</span>`);
         }else{
             link.classList.add('tab-empty');
             link.title=`No ${EXAM_SCOPES.find(s=>s.id===examScope)?.label||'active'} questions loaded yet`;
         }
     }
     const combLink=document.querySelector('#bank-switch a[data-nav-bank="combined"]');
-    if(combLink){
+    if(combLink&&typeof totalAll==='number'&&typeof unseenAll==='number'){
         combLink.querySelector('.tab-count')?.remove();
-        if(totalAll>0){combLink.classList.remove('tab-empty');combLink.insertAdjacentHTML('beforeend',` <span class="tab-count">${totalAll}</span>`);}
-        else combLink.classList.add('tab-empty');
+        if(totalAll>0){
+            combLink.classList.remove('tab-empty');
+            combLink.title=unseenCountsPayload?`${unseenAll} unseen of ${totalAll}`:`${totalAll} questions`;
+            combLink.insertAdjacentHTML('beforeend',` <span class="tab-count">${unseenAll}</span>`);
+        }else{
+            combLink.classList.add('tab-empty');
+            combLink.removeAttribute('title');
+        }
     }
     requestAnimationFrame(revealActiveBankTab);
 }
@@ -180,7 +197,7 @@ if(typeof IntersectionObserver!=='undefined'&&!(typeof CSS!=='undefined'&&CSS.su
 }
 if(caseMode)$('#home').textContent='Cases';
 function toast(t){$('#toast').textContent=t;$('#toast').style.display='block';clearTimeout(timer);timer=setTimeout(()=>$('#toast').style.display='none',4500);}
-function save(){if(storageLocked)return;try{localStorage.setItem(KEY,JSON.stringify(p));}catch{toast('Progress could not be saved. Export it before leaving.');}}
+function save(){if(storageLocked)return;try{localStorage.setItem(KEY,JSON.stringify(p));}catch{toast('Progress could not be saved. Export it before leaving.');}if(allStoredQuestions)refreshNavCounts();}
 function saveSettings(){try{localStorage.setItem(PREF_KEY,JSON.stringify({schema_version:1,...settings}));}catch{toast('Menu preferences could not be saved.');}}
 function bind(id,fn){const el=$('#'+id);if(el)el.onclick=fn;}
 function download(name,value){const url=URL.createObjectURL(new Blob([JSON.stringify(value,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),500);}
@@ -1540,14 +1557,17 @@ try{
     reconcileFlags(p,remediation);save();
  }catch{storageLocked=true;toast('Saved data could not be loaded. Export or reset it before saving new progress.');}
  applyExamScope(examScope,{reRender:false,updateUrl:false});
- const countsRequest=combinedMode||lectureSuppliedMode
-    ? getSectionCounts()
-    : fetch(`./data/section-counts.json?v=${DATA_VERSION}`).then(response=>{
+ getStoredBanks().then(sections=>{
+    allStoredQuestions=Object.fromEntries(sections.map(([section,bank])=>[section.id,bank.questions]));
+    allCountsPayload=studySectionCounts(allStoredQuestions);
+    refreshNavCounts();
+ }).catch(()=>{
+    fetch(`./data/section-counts.json?v=${DATA_VERSION}`).then(response=>{
         if(!response.ok)throw Error('Section counts could not load.');
         return response.json();
-    }).catch(getSectionCounts);
- countsRequest.then(counts=>{
-    allCountsPayload=counts;
-    renderNavCounts();
- }).catch(()=>{});
+    }).then(counts=>{
+        allCountsPayload=counts;
+        renderNavCounts();
+    }).catch(()=>{});
+ });
 bind('home',()=>{home();window.scrollTo(0,0);});bind('review',()=>{review();window.scrollTo(0,0);});bind('progress',()=>{progress();window.scrollTo(0,0);});bind('theme-toggle',toggleTheme);home();}catch(e){root.innerHTML=`<div class="notice warning"><h2>The quiz could not load</h2><p>${esc(e.message)}</p><p>Use Start Quiz.command or serve this folder locally. Do not open index.html directly with a file URL.</p></div>`;}

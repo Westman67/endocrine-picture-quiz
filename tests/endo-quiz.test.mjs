@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { FINAL_WEIGHTS, finalWeightedSelect, empty, filtered, session, see, answer, override, totals, canReveal, validateImport, ordered, caseSession, allCasesSession, combinedSession, selectCombinedQuestions, CONTENT_CATEGORIES, VISUAL_FILTERS, defaultSettings, normalizeSettings } from '../engine.js';
-import { BANKS, CLINICAL_CASES, PHARMACOLOGY, LECTURE_SUPPLIED, COMBINED, STUDY_SECTIONS, lectureSuppliedGroup, studySectionForQuestion, studySectionCounts, EXAM_SCOPES, DEFAULT_EXAM_SCOPE, inferExamBlock, resolveExamScope, matchesExamScope, resolveBankConfig } from '../bank-config.js';
+import { BANKS, CLINICAL_CASES, PHARMACOLOGY, LECTURE_SUPPLIED, COMBINED, STUDY_SECTIONS, lectureSuppliedGroup, studySectionForQuestion, studySectionCounts, studySectionUnseenCounts, EXAM_SCOPES, DEFAULT_EXAM_SCOPE, inferExamBlock, resolveExamScope, matchesExamScope, resolveBankConfig } from '../bank-config.js';
 
 const base = path.resolve(import.meta.dirname, '..');
 const physBankPayload = JSON.parse(fs.readFileSync(path.join(base, 'data/physiology/question-bank.json'), 'utf8'));
@@ -499,4 +499,41 @@ test('Final Exam scope tags every question and weights sessions toward diabetes/
     );
     const comb = combinedSession(pools, 'learn', '40', () => 0.5, { finalWeights: true });
     assert.equal(comb.items.length, 40);
+});
+
+test('studySectionUnseenCounts tracks unseen counts across sections and exam scopes', () => {
+    const supplied = JSON.parse(fs.readFileSync(path.join(base, 'data/lecture-supplied/question-bank.json'), 'utf8')).questions;
+    const stored = {
+        physiology: bank,
+        pathology: pathBank,
+        pharmacology: pharmBank,
+        'clinical-cases': casesBank,
+        'lecture-supplied': supplied,
+    };
+    const total = studySectionCounts(stored);
+    const initialUnseen = studySectionUnseenCounts(stored, empty());
+    assert.deepEqual(initialUnseen, total);
+
+    const sample = bank.find(q => q.collection === 'E1' && studySectionForQuestion(q, 'physiology') === 'physiology');
+    const sameGroupCount = Object.entries(stored)
+        .flatMap(([, qs]) => qs)
+        .filter(q => q.source_group_id === sample.source_group_id).length;
+    const seenProgress = {
+        questions: { [sample.question_id]: { times_seen: 1 } },
+        groups: {},
+    };
+    const afterSeen = studySectionUnseenCounts(stored, seenProgress);
+    assert.equal(afterSeen.total, total.total - sameGroupCount);
+    assert.equal(afterSeen.by_scope.quiz1.physiology, total.by_scope.quiz1.physiology - sameGroupCount);
+    assert.equal(afterSeen.by_scope.quiz2.physiology, total.by_scope.quiz2.physiology);
+
+    const allSeen = {
+        questions: Object.fromEntries(
+            Object.values(stored).flat().map(q => [q.question_id, { times_seen: 1 }])
+        ),
+        groups: {},
+    };
+    const zeroUnseen = studySectionUnseenCounts(stored, allSeen);
+    assert.equal(zeroUnseen.total, 0);
+    assert.equal(zeroUnseen.by_scope.final.total, 0);
 });

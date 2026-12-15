@@ -139,12 +139,13 @@ export function studySectionForQuestion(question, storedSection) {
     return lectureSuppliedGroup(question, storedSection) ? LECTURE_SUPPLIED.id : storedSection;
 }
 
-export function studySectionCounts(storedQuestions) {
+export function studySectionCounts(storedQuestions, includeQuestion = null) {
     const byScope = Object.fromEntries(EXAM_SCOPES.map(({ id }) => [
         id, { total: 0, ...Object.fromEntries(STUDY_SECTIONS.map(section => [section.id, 0])) },
     ]));
     for (const section of STUDY_SECTIONS) {
         for (const question of storedQuestions[section.id] || []) {
+            if (includeQuestion && !includeQuestion(question, section.id)) continue;
             const destination = studySectionForQuestion(question, section.id);
             for (const id of new Set(['all', 'final', inferExamBlock(question)])) {
                 const counts = byScope[id];
@@ -154,6 +155,25 @@ export function studySectionCounts(storedQuestions) {
         }
     }
     return { ...byScope.all, by_scope: byScope };
+}
+
+export function studySectionUnseenCounts(storedQuestions, progress) {
+    const questions = progress?.questions || {};
+    const groups = progress?.groups || {};
+    const seenGroups = new Set(
+        Object.entries(groups).filter(([, entry]) => entry?.times_seen > 0).map(([gid]) => gid)
+    );
+    for (const section of STUDY_SECTIONS) {
+        for (const question of storedQuestions[section.id] || []) {
+            if (questions[question.question_id]?.times_seen > 0 && question.source_group_id) {
+                seenGroups.add(question.source_group_id);
+            }
+        }
+    }
+    return studySectionCounts(storedQuestions, question =>
+        !(questions[question.question_id]?.times_seen > 0) &&
+        !(question.source_group_id && seenGroups.has(question.source_group_id))
+    );
 }
 
 export function resolveBankConfig(search = '') {
