@@ -157,7 +157,7 @@ export function studySectionCounts(storedQuestions, includeQuestion = null) {
     return { ...byScope.all, by_scope: byScope };
 }
 
-export function studySectionUnseenCounts(storedQuestions, progress) {
+export function studySectionUnseenCounts(storedQuestions, progress, options = {}) {
     const questions = progress?.questions || {};
     const groups = progress?.groups || {};
     const seenGroups = new Set(
@@ -170,10 +170,53 @@ export function studySectionUnseenCounts(storedQuestions, progress) {
             }
         }
     }
-    return studySectionCounts(storedQuestions, question =>
+    const {
+        visual = 'all',
+        skill = 'all',
+        origin = 'all',
+        category = 'all',
+        focusOnly = false,
+        collection = 'all',
+        filter = 'unseen',
+        caseVisualById = null,
+    } = options || {};
+    const rawKinds = Array.isArray(filter) ? filter : [filter];
+    const kinds = !rawKinds.length || rawKinds.includes('all') ? ['unseen'] : rawKinds;
+    const isUnseen = question =>
         !(questions[question.question_id]?.times_seen > 0) &&
-        !(question.source_group_id && seenGroups.has(question.source_group_id))
-    );
+        !(question.source_group_id && seenGroups.has(question.source_group_id));
+
+    return studySectionCounts(storedQuestions, (question, storedSection) => {
+        if (focusOnly && !question.final_focus) return false;
+        if (skill !== 'all' && question.study_skill !== skill) return false;
+        if (visual !== 'all') {
+            if (question.case_id && caseVisualById?.has(question.case_id)) {
+                const cv = caseVisualById.get(question.case_id);
+                if (visual === 'pictures' ? !cv.hasPictures : !cv.allText) return false;
+            } else if (visual === 'pictures' ? question.visual_kind === 'text' : question.visual_kind !== 'text') {
+                return false;
+            }
+        }
+        if (origin !== 'all' && question.source_origin !== origin && !(origin === 'lecture' && question.source_origin === 'lecture-table')) {
+            return false;
+        }
+        if (category !== 'all' && (Array.isArray(category) ? !category.includes(question.category) : question.category !== category)) {
+            return false;
+        }
+        if (origin !== 'third_party' && collection !== 'all') {
+            const cols = Array.isArray(collection) ? collection : [collection];
+            const groupCol = lectureSuppliedGroup(question, storedSection);
+            if (!cols.includes(question.collection) && !(groupCol && cols.includes(groupCol))) {
+                return false;
+            }
+        }
+        const stat = questions[question.question_id] || {};
+        return kinds.some(kind =>
+            (kind === 'unseen' && isUnseen(question)) ||
+            (kind === 'incorrect' && stat.last_result === 'incorrect') ||
+            (kind === 'marked' && Boolean(stat.marked))
+        );
+    });
 }
 
 export function resolveBankConfig(search = '') {

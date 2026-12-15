@@ -11,7 +11,7 @@ const lectureSuppliedMode=CONFIG===LECTURE_SUPPLIED;
 const sectionLabels=Object.fromEntries(STUDY_SECTIONS.map(section=>[section.id,section.label]));
 const combinedLengths=['10','20','40','all','endless'];
 const combinedFilters=[['unseen','Unseen sources'],['incorrect','Previously incorrect'],['marked','Marked for review']];
-let allBank=[],allCases=[],allStoredQuestions=null,allCountsPayload=null,unseenCountsPayload=null,cases=[],retired=[],progressArchive=[];
+let allBank=[],allCases=[],allStoredQuestions=null,allCaseVisualById=null,allCountsPayload=null,unseenCountsPayload=null,cases=[],retired=[],progressArchive=[];
 let movedQuestionIds=new Set(),movedSourceIds=new Set();
 let examScope=resolveExamScope(window.location.search,(()=>{try{return localStorage.getItem(EXAM_SCOPE_KEY);}catch{return null;}})());
 const KEY=CONFIG.progressKey, PREF_KEY=CONFIG.preferencesKey, $=s=>document.querySelector(s), esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -109,9 +109,21 @@ function renderExamScopeBar(){
     </div>`;
     bar.querySelectorAll('[data-exam-scope]').forEach(btn=>btn.onclick=()=>applyExamScope(btn.dataset.examScope));
 }
+function activeNavFilterOptions(){
+    return {
+        visual:settings.visual||'all',
+        skill:settings.skill||'all',
+        origin:settings.origin||'all',
+        category:settings.category||'all',
+        focusOnly:Boolean(settings.focusOnly),
+        collection:settings.collection||'all',
+        filter:combinedMode?(settings.filters||[]):(settings.filter||'all'),
+        caseVisualById:allCaseVisualById,
+    };
+}
 function refreshNavCounts(){
     if(allStoredQuestions){
-        unseenCountsPayload=studySectionUnseenCounts(allStoredQuestions,withGlobalSeen(p));
+        unseenCountsPayload=studySectionUnseenCounts(allStoredQuestions,withGlobalSeen(p),activeNavFilterOptions());
     }
     renderNavCounts();
 }
@@ -121,7 +133,10 @@ function renderNavCounts(){
     const displayPayload=unseenCountsPayload||allCountsPayload;
     const displayMap=displayPayload.by_scope?.[examScope]||displayPayload;
     const totalAll=totalMap.total;
-    const unseenAll=displayMap.total;
+    const selectedSections=combinedMode&&Array.isArray(settings.sections)?new Set(settings.sections):null;
+    const unseenAll=selectedSections
+        ? STUDY_SECTIONS.reduce((sum,sec)=>sum+(selectedSections.has(sec.id)?(sec.id===LECTURE_SUPPLIED.id?displayPayload[sec.id]:displayMap[sec.id])||0:0),0)
+        : displayMap.total;
     for(const sec of STUDY_SECTIONS){
         const total=sec.id===LECTURE_SUPPLIED.id?allCountsPayload[sec.id]:totalMap[sec.id];
         const unseen=sec.id===LECTURE_SUPPLIED.id?displayPayload[sec.id]:displayMap[sec.id];
@@ -169,7 +184,7 @@ function applyExamScope(nextScope,{reRender=true,updateUrl=true}={}){
     }
     syncNavExamLinks();
     renderExamScopeBar();
-    renderNavCounts();
+    refreshNavCounts();
     if(!reRender)return;
     if(screen==='progress')progress();
     else if(screen==='review')review(0);
@@ -198,7 +213,7 @@ if(typeof IntersectionObserver!=='undefined'&&!(typeof CSS!=='undefined'&&CSS.su
 if(caseMode)$('#home').textContent='Cases';
 function toast(t){$('#toast').textContent=t;$('#toast').style.display='block';clearTimeout(timer);timer=setTimeout(()=>$('#toast').style.display='none',4500);}
 function save(){if(storageLocked)return;try{localStorage.setItem(KEY,JSON.stringify(p));}catch{toast('Progress could not be saved. Export it before leaving.');}if(allStoredQuestions)refreshNavCounts();}
-function saveSettings(){try{localStorage.setItem(PREF_KEY,JSON.stringify({schema_version:1,...settings}));}catch{toast('Menu preferences could not be saved.');}}
+function saveSettings(){try{localStorage.setItem(PREF_KEY,JSON.stringify({schema_version:1,...settings}));}catch{toast('Menu preferences could not be saved.');}if(allStoredQuestions)refreshNavCounts();}
 function bind(id,fn){const el=$('#'+id);if(el)el.onclick=fn;}
 function download(name,value){const url=URL.createObjectURL(new Blob([JSON.stringify(value,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),500);}
 function option(value,text,current){return `<option value="${esc(value)}" ${value===current?'selected':''}>${esc(text)}</option>`;}
@@ -1559,6 +1574,16 @@ try{
  applyExamScope(examScope,{reRender:false,updateUrl:false});
  getStoredBanks().then(sections=>{
     allStoredQuestions=Object.fromEntries(sections.map(([section,bank])=>[section.id,bank.questions]));
+    const caseVisuals=new Map();
+    for(const [,secBank] of sections){
+        for(const q of secBank.questions||[]){
+            if(!q.case_id)continue;
+            const entry=caseVisuals.get(q.case_id)||{hasPictures:false,allText:true};
+            if(q.visual_kind!=='text'){entry.hasPictures=true;entry.allText=false;}
+            caseVisuals.set(q.case_id,entry);
+        }
+    }
+    allCaseVisualById=caseVisuals;
     allCountsPayload=studySectionCounts(allStoredQuestions);
     refreshNavCounts();
  }).catch(()=>{

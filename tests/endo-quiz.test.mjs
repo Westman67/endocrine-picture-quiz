@@ -536,4 +536,19 @@ test('studySectionUnseenCounts tracks unseen counts across sections and exam sco
     const zeroUnseen = studySectionUnseenCounts(stored, allSeen);
     assert.equal(zeroUnseen.total, 0);
     assert.equal(zeroUnseen.by_scope.final.total, 0);
+
+    const textOnlyUnseen = studySectionUnseenCounts(stored, empty(), { visual: 'text' });
+    const pictureUnseen = studySectionUnseenCounts(stored, empty(), { visual: 'pictures' });
+    assert.equal(textOnlyUnseen.total + pictureUnseen.total, total.total);
+
+    const focusUnseen = studySectionUnseenCounts(stored, empty(), { focusOnly: true });
+    assert.ok(focusUnseen.total > 0 && focusUnseen.total < total.total);
+
+    const incorrectOnly = studySectionUnseenCounts(
+        stored,
+        { questions: { [sample.question_id]: { times_seen: 1, last_result: 'incorrect' } }, groups: {} },
+        { filter: 'incorrect' }
+    );
+    assert.equal(incorrectOnly.total, 1);
+    assert.equal(incorrectOnly.by_scope.quiz1.physiology, 1);
 });
