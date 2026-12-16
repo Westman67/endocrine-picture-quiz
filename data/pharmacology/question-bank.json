@@ -11985,73 +11985,6 @@
       ]
     },
     {
-      "question_id": "q-e21-drug-drill-orforglipron",
-      "source_group_id": "g-1b483dbc8f1f16e9c9a3",
-      "collection": "E21",
-      "exam_block": "postquiz",
-      "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
-      "format_type": "comparison",
-      "reasoning_order": 2,
-      "study_skill": "mechanism",
-      "question_type": "Obesity Drug Recognition",
-      "tested_concept": "Orforglipron is the first FDA-approved oral small-molecule non-peptide GLP-1 receptor agonist for weight management, taken with or without food and without water restrictions",
-      "stem": "A 48-year-old woman with class II obesity prefers an oral GLP-1 receptor agonist for weight management without injectable pens and without fasting or water-timing restrictions around meals. Which oral small-molecule non-peptide GLP-1 receptor agonist fits this profile?",
-      "options": [
-        "Orforglipron",
-        "Tirzepatide",
-        "Liraglutide",
-        "Setmelanotide"
-      ],
-      "correct_index": 0,
-      "explanation": "Step 1. Peptide GLP-1 analogs typically require injection or strict meal/water timing when formulated orally. Step 2. Orforglipron is the first oral small-molecule non-peptide GLP-1 receptor agonist approved for weight management, allowing administration with or without food and without water restrictions.",
-      "choice_rationales": [
-        "Correct. Orforglipron is an oral small-molecule non-peptide GLP-1 receptor agonist approved for weight management that can be taken with or without food and without water restrictions (~9% placebo-subtracted loss).",
-        "Incorrect. Tirzepatide is an injectable dual GIP and GLP-1 receptor agonist (~18% placebo-subtracted weight loss) rather than an oral small-molecule non-peptide GLP-1 agent.",
-        "Incorrect. Liraglutide is a once-daily injectable peptide GLP-1 receptor agonist (~6.1% placebo-subtracted weight loss) rather than an oral small-molecule non-peptide formulation.",
-        "Incorrect. Setmelanotide is an MC4R agonist reserved specifically for rare monogenic/syndromic obesity conditions (POMC, PCSK1, LEPR deficiency, Bardet-Biedl syndrome) rather than general GLP-1 therapy."
-      ],
-      "condition_name": "Orforglipron (Oral Non-Peptide GLP-1 RA)",
-      "condition_overview": "Orforglipron is an oral small-molecule non-peptide GLP-1 receptor agonist taken without food or water restrictions; main side effects are mild-to-moderate GI symptoms.",
-      "citations": [
-        {
-          "document": "E21 Obesity Medicine RLS.pdf",
-          "page": 35
-        },
-        {
-          "document": "E21 Obesity Medicine RLS.pdf",
-          "page": 47
-        }
-      ],
-      "final_topic": "energy_obesity",
-      "final_focus": true,
-      "choice_images": [
-        [
-          {
-            "image": "assets/display/lec-4ce4da3b599cdc65bf2b87.webp",
-            "caption": "GLP-1 Receptor Signaling Brain and Periphery",
-            "source": "Lecture E21"
-          }
-        ],
-        [
-          {
-            "image": "assets/display/exp-844ae300153b.webp",
-            "caption": "Tirzepatide Safety",
-            "source": "Lecture E21"
-          }
-        ],
-        [
-          {
-            "image": "assets/display/exp-6a95c584c557.webp",
-            "caption": "Incretins",
-            "source": "Lecture E21"
-          }
-        ],
-        null
-      ]
-    },
-    {
       "question_id": "q-e21-drug-drill-naltrexone-bupropion",
       "source_group_id": "g-1bf2381aba340b5dff7d",
       "collection": "E21",
@@ -12326,6 +12259,79 @@
         ],
         "final_topic": "energy_obesity",
         "final_focus": true
+      }
+    },
+    {
+      "question_id": "q-e21-drug-drill-orforglipron",
+      "option_count": 4,
+      "tested_concept": "Orforglipron is the first FDA-approved oral small-molecule non-peptide GLP-1 receptor agonist for weight management, taken with or without food and without water restrictions",
+      "reason": "Retired at user request (E21 orforglipron drug-recognition drill). Prior attempts are retained.",
+      "original_question": {
+        "question_id": "q-e21-drug-drill-orforglipron",
+        "source_group_id": "g-1b483dbc8f1f16e9c9a3",
+        "collection": "E21",
+        "exam_block": "postquiz",
+        "source_origin": "lecture",
+        "category": "Questions",
+        "visual_kind": "text",
+        "format_type": "comparison",
+        "reasoning_order": 2,
+        "study_skill": "mechanism",
+        "question_type": "Obesity Drug Recognition",
+        "tested_concept": "Orforglipron is the first FDA-approved oral small-molecule non-peptide GLP-1 receptor agonist for weight management, taken with or without food and without water restrictions",
+        "stem": "A 48-year-old woman with class II obesity prefers an oral GLP-1 receptor agonist for weight management without injectable pens and without fasting or water-timing restrictions around meals. Which oral small-molecule non-peptide GLP-1 receptor agonist fits this profile?",
+        "options": [
+          "Orforglipron",
+          "Tirzepatide",
+          "Liraglutide",
+          "Setmelanotide"
+        ],
+        "correct_index": 0,
+        "explanation": "Step 1. Peptide GLP-1 analogs typically require injection or strict meal/water timing when formulated orally. Step 2. Orforglipron is the first oral small-molecule non-peptide GLP-1 receptor agonist approved for weight management, allowing administration with or without food and without water restrictions.",
+        "choice_rationales": [
+          "Correct. Orforglipron is an oral small-molecule non-peptide GLP-1 receptor agonist approved for weight management that can be taken with or without food and without water restrictions (~9% placebo-subtracted loss).",
+          "Incorrect. Tirzepatide is an injectable dual GIP and GLP-1 receptor agonist (~18% placebo-subtracted weight loss) rather than an oral small-molecule non-peptide GLP-1 agent.",
+          "Incorrect. Liraglutide is a once-daily injectable peptide GLP-1 receptor agonist (~6.1% placebo-subtracted weight loss) rather than an oral small-molecule non-peptide formulation.",
+          "Incorrect. Setmelanotide is an MC4R agonist reserved specifically for rare monogenic/syndromic obesity conditions (POMC, PCSK1, LEPR deficiency, Bardet-Biedl syndrome) rather than general GLP-1 therapy."
+        ],
+        "condition_name": "Orforglipron (Oral Non-Peptide GLP-1 RA)",
+        "condition_overview": "Orforglipron is an oral small-molecule non-peptide GLP-1 receptor agonist taken without food or water restrictions; main side effects are mild-to-moderate GI symptoms.",
+        "citations": [
+          {
+            "document": "E21 Obesity Medicine RLS.pdf",
+            "page": 35
+          },
+          {
+            "document": "E21 Obesity Medicine RLS.pdf",
+            "page": 47
+          }
+        ],
+        "final_topic": "energy_obesity",
+        "final_focus": true,
+        "choice_images": [
+          [
+            {
+              "image": "assets/display/lec-4ce4da3b599cdc65bf2b87.webp",
+              "caption": "GLP-1 Receptor Signaling Brain and Periphery",
+              "source": "Lecture E21"
+            }
+          ],
+          [
+            {
+              "image": "assets/display/exp-844ae300153b.webp",
+              "caption": "Tirzepatide Safety",
+              "source": "Lecture E21"
+            }
+          ],
+          [
+            {
+              "image": "assets/display/exp-6a95c584c557.webp",
+              "caption": "Incretins",
+              "source": "Lecture E21"
+            }
+          ],
+          null
+        ]
       }
     }
   ]
