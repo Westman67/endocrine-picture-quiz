@@ -138,7 +138,7 @@ function validateBankIntegrity(questions, manifestSources, label) {
 test('all endocrine banks pass full lineage, asset, and schema v2 checks', () => {
     assert.ok(bank.length >= 139, `expected >= 139 physiology questions, got ${bank.length}`);
     assert.ok(bank.filter(q => q.collection === 'E9').length >= 20, 'expected >= 20 E9 questions in physiology');
-    assert.equal(bank.filter(q => q.collection === 'E9' && q.visual_kind === 'image').length, 7, 'expected all 7 E9 visual questions in physiology');
+    assert.equal(bank.filter(q => q.collection === 'E9' && q.visual_kind === 'image').length, 6, 'expected all 6 E9 visual questions in physiology');
     assert.ok(pathBank.length >= 44, `expected >= 44 pathology questions, got ${pathBank.length}`);
     assert.ok(pharmBank.length >= 17, `expected >= 17 pharmacology questions, got ${pharmBank.length}`);
     const brickRqs = [...bank, ...pathBank, ...pharmBank].filter(q => q.question_id.includes('-rq-'));

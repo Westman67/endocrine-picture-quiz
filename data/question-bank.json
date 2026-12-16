@@ -10109,87 +10109,6 @@
       "final_focus": false
     },
     {
-      "question_id": "q-e9-c8-addison-missed-aps-t1dm",
-      "source_id": "s-2b1283bf42177089750d",
-      "source_group_id": "g-2b1283bf42177089750d",
-      "variant_id": "v-0468e2b6b3af59ef62be",
-      "collection": "E9",
-      "source_origin": "lecture",
-      "category": "Diagrams/Graphs/Tables",
-      "visual_kind": "image",
-      "format_type": "matching",
-      "reasoning_order": 3,
-      "study_skill": "interpretation",
-      "question_type": "E9 Case Review · Visual Addison Flowchart",
-      "tested_concept": "Addison etiology flowchart: APS 1 (hypoparathyroidism/candidiasis), APS 2 (autoimmune thyroid/T1DM with falling A1C clue), and antibody-negative male plasma VLCFA → adrenoleukodystrophy",
-      "stem": "A 21-year-old man with confirmed primary adrenal insufficiency has negative adrenal autoantibodies. Based on this diagnostic flowchart, what test is ordered at Test C and what condition does it evaluate at Diagnosis D?",
-      "options": [
-        "Plasma very-long-chain fatty acids (VLCFA) to evaluate for adrenoleukodystrophy",
-        "Serum calcitonin and RET sequencing to evaluate for medullary thyroid carcinoma",
-        "Late-night salivary cortisol to evaluate for primary pigmented nodular adrenal disease",
-        "Serum 21-hydroxylase antibodies to evaluate for autoimmune polyglandular syndrome type 1"
-      ],
-      "correct_index": 0,
-      "explanation": "Step 1. In confirmed primary adrenal insufficiency, positive adrenal antibodies branch into APS 1 (Diagnosis A (hypoparathyroidism/mucocutaneous candidiasis) or APS 2 (Diagnosis B) autoimmune thyroid disease/T1DM, where an unexplained drop in glucose or A1C can signal emerging adrenal insufficiency). Step 2. In an antibody-negative male, the flowchart branches right to plasma VLCFA (Test C) to screen for X-linked adrenoleukodystrophy (Diagnosis D).",
-      "choice_rationales": [
-        "Correct. In an antibody-negative male on this Addison etiology flowchart, Test C is plasma very-long-chain fatty acids (VLCFA) to screen for X-linked adrenoleukodystrophy (Diagnosis D).",
-        "Incorrect. Calcitonin and RET testing evaluate MEN 2 / medullary thyroid carcinoma, which is not on the primary adrenal insufficiency diagnostic flowchart.",
-        "Incorrect. late-night salivary cortisol evaluates hypercortisolism (Cushing syndrome / PPNAD) rather than antibody-negative primary adrenal insufficiency.",
-        "Incorrect. Adrenal autoantibodies are already negative in this patient, and positive antibodies branch to APS 1 (hypoparathyroidism/candidiasis) or APS 2 (thyroid/T1DM) rather than Test C."
-      ],
-      "visual_clues": [
-        "Positive adrenal antibodies branch into Hypoparathyroidism/Mucosal candidiasis (Diagnosis A) and Autoimmune thyroid disease/Type 1 diabetes (Diagnosis B)",
-        "Negative adrenal antibodies in a Male lead to Test C, which if positive confirms Diagnosis D"
-      ],
-      "visual_target": "Addison disease etiology flowchart: Diagnosis A (APS 1), Diagnosis B (APS 2), Test C (Plasma VLCFA), Diagnosis D (Adrenoleukodystrophy)",
-      "joint_panels": [],
-      "image": "assets/display/e9-addison-workup-flowchart-f81aa24f198f6843.webp",
-      "zoom_image": "assets/zoom/e9-addison-workup-flowchart-f81aa24f198f6843.webp",
-      "original_image": "assets/originals/f81aa24f198f6843.png",
-      "original_filename": "Addison Disease Diagnostic Flowchart - Algorithm.png",
-      "citations": [
-        {
-          "document": "E9 Physiologist and Clinician Mini-Case Study Review RLS.pdf",
-          "page": 15
-        }
-      ],
-      "ground_truth_confidence": "high",
-      "ground_truth_basis": "Verified directly against updated E9 RLS slides, transcript, reconciled Obsidian Detailed Notes, and full-size visual inspection.",
-      "accepted_synonyms": [],
-      "review_status": "approved",
-      "case_context": "A 21-year-old man has confirmed primary adrenal insufficiency (Addison disease) on short synacthen testing and plasma ACTH. This diagnostic flowchart guides evaluation for the underlying etiology.",
-      "condition_name": "Addison Disease Etiology Flowchart & Clues",
-      "condition_overview": "Adrenal insufficiency is among the most frequently missed endocrine diagnoses. Check for coexisting pernicious anemia (megaloblastic anemia) and sudden insulin sensitivity in T1DM.",
-      "exam_block": "quiz1",
-      "slide_image": "assets/display/slide-9389ba19968c6c9631c5.webp",
-      "choice_images": [
-        [],
-        [
-          {
-            "image": "assets/display/lec-d97d55b7b2c7a96d8d9cb2.webp",
-            "caption": "Medullary thyroid carcinoma, microscopic findings",
-            "source": "Lecture E18 (p. 14)"
-          }
-        ],
-        [
-          {
-            "image": "assets/display/lec-586b6809f077434346be13.webp",
-            "caption": "Cushing Syndrome Diagnostic Workup",
-            "source": "Lecture E25 (p. 16)"
-          }
-        ],
-        [
-          {
-            "image": "assets/display/lec-dbeebf8e4d86be0a28628f.webp",
-            "caption": "Adrenal Insufficiency Workup and Treatment",
-            "source": "Lecture E25 · Merged RLS (p. 30)"
-          }
-        ]
-      ],
-      "final_topic": "pituitary",
-      "final_focus": false
-    },
-    {
       "question_id": "q-e9-c9-female-prl-trh-pituitary-size",
       "source_id": "s-e2cce3547279a66f8727",
       "source_group_id": "g-e2cce3547279a66f8727",
@@ -27503,6 +27422,93 @@
         "condition_name": "BMI Screening Sensitivity & Specificity",
         "condition_overview": "BMI ≥ 30 kg/m² has high specificity (~96%) and high PPV for excess adiposity, but low sensitivity (~43%), missing over half of individuals with excess body fat.",
         "final_topic": "energy_obesity",
+        "final_focus": false
+      }
+    },
+    {
+      "question_id": "q-e9-c8-addison-missed-aps-t1dm",
+      "option_count": 4,
+      "tested_concept": "Addison etiology flowchart: APS 1 (hypoparathyroidism/candidiasis), APS 2 (autoimmune thyroid/T1DM with falling A1C clue), and antibody-negative male plasma VLCFA → adrenoleukodystrophy",
+      "reason": "Retired at user request (E9 Addison etiology flowchart item). Prior attempts are retained.",
+      "original_question": {
+        "question_id": "q-e9-c8-addison-missed-aps-t1dm",
+        "source_id": "s-2b1283bf42177089750d",
+        "source_group_id": "g-2b1283bf42177089750d",
+        "variant_id": "v-0468e2b6b3af59ef62be",
+        "collection": "E9",
+        "source_origin": "lecture",
+        "category": "Diagrams/Graphs/Tables",
+        "visual_kind": "image",
+        "format_type": "matching",
+        "reasoning_order": 3,
+        "study_skill": "interpretation",
+        "question_type": "E9 Case Review · Visual Addison Flowchart",
+        "tested_concept": "Addison etiology flowchart: APS 1 (hypoparathyroidism/candidiasis), APS 2 (autoimmune thyroid/T1DM with falling A1C clue), and antibody-negative male plasma VLCFA → adrenoleukodystrophy",
+        "stem": "A 21-year-old man with confirmed primary adrenal insufficiency has negative adrenal autoantibodies. Based on this diagnostic flowchart, what test is ordered at Test C and what condition does it evaluate at Diagnosis D?",
+        "options": [
+          "Plasma very-long-chain fatty acids (VLCFA) to evaluate for adrenoleukodystrophy",
+          "Serum calcitonin and RET sequencing to evaluate for medullary thyroid carcinoma",
+          "Late-night salivary cortisol to evaluate for primary pigmented nodular adrenal disease",
+          "Serum 21-hydroxylase antibodies to evaluate for autoimmune polyglandular syndrome type 1"
+        ],
+        "correct_index": 0,
+        "explanation": "Step 1. In confirmed primary adrenal insufficiency, positive adrenal antibodies branch into APS 1 (Diagnosis A (hypoparathyroidism/mucocutaneous candidiasis) or APS 2 (Diagnosis B) autoimmune thyroid disease/T1DM, where an unexplained drop in glucose or A1C can signal emerging adrenal insufficiency). Step 2. In an antibody-negative male, the flowchart branches right to plasma VLCFA (Test C) to screen for X-linked adrenoleukodystrophy (Diagnosis D).",
+        "choice_rationales": [
+          "Correct. In an antibody-negative male on this Addison etiology flowchart, Test C is plasma very-long-chain fatty acids (VLCFA) to screen for X-linked adrenoleukodystrophy (Diagnosis D).",
+          "Incorrect. Calcitonin and RET testing evaluate MEN 2 / medullary thyroid carcinoma, which is not on the primary adrenal insufficiency diagnostic flowchart.",
+          "Incorrect. late-night salivary cortisol evaluates hypercortisolism (Cushing syndrome / PPNAD) rather than antibody-negative primary adrenal insufficiency.",
+          "Incorrect. Adrenal autoantibodies are already negative in this patient, and positive antibodies branch to APS 1 (hypoparathyroidism/candidiasis) or APS 2 (thyroid/T1DM) rather than Test C."
+        ],
+        "visual_clues": [
+          "Positive adrenal antibodies branch into Hypoparathyroidism/Mucosal candidiasis (Diagnosis A) and Autoimmune thyroid disease/Type 1 diabetes (Diagnosis B)",
+          "Negative adrenal antibodies in a Male lead to Test C, which if positive confirms Diagnosis D"
+        ],
+        "visual_target": "Addison disease etiology flowchart: Diagnosis A (APS 1), Diagnosis B (APS 2), Test C (Plasma VLCFA), Diagnosis D (Adrenoleukodystrophy)",
+        "joint_panels": [],
+        "image": "assets/display/e9-addison-workup-flowchart-f81aa24f198f6843.webp",
+        "zoom_image": "assets/zoom/e9-addison-workup-flowchart-f81aa24f198f6843.webp",
+        "original_image": "assets/originals/f81aa24f198f6843.png",
+        "original_filename": "Addison Disease Diagnostic Flowchart - Algorithm.png",
+        "citations": [
+          {
+            "document": "E9 Physiologist and Clinician Mini-Case Study Review RLS.pdf",
+            "page": 15
+          }
+        ],
+        "ground_truth_confidence": "high",
+        "ground_truth_basis": "Verified directly against updated E9 RLS slides, transcript, reconciled Obsidian Detailed Notes, and full-size visual inspection.",
+        "accepted_synonyms": [],
+        "review_status": "approved",
+        "case_context": "A 21-year-old man has confirmed primary adrenal insufficiency (Addison disease) on short synacthen testing and plasma ACTH. This diagnostic flowchart guides evaluation for the underlying etiology.",
+        "condition_name": "Addison Disease Etiology Flowchart & Clues",
+        "condition_overview": "Adrenal insufficiency is among the most frequently missed endocrine diagnoses. Check for coexisting pernicious anemia (megaloblastic anemia) and sudden insulin sensitivity in T1DM.",
+        "exam_block": "quiz1",
+        "slide_image": "assets/display/slide-9389ba19968c6c9631c5.webp",
+        "choice_images": [
+          [],
+          [
+            {
+              "image": "assets/display/lec-d97d55b7b2c7a96d8d9cb2.webp",
+              "caption": "Medullary thyroid carcinoma, microscopic findings",
+              "source": "Lecture E18 (p. 14)"
+            }
+          ],
+          [
+            {
+              "image": "assets/display/lec-586b6809f077434346be13.webp",
+              "caption": "Cushing Syndrome Diagnostic Workup",
+              "source": "Lecture E25 (p. 16)"
+            }
+          ],
+          [
+            {
+              "image": "assets/display/lec-dbeebf8e4d86be0a28628f.webp",
+              "caption": "Adrenal Insufficiency Workup and Treatment",
+              "source": "Lecture E25 · Merged RLS (p. 30)"
+            }
+          ]
+        ],
+        "final_topic": "pituitary",
         "final_focus": false
       }
     }
