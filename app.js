@@ -1,13 +1,13 @@
 import {LEGACY_KEY,SUPPLEMENTARY_KEY,splitLegacyProgress,mergeSupplementaryProgress} from './progress-migration.js';
 import {empty,filtered,session,item,ordered,see,answer,override,totals,canReveal,validateImport,reconcileFlags,defaultSettings,normalizeSettings,sessionSize,sortLectureIds,caseSession,allCasesSession,combinedSession,matchesCaseFormat,selectCombinedQuestions,CONTENT_CATEGORIES,VISUAL_FILTERS,STUDY_SKILLS,FILTER_KINDS,normalizeFilterList,effectiveFilters,studySkillStats,distinctClues} from './engine.js';
-import {BANKS,PHARMACOLOGY,STUDY_SECTIONS,CLINICAL_CASES,LECTURE_SUPPLIED,COMBINED,EXAM_SCOPE_KEY,EXAM_SCOPES,inferExamBlock,resolveExamScope,matchesExamScope,resolveBankConfig,lectureSuppliedGroup,studySectionForQuestion,studySectionCounts,studySectionUnseenCounts} from './bank-config.js';
+import {BANKS,PHARMACOLOGY,STUDY_SECTIONS,CLINICAL_CASES,LECTURE_SUPPLIED,KATHRYN_JANO,COMBINED,EXAM_SCOPE_KEY,EXAM_SCOPES,inferExamBlock,resolveExamScope,matchesExamScope,resolveBankConfig,lectureSuppliedGroup,studySectionForQuestion,studySectionCounts,studySectionUnseenCounts} from './bank-config.js';
 const query=new URLSearchParams(window.location.search);
 const CONFIG=resolveBankConfig(window.location.search);
 const thirdPartyLink=CONFIG.id==='pathology'&&(query.get('bank')==='supplementary'||query.get('origin')==='third_party');
 const sourceTypes=[['all','All sources'],['lecture','Lecture'],['third_party','3rd Party']];
 const caseMode=CONFIG===CLINICAL_CASES;
 const combinedMode=CONFIG===COMBINED;
-const lectureSuppliedMode=CONFIG===LECTURE_SUPPLIED;
+const lectureSuppliedMode=CONFIG===LECTURE_SUPPLIED;const kathrynMode=CONFIG===KATHRYN_JANO;
 const sectionLabels=Object.fromEntries(STUDY_SECTIONS.map(section=>[section.id,section.label]));
 const combinedLengths=['10','20','40','all','endless'];
 const combinedFilters=[['unseen','Unseen sources'],['incorrect','Previously incorrect'],['marked','Marked for review']];
@@ -86,7 +86,7 @@ function withExamParam(href,scope=examScope){
     const sep=href.includes('?')?'&':'?';
     return `${href}${sep}exam=${encodeURIComponent(scope)}`;
 }
-const navigation=[...STUDY_SECTIONS,{id:COMBINED.id,label:'Combined',href:COMBINED.homeUrl}];
+const navigation=[...STUDY_SECTIONS,{id:COMBINED.id,label:'Combined',href:COMBINED.homeUrl},{id:KATHRYN_JANO.id,label:KATHRYN_JANO.label,href:KATHRYN_JANO.homeUrl}];
 const bankSwitch=$('#bank-switch');
 bankSwitch.innerHTML=navigation.map(option=>`<a href="${withExamParam(option.href)}" data-nav-bank="${option.id}" data-base-href="${option.href}" ${option.id===CONFIG.id?'aria-current="page"':''}>${option.label}</a>`).join('');
 function syncNavExamLinks(){
@@ -97,8 +97,8 @@ function syncNavExamLinks(){
 function renderExamScopeBar(){
     const bar=$('#exam-scope-bar');
     if(!bar)return;
-    bar.hidden=lectureSuppliedMode;
-    if(lectureSuppliedMode)return;
+    bar.hidden=lectureSuppliedMode||kathrynMode;
+    if(lectureSuppliedMode||kathrynMode)return;
     const activeMeta=EXAM_SCOPES.find(s=>s.id===examScope)||EXAM_SCOPES[0];
     bar.innerHTML=`<div class="exam-scope-inner">
         <span class="exam-scope-label">Exam</span>
@@ -164,6 +164,16 @@ function renderNavCounts(){
             combLink.removeAttribute('title');
         }
     }
+    const kjLink=document.querySelector(`#bank-switch a[data-nav-bank="${KATHRYN_JANO.id}"]`);
+    if(kjLink){
+        kjLink.querySelector('.tab-count')?.remove();
+        let kjCount=120;
+        if(kathrynMode&&allBank.length){
+            kjCount=allBank.filter(q=>!p.groups[q.source_group_id]?.times_seen).length;
+        }
+        kjLink.title=kathrynMode?`${kjCount} unseen of ${allBank.length||120}`:'120-question Final Exam hard mode';
+        kjLink.insertAdjacentHTML('beforeend',` <span class="tab-count">${kjCount}</span>`);
+    }
     requestAnimationFrame(revealActiveBankTab);
 }
 function applyExamScope(nextScope,{reRender=true,updateUrl=true}={}){
@@ -175,7 +185,7 @@ function applyExamScope(nextScope,{reRender=true,updateUrl=true}={}){
         url.searchParams.set('exam',examScope);
         window.history.replaceState(null,'',url);
     }
-    bank=lectureSuppliedMode?allBank:allBank.filter(q=>matchesExamScope(q,examScope));
+    bank=lectureSuppliedMode||kathrynMode?allBank:allBank.filter(q=>matchesExamScope(q,examScope));
     const scopedIds=new Set(bank.map(q=>q.question_id));
     cases=allCases.filter(c=>c.question_ids.every(id=>scopedIds.has(id)));
     if(Array.isArray(settings.collection)){
@@ -413,6 +423,7 @@ function caseHome() {
 function withGlobalSeen(progress){
     const questions={...(progress?.questions||{})};
     const groups={...(progress?.groups||{})};
+    if(kathrynMode)return {...progress,questions,groups};
     const keys=[...Object.values(BANKS).map(b=>b.progressKey),PHARMACOLOGY.progressKey,CLINICAL_CASES.progressKey,LECTURE_SUPPLIED.progressKey,COMBINED.progressKey,LEGACY_KEY];
     for(const key of keys){
         try{
@@ -1299,7 +1310,7 @@ async function review(page=0){
 
  const filteredSources=manifest.sources.filter(s=>{
     const linkedQ=sourceQuestions.get(s.source_id);
-    if(!lectureSuppliedMode&&examScope!=='all'&&!matchesExamScope(linkedQ||s,examScope))return false;
+    if(!lectureSuppliedMode&&!kathrynMode&&examScope!=='all'&&!matchesExamScope(linkedQ||s,examScope))return false;
     if(reviewFilter==='flagged')return openFlagSourceIds.has(s.source_id);
     if(reviewFilter==='unusable')return s.status!=='USABLE';
     if(reviewFilter==='undecided')return !p.decisions[s.source_id];
@@ -1473,6 +1484,7 @@ function getManifest(){
             const visibleSources=[...sources.values()].filter(source=>{
                 if(combinedMode||usedSources.has(source.source_id))return true;
                 if(lectureSuppliedMode)return false;
+                if(kathrynMode)return true;
                 return !movedSourceIds.has(source.source_id)&&!lectureSuppliedGroup({collection:source.lecture_id});
             });
             manifest={sources:visibleSources.map(source=>lectureSuppliedMode
@@ -1559,7 +1571,7 @@ try{
     caseMode||combinedMode||lectureSuppliedMode?null:fetchData(CONFIG,'flag-remediation').catch(()=>null),
  ]);
  document.title=CONFIG.title;document.querySelector('.brand-sub').textContent=CONFIG.brand;document.querySelector('.brand').href=withExamParam(CONFIG.homeUrl,examScope);const footerTitle=document.querySelector('#footer-title');if(footerTitle)footerTitle.textContent=CONFIG.footer;remediation=rem;allCases=b.cases||[];retired=b.retired_questions||[];pruneRetiredQueue();bankVersion=DATA_VERSION==='dev'?b.bank_version:DATA_VERSION;
- const moved=combinedMode||lectureSuppliedMode?[]:b.questions.filter(q=>studySectionForQuestion(q,CONFIG.id)!==CONFIG.id);
+ const moved=combinedMode||lectureSuppliedMode||kathrynMode?[]:b.questions.filter(q=>studySectionForQuestion(q,CONFIG.id)!==CONFIG.id);
  movedQuestionIds=new Set(moved.map(q=>q.question_id));
  movedSourceIds=new Set(moved.map(q=>q.source_id).filter(Boolean));
  allBank=b.questions.filter(q=>!movedQuestionIds.has(q.question_id));

@@ -61,6 +61,21 @@ export const LECTURE_SUPPLIED = {
     homeUrl: '?bank=lecture-supplied',
 };
 
+export const KATHRYN_JANO = {
+    id: 'kathryn-jano',
+    label: 'Kathryn Jano is a Nerd',
+    dataRoot: './data/kathryn-jano',
+    progressKey: 'endocrine-kathryn-jano-progress-v1',
+    preferencesKey: 'endocrine-kathryn-jano-preferences-v1',
+    exportName: 'endocrine-kathryn-jano-progress.json',
+    title: 'Kathryn Jano is a Nerd · Endocrine Final Sim',
+    brand: 'KATHRYN JANO IS A NERD',
+    eyebrow: 'Endocrine · Final Exam Hard Mode (120 Qs)',
+    description: '120-question Final Exam simulation weighted to the official topic blueprint (53% Diabetes/Adrenal/Pancreas, 14% Calcium/Bone, 10% Pituitary, 10% Thyroid, 10% Energy/Obesity, 3% Embryology/Signaling) combining the 75 hardest curated items with 45 new high-difficulty questions modeled on Dr. Viswanathan (E13, E36, E37), E24 Hard PQs, E17 PQs, and the High Yield Diabetes & Adrenal review.',
+    footer: 'Kathryn Jano is a Nerd · Final Exam Simulation',
+    homeUrl: '?bank=kathryn-jano',
+};
+
 export const STUDY_SECTIONS = [
     ...BANK_OPTIONS.map(option => ({ ...option, dataRoot: BANKS[option.id].dataRoot })),
     { id: PHARMACOLOGY.id, label: 'Pharmacology', href: PHARMACOLOGY.homeUrl, dataRoot: PHARMACOLOGY.dataRoot },
@@ -227,6 +242,7 @@ export function resolveBankConfig(search = '') {
     if (bank === COMBINED.id) return COMBINED;
     if (bank === PHARMACOLOGY.id) return PHARMACOLOGY;
     if (bank === LECTURE_SUPPLIED.id) return LECTURE_SUPPLIED;
+    if (bank === KATHRYN_JANO.id) return KATHRYN_JANO;
     if (bank === 'supplementary') return BANKS.pathology;
     return Object.hasOwn(BANKS, bank) ? BANKS[bank] : BANKS.physiology;
 }

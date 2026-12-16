@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { FINAL_WEIGHTS, finalWeightedSelect, empty, filtered, session, see, answer, override, totals, canReveal, validateImport, ordered, caseSession, allCasesSession, combinedSession, selectCombinedQuestions, CONTENT_CATEGORIES, VISUAL_FILTERS, defaultSettings, normalizeSettings } from '../engine.js';
-import { BANKS, CLINICAL_CASES, PHARMACOLOGY, LECTURE_SUPPLIED, COMBINED, STUDY_SECTIONS, lectureSuppliedGroup, studySectionForQuestion, studySectionCounts, studySectionUnseenCounts, EXAM_SCOPES, DEFAULT_EXAM_SCOPE, inferExamBlock, resolveExamScope, matchesExamScope, resolveBankConfig } from '../bank-config.js';
+import { BANKS, CLINICAL_CASES, PHARMACOLOGY, LECTURE_SUPPLIED, KATHRYN_JANO, COMBINED, STUDY_SECTIONS, lectureSuppliedGroup, studySectionForQuestion, studySectionCounts, studySectionUnseenCounts, EXAM_SCOPES, DEFAULT_EXAM_SCOPE, inferExamBlock, resolveExamScope, matchesExamScope, resolveBankConfig } from '../bank-config.js';
 
 const base = path.resolve(import.meta.dirname, '..');
 const physBankPayload = JSON.parse(fs.readFileSync(path.join(base, 'data/physiology/question-bank.json'), 'utf8'));
@@ -551,4 +551,22 @@ test('studySectionUnseenCounts tracks unseen counts across sections and exam sco
     );
     assert.equal(incorrectOnly.total, 1);
     assert.equal(incorrectOnly.by_scope.quiz1.physiology, 1);
+});
+
+test('Kathryn Jano is a Nerd standalone Final Exam section has 120 third-order questions matching blueprint', () => {
+    assert.equal(resolveBankConfig('?bank=kathryn-jano').id, 'kathryn-jano');
+    const kj = JSON.parse(fs.readFileSync(path.join(base, 'data/kathryn-jano/question-bank.json'), 'utf8')).questions;
+    assert.equal(kj.length, 120);
+    assert.equal(kj.filter(q => q.reasoning_order === 3).length, 120);
+    const byTopic = Object.fromEntries(['diabetes_adrenal','calcium_bone','pituitary','thyroid','energy_obesity','embryo_signaling'].map(
+        topic => [topic, kj.filter(q => q.final_topic === topic).length]
+    ));
+    assert.deepEqual(byTopic, {
+        diabetes_adrenal: 64,
+        calcium_bone: 17,
+        pituitary: 12,
+        thyroid: 12,
+        energy_obesity: 12,
+        embryo_signaling: 3,
+    });
 });

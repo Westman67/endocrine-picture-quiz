@@ -1,0 +1,917 @@
+{
+  "schema_version": 2,
+  "section": "kathryn-jano",
+  "sources": [
+    {
+      "asset_id": "a-dee142f15757cce127581a47c1cc851f00ebe78563230d46441ac900de7ab9d1",
+      "source_id": "s-da433a14deeaa47365e0",
+      "source_group_id": "g-da433a14deeaa47365e0",
+      "lecture_id": "E24",
+      "relative_path": "E24/11 Beta HSD2 Cortisol to Cortisone Conversion - Diagram.png",
+      "sha256": "dee142f15757cce127581a47c1cc851f00ebe78563230d46441ac900de7ab9d1",
+      "dimensions": [
+        1927,
+        687
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E24 visual (RLS p. 31).",
+      "tested_concept": "Mineralocorticoid receptor binds cortisol and aldosterone with equal affinity; renal 11β-HSD2 converts cortisol to inactive cortisone; inhibition by black licorice or genetic deficiency causes apparent mineralocorticoid excess (hypertension, hypokalemia, metabolic alkalosis, suppressed renin and aldosterone)",
+      "original_asset": "assets/originals/dee142f15757cce1.png",
+      "display_asset": "assets/display/e24-5bc3de4c02d88920.webp",
+      "zoom_asset": "assets/zoom/e24-5bc3de4c02d88920.webp",
+      "slide_asset": "assets/display/slide-15659cacbd74c23b.webp",
+      "source_document": "E24 Physiology of the Adrenal Glands RLS.pdf",
+      "source_document_sha256": "27f533c8817cfb660ddb5e2ca165c46f8149ca1b1271f634af4c3aacc57f15e2",
+      "page": 31,
+      "source_origin": "lecture",
+      "collection": "E24",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-da433a14deeaa47365e0",
+          "display_asset": "assets/display/e24-5bc3de4c02d88920.webp",
+          "zoom_asset": "assets/zoom/e24-5bc3de4c02d88920.webp",
+          "transform": "callout-mask"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-a2c40b44d33d3b2daf5341e098cd60f7d2031b691e7a5dccf08418c0cea9863d",
+      "source_id": "s-3059115abd2569b4cb0d",
+      "source_group_id": "g-3059115abd2569b4cb0d",
+      "lecture_id": "E25",
+      "relative_path": "E25/Pheochromocytoma Cell Nests Labeled - Histology.png",
+      "sha256": "a2c40b44d33d3b2daf5341e098cd60f7d2031b691e7a5dccf08418c0cea9863d",
+      "dimensions": [
+        1050,
+        796
+      ],
+      "status": "USABLE",
+      "review_reason": "E25 Adrenal Pathology visual (RLS p. 45).",
+      "tested_concept": "Pheochromocytoma shows polygonal chromaffin cells with fine granular red-purple cytoplasm arranged in 'Zellballen' nests surrounded by S100+ sustentacular cells; 30–40% are hereditary (RET/MEN2, VHL, NF1, SDHx — superseding the classic rule of 10)",
+      "original_asset": "assets/originals/a2c40b44d33d3b2d.png",
+      "display_asset": "assets/display/e25-a72c8bfe1d13e7bd.webp",
+      "zoom_asset": "assets/zoom/e25-a72c8bfe1d13e7bd.webp",
+      "slide_asset": "assets/display/slide-9aae60c89eab3f44.webp",
+      "source_document": "E25 Adrenal Pathology RLS.pdf",
+      "page": 45,
+      "source_origin": "lecture",
+      "collection": "E25",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-3059115abd2569b4cb0d",
+          "display_asset": "assets/display/e25-a72c8bfe1d13e7bd.webp",
+          "zoom_asset": "assets/zoom/e25-a72c8bfe1d13e7bd.webp",
+          "transform": "none"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-f1cca1d4a84354904c49b1ad144265d9f966d6939fd76fd6e827ef7ffd41c86f",
+      "source_id": "s-f1cca1d4a84354904c49",
+      "source_group_id": "g-f1cca1d4a84354904c49",
+      "lecture_id": "E32",
+      "relative_path": "E32/Insulin Profile Obese vs Normal BMI - Diagram.png",
+      "sha256": "f1cca1d4a84354904c49b1ad144265d9f966d6939fd76fd6e827ef7ffd41c86f",
+      "dimensions": [
+        542,
+        411
+      ],
+      "status": "USABLE",
+      "review_reason": "E32 24-hour insulin profile in obesity vs normal BMI (RLS p. 16).",
+      "tested_concept": "Obesity causes insulin resistance that a healthy pancreas compensates for with hyperinsulinemia, keeping glucose normal while insulin levels are markedly elevated",
+      "original_asset": "assets/originals/f1cca1d4a8435490.png",
+      "display_asset": "assets/display/e32-89aba17cfc2d0f91.webp",
+      "zoom_asset": "assets/zoom/e32-89aba17cfc2d0f91.webp",
+      "slide_asset": "assets/display/slide-c71d0398cf39b4b9.webp",
+      "source_document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+      "page": 16,
+      "source_origin": "lecture",
+      "collection": "E32",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-89aba17cfc2d0f91",
+          "display_asset": "assets/display/e32-89aba17cfc2d0f91.webp",
+          "zoom_asset": "assets/zoom/e32-89aba17cfc2d0f91.webp",
+          "transform": "masked"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-72021f4a7c760abf566d30f7690bae4e4d9f0e82338cc04a99a3be40370a8ed3",
+      "source_id": "s-72021f4a7c760abf566d",
+      "source_group_id": "g-72021f4a7c760abf566d",
+      "lecture_id": "E32",
+      "relative_path": "E32/Proliferative Diabetic Retinopathy Fundus - Clinical Photo.png",
+      "sha256": "72021f4a7c760abf566d30f7690bae4e4d9f0e82338cc04a99a3be40370a8ed3",
+      "dimensions": [
+        434,
+        367
+      ],
+      "status": "USABLE",
+      "review_reason": "E32 Proliferative diabetic retinopathy fundus photo (RLS p. 29).",
+      "tested_concept": "Proliferative diabetic retinopathy shows thin arteries, retinal hemorrhages, exudates, and fragile neovascularization around the disc; laser photocoagulation destroys new vessels to prevent vitreous hemorrhage",
+      "original_asset": "assets/originals/72021f4a7c760abf.png",
+      "display_asset": "assets/display/e32-72021f4a7c760abf.webp",
+      "zoom_asset": "assets/zoom/e32-72021f4a7c760abf.webp",
+      "slide_asset": "assets/display/slide-d0eb94df1bfe5efc.webp",
+      "source_document": "E32 Interactive Case-Based Diabetes Review RLS.pdf",
+      "page": 29,
+      "source_origin": "lecture",
+      "collection": "E32",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-72021f4a7c760abf",
+          "display_asset": "assets/display/e32-72021f4a7c760abf.webp",
+          "zoom_asset": "assets/zoom/e32-72021f4a7c760abf.webp",
+          "transform": "none"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-135dfc4071e2ce2e23749395e85adb56f93b4deff183cdb9628603e63e4f5830",
+      "source_id": "s-ada9b00d10fb6fc33884",
+      "source_group_id": "g-ada9b00d10fb6fc33884",
+      "lecture_id": "EX.8",
+      "relative_path": "EX.8 - Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders/CAH pathway and enzyme deficiency table.png",
+      "sha256": "135dfc4071e2ce2e23749395e85adb56f93b4deff183cdb9628603e63e4f5830",
+      "dimensions": [
+        774,
+        579
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected Scholar Rx Brick original and quiz-safe derivative.",
+      "tested_concept": "Congenital adrenal hyperplasia: 21-OH vs 11β-OH vs 17α-OH deficiency",
+      "original_asset": "assets/originals/135dfc4071e2ce2e.png",
+      "display_asset": "assets/display/ex8-cah-pathway-ca309bfc13fa9f3b.webp",
+      "source_origin": "lecture",
+      "source_collection": "EX.8 Scholar Rx Brick",
+      "source_citation": {
+        "document": "EX.8 Physiology, Pathology & Pharmacology of Adrenal Cortex and Medullary Disorders (Scholar Rx Brick)",
+        "page": 1
+      },
+      "source_document_sha256": "e646c2843623a99e8415df3bfeda099b73e2e3ecb9d1cd90b37498dd2c784789",
+      "current_document_sha256": "e646c2843623a99e8415df3bfeda099b73e2e3ecb9d1cd90b37498dd2c784789",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against Scholar Rx Brick EX Detailed Notes and visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-6e3b03c5c6b8b85afd11",
+          "asset": "assets/display/ex8-cah-pathway-ca309bfc13fa9f3b.webp",
+          "zoom_asset": "assets/zoom/ex8-cah-pathway-ca309bfc13fa9f3b.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              774,
+              579
+            ],
+            "output_dimensions": [
+              774,
+              579
+            ],
+            "reason": "Cropped/masked quiz-safe derivative removing embedded teaching text."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-20514739b271c77dbbb48c4ce8489bad6f9d8a5c44f84f40cf88b810002c592e",
+      "source_id": "s-014f87a6e82171771862",
+      "source_group_id": "g-014f87a6e82171771862",
+      "lecture_id": "E19",
+      "relative_path": "E19/Osteoblast RANKL Osteoclast Differentiation - Diagram.png",
+      "sha256": "20514739b271c77dbbb48c4ce8489bad6f9d8a5c44f84f40cf88b810002c592e",
+      "dimensions": [
+        679,
+        376
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E19 cross-lecture synthesis visual.",
+      "tested_concept": "Osteoblast RANKL–RANK signaling to osteoclasts (upregulated by continuous PTH) blocked by denosumab mimicking endogenous OPG",
+      "original_asset": "assets/originals/20514739b271c77d.png",
+      "display_asset": "assets/display/e19-xlec-osteoblast-rankl-osteoclast-20514739b271c77d.webp",
+      "source_origin": "lecture",
+      "source_collection": "E19 Lecture RLS",
+      "source_citation": {
+        "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+        "page": 20
+      },
+      "source_document_sha256": "115118e645ede66d3b3150b88f3a527cdf91f74885de0da5b034944da4c1ba4e",
+      "current_document_sha256": "115118e645ede66d3b3150b88f3a527cdf91f74885de0da5b034944da4c1ba4e",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E19 RLS slides and cross-lecture sources.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-bd08cbe3ef43cb24d8fd",
+          "asset": "assets/display/e19-xlec-osteoblast-rankl-osteoclast-20514739b271c77d.webp",
+          "zoom_asset": "assets/zoom/e19-xlec-osteoblast-rankl-osteoclast-20514739b271c77d.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              679,
+              376
+            ],
+            "output_dimensions": [
+              510,
+              282
+            ],
+            "reason": "Clean lecture diagram showing RANKL/RANK/OPG axis without drug-name leaks."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-0695e1794f6933d6f3556d1094126c0e57b5af798ddd7e702fa9bab2be009d61",
+      "source_id": "s-8d538f44dcd39763e1a1",
+      "source_group_id": "g-b759a6e765e7624abeec",
+      "lecture_id": "E14",
+      "relative_path": "E14/Pathogenesis of Secondary Hyperparathyroidism in CKD - Diagram.png",
+      "sha256": "0695e1794f6933d6f3556d1094126c0e57b5af798ddd7e702fa9bab2be009d61",
+      "dimensions": [
+        1515,
+        1643
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E14 lecture original and quiz-safe derivative.",
+      "tested_concept": "Pathogenesis of secondary hyperparathyroidism in CKD: phosphate retention → ↑FGF23 → ↓1,25(OH)₂D → ↓Ca²⁺ and ↑PTH",
+      "original_asset": "assets/originals/0695e1794f6933d6.png",
+      "display_asset": "assets/display/e14-ckd-secondary-hpt-0695e1794f6933d6.webp",
+      "source_origin": "lecture",
+      "source_collection": "E14 Lecture RLS",
+      "source_citation": {
+        "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+        "page": 45
+      },
+      "source_document_sha256": "9006ae191328d575043bb7b1db21efd6b784a535887978327cb02904dd5724a2",
+      "current_document_sha256": "9006ae191328d575043bb7b1db21efd6b784a535887978327cb02904dd5724a2",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E14 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-b75256a624c8b984d47a",
+          "asset": "assets/display/e14-ckd-secondary-hpt-0695e1794f6933d6.webp",
+          "zoom_asset": "assets/zoom/e14-ckd-secondary-hpt-0695e1794f6933d6.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1515,
+              1643
+            ],
+            "output_dimensions": [
+              1291,
+              1400
+            ],
+            "reason": "Quiz-safe derivative replacing FGF23 boxes with neutral Factor X callouts."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-db28b9a2a788e526ff8e151d3a456f943f5df775cff2377a63b7a256c680eddf",
+      "source_id": "s-89d5d6406ee41b115be7",
+      "source_group_id": "g-89d5d6406ee41b115be7",
+      "lecture_id": "E17",
+      "relative_path": "E17/HPT-JT Parathyroid Histology 1 - Histology.png",
+      "sha256": "db28b9a2a788e526ff8e151d3a456f943f5df775cff2377a63b7a256c680eddf",
+      "dimensions": [
+        1488,
+        1117
+      ],
+      "status": "USABLE",
+      "review_reason": "Histology completeness gate composite/micrograph for E17 (RLS p. 37).",
+      "tested_concept": "Hereditary hyperparathyroidism syndromes include HPT-JT (CDC73/HRPT2 loss of parafibromin, cystic/atypical parathyroid tumors with high carcinoma risk and jaw ossifying fibromas, Panels A–B), MEN2A (RET mutation, Panel C), and MEN4 (CDKN1B/p27 mutation, Panel D)",
+      "original_asset": "assets/originals/db28b9a2a788e526.png",
+      "display_asset": "assets/display/e17-cb08e7fe542b1f09.webp",
+      "zoom_asset": "assets/zoom/e17-cb08e7fe542b1f09.webp",
+      "slide_asset": "assets/display/slide-c87a7d0e1ec5cdd2.webp",
+      "source_document": "E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+      "page": 37,
+      "source_origin": "lecture",
+      "collection": "E17",
+      "exam_block": "quiz2",
+      "variants": [
+        {
+          "variant_id": "v-89d5d6406ee41b115be7",
+          "display_asset": "assets/display/e17-cb08e7fe542b1f09.webp",
+          "zoom_asset": "assets/zoom/e17-cb08e7fe542b1f09.webp",
+          "transform": "multi-panel-composite"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-941542462e5f9b6851b551fa5e40e0617916434ad318c705ccb038ad9859888f",
+      "source_id": "s-ad3fda4f0b08468fadab",
+      "source_group_id": "g-df33164befcbd1c2278d",
+      "lecture_id": "E19",
+      "relative_path": "E19/Bone Mineral Density Change With Osteoporosis Therapies - Diagram.png",
+      "sha256": "941542462e5f9b6851b551fa5e40e0617916434ad318c705ccb038ad9859888f",
+      "dimensions": [
+        2634,
+        1626
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E19 lecture original and quiz-safe derivative.",
+      "tested_concept": "BMD curves comparing anabolic bone formation stimulators (Class A) vs. antiresorptive inhibitors (Class B, limited by coupled remodeling)",
+      "original_asset": "assets/originals/941542462e5f9b68.png",
+      "display_asset": "assets/display/e19-bmd-therapy-curves-941542462e5f9b68.webp",
+      "source_origin": "lecture",
+      "source_collection": "E19 Lecture RLS",
+      "source_citation": {
+        "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+        "page": 21
+      },
+      "source_document_sha256": "115118e645ede66d3b3150b88f3a527cdf91f74885de0da5b034944da4c1ba4e",
+      "current_document_sha256": "115118e645ede66d3b3150b88f3a527cdf91f74885de0da5b034944da4c1ba4e",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E19 Dr. Powers RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-e364943ad2a2f560c9ee",
+          "asset": "assets/display/e19-bmd-therapy-curves-941542462e5f9b68.webp",
+          "zoom_asset": "assets/zoom/e19-bmd-therapy-curves-941542462e5f9b68.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              2634,
+              1626
+            ],
+            "output_dimensions": [
+              1300,
+              687
+            ],
+            "reason": "Quiz-safe derivative replacing anabolic and antiresorptive drug labels with neutral Class A and Class B callouts."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-aaabd896dc000142750d3388b73cec183492806df1603d363aba0166b75c3ef7",
+      "source_id": "s-aaabd896dc000142750d",
+      "source_group_id": "g-aaabd896dc000142750d",
+      "lecture_id": "E34",
+      "relative_path": "E34/Estrogen Regulation of Bone Remodeling - Diagram.png",
+      "sha256": "aaabd896dc000142750d3388b73cec183492806df1603d363aba0166b75c3ef7",
+      "dimensions": [
+        554,
+        378
+      ],
+      "status": "USABLE",
+      "review_reason": "E34 Estrogen regulation of bone remodeling diagram (RLS p. 19).",
+      "tested_concept": "Estrogen deficiency in hyperprolactinemia causes osteoporosis in both women and men by losing inhibition of osteoblast apoptosis and increasing RANKL-driven osteoclast bone resorption",
+      "original_asset": "assets/originals/aaabd896dc000142.png",
+      "display_asset": "assets/display/e34-bc75166ea15d6dea.webp",
+      "zoom_asset": "assets/zoom/e34-bc75166ea15d6dea.webp",
+      "slide_asset": "assets/display/slide-6fd77cb607a8cc78.webp",
+      "source_document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+      "page": 19,
+      "source_origin": "lecture",
+      "collection": "E34",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-bc75166ea15d6dea",
+          "display_asset": "assets/display/e34-bc75166ea15d6dea.webp",
+          "zoom_asset": "assets/zoom/e34-bc75166ea15d6dea.webp",
+          "transform": "masked"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-5f9c7c6cb1a4d9c68a7c89c4d5b88a80f7b9edaeb11bd6fc6b4be55b47513e18",
+      "source_id": "s-54547ea4207257ab1f46",
+      "source_group_id": "g-8aeb826518117cea98ef",
+      "lecture_id": "E16",
+      "relative_path": "E16/Hypocalcemia ECG - EKG.png",
+      "sha256": "5f9c7c6cb1a4d9c68a7c89c4d5b88a80f7b9edaeb11bd6fc6b4be55b47513e18",
+      "dimensions": [
+        1600,
+        1180
+      ],
+      "status": "USABLE",
+      "review_reason": "Side-by-side Panel A (hypocalcemia long QT) vs Panel B (hypercalcemia short QT/J wave) quiz-safe comparison composite.",
+      "tested_concept": "Hypocalcemia prolonged QT (>440 ms) vs. hypercalcemia shortened QT / ST elevation / J wave and opposite acute therapies",
+      "original_asset": "assets/originals/5f9c7c6cb1a4d9c6.png",
+      "display_asset": "assets/display/e16-hypo-vs-hyper-ecg-pair-5f9c7c6cb1a4d9c6.webp",
+      "source_origin": "lecture",
+      "source_collection": "E16 Lecture RLS",
+      "source_citation": {
+        "document": "E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+        "page": 21
+      },
+      "source_document_sha256": "c4fa04b0b72251100dce3175ad62a50573ebd4f6460daa008bc018862103b921",
+      "current_document_sha256": "c4fa04b0b72251100dce3175ad62a50573ebd4f6460daa008bc018862103b921",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E16 RLS slides (pp. 12, 21), spoken transcript, reconciled Obsidian Detailed Notes, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-ff9754d1dfdc29fbe841",
+          "asset": "assets/display/e16-hypo-vs-hyper-ecg-pair-5f9c7c6cb1a4d9c6.webp",
+          "zoom_asset": "assets/zoom/e16-hypo-vs-hyper-ecg-pair-5f9c7c6cb1a4d9c6.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1600,
+              1180
+            ],
+            "output_dimensions": [
+              1400,
+              1033
+            ],
+            "reason": "Panel A/Panel B composite comparing clean hypocalcemia Lead II strip against cropped hypercalcemia ECG waveform."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-67773644e808d94035cfb94b8bc2c8b600a75d4f9a360d75c05a0dd4a5b2d259",
+      "source_id": "s-67773644e808d94035cf",
+      "source_group_id": "g-67773644e808d94035cf",
+      "lecture_id": "E34",
+      "relative_path": "E34/Large Sellar Mass Coronal Gadolinium MRI - Radiograph.png + Large Sellar Mass Sagittal Gadolinium MRI - Radiograph.png",
+      "sha256": "67773644e808d94035cfb94b8bc2c8b600a75d4f9a360d75c05a0dd4a5b2d259",
+      "dimensions": [
+        575,
+        226
+      ],
+      "status": "USABLE",
+      "review_reason": "E34 Coronal and sagittal gadolinium MRI of large non-functioning gonadotroph macroadenoma elevating optic chiasm (RLS p. 23).",
+      "tested_concept": "Most non-functioning pituitary macroadenomas are gonadotroph adenomas; mass effect elevates the optic chiasm (bitemporal hemianopsia), loses FSH/LH and GH first, and rarely causes central diabetes insipidus",
+      "original_asset": "assets/originals/67773644e808d940.png",
+      "display_asset": "assets/display/e34-67773644e808d940.webp",
+      "zoom_asset": "assets/zoom/e34-67773644e808d940.webp",
+      "slide_asset": "assets/display/slide-8ad961c013680652.webp",
+      "source_document": "E34 Endocrine Mystery Illness Exercise RLS.pdf",
+      "page": 23,
+      "source_origin": "lecture",
+      "collection": "E34",
+      "exam_block": "postquiz",
+      "variants": [
+        {
+          "variant_id": "v-67773644e808d940",
+          "display_asset": "assets/display/e34-67773644e808d940.webp",
+          "zoom_asset": "assets/zoom/e34-67773644e808d940.webp",
+          "transform": "composite"
+        }
+      ]
+    },
+    {
+      "asset_id": "a-d63514fc101d97db90c49b75fea44f7cfbc960035702268b3af81429656a7f94",
+      "source_id": "s-13e36e7b28e568364969",
+      "source_group_id": "g-13e36e7b28e568364969",
+      "lecture_id": "E15",
+      "relative_path": "E15/Thyroid Hormone Synthesis in the Follicular Cell - Diagram.png",
+      "sha256": "d63514fc101d97db90c49b75fea44f7cfbc960035702268b3af81429656a7f94",
+      "dimensions": [
+        936,
+        378
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E15 cross-lecture synthesis visual.",
+      "tested_concept": "Thyroid follicular cell synthesis steps A–F mapped to PTU (B, C, F) and high-dose iodide (D) inhibition in thyroid storm",
+      "original_asset": "assets/originals/d63514fc101d97db.png",
+      "display_asset": "assets/display/e15-xlec-follicular-cell-steps-d63514fc101d97db.webp",
+      "source_origin": "lecture",
+      "source_collection": "E15 Lecture RLS",
+      "source_citation": {
+        "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+        "page": 6
+      },
+      "source_document_sha256": "a51a01568ecd97b42f43c6c76f828671d7e916c5b9c19731ac6194c018b54435",
+      "current_document_sha256": "a51a01568ecd97b42f43c6c76f828671d7e916c5b9c19731ac6194c018b54435",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E15 RLS slides and cross-lecture sources.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-eb484ebb82ee849ceb36",
+          "asset": "assets/display/e15-xlec-follicular-cell-steps-d63514fc101d97db.webp",
+          "zoom_asset": "assets/zoom/e15-xlec-follicular-cell-steps-d63514fc101d97db.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              936,
+              378
+            ],
+            "output_dimensions": [
+              399,
+              165
+            ],
+            "reason": "Cropped to top-left follicular cell panel to remove inhibitor KEY table and chemical structures."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-13e317b4c0e2933bddd858c724ea70bab44e3076409af659dea488e10286d74c",
+      "source_id": "s-3c81317eb6d4fcb5a83b",
+      "source_group_id": "g-3c81317eb6d4fcb5a83b",
+      "lecture_id": "E18",
+      "relative_path": "E18/Diagnostic Approach to a Thyroid Nodule - Algorithm.png",
+      "sha256": "13e317b4c0e2933bddd858c724ea70bab44e3076409af659dea488e10286d74c",
+      "dimensions": [
+        810,
+        335
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E18 cross-lecture synthesis visual.",
+      "tested_concept": "Thyroid nodule diagnostic algorithm: suppressed TSH triggers radionuclide scintigraphy to identify a hot (usually benign) nodule",
+      "original_asset": "assets/originals/13e317b4c0e2933b.png",
+      "display_asset": "assets/display/e18-xlec-thyroid-nodule-algorithm-13e317b4c0e2933b.webp",
+      "source_origin": "lecture",
+      "source_collection": "E18 Lecture RLS",
+      "source_citation": {
+        "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+        "page": 11
+      },
+      "source_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "current_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E18 RLS slides and cross-lecture sources.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-ad8541e8d13eec4dec1b",
+          "asset": "assets/display/e18-xlec-thyroid-nodule-algorithm-13e317b4c0e2933b.webp",
+          "zoom_asset": "assets/zoom/e18-xlec-thyroid-nodule-algorithm-13e317b4c0e2933b.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              810,
+              335
+            ],
+            "output_dimensions": [
+              608,
+              213
+            ],
+            "reason": "Cropped Key Takeaway banner and masked Step 4 suppressed-TSH bullet with neutral Step 4A callout box."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-232958badf4e5a482705ae2a9bb28d6a013bea42d5603fef90e9eb87f8e1b4ab",
+      "source_id": "s-0377b7a4f1c5257a6d00",
+      "source_group_id": "g-c6d03132c981657155a7",
+      "lecture_id": "E10",
+      "relative_path": "E10/Thyroid Hormone Deiodination in the Elderly - Diagram.png",
+      "sha256": "232958badf4e5a482705ae2a9bb28d6a013bea42d5603fef90e9eb87f8e1b4ab",
+      "dimensions": [
+        1401,
+        1739
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E10 lecture original and quiz-safe derivative.",
+      "tested_concept": "Age-related thyroid profile: decreased TSH and fT₃, preserved fT₄ via reduced D1/D2 degradation, and elevated rT₃ via D3",
+      "original_asset": "assets/originals/232958badf4e5a48.png",
+      "display_asset": "assets/display/e10-elderly-deiodination-232958badf4e5a48.webp",
+      "source_origin": "lecture",
+      "source_collection": "E10 Lecture RLS",
+      "source_citation": {
+        "document": "E10 Physiology of the Thyroid Gland RLS.pdf",
+        "page": 40
+      },
+      "source_document_sha256": "d06ebf4d9224bec7b4b219c0d9d3aa82cd28a1c2e4080661447a060e8e1933ea",
+      "current_document_sha256": "d06ebf4d9224bec7b4b219c0d9d3aa82cd28a1c2e4080661447a060e8e1933ea",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E10 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-0a2fa5981b0a6e44fe91",
+          "asset": "assets/display/e10-elderly-deiodination-232958badf4e5a48.webp",
+          "zoom_asset": "assets/zoom/e10-elderly-deiodination-232958badf4e5a48.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1401,
+              1739
+            ],
+            "output_dimensions": [
+              1128,
+              1400
+            ],
+            "reason": "Quiz-safe derivative replacing rT3 label with neutral Metabolite X callout while preserving the upward trend arrow."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-fb266527cb10dd2a1f6cf235d5e15fd2145b6d2cd42dd746ca1e63bcdc10b84f",
+      "source_id": "s-c12d70422acabdce7ace",
+      "source_group_id": "g-d56441d2715c84607be6",
+      "lecture_id": "E15",
+      "relative_path": "E15/Orbital Fibroblast Pathway in Graves Orbitopathy - Diagram.png",
+      "sha256": "fb266527cb10dd2a1f6cf235d5e15fd2145b6d2cd42dd746ca1e63bcdc10b84f",
+      "dimensions": [
+        1325,
+        674
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E15 lecture original and quiz-safe derivative.",
+      "tested_concept": "Orbital fibroblasts expressing TSHR (Y) stimulated by TRAb to overproduce hyaluronan (Matrix X) and IL-6 in Graves orbitopathy; worsened by RAI via ↑TRAb",
+      "original_asset": "assets/originals/fb266527cb10dd2a.png",
+      "display_asset": "assets/display/e15-graves-orbitopathy-pathway-fb266527cb10dd2a.webp",
+      "source_origin": "lecture",
+      "source_collection": "E15 Lecture RLS",
+      "source_citation": {
+        "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+        "page": 24
+      },
+      "source_document_sha256": "a51a01568ecd97b42f43c6c76f828671d7e916c5b9c19731ac6194c018b54435",
+      "current_document_sha256": "a51a01568ecd97b42f43c6c76f828671d7e916c5b9c19731ac6194c018b54435",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E15 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-42fccd9101af0f74cd02",
+          "asset": "assets/display/e15-graves-orbitopathy-pathway-fb266527cb10dd2a.webp",
+          "zoom_asset": "assets/zoom/e15-graves-orbitopathy-pathway-fb266527cb10dd2a.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1325,
+              674
+            ],
+            "output_dimensions": [
+              1325,
+              674
+            ],
+            "reason": "Quiz-safe derivative replacing TSHR with Y and Hyaluronan with Matrix X."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-56b533b7f4a5c171473fb73f5682a745eed132eb248f3f0110c3e87345a8b460",
+      "source_id": "s-1b6253725137e22b430b",
+      "source_group_id": "g-95879fa2d40c221408cb",
+      "lecture_id": "E15",
+      "relative_path": "E15/Methimazole and PTU Percent Euthyroid Over Time - Diagram.png",
+      "sha256": "56b533b7f4a5c171473fb73f5682a745eed132eb248f3f0110c3e87345a8b460",
+      "dimensions": [
+        1056,
+        987
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E15 lecture original and quiz-safe derivative.",
+      "tested_concept": "Methimazole (Drug A: faster return to euthyroidism, once-daily, lower hepatotoxicity) vs. PTU (Drug B: inhibits D₁, black-box hepatotoxicity, 1st-trimester pregnancy)",
+      "original_asset": "assets/originals/56b533b7f4a5c171.png",
+      "display_asset": "assets/display/e15-methimazole-ptu-curve-56b533b7f4a5c171.webp",
+      "source_origin": "lecture",
+      "source_collection": "E15 Lecture RLS",
+      "source_citation": {
+        "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+        "page": 18
+      },
+      "source_document_sha256": "a51a01568ecd97b42f43c6c76f828671d7e916c5b9c19731ac6194c018b54435",
+      "current_document_sha256": "a51a01568ecd97b42f43c6c76f828671d7e916c5b9c19731ac6194c018b54435",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E15 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-b6ddde72e8deb059a21c",
+          "asset": "assets/display/e15-methimazole-ptu-curve-56b533b7f4a5c171.webp",
+          "zoom_asset": "assets/zoom/e15-methimazole-ptu-curve-56b533b7f4a5c171.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1056,
+              987
+            ],
+            "output_dimensions": [
+              1056,
+              987
+            ],
+            "reason": "Quiz-safe derivative replacing Methimazole and PTU curve labels with neutral Drug A and Drug B callouts."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-3d80c7c3249f76d6af2c330e7180af9c0ec1d4b03784c6e2ff9a142473d90bc8",
+      "source_id": "s-6c6eec5803a541528655",
+      "source_group_id": "g-27d96c378304fc51bd7f",
+      "lecture_id": "E18",
+      "relative_path": "E18/Anaplastic Thyroid Carcinoma Giant Cell - Histology.png",
+      "sha256": "3d80c7c3249f76d6af2c330e7180af9c0ec1d4b03784c6e2ff9a142473d90bc8",
+      "dimensions": [
+        1623,
+        1221
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E18 lecture original and quiz-safe derivative.",
+      "tested_concept": "Anaplastic thyroid carcinoma: undifferentiated giant/spindle/pleomorphic cells, airway emergency, urgent BRAF V600E testing",
+      "original_asset": "assets/originals/3d80c7c3249f76d6.png",
+      "display_asset": "assets/display/e18-anaplastic-giant-cell-3d80c7c3249f76d6.webp",
+      "source_origin": "lecture",
+      "source_collection": "E18 Lecture RLS",
+      "source_citation": {
+        "document": "E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+        "page": 12
+      },
+      "source_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "current_document_sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E18 RLS slides, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-c453019114846871e485",
+          "asset": "assets/display/e18-anaplastic-giant-cell-3d80c7c3249f76d6.webp",
+          "zoom_asset": "assets/zoom/e18-anaplastic-giant-cell-3d80c7c3249f76d6.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              1623,
+              1221
+            ],
+            "output_dimensions": [
+              1300,
+              686
+            ],
+            "reason": "Quiz-safe crop removing top diagnosis header and bottom watermark while preserving giant pleomorphic tumor cells."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-4babd96e6ef9756acd877c3413f22e7c8dc1f1ecd4516e0e8e18f887173202c6",
+      "source_id": "s-f81a0f6200e18d8edce5",
+      "source_group_id": "g-c394e15e24ac91d2d432",
+      "lecture_id": "E20",
+      "relative_path": "E20/Hormone Interactions on Blood Glucose - Diagram.png",
+      "sha256": "4babd96e6ef9756acd877c3413f22e7c8dc1f1ecd4516e0e8e18f887173202c6",
+      "dimensions": [
+        592,
+        720
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E20 lecture original and quiz-safe derivative.",
+      "tested_concept": "Counter-regulatory hormone synergy: glucagon plus epinephrine is additive, whereas adding cortisol produces permissive, markedly amplified and sustained hyperglycemia",
+      "original_asset": "assets/originals/4babd96e6ef9756a.png",
+      "display_asset": "assets/display/e20-hormone-synergy-blood-glucose-4babd96e6ef9756a.webp",
+      "source_origin": "lecture",
+      "source_collection": "E20 Lecture RLS",
+      "source_citation": {
+        "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+        "page": 28
+      },
+      "source_document_sha256": "559e37c1bb427fe25da8f066ec1a3149dc000168cc4525654db1cb4e88c642b0",
+      "current_document_sha256": "559e37c1bb427fe25da8f066ec1a3149dc000168cc4525654db1cb4e88c642b0",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E20 RLS slides, lecture notes, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-aa449ee71f14124711d3",
+          "asset": "assets/display/e20-hormone-synergy-blood-glucose-4babd96e6ef9756a.webp",
+          "zoom_asset": "assets/zoom/e20-hormone-synergy-blood-glucose-4babd96e6ef9756a.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              592,
+              720
+            ],
+            "output_dimensions": [
+              444,
+              540
+            ],
+            "reason": "Quiz-safe derivative masking the top curve label Cortisol + Glucagon + Epinephrine as Regimen A."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-5e9fb2b9ff22cfb97c12bbeedc09637e8bd57adb419d75b04a865eac8aba1fc2",
+      "source_id": "s-0081b23f24e02f5c7d0d",
+      "source_group_id": "g-0c0ed80161d01c4e6c77",
+      "lecture_id": "E20",
+      "relative_path": "E20/Plasma Insulin During Exercise at 50 Percent VO2 max - Diagram.png",
+      "sha256": "5e9fb2b9ff22cfb97c12bbeedc09637e8bd57adb419d75b04a865eac8aba1fc2",
+      "dimensions": [
+        376,
+        326
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E20 lecture original and quiz-safe derivative.",
+      "tested_concept": "During moderate exercise at 50% VO₂ max, plasma glucose remains stable while plasma insulin declines, relieving inhibition of adipose lipolysis and FFA release",
+      "original_asset": "assets/originals/5e9fb2b9ff22cfb9.png",
+      "display_asset": "assets/display/e20-exercise-insulin-decline-5e9fb2b9ff22cfb9.webp",
+      "source_origin": "lecture",
+      "source_collection": "E20 Lecture RLS",
+      "source_citation": {
+        "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+        "page": 31
+      },
+      "source_document_sha256": "559e37c1bb427fe25da8f066ec1a3149dc000168cc4525654db1cb4e88c642b0",
+      "current_document_sha256": "559e37c1bb427fe25da8f066ec1a3149dc000168cc4525654db1cb4e88c642b0",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E20 RLS slides, lecture notes, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-ebdda25f0a49597a19e0",
+          "asset": "assets/display/e20-exercise-insulin-decline-5e9fb2b9ff22cfb9.webp",
+          "zoom_asset": "assets/zoom/e20-exercise-insulin-decline-5e9fb2b9ff22cfb9.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              376,
+              326
+            ],
+            "output_dimensions": [
+              282,
+              245
+            ],
+            "reason": "Quiz-safe derivative masking Y-axis label Plasma Insulin as Plasma Hormone X."
+          }
+        }
+      ]
+    },
+    {
+      "asset_id": "a-b4ace90db7decdb11c8697abdb6863192c553017c00a26c2c72735d76c884c49",
+      "source_id": "s-90f173e3fda6f6ff8718",
+      "source_group_id": "g-d13348136ed8c2bb241c",
+      "lecture_id": "E20",
+      "relative_path": "E20/Respiratory Quotient and Fuel Use in Prolonged Exercise - Diagram.png",
+      "sha256": "b4ace90db7decdb11c8697abdb6863192c553017c00a26c2c72735d76c884c49",
+      "dimensions": [
+        379,
+        437
+      ],
+      "status": "USABLE",
+      "review_reason": "Individually inspected E20 lecture original and quiz-safe derivative.",
+      "tested_concept": "Prolonged endurance exercise shifts RQ from ~0.93 toward ~0.74 as lipid oxidation replaces carbohydrate, capping maximal sustainable intensity near 50–60% VO₂ max",
+      "original_asset": "assets/originals/b4ace90db7decdb1.png",
+      "display_asset": "assets/display/e20-prolonged-exercise-rq-fuel-b4ace90db7decdb1.webp",
+      "source_origin": "lecture",
+      "source_collection": "E20 Lecture RLS",
+      "source_citation": {
+        "document": "E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+        "page": 17
+      },
+      "source_document_sha256": "559e37c1bb427fe25da8f066ec1a3149dc000168cc4525654db1cb4e88c642b0",
+      "current_document_sha256": "559e37c1bb427fe25da8f066ec1a3149dc000168cc4525654db1cb4e88c642b0",
+      "document_hash_matches": true,
+      "document_available": true,
+      "ground_truth_basis": "Verified directly against E20 RLS slides, lecture notes, transcript, and full-size visual inspection.",
+      "rights_status": "Underlying image rights retained by original owners; local study use only.",
+      "variants": [
+        {
+          "variant_id": "v-264a677b68824af5714b",
+          "asset": "assets/display/e20-prolonged-exercise-rq-fuel-b4ace90db7decdb1.webp",
+          "zoom_asset": "assets/zoom/e20-prolonged-exercise-rq-fuel-b4ace90db7decdb1.webp",
+          "transform": {
+            "type": "quiz_safe_derivative",
+            "coordinate_basis": "immutable teaching original",
+            "input_dimensions": [
+              379,
+              437
+            ],
+            "output_dimensions": [
+              285,
+              328
+            ],
+            "reason": "Quiz-safe derivative masking legend labels FAT and CHO as Fuel A and Fuel B."
+          }
+        }
+      ]
+    }
+  ]
+}
