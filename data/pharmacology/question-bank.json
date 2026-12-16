@@ -11717,6 +11717,546 @@
         ],
         null
       ]
+    },
+    {
+      "question_id": "q-e27-powers-drug-drill-fludrocortisone",
+      "source_group_id": "g-7766d3eb06bf5842fa54",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Corticosteroid Drug Recognition",
+      "tested_concept": "Fludrocortisone provides potent oral mineralocorticoid activity (200x hydrocortisone) to correct volume depletion, hyperkalemia, and elevated renin in primary adrenal insufficiency",
+      "stem": "A 34-year-old woman with primary adrenal insufficiency taking oral hydrocortisone continues to experience postural lightheadedness, salt craving, hyperkalemia, and an elevated plasma renin concentration. Which of the following four corticosteroids has the highest mineralocorticoid potency and is added orally to restore volume and potassium balance?",
+      "options": [
+        "Fludrocortisone",
+        "Dexamethasone",
+        "Triamcinolone",
+        "Methylprednisolone"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Postural hypotension, salt craving, hyperkalemia, and high plasma renin indicate inadequate mineralocorticoid replacement in primary adrenal insufficiency. Step 2. Fludrocortisone is an oral mineralocorticoid with roughly 200-fold greater mineralocorticoid potency than hydrocortisone, restoring distal nephron sodium reabsorption and potassium excretion.",
+      "choice_rationales": [
+        "Correct. Fludrocortisone is classified as an oral mineralocorticoid with ~200x the mineralocorticoid potency of hydrocortisone, activating distal nephron sodium reabsorption and potassium excretion to normalize volume and renin.",
+        "Incorrect. Dexamethasone is a long-acting synthetic glucocorticoid (24–72 hr, ~30x glucocorticoid potency) with essentially zero mineralocorticoid activity, so it cannot correct salt wasting or hyperkalemia.",
+        "Incorrect. Triamcinolone is an intermediate-acting synthetic glucocorticoid (12–36 hr, ~5x glucocorticoid potency) with zero mineralocorticoid activity, offering no replacement for aldosterone deficiency.",
+        "Incorrect. Methylprednisolone is an intermediate-acting glucocorticoid (~5x glucocorticoid potency) with lower mineralocorticoid potency (0.5x) than hydrocortisone itself, so it will not resolve mineralocorticoid undertreatment."
+      ],
+      "condition_name": "Fludrocortisone (Oral Mineralocorticoid)",
+      "condition_overview": "Fludrocortisone supplies potent oral mineralocorticoid activity in primary adrenal insufficiency; titrate using blood pressure, edema, potassium, and plasma renin.",
+      "citations": [
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 13
+        },
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 15
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-26e932d89bcd.webp",
+            "caption": "Synthetic Corticosteroid Relative Potency Table",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-26e932d89bcd.webp",
+            "caption": "Synthetic Corticosteroid Relative Potency Table",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-26e932d89bcd.webp",
+            "caption": "Synthetic Corticosteroid Relative Potency Table",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-26e932d89bcd.webp",
+            "caption": "Synthetic Corticosteroid Relative Potency Table",
+            "source": "Lecture E27"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e27-powers-drug-drill-etomidate",
+      "source_group_id": "g-f24c6d7f91f7d4985c31",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Hypercortisolism Drug Recognition",
+      "tested_concept": "Intravenous etomidate at subhypnotic doses rapidly inhibits adrenal 11β-hydroxylase for emergency parenteral control of severe hypercortisolism when oral therapy is not feasible",
+      "stem": "A 58-year-old man with ectopic ACTH-secreting small-cell lung cancer is admitted to the intensive care unit with life-threatening hypercortisolism, severe psychosis, and inability to take oral medications. Which intravenous agent is administered at subhypnotic doses to rapidly inhibit adrenal 11β-hydroxylase?",
+      "options": [
+        "Ketoconazole",
+        "Etomidate",
+        "Mifepristone",
+        "Fludrocortisone"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Severe inpatient hypercortisolism in a patient who cannot take oral agents requires rapid parenteral cortisol suppression. Step 2. Etomidate is an intravenous anesthetic that potently inhibits adrenal 11β-hydroxylase (and additional steroidogenic enzymes at higher doses) at subhypnotic infusions for emergency short-term control.",
+      "choice_rationales": [
+        "Incorrect. Ketoconazole is an oral CYP17α-hydroxylase and C17,20-lyase inhibitor with a slow onset over weeks, making it unsuitable for acute parenteral emergency suppression in an ICU patient.",
+        "Correct. Etomidate is an intravenous anesthetic used off-label at subhypnotic doses to rapidly inhibit 11β-hydroxylase and lower cortisol in severe emergency hypercortisolism when oral routes are unavailable.",
+        "Incorrect. Mifepristone is an oral competitive glucocorticoid-receptor antagonist indicated for Cushing-associated hyperglycemia; it does not inhibit 11β-hydroxylase and is not given intravenously for acute synthesis blockade.",
+        "Incorrect. Fludrocortisone is an oral mineralocorticoid agonist used for adrenal insufficiency replacement rather than an inhibitor of adrenal cortisol synthesis in Cushing syndrome."
+      ],
+      "condition_name": "Etomidate (IV Emergency 11β-Hydroxylase Inhibitor)",
+      "condition_overview": "Subhypnotic IV etomidate provides rapid parenteral 11β-hydroxylase blockade in severe inpatient hypercortisolism; monitor closely for adrenal suppression.",
+      "citations": [
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 25
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/exp-e4c03b5d64f4.webp",
+            "caption": "11β-Hydroxylase Pathway",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-6791570a3a6d.webp",
+            "caption": "Mifepristone (Korlym)",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-26e932d89bcd.webp",
+            "caption": "Synthetic Corticosteroid Relative Potency Table",
+            "source": "Lecture E27"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e27-powers-drug-drill-mifepristone",
+      "source_group_id": "g-d981041a6d91fce17a6e",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Hypercortisolism Drug Recognition",
+      "tested_concept": "Mifepristone competitively antagonizes glucocorticoid receptors, improving Cushing-related hyperglycemia while serum cortisol and ACTH stay high or rise from loss of negative feedback",
+      "stem": "A 46-year-old woman with inoperable Cushing syndrome and poorly controlled hyperglycemia starts an oral agent. Six weeks later her fasting glucose and hemoglobin A1C have improved substantially, yet her serum cortisol and ACTH concentrations have risen above baseline. Which drug most likely produced this pattern?",
+      "options": [
+        "Ketoconazole",
+        "Metyrapone",
+        "Mifepristone",
+        "Dexamethasone"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Clinical and glycemic improvement accompanied by persistently elevated or rising cortisol and ACTH points to peripheral glucocorticoid-receptor blockade rather than synthesis inhibition. Step 2. Mifepristone competitively antagonizes the glucocorticoid receptor (favoring a transcriptionally inactive heat-shock-protein complex), blocking cortisol action while removing pituitary negative feedback.",
+      "choice_rationales": [
+        "Incorrect. Ketoconazole inhibits adrenal CYP17α-hydroxylase and C17,20-lyase to lower circulating cortisol production, so effective therapy reduces serum cortisol rather than raising it.",
+        "Incorrect. Metyrapone inhibits adrenal 11β-hydroxylase and lowers circulating cortisol concentrations while raising ACTH and 11-deoxycortisol, rather than leaving serum cortisol elevated.",
+        "Correct. Mifepristone competitively blocks the glucocorticoid receptor to improve Cushing-associated hyperglycemia without inhibiting cortisol synthesis, so loss of feedback leaves cortisol and ACTH high or rising.",
+        "Incorrect. Dexamethasone is a potent synthetic glucocorticoid receptor agonist that worsens hyperglycemia and suppresses pituitary ACTH rather than blocking glucocorticoid action in Cushing syndrome."
+      ],
+      "condition_name": "Mifepristone (Glucocorticoid Receptor Antagonist)",
+      "condition_overview": "Mifepristone blocks glucocorticoid receptors to treat Cushing-related hyperglycemia; follow clinical and glycemic response because cortisol and ACTH remain high or rise.",
+      "citations": [
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 26
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/exp-e24e794e35e3.webp",
+            "caption": "Metyrapone Stimulation Test",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-6791570a3a6d.webp",
+            "caption": "Mifepristone (Korlym)",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-cef1d3c6845e.webp",
+            "caption": "Dexamethasone Suppression Test",
+            "source": "Lecture E27"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e27-powers-drug-drill-metyrapone",
+      "source_group_id": "g-343fec061328dc8aea70",
+      "collection": "E27",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Hypercortisolism Drug Recognition",
+      "tested_concept": "Metyrapone selectively inhibits 11β-hydroxylase with rapid onset within hours, causing androgen precursor shunting and mineralocorticoid-driven hypertension while being noted as usable in pregnancy",
+      "stem": "A 29-year-old pregnant woman with severe Cushing syndrome requires fast-acting oral steroidogenesis blockade within hours, accepting the potential adverse effects of androgen precursor shunting and mineralocorticoid-driven hypertension from accumulated 11-deoxycortisol. Which agent matches this pharmacologic profile?",
+      "options": [
+        "Ketoconazole",
+        "Mifepristone",
+        "Triamcinolone",
+        "Metyrapone"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Selective inhibition of 11β-hydroxylase rapidly lowers cortisol within hours while diverting precursors toward adrenal androgens and accumulating 11-deoxycortisol (mineralocorticoid hypertension). Step 2. Metyrapone acts via this mechanism and is specifically noted in lecture as usable in pregnancy, unlike mifepristone (an abortifacient/progesterone antagonist).",
+      "choice_rationales": [
+        "Incorrect. Ketoconazole inhibits CYP17α-hydroxylase and C17,20-lyase, which lowers adrenal androgens (producing antiandrogenic effects rather than androgen shunting) and has a slow onset over weeks.",
+        "Incorrect. Mifepristone is a glucocorticoid and progesterone receptor antagonist that is strictly contraindicated in pregnancy (pregnancy must be excluded before therapy) and does not inhibit 11β-hydroxylase.",
+        "Incorrect. Triamcinolone is an intermediate-acting synthetic glucocorticoid agonist used for anti-inflammatory therapy rather than an adrenal steroidogenesis inhibitor for hypercortisolism.",
+        "Correct. Metyrapone selectively inhibits 11β-hydroxylase with rapid oral onset in hours, causing androgen shunting and mineralocorticoid hypertension from precursor buildup while being usable in pregnancy."
+      ],
+      "condition_name": "Metyrapone (11β-Hydroxylase Inhibitor)",
+      "condition_overview": "Metyrapone rapidly inhibits 11β-hydroxylase within hours; key tradeoffs are androgen shunting and mineralocorticoid hypertension from 11-deoxycortisol accumulation.",
+      "citations": [
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 23
+        },
+        {
+          "document": "E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+          "page": 24
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/exp-6791570a3a6d.webp",
+            "caption": "Mifepristone (Korlym)",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-26e932d89bcd.webp",
+            "caption": "Synthetic Corticosteroid Relative Potency Table",
+            "source": "Lecture E27"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-e24e794e35e3.webp",
+            "caption": "Metyrapone Stimulation Test",
+            "source": "Lecture E27"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e21-drug-drill-orforglipron",
+      "source_group_id": "g-1b483dbc8f1f16e9c9a3",
+      "collection": "E21",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Obesity Drug Recognition",
+      "tested_concept": "Orforglipron is the first FDA-approved oral small-molecule non-peptide GLP-1 receptor agonist for weight management, taken with or without food and without water restrictions",
+      "stem": "A 48-year-old woman with class II obesity prefers an oral GLP-1 receptor agonist for weight management without injectable pens and without fasting or water-timing restrictions around meals. Which oral small-molecule non-peptide GLP-1 receptor agonist fits this profile?",
+      "options": [
+        "Orforglipron",
+        "Tirzepatide",
+        "Liraglutide",
+        "Setmelanotide"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Peptide GLP-1 analogs typically require injection or strict meal/water timing when formulated orally. Step 2. Orforglipron is the first oral small-molecule non-peptide GLP-1 receptor agonist approved for weight management, allowing administration with or without food and without water restrictions.",
+      "choice_rationales": [
+        "Correct. Orforglipron is an oral small-molecule non-peptide GLP-1 receptor agonist approved for weight management that can be taken with or without food and without water restrictions (~9% placebo-subtracted loss).",
+        "Incorrect. Tirzepatide is an injectable dual GIP and GLP-1 receptor agonist (~18% placebo-subtracted weight loss) rather than an oral small-molecule non-peptide GLP-1 agent.",
+        "Incorrect. Liraglutide is a once-daily injectable peptide GLP-1 receptor agonist (~6.1% placebo-subtracted weight loss) rather than an oral small-molecule non-peptide formulation.",
+        "Incorrect. Setmelanotide is an MC4R agonist reserved specifically for rare monogenic/syndromic obesity conditions (POMC, PCSK1, LEPR deficiency, Bardet-Biedl syndrome) rather than general GLP-1 therapy."
+      ],
+      "condition_name": "Orforglipron (Oral Non-Peptide GLP-1 RA)",
+      "condition_overview": "Orforglipron is an oral small-molecule non-peptide GLP-1 receptor agonist taken without food or water restrictions; main side effects are mild-to-moderate GI symptoms.",
+      "citations": [
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 35
+        },
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 47
+        }
+      ],
+      "final_topic": "energy_obesity",
+      "final_focus": true,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-4ce4da3b599cdc65bf2b87.webp",
+            "caption": "GLP-1 Receptor Signaling Brain and Periphery",
+            "source": "Lecture E21"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-844ae300153b.webp",
+            "caption": "Tirzepatide Safety",
+            "source": "Lecture E21"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-6a95c584c557.webp",
+            "caption": "Incretins",
+            "source": "Lecture E21"
+          }
+        ],
+        null
+      ]
+    },
+    {
+      "question_id": "q-e21-drug-drill-naltrexone-bupropion",
+      "source_group_id": "g-1bf2381aba340b5dff7d",
+      "collection": "E21",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Obesity Drug Recognition",
+      "tested_concept": "Naltrexone–bupropion activates hypothalamic POMC neurons while blocking μ-opioid autoinhibition, and is contraindicated in chronic opioid use and uncontrolled hypertension",
+      "stem": "A 51-year-old man with class I obesity, depression, and active smoking is evaluated for pharmacotherapy, but he takes chronic daily opioid therapy for back pain and has uncontrolled hypertension. Which anti-obesity medication is specifically contraindicated by both his chronic opioid use and uncontrolled hypertension?",
+      "options": [
+        "Orlistat",
+        "Naltrexone–bupropion",
+        "Semaglutide",
+        "Tirzepatide"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Bupropion stimulates hypothalamic POMC neurons (and increases dopamine and norepinephrine), while naltrexone blocks μ-opioid receptors to prevent β-endorphin autoinhibition. Step 2. Because naltrexone precipitates opioid withdrawal and the combination can modestly raise blood pressure and heart rate, naltrexone–bupropion is contraindicated in chronic opioid use and uncontrolled hypertension.",
+      "choice_rationales": [
+        "Incorrect. Orlistat acts locally in the gut lumen to inhibit pancreatic lipase (~30% fat malabsorption); it causes steatorrhea and fat-soluble vitamin depletion rather than opioid antagonism or hypertension.",
+        "Correct. Naltrexone–bupropion combines a μ-opioid antagonist with a catecholaminergic POMC activator, making chronic opioid therapy and uncontrolled hypertension direct contraindications.",
+        "Incorrect. Semaglutide is a GLP-1 receptor agonist with cardiovascular risk-reduction benefits and primarily gastrointestinal adverse effects; it does not antagonize opioid receptors or contraindicate hypertension.",
+        "Incorrect. Tirzepatide is a dual GIP/GLP-1 receptor agonist whose main adverse effects are dose-escalation nausea, diarrhea, and constipation rather than opioid blockade or blood pressure elevation."
+      ],
+      "condition_name": "Naltrexone–Bupropion Contraindications",
+      "condition_overview": "Naltrexone–bupropion sustains hypothalamic POMC α-MSH release, but is contraindicated in chronic opioid use and uncontrolled hypertension and may trigger angle-closure glaucoma.",
+      "citations": [
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 38
+        },
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 39
+        }
+      ],
+      "final_topic": "energy_obesity",
+      "final_focus": true,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-10f998d1e508c83592d385.webp",
+            "caption": "Orlistat Pancreatic Lipase Inhibition",
+            "source": "Lecture E21"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-c99ea65bcbc714d3fd21a3.webp",
+            "caption": "Naltrexone Bupropion Action on POMC Neurons",
+            "source": "Lecture E21"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/lec-4ce4da3b599cdc65bf2b87.webp",
+            "caption": "GLP-1 Receptor Signaling Brain and Periphery",
+            "source": "Lecture E21"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-844ae300153b.webp",
+            "caption": "Tirzepatide Safety",
+            "source": "Lecture E21"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e21-drug-drill-phentermine-topiramate",
+      "source_group_id": "g-1b781d7050d895379e39",
+      "collection": "E21",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Obesity Drug Recognition",
+      "tested_concept": "Phentermine–topiramate combines adrenergic appetite suppression with carbonic anhydrase inhibition, producing paresthesias, dysgeusia, nephrolithiasis, non-anion gap metabolic acidosis, and cleft lip/palate risk",
+      "stem": "A 32-year-old woman with class II obesity develops distal paresthesias, altered taste, nephrolithiasis, and a hyperchloremic non-anion gap metabolic acidosis after starting an oral weight-loss medication that also carries a cleft lip and palate teratogenicity warning. Which medication is she taking?",
+      "options": [
+        "Orlistat",
+        "Liraglutide",
+        "Phentermine–topiramate",
+        "Naltrexone–bupropion"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Carbonic anhydrase inhibition impairs proximal bicarbonate reabsorption, producing hyperchloremic non-anion gap metabolic acidosis, alkaline urine predisposing to kidney stones, paresthesias, and dysgeusia. Step 2. Topiramate provides these carbonic anhydrase and GABA/glutamate effects (plus cleft lip/palate teratogenicity) in the phentermine–topiramate combination.",
+      "choice_rationales": [
+        "Incorrect. Orlistat inhibits gastrointestinal pancreatic lipase, producing oily flatulence, anal leakage, and fat-soluble vitamin malabsorption rather than carbonic anhydrase-mediated acidosis or nephrolithiasis.",
+        "Incorrect. Liraglutide is a once-daily injectable GLP-1 receptor agonist that causes transient nausea, diarrhea, or constipation rather than paresthesias, metabolic acidosis, or cleft lip/palate.",
+        "Correct. Phentermine–topiramate pairs norepinephrine-mediated appetite suppression with topiramate's GABA/glutamate modulation and carbonic anhydrase inhibition, causing paresthesias, dysgeusia, kidney stones, non-anion gap acidosis, and cleft lip/palate risk.",
+        "Incorrect. Naltrexone–bupropion acts on hypothalamic POMC neurons and μ-opioid receptors, causing nausea, headache, and modest blood pressure increases rather than carbonic anhydrase-related acidosis or nephrolithiasis."
+      ],
+      "condition_name": "Phentermine–Topiramate Adverse Profile",
+      "condition_overview": "Topiramate's carbonic anhydrase inhibition drives paresthesias, dysgeusia, nephrolithiasis, and non-anion gap metabolic acidosis; counsel on cleft lip/palate teratogenicity.",
+      "citations": [
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 40
+        },
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 41
+        }
+      ],
+      "final_topic": "energy_obesity",
+      "final_focus": true,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-10f998d1e508c83592d385.webp",
+            "caption": "Orlistat Pancreatic Lipase Inhibition",
+            "source": "Lecture E21"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-6a95c584c557.webp",
+            "caption": "Incretins",
+            "source": "Lecture E21"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/lec-c99ea65bcbc714d3fd21a3.webp",
+            "caption": "Naltrexone Bupropion Action on POMC Neurons",
+            "source": "Lecture E21"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e21-drug-drill-retatrutide",
+      "source_group_id": "g-5a52a44a425cf411d3fb",
+      "collection": "E21",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Obesity Drug Recognition",
+      "tested_concept": "Retatrutide is a Phase 3 triple agonist of GLP-1, GIP, and glucagon receptors achieving the highest reported pharmacologic weight loss (−24.2% at 48 weeks)",
+      "stem": "In clinical-trial comparisons of incretin-based anti-obesity agents, an investigational Phase 3 triple agonist targeting GLP-1, GIP, and glucagon receptors achieved the largest reported pharmacologic weight reduction (−24.2% at 48 weeks). Which agent is this?",
+      "options": [
+        "Semaglutide",
+        "Tirzepatide",
+        "Orforglipron",
+        "Retatrutide"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Approved incretin obesity agents target either GLP-1 alone (semaglutide, liraglutide, orforglipron) or dual GLP-1 and GIP receptors (tirzepatide). Step 2. Retatrutide adds glucagon receptor agonism to GLP-1 and GIP to form a triple agonist in Phase 3 trials (TRIUMPH program), yielding the largest reported pharmacologic weight loss to date.",
+      "choice_rationales": [
+        "Incorrect. Semaglutide is an FDA-approved selective GLP-1 receptor agonist (~13% placebo-subtracted weight loss) that does not activate GIP or glucagon receptors.",
+        "Incorrect. Tirzepatide is an FDA-approved dual GIP and GLP-1 receptor agonist (~18% placebo-subtracted weight loss), lacking the third glucagon-receptor agonist component.",
+        "Incorrect. Orforglipron is an FDA-approved oral small-molecule non-peptide agonist of the GLP-1 receptor alone (~9% placebo-subtracted weight loss) rather than a triple incretin/glucagon agonist.",
+        "Correct. Retatrutide is the Phase 3 triple agonist of GLP-1, GIP, and glucagon receptors (TRIUMPH program) that produced −24.2% mean weight loss at 48 weeks, the highest reported among pharmacologic agents."
+      ],
+      "condition_name": "Retatrutide (GLP-1/GIP/Glucagon Triple Agonist)",
+      "condition_overview": "Retatrutide activates GLP-1, GIP, and glucagon receptors in Phase 3 obesity trials (TRIUMPH), contrasting with single GLP-1 agonists and dual GIP/GLP-1 tirzepatide.",
+      "citations": [
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 49
+        },
+        {
+          "document": "E21 Obesity Medicine RLS.pdf",
+          "page": 50
+        }
+      ],
+      "final_topic": "energy_obesity",
+      "final_focus": true,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-4ce4da3b599cdc65bf2b87.webp",
+            "caption": "GLP-1 Receptor Signaling Brain and Periphery",
+            "source": "Lecture E21"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-844ae300153b.webp",
+            "caption": "Tirzepatide Safety",
+            "source": "Lecture E21"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-6a95c584c557.webp",
+            "caption": "Incretins",
+            "source": "Lecture E21"
+          }
+        ],
+        null
+      ]
     }
   ],
   "cases": [],
