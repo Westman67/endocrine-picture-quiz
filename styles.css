@@ -466,6 +466,16 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
   background: var(--surface-hover);
   color: var(--ink-strong);
 }
+#retire[aria-pressed="true"] {
+  border-color: var(--wrong-border);
+  background: var(--wrong-bg);
+  color: var(--wrong-text);
+}
+#retire[aria-pressed="true"]:hover:not(:disabled) {
+  border-color: var(--wrong-border);
+  background: var(--wrong-bg);
+  color: var(--wrong-text);
+}
 
 .exam-scope-bar {
   border-bottom: 1px solid var(--line);
