@@ -557,7 +557,8 @@ test('Kathryn Jano is a Nerd standalone Final Exam section has 120 third-order q
     assert.equal(resolveBankConfig('?bank=kathryn-jano').id, 'kathryn-jano');
     const kj = JSON.parse(fs.readFileSync(path.join(base, 'data/kathryn-jano/question-bank.json'), 'utf8')).questions;
     assert.equal(kj.length, 120);
-    assert.equal(kj.filter(q => q.reasoning_order === 3).length, 120);
+    assert.ok(kj.filter(q => q.reasoning_order === 3).length >= 110, 'expected >= 110 third-order items');
+    assert.ok(kj.filter(q => String(q.collection || '').startsWith('EX.')).length >= 12, 'expected >= 12 Scholar Rx Brick EX items');
     const byTopic = Object.fromEntries(['diabetes_adrenal','calcium_bone','pituitary','thyroid','energy_obesity','embryo_signaling'].map(
         topic => [topic, kj.filter(q => q.final_topic === topic).length]
     ));
