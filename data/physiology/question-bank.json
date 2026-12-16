@@ -29031,6 +29031,1017 @@
           "source": "Lecture E18 (p. 9)"
         }
       ]
+    },
+    {
+      "question_id": "q-e37-c1-prolactinoma-cabergoline-dopamine",
+      "source_group_id": "g-1c62f11789d6b86ea9d7",
+      "collection": "E37",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "E37 Case 1 & p. 23 · Prolactinoma First-Line Cabergoline & Tonic Dopamine Suppression",
+      "tested_concept": "Prolactin is tonically inhibited by hypothalamic dopamine, and even a 2-cm prolactin-secreting macroadenoma is treated first-line medically with cabergoline rather than surgery",
+      "stem": "A 42-year-old man has decreased libido, erectile dysfunction, galactorrhea, testosterone 150 ng/dL, prolactin 300 ng/mL, and a 2-cm pituitary macroadenoma on MRI. Which neurotransmitter normally suppresses this hormone tonically, and what is first-line therapy?",
+      "options": [
+        "Hypothalamic dopamine; initiate oral cabergoline rather than surgery",
+        "Hypothalamic somatostatin; proceed directly to transsphenoidal resection",
+        "Hypothalamic TRH; begin octreotide injections before MRI follow-up",
+        "Anterior pituitary estrogen; initiate pegvisomant and radiation therapy"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Unlike other anterior pituitary hormones driven predominantly by releasing factors, lactotrophs are under tonic inhibitory control by hypothalamic dopamine via D₂ receptors. Step 2. Prolactinomas—even 2-cm macroadenomas—respond briskly to D₂ dopamine agonists (cabergoline), which suppress prolactin and shrink tumor volume without requiring first-line surgery.",
+      "choice_rationales": [
+        "Correct. Hypothalamic dopamine tonically suppresses prolactin secretion, and first-line therapy for a prolactinoma—even a 2-cm macroadenoma—is medical therapy with cabergoline rather than surgery.",
+        "Incorrect. Somatostatin inhibits GH and TSH rather than tonically suppressing prolactin, and transsphenoidal surgery is not first-line for prolactinomas.",
+        "Incorrect. TRH stimulates (rather than suppresses) prolactin secretion, and octreotide is a somatostatin analog used for acromegaly/NETs rather than prolactinomas.",
+        "Incorrect. Estrogen stimulates lactotroph hyperplasia and prolactin synthesis, and pegvisomant is a GH receptor antagonist for refractory acromegaly."
+      ],
+      "condition_name": "Prolactinoma First-Line Cabergoline & Tonic Dopamine Control",
+      "condition_overview": "Prolactin is tonically inhibited by hypothalamic dopamine; cabergoline (D₂ agonist) is first-line therapy even for prolactin-secreting macroadenomas.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 3
+        },
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 23
+        }
+      ],
+      "final_topic": "pituitary",
+      "final_focus": true,
+      "about_images": [
+        {
+          "image": "assets/display/lec-f820a93fa79dd70adbaa6e.webp",
+          "caption": "Prolactin Regulation by TRH and Dopamine",
+          "source": "Lecture E4 (p. 29)"
+        }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-f820a93fa79dd70adbaa6e.webp",
+            "caption": "Prolactin Regulation by TRH and Dopamine",
+            "source": "Lecture E4 (p. 29)"
+          }
+        ],
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "question_id": "q-e37-c2-gigantism-somatostatin-control",
+      "source_group_id": "g-98ab88647870b70e0696",
+      "collection": "E37",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "E37 Case 2 · Pre-Epiphyseal Gigantism & Dual Hypothalamic GH Control (GHRH + Somatostatin)",
+      "tested_concept": "GH excess before epiphyseal fusion causes gigantism (crossing up growth percentiles) rather than acromegaly, and normal pituitary GH secretion is controlled by both GHRH and inhibitory somatostatin (GHIH)",
+      "stem": "A 10-year-old boy with a pituitary somatotroph adenoma crosses upward across growth-chart percentiles before epiphyseal closure, unlike a 51-year-old man with coarsened facial features and enlarged hands. What is the pediatric presentation, and how does the hypothalamus normally regulate GH?",
+      "options": [
+        "Acromegaly alone; regulated solely by hypothalamic dopamine inhibition",
+        "Gigantism with rapid tall stature; dual control by GHRH and somatostatin",
+        "Precocious epiphyseal fusion; regulated solely by hypothalamic TRH",
+        "Isolated central obesity; controlled exclusively by posterior pituitary ADH"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Before bony epiphyseal plates fuse, GH/IGF-1 excess drives linear bone elongation, producing rapid crossing upward of growth percentiles and tall stature (gigantism) rather than purely acral enlargement. Step 2. Pituitary somatotrophs are regulated by both stimulatory hypothalamic GHRH and inhibitory somatostatin (GHIH), whose synthetic analogs treat acromegaly and neuroendocrine tumors.",
+      "choice_rationales": [
+        "Incorrect. Before epiphyseal closure, GH excess causes linear tall stature (gigantism) rather than isolated adult acromegaly, and dopamine tonically regulates prolactin rather than GH.",
+        "Correct. Pre-epiphyseal GH excess causes rapid linear height gain (gigantism), and normal somatotroph secretion is modulated by both stimulatory GHRH and inhibitory somatostatin (GHIH).",
+        "Incorrect. GH excess accelerates linear growth rather than causing premature epiphyseal closure, and TRH regulates TSH/prolactin rather than GH.",
+        "Incorrect. GH excess drives skeletal overgrowth and lipolysis rather than isolated central obesity, and ADH does not regulate anterior pituitary somatotrophs."
+      ],
+      "condition_name": "Gigantism vs. Acromegaly & Dual GHRH/Somatostatin Control",
+      "condition_overview": "Pre-epiphyseal GH excess causes gigantism (crossing up height percentiles); GH is controlled by both stimulatory GHRH and inhibitory somatostatin.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 4
+        },
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 5
+        }
+      ],
+      "final_topic": "pituitary",
+      "final_focus": true,
+      "about_images": [
+        {
+          "image": "assets/display/lec-c27ace0872fb7f10103f69.webp",
+          "caption": "GH Receptor JAK-STAT Signaling",
+          "source": "Lecture E8 (p. 10)"
+        }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/lec-c27ace0872fb7f10103f69.webp",
+            "caption": "GH Receptor JAK-STAT Signaling",
+            "source": "Lecture E8 (p. 10)"
+          }
+        ],
+        null,
+        null
+      ]
+    },
+    {
+      "question_id": "q-e37-c3-insulin-anabolic-primary-regulator",
+      "source_group_id": "g-6458befe8fc32c068cd9",
+      "collection": "E37",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "E37 Case 3 · Primary Regulator of Insulin Secretion & Anabolic Actions",
+      "tested_concept": "The primary regulator of pancreatic β-cell insulin secretion is intracellular glucose metabolism (driven by serum glucose), and insulin acts as an anabolic hormone promoting protein, fat, and glycogen synthesis while suppressing lipolysis and glucagon",
+      "stem": "A 12-year-old boy with newly diagnosed type 1 diabetes mellitus has weight loss, markedly elevated fasting glucose, low C-peptide, and rising serum ketones and free fatty acids. What is the primary physiological regulator of normal β-cell insulin secretion, and how does loss of insulin's anabolic actions drive ketogenesis?",
+      "options": [
+        "Intracellular β-cell glucose metabolism; lost insulin disinhibits lipolysis and glucagon, fueling hepatic β-oxidation",
+        "Circulating glucagon concentration; lost insulin blocks adipose hormone-sensitive lipase and halts β-oxidation",
+        "Serum free fatty acid concentration; lost insulin stimulates hepatic glycogen synthesis and lipogenesis",
+        "Intestinal secretin release; lost insulin increases skeletal muscle protein synthesis and ketolysis"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Although incretins and amino acids potentiate release, the primary regulator of insulin secretion is serum glucose concentration acting via intracellular β-cell glucose metabolism. Step 2. Because insulin is anabolic (increasing protein, fat, and glycogen synthesis while suppressing lipolysis and α-cell glucagon), insulin loss unleashes lipolysis and unopposed glucagon, flooding hepatic mitochondria with FFAs for β-oxidation and ketogenesis.",
+      "choice_rationales": [
+        "Correct. Intracellular β-cell glucose metabolism is the primary regulator of insulin secretion; losing insulin's restraint on lipolysis and glucagon floods liver mitochondria with FFAs, driving ketogenesis.",
+        "Incorrect. Serum glucose (not glucagon) is the primary stimulus for β-cell insulin release, and insulin deficiency activates—rather than blocks—adipose hormone-sensitive lipase.",
+        "Incorrect. Free fatty acids are not the primary regulator of insulin release, and insulin deficiency causes glycogenolysis and lipolysis rather than glycogen synthesis and lipogenesis.",
+        "Incorrect. Glucose metabolism inside β-cells (not secretin) is the primary insulin trigger, and insulin deficiency promotes proteolysis and ketogenesis rather than protein synthesis."
+      ],
+      "condition_name": "β-Cell Glucose Sensing & Insulin Anabolic/Antiketogenic Actions",
+      "condition_overview": "Intracellular β-cell glucose metabolism is the primary trigger for insulin secretion; insulin promotes anabolism and suppresses lipolysis and glucagon.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 6
+        },
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 7
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "about_images": [
+        {
+          "image": "assets/display/lec-0ca0742b23fad32925ddd8.webp",
+          "caption": "Beta Cell Glucose-Stimulated Insulin Secretion",
+          "source": "Lecture E28 (p. 8)"
+        },
+        {
+          "image": "assets/display/exp-50b01925a071.webp",
+          "caption": "Glucagon and FFA Effects on Liver",
+          "source": "Lecture E28"
+        }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-0ca0742b23fad32925ddd8.webp",
+            "caption": "Beta Cell Glucose-Stimulated Insulin Secretion",
+            "source": "Lecture E28 (p. 8)"
+          }
+        ],
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "question_id": "q-e37-c5-primary-vs-secondary-hpt-calcium",
+      "source_group_id": "g-0b7f27902be70a63febf",
+      "collection": "E37",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "E37 Case 5 & p. 28 · Primary vs. Secondary Hyperparathyroidism & PTH Dominance",
+      "tested_concept": "PTH is the most important regulator of serum Ca²⁺; primary HPT features high Ca²⁺ with inappropriately high PTH (adenoma/hyperplasia), whereas secondary HPT features high PTH responding to hypocalcemia from CKD, vitamin D deficiency, or malabsorption",
+      "stem": "Patient A has serum Ca²⁺ 14.2 mg/dL, PO₄³⁻ 2.1 mg/dL, and PTH 220 pg/mL after a low-trauma femur fracture. Patient B has chronic celiac malabsorption with serum Ca²⁺ 7.8 mg/dL, low 25-(OH)D, and PTH 195 pg/mL. Which distinction accurately classifies both patients?",
+      "options": [
+        "Both have primary hyperparathyroidism because PTH exceeds 150 pg/mL in both",
+        "Patient A has secondary hyperparathyroidism; Patient B has primary hyperparathyroidism",
+        "Patient A has primary HPT (high Ca²⁺, high PTH); Patient B has secondary HPT (low Ca²⁺, high PTH)",
+        "Both have calcitonin deficiency, because calcitonin is the primary regulator of serum Ca²⁺"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. PTH is the primary physiological regulator of serum calcium; normally, hypercalcemia suppresses PTH via CaSR feedback, lowering calcitriol and raising urinary Ca²⁺ excretion. Step 2. High PTH alongside hypercalcemia (Patient A) defines autonomous primary HPT (adenoma/hyperplasia), whereas high PTH driven by hypocalcemia from CKD, vitamin D deficiency, or GI malabsorption (Patient B) defines secondary HPT.",
+      "choice_rationales": [
+        "Incorrect. Elevated PTH must always be interpreted alongside serum Ca²⁺: high PTH with low Ca²⁺ is a physiologic secondary response, not autonomous primary HPT.",
+        "Incorrect. This reverses the two definitions: hypercalcemia with high PTH is primary HPT, while hypocalcemia driving high PTH is secondary HPT.",
+        "Correct. Patient A has primary HPT (autonomous PTH secretion despite marked hypercalcemia), whereas Patient B has secondary HPT (compensatory PTH rise driven by hypocalcemia/vitamin D malabsorption).",
+        "Incorrect. PTH—not calcitonin—is the dominant regulator of serum calcium homeostasis in humans."
+      ],
+      "condition_name": "Primary vs. Secondary Hyperparathyroidism (E37 Case 5)",
+      "condition_overview": "PTH is the dominant serum Ca²⁺ regulator; primary HPT = ↑ Ca²⁺ + ↑ PTH, while secondary HPT = ↓ Ca²⁺ + compensatory ↑ PTH (CKD, Vit D/malabsorption).",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 10
+        },
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 11
+        },
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 28
+        }
+      ],
+      "final_topic": "calcium_bone",
+      "final_focus": true,
+      "about_images": [
+        {
+          "image": "assets/display/lec-5441b679407ca7dc48697d.webp",
+          "caption": "PTH and Calcitonin Secretion Versus Plasma Calcium",
+          "source": "Lecture E14 (p. 10)"
+        }
+      ],
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/lec-5441b679407ca7dc48697d.webp",
+            "caption": "PTH and Calcitonin Secretion Versus Plasma Calcium",
+            "source": "Lecture E14 (p. 10)"
+          }
+        ],
+        null
+      ]
+    },
+    {
+      "question_id": "q-e37-c6-hashimoto-hpt-axis-goiter",
+      "source_group_id": "g-66b7b176f9bc7a04a722",
+      "collection": "E37",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "E37 Case 6 & p. 26 · Hashimoto Thyroiditis, HPT Feedback & Chronic TSH Goiter",
+      "tested_concept": "Hashimoto thyroiditis presents with low metabolic rate (fatigue, cold intolerance, weight gain, bradycardia, dry skin), high TSH, low T4/T3, positive anti-thyroid antibodies, and negative TSHR antibodies; chronic TSH elevation drives goiter",
+      "stem": "A 48-year-old woman presents with fatigue, cold intolerance, constipation, weight gain, pulse 50/min, dry thin skin, RBC 3.9 million/μL, TSH 18.8 mIU/mL, T4 3.9 μg/dL, T3 80 ng/dL, negative TSHR antibodies, and positive thyroid autoantibodies. Which statement accurately describes her diagnosis and HPT axis control?",
+      "options": [
+        "Graves disease; T3 and T4 levels are controlled directly by hypothalamic TBG",
+        "Central hypothyroidism; T3 and T4 levels are controlled by pituitary TRH",
+        "Subacute thyroiditis; T3 and T4 levels are controlled by hypothalamic TSH",
+        "Hashimoto thyroiditis; pituitary TSH controls T3/T4 and chronically high TSH causes goiter"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Low T4/T3 with high TSH, hypometabolic symptoms (cold intolerance, bradycardia, weight gain), positive thyroid autoantibodies, and negative TSHR antibodies establish primary hypothyroidism from Hashimoto thyroiditis. Step 2. Hypothalamic TRH stimulates pituitary TSH, and pituitary TSH controls thyroid T3/T4 synthesis; prolonged TSH elevation from lost T3/T4 negative feedback causes goiter.",
+      "choice_rationales": [
+        "Incorrect. Graves disease causes hyperthyroidism (suppressed TSH, positive TSHR antibodies), and TBG is a hepatic carrier protein rather than a hypothalamic regulator.",
+        "Incorrect. Central hypothyroidism shows low or inappropriately normal (not 18.8 mIU/mL) TSH, and TRH is secreted by the hypothalamus rather than the pituitary.",
+        "Incorrect. TSH is secreted by the anterior pituitary (not the hypothalamus), and positive thyroid autoantibodies with overt hypothyroidism point to Hashimoto thyroiditis.",
+        "Correct. Her presentation and labs confirm Hashimoto thyroiditis; pituitary TSH regulates thyroid T3/T4 secretion, and sustained TSH elevation from lost negative feedback drives goiter formation."
+      ],
+      "condition_name": "Hashimoto Thyroiditis & HPT Axis Control (E37 Case 6)",
+      "condition_overview": "Hashimoto = low metabolic rate, ↑ TSH, ↓ T4/T3, +thyroid Ab, −TSHR Ab; pituitary TSH controls T3/T4 and chronic TSH elevation causes goiter.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 13
+        },
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 26
+        }
+      ],
+      "final_topic": "thyroid",
+      "final_focus": true,
+      "about_images": [
+        {
+          "image": "assets/display/lec-8577f72f2832a23b9153.webp",
+          "caption": "Hashimoto Thyroiditis Microscopic Findings",
+          "source": "Lecture E12 (p. 38)"
+        }
+      ],
+      "choice_images": [
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/lec-8577f72f2832a23b9153.webp",
+            "caption": "Hashimoto Thyroiditis Microscopic Findings",
+            "source": "Lecture E12 (p. 38)"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e37-c8-addison-salt-craving-hyperpigmentation",
+      "source_group_id": "g-794b753351277ca4b3c9",
+      "collection": "E37",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "E37 Case 8 & p. 22 · Addison Disease Salt Craving (Low Aldosterone) & Hyperpigmentation (High ACTH/MSH)",
+      "tested_concept": "In autoimmune primary adrenal insufficiency (Addison disease), salt craving reflects renal Na⁺ wasting from low aldosterone, while diffuse skin and oral mucosal hyperpigmentation results from high ACTH (overlapping MSH sequence) driven by low cortisol",
+      "stem": "A 21-year-old parcel-delivery worker presents in January with dizziness while lifting boxes, BP 106/54 mm Hg, fasting hypoglycemia, intense salt craving, and persistent dark tanning across his skin and oral mucosa. Which pair of mechanisms explains his salt craving and oral hyperpigmentation?",
+      "options": [
+        "Low aldosterone causes renal Na⁺ wasting (salt craving); low cortisol raises ACTH with MSH-like melanocyte activity",
+        "Low cortisol raises renin directly (salt craving); high aldosterone stimulates oral mucosal melanocytes",
+        "High ACTH causes renal Na⁺ retention (salt craving); hyperkalemia directly stimulates cutaneous melanin synthesis",
+        "Low epinephrine causes postural dizziness (salt craving); hypercalcemia stimulates pituitary MSH secretion"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Autoimmune destruction of the adrenal cortex (Addison disease) depletes both cortisol (causing hypoglycemia and lost HPA feedback) and aldosterone (causing renal sodium wasting, hypotension, and intense salt craving). Step 2. Lost cortisol negative feedback drives marked pituitary POMC/ACTH overproduction; because ACTH shares an overlapping peptide sequence with MSH, excess ACTH stimulates melanocytes across skin and oral mucosa.",
+      "choice_rationales": [
+        "Correct. Low aldosterone causes renal Na⁺ wasting (driving salt craving and hypotension), while low cortisol triggers compensatory ACTH/POMC excess whose overlapping MSH sequence causes hyperpigmentation.",
+        "Incorrect. Aldosterone is low (not high) in primary adrenal insufficiency and does not stimulate melanocytes; hyperpigmentation comes from elevated ACTH/MSH.",
+        "Incorrect. Low aldosterone causes renal Na⁺ wasting (not retention), and hyperkalemia does not stimulate melanocyte melanin production.",
+        "Incorrect. Primary adrenal insufficiency destroys cortical zones (cortisol and aldosterone), and hyperpigmentation is driven by low cortisol raising ACTH/MSH rather than hypercalcemia."
+      ],
+      "condition_name": "Addison Disease: Salt Craving & Hyperpigmentation (E37 Case 8)",
+      "condition_overview": "Addison disease (autoimmune cortex loss): low aldosterone → renal Na⁺ wasting/salt craving; low cortisol → ↑ ACTH (overlapping MSH sequence) → hyperpigmentation.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 15
+        },
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 22
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "about_images": [
+        {
+          "image": "assets/display/lec-ad6b87b30ff4e5733af0.webp",
+          "caption": "Adrenal Cortex Zones and Hormones",
+          "source": "Lecture E24 (p. 13)"
+        }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-ad6b87b30ff4e5733af0.webp",
+            "caption": "Adrenal Cortex Zones and Hormones",
+            "source": "Lecture E24 (p. 13)"
+          }
+        ],
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "question_id": "q-e37-c10-post-thyroidectomy-tetany",
+      "source_group_id": "g-76a71d27642e37719a00",
+      "collection": "E37",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "E37 Case 10 (p. 20) · Post-Thyroidectomy Accidental Parathyroidectomy & Hypocalcemic Tetany",
+      "tested_concept": "Accidental removal of the parathyroid glands during thyroidectomy causes acute postoperative hypoparathyroidism and hypocalcemia, increasing neuromuscular excitability to produce muscle spasms and tetany",
+      "stem": "A 35-year-old woman undergoes total thyroidectomy for papillary thyroid cancer, and the surgeon suspects inadvertent removal of the parathyroid glands. One week postoperatively, which clinical finding is most likely to develop?",
+      "options": [
+        "Hyperosmolar nonketotic coma",
+        "Muscle spasms and carpopedal tetany",
+        "Severe erosive reflux esophagitis",
+        "Intractable constipation and polyuria"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Inadvertent removal or devascularization of the parathyroid glands eliminates PTH secretion, causing acute hypocalcemia and hyperphosphatemia. Step 2. Low ionized Ca²⁺ lowers the threshold for voltage-gated Na⁺ channel activation on peripheral nerves and muscle, producing paresthesias, Trousseau/Chvostek signs, muscle spasms, and tetany.",
+      "choice_rationales": [
+        "Incorrect. Hyperosmolar coma reflects severe hyperglycemia (HHS) or extreme hypercalcemia, not acute postoperative hypoparathyroidism.",
+        "Correct. Acute PTH loss causes hypocalcemia, which increases neuromuscular membrane excitability and produces muscle spasms and carpopedal tetany within days of thyroidectomy.",
+        "Incorrect. Erosive esophagitis is a classic adverse effect of oral bisphosphonates (e.g., alendronate), not postoperative hypoparathyroidism.",
+        "Incorrect. Constipation and polyuria ('stones, bones, groans') are classic manifestations of hypercalcemia, the exact opposite of post-thyroidectomy hypocalcemia."
+      ],
+      "condition_name": "Post-Thyroidectomy Hypoparathyroidism & Tetany (E37 Case 10)",
+      "condition_overview": "Accidental parathyroid removal during thyroidectomy lowers PTH and ionized Ca²⁺, raising neuromuscular excitability to cause muscle spasms and tetany.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 20
+        }
+      ],
+      "final_topic": "calcium_bone",
+      "final_focus": true,
+      "about_images": [
+        {
+          "image": "assets/display/lec-5441b679407ca7dc48697d.webp",
+          "caption": "PTH and Calcitonin Secretion Versus Plasma Calcium",
+          "source": "Lecture E14 (p. 10)"
+        }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/lec-5441b679407ca7dc48697d.webp",
+            "caption": "PTH and Calcitonin Secretion Versus Plasma Calcium",
+            "source": "Lecture E14 (p. 10)"
+          }
+        ],
+        null,
+        null
+      ]
+    },
+    {
+      "question_id": "q-hy-da-25-insulin-postprandial-go-stop",
+      "source_group_id": "g-b4cc28a72fca5106177e",
+      "collection": "High Yield",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "except",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "High Yield p. 1 · Postprandial Insulin Metabolic Actions (Go vs. Stop Pathways)",
+      "tested_concept": "In the postprandial state, insulin promotes glucose uptake (muscle/adipose), glycolysis, glycogen synthesis, protein synthesis, and K⁺/PO₄³⁻ uptake, while inhibiting gluconeogenesis, glycogenolysis, lipolysis, ketogenesis, and proteolysis",
+      "stem": "Following a carbohydrate- and protein-rich meal, rising portal and systemic insulin shifts target tissues into an anabolic storage state. Insulin stimulates all of the following postprandial processes EXCEPT:",
+      "options": [
+        "Glycogen synthesis and glycolysis in insulin-sensitive tissues",
+        "Cellular uptake of potassium (K⁺) and phosphate (PO₄³⁻)",
+        "Hepatic gluconeogenesis and adipose tissue lipolysis",
+        "Skeletal muscle protein synthesis and glucose uptake"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Think of insulin as the postprandial anabolic 'Go' signal for fuel storage: it stimulates muscle/adipose glucose uptake, glycolysis, glycogen synthesis, protein synthesis, and cellular uptake of K⁺ and PO₄³⁻. Step 2. Simultaneously, insulin puts a hard 'Stop' on catabolic fasting pathways—inhibiting gluconeogenesis, glycogenolysis, lipolysis, ketogenesis, and proteolysis.",
+      "choice_rationales": [
+        "Incorrect. Insulin actively stimulates glycolysis and glycogen synthesis ('Go' pathways) to store postprandial glucose.",
+        "Incorrect. Insulin stimulates cellular uptake of ions—especially K⁺ and PO₄³⁻—which is why IV insulin rapidly lowers serum K⁺ during DKA therapy.",
+        "Correct. Insulin inhibits ('Stop') both hepatic gluconeogenesis and adipose lipolysis (along with glycogenolysis, ketogenesis, and proteolysis) in the fed state.",
+        "Incorrect. Insulin drives anabolic skeletal muscle glucose uptake (via GLUT4) and protein synthesis in the postprandial state."
+      ],
+      "condition_name": "Postprandial Insulin 'Go' vs. 'Stop' Pathways",
+      "condition_overview": "Insulin 'Go': glucose uptake, glycolysis, glycogen/protein synthesis, K⁺/PO₄³⁻ uptake. Insulin 'Stop': gluconeogenesis, glycogenolysis, lipolysis, ketogenesis, proteolysis.",
+      "citations": [
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 1
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "about_images": [
+        {
+          "image": "assets/display/exp-f687a1df1375.webp",
+          "caption": "Insulin and Glucagon Counter-Regulation",
+          "source": "Lecture E28"
+        }
+      ],
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/exp-f687a1df1375.webp",
+            "caption": "Insulin and Glucagon Counter-Regulation",
+            "source": "Lecture E28"
+          }
+        ],
+        null
+      ]
+    },
+    {
+      "question_id": "q-hy-da-26-secretion-vs-action-cpeptide",
+      "source_group_id": "g-38017fdfef5058bcb693",
+      "collection": "High Yield",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "High Yield p. 2 · β-Cell Insulin Secretion vs. Peripheral Action & Endogenous vs. Exogenous C-Peptide",
+      "tested_concept": "Glucose → ATP → KATP closure → depolarization → Ca²⁺ influx describes β-cell insulin secretion (releasing equimolar insulin and C-peptide), whereas peripheral insulin action uses RTK → IRS → PI3K/Akt → GLUT4; exogenous insulin contains no C-peptide",
+      "stem": "A 30-year-old nurse is brought to the emergency department with confusion and a plasma glucose of 36 mg/dL. Serum insulin is markedly elevated at 95 μU/mL, but serum C-peptide is undetectable. Which pairing accurately identifies both the cause of her hypoglycemia and the pathway mediating insulin's action in skeletal muscle?",
+      "options": [
+        "Exogenous insulin administration; RTK → IRS → PI3K/Akt → GLUT4 translocation",
+        "Pancreatic β-cell insulinoma; RTK → IRS → PI3K/Akt → GLUT4 translocation",
+        "Sulfonylurea overdose; ATP → KATP closure → depolarization → Ca²⁺ influx",
+        "Exogenous insulin administration; ATP → KATP closure → depolarization → Ca²⁺ influx"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Endogenous proinsulin cleavage releases insulin and C-peptide in equimolar amounts, whereas commercial exogenous insulin lacks C-peptide—so high insulin with undetectable C-peptide confirms exogenous insulin. Step 2. Do not confuse β-cell secretion signaling (glucose → ATP → KATP closure → depolarization → Ca²⁺ influx) with peripheral target-tissue insulin action (receptor tyrosine kinase → IRS → PI3K/Akt → GLUT4 translocation).",
+      "choice_rationales": [
+        "Correct. High insulin with undetectable C-peptide indicates exogenous insulin, and peripheral insulin action in muscle/adipose proceeds via RTK → IRS → PI3K/Akt → GLUT4 translocation.",
+        "Incorrect. An endogenous insulinoma co-secretes insulin and C-peptide in equimolar amounts, yielding elevated—not undetectable—C-peptide.",
+        "Incorrect. Sulfonylureas trigger endogenous β-cell secretion (high C-peptide), and the KATP/Ca²⁺ cascade describes β-cell secretion rather than peripheral skeletal muscle insulin action.",
+        "Incorrect. While undetectable C-peptide confirms exogenous insulin, the ATP → KATP closure → Ca²⁺ influx sequence describes β-cell insulin secretion rather than peripheral muscle insulin action."
+      ],
+      "condition_name": "Insulin Secretion vs. Peripheral Action & C-Peptide",
+      "condition_overview": "Endogenous insulin = equimolar C-peptide; exogenous insulin = no C-peptide. KATP/Ca²⁺ = β-cell secretion; RTK → IRS → PI3K/Akt → GLUT4 = peripheral action.",
+      "citations": [
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 2
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "about_images": [
+        {
+          "image": "assets/display/slide-1007e5f8f8b62f69e359.webp",
+          "caption": "Proinsulin & C-Peptide Processing",
+          "source": "Lecture E1 (p. 51)"
+        },
+        {
+          "image": "assets/display/lec-17ea62c69df1cce83834d0.webp",
+          "caption": "Receptor Tyrosine Kinase Signaling (PI3K/Akt)",
+          "source": "Lecture E3 (p. 10)"
+        }
+      ],
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-1007e5f8f8b62f69e359.webp",
+            "caption": "Proinsulin & C-Peptide Processing",
+            "source": "Lecture E1 (p. 51)"
+          }
+        ],
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "question_id": "q-hy-da-27-hypoglycemia-emergency-table",
+      "source_group_id": "g-8d9650bac8d09c1aa354",
+      "collection": "High Yield",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "table",
+      "format_type": "matching",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "High Yield p. 2 · Emergency Hypoglycemia Treatment Matrix",
+      "tested_concept": "Emergency hypoglycemia management matches clinical status: alert/able to swallow → oral glucose; severe with IV access → IV dextrose; severe without IV access → IM/intranasal glucagon; recurrent sulfonylurea hypoglycemia → glucose + octreotide",
+      "stem": "A 24-year-old man with type 1 diabetes mellitus is found unconscious at home by his roommate with a capillary glucose of 28 mg/dL and no intravenous access available. Based on the hypoglycemia emergency management table, which treatment fills the indicated row and by what mechanism does it raise blood glucose?",
+      "options": [
+        "Oral glucose tablets; directly absorbed across gastric mucosa without swallowing",
+        "IM or intranasal glucagon; stimulates hepatic glycogenolysis and gluconeogenesis",
+        "Subcutaneous octreotide alone; stimulates hepatic glycogenolysis and lipolysis",
+        "IV regular insulin with potassium; activates peripheral GLUT4 translocation"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. An unconscious patient cannot safely swallow oral glucose (aspiration risk), and without IV access IV dextrose cannot be given immediately. Step 2. IM or intranasal glucagon is the indicated emergency rescue without IV access, rapidly raising blood glucose via hepatic glycogenolysis and gluconeogenesis (whereas octreotide suppresses β-cell insulin release in recurrent sulfonylurea hypoglycemia).",
+      "choice_rationales": [
+        "Incorrect. Oral glucose is reserved strictly for alert patients able to swallow safely; giving oral glucose to an unconscious patient risks aspiration.",
+        "Correct. Severe hypoglycemia without IV access is treated with IM or intranasal glucagon, which rapidly stimulates hepatic glycogenolysis and gluconeogenesis.",
+        "Incorrect. Octreotide suppresses pancreatic insulin secretion (used alongside glucose for recurrent sulfonylurea hypoglycemia) and does not stimulate hepatic glycogenolysis.",
+        "Incorrect. Insulin lowers blood glucose further and would be lethal in severe hypoglycemia."
+      ],
+      "condition_name": "Emergency Hypoglycemia Management Matrix (High Yield p. 2)",
+      "condition_overview": "Alert → oral glucose; severe + IV → IV dextrose; severe no IV → IM/intranasal glucagon (hepatic glycogenolysis/gluconeogenesis); recurrent SU → glucose + octreotide.",
+      "citations": [
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 2
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "about_images": [
+        {
+          "image": "assets/display/exp-f687a1df1375.webp",
+          "caption": "Insulin and Glucagon Counter-Regulation",
+          "source": "Lecture E28"
+        }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/exp-f687a1df1375.webp",
+            "caption": "Insulin and Glucagon Counter-Regulation",
+            "source": "Lecture E28"
+          }
+        ],
+        null,
+        null
+      ],
+      "context_table": {
+        "placement": "primary",
+        "title": "Emergency Hypoglycemia Management",
+        "columns": [
+          "Clinical Presentation",
+          "First-Line Treatment"
+        ],
+        "rows": [
+          [
+            "Alert and able to swallow",
+            "Oral glucose"
+          ],
+          [
+            "Severe hypoglycemia with IV access",
+            "IV dextrose"
+          ],
+          [
+            "Severe hypoglycemia without IV access",
+            "IM or intranasal glucagon"
+          ],
+          [
+            "Recurrent sulfonylurea-induced hypoglycemia",
+            "Glucose + octreotide"
+          ]
+        ],
+        "hidden_cells": [
+          [
+            2,
+            1
+          ]
+        ],
+        "source": {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 2
+        }
+      },
+      "visual_clues": [
+        "Match airway/IV status to the rescue route: oral only if alert, IV dextrose if IV access exists, and IM/intranasal glucagon if no IV access.",
+        "Remember the mechanistic contrast: glucagon drives hepatic glycogenolysis and gluconeogenesis, whereas octreotide suppresses further pancreatic insulin secretion."
+      ]
+    },
+    {
+      "question_id": "q-hy-da-28-primary-vs-central-ai-table",
+      "source_group_id": "g-abea4fbb07a9bc0f0aa5",
+      "collection": "High Yield",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "table",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "High Yield p. 3 · Primary (Addison) vs. Central (Secondary/Tertiary) Adrenal Insufficiency",
+      "tested_concept": "Both primary and central adrenal insufficiency have low cortisol, but central AI shows low/inappropriately normal ACTH, absent hyperpigmentation, preserved aldosterone (regulated by Ang II and K⁺), and generally requires glucocorticoid replacement alone",
+      "stem": "A 52-year-old woman who abruptly stopped chronic oral prednisone presents with fatigue, nausea, and morning serum cortisol 2.1 μg/dL. Using the adrenal insufficiency comparison table, which row-matched profile accurately completes the Central (secondary/tertiary) column and determines her maintenance replacement?",
+      "options": [
+        "High ACTH, low aldosterone, hyperpigmentation, and hydrocortisone + fludrocortisone",
+        "Low/inappropriately normal ACTH, preserved aldosterone, no hyperpigmentation, and hydrocortisone alone",
+        "High ACTH, preserved aldosterone, hyperpigmentation, and fludrocortisone alone",
+        "Low ACTH, low aldosterone, hyperkalemia with high renin, and hydrocortisone + fludrocortisone"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. In central (secondary/tertiary) adrenal insufficiency (e.g., HPA suppression from exogenous steroids or hypopituitarism), pituitary ACTH is low or inappropriately normal—so POMC/MSH-driven hyperpigmentation is absent. Step 2. Because aldosterone secretion from the zona glomerulosa is primarily governed by angiotensin II and serum K⁺ rather than ACTH, aldosterone and K⁺/renin are generally preserved, requiring glucocorticoid replacement (hydrocortisone) alone.",
+      "choice_rationales": [
+        "Incorrect. High ACTH, low aldosterone, hyperpigmentation, and dual hydrocortisone + fludrocortisone replacement describe primary adrenal insufficiency (Addison disease), not central AI.",
+        "Correct. Central AI features low/inappropriately normal ACTH, absent hyperpigmentation, and preserved RAAS-driven aldosterone, so maintenance generally requires glucocorticoid replacement alone.",
+        "Incorrect. ACTH is suppressed or inappropriately normal (not high) in central AI, hyperpigmentation is absent, and glucocorticoid—not mineralocorticoid—is the deficient hormone.",
+        "Incorrect. Aldosterone is preserved in central AI because it is regulated primarily by angiotensin II and K⁺ rather than ACTH, so mineralocorticoid deficiency and fludrocortisone are not expected."
+      ],
+      "condition_name": "Primary vs. Central Adrenal Insufficiency Comparison",
+      "condition_overview": "Primary AI = ↑ ACTH, ↓ aldosterone, hyperpigmentation, ↑ K⁺/renin (hydrocortisone + fludrocortisone); Central AI = ↓/normal ACTH, preserved aldosterone, no pigment (hydrocortisone alone).",
+      "citations": [
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 3
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "about_images": [
+        {
+          "image": "assets/display/lec-0f7096a7206a87a44a159d.webp",
+          "caption": "Adrenal Atrophy, Healthy Cortex, and Hyperplasia",
+          "source": "Lecture E25 (p. 14)"
+        }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/lec-0f7096a7206a87a44a159d.webp",
+            "caption": "Adrenal Atrophy, Healthy Cortex, and Hyperplasia",
+            "source": "Lecture E25 (p. 14)"
+          }
+        ],
+        null,
+        null
+      ],
+      "context_table": {
+        "placement": "primary",
+        "title": "Primary (Addison) vs. Central Adrenal Insufficiency",
+        "columns": [
+          "Feature",
+          "Primary (Addison)",
+          "Central (Secondary / Tertiary)"
+        ],
+        "rows": [
+          [
+            "Cortisol",
+            "↓",
+            "↓"
+          ],
+          [
+            "ACTH",
+            "↑",
+            "↓ or inappropriately normal"
+          ],
+          [
+            "Aldosterone",
+            "↓",
+            "Generally preserved (Ang II / K⁺)"
+          ],
+          [
+            "Hyperpigmentation",
+            "Present (↑ POMC/MSH)",
+            "Absent"
+          ],
+          [
+            "Potassium & renin",
+            "↑ K⁺, ↑ renin",
+            "No mineralocorticoid-deficiency pattern"
+          ],
+          [
+            "Replacement",
+            "Hydrocortisone + fludrocortisone",
+            "Glucocorticoid (hydrocortisone) alone"
+          ]
+        ],
+        "hidden_cells": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        "source": {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 3
+        }
+      },
+      "visual_clues": [
+        "Compare the Primary (Addison) column against pituitary/HPA-axis control: ACTH drives cortisol and POMC hyperpigmentation, not zona glomerulosa aldosterone.",
+        "Because RAAS and serum K⁺ preserve aldosterone in central AI, fludrocortisone is generally unnecessary."
+      ]
+    },
+    {
+      "question_id": "q-hy-da-29-metyrapone-mimics-11beta-cah",
+      "source_group_id": "g-9426f4d392bd55ae1854",
+      "collection": "High Yield",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "High Yield p. 3 · Metyrapone Pharmacologically Mimics Congenital 11β-Hydroxylase Deficiency",
+      "tested_concept": "Metyrapone inhibits 11β-hydroxylase, producing the exact same precursor buildup as congenital 11β-hydroxylase deficiency: elevated DOC (causing hypertension, hypokalemia, and suppressed renin) and androgen precursor shunting",
+      "stem": "A 38-year-old woman with Cushing disease starts oral metyrapone and develops worsening hypertension, mild hypokalemia, suppressed plasma renin, and new facial hirsutism. Which congenital adrenal enzyme deficiency produces this exact same biochemical precursor pattern?",
+      "options": [
+        "Salt-wasting 21-hydroxylase deficiency (elevated 17-OHP and high renin)",
+        "17α-hydroxylase deficiency (low androgens and sexual infantilism)",
+        "11β-hydroxylase deficiency (accumulated DOC and shunted adrenal androgens)",
+        "Cholesterol desmolase deficiency (absent DOC and absent adrenal androgens)"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Metyrapone potently inhibits adrenal 11β-hydroxylase (CYP11B1), blocking conversion of 11-deoxycortisol to cortisol and 11-deoxycorticosterone (DOC) to corticosterone. Step 2. Like congenital 11β-hydroxylase deficiency, this blockade accumulates mineralocorticoid-active DOC (driving hypertension, hypokalemia, and suppressed renin) while shunting ACTH-driven precursors into adrenal androgens (hirsutism).",
+      "choice_rationales": [
+        "Incorrect. Salt-wasting 21-hydroxylase deficiency depletes mineralocorticoids, causing hypotension, hyperkalemia, and elevated renin rather than DOC-driven hypertension.",
+        "Incorrect. Although 17α-hydroxylase deficiency accumulates DOC (hypertension/hypokalemia), it blocks androgen synthesis rather than causing hirsutism.",
+        "Correct. Metyrapone inhibits 11β-hydroxylase and pharmacologically reproduces congenital 11β-hydroxylase deficiency—accumulating mineralocorticoid-active DOC (HTN, low K⁺, low renin) and shunting precursors into androgens.",
+        "Incorrect. Cholesterol desmolase (CYP11A1) deficiency halts all adrenal steroidogenesis at the very first step, causing severe salt-wasting hypotension and absent androgens."
+      ],
+      "condition_name": "Metyrapone Mimics Congenital 11β-Hydroxylase Deficiency",
+      "condition_overview": "Metyrapone blocks 11β-hydroxylase, mimicking congenital 11β-hydroxylase CAH: ↑ DOC (HTN, ↓ K⁺, ↓ renin) + androgen precursor shunting.",
+      "citations": [
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 3
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "about_images": [
+        {
+          "image": "assets/display/slide-71162a664213f1ec.webp",
+          "caption": "11β-Hydroxylase Deficiency Pathway",
+          "source": "Lecture E24 (p. 64)"
+        }
+      ],
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-71162a664213f1ec.webp",
+            "caption": "11β-Hydroxylase Deficiency Pathway",
+            "source": "Lecture E24 (p. 64)"
+          }
+        ],
+        null
+      ]
+    },
+    {
+      "question_id": "q-hy-da-30-cushing-workup-etiology-table",
+      "source_group_id": "g-e5612a139a097c8ab163",
+      "collection": "High Yield",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "table",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "High Yield p. 4 · Cushing Syndrome Stepwise Evaluation & ACTH Localization Table",
+      "tested_concept": "Evaluate Cushing syndrome by excluding exogenous steroids first, then confirming endogenous hypercortisolism (late-night salivary cortisol, 24-hr UFC, or overnight low-dose dexamethasone), and only then measuring ACTH to separate ACTH-dependent (pituitary/ectopic) from ACTH-independent (adrenal tumor)",
+      "stem": "A 43-year-old woman presents with central weight gain, proximal muscle weakness, and bruising. After confirming no exogenous steroid exposure, two screening tests confirm endogenous hypercortisolism. Using the Cushing etiology table, which initial screening test set confirms endogenous hypercortisolism and which etiology matches suppressed ACTH with elevated endogenous cortisol?",
+      "options": [
+        "Random afternoon serum cortisol alone; ACTH-secreting pituitary adenoma (Cushing disease)",
+        "Late-night salivary cortisol, 24-hr UFC, or low-dose dex; adrenal cortisol tumor",
+        "Cosyntropin stimulation test alone; ectopic ACTH-secreting small-cell lung carcinoma",
+        "Plasma renin and aldosterone ratio; exogenous oral glucocorticoid exposure"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Always exclude exogenous glucocorticoids first (which yield both low ACTH and low endogenous cortisol), then establish endogenous hypercortisolism using late-night salivary cortisol, 24-hour urinary free cortisol, or overnight 1-mg low-dose dexamethasone suppression. Step 2. Once hypercortisolism is confirmed, measure plasma ACTH: high/inappropriately normal ACTH indicates pituitary Cushing disease or ectopic ACTH, whereas suppressed ACTH with high endogenous cortisol localizes an autonomous adrenal cortisol-producing tumor.",
+      "choice_rationales": [
+        "Incorrect. Random afternoon cortisol is not a valid Cushing screening test, and a pituitary adenoma (Cushing disease) produces elevated or inappropriately normal—not suppressed—ACTH.",
+        "Correct. Endogenous hypercortisolism is screened with late-night salivary cortisol, 24-hr UFC, or overnight low-dose dexamethasone, and suppressed ACTH with high endogenous cortisol identifies an autonomous adrenal tumor.",
+        "Incorrect. Cosyntropin stimulation evaluates adrenal insufficiency (not Cushing syndrome), and ectopic ACTH tumors present with markedly elevated ACTH.",
+        "Incorrect. Renin/aldosterone ratios evaluate primary hyperaldosteronism, and exogenous glucocorticoids suppress both ACTH and endogenous cortisol."
+      ],
+      "condition_name": "Cushing Syndrome Stepwise Workup & Etiology Table",
+      "condition_overview": "Exclude exogenous steroids → confirm hypercortisolism (late-night salivary, 24-hr UFC, or low-dose dex) → measure ACTH (↑ = pituitary/ectopic; ↓ = adrenal tumor).",
+      "citations": [
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 4
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "about_images": [
+        {
+          "image": "assets/display/lec-27c3f2f021a0a6692be85b.webp",
+          "caption": "Cushing Syndrome Etiologies",
+          "source": "Lecture E25 (p. 13)"
+        }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/lec-27c3f2f021a0a6692be85b.webp",
+            "caption": "Cushing Syndrome Etiologies",
+            "source": "Lecture E25 (p. 13)"
+          }
+        ],
+        null,
+        null
+      ],
+      "context_table": {
+        "placement": "primary",
+        "title": "Cushing Syndrome Etiologies by ACTH & Endogenous Cortisol",
+        "columns": [
+          "Lab Pattern",
+          "Plasma ACTH",
+          "Endogenous Cortisol",
+          "Etiology"
+        ],
+        "rows": [
+          [
+            "Pattern A",
+            "↓",
+            "↓",
+            "Exogenous glucocorticoids"
+          ],
+          [
+            "Pattern B",
+            "↑ or inappropriately normal",
+            "↑",
+            "Pituitary adenoma (Cushing disease)"
+          ],
+          [
+            "Pattern C",
+            "↑",
+            "↑",
+            "Ectopic ACTH tumor"
+          ],
+          [
+            "Pattern D",
+            "↓",
+            "↑",
+            "Adrenal cortisol-producing tumor"
+          ]
+        ],
+        "hidden_cells": [
+          [
+            3,
+            3
+          ]
+        ],
+        "source": {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 4
+        }
+      },
+      "visual_clues": [
+        "Notice that exogenous glucocorticoids suppress both ACTH and endogenous cortisol, whereas endogenous Cushing etiologies raise endogenous cortisol.",
+        "Suppressed ACTH alongside elevated endogenous cortisol points directly to an autonomous adrenal cortisol-producing tumor."
+      ]
+    },
+    {
+      "question_id": "q-hy-da-31-adrenal-crisis-no-delay-stress-dosing",
+      "source_group_id": "g-0244fb1e9cabcff0f0d4",
+      "collection": "High Yield",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "High Yield pp. 4–5 · Acute Adrenal Crisis Management Without Delay & Chronic Steroid Toxicity",
+      "tested_concept": "Infection, surgery, or abrupt glucocorticoid withdrawal can precipitate adrenal crisis (profound hypotension, abdominal pain, vomiting, hypoglycemia, shock); emergency management requires immediate IV hydrocortisone and isotonic IV fluids without delaying for diagnostic confirmation",
+      "stem": "A 47-year-old man with chronic inflammatory arthritis who abruptly stopped daily prednisone 5 days ago arrives in the emergency department with fever, severe abdominal pain, vomiting, blood pressure 74/42 mm Hg, and glucose 54 mg/dL. What is the single most critical immediate management priority?",
+      "options": [
+        "Wait for a formal 60-minute cosyntropin stimulation test before administering any steroid",
+        "Administer immediate IV hydrocortisone and isotonic IV fluids without delaying for diagnostic confirmation",
+        "Give oral fludrocortisone monotherapy and observe blood pressure over 12 hours",
+        "Initiate an overnight 1-mg dexamethasone suppression test before starting IV fluids"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Abrupt withdrawal of chronic exogenous glucocorticoids (or acute infection/surgery in adrenal insufficiency) precipitates life-threatening adrenal crisis with distributive shock, vomiting, abdominal pain, and hypoglycemia. Step 2. Emergency management mandates immediate IV hydrocortisone and isotonic IV fluids—never delay life-saving treatment to wait for confirmatory diagnostic testing.",
+      "choice_rationales": [
+        "Incorrect. Delaying steroid therapy for diagnostic confirmation in an unstable, hypotensive patient in suspected adrenal crisis can be fatal.",
+        "Correct. Suspected adrenal crisis requires immediate IV hydrocortisone and isotonic IV fluids (with dextrose for hypoglycemia) without waiting for diagnostic confirmation.",
+        "Incorrect. Oral fludrocortisone alone has slow onset, cannot treat acute shock/vomiting, and fails to supply the urgent glucocorticoid activity needed in crisis.",
+        "Incorrect. Overnight dexamethasone suppression screens for Cushing syndrome and has no role in acute hypotensive adrenal crisis."
+      ],
+      "condition_name": "Acute Adrenal Crisis Emergency Rule (High Yield pp. 4–5)",
+      "condition_overview": "Treat suspected adrenal crisis (hypotension, vomiting, abdominal pain, hypoglycemia, shock) immediately with IV hydrocortisone + isotonic IV fluids—never delay for testing.",
+      "citations": [
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 4
+        },
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 5
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "about_images": [
+        {
+          "image": "assets/display/lec-3ac52ef85b48cdc9fc4fea.webp",
+          "caption": "Emergency Replacement Therapy for Adrenal Insufficiency",
+          "source": "Lecture E27"
+        }
+      ],
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/lec-3ac52ef85b48cdc9fc4fea.webp",
+            "caption": "Emergency Replacement Therapy for Adrenal Insufficiency",
+            "source": "Lecture E27"
+          }
+        ],
+        null,
+        null
+      ]
     }
   ],
   "cases": [],
