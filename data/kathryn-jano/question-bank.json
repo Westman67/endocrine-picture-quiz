@@ -4568,10 +4568,28 @@
       "final_topic": "diabetes_adrenal",
       "final_focus": true,
       "choice_images": [
-        null,
+        [
+          {
+            "image": "assets/display/lec-0ca0742b23fad32925ddd8.webp",
+            "caption": "Beta Cell Glucose-Stimulated Insulin Secretion",
+            "source": "Lecture E28 (p. 8)"
+          }
+        ],
         null,
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-0ca0742b23fad32925ddd8.webp",
+          "caption": "Beta Cell Glucose-Stimulated Insulin Secretion",
+          "source": "Lecture E28 (p. 8)"
+        },
+        {
+          "image": "assets/display/lec-17ea62c69df1cce83834d0.webp",
+          "caption": "Receptor Tyrosine Kinase Signaling (PI3K/Akt)",
+          "source": "Lecture E3 (p. 10)"
+        }
       ]
     },
     {
@@ -4618,9 +4636,27 @@
       "final_focus": true,
       "choice_images": [
         null,
-        null,
+        [
+          {
+            "image": "assets/display/lec-1df54bbc390c6a891eb819.webp",
+            "caption": "KATP Channel Modulators — Sulfonylureas",
+            "source": "Lecture E29 (p. 31)"
+          }
+        ],
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-1df54bbc390c6a891eb819.webp",
+          "caption": "KATP Channel Modulators — Sulfonylureas",
+          "source": "Lecture E29 (p. 31)"
+        },
+        {
+          "image": "assets/display/lec-0ca0742b23fad32925ddd8.webp",
+          "caption": "Beta Cell Glucose-Stimulated Insulin Secretion",
+          "source": "Lecture E28 (p. 8)"
+        }
       ]
     },
     {
@@ -4668,8 +4704,21 @@
       "choice_images": [
         null,
         null,
-        null,
+        [
+          {
+            "image": "assets/display/lec-edb31cd0909da3e13a9c93.webp",
+            "caption": "Electrolytes and Ketosis in DKA",
+            "source": "Lecture E35 (p. 4)"
+          }
+        ],
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-edb31cd0909da3e13a9c93.webp",
+          "caption": "Electrolytes and Ketosis in DKA",
+          "source": "Lecture E35 (p. 4)"
+        }
       ]
     },
     {
@@ -4678,8 +4727,8 @@
       "collection": "E35",
       "exam_block": "postquiz",
       "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "table",
       "format_type": "vignette",
       "reasoning_order": 3,
       "study_skill": "management",
@@ -4718,7 +4767,70 @@
         null,
         null,
         null,
-        null
+        [
+          {
+            "image": "assets/display/lec-edb31cd0909da3e13a9c93.webp",
+            "caption": "Electrolytes and Ketosis in DKA",
+            "source": "Lecture E35 (p. 4)"
+          }
+        ]
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-edb31cd0909da3e13a9c93.webp",
+          "caption": "Electrolytes and Ketosis in DKA",
+          "source": "Lecture E35 (p. 4)"
+        }
+      ],
+      "context_table": {
+        "placement": "primary",
+        "title": "DKA vs. HHS Acute Management Comparison",
+        "columns": [
+          "Feature",
+          "DKA",
+          "HHS"
+        ],
+        "rows": [
+          [
+            "Residual insulin",
+            "Insufficient to suppress ketogenesis",
+            "Enough to suppress substantial ketogenesis"
+          ],
+          [
+            "Predominant abnormality",
+            "High-anion-gap ketoacidosis",
+            "Severe hyperosmolality"
+          ],
+          [
+            "Initial management",
+            "IV fluids first → K⁺ check → IV regular insulin",
+            "IV fluids first → K⁺ check → IV insulin"
+          ],
+          [
+            "Pediatric insulin rule",
+            "Start after ≥ 1 hr fluids; no insulin bolus",
+            "Gradual fluid & electrolyte correction"
+          ],
+          [
+            "SC transition criterion",
+            "Resolution of ketoacidosis (anion gap closure)",
+            "Resolution of hyperosmolality & mental status"
+          ]
+        ],
+        "hidden_cells": [
+          [
+            4,
+            1
+          ]
+        ],
+        "source": {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 1
+        }
+      },
+      "visual_clues": [
+        "Compare the Predominant abnormality row (ketoacidosis in DKA vs. hyperosmolality in HHS) with the transition criterion.",
+        "In DKA, hyperglycemia corrects before ketoacidosis, so IV insulin continues with dextrose until the anion gap closes."
       ]
     },
     {
@@ -4760,10 +4872,23 @@
       "final_topic": "diabetes_adrenal",
       "final_focus": true,
       "choice_images": [
-        null,
+        [
+          {
+            "image": "assets/display/lec-2d4b11b39a5b7f31c25d01.webp",
+            "caption": "Long-Term Leptin Regulation Flowchart",
+            "source": "Lecture E22 (p. 41)"
+          }
+        ],
         null,
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-2d4b11b39a5b7f31c25d01.webp",
+          "caption": "Long-Term Leptin Regulation Flowchart",
+          "source": "Lecture E22 (p. 41)"
+        }
       ]
     },
     {
@@ -4810,9 +4935,27 @@
       "final_focus": true,
       "choice_images": [
         null,
-        null,
+        [
+          {
+            "image": "assets/display/lec-5905e57e170576fbe34eda.webp",
+            "caption": "SGLT2 Inhibitors Mechanism in the Nephron",
+            "source": "Lecture E29 (p. 37)"
+          }
+        ],
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-5905e57e170576fbe34eda.webp",
+          "caption": "SGLT2 Inhibitors Mechanism in the Nephron",
+          "source": "Lecture E29 (p. 37)"
+        },
+        {
+          "image": "assets/display/lec-edb31cd0909da3e13a9c93.webp",
+          "caption": "Electrolytes and Ketosis in DKA",
+          "source": "Lecture E35 (p. 4)"
+        }
       ]
     },
     {
@@ -4856,8 +4999,26 @@
       "choice_images": [
         null,
         null,
-        null,
+        [
+          {
+            "image": "assets/display/lec-bf2f25dc5efa555626ba.webp",
+            "caption": "Octreotide Suppresses Insulin Release in Sulfonylurea Overdose",
+            "source": "Lecture E6 (p. 13)"
+          }
+        ],
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-bf2f25dc5efa555626ba.webp",
+          "caption": "Octreotide Suppresses Insulin Release in Sulfonylurea Overdose",
+          "source": "Lecture E6 (p. 13)"
+        },
+        {
+          "image": "assets/display/lec-1df54bbc390c6a891eb819.webp",
+          "caption": "KATP Channel Modulators — Sulfonylureas",
+          "source": "Lecture E29 (p. 31)"
+        }
       ]
     },
     {
@@ -4906,7 +5067,20 @@
         null,
         null,
         null,
-        null
+        [
+          {
+            "image": "assets/display/slide-d0eb94df1bfe5efc.webp",
+            "caption": "Proliferative Diabetic Retinopathy",
+            "source": "Lecture E32 (p. 28)"
+          }
+        ]
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-d0eb94df1bfe5efc.webp",
+          "caption": "Proliferative Diabetic Retinopathy",
+          "source": "Lecture E32 (p. 28)"
+        }
       ]
     },
     {
@@ -4948,10 +5122,28 @@
       "final_topic": "diabetes_adrenal",
       "final_focus": true,
       "choice_images": [
-        null,
+        [
+          {
+            "image": "assets/display/exp-f687a1df1375.webp",
+            "caption": "Insulin and Glucagon Counter-Regulation",
+            "source": "Lecture E28"
+          }
+        ],
         null,
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/exp-f687a1df1375.webp",
+          "caption": "Insulin and Glucagon Counter-Regulation",
+          "source": "Lecture E28"
+        },
+        {
+          "image": "assets/display/slide-1007e5f8f8b62f69e359.webp",
+          "caption": "Proinsulin & C-Peptide Processing",
+          "source": "Lecture E1 (p. 51)"
+        }
       ]
     },
     {
@@ -4994,9 +5186,22 @@
       "final_focus": true,
       "choice_images": [
         null,
-        null,
+        [
+          {
+            "image": "assets/display/lec-8301244345a756dd184df3.webp",
+            "caption": "Cortisol Synthesis Pathway in Zona Fasciculata",
+            "source": "Lecture E24 (p. 34)"
+          }
+        ],
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-8301244345a756dd184df3.webp",
+          "caption": "Cortisol Synthesis Pathway in Zona Fasciculata",
+          "source": "Lecture E24 (p. 34)"
+        }
       ]
     },
     {
@@ -5044,8 +5249,26 @@
       "choice_images": [
         null,
         null,
-        null,
+        [
+          {
+            "image": "assets/display/lec-27c3f2f021a0a6692be85b.webp",
+            "caption": "Cushing Syndrome Etiologies",
+            "source": "Lecture E25 (p. 13)"
+          }
+        ],
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-27c3f2f021a0a6692be85b.webp",
+          "caption": "Cushing Syndrome Etiologies",
+          "source": "Lecture E25 (p. 13)"
+        },
+        {
+          "image": "assets/display/lec-0f7096a7206a87a44a159d.webp",
+          "caption": "Adrenal Atrophy, Healthy Cortex, and Hyperplasia",
+          "source": "Lecture E25 (p. 14)"
+        }
       ]
     },
     {
@@ -5090,7 +5313,20 @@
         null,
         null,
         null,
-        null
+        [
+          {
+            "image": "assets/display/exp-26e932d89bcd.webp",
+            "caption": "Synthetic Corticosteroid Relative Potency Table",
+            "source": "Lecture E24 / E27"
+          }
+        ]
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/exp-26e932d89bcd.webp",
+          "caption": "Synthetic Corticosteroid Relative Potency Table",
+          "source": "Lecture E24 / E27"
+        }
       ]
     },
     {
@@ -5132,10 +5368,23 @@
       "final_topic": "diabetes_adrenal",
       "final_focus": true,
       "choice_images": [
-        null,
+        [
+          {
+            "image": "assets/display/lec-ad6b87b30ff4e5733af0.webp",
+            "caption": "Adrenal Cortex Zones and Hormones",
+            "source": "Lecture E24 (p. 13)"
+          }
+        ],
         null,
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-ad6b87b30ff4e5733af0.webp",
+          "caption": "Adrenal Cortex Zones and Hormones",
+          "source": "Lecture E24 (p. 13)"
+        }
       ]
     },
     {
@@ -5178,9 +5427,22 @@
       "final_focus": true,
       "choice_images": [
         null,
-        null,
+        [
+          {
+            "image": "assets/display/lec-ad6b87b30ff4e5733af0.webp",
+            "caption": "Adrenal Cortex Zones and Hormones",
+            "source": "Lecture E24 (p. 13)"
+          }
+        ],
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-ad6b87b30ff4e5733af0.webp",
+          "caption": "Adrenal Cortex Zones and Hormones",
+          "source": "Lecture E24 (p. 13)"
+        }
       ]
     },
     {
@@ -5226,10 +5488,23 @@
       "final_topic": "diabetes_adrenal",
       "final_focus": true,
       "choice_images": [
-        null,
+        [
+          {
+            "image": "assets/display/slide-15659cacbd74c23b.webp",
+            "caption": "11β-HSD2 Protection of the Mineralocorticoid Receptor",
+            "source": "Lecture E24 (p. 31)"
+          }
+        ],
         null,
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-15659cacbd74c23b.webp",
+          "caption": "11β-HSD2 Protection of the Mineralocorticoid Receptor",
+          "source": "Lecture E24 (p. 31)"
+        }
       ]
     },
     {
@@ -5276,9 +5551,22 @@
       "final_focus": true,
       "choice_images": [
         null,
-        null,
+        [
+          {
+            "image": "assets/display/lec-ad6b87b30ff4e5733af0.webp",
+            "caption": "Adrenal Cortex Zones and Hormones",
+            "source": "Lecture E24 (p. 13)"
+          }
+        ],
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-ad6b87b30ff4e5733af0.webp",
+          "caption": "Adrenal Cortex Zones and Hormones",
+          "source": "Lecture E24 (p. 13)"
+        }
       ]
     },
     {
@@ -5326,8 +5614,21 @@
       "choice_images": [
         null,
         null,
-        null,
+        [
+          {
+            "image": "assets/display/slide-010a4d79639ef6c6.webp",
+            "caption": "ACTH–MC2R–cAMP–PKA–StAR Steroidogenesis Cascade",
+            "source": "Lecture E24 (p. 18)"
+          }
+        ],
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-010a4d79639ef6c6.webp",
+          "caption": "ACTH–MC2R–cAMP–PKA–StAR Steroidogenesis Cascade",
+          "source": "Lecture E24 (p. 18)"
+        }
       ]
     },
     {
@@ -5376,7 +5677,25 @@
         null,
         null,
         null,
-        null
+        [
+          {
+            "image": "assets/display/lec-0f7096a7206a87a44a159d.webp",
+            "caption": "Adrenal Atrophy, Healthy Cortex, and Hyperplasia",
+            "source": "Lecture E25 (p. 14)"
+          }
+        ]
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-0f7096a7206a87a44a159d.webp",
+          "caption": "Adrenal Atrophy, Healthy Cortex, and Hyperplasia",
+          "source": "Lecture E25 (p. 14)"
+        },
+        {
+          "image": "assets/display/lec-1a451e15487120df99ee3f.webp",
+          "caption": "Adrenal Cortex Zones H&E",
+          "source": "Lecture E1 (p. 44)"
+        }
       ]
     },
     {
@@ -5422,10 +5741,28 @@
       "final_topic": "diabetes_adrenal",
       "final_focus": true,
       "choice_images": [
-        null,
+        [
+          {
+            "image": "assets/display/lec-96fe6781177a0b9c1047c3.webp",
+            "caption": "Sympathetic Control of Adrenal Medulla",
+            "source": "Lecture E24 (p. 48)"
+          }
+        ],
         null,
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-96fe6781177a0b9c1047c3.webp",
+          "caption": "Sympathetic Control of Adrenal Medulla",
+          "source": "Lecture E24 (p. 48)"
+        },
+        {
+          "image": "assets/display/exp-780d65ff2e0e.webp",
+          "caption": "Medullary Chromaffin Cells & Sympathetic ACh",
+          "source": "Lecture E1 (p. 47)"
+        }
       ]
     },
     {
@@ -5468,9 +5805,22 @@
       "final_focus": true,
       "choice_images": [
         null,
-        null,
+        [
+          {
+            "image": "assets/display/lec-94dc7407eb76f256dd73d2.webp",
+            "caption": "Adrenal Cortex Steroidogenesis Pathway",
+            "source": "Lecture E24 (p. 21)"
+          }
+        ],
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-94dc7407eb76f256dd73d2.webp",
+          "caption": "Adrenal Cortex Steroidogenesis Pathway",
+          "source": "Lecture E24 (p. 21)"
+        }
       ]
     },
     {
@@ -5518,8 +5868,21 @@
       "choice_images": [
         null,
         null,
-        null,
+        [
+          {
+            "image": "assets/display/lec-94dc7407eb76f256dd73d2.webp",
+            "caption": "Adrenal Cortex Steroidogenesis Pathway",
+            "source": "Lecture E24 (p. 21)"
+          }
+        ],
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-94dc7407eb76f256dd73d2.webp",
+          "caption": "Adrenal Cortex Steroidogenesis Pathway",
+          "source": "Lecture E24 (p. 21)"
+        }
       ]
     },
     {
@@ -5568,7 +5931,20 @@
         null,
         null,
         null,
-        null
+        [
+          {
+            "image": "assets/display/lec-94dc7407eb76f256dd73d2.webp",
+            "caption": "Adrenal Cortex Steroidogenesis Pathway",
+            "source": "Lecture E24 (p. 21)"
+          }
+        ]
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-94dc7407eb76f256dd73d2.webp",
+          "caption": "Adrenal Cortex Steroidogenesis Pathway",
+          "source": "Lecture E24 (p. 21)"
+        }
       ]
     },
     {
@@ -5577,8 +5953,8 @@
       "collection": "E24",
       "exam_block": "postquiz",
       "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "table",
       "format_type": "comparison",
       "reasoning_order": 3,
       "study_skill": "interpretation",
@@ -5614,10 +5990,80 @@
       "final_topic": "diabetes_adrenal",
       "final_focus": true,
       "choice_images": [
-        null,
+        [
+          {
+            "image": "assets/display/lec-d85b241ad5542d8006d0bc.webp",
+            "caption": "Steroid Pathways in Congenital Adrenal Hyperplasia",
+            "source": "Lecture E27"
+          }
+        ],
         null,
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-d85b241ad5542d8006d0bc.webp",
+          "caption": "Steroid Pathways in Congenital Adrenal Hyperplasia",
+          "source": "Lecture E27"
+        },
+        {
+          "image": "assets/display/slide-71162a664213f1ec.webp",
+          "caption": "11β-Hydroxylase Deficiency Pathway",
+          "source": "Lecture E24 (p. 64)"
+        }
+      ],
+      "context_table": {
+        "placement": "primary",
+        "title": "Classic Congenital Adrenal Hyperplasia Patterns",
+        "columns": [
+          "Enzyme Deficiency",
+          "Cortisol / Androgens",
+          "Mineralocorticoid & BP",
+          "Plasma Renin"
+        ],
+        "rows": [
+          [
+            "21-hydroxylase (salt-wasting)",
+            "↓ Cortisol · ↑ Androgens",
+            "↓ Aldosterone · ↓ BP",
+            "↑ Renin"
+          ],
+          [
+            "11β-hydroxylase",
+            "↓ Cortisol · ↑ Androgens",
+            "↑ DOC · ↑ BP",
+            "↓ Renin"
+          ],
+          [
+            "17α-hydroxylase",
+            "↓ Cortisol · ↓ Androgens",
+            "↑ DOC · ↑ BP",
+            "↓ Renin"
+          ]
+        ],
+        "hidden_cells": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "source": {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 3
+        }
+      },
+      "visual_clues": [
+        "Compare the Mineralocorticoid & BP column across all three rows before predicting Plasma Renin.",
+        "Salt-wasting 21-hydroxylase lacks aldosterone and DOC (low BP → high renin), whereas 11β- and 17α-hydroxylase accumulate DOC (high BP → suppressed renin)."
       ]
     },
     {
@@ -5660,9 +6106,27 @@
       "final_focus": true,
       "choice_images": [
         null,
-        null,
+        [
+          {
+            "image": "assets/display/lec-596f9348d1e7b24cecc4d4.webp",
+            "caption": "Pheochromocytoma Evaluation",
+            "source": "Lecture E25 (p. 55)"
+          }
+        ],
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-596f9348d1e7b24cecc4d4.webp",
+          "caption": "Pheochromocytoma Evaluation",
+          "source": "Lecture E25 (p. 55)"
+        },
+        {
+          "image": "assets/display/exp-958729266d0b.webp",
+          "caption": "MEN2A Syndrome",
+          "source": "Lecture E17"
+        }
       ]
     },
     {
@@ -5710,8 +6174,26 @@
       "choice_images": [
         null,
         null,
-        null,
+        [
+          {
+            "image": "assets/display/lec-506eaaeceb94c858a81dd6.webp",
+            "caption": "Parathyroid Carcinoma Invasion into Thyroid Gland",
+            "source": "Lecture E17 (p. 18)"
+          }
+        ],
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-506eaaeceb94c858a81dd6.webp",
+          "caption": "Parathyroid Carcinoma Invasion into Thyroid Gland",
+          "source": "Lecture E17 (p. 18)"
+        },
+        {
+          "image": "assets/display/lec-1a913043c43be021f2dec5.webp",
+          "caption": "Parathyroid Carcinoma Nerve Invasion",
+          "source": "Lecture E17 (p. 19)"
+        }
       ]
     },
     {
@@ -5757,10 +6239,23 @@
       "final_topic": "calcium_bone",
       "final_focus": true,
       "choice_images": [
-        null,
+        [
+          {
+            "image": "assets/display/lec-506eaaeceb94c858a81dd6.webp",
+            "caption": "Parathyroid Carcinoma Invasion into Thyroid Gland",
+            "source": "Lecture E17 (p. 18)"
+          }
+        ],
         null,
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-506eaaeceb94c858a81dd6.webp",
+          "caption": "Parathyroid Carcinoma Invasion into Thyroid Gland",
+          "source": "Lecture E17 (p. 18)"
+        }
       ]
     },
     {
@@ -5769,8 +6264,8 @@
       "collection": "E17",
       "exam_block": "quiz2",
       "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "table",
       "format_type": "vignette",
       "reasoning_order": 3,
       "study_skill": "mechanism",
@@ -5807,9 +6302,80 @@
       "final_focus": true,
       "choice_images": [
         null,
-        null,
+        [
+          {
+            "image": "assets/display/lec-b03f5c69461972c40e0938.webp",
+            "caption": "MEN4 Syndrome Illustration",
+            "source": "Lecture E17 (p. 32)"
+          }
+        ],
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-b03f5c69461972c40e0938.webp",
+          "caption": "MEN4 Syndrome Illustration",
+          "source": "Lecture E17 (p. 32)"
+        }
+      ],
+      "context_table": {
+        "placement": "primary",
+        "title": "Hereditary Hyperparathyroidism & MEN Syndromes",
+        "columns": [
+          "Mutated Gene",
+          "Syndrome",
+          "Protein / Cell-Cycle Role",
+          "Classic Parathyroid Lesion"
+        ],
+        "rows": [
+          [
+            "MEN1",
+            "MEN1",
+            "Menin (chromatin remodeling)",
+            "Multiglandular hyperplasia / adenomas"
+          ],
+          [
+            "RET",
+            "MEN2A",
+            "Receptor tyrosine kinase (activating)",
+            "Parathyroid hyperplasia (~20–30%)"
+          ],
+          [
+            "CDKN1B",
+            "MEN4",
+            "p27 CDK inhibitor (G1/S arrest)",
+            "Single parathyroid adenoma (~75%)"
+          ],
+          [
+            "CDC73",
+            "HPT-JT",
+            "Parafibromin (transcriptional control)",
+            "Parathyroid carcinoma / cystic adenoma"
+          ]
+        ],
+        "hidden_cells": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "source": {
+          "document": "E17 Parathyroid Pathology and MEN 1 Syndrome PQs with answers.pdf",
+          "page": 3
+        }
+      },
+      "visual_clues": [
+        "Use the CDKN1B gene row to match the syndrome name, p27 G1/S cell-cycle role, and single parathyroid adenoma predominance.",
+        "Contrast CDKN1B (MEN4, single adenoma) against MEN1 (multiglandular) and CDC73 (HPT-JT, carcinoma)."
       ]
     },
     {
@@ -5857,8 +6423,26 @@
       "choice_images": [
         null,
         null,
-        null,
+        [
+          {
+            "image": "assets/display/slide-051daf0529e7b5a4908f.webp",
+            "caption": "Parathyroid Hyperplasia",
+            "source": "Lecture E17 (p. 8)"
+          }
+        ],
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-051daf0529e7b5a4908f.webp",
+          "caption": "Parathyroid Hyperplasia",
+          "source": "Lecture E17 (p. 8)"
+        },
+        {
+          "image": "assets/display/lec-ac47754a991b2136737284.webp",
+          "caption": "Parathyroid Chief Cells and Oxyphils",
+          "source": "Lecture E1 (p. 39)"
+        }
       ]
     },
     {
@@ -5911,7 +6495,25 @@
         null,
         null,
         null,
-        null
+        [
+          {
+            "image": "assets/display/lec-1d0fa44bb7da1cec57405e.webp",
+            "caption": "PTH Promotes Active Vitamin D Formation",
+            "source": "Lecture E14 (p. 33)"
+          }
+        ]
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-1d0fa44bb7da1cec57405e.webp",
+          "caption": "PTH Promotes Active Vitamin D Formation",
+          "source": "Lecture E14 (p. 33)"
+        },
+        {
+          "image": "assets/display/teach-pth-vitd-actions-b62256b64ad82e04.webp",
+          "caption": "Coordinated PTH and Calcitriol Actions",
+          "source": "Endo Pictures · E14/E19"
+        }
       ]
     },
     {
@@ -5957,10 +6559,28 @@
       "final_topic": "calcium_bone",
       "final_focus": true,
       "choice_images": [
-        null,
+        [
+          {
+            "image": "assets/display/lec-15e50cbfc48b8f5e5e642e.webp",
+            "caption": "PTH Proximal Tubule Phosphate Excretion",
+            "source": "Lecture E14 (p. 31)"
+          }
+        ],
         null,
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-15e50cbfc48b8f5e5e642e.webp",
+          "caption": "PTH Proximal Tubule Phosphate Excretion",
+          "source": "Lecture E14 (p. 31)"
+        },
+        {
+          "image": "assets/display/teach-pth-vitd-actions-b62256b64ad82e04.webp",
+          "caption": "Coordinated PTH and Calcitriol Actions",
+          "source": "Endo Pictures · E14/E19"
+        }
       ]
     },
     {
@@ -6003,9 +6623,27 @@
       "final_focus": true,
       "choice_images": [
         null,
-        null,
+        [
+          {
+            "image": "assets/display/exp-08d630069728.webp",
+            "caption": "Romosozumab Mechanism",
+            "source": "Lecture E19"
+          }
+        ],
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/exp-08d630069728.webp",
+          "caption": "Romosozumab Mechanism",
+          "source": "Lecture E19"
+        },
+        {
+          "image": "assets/display/slide-b64a2208effb969e5639.webp",
+          "caption": "RANKL/OPG Axis & Denosumab Integration",
+          "source": "Lecture E19 (p. 12)"
+        }
       ]
     },
     {
@@ -6053,8 +6691,26 @@
       "choice_images": [
         null,
         null,
-        null,
+        [
+          {
+            "image": "assets/display/slide-ca8e2aaf7ab65077efff.webp",
+            "caption": "Bitemporal Hemianopia (Pituitary Mass Effect)",
+            "source": "Lecture E5 (p. 4)"
+          }
+        ],
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-ca8e2aaf7ab65077efff.webp",
+          "caption": "Bitemporal Hemianopia (Pituitary Mass Effect)",
+          "source": "Lecture E5 (p. 4)"
+        },
+        {
+          "image": "assets/display/slide-406da2410e076b82ebf0.webp",
+          "caption": "Hypothalamic-Pituitary GnRH Regulation",
+          "source": "Lecture E9 (p. 2)"
+        }
       ]
     },
     {
@@ -6103,7 +6759,25 @@
         null,
         null,
         null,
-        null
+        [
+          {
+            "image": "assets/display/slide-ca8e2aaf7ab65077efff.webp",
+            "caption": "Bitemporal Hemianopia (Pituitary Mass Effect)",
+            "source": "Lecture E5 (p. 4)"
+          }
+        ]
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-ca8e2aaf7ab65077efff.webp",
+          "caption": "Bitemporal Hemianopia (Pituitary Mass Effect)",
+          "source": "Lecture E5 (p. 4)"
+        },
+        {
+          "image": "assets/display/lec-c27ace0872fb7f10103f69.webp",
+          "caption": "GH Receptor JAK-STAT Signaling",
+          "source": "Lecture E8 (p. 10)"
+        }
       ]
     },
     {
@@ -6145,10 +6819,23 @@
       "final_topic": "pituitary",
       "final_focus": true,
       "choice_images": [
-        null,
+        [
+          {
+            "image": "assets/display/lec-c27ace0872fb7f10103f69.webp",
+            "caption": "GH Receptor JAK-STAT Signaling",
+            "source": "Lecture E8 (p. 10)"
+          }
+        ],
         null,
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-c27ace0872fb7f10103f69.webp",
+          "caption": "GH Receptor JAK-STAT Signaling",
+          "source": "Lecture E8 (p. 10)"
+        }
       ]
     },
     {
@@ -6191,9 +6878,22 @@
       "final_focus": true,
       "choice_images": [
         null,
-        null,
+        [
+          {
+            "image": "assets/display/lec-f820a93fa79dd70adbaa6e.webp",
+            "caption": "Prolactin Regulation by TRH and Dopamine",
+            "source": "Lecture E4 (p. 29)"
+          }
+        ],
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-f820a93fa79dd70adbaa6e.webp",
+          "caption": "Prolactin Regulation by TRH and Dopamine",
+          "source": "Lecture E4 (p. 29)"
+        }
       ]
     },
     {
@@ -6241,8 +6941,26 @@
       "choice_images": [
         null,
         null,
-        null,
+        [
+          {
+            "image": "assets/display/lec-03a89d1b69cb5bd19c9458.webp",
+            "caption": "Posterior Pituitary Hypothalamic Connections",
+            "source": "Lecture E4 (p. 28)"
+          }
+        ],
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-03a89d1b69cb5bd19c9458.webp",
+          "caption": "Posterior Pituitary Hypothalamic Connections",
+          "source": "Lecture E4 (p. 28)"
+        },
+        {
+          "image": "assets/display/lec-14f89d5d7a5e902bab4e.webp",
+          "caption": "Nursing Reflex: Prolactin and Oxytocin",
+          "source": "Lecture E8 (p. 28)"
+        }
       ]
     },
     {
@@ -6285,9 +7003,27 @@
       "final_focus": true,
       "choice_images": [
         null,
-        null,
+        [
+          {
+            "image": "assets/display/slide-1173251e07819decd445.webp",
+            "caption": "Medullary Thyroid Carcinoma (MTC)",
+            "source": "Lecture E18 (p. 14)"
+          }
+        ],
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-1173251e07819decd445.webp",
+          "caption": "Medullary Thyroid Carcinoma (MTC)",
+          "source": "Lecture E18 (p. 14)"
+        },
+        {
+          "image": "assets/display/slide-890ec755a65a58540899.webp",
+          "caption": "Papillary Thyroid Carcinoma (PTC)",
+          "source": "Lecture E18 (p. 9)"
+        }
       ]
     },
     {
@@ -6329,10 +7065,28 @@
       "final_topic": "thyroid",
       "final_focus": true,
       "choice_images": [
-        null,
+        [
+          {
+            "image": "assets/display/slide-78d8e857ee633a6a.webp",
+            "caption": "Thyroid Follicle & Colloid (Thyroglobulin)",
+            "source": "Lecture E10 (p. 5)"
+          }
+        ],
         null,
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-78d8e857ee633a6a.webp",
+          "caption": "Thyroid Follicle & Colloid (Thyroglobulin)",
+          "source": "Lecture E10 (p. 5)"
+        },
+        {
+          "image": "assets/display/slide-7e3c6a6f45ea1284be96.webp",
+          "caption": "Graves Disease — Microscopic & Gross Pathology",
+          "source": "Lecture E12 (p. 32)"
+        }
       ]
     },
     {
@@ -6376,8 +7130,26 @@
       "choice_images": [
         null,
         null,
-        null,
+        [
+          {
+            "image": "assets/display/lec-18d3a796d6a0d6a0a1737a.webp",
+            "caption": "Diffuse Colloid Goiter",
+            "source": "Lecture E12 (p. 51)"
+          }
+        ],
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-18d3a796d6a0d6a0a1737a.webp",
+          "caption": "Diffuse Colloid Goiter",
+          "source": "Lecture E12 (p. 51)"
+        },
+        {
+          "image": "assets/display/lec-5c9a94861a8690827a183b.webp",
+          "caption": "Key Steps in Thyroid Hormone Synthesis",
+          "source": "Lecture E10 (p. 12)"
+        }
       ]
     },
     {
@@ -6426,7 +7198,25 @@
         null,
         null,
         null,
-        null
+        [
+          {
+            "image": "assets/display/lec-f8149393ea11c2b7e75111.webp",
+            "caption": "Factors Influencing Oral Levothyroxine Therapy",
+            "source": "Lecture E15 (p. 10)"
+          }
+        ]
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-f8149393ea11c2b7e75111.webp",
+          "caption": "Factors Influencing Oral Levothyroxine Therapy",
+          "source": "Lecture E15 (p. 10)"
+        },
+        {
+          "image": "assets/display/lec-8577f72f2832a23b9153.webp",
+          "caption": "Hashimoto Thyroiditis Microscopic Findings",
+          "source": "Lecture E12 (p. 38)"
+        }
       ]
     },
     {
@@ -6472,10 +7262,28 @@
       "final_topic": "energy_obesity",
       "final_focus": true,
       "choice_images": [
-        null,
+        [
+          {
+            "image": "assets/display/exp-50b01925a071.webp",
+            "caption": "Glucagon and FFA Effects on Liver",
+            "source": "Lecture E28"
+          }
+        ],
         null,
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/exp-50b01925a071.webp",
+          "caption": "Glucagon and FFA Effects on Liver",
+          "source": "Lecture E28"
+        },
+        {
+          "image": "assets/display/exp-f687a1df1375.webp",
+          "caption": "Insulin and Glucagon Counter-Regulation",
+          "source": "Lecture E28"
+        }
       ]
     },
     {
@@ -6522,9 +7330,22 @@
       "final_focus": true,
       "choice_images": [
         null,
-        null,
+        [
+          {
+            "image": "assets/display/lec-2d4b11b39a5b7f31c25d01.webp",
+            "caption": "Long-Term Leptin Regulation Flowchart",
+            "source": "Lecture E22 (p. 41)"
+          }
+        ],
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-2d4b11b39a5b7f31c25d01.webp",
+          "caption": "Long-Term Leptin Regulation Flowchart",
+          "source": "Lecture E22 (p. 41)"
+        }
       ]
     },
     {
@@ -6572,8 +7393,26 @@
       "choice_images": [
         null,
         null,
-        null,
+        [
+          {
+            "image": "assets/display/slide-9e3f289df4119227.webp",
+            "caption": "GLP-1 Receptor Agonist Signaling",
+            "source": "Lecture E22 (p. 6)"
+          }
+        ],
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-9e3f289df4119227.webp",
+          "caption": "GLP-1 Receptor Agonist Signaling",
+          "source": "Lecture E22 (p. 6)"
+        },
+        {
+          "image": "assets/display/lec-5905e57e170576fbe34eda.webp",
+          "caption": "SGLT2 Inhibitors Mechanism in the Nephron",
+          "source": "Lecture E29 (p. 37)"
+        }
       ]
     },
     {
@@ -6622,7 +7461,20 @@
         null,
         null,
         null,
-        null
+        [
+          {
+            "image": "assets/display/lec-b8c98bd7eef0ecc2dd7280.webp",
+            "caption": "Pituitary Embryology (Rathke Pouch & Infundibulum)",
+            "source": "Lecture E1 (p. 5)"
+          }
+        ]
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-b8c98bd7eef0ecc2dd7280.webp",
+          "caption": "Pituitary Embryology (Rathke Pouch & Infundibulum)",
+          "source": "Lecture E1 (p. 5)"
+        }
       ]
     },
     {
@@ -6631,8 +7483,8 @@
       "collection": "E13",
       "exam_block": "quiz1",
       "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "table",
       "format_type": "comparison",
       "reasoning_order": 3,
       "study_skill": "mechanism",
@@ -6680,10 +7532,85 @@
       "final_topic": "embryo_signaling",
       "final_focus": true,
       "choice_images": [
-        null,
+        [
+          {
+            "image": "assets/display/slide-5f6a867a739c2145c7bb.webp",
+            "caption": "Intracellular Nuclear Receptors",
+            "source": "Lecture E3 (p. 14)"
+          }
+        ],
         null,
         null,
         null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-5f6a867a739c2145c7bb.webp",
+          "caption": "Intracellular Nuclear Receptors",
+          "source": "Lecture E3 (p. 14)"
+        },
+        {
+          "image": "assets/display/slide-1007e5f8f8b62f69e359.webp",
+          "caption": "Proinsulin & C-Peptide Processing",
+          "source": "Lecture E1 (p. 51)"
+        }
+      ],
+      "context_table": {
+        "placement": "primary",
+        "title": "Peptide vs. Steroid Hormone Comparison",
+        "columns": [
+          "Feature",
+          "Peptide Hormone (e.g., Insulin)",
+          "Steroid Hormone (e.g., Cortisol)"
+        ],
+        "rows": [
+          [
+            "Solubility & transport",
+            "Water-soluble; circulates freely",
+            "Lipid-soluble; bound to carrier proteins (CBG)"
+          ],
+          [
+            "Synthesis & storage",
+            "Golgi prohormone cleavage; stored in granules + C-peptide",
+            "On-demand from cholesterol in mitochondria; not stored"
+          ],
+          [
+            "Receptor & mechanism",
+            "Cell-surface RTK (PI3K/Akt & MAPK)",
+            "Intracellular receptor; releases HSPs → transcription"
+          ],
+          [
+            "Onset & duration",
+            "Rapid (seconds to minutes)",
+            "Slow, sustained (hours to days)"
+          ]
+        ],
+        "hidden_cells": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "source": {
+          "document": "E13 Quiz 1 Review RLS.pdf",
+          "page": 24
+        }
+      },
+      "visual_clues": [
+        "Use the Solubility & transport and Onset & duration rows to anchor peptide (water-soluble, rapid) vs. steroid (lipid-soluble, slow) biology.",
+        "Peptides undergo Golgi cleavage and granule storage (surface RTK/GPCR), whereas steroids are made on demand from cholesterol (intracellular HSP-bound nuclear receptors)."
       ]
     },
     {
