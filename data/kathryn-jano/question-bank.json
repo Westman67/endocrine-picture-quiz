@@ -5762,18 +5762,18 @@
     },
     {
       "question_id": "q-kj-da-20-cyp17a1-17-20-lyase-block",
-      "source_group_id": "g-b0031946cb5cc80bd632",
+      "source_group_id": "g-ada9b00d10fb6fc33884",
       "collection": "E24",
       "exam_block": "postquiz",
       "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "image",
       "format_type": "vignette",
       "reasoning_order": 3,
       "study_skill": "mechanism",
       "question_type": "E24 Hard PQs · Selective CYP17A1 17,20-Lyase Blockade",
       "tested_concept": "CYP17A1 has dual 17α-hydroxylase and 17,20-lyase activities; selectively blocking 17,20-lyase directly reduces DHEA and adrenal androgen production while leaving 17α-hydroxylation/cortisol synthesis intact",
-      "stem": "A novel experimental inhibitor selectively blocks only the 17,20-lyase activity of adrenal CYP17A1 while sparing its 17α-hydroxylase activity. Which hormonal change is the most direct biochemical consequence?",
+      "stem": "Using the adrenal steroidogenesis pathway shown, a novel experimental inhibitor selectively blocks only the 17,20-lyase activity of adrenal CYP17A1 while sparing its 17α-hydroxylase activity. Which hormonal change is the most direct biochemical consequence?",
       "options": [
         "Marked increase in adrenal DHEA and androstenedione production",
         "Decreased DHEA and adrenal androgens with preserved cortisol synthesis",
@@ -5816,7 +5816,18 @@
           "caption": "Adrenal Cortex Steroidogenesis Pathway",
           "source": "Lecture E24 (p. 21)"
         }
-      ]
+      ],
+      "source_id": "s-ada9b00d10fb6fc33884",
+      "variant_id": "v-6e3b03c5c6b8b85afd11",
+      "image": "assets/display/ex8-cah-pathway-ca309bfc13fa9f3b.webp",
+      "zoom_image": "assets/zoom/ex8-cah-pathway-ca309bfc13fa9f3b.webp",
+      "original_image": "assets/originals/135dfc4071e2ce2e.png",
+      "visual_target": "Adrenal steroidogenesis pathway showing 17α-OH vs. 17,20-lyase branches across zona glomerulosa, fasciculata, and reticularis",
+      "visual_clues": [
+        "Trace the horizontal 17,20-lyase arrows moving from zona fasciculata (17-OH pregnenolone and 17-OH progesterone) into zona reticularis (DHEA and androstenedione).",
+        "Because 17α-OH remains intact, cortisol synthesis in zona fasciculata and CYP17A1-free aldosterone synthesis in zona glomerulosa are spared."
+      ],
+      "slide_image": "assets/display/lec-94dc7407eb76f256dd73d2.webp"
     },
     {
       "question_id": "q-kj-da-21-hsd3b2-delta5-to-delta4",
