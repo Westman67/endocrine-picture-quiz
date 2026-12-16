@@ -15942,82 +15942,6 @@
       "final_focus": false
     },
     {
-      "question_id": "q-e14-vitamin-d3-vs-d2",
-      "source_group_id": "g-6270a87b4f66faa32c5f",
-      "collection": "E14",
-      "exam_block": "quiz2",
-      "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
-      "format_type": "vignette",
-      "reasoning_order": 2,
-      "study_skill": "mechanism",
-      "question_type": "Vitamin D Biosynthesis & Kinetics",
-      "tested_concept": "Cutaneous D₃ is converted to hepatic 25(OH)D₃ (major circulating form) and renal 1,25(OH)₂D₃ (10× most potent); D₃ binds plasma vitamin D-binding protein with higher affinity and longer half-life than plant D₂",
-      "stem": "Why does endogenous cholecalciferol (vitamin D₃) exhibit a longer circulating half-life than plant-derived ergocalciferol (vitamin D₂) despite similar vitamin D receptor affinity?",
-      "options": [
-        "Vitamin D₃ binds plasma vitamin D–binding protein with higher affinity",
-        "Vitamin D₃ bypasses hepatic 25-hydroxylation and acts directly",
-        "Vitamin D₂ is rapidly degraded by parathyroid chief cell proteases",
-        "Vitamin D₂ cannot be hydroxylated by renal 1α-hydroxylase"
-      ],
-      "correct_index": 0,
-      "explanation": "Step 1. Epidermal 7-dehydrocholesterol forms vitamin D₃ under UV light, is converted in the liver to 25(OH)D₃ (the major circulating form), and is activated in the kidney by PTH-regulated 1α-hydroxylase to 1,25(OH)₂D₃ (10× most potent). Step 2. Although plant sterol D₂ (ergosterol-derived, with an extra 21–22 double bond) has essentially equal receptor affinity, D₃ binds the plasma α-globulin vitamin D–binding protein with higher affinity, giving D₃ a longer circulating half-life.",
-      "choice_rationales": [
-        "Correct. Endogenous animal-derived cholecalciferol (vitamin D₃) binds plasma vitamin D–binding protein (DBP) with higher affinity than plant-derived ergocalciferol (vitamin D₂), slowing clearance and prolonging its circulating half-life.",
-        "Incorrect. Both vitamin D₃ and vitamin D₂ are biologically inactive prohormones that require sequential hepatic 25-hydroxylation and renal 1α-hydroxylation to form active calcitriol.",
-        "Incorrect. Parathyroid chief cells sense ionized Ca²⁺ via CaSR to regulate PTH. They do not secrete proteases that selectively degrade vitamin D₂.",
-        "Incorrect. Renal proximal tubular 1α-hydroxylase readily hydroxylates both 25(OH)D₂ and 25(OH)D₃ into active 1,25-dihydroxyvitamin D metabolites."
-      ],
-      "visual_clues": [],
-      "visual_target": "Text-only conceptual reasoning item",
-      "joint_panels": [],
-      "image": null,
-      "zoom_image": null,
-      "original_image": null,
-      "original_filename": null,
-      "citations": [
-        {
-          "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
-          "page": 34
-        }
-      ],
-      "ground_truth_confidence": "high",
-      "ground_truth_basis": "Verified directly against E14 RLS slides and spoken transcript.",
-      "accepted_synonyms": [],
-      "review_status": "approved",
-      "case_context": null,
-      "condition_name": "Vitamin D₃ vs. D₂ Synthesis & Transport",
-      "condition_overview": "Skin D₃ → hepatic 25(OH)D₃ (major circulating form) → renal 1,25(OH)₂D₃ (10× most potent). D₃ has higher affinity for vitamin D–binding protein and a longer half-life than D₂.",
-      "about_images": [
-        {
-          "image": "assets/display/teach-pth-vitd-actions-b62256b64ad82e04.webp",
-          "caption": "Coordinated PTH and calcitriol (1,25(OH)₂D) actions across kidney, bone, and gut",
-          "source": "Endo Pictures · E14/E19"
-        }
-      ],
-      "choice_images": [
-        [
-          {
-            "image": "assets/display/exp-0d8d09c37ca5.webp",
-            "caption": "Vitamin D Synthesis Pathway",
-            "source": "Lecture E14"
-          }
-        ],
-        [],
-        [],
-        [
-          {
-            "image": "assets/display/exp-7458d03d80f2.webp",
-            "caption": "Vitamin D Actions in Target Tissues",
-            "source": "Lecture E14"
-          }
-        ]
-      ],
-      "final_topic": "calcium_bone",
-      "final_focus": false
-    },
-    {
       "question_id": "q-e14-low-phosphate-activates-vitd",
       "source_group_id": "g-1d9a443a14773ed29860",
       "collection": "E14",
@@ -27521,6 +27445,88 @@
         "condition_overview": "Remember that 0.6 × lean body weight estimates total body water (not just extracellular volume), and severe hypovolemia or shock is always resuscitated with isotonic fluid first before replacing the free-water deficit.",
         "exam_block": "quiz1",
         "final_topic": "pituitary",
+        "final_focus": false
+      }
+    },
+    {
+      "question_id": "q-e14-vitamin-d3-vs-d2",
+      "option_count": 4,
+      "tested_concept": "Cutaneous D₃ is converted to hepatic 25(OH)D₃ (major circulating form) and renal 1,25(OH)₂D₃ (10× most potent); D₃ binds plasma vitamin D-binding protein with higher affinity and longer half-life than plant D₂",
+      "reason": "Retired at user request (E14 vitamin D3 vs D2 half-life). Prior attempts are retained.",
+      "original_question": {
+        "question_id": "q-e14-vitamin-d3-vs-d2",
+        "source_group_id": "g-6270a87b4f66faa32c5f",
+        "collection": "E14",
+        "exam_block": "quiz2",
+        "source_origin": "lecture",
+        "category": "Questions",
+        "visual_kind": "text",
+        "format_type": "vignette",
+        "reasoning_order": 2,
+        "study_skill": "mechanism",
+        "question_type": "Vitamin D Biosynthesis & Kinetics",
+        "tested_concept": "Cutaneous D₃ is converted to hepatic 25(OH)D₃ (major circulating form) and renal 1,25(OH)₂D₃ (10× most potent); D₃ binds plasma vitamin D-binding protein with higher affinity and longer half-life than plant D₂",
+        "stem": "Why does endogenous cholecalciferol (vitamin D₃) exhibit a longer circulating half-life than plant-derived ergocalciferol (vitamin D₂) despite similar vitamin D receptor affinity?",
+        "options": [
+          "Vitamin D₃ binds plasma vitamin D–binding protein with higher affinity",
+          "Vitamin D₃ bypasses hepatic 25-hydroxylation and acts directly",
+          "Vitamin D₂ is rapidly degraded by parathyroid chief cell proteases",
+          "Vitamin D₂ cannot be hydroxylated by renal 1α-hydroxylase"
+        ],
+        "correct_index": 0,
+        "explanation": "Step 1. Epidermal 7-dehydrocholesterol forms vitamin D₃ under UV light, is converted in the liver to 25(OH)D₃ (the major circulating form), and is activated in the kidney by PTH-regulated 1α-hydroxylase to 1,25(OH)₂D₃ (10× most potent). Step 2. Although plant sterol D₂ (ergosterol-derived, with an extra 21–22 double bond) has essentially equal receptor affinity, D₃ binds the plasma α-globulin vitamin D–binding protein with higher affinity, giving D₃ a longer circulating half-life.",
+        "choice_rationales": [
+          "Correct. Endogenous animal-derived cholecalciferol (vitamin D₃) binds plasma vitamin D–binding protein (DBP) with higher affinity than plant-derived ergocalciferol (vitamin D₂), slowing clearance and prolonging its circulating half-life.",
+          "Incorrect. Both vitamin D₃ and vitamin D₂ are biologically inactive prohormones that require sequential hepatic 25-hydroxylation and renal 1α-hydroxylation to form active calcitriol.",
+          "Incorrect. Parathyroid chief cells sense ionized Ca²⁺ via CaSR to regulate PTH. They do not secrete proteases that selectively degrade vitamin D₂.",
+          "Incorrect. Renal proximal tubular 1α-hydroxylase readily hydroxylates both 25(OH)D₂ and 25(OH)D₃ into active 1,25-dihydroxyvitamin D metabolites."
+        ],
+        "visual_clues": [],
+        "visual_target": "Text-only conceptual reasoning item",
+        "joint_panels": [],
+        "image": null,
+        "zoom_image": null,
+        "original_image": null,
+        "original_filename": null,
+        "citations": [
+          {
+            "document": "E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+            "page": 34
+          }
+        ],
+        "ground_truth_confidence": "high",
+        "ground_truth_basis": "Verified directly against E14 RLS slides and spoken transcript.",
+        "accepted_synonyms": [],
+        "review_status": "approved",
+        "case_context": null,
+        "condition_name": "Vitamin D₃ vs. D₂ Synthesis & Transport",
+        "condition_overview": "Skin D₃ → hepatic 25(OH)D₃ (major circulating form) → renal 1,25(OH)₂D₃ (10× most potent). D₃ has higher affinity for vitamin D–binding protein and a longer half-life than D₂.",
+        "about_images": [
+          {
+            "image": "assets/display/teach-pth-vitd-actions-b62256b64ad82e04.webp",
+            "caption": "Coordinated PTH and calcitriol (1,25(OH)₂D) actions across kidney, bone, and gut",
+            "source": "Endo Pictures · E14/E19"
+          }
+        ],
+        "choice_images": [
+          [
+            {
+              "image": "assets/display/exp-0d8d09c37ca5.webp",
+              "caption": "Vitamin D Synthesis Pathway",
+              "source": "Lecture E14"
+            }
+          ],
+          [],
+          [],
+          [
+            {
+              "image": "assets/display/exp-7458d03d80f2.webp",
+              "caption": "Vitamin D Actions in Target Tissues",
+              "source": "Lecture E14"
+            }
+          ]
+        ],
+        "final_topic": "calcium_bone",
         "final_focus": false
       }
     }
