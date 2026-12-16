@@ -27014,6 +27014,1024 @@
       "final_topic": "calcium_bone",
       "final_focus": false,
       "source_group_id": "g-046297436005d4f38c4b"
+    },
+    {
+      "question_id": "q-e37-da-01-glut-transporters",
+      "source_group_id": "g-3f2d64abf98c8d7b3d81",
+      "collection": "E37",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "E37 Case 3 · Glucose Transporters",
+      "tested_concept": "GLUT1 (brain, RBCs, placenta/fetus) and GLUT2 (β-cells, liver, kidney) are insulin-independent, whereas GLUT4 (skeletal muscle, adipose) requires insulin-PI3K/Akt signaling for translocation",
+      "stem": "A 12-year-old boy with newly diagnosed type 1 diabetes mellitus presents with a fasting plasma glucose of 380 mg/dL, glucosuria, and undetectable C-peptide. Despite profound insulin deficiency, glucose continues to enter his cerebral cortex and red blood cells while skeletal muscle glucose uptake is markedly impaired. Which transporter pairing explains this tissue-specific difference?",
+      "options": [
+        "Insulin-independent GLUT1 in brain and erythrocytes vs. insulin-dependent GLUT4 in muscle",
+        "Insulin-independent GLUT4 in brain and erythrocytes vs. insulin-dependent GLUT2 in muscle",
+        "Insulin-dependent GLUT2 in brain and erythrocytes vs. insulin-independent GLUT1 in muscle",
+        "Insulin-dependent GLUT1 in brain and erythrocytes vs. insulin-independent GLUT4 in muscle"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Tissues that rely continuously on glucose (brain, erythrocytes, fetal tissues) express insulin-independent GLUT1 so uptake persists even when insulin is absent. Step 2. Skeletal muscle and adipose tissue rely on insulin receptor tyrosine kinase → IRS → PI3K/Akt signaling to translocate intracellular GLUT4 vesicles to the plasma membrane.",
+      "choice_rationales": [
+        "Correct. GLUT1 mediates constitutive insulin-independent glucose uptake in brain and red blood cells, whereas GLUT4 in skeletal muscle and adipose requires insulin-stimulated translocation.",
+        "Incorrect. GLUT4 is the insulin-dependent transporter of skeletal muscle and adipose tissue, while GLUT2 is insulin-independent and localized to pancreatic β-cells, hepatocytes, and renal tubular cells.",
+        "Incorrect. GLUT2 functions as a bidirectional, insulin-independent glucose sensor in β-cells, liver, and kidney rather than an insulin-dependent transporter in the brain or erythrocytes.",
+        "Incorrect. This reverses insulin dependence: GLUT1 does not require insulin signaling, whereas GLUT4 requires insulin-mediated PI3K/Akt activation to reach the sarcolemma."
+      ],
+      "condition_name": "GLUT1 vs. GLUT2 vs. GLUT4 Tissue Distribution",
+      "condition_overview": "GLUT1 (brain/RBC/fetus) and GLUT2 (β-cell/liver/kidney) are insulin-independent; GLUT4 (muscle/adipose) requires insulin signaling.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 6
+        },
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 2
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-0ca0742b23fad32925ddd8.webp",
+            "caption": "Beta Cell Glucose-Stimulated Insulin Secretion",
+            "source": "Lecture E28 (p. 8)"
+          }
+        ],
+        null,
+        null,
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-0ca0742b23fad32925ddd8.webp",
+          "caption": "Beta Cell Glucose-Stimulated Insulin Secretion",
+          "source": "Lecture E28 (p. 8)"
+        },
+        {
+          "image": "assets/display/lec-17ea62c69df1cce83834d0.webp",
+          "caption": "Receptor Tyrosine Kinase Signaling (PI3K/Akt)",
+          "source": "Lecture E3 (p. 10)"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e37-da-02-sulfonylurea-t1dm-failure",
+      "source_group_id": "g-5914fd24db1a06a7614f",
+      "collection": "E37",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "E37 Case 3 · β-Cell Secretion vs. Sulfonylureas",
+      "tested_concept": "Sulfonylureas close β-cell KATP channels to trigger voltage-gated Ca²⁺ influx and insulin exocytosis, so they fail in T1DM where autoimmune destruction has eliminated functional β-cells",
+      "stem": "The parents of a 12-year-old boy with newly diagnosed type 1 diabetes mellitus (fasting glucose 340 mg/dL, low C-peptide, strong family history of autoimmunity) ask whether an oral sulfonylurea tablet can replace daily insulin injections. Which mechanistic explanation best accounts for why sulfonylureas are ineffective in this patient?",
+      "options": [
+        "Sulfonylureas block peripheral GLUT4 translocation in skeletal muscle and adipose tissue",
+        "Sulfonylureas close β-cell KATP channels to trigger Ca²⁺-mediated insulin release, which requires viable β-cells",
+        "Sulfonylureas inhibit hepatic gluconeogenesis only when serum glucagon is suppressed by endogenous C-peptide",
+        "Sulfonylureas activate β-cell KATP channels, hyperpolarizing the membrane and preventing insulin exocytosis"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Sulfonylureas bind and close pancreatic β-cell ATP-sensitive K⁺ (KATP) channels, causing membrane depolarization, opening of voltage-gated Ca²⁺ channels, and exocytosis of stored insulin granules. Step 2. Because autoimmune β-cell destruction in type 1 diabetes leaves virtually no functional β-cells (reflected by low C-peptide), closing KATP channels cannot restore insulin secretion.",
+      "choice_rationales": [
+        "Incorrect. Sulfonylureas act primarily on pancreatic β-cell KATP channels to stimulate endogenous insulin secretion rather than blocking peripheral GLUT4 translocation.",
+        "Correct. Sulfonylureas bypass glucose metabolism by directly closing β-cell KATP channels to trigger Ca²⁺ influx and insulin release, a mechanism that cannot work once autoimmune destruction eliminates β-cells.",
+        "Incorrect. Sulfonylureas do not require C-peptide to suppress hepatic gluconeogenesis; C-peptide is an equimolar cleavage byproduct of proinsulin used to gauge endogenous β-cell reserve.",
+        "Incorrect. Closing—not opening—KATP channels depolarizes the β-cell membrane; channel activation would hyperpolarize the β-cell and inhibit insulin secretion."
+      ],
+      "condition_name": "β-Cell KATP Signaling & Sulfonylurea Failure in T1DM",
+      "condition_overview": "Sulfonylureas close β-cell KATP channels to drive Ca²⁺-dependent insulin release; they require viable β-cells and therefore cannot treat T1DM.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 8
+        },
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 2
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/lec-1df54bbc390c6a891eb819.webp",
+            "caption": "KATP Channel Modulators — Sulfonylureas",
+            "source": "Lecture E29 (p. 31)"
+          }
+        ],
+        null,
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-1df54bbc390c6a891eb819.webp",
+          "caption": "KATP Channel Modulators — Sulfonylureas",
+          "source": "Lecture E29 (p. 31)"
+        },
+        {
+          "image": "assets/display/lec-0ca0742b23fad32925ddd8.webp",
+          "caption": "Beta Cell Glucose-Stimulated Insulin Secretion",
+          "source": "Lecture E28 (p. 8)"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e37-da-03-dka-k-na-electrolytes",
+      "source_group_id": "g-b484551c1e4cc12e85d3",
+      "collection": "E37",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "E37 Case 3 · DKA Electrolytes & Potassium Safety",
+      "tested_concept": "In DKA, osmotic diuresis depletes total-body K⁺ even when initial serum K⁺ is normal/high, and insulin shifts K⁺ intracellularly; severe hypokalemia must be corrected before starting IV insulin",
+      "stem": "A 19-year-old woman with type 1 diabetes mellitus presents with DKA (glucose 520 mg/dL, arterial pH 7.14, anion gap 26 mEq/L, serum Na⁺ 129 mEq/L, serum K⁺ 3.0 mEq/L). Isotonic IV fluids are initiated immediately. What is the most critical next step before starting an IV regular insulin infusion?",
+      "options": [
+        "Administer IV sodium bicarbonate to normalize arterial pH before giving fluids or potassium",
+        "Give an immediate IV regular insulin bolus followed by subcutaneous basal-bolus insulin",
+        "Replete potassium first, because insulin drives K⁺ intracellularly and can precipitate fatal arrhythmia",
+        "Restrict free water and administer hypertonic saline to correct the hyponatremia immediately"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Osmotic diuresis in DKA causes profound total-body potassium depletion even when initial serum K⁺ appears normal or elevated; a presenting serum K⁺ of 3.0 mEq/L reflects severe deficit. Step 2. Starting IV insulin before correcting severe hypokalemia drives K⁺ rapidly into cells, risking life-threatening hypokalemia and cardiac arrhythmia.",
+      "choice_rationales": [
+        "Incorrect. Routine sodium bicarbonate is not the priority here and would shift additional K⁺ intracellularly as pH rises, worsening severe hypokalemia.",
+        "Incorrect. Giving IV insulin immediately when serum K⁺ is 3.0 mEq/L drives K⁺ into cells and risks fatal hypokalemic arrhythmia; furthermore, transition to subcutaneous insulin requires resolution of ketoacidosis.",
+        "Correct. Because insulin stimulates intracellular K⁺ uptake via Na⁺/K⁺-ATPase, severe hypokalemia must be corrected with potassium replacement before initiating IV regular insulin.",
+        "Incorrect. Serum Na⁺ is lowered in hyperglycemia primarily by osmotic water shift out of cells; correcting hyperglycemia with isotonic fluids restores measured Na⁺ without hypertonic saline."
+      ],
+      "condition_name": "DKA Sequence: Fluids → Potassium → IV Regular Insulin",
+      "condition_overview": "Correct severe hypokalemia before starting IV regular insulin in DKA; insulin drives K⁺ intracellularly and can trigger dangerous hypokalemia.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 8
+        },
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 1
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/lec-edb31cd0909da3e13a9c93.webp",
+            "caption": "Electrolytes and Ketosis in DKA",
+            "source": "Lecture E35 (p. 4)"
+          }
+        ],
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-edb31cd0909da3e13a9c93.webp",
+          "caption": "Electrolytes and Ketosis in DKA",
+          "source": "Lecture E35 (p. 4)"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e37-da-09-insulinoma-catecholamines-islets",
+      "source_group_id": "g-77485b64e24d7fb73095",
+      "collection": "E37",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "E37 Case 4 · Insulinoma & Counterregulatory Catecholamine Action",
+      "tested_concept": "In insulinoma, fasting neuroglycopenia triggers counterregulatory epinephrine (palpitations, tremor, sweating) and cortisol; physiologically, catecholamines stimulate glucagon and inhibit insulin secretion",
+      "stem": "A 46-year-old man experiences morning confusion, visual blurring, sweating, tremor, and palpitations that resolve after eating breakfast. Fasting labs show blood glucose 42 mg/dL with elevated serum insulin and C-peptide. During these hypoglycemic episodes, what is the direct physiologic effect of the surging catecholamines on normal pancreatic islet cells?",
+      "options": [
+        "Stimulation of α-cell glucagon secretion and inhibition of β-cell insulin secretion",
+        "Inhibition of both α-cell glucagon secretion and β-cell insulin secretion",
+        "Stimulation of β-cell insulin secretion and inhibition of α-cell glucagon secretion",
+        "Stimulation of both α-cell glucagon secretion and β-cell insulin secretion"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Morning neuroglycopenia (<50 mg/dL) with high insulin and C-peptide identifies an endogenous insulinoma, triggering autonomic counterregulation (epinephrine → palpitations/sweating/tremor). Step 2. Physiologically, catecholamines act on pancreatic islets to stimulate glucagon release (mobilizing hepatic glucose) while inhibiting normal β-cell insulin secretion (though autonomous insulinoma cells ignore this braking signal).",
+      "choice_rationales": [
+        "Correct. Catecholamines counteract hypoglycemia by directly stimulating pancreatic α-cell glucagon release and inhibiting β-cell insulin secretion, though an autonomous insulinoma continues secreting insulin.",
+        "Incorrect. Inhibiting glucagon during hypoglycemia would worsen neuroglycopenia; catecholamines actively stimulate glucagon to promote hepatic glycogenolysis and gluconeogenesis.",
+        "Incorrect. Stimulating insulin while suppressing glucagon would deepen hypoglycemia—the exact opposite of the sympathetic counterregulatory response.",
+        "Incorrect. Although catecholamines stimulate glucagon release, they suppress (not stimulate) normal pancreatic β-cell insulin secretion via α₂-adrenergic signaling."
+      ],
+      "condition_name": "Insulinoma & Sympathetic Islet Counterregulation",
+      "condition_overview": "Fasting hypoglycemia with high insulin and C-peptide indicates insulinoma; counterregulatory catecholamines stimulate glucagon and inhibit insulin.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 9
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-f687a1df1375.webp",
+            "caption": "Insulin and Glucagon Counter-Regulation",
+            "source": "Lecture E28"
+          }
+        ],
+        null,
+        null,
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/exp-f687a1df1375.webp",
+          "caption": "Insulin and Glucagon Counter-Regulation",
+          "source": "Lecture E28"
+        },
+        {
+          "image": "assets/display/slide-1007e5f8f8b62f69e359.webp",
+          "caption": "Proinsulin & C-Peptide Processing",
+          "source": "Lecture E1 (p. 51)"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e37-da-10-fasting-cortisol-rhythm",
+      "source_group_id": "g-3dc6caa39d4171ca0adf",
+      "collection": "E37",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "E37 Case 4 · Cortisol Secretion During Prolonged Fasting",
+      "tested_concept": "During prolonged fasting, cortisol secretion maintains its normal basal diurnal circadian rhythm while exhibiting an overall increase in circulating concentration",
+      "stem": "A healthy 32-year-old volunteer undergoes a supervised 72-hour fast during a metabolic physiology study. How does prolonged fasting alter the pattern and magnitude of endogenous cortisol secretion?",
+      "options": [
+        "Complete abolition of the diurnal rhythm with flat, suppressed cortisol levels throughout the day",
+        "Preservation of the basal diurnal rhythmic pattern with an overall upward shift in cortisol levels",
+        "Reversal of the circadian rhythm so cortisol peaks at midnight and nadirs at 8:00 AM",
+        "Immediate drop in cortisol secretion because low insulin eliminates ACTH stimulation"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Prolonged fasting acts as a metabolic stressor that increases counterregulatory hormones—including catecholamines and cortisol—to sustain hepatic gluconeogenesis and lipolysis. Step 2. Despite this overall rise, cortisol continues to follow its normal basal diurnal rhythm (higher in early morning, lower late at night).",
+      "choice_rationales": [
+        "Incorrect. Fasting elevates counterregulatory cortisol rather than suppressing it, and the underlying hypothalamic-pituitary circadian rhythm remains intact.",
+        "Correct. During prolonged fasting, cortisol maintains its normal basal diurnal rhythmic pattern while shifting upward overall to support gluconeogenesis and lipolysis.",
+        "Incorrect. Prolonged fasting does not invert the circadian clock to a midnight peak; the morning peak and evening nadir pattern is preserved.",
+        "Incorrect. Low insulin during fasting does not suppress ACTH; counterregulatory stress signaling raises overall cortisol levels."
+      ],
+      "condition_name": "Cortisol Diurnal Rhythm in Prolonged Fasting",
+      "condition_overview": "Prolonged fasting raises overall cortisol secretion while preserving its normal basal diurnal circadian rhythm.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 9
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/lec-8301244345a756dd184df3.webp",
+            "caption": "Cortisol Synthesis Pathway in Zona Fasciculata",
+            "source": "Lecture E24 (p. 34)"
+          }
+        ],
+        null,
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-8301244345a756dd184df3.webp",
+          "caption": "Cortisol Synthesis Pathway in Zona Fasciculata",
+          "source": "Lecture E24 (p. 34)"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e37-da-11-unilateral-adrenal-cushing-postop",
+      "source_group_id": "g-98eb11fbe11bf09e1273",
+      "collection": "E37",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "E37 Case 7 · Adrenal Cushing & Contralateral Suppression",
+      "tested_concept": "In ACTH-independent Cushing syndrome from a unilateral adrenal adenoma, autonomous cortisol suppresses pituitary ACTH and atrophies the contralateral adrenal gland, requiring postoperative glucocorticoid coverage and stress-dose teaching",
+      "stem": "A 31-year-old woman with moon facies, truncal obesity, violaceous striae, hypertension, and hyperglycemia has elevated 24-hour urinary free cortisol and suppressed plasma ACTH. Abdominal CT reveals a 3.2-cm right adrenal adenoma and a normal-appearing left adrenal gland. Following curative right unilateral adrenalectomy, why does she still require postoperative glucocorticoid coverage and stress-dose education?",
+      "options": [
+        "Unilateral adrenalectomy permanently destroys both adrenal medullae and eliminates epinephrine release",
+        "Removing one adrenal gland permanently halves aldosterone synthase capacity and causes salt wasting",
+        "Suppressed ACTH caused contralateral zona fasciculata atrophy and temporary adrenal insufficiency",
+        "Surgical manipulation triggers rebound ectopic ACTH secretion that downregulates renal receptors"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. High cortisol with suppressed ACTH localizes endogenous Cushing syndrome to an autonomous adrenal tumor, confirming ACTH-independent hypercortisolism. Step 2. Because prolonged autonomous cortisol suppressed CRH and ACTH, the remaining contralateral adrenal cortex is atrophic and cannot immediately resume cortisol output after resection, requiring postoperative replacement and stress-dose teaching until HPA recovery.",
+      "choice_rationales": [
+        "Incorrect. Unilateral adrenalectomy leaves the contralateral adrenal medulla intact, and postoperative risk stems from cortical HPA-axis suppression rather than medullary loss.",
+        "Incorrect. Aldosterone is regulated primarily by RAAS and K⁺ rather than ACTH, so the contralateral zona glomerulosa remains functional after unilateral resection.",
+        "Correct. Prolonged autonomous cortisol suppresses CRH/ACTH and atrophies the contralateral zona fasciculata, so even unilateral adrenalectomy requires postoperative glucocorticoid replacement and stress-dose teaching.",
+        "Incorrect. Resecting an adrenal adenoma removes negative feedback slowly over months rather than triggering ectopic ACTH or downregulating renal receptors."
+      ],
+      "condition_name": "Post-Adrenalectomy HPA Suppression (Unilateral Adrenal Cushing)",
+      "condition_overview": "Autonomous adrenal cortisol suppresses ACTH and atrophies the contralateral gland, so even unilateral resection requires glucocorticoid replacement and stress-dose teaching.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 14
+        },
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 4
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/lec-27c3f2f021a0a6692be85b.webp",
+            "caption": "Cushing Syndrome Etiologies",
+            "source": "Lecture E25 (p. 13)"
+          }
+        ],
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-27c3f2f021a0a6692be85b.webp",
+          "caption": "Cushing Syndrome Etiologies",
+          "source": "Lecture E25 (p. 13)"
+        },
+        {
+          "image": "assets/display/lec-0f7096a7206a87a44a159d.webp",
+          "caption": "Adrenal Atrophy, Healthy Cortex, and Hyperplasia",
+          "source": "Lecture E25 (p. 14)"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e37-da-12-gc-potency-assay-except",
+      "source_group_id": "g-93652bc4577d3d866c6e",
+      "collection": "E37",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "except",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "E37 Review · Glucocorticoid vs. Mineralocorticoid Assay",
+      "tested_concept": "Increased renal potassium excretion measures mineralocorticoid activity (collecting duct aldosterone/MR effect), NOT glucocorticoid potency (blood glucose, immune suppression, GR transcription, plasma amino acids)",
+      "stem": "A pharmacologist is constructing a corticosteroid potency table comparing synthetic steroids against hydrocortisone. All of the following laboratory endpoints would be valid assays for glucocorticoid activity EXCEPT:",
+      "options": [
+        "Elevation of blood glucose concentration in a live animal",
+        "Suppression of immune cell proliferation in a cell culture model",
+        "Increased plasma amino acid concentration from peripheral protein catabolism",
+        "Increased potassium excretion by the renal collecting duct"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Glucocorticoid actions include raising blood glucose (gluconeogenesis/insulin resistance), suppressing immune cell function, mobilizing amino acids via proteolysis, and driving GR-mediated transcription. Step 2. Increased renal potassium excretion (alongside sodium retention) is a hallmark mineralocorticoid receptor action in principal cells, not a glucocorticoid potency assay.",
+      "choice_rationales": [
+        "Incorrect. Glucocorticoids stimulate hepatic gluconeogenesis and impair peripheral glucose uptake, so blood glucose elevation directly assays glucocorticoid activity.",
+        "Incorrect. Anti-inflammatory suppression of immune cell function is a classic glucocorticoid receptor–mediated endpoint used to compare glucocorticoid potency.",
+        "Incorrect. Glucocorticoid-driven skeletal muscle proteolysis raises plasma amino acid levels to supply gluconeogenic substrates, reflecting glucocorticoid activity.",
+        "Correct. Renal potassium excretion in the distal tubule and collecting duct is driven by mineralocorticoid receptor activation, making it an assay of mineralocorticoid rather than glucocorticoid potency."
+      ],
+      "condition_name": "Glucocorticoid vs. Mineralocorticoid Potency Assays",
+      "condition_overview": "Glucocorticoid potency is assayed by glucose elevation, immune suppression, proteolysis (amino acids), and GR transcription; renal K⁺ excretion assays mineralocorticoid activity.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 21
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/exp-26e932d89bcd.webp",
+            "caption": "Synthetic Corticosteroid Relative Potency Table",
+            "source": "Lecture E24 / E27"
+          }
+        ]
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/exp-26e932d89bcd.webp",
+          "caption": "Synthetic Corticosteroid Relative Potency Table",
+          "source": "Lecture E24 / E27"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e37-da-13-hirsutism-no-cushing-labs",
+      "source_group_id": "g-cfb27dd967adc3a043a8",
+      "collection": "E37",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "E37 Review · Postmenopausal Hirsutism Workup",
+      "tested_concept": "In a postmenopausal woman with progressive hirsutism over 2 years and no Cushingoid features, measuring serum testosterone and DHEA-S distinguishes ovarian vs. adrenal androgen excess",
+      "stem": "A 54-year-old postmenopausal woman reports progressive coarse hair growth over her upper lip, chin, chest, and lower abdomen over the past 2 years. She has no truncal obesity, proximal weakness, or violaceous striae. Which pair of hormone measurements provides the most pertinent initial diagnostic localization?",
+      "options": [
+        "Serum total testosterone and DHEA-S",
+        "Serum estradiol and luteal progesterone",
+        "Serum FSH and LH concentrations",
+        "Random serum 17α-hydroxyprogesterone"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Progressive postmenopausal hirsutism without Cushingoid features raises concern for an androgen-secreting neoplasm or hyperandrogenic state originating in either the ovary or the adrenal cortex. Step 2. Measuring testosterone (ovarian/peripheral androgen) together with DHEA-S (specifically adrenal zona reticularis) localizes the source of androgen excess most directly.",
+      "choice_rationales": [
+        "Correct. Serum testosterone and DHEA-S directly quantify androgen excess and distinguish an adrenal source (markedly elevated DHEA-S) from an ovarian source (predominantly elevated testosterone).",
+        "Incorrect. Estrogen and progesterone do not drive virilizing terminal hair growth and will not localize an androgen-producing ovarian or adrenal lesion.",
+        "Incorrect. FSH and LH are normally elevated in postmenopausal women due to ovarian failure and do not distinguish ovarian from adrenal androgen excess.",
+        "Incorrect. 17α-hydroxyprogesterone screens specifically for 21-hydroxylase congenital adrenal hyperplasia rather than serving as the primary localization pair for new postmenopausal virilization."
+      ],
+      "condition_name": "Androgen Excess Localization: Testosterone & DHEA-S",
+      "condition_overview": "Progressive hirsutism without Cushingoid features is evaluated initially with serum testosterone (ovarian/combined) and DHEA-S (adrenal zona reticularis).",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 29
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-ad6b87b30ff4e5733af0.webp",
+            "caption": "Adrenal Cortex Zones and Hormones",
+            "source": "Lecture E24 (p. 13)"
+          }
+        ],
+        null,
+        null,
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-ad6b87b30ff4e5733af0.webp",
+          "caption": "Adrenal Cortex Zones and Hormones",
+          "source": "Lecture E24 (p. 13)"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e37-cb-05-renal-1alpha-hydroxylase-regulators",
+      "source_group_id": "g-92b67b6a10d9aa07248a",
+      "collection": "E37",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "E37 Case 5 · Renal 1α-Hydroxylase Regulation & Indirect GI Calcium Absorption",
+      "tested_concept": "PTH increases intestinal Ca²⁺ absorption indirectly by stimulating renal 1α-hydroxylase (1,25-(OH)₂D synthesis), and the three factors increasing 1α-hydroxylase activity are high PTH, low serum Ca²⁺, and low serum PO₄³⁻ (low FGF-23)",
+      "stem": "A 58-year-old woman sustains a low-trauma midshaft femur fracture and is found to have serum Ca²⁺ 14.2 mg/dL, serum phosphorus 2.1 mg/dL, and PTH 220 pg/mL. Her elevated PTH indirectly boosts intestinal calcium absorption via renal 1α-hydroxylase. Which triad of physiological signals increases renal 1α-hydroxylase activity?",
+      "options": [
+        "High PTH, high serum Ca²⁺, and high FGF-23",
+        "Low PTH, high serum PO₄³⁻, and high calcitonin",
+        "High PTH, high serum PO₄³⁻, and high calcitriol",
+        "High PTH, low serum Ca²⁺, and low serum PO₄³⁻"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. PTH has no direct enterocyte receptor to absorb dietary calcium; instead, it upregulates proximal tubular 1α-hydroxylase to convert 25-(OH)D into active 1,25-(OH)₂D (calcitriol), which induces intestinal Ca²⁺-binding proteins. Step 2. Renal 1α-hydroxylase is stimulated by elevated PTH, low serum Ca²⁺, and low serum phosphate (which lowers inhibitory FGF-23).",
+      "choice_rationales": [
+        "Incorrect. High serum Ca²⁺ and high FGF-23 both inhibit (not stimulate) renal 1α-hydroxylase to prevent worsening hypercalcemia and hyperphosphatemia.",
+        "Incorrect. Low PTH and high serum phosphate both suppress 1α-hydroxylase activity, reducing calcitriol synthesis.",
+        "Incorrect. Both high serum phosphate (via FGF-23) and elevated 1,25-(OH)₂D exert negative feedback to inhibit renal 1α-hydroxylase.",
+        "Correct. Increased PTH, decreased serum Ca²⁺, and decreased serum PO₄³⁻ (with reduced FGF-23) are the three classic physiological stimuli that upregulate renal 1α-hydroxylase."
+      ],
+      "condition_name": "Renal 1α-Hydroxylase Regulation (E37 Case 5)",
+      "condition_overview": "PTH indirectly raises gut Ca²⁺ absorption via renal 1α-hydroxylase, which is upregulated by ↑ PTH, ↓ Ca²⁺, and ↓ PO₄³⁻ (↓ FGF-23).",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 10
+        },
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 11
+        },
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 12
+        }
+      ],
+      "final_topic": "calcium_bone",
+      "final_focus": true,
+      "choice_images": [
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/lec-1d0fa44bb7da1cec57405e.webp",
+            "caption": "PTH Promotes Active Vitamin D Formation",
+            "source": "Lecture E14 (p. 33)"
+          }
+        ]
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-1d0fa44bb7da1cec57405e.webp",
+          "caption": "PTH Promotes Active Vitamin D Formation",
+          "source": "Lecture E14 (p. 33)"
+        },
+        {
+          "image": "assets/display/teach-pth-vitd-actions-b62256b64ad82e04.webp",
+          "caption": "Coordinated PTH and Calcitriol Actions",
+          "source": "Endo Pictures · E14/E19"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e37-cb-06-hyperparathyroidism-except-bone-density",
+      "source_group_id": "g-fafd301ec3fcedd603fe",
+      "collection": "E37",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "except",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "E37 Review · Primary Hyperparathyroidism Renal & Skeletal Effects",
+      "tested_concept": "Chronic hyperparathyroidism decreases proximal tubule phosphate reabsorption, increases distal renal calcium reabsorption, and increases osteoclast resorption—reducing (not increasing) alveolar and cortical bone density",
+      "stem": "A 61-year-old woman has untreated primary hyperparathyroidism due to a parathyroid adenoma. Chronic elevation of PTH will directly or indirectly produce all of the following effects EXCEPT:",
+      "options": [
+        "Increased alveolar and cortical bone mineral density",
+        "Decreased proximal tubular phosphate reabsorption",
+        "Increased distal nephron calcium reabsorption",
+        "Increased renal conversion of 25-hydroxyvitamin D to calcitriol"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Continuously elevated PTH stimulates RANKL expression on osteoblasts, driving excessive osteoclast-mediated bone resorption that thins cortical and alveolar bone (osteitis fibrosa cystica / lamina dura loss / fragility fractures). Step 2. Simultaneously, PTH inhibits proximal tubular phosphate reabsorption (phosphaturia), enhances distal renal Ca²⁺ reabsorption, and upregulates renal 1α-hydroxylase.",
+      "choice_rationales": [
+        "Correct. Continuous PTH excess accelerates osteoclast-mediated bone resorption and decreases—rather than increases—alveolar and cortical bone mineral density.",
+        "Incorrect. PTH downregulates proximal tubular Na⁺/PO₄³⁻ cotransporters, decreasing renal phosphate reabsorption and causing hypophosphatemia.",
+        "Incorrect. PTH acts on the distal nephron to increase renal calcium reabsorption (even though filtered Ca²⁺ load often still produces hypercalciuria).",
+        "Incorrect. PTH stimulates renal 1α-hydroxylase in the proximal tubule, increasing conversion of 25-(OH)D to active 1,25-(OH)₂D."
+      ],
+      "condition_name": "Chronic Hyperparathyroidism Skeletal & Renal Effects",
+      "condition_overview": "Continuous PTH excess causes phosphaturia, distal Ca²⁺ reabsorption, and ↑ 1α-hydroxylase, while decreasing—not increasing—alveolar/cortical bone density.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 11
+        },
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 27
+        }
+      ],
+      "final_topic": "calcium_bone",
+      "final_focus": true,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-15e50cbfc48b8f5e5e642e.webp",
+            "caption": "PTH Proximal Tubule Phosphate Excretion",
+            "source": "Lecture E14 (p. 31)"
+          }
+        ],
+        null,
+        null,
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-15e50cbfc48b8f5e5e642e.webp",
+          "caption": "PTH Proximal Tubule Phosphate Excretion",
+          "source": "Lecture E14 (p. 31)"
+        },
+        {
+          "image": "assets/display/teach-pth-vitd-actions-b62256b64ad82e04.webp",
+          "caption": "Coordinated PTH and Calcitriol Actions",
+          "source": "Endo Pictures · E14/E19"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e37-pit-01-prolactinoma-kiss1-portal-system",
+      "source_group_id": "g-57cce7940bde6fd81cc4",
+      "collection": "E37",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "E37 Case 1 · Prolactinoma Hypogonadism (Kiss-1/GnRH) & Portal System Compression",
+      "tested_concept": "In a prolactin-secreting macroadenoma (PRL 300 ng/mL, low testosterone), hypogonadism arises from prolactin suppression of hypothalamic Kiss-1 and pulsatile GnRH, while tumor expansion compromises other pituitary axes via hypothalamohypophyseal portal destruction and direct cell compression",
+      "stem": "A 42-year-old man presents with decreased libido, erectile dysfunction, gynecomastia, galactorrhea, headaches, and visual changes. Labs show testosterone 150 ng/dL, total T4 8 μg/dL, and prolactin 300 ng/mL; MRI demonstrates a 2-cm pituitary macroadenoma. Which combination best explains both his current hypogonadism and how continued tumor growth could impair other anterior pituitary hormones?",
+      "options": [
+        "Prolactin directly destroys Leydig cells; tumor growth impairs other axes by blocking posterior pituitary oxytocin transport",
+        "Prolactin activates hypothalamic Kiss-1 to downregulate LH receptors; tumor growth impairs other axes by increasing dopamine delivery",
+        "Prolactin suppresses hypothalamic Kiss-1 and pulsatile GnRH; tumor growth disrupts the hypothalamohypophyseal portal system and compresses pituitary cells",
+        "Prolactin inhibits hepatic SHBG synthesis; tumor growth impairs other axes by stimulating somatostatin release"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Marked hyperprolactinemia (>200 ng/mL) from a prolactinoma suppresses hypothalamic Kiss-1 (kisspeptin) neurons, blunting pulsatile GnRH release and causing hypogonadotropic hypogonadism (low testosterone, amenorrhea). Step 2. As a macroadenoma enlarges, it can destroy the hypothalamohypophyseal portal vasculature (cutting off hypothalamic releasing factors) and directly compress surrounding anterior pituitary cells.",
+      "choice_rationales": [
+        "Incorrect. Prolactin causes central hypogonadotropic hypogonadism via hypothalamic GnRH suppression rather than direct Leydig cell destruction, and posterior pituitary oxytocin transport does not govern anterior pituitary trophic hormones.",
+        "Incorrect. Prolactin decreases—not activates—hypothalamic Kiss-1 signaling, and portal stalk disruption reduces (rather than increases) dopamine delivery.",
+        "Correct. Excess prolactin suppresses Kiss-1 and pulsatile GnRH to cause hypogonadism, while macroadenoma growth destroys the hypothalamohypophyseal portal system and directly compresses normal pituitary cells.",
+        "Incorrect. Hypogonadism in prolactinoma stems from central GnRH/LH suppression (low testosterone), not altered hepatic SHBG, and panhypopituitarism reflects portal/compressive injury rather than somatostatin excess."
+      ],
+      "condition_name": "Prolactinoma: Kiss-1/GnRH Suppression & Portal Compression",
+      "condition_overview": "Prolactin suppresses Kiss-1/pulsatile GnRH (hypogonadism); macroadenoma expansion disrupts the hypothalamohypophyseal portal system and compresses normal pituitary cells.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 3
+        },
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 17
+        }
+      ],
+      "final_topic": "pituitary",
+      "final_focus": true,
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-ca8e2aaf7ab65077efff.webp",
+            "caption": "Bitemporal Hemianopia (Pituitary Mass Effect)",
+            "source": "Lecture E5 (p. 4)"
+          }
+        ],
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-ca8e2aaf7ab65077efff.webp",
+          "caption": "Bitemporal Hemianopia (Pituitary Mass Effect)",
+          "source": "Lecture E5 (p. 4)"
+        },
+        {
+          "image": "assets/display/slide-406da2410e076b82ebf0.webp",
+          "caption": "Hypothalamic-Pituitary GnRH Regulation",
+          "source": "Lecture E9 (p. 2)"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e37-pit-02-acromegaly-ectopic-ghrh-workup",
+      "source_group_id": "g-426512f174e16a020fd4",
+      "collection": "E37",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "E37 Case 2 · Acromegaly Confirmation & Ectopic GHRH Carcinoid Precaution",
+      "tested_concept": "Acromegaly is confirmed with serum IGF-1 plus an oral glucose GH suppression test (never random GH alone), and clinicians should screen for tumor predisposition syndromes and rare peripheral GHRH-secreting carcinoid tumors before pituitary surgery",
+      "stem": "A 51-year-old man presents with progressive enlargement of his nose, ears, jaw, and hands (requiring ring removal with persistent finger numbness) and bitemporal hemianopsia. Before proceeding to transsphenoidal pituitary surgery, which diagnostic confirmation and preoperative clinical consideration are most appropriate?",
+      "options": [
+        "Confirm with a single random fasting GH level alone; no extra-pituitary history is needed if MRI shows enlargement",
+        "Confirm with a 1-mg overnight dexamethasone suppression test; screen for Graves orbitopathy before surgery",
+        "Confirm with serum IGF-1 and an insulin-induced hypoglycemia stimulation test; start cabergoline as definitive cure",
+        "Confirm with IGF-1 and oral glucose GH suppression; check hereditary syndromes and ectopic GHRH carcinoid"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Because GH is secreted in fluctuating pulses, acromegaly is screened with serum IGF-1 and confirmed by failure of GH to suppress after an oral glucose load (plus sellar MRI). Step 2. Before pituitary surgery, clinicians must remember both tumor predisposition syndromes (MEN1, Carney complex, VHL, NF, DICER1) and rare peripheral GHRH-secreting tumors (e.g., carcinoid syndrome), which also enlarge the pituitary via somatotroph hyperplasia.",
+      "choice_rationales": [
+        "Incorrect. Random GH levels fluctuate widely and cannot confirm or exclude acromegaly, and rare ectopic GHRH-secreting tumors can enlarge the pituitary on MRI.",
+        "Incorrect. Overnight dexamethasone suppression evaluates Cushing syndrome, not acromegaly, and bitemporal hemianopsia reflects chiasmal compression rather than Graves orbitopathy.",
+        "Incorrect. Insulin-induced hypoglycemia is a stimulation test for GH deficiency, whereas acromegaly requires an oral glucose suppression test.",
+        "Correct. Acromegaly is confirmed via serum IGF-1 and an oral glucose GH suppression test, and preoperative assessment should consider hereditary predisposition syndromes and rare peripheral GHRH-secreting carcinoid tumors."
+      ],
+      "condition_name": "Acromegaly Confirmation & Pre-Surgical Pitfalls (E37 Case 2)",
+      "condition_overview": "Confirm acromegaly with IGF-1 + oral glucose GH suppression; consider hereditary syndromes (MEN1/Carney) and rare ectopic GHRH carcinoid before surgery.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 4
+        },
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 5
+        }
+      ],
+      "final_topic": "pituitary",
+      "final_focus": true,
+      "choice_images": [
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-ca8e2aaf7ab65077efff.webp",
+            "caption": "Bitemporal Hemianopia (Pituitary Mass Effect)",
+            "source": "Lecture E5 (p. 4)"
+          }
+        ]
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-ca8e2aaf7ab65077efff.webp",
+          "caption": "Bitemporal Hemianopia (Pituitary Mass Effect)",
+          "source": "Lecture E5 (p. 4)"
+        },
+        {
+          "image": "assets/display/lec-c27ace0872fb7f10103f69.webp",
+          "caption": "GH Receptor JAK-STAT Signaling",
+          "source": "Lecture E8 (p. 10)"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e37-pit-03-gh-adult-metabolic-vs-newborn-hypoglycemia",
+      "source_group_id": "g-9c97b1009107fac9f3c0",
+      "collection": "E37",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "E37 Case 2 · Growth Hormone Metabolic Actions in Adults vs. Neonates",
+      "tested_concept": "In adults, GH primarily stimulates adipose lipolysis/FFA release and induces insulin resistance (causing diabetes in acromegaly), whereas in newborns GH is an essential counterregulatory hormone whose deficiency in hypopituitarism causes severe neonatal hypoglycemia",
+      "stem": "A neonate with congenital hypopituitarism develops severe fasting hypoglycemia shortly after birth requiring early GH replacement, while a 51-year-old man with a GH-secreting somatotroph adenoma develops new-onset diabetes mellitus. Which physiological action of growth hormone unifies both clinical presentations?",
+      "options": [
+        "Stimulates lipolysis, raises free fatty acids, and opposes peripheral insulin action",
+        "Directly closes pancreatic β-cell KATP channels to stimulate basal insulin secretion",
+        "Increases skeletal muscle GLUT4 translocation to accelerate peripheral glucose disposal",
+        "Suppresses hepatic gluconeogenesis and stimulates adipose triglyceride storage"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Beyond linear skeletal growth in children, GH is a major counterregulatory metabolic hormone that stimulates adipose lipolysis (increasing free fatty acids) and induces peripheral insulin resistance to defend blood glucose. Step 2. Consequently, neonatal GH deficiency impairs glucose counterregulation (causing severe hypoglycemia), whereas chronic adult GH excess in acromegaly causes insulin resistance and secondary diabetes.",
+      "choice_rationales": [
+        "Correct. GH is a counterregulatory hormone that promotes lipolysis/FFA release and insulin resistance—explaining neonatal hypoglycemia in hypopituitarism and diabetes mellitus in adult acromegaly.",
+        "Incorrect. Closing β-cell KATP channels triggers insulin release and lowers blood glucose; GH opposes insulin action rather than acting as an insulin secretagogue.",
+        "Incorrect. Increasing skeletal muscle GLUT4 translocation is an insulin action that lowers glucose, whereas GH antagonizes peripheral insulin-mediated glucose uptake.",
+        "Incorrect. GH stimulates lipolysis (mobilizing free fatty acids) and raises blood glucose rather than suppressing gluconeogenesis or promoting fat storage."
+      ],
+      "condition_name": "Growth Hormone Counterregulation: Neonatal Hypoglycemia vs. Adult Acromegaly",
+      "condition_overview": "GH promotes lipolysis/FFA release and insulin resistance; deficiency causes neonatal hypoglycemia in hypopituitarism, while excess causes diabetes in acromegaly.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 5
+        }
+      ],
+      "final_topic": "pituitary",
+      "final_focus": true,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-c27ace0872fb7f10103f69.webp",
+            "caption": "GH Receptor JAK-STAT Signaling",
+            "source": "Lecture E8 (p. 10)"
+          }
+        ],
+        null,
+        null,
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-c27ace0872fb7f10103f69.webp",
+          "caption": "GH Receptor JAK-STAT Signaling",
+          "source": "Lecture E8 (p. 10)"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e37-pit-04-hyperprolactinemia-check-tsh-trh",
+      "source_group_id": "g-495ae60e8ef97efdc635",
+      "collection": "E37",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "E37 Case 9 · Checking TSH in Hyperprolactinemia (TRH-Driven Lactotroph Stimulation)",
+      "tested_concept": "Primary hypothyroidism elevates hypothalamic TRH due to lost T3/T4 negative feedback; because TRH stimulates pituitary lactotrophs in addition to thyrotrophs, TSH must always be checked in patients with hyperprolactinemia and amenorrhea",
+      "stem": "A 36-year-old woman presents with 8 months of amenorrhea, galactorrhea, negative pregnancy test, and a serum prolactin of 68 ng/mL. Her physician orders a serum TSH level before diagnosing a primary prolactinoma. Why is checking thyroid status essential in this workup?",
+      "options": [
+        "Elevated circulating T4 directly stimulates pituitary lactotrophs to secrete prolactin",
+        "Primary hypothyroidism raises hypothalamic TRH, which stimulates pituitary prolactin secretion",
+        "TSH binds directly to mammary myoepithelial cells to cause spontaneous milk ejection",
+        "Primary hyperthyroidism destroys hypothalamic dopamine neurons in the arcuate nucleus"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. In primary hypothyroidism, low circulating T3 and T4 remove negative feedback on both the anterior pituitary (raising TSH) and the hypothalamus (raising TRH). Step 2. Because TRH also stimulates anterior pituitary lactotrophs, untreated primary hypothyroidism causes secondary hyperprolactinemia and galactorrhea that resolve with levothyroxine rather than pituitary therapy.",
+      "choice_rationales": [
+        "Incorrect. Elevated T4 suppresses hypothalamic TRH via negative feedback and does not directly drive prolactin secretion.",
+        "Correct. In primary hypothyroidism, lost T3/T4 feedback elevates hypothalamic TRH, which stimulates lactotrophs to secrete prolactin—making TSH essential in every hyperprolactinemia workup.",
+        "Incorrect. Milk ejection is mediated by posterior pituitary oxytocin acting on mammary myoepithelial cells, not by anterior pituitary TSH.",
+        "Incorrect. Hyperthyroidism does not destroy hypothalamic dopaminergic neurons; it is hypothyroidism (via elevated TRH) that elevates prolactin."
+      ],
+      "condition_name": "Primary Hypothyroidism as a Cause of Hyperprolactinemia",
+      "condition_overview": "Check TSH in hyperprolactinemia: primary hypothyroidism raises hypothalamic TRH, which stimulates pituitary lactotrophs to secrete prolactin.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 17
+        }
+      ],
+      "final_topic": "pituitary",
+      "final_focus": true,
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/lec-f820a93fa79dd70adbaa6e.webp",
+            "caption": "Prolactin Regulation by TRH and Dopamine",
+            "source": "Lecture E4 (p. 29)"
+          }
+        ],
+        null,
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-f820a93fa79dd70adbaa6e.webp",
+          "caption": "Prolactin Regulation by TRH and Dopamine",
+          "source": "Lecture E4 (p. 29)"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e37-pit-05-alcohol-oxytocin-milk-ejection",
+      "source_group_id": "g-8efc2294d5f45c87c738",
+      "collection": "E37",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "E37 Review · Oxytocin Milk Ejection & Hypothalamic Synthesis vs. Prolactin",
+      "tested_concept": "Oxytocin (synthesized in hypothalamic nuclei, transported down axons to the posterior pituitary) drives milk ejection (let-down), and ethanol inhibits posterior pituitary oxytocin release—distinct from anterior pituitary prolactin-driven milk synthesis",
+      "stem": "A postpartum woman struggles with breastfeeding and reports drinking up to a bottle of wine daily because a relative told her alcohol would help her milk flow. Instead, her milk let-down has worsened. Which hormone's release is impaired, and where is it synthesized?",
+      "options": [
+        "Prolactin · synthesized by anterior pituitary acidophils",
+        "Growth hormone · synthesized by anterior pituitary somatotrophs",
+        "Oxytocin · synthesized in hypothalamic neuronal cell bodies and transported down axons to the posterior pituitary",
+        "Dopamine · synthesized in the posterior pituitary and transported via portal vessels to the breast"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Milk synthesis is driven by anterior pituitary prolactin, whereas milk ejection (let-down) requires contraction of mammary myoepithelial cells stimulated by oxytocin—a posterior pituitary peptide whose release is inhibited by alcohol. Step 2. Both oxytocin and ADH are synthesized in hypothalamic nuclei (primarily paraventricular and supraoptic nuclei), packaged in secretory granules, and transported down axons to the posterior pituitary.",
+      "choice_rationales": [
+        "Incorrect. Prolactin stimulates milk synthesis (production) from anterior pituitary acidophils, whereas milk ejection (let-down) is controlled by oxytocin.",
+        "Incorrect. Growth hormone is an anterior pituitary metabolic and growth hormone, not the hormone responsible for milk ejection.",
+        "Correct. Oxytocin mediates milk ejection (let-down) and is inhibited by alcohol; it is synthesized in hypothalamic nuclei and transported axonally to the posterior pituitary for release.",
+        "Incorrect. Dopamine is synthesized in the hypothalamus to tonically inhibit anterior pituitary prolactin secretion via portal vessels, not to eject milk."
+      ],
+      "condition_name": "Oxytocin Synthesis & Milk Ejection vs. Prolactin",
+      "condition_overview": "Oxytocin (synthesized in hypothalamic nuclei, stored in posterior pituitary) drives milk ejection and is inhibited by alcohol; prolactin drives milk synthesis.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 17
+        },
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 24
+        }
+      ],
+      "final_topic": "pituitary",
+      "final_focus": true,
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/lec-03a89d1b69cb5bd19c9458.webp",
+            "caption": "Posterior Pituitary Hypothalamic Connections",
+            "source": "Lecture E4 (p. 28)"
+          }
+        ],
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-03a89d1b69cb5bd19c9458.webp",
+          "caption": "Posterior Pituitary Hypothalamic Connections",
+          "source": "Lecture E4 (p. 28)"
+        },
+        {
+          "image": "assets/display/lec-14f89d5d7a5e902bab4e.webp",
+          "caption": "Nursing Reflex: Prolactin and Oxytocin",
+          "source": "Lecture E8 (p. 28)"
+        }
+      ]
+    },
+    {
+      "question_id": "q-e37-thy-02-elevated-thyroglobulin-interpretation",
+      "source_group_id": "g-7ea2231605d9ff01e019",
+      "collection": "E37",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "E37 Review · Circulating Thyroglobulin Elevation in Thyroid Follicular Hyperactivity/Injury",
+      "tested_concept": "High circulating thyroglobulin reflects thyroid follicular hyperactivity or follicular cell destruction (as in Graves disease or thyroiditis) rather than central pituitary or hypothalamic tumors",
+      "stem": "A 41-year-old woman presents with palpitations, heat intolerance, diffuse neck fullness, and a suppressed serum TSH. A comprehensive thyroid blood panel also shows a markedly elevated circulating thyroglobulin concentration. Which condition is most consistent with this elevated thyroglobulin?",
+      "options": [
+        "Graves disease with stimulated thyroid follicular hormone synthesis and turnover",
+        "Exogenous levothyroxine overdosage (factitious thyrotoxicosis)",
+        "A nonfunctioning hypothalamic glioma compressing the pituitary stalk",
+        "Isolated central secondary hypothyroidism from a pituitary microadenoma"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Thyroglobulin is synthesized exclusively by thyroid follicular epithelial cells and enters the circulation when follicular activity is intensely stimulated (Graves disease) or when follicles are damaged (thyroiditis). Step 2. In contrast, exogenous levothyroxine suppresses endogenous TSH and follicular activity (yielding low/undetectable thyroglobulin), and central hypothalamic/pituitary insufficiency lowers thyroid stimulation.",
+      "choice_rationales": [
+        "Correct. Graves disease stimulates TSH receptors on thyroid follicular cells, driving intense hormone synthesis, glandular hyperplasia, and elevated circulating thyroglobulin.",
+        "Incorrect. Exogenous levothyroxine suppresses endogenous TSH and shuts down follicular thyroglobulin release, so circulating thyroglobulin is low rather than high.",
+        "Incorrect. A hypothalamic glioma impairing TRH delivery causes central hypothyroidism with reduced—not elevated—thyroid follicular stimulation and thyroglobulin.",
+        "Incorrect. Central secondary hypothyroidism lowers pituitary TSH stimulation of the thyroid gland rather than producing suppressed TSH with high thyroglobulin."
+      ],
+      "condition_name": "Circulating Thyroglobulin Elevation (E37 Review)",
+      "condition_overview": "Elevated circulating thyroglobulin reflects active endogenous thyroid follicular stimulation (Graves disease) or follicular destruction, contrasting with low thyroglobulin in exogenous T4 excess.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 25
+        }
+      ],
+      "final_topic": "thyroid",
+      "final_focus": true,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-78d8e857ee633a6a.webp",
+            "caption": "Thyroid Follicle & Colloid (Thyroglobulin)",
+            "source": "Lecture E10 (p. 5)"
+          }
+        ],
+        null,
+        null,
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-78d8e857ee633a6a.webp",
+          "caption": "Thyroid Follicle & Colloid (Thyroglobulin)",
+          "source": "Lecture E10 (p. 5)"
+        },
+        {
+          "image": "assets/display/slide-7e3c6a6f45ea1284be96.webp",
+          "caption": "Graves Disease — Microscopic & Gross Pathology",
+          "source": "Lecture E12 (p. 32)"
+        }
+      ]
     }
   ],
   "cases": [],
