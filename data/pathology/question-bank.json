@@ -2900,19 +2900,17 @@
     },
     {
       "question_id": "q-ex8-cah-enzyme-deficiencies",
-      "source_id": "s-ada9b00d10fb6fc33884",
       "source_group_id": "g-ada9b00d10fb6fc33884",
-      "variant_id": "v-6e3b03c5c6b8b85afd11",
       "collection": "EX.8",
       "source_origin": "lecture",
-      "category": "Diagrams/Graphs/Tables",
-      "visual_kind": "image",
+      "category": "Questions",
+      "visual_kind": "text",
       "format_type": "vignette",
       "reasoning_order": 3,
       "study_skill": "mechanism",
       "question_type": "Steroidogenesis Pathway Diagram",
       "tested_concept": "Congenital adrenal hyperplasia: 21-OH vs 11β-OH vs 17α-OH deficiency",
-      "stem": "Using the adrenal steroidogenesis pathway shown, a newborn 46,XX infant presents with clitoromegaly, labioscrotal fusion, HYPERTENSION, and hypokalemia. Elevated 11-deoxycorticosterone (a weak mineralocorticoid) and elevated 11-deoxycortisol confirm which enzyme deficiency?",
+      "stem": "A newborn 46,XX infant presents with clitoromegaly, labioscrotal fusion, hypertension, and hypokalemia. Elevated 11-deoxycorticosterone (a weak mineralocorticoid) and elevated 11-deoxycortisol confirm which enzyme deficiency?",
       "options": [
         "11β-hydroxylase deficiency (virilization plus DOC-driven hypertension and hypokalemia)",
         "21-hydroxylase deficiency (virilization plus salt-wasting hypotension and hyperkalemia)",
@@ -2927,16 +2925,7 @@
         "17α-hydroxylase deficiency causes hypertension and hypokalemia, but blocks sex-steroid synthesis—so females lack virilization/secondary sex traits and 46,XY infants are undervirilized.",
         "Cholesterol desmolase (StAR/CYP11A1) deficiency halts all three zones at the top of the pathway, causing life-threatening salt wasting without virilization or hypertension."
       ],
-      "visual_clues": [
-        "Left (Zona glomerulosa) shows 21-OH forming 11-deoxycorticosterone, followed by 11β-OH",
-        "Middle (Zona fasciculata) shows 21-OH forming 11-deoxycortisol, followed by 11β-OH to cortisol",
-        "Right (Zona reticularis) shows 17α-OH and 17,20-lyase shunting precursors into DHEA, androstenedione, and testosterone"
-      ],
-      "visual_target": "Adrenal cortical steroidogenesis enzyme steps",
       "joint_panels": [],
-      "image": "assets/display/ex8-cah-pathway-ca309bfc13fa9f3b.webp",
-      "zoom_image": "assets/zoom/ex8-cah-pathway-ca309bfc13fa9f3b.webp",
-      "original_image": "assets/originals/135dfc4071e2ce2e.png",
       "original_filename": "CAH pathway and enzyme deficiency table.png",
       "citations": [
         {
@@ -2952,7 +2941,6 @@
       "condition_name": "Congenital Adrenal Hyperplasia (CAH)",
       "condition_overview": "Quick board rule for CAH: 21-OH = hypotension + hyperkalemia + ↑17-OHP + virilization. 11β-OH = hypertension + hypokalemia + virilization (↑DOC). 17α-OH = hypertension + hypokalemia + NO virilization (undervirilized XY, primary amenorrhea XX).",
       "exam_block": "postquiz",
-      "slide_image": "assets/display/slide-972a785a98e872e030b1.webp",
       "choice_images": [
         [
           {
@@ -2984,7 +2972,14 @@
         ]
       ],
       "final_topic": "diabetes_adrenal",
-      "final_focus": true
+      "final_focus": true,
+      "about_images": [
+        {
+          "image": "assets/display/ex8-cah-pathway-ca309bfc13fa9f3b.webp",
+          "caption": "Adrenal Steroidogenesis Pathway (11β-Hydroxylase Block)",
+          "source": "EX.8 Adrenal Gland Disorders"
+        }
+      ]
     },
     {
       "question_id": "q-ex12-insulin-resistance-progression",

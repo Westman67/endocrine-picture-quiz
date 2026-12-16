@@ -1375,55 +1375,6 @@
       ]
     },
     {
-      "asset_id": "a-135dfc4071e2ce2e23749395e85adb56f93b4deff183cdb9628603e63e4f5830",
-      "source_id": "s-ada9b00d10fb6fc33884",
-      "source_group_id": "g-ada9b00d10fb6fc33884",
-      "lecture_id": "EX.8",
-      "relative_path": "EX.8 - Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders/CAH pathway and enzyme deficiency table.png",
-      "sha256": "135dfc4071e2ce2e23749395e85adb56f93b4deff183cdb9628603e63e4f5830",
-      "dimensions": [
-        774,
-        579
-      ],
-      "status": "USABLE",
-      "review_reason": "Individually inspected Scholar Rx Brick original and quiz-safe derivative.",
-      "tested_concept": "Congenital adrenal hyperplasia: 21-OH vs 11β-OH vs 17α-OH deficiency",
-      "original_asset": "assets/originals/135dfc4071e2ce2e.png",
-      "display_asset": "assets/display/ex8-cah-pathway-ca309bfc13fa9f3b.webp",
-      "source_origin": "lecture",
-      "source_collection": "EX.8 Scholar Rx Brick",
-      "source_citation": {
-        "document": "EX.8 Physiology, Pathology & Pharmacology of Adrenal Cortex and Medullary Disorders (Scholar Rx Brick)",
-        "page": 1
-      },
-      "source_document_sha256": "e646c2843623a99e8415df3bfeda099b73e2e3ecb9d1cd90b37498dd2c784789",
-      "current_document_sha256": "e646c2843623a99e8415df3bfeda099b73e2e3ecb9d1cd90b37498dd2c784789",
-      "document_hash_matches": true,
-      "document_available": true,
-      "ground_truth_basis": "Verified directly against Scholar Rx Brick EX Detailed Notes and visual inspection.",
-      "rights_status": "Underlying image rights retained by original owners; local study use only.",
-      "variants": [
-        {
-          "variant_id": "v-6e3b03c5c6b8b85afd11",
-          "asset": "assets/display/ex8-cah-pathway-ca309bfc13fa9f3b.webp",
-          "zoom_asset": "assets/zoom/ex8-cah-pathway-ca309bfc13fa9f3b.webp",
-          "transform": {
-            "type": "quiz_safe_derivative",
-            "coordinate_basis": "immutable teaching original",
-            "input_dimensions": [
-              774,
-              579
-            ],
-            "output_dimensions": [
-              774,
-              579
-            ],
-            "reason": "Cropped/masked quiz-safe derivative removing embedded teaching text."
-          }
-        }
-      ]
-    },
-    {
       "asset_id": "a-bba7ab18e26050d72ef2712de46be8afa511f04d36f06d36001e14447e0bc79e",
       "source_id": "s-cd704a8933964670d5ae",
       "source_group_id": "g-cd704a8933964670d5ae",
