@@ -10943,6 +10943,780 @@
       "final_topic": "diabetes_adrenal",
       "final_focus": true,
       "source_group_id": "g-5f71ee8fb6aef2817574"
+    },
+    {
+      "question_id": "q-e29-powers-short-vs-rapid-long-insulin",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Insulin Preparation Classification",
+      "tested_concept": "Regular insulin is the short-acting preparation (30 min onset, 2-3 hr peak, 5-10 hr duration) and the standard intravenous insulin for DKA, distinguishing it from rapid-acting (lispro/aspart/glulisine) and long-acting (glargine/detemir/degludec) subcutaneous analogs",
+      "stem": "A patient with diabetic ketoacidosis requires an intravenous insulin infusion. Which of the following four insulin preparations is classified as short-acting (onset ~30 min, peak 2–3 hr, duration 5–10 hr) and can be given intravenously?",
+      "options": [
+        "Insulin lispro",
+        "Regular insulin",
+        "Insulin glargine",
+        "Insulin detemir"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Regular insulin is the classic short-acting insulin (onset ~30 min, peak 2–3 hr, duration 5–10 hr) and is given IV for DKA or subcutaneously. Step 2. Rapid-acting analogs (lispro, aspart, glulisine) and long-acting basal analogs (glargine, detemir, degludec) are engineered for subcutaneous dosing.",
+      "choice_rationales": [
+        "Incorrect. Insulin lispro is a rapid-acting subcutaneous analog (onset 5–15 min, peak ~1 hr, duration 3–5 hr) engineered to dissociate quickly into monomers for mealtime coverage rather than a short-acting IV preparation.",
+        "Correct. Regular insulin is the short-acting human insulin preparation (onset ~30 min, peak 2–3 hr, duration 5–10 hr) and is the standard intravenous preparation used to treat diabetic ketoacidosis.",
+        "Incorrect. Insulin glargine is a long-acting, peakless basal analog (duration >24 hr) designed strictly for once-daily subcutaneous injection, where it forms a slow-release depot at physiologic tissue pH.",
+        "Incorrect. Insulin detemir is a long-acting, peakless basal analog (duration 12–24 hr) formulated for subcutaneous administration rather than a short-acting insulin given intravenously."
+      ],
+      "condition_name": "Short-Acting vs. Rapid- and Long-Acting Insulins",
+      "condition_overview": "Regular insulin is short-acting (30 min onset, 5–10 hr duration, IV/SC), whereas lispro/aspart/glulisine are rapid-acting SC mealtime analogs and glargine/detemir/degludec are peakless long-acting SC basal analogs.",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 11
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-7d9c18b0eee0ccd6e504",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-d55dcc2a144b.webp",
+            "caption": "Insulin Onset Peak Duration",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-0430053a78ce.webp",
+            "caption": "Diabetic ketoacidosis pathophysiology",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-fbe6af039ca6.webp",
+            "caption": "Insulin Regimens Basal Bolus and Pump",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-a25ae46b4eb2.webp",
+            "caption": "Insulin Onset Peak Duration Dosing Table",
+            "source": "Lecture E29"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e29-powers-rapid-acting-monomer-dissociation",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Insulin Preparation Classification",
+      "tested_concept": "Insulin lispro, aspart, and glulisine are rapid-acting analogs (5-15 min onset, 1 hr peak, 3-5 hr duration) engineered to dissociate rapidly into monomers after subcutaneous injection for mealtime coverage",
+      "stem": "A patient with type 1 diabetes needs a mealtime subcutaneous insulin injected right before eating to blunt postprandial glucose spikes. Which of the following four preparations is a rapid-acting analog (onset 5–15 min, peak ~1 hr, duration 3–5 hr) engineered for fast monomer dissociation?",
+      "options": [
+        "Insulin degludec",
+        "NPH insulin",
+        "Insulin glulisine",
+        "Regular insulin"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Insulin glulisine, along with insulin lispro and insulin aspart, is a rapid-acting analog engineered to dissociate rapidly into monomers after subcutaneous injection (onset 5–15 min, peak 1 hr, duration 3–5 hr). Step 2. Regular insulin is slower (short-acting), NPH is intermediate-acting, and degludec is long-acting basal.",
+      "choice_rationales": [
+        "Incorrect. Insulin degludec is a long-acting, peakless basal analog lasting >24 hours (onset 1–1.5 hr) designed for steady background coverage rather than rapid mealtime carbohydrate blunting.",
+        "Incorrect. NPH (Neutral Protamine Hagedorn) is an intermediate-acting insulin (onset ~2 hr, peak 4–8 hr, duration 12–16 hr) whose slow protease-mediated release cannot match acute postprandial glucose peaks.",
+        "Correct. Insulin glulisine (like lispro and aspart) is a rapid-acting analog engineered to dissociate quickly into monomers after subcutaneous injection, giving 5–15 min onset, 1 hr peak, and 3–5 hr duration.",
+        "Incorrect. Regular insulin is classified as short-acting (onset ~30 min, peak 2–3 hr, duration 5–10 hr) because its hexamers dissociate more slowly than rapid-acting monomeric analogs."
+      ],
+      "condition_name": "Rapid-Acting Insulin Analogs (Lispro, Aspart, Glulisine)",
+      "condition_overview": "Lispro, aspart, and glulisine dissociate rapidly into monomers after SC injection for 5–15 min onset, 1 hr peak, and 3–5 hr mealtime or insulin-pump coverage.",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 11
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-c71891770a5b3e2b9f76",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-d55dcc2a144b.webp",
+            "caption": "Insulin Onset Peak Duration",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-fbe6af039ca6.webp",
+            "caption": "Insulin Regimens Basal Bolus and Pump",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-a25ae46b4eb2.webp",
+            "caption": "Insulin Onset Peak Duration Dosing Table",
+            "source": "Lecture E29"
+          }
+        ],
+        null
+      ]
+    },
+    {
+      "question_id": "q-e29-powers-long-acting-peakless-basal",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "management",
+      "question_type": "Insulin Preparation Classification",
+      "tested_concept": "Insulin glargine and insulin degludec are long-acting basal analogs providing a peakless plateau lasting >24 hours (with detemir lasting 12-24 hr), minimizing nocturnal peak-related hypoglycemia",
+      "stem": "A patient with type 1 diabetes experiences recurrent nocturnal hypoglycemia from an intermediate-acting evening insulin peak and needs a once-daily, peakless basal insulin lasting over 24 hours. Which of the following four preparations fits this profile?",
+      "options": [
+        "Insulin aspart",
+        "NPL insulin",
+        "Regular insulin",
+        "Insulin degludec"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Insulin degludec and insulin glargine are long-acting basal analogs with a flat, peakless plateau lasting >24 hours (insulin detemir is also long-acting at 12–24 hr). Step 2. Removing the pronounced 4–8 hr peak of intermediate-acting NPH/NPL/NPA lowers nocturnal hypoglycemia risk.",
+      "choice_rationales": [
+        "Incorrect. Insulin aspart is a rapid-acting mealtime analog (onset 5–15 min, peak 1 hr, duration 3–5 hr) that clears far too quickly to provide 24-hour basal coverage.",
+        "Incorrect. NPL (Neutral Protamine Lispro) is an intermediate-acting protamine suspension (peak 4–8 hr, duration 12–16 hr) that still produces a distinct mid-action peak rather than a peakless >24-hour plateau.",
+        "Incorrect. Regular insulin is a short-acting preparation (peak 2–3 hr, duration 5–10 hr) that produces a distinct peak and cannot provide continuous 24-hour basal coverage.",
+        "Correct. Insulin degludec (alongside insulin glargine) is a long-acting subcutaneous basal analog offering a flat, peakless plateau lasting >24 hours, minimizing nocturnal peak-induced hypoglycemia."
+      ],
+      "condition_name": "Long-Acting Peakless Basal Insulins (Glargine, Detemir, Degludec)",
+      "condition_overview": "Glargine (>24 hr), degludec (>24 hr), and detemir (12–24 hr) deliver flat, peakless basal insulin coverage after SC injection.",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 11
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-e4ce9923d1543430602a",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-d55dcc2a144b.webp",
+            "caption": "Insulin Onset Peak Duration",
+            "source": "Lecture E29"
+          }
+        ],
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/exp-fbe6af039ca6.webp",
+            "caption": "Insulin Regimens Basal Bolus and Pump",
+            "source": "Lecture E29"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e29-powers-intermediate-nph-protamine",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Insulin Preparation Classification",
+      "tested_concept": "NPH (Neutral Protamine Hagedorn) is an intermediate-acting complex of protamine, zinc, and regular insulin (onset 2 hr, peak 4-8 hr, duration 12-16 hr) whose slow release depends on tissue proteases digesting protamine",
+      "stem": "Which of the following four insulin preparations is classified as intermediate-acting (onset ~2 hr, peak 4–8 hr, duration 12–16 hr) because subcutaneous tissue proteases gradually digest its zinc-protamine complex?",
+      "options": [
+        "NPH insulin",
+        "Insulin lispro",
+        "Insulin glargine",
+        "Insulin glulisine"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. NPH (Neutral Protamine Hagedorn) complexes regular insulin with zinc and the basic trout sperm protein protamine at neutral pH. Step 2. After subcutaneous injection, tissue proteases slowly digest protamine, yielding an intermediate onset (~2 hr), peak (4–8 hr), and duration (12–16 hr).",
+      "choice_rationales": [
+        "Correct. NPH (Neutral Protamine Hagedorn) complexes regular insulin with zinc and protamine at neutral pH, so tissue proteases slowly digest protamine for intermediate-acting release (peak 4–8 hr, duration 12–16 hr).",
+        "Incorrect. Insulin lispro is a rapid-acting monomeric analog (peak ~1 hr, duration 3–5 hr) that does not rely on a protamine complex for delayed absorption unless specifically formulated as NPL.",
+        "Incorrect. Insulin glargine is a long-acting, peakless basal analog (duration >24 hr) whose prolonged release is engineered via amino acid substitutions rather than protamine complexation.",
+        "Incorrect. Insulin glulisine is a rapid-acting subcutaneous analog (onset 5–15 min, duration 3–5 hr) engineered for fast monomeric absorption rather than intermediate-acting protamine digestion."
+      ],
+      "condition_name": "Intermediate-Acting Protamine Insulins (NPH, NPL, NPA)",
+      "condition_overview": "NPH, NPL, and NPA complex insulin with zinc and protamine so subcutaneous proteases produce intermediate release (onset 2 hr, peak 4–8 hr, duration 12–16 hr).",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 11
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-4f1c3f3e79929866bea3",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-d55dcc2a144b.webp",
+            "caption": "Insulin Onset Peak Duration",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-fbe6af039ca6.webp",
+            "caption": "Insulin Regimens Basal Bolus and Pump",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-a25ae46b4eb2.webp",
+            "caption": "Insulin Onset Peak Duration Dosing Table",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-746384c9d4f97706.webp",
+            "caption": "Basal-bolus analog insulin therapy",
+            "source": "Lecture E35 (p. 9)"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e29-powers-acarbose-pure-glucose-rescue",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "Alpha-Glucosidase Inhibitor Mechanism & Hypoglycemia Rescue",
+      "tested_concept": "Acarbose and miglitol inhibit intestinal brush-border alpha-glucosidase enzymes that cleave disaccharides/oligosaccharides into monosaccharides, so hypoglycemia on combination therapy must be treated with pure glucose (dextrose) rather than sucrose",
+      "stem": "A 63-year-old man with type 2 diabetes taking glipizide and acarbose develops sweating, tremor, and a fingerstick glucose of 48 mg/dL. Why must his oral hypoglycemia rescue use glucose tablets (dextrose) rather than table sugar (sucrose)?",
+      "options": [
+        "Acarbose blocks intestinal SGLT1 glucose transporters directly",
+        "Acarbose inhibits brush-border α-glucosidase cleavage of sucrose",
+        "Acarbose accelerates hepatic gluconeogenesis from sucrose only",
+        "Acarbose destroys pancreatic β-cell response to disaccharides"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Acarbose and miglitol competitively inhibit intestinal brush-border α-glucosidases (such as sucrase and maltase), blocking digestion of disaccharides and complex carbohydrates into absorbable monosaccharides. Step 2. Because sucrose cannot be cleaved into glucose and fructose, oral rescue requires free glucose (dextrose), which is absorbed directly.",
+      "choice_rationales": [
+        "Incorrect. Acarbose does not block intestinal SGLT1 monosaccharide uptake, which is precisely why free oral glucose (dextrose) is still absorbed rapidly to reverse hypoglycemia.",
+        "Correct. Acarbose inhibits intestinal brush-border α-glucosidase enzymes (including sucrase), preventing sucrose breakdown into absorbable monosaccharides so oral rescue requires pure glucose (dextrose).",
+        "Incorrect. Acarbose acts locally in the intestinal lumen with minimal systemic absorption and does not alter hepatic gluconeogenesis from sucrose.",
+        "Incorrect. Acarbose has no destructive effect on pancreatic β-cells; its lumen-restricted inhibition of brush-border α-glucosidase delays carbohydrate digestion and blunts postprandial glucose spikes."
+      ],
+      "condition_name": "Alpha-Glucosidase Inhibitors (Acarbose, Miglitol)",
+      "condition_overview": "Acarbose and miglitol block brush-border α-glucosidases to blunt postprandial hyperglycemia; side effects are GI flatulence/bloating, and hypoglycemia requires pure glucose (not sucrose).",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 38
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-09e8ac017f700f026ed0",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-988706d64c9d.webp",
+            "caption": "Alpha-Glucosidase Inhibitors",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-922c4f33f339.webp",
+            "caption": "Acarbose and Miglitol Structures",
+            "source": "Lecture E29"
+          }
+        ],
+        null,
+        null
+      ]
+    },
+    {
+      "question_id": "q-e29-powers-colesevelam-bromocriptine-adjuncts",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Non-Insulin Diabetes Adjunct Drug Recognition",
+      "tested_concept": "Colesevelam is a bile acid sequestrant, bromocriptine is a central D2 dopamine agonist, pramlintide is an injectable amylin analog, and pioglitazone is a PPAR-gamma agonist (TZD) in Dr. Powers' E29 diabetes pharmacology lineup",
+      "stem": "Which of the following four glucose-lowering drugs from Dr. Powers' diabetes pharmacology lecture is a non-absorbed bile acid sequestrant that lowers both LDL cholesterol and HbA1c modestly without causing hypoglycemia?",
+      "options": [
+        "Pramlintide",
+        "Bromocriptine",
+        "Colesevelam",
+        "Pioglitazone"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Colesevelam is an oral bile acid sequestrant approved as an adjunct for type 2 diabetes that binds intestinal bile acids, lowers LDL, and modestly reduces HbA1c with minimal systemic absorption. Step 2. Bromocriptine is a central D₂ agonist, pramlintide is a subcutaneous amylin analog, and pioglitazone is a PPAR-γ agonist (TZD).",
+      "choice_rationales": [
+        "Incorrect. Pramlintide is a subcutaneous synthetic amylin analog that slows gastric emptying, suppresses postprandial glucagon, and carries a boxed warning for severe insulin-induced hypoglycemia.",
+        "Incorrect. Quick-release bromocriptine (Cycloset) is a central D₂ dopamine receptor agonist that resets hypothalamic circadian tone to modestly improve glycemic control rather than binding intestinal bile acids.",
+        "Correct. Colesevelam is a non-absorbed oral bile acid sequestrant that binds bile acids in the gut to lower LDL cholesterol and modestly reduce HbA1c without causing hypoglycemia.",
+        "Incorrect. Pioglitazone is a thiazolidinedione (PPAR-γ nuclear receptor agonist) that improves peripheral insulin sensitivity but causes weight gain, fluid retention, and heart failure exacerbation."
+      ],
+      "condition_name": "Adjunctive T2DM Agents (Colesevelam, Bromocriptine, Pramlintide)",
+      "condition_overview": "Colesevelam (bile acid sequestrant), quick-release bromocriptine (central D₂ agonist), and pramlintide (SC amylin analog) are distinct non-insulin adjuncts in E29.",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 42
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-8e608a725ba41dfa08ca",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-f0a990c83e92.webp",
+            "caption": "Amylin effects",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-3ff036a1c527.webp",
+            "caption": "Bromocriptine",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-eb1b29e224d1.webp",
+            "caption": "Bromocriptine CYCLOSET MACE Endpoint",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-f071963b4d9c.webp",
+            "caption": "Thiazolidinediones",
+            "source": "Lecture E29"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e29-powers-meglitinide-vs-sulfonylurea",
+      "collection": "E29",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Insulin Secretagogue Classification",
+      "tested_concept": "Repaglinide and nateglinide are short-acting non-sulfonylurea meglitinides that close beta-cell K_ATP channels for mealtime insulin release with lower prolonged hypoglycemia risk than long-acting sulfonylureas (glyburide, glipizide, glimepiride)",
+      "stem": "A patient with type 2 diabetes and irregular meal schedules needs an oral β-cell K_ATP-channel blocker with rapid onset and short duration taken just before meals so a skipped meal carries lower risk of prolonged hypoglycemia. Which of these four secretagogues fits?",
+      "options": [
+        "Repaglinide",
+        "Glyburide",
+        "Glimepiride",
+        "Chlorpropamide"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Repaglinide and nateglinide are short-acting, non-sulfonylurea meglitinides (glinides) that bind SUR1 to close β-cell K_ATP channels and stimulate brief mealtime insulin secretion. Step 2. Glyburide, glimepiride, and chlorpropamide are long-acting sulfonylureas with higher risk of prolonged hypoglycemia.",
+      "choice_rationales": [
+        "Correct. Repaglinide (like nateglinide) is a short-acting non-sulfonylurea meglitinide that closes β-cell K_ATP channels for brief mealtime insulin release, lowering prolonged hypoglycemia risk if a meal is skipped.",
+        "Incorrect. Glyburide is a long-acting second-generation sulfonylurea with active renally cleared metabolites that carries a high risk of severe, prolonged hypoglycemia, especially in older or CKD patients.",
+        "Incorrect. Glimepiride is a long-acting once-daily second-generation sulfonylurea rather than a short-acting mealtime meglitinide, so it maintains insulin secretion even when meals are delayed.",
+        "Incorrect. Chlorpropamide is an obsolete first-generation sulfonylurea with a very long half-life that causes severe prolonged hypoglycemia, disulfiram-like reactions, and SIADH-like hyponatremia."
+      ],
+      "condition_name": "Meglitinides (Repaglinide, Nateglinide) vs. Sulfonylureas",
+      "condition_overview": "Repaglinide and nateglinide are short-acting mealtime K_ATP-channel blockers (non-sulfonylurea glinides), contrasting with long-acting sulfonylureas.",
+      "citations": [
+        {
+          "document": "E29 Medical Treatment of Diabetes RLS.pdf",
+          "page": 35
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "source_group_id": "g-9178468190627e6d91d8",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-cbe1a2b6d275.webp",
+            "caption": "KATP Channel Modulators Sulfonylureas",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-739f37280028.webp",
+            "caption": "Sulfonylurea Duration and Metabolism Table",
+            "source": "Lecture E29"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-13c29e7d85d1.webp",
+            "caption": "Sulfonylurea beta cell mechanism",
+            "source": "3rd party (Boards & Beyond)"
+          }
+        ],
+        null
+      ]
+    },
+    {
+      "question_id": "q-e6-powers-pituitary-random-drug-match",
+      "collection": "E6",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Pituitary Drug Recognition & Mechanism",
+      "tested_concept": "Pegvisomant is a pegylated recombinant GH receptor antagonist that blocks GH receptor dimerization/signaling to lower hepatic IGF-1 while serum GH stays elevated or rises, contrasting with octreotide, cabergoline, and mecasermin",
+      "stem": "A patient with acromegaly refractory to transsphenoidal surgery and somatostatin analogs is started on a drug that lowers serum IGF-1 into the normal range while serum GH concentrations remain elevated. Which of the following four pituitary drugs produces this pattern?",
+      "options": [
+        "Octreotide",
+        "Cabergoline",
+        "Pegvisomant",
+        "Mecasermin"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Pegvisomant is a pegylated recombinant GH analog that acts as a direct GH receptor antagonist, blocking receptor dimerization and hepatic IGF-1 synthesis. Step 2. Because it blocks peripheral GH action rather than pituitary secretion (and removes IGF-1 negative feedback), serum GH remains high or rises while IGF-1 normalizes.",
+      "choice_rationales": [
+        "Incorrect. Octreotide is a somatostatin analog (SSTR2/5 agonist) that directly suppresses pituitary somatotroph GH secretion, lowering both serum GH and hepatic IGF-1 levels together.",
+        "Incorrect. Cabergoline is a long-acting D₂ dopamine receptor agonist used primarily for prolactinomas (and mild adjunct acromegaly) that lowers pituitary hormone secretion rather than antagonizing peripheral GH receptors.",
+        "Correct. Pegvisomant is a pegylated GH receptor antagonist that prevents functional receptor dimerization and blocks hepatic IGF-1 production, so IGF-1 falls while serum GH stays high or rises from loss of feedback.",
+        "Incorrect. Mecasermin is recombinant human IGF-1 used to treat primary GH insensitivity (Laron syndrome) in children; it raises circulating IGF-1 rather than lowering it in acromegaly."
+      ],
+      "condition_name": "Pegvisomant (GH Receptor Antagonist)",
+      "condition_overview": "Pegvisomant blocks GH receptor dimerization to normalize IGF-1 in refractory acromegaly; monitor IGF-1 (not GH) and liver transaminases.",
+      "citations": [
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 11
+        }
+      ],
+      "final_topic": "pituitary",
+      "final_focus": false,
+      "source_group_id": "g-5dc4191cd952803eadde",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-93dd3454d859.webp",
+            "caption": "Somatostatin Peptides and Octreotide",
+            "source": "Lecture E6"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-90bd958fca0e3ce312e1.webp",
+            "caption": "Cabergoline for Prolactinomas",
+            "source": "Lecture E6 (p. 28)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-2f45d34f2883e689e70c.webp",
+            "caption": "GH, Mecasermin & Pegvisomant Pharmacology",
+            "source": "Lecture E6 (p. 11)"
+          }
+        ],
+        null
+      ]
+    },
+    {
+      "question_id": "q-e6-powers-gnrh-antagonist-vs-agonist",
+      "collection": "E6",
+      "exam_block": "quiz1",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "GnRH Agonist vs. Antagonist Recognition",
+      "tested_concept": "Degarelix (and ganirelix/cetrorelix/elagolix) is a direct GnRH receptor antagonist that immediately suppresses LH, FSH, and testosterone without the initial gonadotropin flare caused by continuous GnRH agonists (leuprolide, goserelin, nafarelin)",
+      "stem": "A man with advanced prostate cancer and impending spinal cord compression needs immediate medical castration without any initial surge in LH or testosterone. Which of the following four GnRH-axis drugs is a pure GnRH receptor antagonist that avoids an initial flare?",
+      "options": [
+        "Leuprolide",
+        "Goserelin",
+        "Nafarelin",
+        "Degarelix"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Degarelix is a competitive GnRH receptor antagonist that immediately blocks pituitary gonadotroph receptors, dropping LH, FSH, and testosterone without an initial flare. Step 2. Continuous GnRH agonists (leuprolide, goserelin, nafarelin) first stimulate receptors (causing a 1–2 week testosterone flare) before desensitizing and downregulating them.",
+      "choice_rationales": [
+        "Incorrect. Leuprolide is a GnRH receptor agonist that initially stimulates LH and testosterone secretion (tumor flare) for 1–2 weeks before continuous exposure downregulates pituitary GnRH receptors.",
+        "Incorrect. Goserelin is a depot GnRH receptor agonist that likewise produces an initial gonadotropin and testosterone surge before achieving medical castration via receptor desensitization.",
+        "Incorrect. Nafarelin is an intranasal GnRH receptor agonist (used in central precocious puberty and endometriosis) that causes an initial stimulatory flare rather than immediate competitive antagonism.",
+        "Correct. Degarelix is a competitive GnRH receptor antagonist that immediately suppresses pituitary LH, FSH, and testicular testosterone without triggering an initial androgen flare."
+      ],
+      "condition_name": "GnRH Antagonists (Degarelix) vs. GnRH Agonists",
+      "condition_overview": "Degarelix competitively blocks pituitary GnRH receptors for immediate LH/testosterone suppression without flare, unlike leuprolide, goserelin, or nafarelin.",
+      "citations": [
+        {
+          "document": "E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+          "page": 23
+        }
+      ],
+      "final_topic": "pituitary",
+      "final_focus": false,
+      "source_group_id": "g-73ae3ec15330067d951c",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-51d290bc1e87aff33406.webp",
+            "caption": "GnRH Superagonists vs. GnRH Antagonists",
+            "source": "Lecture E6 (p. 22)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-a794ffbae90c.webp",
+            "caption": "GnRH Antagonists",
+            "source": "Lecture E6"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-47cc497c0b08.webp",
+            "caption": "GnRH Peptide Structure",
+            "source": "Lecture E6"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-ef1b13049b00.webp",
+            "caption": "Degarelix vs Leuprolide",
+            "source": "Lecture E6"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e15-powers-thyroid-random-drug-match",
+      "collection": "E15",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Antithyroid Drug Mechanism Comparison",
+      "tested_concept": "Propylthiouracil (PTU) uniquely inhibits both thyroid peroxidase (TPO) inside the thyroid and peripheral 5'-deiodinase conversion of T4 to active T3, making it favored in thyroid storm and the first trimester of pregnancy",
+      "stem": "A patient presents in thyroid storm with fever, tachycardia, and delirium. Which of the following four thyroid drugs blocks both intrathyroidal thyroid peroxidase (organification/coupling) and peripheral 5'-deiodinase conversion of T₄ to active T₃?",
+      "options": [
+        "Propylthiouracil",
+        "Methimazole",
+        "Potassium iodide",
+        "Levothyroxine"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Propylthiouracil (PTU) inhibits thyroid peroxidase to block new hormone synthesis and also inhibits peripheral 5'-deiodinase to reduce conversion of T₄ to potent T₃. Step 2. Methimazole inhibits TPO without blocking peripheral 5'-deiodinase, while iodide blocks hormone release and organification acutely.",
+      "choice_rationales": [
+        "Correct. Propylthiouracil (PTU) inhibits thyroid peroxidase (blocking iodide organification and iodotyrosine coupling) and also inhibits peripheral 5'-deiodinase conversion of T₄ to active T₃.",
+        "Incorrect. Methimazole is the preferred routine antithyroid thioamide due to longer half-life and lower hepatotoxicity, but it inhibits thyroid peroxidase without blocking peripheral 5'-deiodinase.",
+        "Incorrect. High-dose potassium iodide (Lugol solution/SSKI) rapidly blocks thyroid hormone release and transiently inhibits organification (Wolff-Chaikoff effect) rather than acting as a thioamide TPO/deiodinase blocker.",
+        "Incorrect. Levothyroxine is synthetic T₄ used for hormone replacement in hypothyroidism; administering it in thyroid storm would worsen thyrotoxicosis rather than inhibit hormone synthesis."
+      ],
+      "condition_name": "Propylthiouracil (PTU) vs. Methimazole",
+      "condition_overview": "PTU inhibits both TPO and peripheral 5'-deiodinase (favored in thyroid storm and 1st-trimester pregnancy), whereas methimazole inhibits TPO alone.",
+      "citations": [
+        {
+          "document": "E15 Treatment of Thyroid Disorders RLS.pdf",
+          "page": 17
+        }
+      ],
+      "final_topic": "thyroid",
+      "final_focus": false,
+      "source_group_id": "g-f65e27e2547943c462a3",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-3d557a01d5f39ada6316.webp",
+            "caption": "Methimazole vs. Propylthiouracil (PTU)",
+            "source": "Lecture E15 (p. 17)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-470fac3795ed.webp",
+            "caption": "Antithyroid Drugs",
+            "source": "Lecture E15"
+          }
+        ],
+        null,
+        [
+          {
+            "image": "assets/display/exp-37e42dd2719a.webp",
+            "caption": "Factors Influencing Oral Levothyroxine Therapy Table",
+            "source": "Lecture E15"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e19-powers-bone-random-drug-sclerostin",
+      "collection": "E19",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Osteoporosis Drug Mechanism Recognition",
+      "tested_concept": "Romosozumab is a monoclonal antibody against osteocyte-derived sclerostin (a Wnt pathway inhibitor), producing dual anabolic bone formation and antiresorptive action, distinguishing it from denosumab, teriparatide, and zoledronate",
+      "stem": "A postmenopausal woman with very high fracture risk receives a monthly monoclonal antibody that neutralizes an osteocyte-secreted Wnt-signaling inhibitor, simultaneously stimulating bone formation and reducing bone resorption. Which of these four bone drugs is this?",
+      "options": [
+        "Denosumab",
+        "Romosozumab",
+        "Teriparatide",
+        "Zoledronate"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Romosozumab is a humanized monoclonal antibody that binds and inhibits osteocyte-secreted sclerostin, a natural brake on osteoblast Wnt signaling. Step 2. Neutralizing sclerostin produces a unique dual effect: increased osteoblastic bone formation plus decreased osteoclastic bone resorption.",
+      "choice_rationales": [
+        "Incorrect. Denosumab is a monoclonal antibody against RANKL (mimicking osteoprotegerin) that purely inhibits osteoclast differentiation and bone resorption without neutralizing osteocyte sclerostin.",
+        "Correct. Romosozumab is a monoclonal antibody against osteocyte-derived sclerostin that disinhibits osteoblast Wnt signaling, uniquely combining bone-forming (anabolic) and antiresorptive actions.",
+        "Incorrect. Teriparatide is recombinant human PTH(1–34) given by intermittent daily subcutaneous injection to stimulate osteoblast bone formation rather than a monoclonal antibody targeting sclerostin.",
+        "Incorrect. Zoledronate is an intravenous nitrogen-containing bisphosphonate that inhibits osteoclast farnesyl pyrophosphate synthase to induce osteoclast apoptosis rather than stimulating Wnt bone formation."
+      ],
+      "condition_name": "Romosozumab (Anti-Sclerostin Monoclonal Antibody)",
+      "condition_overview": "Romosozumab neutralizes osteocyte sclerostin to boost Wnt-driven bone formation and curb resorption; carries a cardiovascular boxed warning (MI/stroke).",
+      "citations": [
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 19
+        }
+      ],
+      "final_topic": "calcium_bone",
+      "final_focus": false,
+      "source_group_id": "g-995dde8cebb659b6164d",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-b64a2208effb969e5639.webp",
+            "caption": "RANKL/OPG Axis & Denosumab Integration",
+            "source": "Lecture E19 (p. 12)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/exp-08d630069728.webp",
+            "caption": "Romosozumab",
+            "source": "Lecture E19"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-cf4528874f7ab5cc0671.webp",
+            "caption": "Intermittent vs. Continuous PTH Effects on Bone",
+            "source": "Lecture E14 (p. 40)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-0783e9687094deb633b8.webp",
+            "caption": "Nitrogen-Containing Bisphosphonates — FPPS Inhibition",
+            "source": "Lecture E19 (p. 13)"
+          }
+        ]
+      ]
+    },
+    {
+      "question_id": "q-e19-powers-calcimimetic-casr",
+      "collection": "E19",
+      "exam_block": "quiz2",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 2,
+      "study_skill": "mechanism",
+      "question_type": "Calcium & Parathyroid Pharmacology Recognition",
+      "tested_concept": "Cinacalcet is an oral calcimimetic that acts as a positive allosteric modulator of the parathyroid calcium-sensing receptor (CaSR), increasing sensitivity to extracellular calcium and suppressing PTH secretion",
+      "stem": "A patient with secondary hyperparathyroidism on hemodialysis is prescribed an oral drug that increases the sensitivity of parathyroid chief-cell calcium-sensing receptors (CaSR) to extracellular Ca²⁺, suppressing PTH secretion. Which of these four drugs is this?",
+      "options": [
+        "Raloxifene",
+        "Alendronate",
+        "Calcitriol",
+        "Cinacalcet"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Cinacalcet is a calcimimetic that allosterically activates the parathyroid calcium-sensing receptor (CaSR), shifting its calcium-response curve to the left. Step 2. By mimicking higher extracellular Ca²⁺ at the chief cell, cinacalcet lowers PTH secretion and serum calcium in secondary hyperparathyroidism or parathyroid carcinoma.",
+      "choice_rationales": [
+        "Incorrect. Raloxifene is a selective estrogen receptor modulator (SERM) that acts as an estrogen agonist in bone to reduce osteoclastic resorption rather than activating the parathyroid CaSR.",
+        "Incorrect. Alendronate is an oral nitrogen-containing bisphosphonate that binds hydroxyapatite and inhibits osteoclast farnesyl pyrophosphate synthase rather than directly suppressing chief-cell PTH release.",
+        "Incorrect. Calcitriol is active 1,25-dihydroxyvitamin D that suppresses PTH gene transcription via nuclear vitamin D receptors and increases gut Ca²⁺ absorption rather than acting as an allosteric CaSR calcimimetic.",
+        "Correct. Cinacalcet is an oral calcimimetic that positively modulates the parathyroid CaSR, sensitizing chief cells to extracellular Ca²⁺ and directly suppressing PTH secretion."
+      ],
+      "condition_name": "Cinacalcet (Calcimimetic / CaSR Allosteric Activator)",
+      "condition_overview": "Cinacalcet allosterically activates the parathyroid CaSR to lower PTH and serum Ca²⁺ in secondary hyperparathyroidism of CKD and parathyroid carcinoma.",
+      "citations": [
+        {
+          "document": "E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+          "page": 16
+        }
+      ],
+      "final_topic": "calcium_bone",
+      "final_focus": false,
+      "source_group_id": "g-9887ee8d7b38c145f17d",
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/exp-1c268f72652e.webp",
+            "caption": "SERMs and Calcitonin",
+            "source": "Lecture E19"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-0783e9687094deb633b8.webp",
+            "caption": "Nitrogen-Containing Bisphosphonates — FPPS Inhibition",
+            "source": "Lecture E19 (p. 13)"
+          }
+        ],
+        [
+          {
+            "image": "assets/display/slide-1376e84c296acfd8c2dc.webp",
+            "caption": "Rickets — Pediatric Wrist Radiograph",
+            "source": "Lecture E16 (p. 13)"
+          }
+        ],
+        null
+      ]
     }
   ],
   "cases": [],
