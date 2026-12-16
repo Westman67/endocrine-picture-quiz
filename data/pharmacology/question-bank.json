@@ -12123,73 +12123,6 @@
           }
         ]
       ]
-    },
-    {
-      "question_id": "q-e21-drug-drill-retatrutide",
-      "source_group_id": "g-5a52a44a425cf411d3fb",
-      "collection": "E21",
-      "exam_block": "postquiz",
-      "source_origin": "lecture",
-      "category": "Questions",
-      "visual_kind": "text",
-      "format_type": "comparison",
-      "reasoning_order": 2,
-      "study_skill": "mechanism",
-      "question_type": "Obesity Drug Recognition",
-      "tested_concept": "Retatrutide is a Phase 3 triple agonist of GLP-1, GIP, and glucagon receptors achieving the highest reported pharmacologic weight loss (−24.2% at 48 weeks)",
-      "stem": "In clinical-trial comparisons of incretin-based anti-obesity agents, an investigational Phase 3 triple agonist targeting GLP-1, GIP, and glucagon receptors achieved the largest reported pharmacologic weight reduction (−24.2% at 48 weeks). Which agent is this?",
-      "options": [
-        "Semaglutide",
-        "Tirzepatide",
-        "Orforglipron",
-        "Retatrutide"
-      ],
-      "correct_index": 3,
-      "explanation": "Step 1. Approved incretin obesity agents target either GLP-1 alone (semaglutide, liraglutide, orforglipron) or dual GLP-1 and GIP receptors (tirzepatide). Step 2. Retatrutide adds glucagon receptor agonism to GLP-1 and GIP to form a triple agonist in Phase 3 trials (TRIUMPH program), yielding the largest reported pharmacologic weight loss to date.",
-      "choice_rationales": [
-        "Incorrect. Semaglutide is an FDA-approved selective GLP-1 receptor agonist (~13% placebo-subtracted weight loss) that does not activate GIP or glucagon receptors.",
-        "Incorrect. Tirzepatide is an FDA-approved dual GIP and GLP-1 receptor agonist (~18% placebo-subtracted weight loss), lacking the third glucagon-receptor agonist component.",
-        "Incorrect. Orforglipron is an FDA-approved oral small-molecule non-peptide agonist of the GLP-1 receptor alone (~9% placebo-subtracted weight loss) rather than a triple incretin/glucagon agonist.",
-        "Correct. Retatrutide is the Phase 3 triple agonist of GLP-1, GIP, and glucagon receptors (TRIUMPH program) that produced −24.2% mean weight loss at 48 weeks, the highest reported among pharmacologic agents."
-      ],
-      "condition_name": "Retatrutide (GLP-1/GIP/Glucagon Triple Agonist)",
-      "condition_overview": "Retatrutide activates GLP-1, GIP, and glucagon receptors in Phase 3 obesity trials (TRIUMPH), contrasting with single GLP-1 agonists and dual GIP/GLP-1 tirzepatide.",
-      "citations": [
-        {
-          "document": "E21 Obesity Medicine RLS.pdf",
-          "page": 49
-        },
-        {
-          "document": "E21 Obesity Medicine RLS.pdf",
-          "page": 50
-        }
-      ],
-      "final_topic": "energy_obesity",
-      "final_focus": true,
-      "choice_images": [
-        [
-          {
-            "image": "assets/display/lec-4ce4da3b599cdc65bf2b87.webp",
-            "caption": "GLP-1 Receptor Signaling Brain and Periphery",
-            "source": "Lecture E21"
-          }
-        ],
-        [
-          {
-            "image": "assets/display/exp-844ae300153b.webp",
-            "caption": "Tirzepatide Safety",
-            "source": "Lecture E21"
-          }
-        ],
-        [
-          {
-            "image": "assets/display/exp-6a95c584c557.webp",
-            "caption": "Incretins",
-            "source": "Lecture E21"
-          }
-        ],
-        null
-      ]
     }
   ],
   "cases": [],
@@ -12304,6 +12237,79 @@
           {
             "document": "E21 Obesity Medicine RLS.pdf",
             "page": 47
+          }
+        ],
+        "final_topic": "energy_obesity",
+        "final_focus": true,
+        "choice_images": [
+          [
+            {
+              "image": "assets/display/lec-4ce4da3b599cdc65bf2b87.webp",
+              "caption": "GLP-1 Receptor Signaling Brain and Periphery",
+              "source": "Lecture E21"
+            }
+          ],
+          [
+            {
+              "image": "assets/display/exp-844ae300153b.webp",
+              "caption": "Tirzepatide Safety",
+              "source": "Lecture E21"
+            }
+          ],
+          [
+            {
+              "image": "assets/display/exp-6a95c584c557.webp",
+              "caption": "Incretins",
+              "source": "Lecture E21"
+            }
+          ],
+          null
+        ]
+      }
+    },
+    {
+      "question_id": "q-e21-drug-drill-retatrutide",
+      "option_count": 4,
+      "tested_concept": "Retatrutide is a Phase 3 triple agonist of GLP-1, GIP, and glucagon receptors achieving the highest reported pharmacologic weight loss (−24.2% at 48 weeks)",
+      "reason": "Retired at user request (E21 retatrutide drug-recognition drill). Prior attempts are retained.",
+      "original_question": {
+        "question_id": "q-e21-drug-drill-retatrutide",
+        "source_group_id": "g-5a52a44a425cf411d3fb",
+        "collection": "E21",
+        "exam_block": "postquiz",
+        "source_origin": "lecture",
+        "category": "Questions",
+        "visual_kind": "text",
+        "format_type": "comparison",
+        "reasoning_order": 2,
+        "study_skill": "mechanism",
+        "question_type": "Obesity Drug Recognition",
+        "tested_concept": "Retatrutide is a Phase 3 triple agonist of GLP-1, GIP, and glucagon receptors achieving the highest reported pharmacologic weight loss (−24.2% at 48 weeks)",
+        "stem": "In clinical-trial comparisons of incretin-based anti-obesity agents, an investigational Phase 3 triple agonist targeting GLP-1, GIP, and glucagon receptors achieved the largest reported pharmacologic weight reduction (−24.2% at 48 weeks). Which agent is this?",
+        "options": [
+          "Semaglutide",
+          "Tirzepatide",
+          "Orforglipron",
+          "Retatrutide"
+        ],
+        "correct_index": 3,
+        "explanation": "Step 1. Approved incretin obesity agents target either GLP-1 alone (semaglutide, liraglutide, orforglipron) or dual GLP-1 and GIP receptors (tirzepatide). Step 2. Retatrutide adds glucagon receptor agonism to GLP-1 and GIP to form a triple agonist in Phase 3 trials (TRIUMPH program), yielding the largest reported pharmacologic weight loss to date.",
+        "choice_rationales": [
+          "Incorrect. Semaglutide is an FDA-approved selective GLP-1 receptor agonist (~13% placebo-subtracted weight loss) that does not activate GIP or glucagon receptors.",
+          "Incorrect. Tirzepatide is an FDA-approved dual GIP and GLP-1 receptor agonist (~18% placebo-subtracted weight loss), lacking the third glucagon-receptor agonist component.",
+          "Incorrect. Orforglipron is an FDA-approved oral small-molecule non-peptide agonist of the GLP-1 receptor alone (~9% placebo-subtracted weight loss) rather than a triple incretin/glucagon agonist.",
+          "Correct. Retatrutide is the Phase 3 triple agonist of GLP-1, GIP, and glucagon receptors (TRIUMPH program) that produced −24.2% mean weight loss at 48 weeks, the highest reported among pharmacologic agents."
+        ],
+        "condition_name": "Retatrutide (GLP-1/GIP/Glucagon Triple Agonist)",
+        "condition_overview": "Retatrutide activates GLP-1, GIP, and glucagon receptors in Phase 3 obesity trials (TRIUMPH), contrasting with single GLP-1 agonists and dual GIP/GLP-1 tirzepatide.",
+        "citations": [
+          {
+            "document": "E21 Obesity Medicine RLS.pdf",
+            "page": 49
+          },
+          {
+            "document": "E21 Obesity Medicine RLS.pdf",
+            "page": 50
           }
         ],
         "final_topic": "energy_obesity",
