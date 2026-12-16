@@ -28032,6 +28032,1005 @@
           "source": "Lecture E12 (p. 32)"
         }
       ]
+    },
+    {
+      "question_id": "q-hy-da-01-glut-transporters",
+      "source_group_id": "g-dff765f3eea6f9d635f3",
+      "collection": "High Yield",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "E37 Case 3 · Glucose Transporters",
+      "tested_concept": "GLUT1 (brain, RBCs, placenta/fetus) and GLUT2 (β-cells, liver, kidney) are insulin-independent, whereas GLUT4 (skeletal muscle, adipose) requires insulin-PI3K/Akt signaling for translocation",
+      "stem": "A 12-year-old boy with newly diagnosed type 1 diabetes mellitus presents with a fasting plasma glucose of 380 mg/dL, glucosuria, and undetectable C-peptide. Despite profound insulin deficiency, glucose continues to enter his cerebral cortex and red blood cells while skeletal muscle glucose uptake is markedly impaired. Which transporter pairing explains this tissue-specific difference?",
+      "options": [
+        "Insulin-independent GLUT1 in brain and erythrocytes vs. insulin-dependent GLUT4 in muscle",
+        "Insulin-independent GLUT4 in brain and erythrocytes vs. insulin-dependent GLUT2 in muscle",
+        "Insulin-dependent GLUT2 in brain and erythrocytes vs. insulin-independent GLUT1 in muscle",
+        "Insulin-dependent GLUT1 in brain and erythrocytes vs. insulin-independent GLUT4 in muscle"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Tissues that rely continuously on glucose (brain, erythrocytes, fetal tissues) express insulin-independent GLUT1 so uptake persists even when insulin is absent. Step 2. Skeletal muscle and adipose tissue rely on insulin receptor tyrosine kinase → IRS → PI3K/Akt signaling to translocate intracellular GLUT4 vesicles to the plasma membrane.",
+      "choice_rationales": [
+        "Correct. GLUT1 mediates constitutive insulin-independent glucose uptake in brain and red blood cells, whereas GLUT4 in skeletal muscle and adipose requires insulin-stimulated translocation.",
+        "Incorrect. GLUT4 is the insulin-dependent transporter of skeletal muscle and adipose tissue, while GLUT2 is insulin-independent and localized to pancreatic β-cells, hepatocytes, and renal tubular cells.",
+        "Incorrect. GLUT2 functions as a bidirectional, insulin-independent glucose sensor in β-cells, liver, and kidney rather than an insulin-dependent transporter in the brain or erythrocytes.",
+        "Incorrect. This reverses insulin dependence: GLUT1 does not require insulin signaling, whereas GLUT4 requires insulin-mediated PI3K/Akt activation to reach the sarcolemma."
+      ],
+      "condition_name": "GLUT1 vs. GLUT2 vs. GLUT4 Tissue Distribution",
+      "condition_overview": "GLUT1 (brain/RBC/fetus) and GLUT2 (β-cell/liver/kidney) are insulin-independent; GLUT4 (muscle/adipose) requires insulin signaling.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 6
+        },
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 2
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-0ca0742b23fad32925ddd8.webp",
+            "caption": "Beta Cell Glucose-Stimulated Insulin Secretion",
+            "source": "Lecture E28 (p. 8)"
+          }
+        ],
+        null,
+        null,
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-0ca0742b23fad32925ddd8.webp",
+          "caption": "Beta Cell Glucose-Stimulated Insulin Secretion",
+          "source": "Lecture E28 (p. 8)"
+        },
+        {
+          "image": "assets/display/lec-17ea62c69df1cce83834d0.webp",
+          "caption": "Receptor Tyrosine Kinase Signaling (PI3K/Akt)",
+          "source": "Lecture E3 (p. 10)"
+        }
+      ]
+    },
+    {
+      "question_id": "q-hy-da-02-sulfonylurea-t1dm-failure",
+      "source_group_id": "g-b00e5b701272784c606e",
+      "collection": "High Yield",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "E37 Case 3 · β-Cell Secretion vs. Sulfonylureas",
+      "tested_concept": "Sulfonylureas close β-cell KATP channels to trigger voltage-gated Ca²⁺ influx and insulin exocytosis, so they fail in T1DM where autoimmune destruction has eliminated functional β-cells",
+      "stem": "The parents of a 12-year-old boy with newly diagnosed type 1 diabetes mellitus (fasting glucose 340 mg/dL, low C-peptide, strong family history of autoimmunity) ask whether an oral sulfonylurea tablet can replace daily insulin injections. Which mechanistic explanation best accounts for why sulfonylureas are ineffective in this patient?",
+      "options": [
+        "Sulfonylureas block peripheral GLUT4 translocation in skeletal muscle and adipose tissue",
+        "Sulfonylureas close β-cell KATP channels to trigger Ca²⁺-mediated insulin release, which requires viable β-cells",
+        "Sulfonylureas inhibit hepatic gluconeogenesis only when serum glucagon is suppressed by endogenous C-peptide",
+        "Sulfonylureas activate β-cell KATP channels, hyperpolarizing the membrane and preventing insulin exocytosis"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Sulfonylureas bind and close pancreatic β-cell ATP-sensitive K⁺ (KATP) channels, causing membrane depolarization, opening of voltage-gated Ca²⁺ channels, and exocytosis of stored insulin granules. Step 2. Because autoimmune β-cell destruction in type 1 diabetes leaves virtually no functional β-cells (reflected by low C-peptide), closing KATP channels cannot restore insulin secretion.",
+      "choice_rationales": [
+        "Incorrect. Sulfonylureas act primarily on pancreatic β-cell KATP channels to stimulate endogenous insulin secretion rather than blocking peripheral GLUT4 translocation.",
+        "Correct. Sulfonylureas bypass glucose metabolism by directly closing β-cell KATP channels to trigger Ca²⁺ influx and insulin release, a mechanism that cannot work once autoimmune destruction eliminates β-cells.",
+        "Incorrect. Sulfonylureas do not require C-peptide to suppress hepatic gluconeogenesis; C-peptide is an equimolar cleavage byproduct of proinsulin used to gauge endogenous β-cell reserve.",
+        "Incorrect. Closing—not opening—KATP channels depolarizes the β-cell membrane; channel activation would hyperpolarize the β-cell and inhibit insulin secretion."
+      ],
+      "condition_name": "β-Cell KATP Signaling & Sulfonylurea Failure in T1DM",
+      "condition_overview": "Sulfonylureas close β-cell KATP channels to drive Ca²⁺-dependent insulin release; they require viable β-cells and therefore cannot treat T1DM.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 8
+        },
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 2
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/lec-1df54bbc390c6a891eb819.webp",
+            "caption": "KATP Channel Modulators — Sulfonylureas",
+            "source": "Lecture E29 (p. 31)"
+          }
+        ],
+        null,
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-1df54bbc390c6a891eb819.webp",
+          "caption": "KATP Channel Modulators — Sulfonylureas",
+          "source": "Lecture E29 (p. 31)"
+        },
+        {
+          "image": "assets/display/lec-0ca0742b23fad32925ddd8.webp",
+          "caption": "Beta Cell Glucose-Stimulated Insulin Secretion",
+          "source": "Lecture E28 (p. 8)"
+        }
+      ]
+    },
+    {
+      "question_id": "q-hy-da-03-dka-k-na-electrolytes",
+      "source_group_id": "g-a4ee38a826e65632f6e2",
+      "collection": "High Yield",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "E37 Case 3 · DKA Electrolytes & Potassium Safety",
+      "tested_concept": "In DKA, osmotic diuresis depletes total-body K⁺ even when initial serum K⁺ is normal/high, and insulin shifts K⁺ intracellularly; severe hypokalemia must be corrected before starting IV insulin",
+      "stem": "A 19-year-old woman with type 1 diabetes mellitus presents with DKA (glucose 520 mg/dL, arterial pH 7.14, anion gap 26 mEq/L, serum Na⁺ 129 mEq/L, serum K⁺ 3.0 mEq/L). Isotonic IV fluids are initiated immediately. What is the most critical next step before starting an IV regular insulin infusion?",
+      "options": [
+        "Administer IV sodium bicarbonate to normalize arterial pH before giving fluids or potassium",
+        "Give an immediate IV regular insulin bolus followed by subcutaneous basal-bolus insulin",
+        "Replete potassium first, because insulin drives K⁺ intracellularly and can precipitate fatal arrhythmia",
+        "Restrict free water and administer hypertonic saline to correct the hyponatremia immediately"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Osmotic diuresis in DKA causes profound total-body potassium depletion even when initial serum K⁺ appears normal or elevated; a presenting serum K⁺ of 3.0 mEq/L reflects severe deficit. Step 2. Starting IV insulin before correcting severe hypokalemia drives K⁺ rapidly into cells, risking life-threatening hypokalemia and cardiac arrhythmia.",
+      "choice_rationales": [
+        "Incorrect. Routine sodium bicarbonate is not the priority here and would shift additional K⁺ intracellularly as pH rises, worsening severe hypokalemia.",
+        "Incorrect. Giving IV insulin immediately when serum K⁺ is 3.0 mEq/L drives K⁺ into cells and risks fatal hypokalemic arrhythmia; furthermore, transition to subcutaneous insulin requires resolution of ketoacidosis.",
+        "Correct. Because insulin stimulates intracellular K⁺ uptake via Na⁺/K⁺-ATPase, severe hypokalemia must be corrected with potassium replacement before initiating IV regular insulin.",
+        "Incorrect. Serum Na⁺ is lowered in hyperglycemia primarily by osmotic water shift out of cells; correcting hyperglycemia with isotonic fluids restores measured Na⁺ without hypertonic saline."
+      ],
+      "condition_name": "DKA Sequence: Fluids → Potassium → IV Regular Insulin",
+      "condition_overview": "Correct severe hypokalemia before starting IV regular insulin in DKA; insulin drives K⁺ intracellularly and can trigger dangerous hypokalemia.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 8
+        },
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 1
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/lec-edb31cd0909da3e13a9c93.webp",
+            "caption": "Electrolytes and Ketosis in DKA",
+            "source": "Lecture E35 (p. 4)"
+          }
+        ],
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-edb31cd0909da3e13a9c93.webp",
+          "caption": "Electrolytes and Ketosis in DKA",
+          "source": "Lecture E35 (p. 4)"
+        }
+      ]
+    },
+    {
+      "question_id": "q-hy-da-04-pediatric-dka-transition",
+      "source_group_id": "g-9e837a3ef304e5140382",
+      "collection": "High Yield",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "table",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "High Yield Diabetes · Pediatric DKA & Transition",
+      "tested_concept": "In pediatric DKA, start IV insulin after at least 1 hour of fluids without an insulin bolus, and do not transition to subcutaneous insulin until ketoacidosis (not just hyperglycemia) has resolved",
+      "stem": "An 11-year-old boy with pediatric DKA receives isotonic IV fluids for 1 hour without an insulin bolus, followed by potassium repletion and a continuous IV regular insulin infusion. Six hours later his blood glucose falls to 190 mg/dL, but his serum bicarbonate is 12 mEq/L and anion gap remains 22 mEq/L. Which management step is most appropriate now?",
+      "options": [
+        "Stop the IV insulin infusion immediately and switch to subcutaneous glargine alone",
+        "Stop IV insulin and switch to oral metformin because blood glucose is below 200 mg/dL",
+        "Administer an IV regular insulin bolus and discontinue potassium supplementation",
+        "Continue IV regular insulin with dextrose-containing fluids until ketoacidosis resolves"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Resolution of hyperglycemia alone does not indicate resolution of DKA; persistent high-anion-gap metabolic acidosis reflects ongoing ketogenesis and insulin deficiency. Step 2. Continuing IV regular insulin while adding dextrose prevents hypoglycemia and allows lipolysis and ketogenesis to shut off completely before transitioning to subcutaneous basal-bolus insulin.",
+      "choice_rationales": [
+        "Incorrect. Stopping IV insulin while the anion gap is still 22 mEq/L allows unopposed lipolysis and ketogenesis to rebound; hyperglycemia resolves faster than ketoacidosis.",
+        "Incorrect. Oral metformin cannot treat insulin-deficient DKA and is inappropriate in acute ketoacidosis.",
+        "Incorrect. Pediatric DKA protocols avoid IV insulin boluses (which increase cerebral edema risk) and require ongoing potassium monitoring and replacement while insulin is infusing.",
+        "Correct. DKA resolution requires closure of the anion gap and clearance of ketoacidosis—not merely a glucose below 200 mg/dL—so IV insulin is continued alongside dextrose-containing fluids."
+      ],
+      "condition_name": "DKA Resolution vs. Hyperglycemia Resolution",
+      "condition_overview": "In pediatric DKA, give ≥ 1 hr fluids without an insulin bolus, and continue IV insulin (adding dextrose) until ketoacidosis—not just hyperglycemia—resolves.",
+      "citations": [
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 1
+        },
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 2
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/lec-edb31cd0909da3e13a9c93.webp",
+            "caption": "Electrolytes and Ketosis in DKA",
+            "source": "Lecture E35 (p. 4)"
+          }
+        ]
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-edb31cd0909da3e13a9c93.webp",
+          "caption": "Electrolytes and Ketosis in DKA",
+          "source": "Lecture E35 (p. 4)"
+        }
+      ],
+      "context_table": {
+        "placement": "primary",
+        "title": "DKA vs. HHS Acute Management Comparison",
+        "columns": [
+          "Feature",
+          "DKA",
+          "HHS"
+        ],
+        "rows": [
+          [
+            "Residual insulin",
+            "Insufficient to suppress ketogenesis",
+            "Enough to suppress substantial ketogenesis"
+          ],
+          [
+            "Predominant abnormality",
+            "High-anion-gap ketoacidosis",
+            "Severe hyperosmolality"
+          ],
+          [
+            "Initial management",
+            "IV fluids first → K⁺ check → IV regular insulin",
+            "IV fluids first → K⁺ check → IV insulin"
+          ],
+          [
+            "Pediatric insulin rule",
+            "Start after ≥ 1 hr fluids; no insulin bolus",
+            "Gradual fluid & electrolyte correction"
+          ],
+          [
+            "SC transition criterion",
+            "Resolution of ketoacidosis (anion gap closure)",
+            "Resolution of hyperosmolality & mental status"
+          ]
+        ],
+        "hidden_cells": [
+          [
+            4,
+            1
+          ]
+        ],
+        "source": {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 1
+        }
+      },
+      "visual_clues": [
+        "Compare the Predominant abnormality row (ketoacidosis in DKA vs. hyperosmolality in HHS) with the transition criterion.",
+        "In DKA, hyperglycemia corrects before ketoacidosis, so IV insulin continues with dextrose until the anion gap closes."
+      ]
+    },
+    {
+      "question_id": "q-hy-da-05-hormone-resistance-paradigm",
+      "source_group_id": "g-17211d8bf4a8622be30e",
+      "collection": "High Yield",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "High Yield Diabetes · Endocrine Resistance Principle",
+      "tested_concept": "End-organ hormone resistance produces compensatory elevation of the hormone despite diminished target-tissue effect, exemplified by hyperinsulinemia in early T2DM, high leptin in obesity, and high PTH in pseudohypoparathyroidism",
+      "stem": "A 44-year-old man with central obesity and prediabetes has a fasting plasma glucose of 114 mg/dL alongside a markedly elevated fasting serum insulin concentration. Which pairing of endocrine conditions demonstrates the exact same compensatory feedback principle of elevated circulating hormone despite blunted target-tissue response?",
+      "options": [
+        "Elevated leptin in common obesity and elevated PTH in pseudohypoparathyroidism",
+        "Suppressed leptin in common obesity and suppressed PTH in primary hypoparathyroidism",
+        "Elevated C-peptide in late type 1 diabetes and suppressed TSH in primary hypothyroidism",
+        "Suppressed ACTH in Addison disease and suppressed insulin in early insulinoma"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Whenever target tissues resist a hormone's action, negative feedback weakens and the endocrine gland compensates by secreting more hormone—yielding high hormone levels with minimal downstream effect. Step 2. Early T2DM (hyperinsulinemia), common obesity (hyperleptinemia), and pseudohypoparathyroidism (high PTH with hypocalcemia/hyperphosphatemia) all follow this resistance signature.",
+      "choice_rationales": [
+        "Correct. End-organ resistance drives compensatory hormone elevation in all three settings: high insulin in early T2DM, high leptin in obesity, and high PTH in pseudohypoparathyroidism.",
+        "Incorrect. Common obesity features high (not suppressed) leptin due to leptin resistance, and primary hypoparathyroidism is a hormone-deficiency state rather than target-tissue resistance.",
+        "Incorrect. Type 1 diabetes causes β-cell loss with low C-peptide, and primary hypothyroidism raises (not suppresses) TSH due to lost thyroid hormone feedback.",
+        "Incorrect. Primary adrenal insufficiency (Addison disease) raises ACTH, and an insulinoma autonomously overproduces insulin rather than reflecting target-tissue resistance."
+      ],
+      "condition_name": "Endocrine Resistance Feedback Signature",
+      "condition_overview": "Hormone resistance raises the circulating hormone despite reduced tissue effect: early T2DM (↑ insulin), obesity (↑ leptin), pseudohypoparathyroidism (↑ PTH).",
+      "citations": [
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 1
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-2d4b11b39a5b7f31c25d01.webp",
+            "caption": "Long-Term Leptin Regulation Flowchart",
+            "source": "Lecture E22 (p. 41)"
+          }
+        ],
+        null,
+        null,
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-2d4b11b39a5b7f31c25d01.webp",
+          "caption": "Long-Term Leptin Regulation Flowchart",
+          "source": "Lecture E22 (p. 41)"
+        }
+      ]
+    },
+    {
+      "question_id": "q-hy-da-06-sglt2-euglycemic-dka",
+      "source_group_id": "g-01860ad22c08b3f7d888",
+      "collection": "High Yield",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "High Yield Diabetes · SGLT2 Inhibitor Euglycemic DKA",
+      "tested_concept": "SGLT2 inhibitors promote urinary glucose excretion, lowering blood glucose while allowing severe insulin deficiency and unopposed glucagon/lipolysis to drive euglycemic high-anion-gap ketoacidosis",
+      "stem": "A 56-year-old man with type 2 diabetes mellitus taking an SGLT2 inhibitor undergoes emergent abdominal surgery and develops nausea, tachypnea, arterial pH 7.19, anion gap 24 mEq/L, and markedly elevated serum β-hydroxybutyrate despite a fingerstick glucose of 168 mg/dL. Which mechanism explains this presentation?",
+      "options": [
+        "Direct inhibition of renal bicarbonate synthesis by proximal tubule SGLT2 blockade",
+        "Renal glycosuria lowers glucose while insulin deficiency and glucagon drive ketogenesis",
+        "Excessive endogenous insulin secretion stimulated by SGLT2 blockade depletes hepatic glycogen",
+        "Accumulation of lactic acid from blockade of skeletal muscle GLUT4 translocation"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Physiologic stress (surgery) increases counterregulatory hormones and reduces effective insulin activity, accelerating lipolysis and hepatic ketogenesis. Step 2. Because SGLT2 inhibitors continuously excrete glucose in the urine, plasma glucose remains near normal (<250 mg/dL) even as severe high-anion-gap ketoacidosis develops.",
+      "choice_rationales": [
+        "Incorrect. SGLT2 inhibitors block proximal tubular sodium-glucose cotransport rather than bicarbonate synthesis; the acidosis here is high-anion-gap ketoacidosis (elevated β-hydroxybutyrate).",
+        "Correct. Continuous urinary glucose loss from SGLT2 inhibition masks hyperglycemia, while relative insulin deficiency and unopposed glucagon drive lipolysis and hepatic ketogenesis (euglycemic DKA).",
+        "Incorrect. Ketoacidosis requires insufficient insulin activity (allowing unopposed lipolysis and β-oxidation), not excessive endogenous insulin secretion.",
+        "Incorrect. SGLT2 inhibitors do not block skeletal muscle GLUT4 translocation, and elevated β-hydroxybutyrate confirms ketoacidosis rather than isolated lactic acidosis."
+      ],
+      "condition_name": "SGLT2 Inhibitor–Associated Euglycemic DKA",
+      "condition_overview": "SGLT2 inhibitors increase urinary glucose excretion, permitting severe high-anion-gap ketoacidosis without marked hyperglycemia.",
+      "citations": [
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 1
+        },
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 2
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/lec-5905e57e170576fbe34eda.webp",
+            "caption": "SGLT2 Inhibitors Mechanism in the Nephron",
+            "source": "Lecture E29 (p. 37)"
+          }
+        ],
+        null,
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-5905e57e170576fbe34eda.webp",
+          "caption": "SGLT2 Inhibitors Mechanism in the Nephron",
+          "source": "Lecture E29 (p. 37)"
+        },
+        {
+          "image": "assets/display/lec-edb31cd0909da3e13a9c93.webp",
+          "caption": "Electrolytes and Ketosis in DKA",
+          "source": "Lecture E35 (p. 4)"
+        }
+      ]
+    },
+    {
+      "question_id": "q-hy-da-07-sulfonylurea-octreotide",
+      "source_group_id": "g-c92323869031568ea13d",
+      "collection": "High Yield",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "High Yield Diabetes · Hypoglycemia & Octreotide",
+      "tested_concept": "Recurrent sulfonylurea-induced hypoglycemia requires IV dextrose plus octreotide, because dextrose alone stimulates further β-cell insulin release whereas octreotide suppresses pancreatic insulin secretion",
+      "stem": "A 72-year-old man with chronic kidney disease accidentally takes a double dose of glipizide and is brought to the emergency department with diaphoresis, confusion, and a blood glucose of 38 mg/dL. After IV dextrose restores his glucose to 120 mg/dL, his glucose drops back to 44 mg/dL two hours later. Adding which agent directly addresses the cause of his recurrent hypoglycemia?",
+      "options": [
+        "IM glucagon alone, because it permanently reopens β-cell KATP channels",
+        "IV hydrocortisone, because sulfonylureas suppress adrenal cortisol synthesis",
+        "Octreotide, because it directly suppresses further pancreatic β-cell insulin secretion",
+        "Oral acarbose, because it blocks renal clearance of sulfonylurea metabolites"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. Sulfonylureas hold β-cell KATP channels closed, causing sustained endogenous hyperinsulinemia; giving IV dextrose raises glucose transiently but can trigger rebound insulin release. Step 2. Octreotide (a somatostatin analog) directly inhibits pancreatic β-cell insulin secretion, preventing recurrent sulfonylurea-induced hypoglycemia alongside dextrose.",
+      "choice_rationales": [
+        "Incorrect. Glucagon raises glucose transiently via hepatic glycogenolysis and gluconeogenesis, but it does not reopen β-cell KATP channels and does not stop ongoing sulfonylurea-driven insulin release.",
+        "Incorrect. Sulfonylureas stimulate pancreatic β-cell insulin secretion via KATP closure and do not cause acute adrenal insufficiency.",
+        "Correct. Octreotide suppresses further pancreatic insulin secretion from β-cells, directly interrupting the cycle of recurrent sulfonylurea-induced hypoglycemia when paired with glucose.",
+        "Incorrect. Acarbose inhibits intestinal α-glucosidase to slow carbohydrate digestion and has no role in reversing sulfonylurea-driven hyperinsulinemia."
+      ],
+      "condition_name": "Recurrent Sulfonylurea Hypoglycemia: Glucose + Octreotide",
+      "condition_overview": "Glucagon drives hepatic glycogenolysis/gluconeogenesis, whereas octreotide suppresses further pancreatic insulin secretion in recurrent sulfonylurea hypoglycemia.",
+      "citations": [
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 2
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/lec-bf2f25dc5efa555626ba.webp",
+            "caption": "Octreotide Suppresses Insulin Release in Sulfonylurea Overdose",
+            "source": "Lecture E6 (p. 13)"
+          }
+        ],
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-bf2f25dc5efa555626ba.webp",
+          "caption": "Octreotide Suppresses Insulin Release in Sulfonylurea Overdose",
+          "source": "Lecture E6 (p. 13)"
+        },
+        {
+          "image": "assets/display/lec-1df54bbc390c6a891eb819.webp",
+          "caption": "KATP Channel Modulators — Sulfonylureas",
+          "source": "Lecture E29 (p. 31)"
+        }
+      ]
+    },
+    {
+      "question_id": "q-hy-da-08-microvascular-screening-timing",
+      "source_group_id": "g-60d32096e46e4cb79225",
+      "collection": "High Yield",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "High Yield Diabetes · Microvascular Screening T1DM vs T2DM",
+      "tested_concept": "Routine microvascular complication screening (retinopathy, nephropathy/albuminuria, neuropathy) starts at diagnosis in T2DM (often present subclinically for years) vs. ~5 years after diagnosis in T1DM",
+      "stem": "A 14-year-old girl is newly diagnosed with type 1 diabetes mellitus after presenting with polydipsia and polyuria, while her 52-year-old uncle is newly diagnosed with type 2 diabetes mellitus on routine screening labs. How should the timing of initial microvascular complication screening (retinopathy, albuminuria, neuropathy) differ between them?",
+      "options": [
+        "Screen both at diagnosis, because microvascular damage begins before clinical onset in both types",
+        "Screen the 14-year-old at diagnosis and defer screening in the 52-year-old for 5 years",
+        "Defer screening in both patients for 5 years unless fasting glucose exceeds 300 mg/dL",
+        "Screen the 52-year-old at diagnosis and begin routine screening in the 14-year-old ~5 years after diagnosis"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Type 2 diabetes frequently progresses silently for years before clinical recognition, so retinopathy, nephropathy, or neuropathy may already be present at diagnosis. Step 2. In contrast, type 1 diabetes presents acutely after β-cell loss, so routine microvascular screening begins approximately 5 years after diagnosis.",
+      "choice_rationales": [
+        "Incorrect. Type 1 diabetes has an acute clinical onset, so microvascular complications are rare at presentation and routine screening is deferred for ~5 years.",
+        "Incorrect. This reverses the clinical natural history: T2DM often goes unrecognized for years and requires screening at diagnosis, whereas T1DM begins screening ~5 years post-diagnosis.",
+        "Incorrect. Deferring screening in newly diagnosed T2DM misses pre-existing retinopathy, albuminuria, or neuropathy that developed during years of subclinical hyperglycemia.",
+        "Correct. Because T2DM may have been present for years prior to diagnosis, microvascular screening starts immediately at diagnosis, whereas in T1DM it starts ~5 years after diagnosis."
+      ],
+      "condition_name": "Microvascular Screening Timing (T1DM vs. T2DM)",
+      "condition_overview": "Begin routine retinopathy/albuminuria/neuropathy screening at diagnosis in T2DM (subclinical duration) and ~5 years after diagnosis in T1DM.",
+      "citations": [
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 1
+        },
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 2
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/slide-d0eb94df1bfe5efc.webp",
+            "caption": "Proliferative Diabetic Retinopathy",
+            "source": "Lecture E32 (p. 28)"
+          }
+        ]
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-d0eb94df1bfe5efc.webp",
+          "caption": "Proliferative Diabetic Retinopathy",
+          "source": "Lecture E32 (p. 28)"
+        }
+      ]
+    },
+    {
+      "question_id": "q-hy-da-11-unilateral-adrenal-cushing-postop",
+      "source_group_id": "g-7f1d5d5c7865d8c7ca36",
+      "collection": "High Yield",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "E37 Case 7 · Adrenal Cushing & Contralateral Suppression",
+      "tested_concept": "In ACTH-independent Cushing syndrome from a unilateral adrenal adenoma, autonomous cortisol suppresses pituitary ACTH and atrophies the contralateral adrenal gland, requiring postoperative glucocorticoid coverage and stress-dose teaching",
+      "stem": "A 31-year-old woman with moon facies, truncal obesity, violaceous striae, hypertension, and hyperglycemia has elevated 24-hour urinary free cortisol and suppressed plasma ACTH. Abdominal CT reveals a 3.2-cm right adrenal adenoma and a normal-appearing left adrenal gland. Following curative right unilateral adrenalectomy, why does she still require postoperative glucocorticoid coverage and stress-dose education?",
+      "options": [
+        "Unilateral adrenalectomy permanently destroys both adrenal medullae and eliminates epinephrine release",
+        "Removing one adrenal gland permanently halves aldosterone synthase capacity and causes salt wasting",
+        "Suppressed ACTH caused contralateral zona fasciculata atrophy and temporary adrenal insufficiency",
+        "Surgical manipulation triggers rebound ectopic ACTH secretion that downregulates renal receptors"
+      ],
+      "correct_index": 2,
+      "explanation": "Step 1. High cortisol with suppressed ACTH localizes endogenous Cushing syndrome to an autonomous adrenal tumor, confirming ACTH-independent hypercortisolism. Step 2. Because prolonged autonomous cortisol suppressed CRH and ACTH, the remaining contralateral adrenal cortex is atrophic and cannot immediately resume cortisol output after resection, requiring postoperative replacement and stress-dose teaching until HPA recovery.",
+      "choice_rationales": [
+        "Incorrect. Unilateral adrenalectomy leaves the contralateral adrenal medulla intact, and postoperative risk stems from cortical HPA-axis suppression rather than medullary loss.",
+        "Incorrect. Aldosterone is regulated primarily by RAAS and K⁺ rather than ACTH, so the contralateral zona glomerulosa remains functional after unilateral resection.",
+        "Correct. Prolonged autonomous cortisol suppresses CRH/ACTH and atrophies the contralateral zona fasciculata, so even unilateral adrenalectomy requires postoperative glucocorticoid replacement and stress-dose teaching.",
+        "Incorrect. Resecting an adrenal adenoma removes negative feedback slowly over months rather than triggering ectopic ACTH or downregulating renal receptors."
+      ],
+      "condition_name": "Post-Adrenalectomy HPA Suppression (Unilateral Adrenal Cushing)",
+      "condition_overview": "Autonomous adrenal cortisol suppresses ACTH and atrophies the contralateral gland, so even unilateral resection requires glucocorticoid replacement and stress-dose teaching.",
+      "citations": [
+        {
+          "document": "E37 Endocrine Case:Review.pdf",
+          "page": 14
+        },
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 4
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/lec-27c3f2f021a0a6692be85b.webp",
+            "caption": "Cushing Syndrome Etiologies",
+            "source": "Lecture E25 (p. 13)"
+          }
+        ],
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-27c3f2f021a0a6692be85b.webp",
+          "caption": "Cushing Syndrome Etiologies",
+          "source": "Lecture E25 (p. 13)"
+        },
+        {
+          "image": "assets/display/lec-0f7096a7206a87a44a159d.webp",
+          "caption": "Adrenal Atrophy, Healthy Cortex, and Hyperplasia",
+          "source": "Lecture E25 (p. 14)"
+        }
+      ]
+    },
+    {
+      "question_id": "q-hy-da-15-11beta-hsd2-deficiency",
+      "source_group_id": "g-0dd48fe2575ea4a10e46",
+      "collection": "High Yield",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "E24 Hard PQs · 11β-HSD2 Deficiency Biochemical Signature",
+      "tested_concept": "Loss of renal 11β-HSD2 prevents conversion of cortisol to inactive cortisone in collecting duct cells, allowing cortisol to activate mineralocorticoid receptors and causing HTN, hypokalemia, and suppressed renin and aldosterone",
+      "stem": "A 16-year-old boy presents with severe hypertension (172/106 mm Hg), serum K⁺ 2.8 mEq/L, metabolic alkalosis, suppressed plasma renin activity, and markedly suppressed serum aldosterone concentration. Genetic testing confirms loss-of-function of renal 11β-hydroxysteroid dehydrogenase type 2 (11β-HSD2). Which mechanism explains his suppressed aldosterone despite mineralocorticoid-excess hypertension?",
+      "options": [
+        "Cortisol escapes inactivation to cortisone in collecting duct cells, activates mineralocorticoid receptors, and suppresses RAAS",
+        "Accumulated 11-deoxycorticosterone from blocked adrenal 11β-hydroxylase directly inhibits zona glomerulosa aldosterone synthase",
+        "Excess cortisone binds directly to distal tubular ENaC channels, triggering negative feedback on ACTH",
+        "Impaired hepatic conjugation of aldosterone raises urinary free aldosterone while depleting plasma renin"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Cortisol binds mineralocorticoid receptors with affinity comparable to aldosterone, so renal collecting duct cells rely on 11β-HSD2 to convert cortisol into inactive cortisone. Step 2. Without 11β-HSD2, cortisol continuously activates renal mineralocorticoid receptors, driving Na⁺ retention, hypertension, and hypokalemia, which expands volume and suppresses both renin and endogenous aldosterone.",
+      "choice_rationales": [
+        "Correct. Without 11β-HSD2 to convert cortisol to cortisone in collecting duct cells, cortisol activates mineralocorticoid receptors, causing volume-expanded hypertension and hypokalemia that suppress renin and aldosterone.",
+        "Incorrect. Accumulation of 11-deoxycorticosterone (DOC) occurs in adrenal 11β-hydroxylase (CYP11B1) or 17α-hydroxylase deficiency, not renal 11β-HSD2 deficiency.",
+        "Incorrect. Cortisone is the inactive metabolite that does not activate mineralocorticoid receptors, and ACTH does not primarily control aldosterone.",
+        "Incorrect. 11β-HSD2 converts cortisol to cortisone in salt-handling epithelia rather than mediating hepatic aldosterone conjugation."
+      ],
+      "condition_name": "11β-HSD2 Deficiency (Apparent Mineralocorticoid Excess)",
+      "condition_overview": "Loss of renal 11β-HSD2 allows cortisol to activate collecting duct mineralocorticoid receptors → HTN, hypokalemia, low renin, and low aldosterone.",
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands Hard PQs with Answers.pdf",
+          "page": 1
+        },
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 3
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/slide-15659cacbd74c23b.webp",
+            "caption": "11β-HSD2 Protection of the Mineralocorticoid Receptor",
+            "source": "Lecture E24 (p. 31)"
+          }
+        ],
+        null,
+        null,
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-15659cacbd74c23b.webp",
+          "caption": "11β-HSD2 Protection of the Mineralocorticoid Receptor",
+          "source": "Lecture E24 (p. 31)"
+        }
+      ]
+    },
+    {
+      "question_id": "q-hy-da-18-exogenous-gc-zonal-atrophy",
+      "source_group_id": "g-7a4c36bed87e2f19a385",
+      "collection": "High Yield",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "E24 Hard PQs · Selective Adrenal Zonal Atrophy Under Exogenous Steroids",
+      "tested_concept": "Long-term exogenous glucocorticoids suppress CRH/ACTH, causing bilateral atrophy of ACTH-dependent zona fasciculata and zona reticularis while sparing RAAS-regulated zona glomerulosa and sympathetic medulla",
+      "stem": "A 64-year-old man with giant cell arteritis has taken high-dose oral prednisone daily for 14 months. Which structural and functional change is expected within his adrenal glands?",
+      "options": [
+        "Diffuse hypertrophy of the zona glomerulosa with markedly increased endogenous aldosterone secretion",
+        "Atrophy of adrenal medullary chromaffin cells with impaired acute sympathetic epinephrine release",
+        "Compensatory hyperplasia of the zona fasciculata driven by elevated pituitary ACTH",
+        "Bilateral atrophy of the zona fasciculata and zona reticularis with relative sparing of the zona glomerulosa"
+      ],
+      "correct_index": 3,
+      "explanation": "Step 1. Prolonged exogenous glucocorticoids exert strong negative feedback on hypothalamic CRH and pituitary ACTH secretion. Step 2. Because the zona fasciculata (cortisol) and zona reticularis (androgens) depend on tonic ACTH stimulation for trophic maintenance, both zones atrophy bilaterally, whereas the zona glomerulosa (regulated by RAAS/K⁺) and medulla (sympathetic preganglionic fibers) are spared.",
+      "choice_rationales": [
+        "Incorrect. Exogenous glucocorticoids do not cause zona glomerulosa hypertrophy or hyperaldosteronism; glomerulosa regulation remains governed by angiotensin II and serum K⁺.",
+        "Incorrect. Adrenal medullary chromaffin cells are controlled by preganglionic sympathetic cholinergic fibers rather than pituitary ACTH, so they do not atrophy from exogenous steroids.",
+        "Incorrect. Exogenous glucocorticoids suppress—rather than elevate—pituitary ACTH via negative feedback, leading to cortical atrophy rather than hyperplasia.",
+        "Correct. Suppressed ACTH removes trophic support from the zona fasciculata and zona reticularis, causing bilateral atrophy of those inner zones while leaving the RAAS-driven zona glomerulosa relatively intact."
+      ],
+      "condition_name": "Adrenal Zonal Atrophy from Exogenous Glucocorticoids",
+      "condition_overview": "Chronic exogenous glucocorticoids suppress ACTH → bilateral atrophy of zona fasciculata & reticularis, sparing RAAS-controlled zona glomerulosa.",
+      "citations": [
+        {
+          "document": "E24 Physiology of the Adrenal Glands Hard PQs with Answers.pdf",
+          "page": 4
+        },
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 3
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/lec-0f7096a7206a87a44a159d.webp",
+            "caption": "Adrenal Atrophy, Healthy Cortex, and Hyperplasia",
+            "source": "Lecture E25 (p. 14)"
+          }
+        ]
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-0f7096a7206a87a44a159d.webp",
+          "caption": "Adrenal Atrophy, Healthy Cortex, and Hyperplasia",
+          "source": "Lecture E25 (p. 14)"
+        },
+        {
+          "image": "assets/display/lec-1a451e15487120df99ee3f.webp",
+          "caption": "Adrenal Cortex Zones H&E",
+          "source": "Lecture E1 (p. 44)"
+        }
+      ]
+    },
+    {
+      "question_id": "q-hy-da-23-cah-renin-trap",
+      "source_group_id": "g-367ce820a5a7ba3849c1",
+      "collection": "High Yield",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Diagrams/Graphs/Tables",
+      "visual_kind": "table",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "interpretation",
+      "question_type": "High Yield Adrenal · Do Not Generalize Elevated Renin Across All CAH",
+      "tested_concept": "While low cortisol raises ACTH in all three classic CAH deficiencies, plasma renin rises in salt-wasting 21-hydroxylase deficiency but is suppressed by excess DOC in both 11β- and 17α-hydroxylase deficiencies",
+      "stem": "Three patients are each diagnosed with a different classic congenital adrenal hyperplasia enzyme deficiency: Patient 1 has salt-wasting 21-hydroxylase deficiency, Patient 2 has 11β-hydroxylase deficiency, and Patient 3 has 17α-hydroxylase deficiency. While all three have elevated ACTH from low cortisol, which plasma renin pattern correctly distinguishes them?",
+      "options": [
+        "Elevated renin in Patient 1; suppressed renin in Patients 2 and 3",
+        "Elevated renin in all three patients because ACTH stimulates renal juxtaglomerular cells",
+        "Suppressed renin in Patients 1 and 2; elevated renin in Patient 3",
+        "Elevated renin in Patients 1 and 2; suppressed renin in Patient 3"
+      ],
+      "correct_index": 0,
+      "explanation": "Step 1. Across classic CAH, low cortisol removes negative feedback and raises ACTH in all three disorders, but plasma renin tracks net mineralocorticoid activity rather than ACTH. Step 2. Salt-wasting 21-hydroxylase deficiency loses aldosterone and DOC (volume depletion → ↑ renin), whereas 11β- and 17α-hydroxylase deficiencies accumulate mineralocorticoid-active 11-deoxycorticosterone (DOC → volume expansion, HTN, ↓ renin).",
+      "choice_rationales": [
+        "Correct. Salt-wasting 21-hydroxylase deficiency lacks mineralocorticoid activity (high renin), whereas both 11β- and 17α-hydroxylase deficiencies accumulate mineralocorticoid-active DOC, suppressing renin.",
+        "Incorrect. ACTH drives cortisol and androgen precursors rather than renal renin; generalizing elevated renin to all CAH ignores DOC-mediated volume expansion in 11β- and 17α-hydroxylase deficiencies.",
+        "Incorrect. Salt-wasting 21-hydroxylase deficiency causes volume depletion that elevates (not suppresses) renin, and 17α-hydroxylase deficiency suppresses (not elevates) renin via DOC.",
+        "Incorrect. 11β-hydroxylase deficiency accumulates mineralocorticoid-active DOC, which expands intravascular volume and suppresses—rather than elevates—plasma renin."
+      ],
+      "condition_name": "CAH Renin Pattern: 21-OH vs. 11β-OH vs. 17α-OH",
+      "condition_overview": "ACTH rises in all three classic CAH defects, but renin rises in salt-wasting 21-OH deficiency and is suppressed by excess DOC in 11β- and 17α-OH deficiencies.",
+      "citations": [
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 3
+        },
+        {
+          "document": "E24 Physiology of the Adrenal Glands Hard PQs with Answers.pdf",
+          "page": 5
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        [
+          {
+            "image": "assets/display/lec-d85b241ad5542d8006d0bc.webp",
+            "caption": "Steroid Pathways in Congenital Adrenal Hyperplasia",
+            "source": "Lecture E27"
+          }
+        ],
+        null,
+        null,
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-d85b241ad5542d8006d0bc.webp",
+          "caption": "Steroid Pathways in Congenital Adrenal Hyperplasia",
+          "source": "Lecture E27"
+        },
+        {
+          "image": "assets/display/slide-71162a664213f1ec.webp",
+          "caption": "11β-Hydroxylase Deficiency Pathway",
+          "source": "Lecture E24 (p. 64)"
+        }
+      ],
+      "context_table": {
+        "placement": "primary",
+        "title": "Classic Congenital Adrenal Hyperplasia Patterns",
+        "columns": [
+          "Enzyme Deficiency",
+          "Cortisol / Androgens",
+          "Mineralocorticoid & BP",
+          "Plasma Renin"
+        ],
+        "rows": [
+          [
+            "21-hydroxylase (salt-wasting)",
+            "↓ Cortisol · ↑ Androgens",
+            "↓ Aldosterone · ↓ BP",
+            "↑ Renin"
+          ],
+          [
+            "11β-hydroxylase",
+            "↓ Cortisol · ↑ Androgens",
+            "↑ DOC · ↑ BP",
+            "↓ Renin"
+          ],
+          [
+            "17α-hydroxylase",
+            "↓ Cortisol · ↓ Androgens",
+            "↑ DOC · ↑ BP",
+            "↓ Renin"
+          ]
+        ],
+        "hidden_cells": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "source": {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 3
+        }
+      },
+      "visual_clues": [
+        "Compare the Mineralocorticoid & BP column across all three rows before predicting Plasma Renin.",
+        "Salt-wasting 21-hydroxylase lacks aldosterone and DOC (low BP → high renin), whereas 11β- and 17α-hydroxylase accumulate DOC (high BP → suppressed renin)."
+      ]
+    },
+    {
+      "question_id": "q-hy-da-24-men2-pheo-alpha-before-beta",
+      "source_group_id": "g-c813ba09ccf8a152f2b8",
+      "collection": "High Yield",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "vignette",
+      "reasoning_order": 3,
+      "study_skill": "management",
+      "question_type": "High Yield Adrenal · MEN2 Pre-Operative Pheochromocytoma Rule & α-Before-β Blockade",
+      "tested_concept": "In MEN2, exclude pheochromocytoma (plasma free or urinary fractionated metanephrines) before thyroid surgery, and initiate α-adrenergic blockade before β-blockade to prevent unopposed α-mediated vasoconstriction",
+      "stem": "A 33-year-old woman with a germline activating RET mutation and newly diagnosed medullary thyroid carcinoma is scheduled for total thyroidectomy. Preoperatively she reports episodic pounding headaches, palpitations, diaphoresis, and blood pressure spikes to 210/118 mm Hg. What is the required diagnostic and pharmacologic sequence before proceeding to thyroid surgery?",
+      "options": [
+        "Proceed directly to thyroidectomy after starting propranolol to blunt intraoperative tachycardia",
+        "Check metanephrines first; start α-blockade before β-blockade and resect pheochromocytoma first",
+        "Start high-dose IV hydrocortisone and perform thyroidectomy before evaluating adrenal catecholamines",
+        "Measure serum calcitonin and initiate a non-selective β-blocker prior to α-blockade first"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Patients with MEN2 must have pheochromocytoma excluded (via plasma free or 24-hour urinary fractionated metanephrines) before any thyroid surgery to prevent fatal intraoperative catecholamine crisis. Step 2. When pheochromocytoma is present, α-adrenergic blockade must always precede β-blockade so β₂-vasodilation is not blocked while α₁-vasoconstriction remains unopposed.",
+      "choice_rationales": [
+        "Incorrect. Operating on the thyroid with an unrecognized pheochromocytoma risks lethal hypertensive crisis, and starting a β-blocker first triggers unopposed α₁-mediated vasoconstriction.",
+        "Correct. In MEN2, screen for pheochromocytoma with plasma free or urinary fractionated metanephrines before thyroidectomy, start α-blockade before β-blockade, and resect the pheochromocytoma first.",
+        "Incorrect. Hydrocortisone does not prevent catecholamine-induced hypertensive crisis and delays necessary diagnosis and adrenergic blockade of pheochromocytoma.",
+        "Incorrect. Starting a non-selective β-blocker before α-blockade eliminates β₂-mediated vasodilation and leaves α₁-vasoconstriction unopposed, precipitating severe hypertensive crisis."
+      ],
+      "condition_name": "MEN2 Pheochromocytoma Rule & α-Before-β Blockade",
+      "condition_overview": "Exclude pheochromocytoma (metanephrines) before thyroid surgery in MEN2; start α-blockade before β-blockade to prevent unopposed α-vasoconstriction.",
+      "citations": [
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 4
+        }
+      ],
+      "final_topic": "diabetes_adrenal",
+      "final_focus": true,
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/lec-596f9348d1e7b24cecc4d4.webp",
+            "caption": "Pheochromocytoma Evaluation",
+            "source": "Lecture E25 (p. 55)"
+          }
+        ],
+        null,
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/lec-596f9348d1e7b24cecc4d4.webp",
+          "caption": "Pheochromocytoma Evaluation",
+          "source": "Lecture E25 (p. 55)"
+        },
+        {
+          "image": "assets/display/exp-958729266d0b.webp",
+          "caption": "MEN2A Syndrome",
+          "source": "Lecture E17"
+        }
+      ]
+    },
+    {
+      "question_id": "q-hy-thy-01-ret-germline-vs-papillary-fusion",
+      "source_group_id": "g-a3f7b12c3d50cb96bc0e",
+      "collection": "High Yield",
+      "exam_block": "postquiz",
+      "source_origin": "lecture",
+      "category": "Questions",
+      "visual_kind": "text",
+      "format_type": "comparison",
+      "reasoning_order": 3,
+      "study_skill": "mechanism",
+      "question_type": "High Yield PDF · Germline Activating RET (MEN2/MTC) vs. Somatic RET Fusions (Papillary Carcinoma)",
+      "tested_concept": "Medullary thyroid carcinoma arises from calcitonin-producing parafollicular C cells with Congo red–positive amyloid and activating germline RET mutations in MEN2, whereas papillary carcinoma arises from follicular cells with Orphan Annie nuclei and can harbor somatic RET fusions",
+      "stem": "A pathology fellow compares two thyroidectomy specimens that both test positive for RET genetic alterations: Specimen 1 contains sheets of cells in Congo red–positive amyloid stroma with elevated serum calcitonin, whereas Specimen 2 shows papillary architecture with optically clear ('Orphan Annie') nuclei and nuclear grooves. Which molecular-cellular pairing accurately distinguishes them?",
+      "options": [
+        "Specimen 1: follicular carcinoma with somatic RET fusion; Specimen 2: C-cell carcinoma with MEN1 loss",
+        "Specimen 1: C-cell medullary carcinoma with germline RET; Specimen 2: papillary carcinoma with RET fusion",
+        "Specimen 1: anaplastic carcinoma with CDKN1B loss; Specimen 2: C-cell carcinoma with germline RET mutation",
+        "Specimen 1: C-cell adenoma with CDC73 loss; Specimen 2: Hashimoto thyroiditis with anti-TPO antibodies"
+      ],
+      "correct_index": 1,
+      "explanation": "Step 1. Medullary thyroid carcinoma arises from parafollicular C cells (calcitonin secretion, Congo red–positive amyloid stroma) and is driven by activating germline RET point mutations in MEN2A and MEN2B. Step 2. Papillary thyroid carcinoma arises from thyroid follicular cells (Orphan Annie nuclei, nuclear grooves) and can carry somatic RET fusions (RET/PTC), which must not be confused with germline MEN2 RET mutations.",
+      "choice_rationales": [
+        "Incorrect. Congo red–positive amyloid and calcitonin identify parafollicular C-cell medullary carcinoma (not follicular carcinoma), and Orphan Annie nuclei define follicular-cell papillary carcinoma.",
+        "Correct. Medullary carcinoma arises from calcitonin-producing C cells (Congo red amyloid; germline activating RET in MEN2), whereas papillary carcinoma arises from follicular cells (Orphan Annie nuclei; somatic RET fusions).",
+        "Incorrect. Neither specimen matches anaplastic carcinoma or CDKN1B (MEN4), and Orphan Annie nuclei are characteristic of follicular-cell papillary carcinoma, not C-cell tumors.",
+        "Incorrect. CDC73 loss drives parathyroid carcinoma/HPT-JT, and nuclear grooves with Orphan Annie nuclei define papillary thyroid carcinoma rather than benign Hashimoto thyroiditis."
+      ],
+      "condition_name": "MEN2 Germline RET (Medullary) vs. Somatic RET Fusion (Papillary)",
+      "condition_overview": "Medullary carcinoma = C cells + Congo red amyloid + germline RET (MEN2); papillary carcinoma = follicular cells + Orphan Annie nuclei + somatic RET fusions.",
+      "citations": [
+        {
+          "document": "High Yield Diabetes and Adrenal.pdf",
+          "page": 4
+        }
+      ],
+      "final_topic": "thyroid",
+      "final_focus": true,
+      "choice_images": [
+        null,
+        [
+          {
+            "image": "assets/display/slide-1173251e07819decd445.webp",
+            "caption": "Medullary Thyroid Carcinoma (MTC)",
+            "source": "Lecture E18 (p. 14)"
+          }
+        ],
+        null,
+        null
+      ],
+      "about_images": [
+        {
+          "image": "assets/display/slide-1173251e07819decd445.webp",
+          "caption": "Medullary Thyroid Carcinoma (MTC)",
+          "source": "Lecture E18 (p. 14)"
+        },
+        {
+          "image": "assets/display/slide-890ec755a65a58540899.webp",
+          "caption": "Papillary Thyroid Carcinoma (PTC)",
+          "source": "Lecture E18 (p. 9)"
+        }
+      ]
     }
   ],
   "cases": [],

@@ -110,6 +110,7 @@ export function inferExamBlock(itemOrCollection) {
     const col = String(typeof itemOrCollection === 'object' ? (itemOrCollection?.collection ?? '') : (itemOrCollection ?? '')).trim().toUpperCase();
     if (col === 'Q1' || col === 'E13') return 'quiz1';
     if (col === 'Q2' || col === 'E36') return 'quiz2';
+    if (col === 'HIGH YIELD' || col === 'HY') return 'postquiz';
     const ex = col.match(/^EX\.(\d+)$/);
     if (ex) {
         const n = Number(ex[1]);
