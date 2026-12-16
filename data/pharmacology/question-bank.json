@@ -9532,10 +9532,10 @@
       "correct_index": 1,
       "explanation": "Raised ketones, a low pH, low bicarbonate and an anion gap of 24 mEq/L show ketoacidosis. Urinary glucose loss from SGLT2 inhibition can keep glucose from rising markedly while ketone production continues.",
       "choice_rationales": [
-        "Incorrect. A near-normal or modestly raised glucose does not exclude ketoacidosis in a patient taking an SGLT2 inhibitor.",
-        "Correct. Ketones and acid-base results establish ketoacidosis. Vomiting and poor intake provide a plausible precipitating setting.",
-        "Incorrect. A hyperosmolar state features marked hyperglycemia and does not explain this degree of ketosis and acidosis.",
-        "Incorrect. The low bicarbonate with a high anion gap indicates a metabolic acidosis."
+        "Incorrect. SGLT2 inhibitors promote urinary glucose excretion that blunts hyperglycemia, so a modest glucose of 182 mg/dL does not rule out life-threatening euglycemic diabetic ketoacidosis.",
+        "Correct. Markedly elevated β-hydroxybutyrate (5.2 mmol/L), low venous pH (7.18), low HCO₃⁻ (11 mEq/L), and an anion gap of 24 mEq/L establish SGLT2-inhibitor ketoacidosis despite modest hyperglycemia.",
+        "Incorrect. Hyperosmolar hyperglycemic state presents with severe hyperglycemia and hyperosmolality without significant ketonemia or high-anion-gap metabolic acidosis, which contradicts these findings.",
+        "Incorrect. A low bicarbonate of 11 mEq/L coupled with an anion gap of 24 mEq/L and β-hydroxybutyrate of 5.2 mmol/L defines a high-anion-gap metabolic acidosis rather than a primary respiratory acidosis."
       ],
       "citations": [
         {
@@ -10795,7 +10795,19 @@
       ],
       "final_topic": "diabetes_adrenal",
       "final_focus": true,
-      "source_group_id": "g-d65087cf1a37141f7f48"
+      "source_group_id": "g-d65087cf1a37141f7f48",
+      "choice_images": [
+        null,
+        null,
+        null,
+        [
+          {
+            "image": "assets/display/exp-e29-ckd-dosing.webp",
+            "caption": "CKD Stage / eGFR dosing chart — DPP-4 inhibitors (linagliptin at normal doses; sitagliptin, saxagliptin, vildagliptin at 1/2 dose)",
+            "source": "Lecture E29 (p. 26)"
+          }
+        ]
+      ]
     },
     {
       "question_id": "q-e27-final-ketoconazole-vs-metyrapone-hirsutism",

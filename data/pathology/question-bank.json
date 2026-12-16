@@ -14608,10 +14608,10 @@
       "correct_index": 1,
       "explanation": "Step 1. A benign cortical adenoma usually measures under 10 HU without contrast and washes out more than 50% at 10 minutes. Step 2. This mass is above 10 HU with delayed washout, a pattern shared by pheochromocytoma, metastasis, and adrenocortical carcinoma.",
       "choice_rationales": [
-        "Incorrect. A lipid-rich adenoma usually measures under 10 HU and washes out rapidly, unlike this mass.",
-        "Correct. High attenuation with washout under 50% does not fit a typical adenoma and does not by itself separate the other three.",
-        "Incorrect. Size under 4 cm is reassuring only together with benign imaging features.",
-        "Incorrect. These values are shared with pheochromocytoma and metastasis, and carcinoma is usually much larger than 4 cm."
+        "Incorrect. Benign lipid-rich adrenal adenomas typically measure under 10 Hounsfield units on unenhanced CT and demonstrate rapid contrast washout above 50% at 10 minutes, unlike this dense, slow-washing lesion.",
+        "Correct. High unenhanced attenuation (32 HU) paired with delayed contrast washout (35%, below 50%) is atypical for a benign adenoma and overlaps among pheochromocytoma, adrenocortical carcinoma, and metastasis.",
+        "Incorrect. A diameter below 4 cm reduces carcinoma probability only when paired with benign attenuation and washout kinetics; indeterminate CT characteristics still mandate full biochemical and clinical evaluation.",
+        "Incorrect. Elevated attenuation with slow contrast washout is shared by pheochromocytoma and adrenal metastases rather than being diagnostic of carcinoma, and adrenocortical carcinomas are typically larger than 4 cm."
       ],
       "condition_name": "Adrenal Incidentaloma CT Attenuation and Washout",
       "condition_overview": "Benign adenoma pattern is under 10 HU unenhanced and over 50% washout at 10 minutes. Higher attenuation with delayed washout needs further consideration.",
@@ -14659,10 +14659,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Autonomous cortisol from the adenoma suppresses ACTH, so the normal cortex on both sides atrophies. Step 2. After removal, the remaining gland cannot make enough cortisol until the axis recovers. Aldosterone is regulated mainly by the renin system and is largely spared.",
       "choice_rationales": [
-        "Correct. Low ACTH leaves the opposite cortex atrophic, and recovery of the axis takes time.",
-        "Incorrect. A healthy remaining adrenal can meet cortisol needs, so the problem is temporary suppression.",
-        "Incorrect. A cortisol-secreting adrenal adenoma lowers ACTH rather than raising it.",
-        "Incorrect. The zona glomerulosa is controlled mainly by renin and angiotensin II and is largely preserved."
+        "Correct. Autonomous cortisol output from the right adrenal adenoma suppresses pituitary ACTH via negative feedback, causing bilateral normal cortical atrophy that requires temporary glucocorticoid replacement until HPA recovery.",
+        "Incorrect. A single healthy, non-suppressed adrenal gland can readily maintain normal physiologic cortisol output, so postoperative insufficiency reflects ACTH-mediated atrophy rather than permanent anatomic loss.",
+        "Incorrect. Autonomous cortisol secretion from an adrenal adenoma suppresses pituitary ACTH through negative feedback rather than elevating ACTH, which is why the contralateral zona fasciculata atrophies.",
+        "Incorrect. Aldosterone synthesis in the zona glomerulosa is regulated predominantly by the renin-angiotensin system rather than ACTH, so mineralocorticoid function is largely spared after unilateral resection."
       ],
       "condition_name": "Adrenal Suppression After Cortisol Adenoma Removal",
       "condition_overview": "ACTH suppression atrophies the opposite adrenal. Glucocorticoid replacement bridges until the axis recovers.",

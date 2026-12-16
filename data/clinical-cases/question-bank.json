@@ -3858,10 +3858,10 @@
       "correct_index": 3,
       "explanation": "The anion gap is still 22 mEq/L with low bicarbonate and raised ketones. Resolution is judged by bicarbonate, anion gap and ketones, not by glucose alone.",
       "choice_rationales": [
-        "Incorrect. Falling glucose shows a response to treatment but does not show that ketoacid production has stopped and the acidosis has cleared.",
-        "Incorrect. Sodium is monitored during therapy but does not show whether ketoacidosis has resolved.",
-        "Incorrect. The low bicarbonate and raised anion gap indicate continuing metabolic acidosis.",
-        "Correct. Persistent ketones, low bicarbonate and a raised anion gap show that DKA has not resolved."
+        "Incorrect. Plasma glucose typically normalizes before ketogenesis halts and ketoacids clear, so lowering glucose to 180 mg/dL indicates early insulin response rather than resolution of diabetic ketoacidosis.",
+        "Incorrect. Serum sodium is tracked during fluid resuscitation to monitor osmolar shifts and free-water balance, but a near-normal sodium concentration does not confirm clearance of ketoacids or acidosis.",
+        "Incorrect. A low bicarbonate of 12 mEq/L with a persistently elevated anion gap of 22 mEq/L reflects ongoing high-anion-gap metabolic acidosis from unbuffered ketoacids rather than respiratory acidosis.",
+        "Correct. Persistent ketonemia, low bicarbonate (12 mEq/L), and an elevated anion gap (22 mEq/L) prove that DKA remains unresolved, requiring continued insulin infusion with dextrose added once glucose falls."
       ],
       "citations": [
         {
@@ -4719,10 +4719,10 @@
       "correct_index": 0,
       "explanation": "Step 1. The 21-hydroxylase block limits cortisol and aldosterone synthesis. Step 2. Low cortisol removes negative feedback, so ACTH rises and drives adrenal hyperplasia. Step 3. Precursors that cannot be completed down the cortisol or aldosterone paths are shunted toward androgen production, which virilizes an affected girl.",
       "choice_rationales": [
-        "Correct. Low cortisol raises ACTH and adrenal hyperplasia, and the blocked precursors are shunted toward androgens.",
-        "Incorrect. Low cortisol raises ACTH because feedback is lost, so the cortex grows rather than shrinks.",
-        "Incorrect. Aldosterone is also reduced in this block and is not converted into testosterone.",
-        "Incorrect. Cortisol is low, not high, in 21-hydroxylase deficiency."
+        "Correct. In 21-hydroxylase deficiency, impaired cortisol synthesis removes negative feedback on the pituitary, raising ACTH to drive adrenal hyperplasia and shunting accumulated precursors into the androgen pathway.",
+        "Incorrect. Loss of cortisol negative feedback elevates pituitary ACTH rather than suppressing it, causing bilateral adrenal cortical hyperplasia rather than cortical shrinkage or reduced precursor production.",
+        "Incorrect. 21-hydroxylase deficiency also blocks aldosterone synthesis in classic salt-wasting disease, and aldosterone is a terminal mineralocorticoid product that is not converted into testosterone.",
+        "Incorrect. Cortisol synthesis is impaired rather than elevated in 21-hydroxylase deficiency, and virilization arises from adrenal precursor shunting into adrenal androgens rather than cortisol-stimulated gonads."
       ],
       "condition_name": "21-Hydroxylase Deficiency Pathway",
       "condition_overview": "Reduced cortisol raises ACTH and adrenal hyperplasia, and precursors shunt toward androgens. Girls can be virilized with ambiguous genitalia.",
@@ -4892,10 +4892,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Androgen excess from the adrenal acts through negative feedback, suppressing gonadotropins. Step 2. Lower LH and FSH reduce testicular testosterone and spermatogenesis, even though circulating adrenal androgens are high. Chronic ACTH may also produce testicular adrenal rest tumors.",
       "choice_rationales": [
-        "Correct. Androgen-mediated gonadotropin suppression reduces testicular testosterone and spermatogenesis.",
-        "Incorrect. Adrenal androgens suppress, not stimulate, gonadotropins, so testicular output falls.",
-        "Incorrect. The lecture describes feedback suppression of gonadotropins, not direct Sertoli cell destruction, and FSH is reduced rather than raised.",
-        "Incorrect. Cortisol is low in this disease, not raised."
+        "Correct. Excess adrenal androgens in undertreated 21-hydroxylase deficiency exert negative feedback on the hypothalamus and pituitary, suppressing LH and FSH and lowering intratesticular testosterone and spermatogenesis.",
+        "Incorrect. Circulating adrenal androgens inhibit rather than stimulate hypothalamic-pituitary gonadotropin release, which reduces LH-driven Leydig cell testosterone production and impairs spermatogenesis.",
+        "Incorrect. Infertility in undertreated CAH results from negative-feedback suppression of pituitary gonadotropins (and potential testicular adrenal rest tumors) rather than direct Sertoli cell destruction or high FSH.",
+        "Incorrect. Cortisol production is deficient rather than elevated in 21-hydroxylase deficiency, so impaired sperm maturation is driven by excess adrenal androgens suppressing LH and FSH rather than high cortisol."
       ],
       "condition_name": "Male Infertility in CAH",
       "condition_overview": "In undertreated men, androgen-mediated gonadotropin suppression reduces testicular testosterone and spermatogenesis.",
@@ -5018,10 +5018,10 @@
       "correct_index": 0,
       "explanation": "Step 1. In primary aldosteronism the adrenal makes aldosterone autonomously, causing hypertension with or without hypokalemia. Step 2. Volume expansion and hypertension suppress renin, so aldosterone is high and renin is low, giving an aldosterone-to-renin ratio above 20 to 30.",
       "choice_rationales": [
-        "Correct. Autonomous aldosterone raises the ratio above 20 to 30 and suppresses renin, so high aldosterone with low renin is the primary pattern.",
-        "Incorrect. High aldosterone with high renin describes secondary hyperaldosteronism, in which renin drives aldosterone, not primary autonomous production.",
-        "Incorrect. Low aldosterone does not explain hypokalemia or a ratio above 30.",
-        "Incorrect. Low aldosterone with high renin fits mineralocorticoid deficiency, as in primary adrenal insufficiency."
+        "Correct. Autonomous adrenal aldosterone secretion causes sodium retention, volume expansion, and hypertension that suppress juxtaglomerular renin release, producing high aldosterone, low renin, and an elevated ARR.",
+        "Incorrect. High aldosterone paired with high renin characterizes secondary hyperaldosteronism (such as renal artery stenosis or volume depletion), where elevated renin drives downstream aldosterone secretion.",
+        "Incorrect. Low aldosterone with suppressed renin points to non-aldosterone mineralocorticoid excess (such as licorice/11β-HSD2 inhibition or Liddle syndrome) and cannot explain an aldosterone-to-renin ratio above 30.",
+        "Incorrect. Low aldosterone paired with elevated renin indicates primary mineralocorticoid deficiency, as seen in primary adrenal insufficiency (Addison disease), rather than autonomous aldosterone excess."
       ],
       "condition_name": "Primary Aldosteronism Screening",
       "condition_overview": "Primary aldosteronism has elevated aldosterone, suppressed renin, and an aldosterone-to-renin ratio above 20 to 30, with young or severe hypertension and sometimes hypokalemia.",
@@ -5126,10 +5126,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Resection follows preoperative alpha-blockade to control the catecholamine-driven vasoconstriction. Step 2. Beta-blockade is added after alpha-blockade, with judicious fluids, to prevent an intraoperative hypertensive crisis. Beta-blockade without alpha-blockade leaves alpha-mediated vasoconstriction unopposed.",
       "choice_rationales": [
-        "Incorrect. Starting beta-blockade first leaves alpha-mediated vasoconstriction unopposed and can worsen hypertension.",
-        "Incorrect. Beta-blockade alone does not control alpha-adrenergic vasoconstriction.",
-        "Incorrect. Operating without blockade risks a hypertensive crisis from tumor manipulation.",
-        "Correct. Alpha-blockade comes first, then beta-blockade and judicious fluids, so catecholamine surges do not cause intraoperative hypertensive crisis."
+        "Incorrect. Administering a β-blocker before α-blockade blocks β₂-mediated vasodilation while leaving α₁-mediated vasoconstriction unopposed, risking severe paradoxical hypertension and hypertensive crisis.",
+        "Incorrect. Beta-blockade alone controls tachycardia but fails to prevent catecholamine-driven α₁-adrenergic vasoconstriction, leaving the patient vulnerable to dangerous intraoperative blood pressure surges.",
+        "Incorrect. Proceeding to resection without preoperative α-adrenergic blockade risks catastrophic catecholamine release during tumor manipulation, causing lethal hypertensive crisis and arrhythmias.",
+        "Correct. Preoperative α-blockade is started first to blunt catecholamine-induced vasoconstriction, followed by β-blockade for reflex tachycardia and judicious volume expansion to prevent perioperative crises."
       ],
       "condition_name": "Pheochromocytoma Preoperative Management",
       "condition_overview": "Pheochromocytoma resection follows preoperative alpha-blockade, then beta-blockade and judicious fluids, to prevent an intraoperative hypertensive crisis.",
@@ -5180,10 +5180,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Hyperglycemia is osmotically active and pulls water out of cells into the extracellular space. Step 2. The extra water dilutes sodium, so the measured value runs lower than the true value.",
       "choice_rationales": [
-        "Correct. Glucose draws water out of cells, which dilutes extracellular sodium. The sodium is corrected for glucose so the water shift is not mistaken for sodium loss.",
-        "Incorrect. The lecture describes a water shift from cells, not a direct proximal tubular sodium effect, as the reason for correction.",
-        "Incorrect. The measured sodium is lowered by dilution, not raised by assay interference.",
-        "Incorrect. The correction accounts for water shifts, so insulin does not need to repair a true sodium deficit."
+        "Correct. Marked hyperglycemia increases extracellular osmolality and draws intracellular water into the intravascular space, diluting serum sodium so the corrected value reflects true total-body water status.",
+        "Incorrect. Hyperglycemia causes translocational hyponatremia by pulling water out of cells osmotically rather than by directly inhibiting proximal tubular sodium reabsorption before osmotic diuresis.",
+        "Incorrect. High plasma glucose lowers the measured sodium concentration via osmotic water dilution rather than falsely elevating the sodium value through direct chemical interference with the laboratory assay.",
+        "Incorrect. Correcting sodium for hyperglycemia distinguishes dilutional water shifts from true sodium depletion; as insulin lowers glucose and water returns to cells, the measured sodium rises without needing sodium-only repair."
       ],
       "condition_name": "Glucose-Corrected Sodium in DKA",
       "condition_overview": "Sodium is corrected for glucose because high glucose draws water out of cells and lowers the measured sodium.",
@@ -5234,10 +5234,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Hypovolemia constricts peripheral vessels, so a subcutaneous dose absorbs poorly. Step 2. A depot can build up and then flood the circulation once fluids restore blood flow, causing severe hypoglycemia. Step 3. IV regular insulin is predictable and needs much smaller amounts.",
       "choice_rationales": [
-        "Incorrect. Type 1 diabetes depends on subcutaneous insulin in the long term, so the route is chosen for DKA's hypovolemia, not for efficacy.",
-        "Correct. Hypovolemia reduces absorption, and the stored depot can flood the circulation after resuscitation, so IV regular insulin is the predictable route.",
-        "Incorrect. IV insulin still drives potassium into cells, so potassium must be checked first.",
-        "Incorrect. Insulin does not cause ketoacidosis. Insulin deficiency does."
+        "Incorrect. Patients with type 1 diabetes rely on subcutaneous insulin for routine glycemic control, so intravenous regular insulin is chosen in DKA for predictable pharmacokinetics during hypovolemia rather than efficacy.",
+        "Correct. Hypovolemia and peripheral vasoconstriction in DKA cause erratic subcutaneous absorption, risking a pooled insulin depot that can suddenly flood the circulation after fluid resuscitation and cause hypoglycemia.",
+        "Incorrect. Intravenous insulin shifts potassium intracellularly via Na⁺/K⁺-ATPase activation just as potently, so serum potassium must still be measured and replaced appropriately before and during therapy.",
+        "Incorrect. Absolute or relative insulin deficiency—not subcutaneous insulin administration—causes diabetic ketoacidosis, because insulin normally suppresses adipose lipolysis and hepatic ketogenesis."
       ],
       "condition_name": "IV Insulin in DKA",
       "condition_overview": "Hypovolemia constricts peripheral vessels, so subcutaneous insulin absorbs poorly and a depot can later flood the circulation. IV regular insulin is predictable.",
@@ -5288,10 +5288,10 @@
       "correct_index": 2,
       "explanation": "Step 1. In DKA, fatty acid breakdown supplies the three ketone bodies. Step 2. Insulin inhibits adipose hormone-sensitive lipase and suppresses hepatic ketogenesis, which closes the source of ketones. The other actions lower glucose or potassium, not ketones.",
       "choice_rationales": [
-        "Incorrect. GLUT4 uptake lowers glucose in muscle and fat but does not stop ketone formation.",
-        "Incorrect. Reduced hepatic glucose output lowers glucose, not ketones.",
-        "Correct. Insulin inhibits adipose hormone-sensitive lipase and suppresses hepatic ketogenesis, shutting off the ketone supply.",
-        "Incorrect. Potassium shifts explain hypokalemia risk during treatment, not ketone production."
+        "Incorrect. Translocating GLUT4 transporters into skeletal muscle and adipose membranes lowers plasma glucose by enhancing peripheral uptake, but it does not shut off fatty-acid delivery or hepatic ketone synthesis.",
+        "Incorrect. Suppressing hepatic gluconeogenesis and glycogenolysis lowers fasting hyperglycemia by curbing hepatic glucose output, but it does not directly halt adipose lipolysis or β-oxidation-driven ketogenesis.",
+        "Correct. Insulin inhibits adipose hormone-sensitive lipase to stop free fatty acid release and directly suppresses hepatic ketogenesis, cutting off the substrate supply for β-hydroxybutyrate and acetoacetate.",
+        "Incorrect. Insulin-stimulated intracellular potassium shift explains why serum potassium falls rapidly during DKA therapy and requires replacement, rather than representing the mechanism that stops ketogenesis."
       ],
       "condition_name": "Insulin Actions in DKA",
       "condition_overview": "Insulin restores GLUT4 uptake, inhibits hepatic glucose output, and inhibits adipose hormone-sensitive lipase and hepatic ketogenesis.",
@@ -5342,10 +5342,10 @@
       "correct_index": 3,
       "explanation": "Step 1. The filled handout names impaired white cell chemotaxis and opsonization as the reason diabetes predisposes to infection. Step 2. Glucose-rich urine also feeds microbes, as in a urinary tract infection. Infection then raises counter-regulatory hormones and can precipitate DKA.",
       "choice_rationales": [
-        "Incorrect. Diabetes does not cause excess protective antibody production.",
-        "Incorrect. Urine in diabetes contains excess glucose, not too little, and it feeds microbes.",
-        "Incorrect. Overactive complement is not the described mechanism. Immune function is impaired.",
-        "Correct. The filled handout attributes infection risk to impaired white cell chemotaxis and opsonization."
+        "Incorrect. Poorly controlled diabetes impairs innate host defenses rather than generating excess protective antibodies against bacterial pathogens, making urinary and soft-tissue infections more frequent.",
+        "Incorrect. Hyperglycemia produces glycosuria once the renal glucose threshold is exceeded, creating a glucose-rich urinary environment that promotes bacterial growth rather than starving uropathogens.",
+        "Incorrect. Complement-mediated clearance is not hyperactive in diabetes; instead, hyperglycemia disrupts leukocyte function and impairs effective bacterial killing and clearance at sites of infection.",
+        "Correct. Hyperglycemia impairs white blood cell chemotaxis and opsonization (alongside glycosuria feeding microbes), predisposing patients to infections that elevate counter-regulatory hormones and trigger DKA."
       ],
       "condition_name": "Infection as a DKA Precipitant",
       "condition_overview": "Infection is a major precipitant of DKA, and diabetes predisposes to infection through impaired white cell chemotaxis and opsonization.",
@@ -5452,10 +5452,10 @@
       "correct_index": 0,
       "explanation": "Step 1. The ADA goals for many nonpregnant adults are HbA1c below 7.0%, premeal glucose 80 to 130 mg/dL, and peak after-meal glucose below 180 mg/dL. Step 2. When HbA1c is high despite good premeal values, the lecture directs attention to after-meal glucose measured 1 to 2 hours after the start of the meal.",
       "choice_rationales": [
-        "Correct. Premeal values are at goal, so the excess is likely after meals, where the goal is below 180 mg/dL.",
-        "Incorrect. Fasting values are premeal values, which already meet the 80 to 130 mg/dL goal.",
-        "Incorrect. HbA1c reflects about 8 to 12 weeks of glucose, so a repeat in one week adds nothing.",
-        "Incorrect. Premeal values already meet the goal, so more of them would miss rises after meals."
+        "Correct. Because her premeal glucose values already meet the 80 to 130 mg/dL target while HbA1c remains elevated at 7.8%, checking 1- to 2-hour postprandial glucose (goal under 180 mg/dL) identifies hidden mealtime spikes.",
+        "Incorrect. Fasting measurements represent premeal glucose values that are already within the 80 to 130 mg/dL target, so repeating morning fasting checks would overlook postprandial excursions driving the HbA1c.",
+        "Incorrect. Because HbA1c reflects irreversible hemoglobin glycation over the 8- to 12-week red blood cell lifespan, repeating the assay in one week will not capture short-term glycemic patterns or guide adjustments.",
+        "Incorrect. Premeal glucose readings are already at target (80 to 130 mg/dL), so gathering more premeal values will fail to detect the elevated 1- to 2-hour postprandial peaks responsible for her high HbA1c."
       ],
       "condition_name": "ADA Glycemic Goals",
       "condition_overview": "ADA goals for many nonpregnant adults are HbA1c below 7.0%, premeal glucose 80 to 130 mg/dL, and peak after-meal glucose below 180 mg/dL. High HbA1c despite good premeal values points to after-meal glucose.",
@@ -5506,10 +5506,10 @@
       "correct_index": 2,
       "explanation": "Step 1. HbA1c is irreversible enzyme-free glycation of hemoglobin that depends on how much glucose is present. Step 2. It lasts the 90 to 120-day life of the red cell and reflects about 8 to 12 weeks of glucose. Weekly checks therefore add nothing, and meters or logs guide short-term dosing.",
       "choice_rationales": [
-        "Incorrect. The last 24 hours of glucose is captured by meter or continuous monitor data, not by HbA1c.",
-        "Incorrect. HbA1c reflects overall glucose exposure, including after-meal glucose, not only fasting values.",
-        "Correct. HbA1c is irreversible glycation over the red cell lifespan and reflects about 8 to 12 weeks of glucose.",
-        "Incorrect. HbA1c measures glycated hemoglobin, not antibodies."
+        "Incorrect. Glucose fluctuations over the preceding 24 hours are captured by fingerstick meters or continuous glucose monitoring rather than HbA1c, which integrates glycemia over months.",
+        "Incorrect. HbA1c reflects cumulative average blood glucose across both fasting and postprandial periods throughout the day rather than capturing fasting plasma glucose concentrations alone.",
+        "Correct. HbA1c forms via irreversible nonenzymatic glycation over the 90- to 120-day red cell lifespan, reflecting average glucose over 8 to 12 weeks and making weekly measurements clinically uninformative.",
+        "Incorrect. HbA1c quantifies the percentage of hemoglobin A irreversibly glycated by circulating glucose rather than detecting anti-insulin or islet-cell autoantibodies."
       ],
       "condition_name": "HbA1c Mechanism and Time Window",
       "condition_overview": "HbA1c is irreversible enzyme-free glycation that reflects about 8 to 12 weeks of glucose and depends on the 90 to 120-day life of the red cell. Normal is 4.0 to 5.6%.",
@@ -5608,10 +5608,10 @@
       "correct_index": 1,
       "explanation": "Step 1. Type 1 diabetes is recognized early because of acute insulin deficiency, so yearly microvascular screening starts 5 years after diagnosis. Step 2. Type 2 diabetes is insidious, so silent infarction, nephropathy, retinopathy, or neuropathy may already be present and screening starts at diagnosis.",
       "choice_rationales": [
-        "Incorrect. This reverses the timing.",
-        "Correct. Screening begins 5 years after diagnosis in type 1 diabetes and at diagnosis in type 2 diabetes.",
-        "Incorrect. Type 2 diabetes is insidious, so waiting 5 years could miss complications already present.",
-        "Incorrect. The lecture delays type 1 screening until 5 years after diagnosis."
+        "Incorrect. This reverses the clinical timeline: type 1 diabetes is diagnosed promptly at acute symptomatic onset, whereas type 2 diabetes often progresses silently for years before diagnosis.",
+        "Correct. Yearly microvascular screening starts 5 years after diagnosis in type 1 diabetes (acute onset) and immediately at diagnosis in type 2 diabetes because years of silent hyperglycemia may precede recognition.",
+        "Incorrect. Waiting 5 years in type 2 diabetes risks missing established retinopathy, nephropathy, or neuropathy that frequently develop during the insidious pre-diagnostic phase of hyperglycemia.",
+        "Incorrect. Because type 1 diabetes presents acutely with symptomatic insulin deficiency, clinically detectable microvascular complications rarely appear at onset, so screening begins 5 years after diagnosis."
       ],
       "condition_name": "Complication Screening Timing",
       "condition_overview": "In type 1 diabetes, screen yearly for microvascular disease starting 5 years after diagnosis. In type 2 diabetes, screen yearly starting at diagnosis.",
@@ -5672,10 +5672,10 @@
       "correct_index": 3,
       "explanation": "Step 1. Metabolic syndrome requires any 3 of 5 traits: waist, triglycerides, HDL, blood pressure, and fasting glucose. Step 2. In a woman the cutoffs are triglycerides 150 mg/dL or higher, HDL 50 mg/dL or lower, and blood pressure 130/85 or higher or treated. She meets all three, with triglycerides 302, HDL 37, and 144/95 on two drugs. Waist and a fasting glucose were not measured.",
       "choice_rationales": [
-        "Incorrect. Waist circumference was not measured and no fasting glucose value is given, so these cannot be credited.",
-        "Incorrect. LDL, HbA1c, and albuminuria are not among the five metabolic syndrome traits.",
-        "Incorrect. BMI and LDL are not metabolic syndrome traits, and waist was not measured.",
-        "Correct. Triglycerides 302, HDL 37, and treated blood pressure of 144/95 meet three of the five criteria."
+        "Incorrect. Although waist circumference and fasting glucose are among the five metabolic syndrome criteria, neither measurement is provided in her data, so they cannot be counted toward her diagnosis.",
+        "Incorrect. Elevated LDL cholesterol, HbA1c, and albuminuria are important cardiovascular and diabetic risk markers, but none of the three are included in the five defining metabolic syndrome criteria.",
+        "Incorrect. Body mass index and LDL cholesterol are not part of the five formal metabolic syndrome criteria, and waist circumference was not measured in her clinical data.",
+        "Correct. Her triglycerides (302 ≥ 150 mg/dL), HDL cholesterol (37 ≤ 50 mg/dL in a woman), and treated hypertension (144/95 ≥ 130/85 mm Hg) satisfy three of the five metabolic syndrome criteria."
       ],
       "condition_name": "Metabolic Syndrome",
       "condition_overview": "Metabolic syndrome is any 3 of 5: waist, triglycerides 150 or higher, HDL 50 or lower in women, blood pressure 130/85 or higher or treated, and fasting glucose 100 or higher or treated.",
@@ -5726,10 +5726,10 @@
       "correct_index": 0,
       "explanation": "Step 1. Diabetes is a coronary disease equivalent. Step 2. Her infarction risk therefore matches that of someone without diabetes who has already had one, which supports statin therapy and strict blood pressure control. Adults with diabetes are twice as likely to die of heart disease or stroke.",
       "choice_rationales": [
-        "Correct. Diabetes is a coronary disease equivalent, so infarction risk matches that of a person without diabetes who has already had an infarction.",
-        "Incorrect. Diabetes raises, not removes, cardiovascular risk.",
-        "Incorrect. Aspirin benefit for primary prevention is controversial and is weighed against GI bleeding, so it does not lower her risk to below average.",
-        "Incorrect. Diabetes carries independent vascular risk through glycation end products, dyslipidemia, hypertension, and sticky platelets."
+        "Correct. Diabetes mellitus is a coronary heart disease risk equivalent, giving her a myocardial infarction risk comparable to a nondiabetic individual who has already sustained a prior infarction.",
+        "Incorrect. Diabetes markedly accelerates atherosclerosis and doubles cardiovascular mortality rather than leaving her infarction risk equal to an age-matched person without diabetes or vascular risk factors.",
+        "Incorrect. Aspirin for primary prevention carries bleeding tradeoffs and calcium channel blockers control blood pressure, but neither reduces a diabetic patient's baseline coronary risk to below average.",
+        "Incorrect. Diabetes confers substantial independent macrovascular risk via advanced glycation end products, endothelial dysfunction, dyslipidemia, hypertension, and platelet hyperreactivity beyond LDL alone."
       ],
       "condition_name": "Diabetes as Coronary Disease Equivalent",
       "condition_overview": "Diabetes is a coronary disease equivalent. Adults with diabetes are twice as likely to die of heart disease or stroke.",
@@ -5780,10 +5780,10 @@
       "correct_index": 2,
       "explanation": "Step 1. An ACE inhibitor widens the efferent arteriole and lowers glomerular pressure, which protects the kidney in albuminuria. Step 2. If it causes cough, switching to an ARB keeps the kidney protection without raising bradykinin.",
       "choice_rationales": [
-        "Incorrect. Stopping blockade abandons the kidney protection that she needs for albuminuria.",
-        "Incorrect. Thiazides do not dilate the efferent arteriole and do not give the same glomerular protection.",
-        "Correct. An ARB such as losartan preserves kidney and blood pressure benefit without raising bradykinin, so the cough resolves.",
-        "Incorrect. A second ACE inhibitor would add to bradykinin and does not solve the cough."
+        "Incorrect. Stopping all renin-angiotensin blockade forfeits essential efferent arteriolar vasodilation and intraglomerular pressure reduction needed to slow progression of diabetic albuminuria.",
+        "Incorrect. Hydrochlorothiazide lowers systemic blood pressure via volume reduction but does not selectively dilate the glomerular efferent arteriole or match the renoprotection of RAAS blockade.",
+        "Correct. Switching from ramipril to an angiotensin receptor blocker (such as losartan) preserves efferent arteriolar dilation and renoprotection while avoiding bradykinin accumulation, resolving the dry cough.",
+        "Incorrect. Adding a second ACE inhibitor would further inhibit bradykinin breakdown, worsening cough and angioedema risk without providing additional renoprotection."
       ],
       "condition_name": "ACE Inhibitor Cough and ARB Switch",
       "condition_overview": "If an ACE inhibitor causes cough, switch to an ARB, which keeps kidney protection without raising bradykinin.",
@@ -5911,10 +5911,10 @@
       "correct_index": 1,
       "explanation": "Step 1. E35 lists cortisol with glucagon, catecholamines, and growth hormone as counter-regulatory hormones that surge in acute illness and outweigh insulin. Step 2. E30 also lists hyperglycemia among the signs of cortisol excess. Added glucocorticoid therefore opposes insulin action, and her insulin dose may need to rise during stress dosing.",
       "choice_rationales": [
-        "Incorrect. Glucocorticoids are not converted into ketone bodies.",
-        "Correct. Cortisol is a counter-regulatory hormone, so glucocorticoid opposes insulin and raises glucose.",
-        "Incorrect. The mechanism is opposition to insulin action, not rapid beta-cell destruction.",
-        "Incorrect. Counter-regulatory hormones include glucagon, and glucocorticoid does not raise glucose by lowering it."
+        "Incorrect. Glucocorticoids are steroid hormones that alter gene transcription and hepatic glucose metabolism rather than being metabolized or converted directly into circulating ketone bodies.",
+        "Correct. Cortisol is a major counter-regulatory hormone that opposes insulin by promoting hepatic gluconeogenesis and peripheral insulin resistance, raising blood glucose during stress-dose steroid therapy.",
+        "Incorrect. Stress-dose glucocorticoids cause acute hyperglycemia by inducing insulin resistance and counter-regulatory gluconeogenesis rather than rapidly destroying remaining pancreatic β-cells within hours.",
+        "Incorrect. Glucagon itself is a counter-regulatory hormone that raises blood glucose, and glucocorticoids amplify hyperglycemia by opposing insulin and permitting glucagon action rather than lowering glucagon."
       ],
       "condition_name": "Cortisol as a Counter-Regulatory Hormone",
       "condition_overview": "Glucagon, cortisol, catecholamines, and growth hormone are counter-regulatory hormones that surge in acute illness, and hyperglycemia is a feature of cortisol excess.",
