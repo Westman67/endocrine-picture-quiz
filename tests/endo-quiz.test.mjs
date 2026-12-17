@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { FINAL_WEIGHTS, finalWeightedSelect, empty, filtered, session, see, answer, override, totals, canReveal, validateImport, ordered, caseSession, allCasesSession, combinedSession, selectCombinedQuestions, CONTENT_CATEGORIES, VISUAL_FILTERS, defaultSettings, normalizeSettings } from '../engine.js';
+import { FINAL_WEIGHTS, finalWeightedSelect, empty, filtered, session, see, answer, override, totals, canReveal, validateImport, ordered, caseSession, allCasesSession, combinedSession, selectCombinedQuestions, CONTENT_CATEGORIES, VISUAL_FILTERS, DIFFICULTY_FILTERS, defaultSettings, normalizeSettings } from '../engine.js';
 import { BANKS, CLINICAL_CASES, PHARMACOLOGY, LECTURE_SUPPLIED, KATHRYN_JANO, COMBINED, STUDY_SECTIONS, lectureSuppliedGroup, studySectionForQuestion, studySectionCounts, studySectionUnseenCounts, EXAM_SCOPES, DEFAULT_EXAM_SCOPE, inferExamBlock, resolveExamScope, matchesExamScope, resolveBankConfig } from '../bank-config.js';
 
 const base = path.resolve(import.meta.dirname, '..');
@@ -570,4 +570,18 @@ test('Kathryn Jano is a Nerd standalone Final Exam section has 120 third-order q
         energy_obesity: 12,
         embryo_signaling: 3,
     });
+});
+
+test('difficulty filter maps easy, medium and hard to reasoning order 1, 2 and 3', () => {
+    assert.equal(defaultSettings().difficulty, 'all');
+    assert.deepEqual(DIFFICULTY_FILTERS.map(([id]) => id), ['all', 'easy', 'medium', 'hard']);
+    assert.equal(normalizeSettings({ difficulty: 'hard' }, bank).difficulty, 'hard');
+    assert.equal(normalizeSettings({ difficulty: 'bogus' }, bank).difficulty, 'all');
+    const easy = filtered(bank, empty(), { difficulty: 'easy' });
+    const medium = filtered(bank, empty(), { difficulty: 'medium' });
+    const hard = filtered(bank, empty(), { difficulty: 'hard' });
+    assert.ok(easy.every(q => q.reasoning_order === 1));
+    assert.ok(medium.every(q => q.reasoning_order === 2));
+    assert.ok(hard.every(q => q.reasoning_order === 3));
+    assert.equal(easy.length + medium.length + hard.length, bank.filter(q => [1, 2, 3].includes(q.reasoning_order)).length);
 });

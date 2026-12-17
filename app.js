@@ -1,5 +1,5 @@
 import {LEGACY_KEY,SUPPLEMENTARY_KEY,splitLegacyProgress,mergeSupplementaryProgress} from './progress-migration.js';
-import {empty,filtered,session,item,ordered,see,answer,override,totals,canReveal,validateImport,reconcileFlags,defaultSettings,normalizeSettings,sessionSize,sortLectureIds,caseSession,allCasesSession,combinedSession,matchesCaseFormat,selectCombinedQuestions,CONTENT_CATEGORIES,VISUAL_FILTERS,STUDY_SKILLS,FILTER_KINDS,normalizeFilterList,effectiveFilters,studySkillStats,distinctClues} from './engine.js';
+import {DIFFICULTY_FILTERS,empty,filtered,session,item,ordered,see,answer,override,totals,canReveal,validateImport,reconcileFlags,defaultSettings,normalizeSettings,sessionSize,sortLectureIds,caseSession,allCasesSession,combinedSession,matchesCaseFormat,selectCombinedQuestions,CONTENT_CATEGORIES,VISUAL_FILTERS,STUDY_SKILLS,FILTER_KINDS,normalizeFilterList,effectiveFilters,studySkillStats,distinctClues} from './engine.js';
 import {BANKS,PHARMACOLOGY,STUDY_SECTIONS,CLINICAL_CASES,LECTURE_SUPPLIED,KATHRYN_JANO,COMBINED,EXAM_SCOPE_KEY,EXAM_SCOPES,inferExamBlock,resolveExamScope,matchesExamScope,resolveBankConfig,lectureSuppliedGroup,studySectionForQuestion,studySectionCounts,studySectionUnseenCounts} from './bank-config.js';
 const query=new URLSearchParams(window.location.search);
 const CONFIG=resolveBankConfig(window.location.search);
@@ -724,7 +724,7 @@ function home(){
  const gp=withGlobalSeen(p),pool=filtered(bank,gp,settings),scopePool=filtered(bank,gp,{...settings,filter:'all'}),seen=scopePool.filter(q=>gp.groups[q.source_group_id]?.times_seen).length,unseen=filtered(bank,gp,{...settings,filter:'unseen'}).length,missed=filtered(bank,gp,{...settings,filter:'incorrect'}).length;
  const lectures=sortLectureIds(bank.filter(q=>q.source_origin==='lecture').map(q=>q.collection)),chosenLectures=settings.collection==='all'?lectures:settings.collection;
  const categories=CONTENT_CATEGORIES,chosenCategories=settings.category==='all'?categories:(Array.isArray(settings.category)?settings.category:[settings.category]);
- const lectureFiltered=settings.filter!=='all'||settings.origin!=='all'||settings.visual!=='all'||(settings.category!=='all'&&chosenCategories.length<categories.length)||settings.skill!=='all';
+ const lectureFiltered=settings.filter!=='all'||settings.origin!=='all'||settings.visual!=='all'||settings.difficulty!=='all'||(settings.category!=='all'&&chosenCategories.length<categories.length)||settings.skill!=='all';
  const count=sessionSize(pool.length,settings.length),weakest=weakestSkillInfo(),weakestLec=weakestLectureInfo();
  const sectionTitle=sectionLabels[CONFIG.id]||CONFIG.title;
  const activeMore=(settings.filter!=='all'?1:0)+(settings.category!=='all'&&chosenCategories.length<categories.length?1:0)+(settings.origin!=='all'?1:0)+(settings.skill!=='all'?1:0)+(settings.focusOnly?1:0)+(!settings.resurface?1:0);
@@ -749,6 +749,10 @@ function home(){
    <fieldset class="box-group">
     <legend>Question format</legend>
     <div class="format-boxes">${VISUAL_FILTERS.map(([value,label])=>{const n=filtered(bank,gp,{...settings,visual:value}).length;return `<label class="select-box"><input type="radio" name="visual" value="${value}" aria-label="${label}" ${settings.visual===value?'checked':''}><span class="box-face"><strong>${label}</strong><small>${n} ${n===1?'Q':'Qs'}</small></span></label>`;}).join('')}</div>
+   </fieldset>
+   <fieldset class="box-group">
+    <legend>Difficulty</legend>
+    <div class="format-boxes difficulty-boxes">${DIFFICULTY_FILTERS.map(([value,label,hint])=>{const n=filtered(bank,gp,{...settings,difficulty:value}).length;return `<label class="select-box"><input type="radio" name="difficulty" value="${value}" aria-label="${label}" ${settings.difficulty===value?'checked':''}><span class="box-face"><strong>${label}</strong><small>${n} ${n===1?'Q':'Qs'} · ${hint}</small></span></label>`;}).join('')}</div>
    </fieldset>
    <div class="setup-row">
     <fieldset class="box-group">
