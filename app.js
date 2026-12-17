@@ -112,6 +112,7 @@ function renderExamScopeBar(){
 function activeNavFilterOptions(){
     return {
         visual:settings.visual||'all',
+        difficulty:settings.difficulty||'all',
         skill:settings.skill||'all',
         origin:settings.origin||'all',
         category:settings.category||'all',
@@ -468,7 +469,7 @@ function withGlobalSeen(progress){
 }
 function combinedPool(s,progress=withGlobalSeen(p)){
     const candidates=filtered(bank,progress,{
-        origin:s.origin,collection:s.collection,focusOnly:s.focusOnly,skill:s.skill,category:s.category,
+        origin:s.origin,collection:s.collection,focusOnly:s.focusOnly,skill:s.skill,category:s.category,difficulty:s.difficulty||'all',
     });
     const matches=new Set(candidates
         .filter(q=>filtered([q],progress,{filter:effectiveFilters(s,q.studySection)}).length)
@@ -489,7 +490,7 @@ function combinedHome() {
     const sectionPool=selected.size?bank.filter(q=>selected.has(q.studySection)):bank;
     const lectures=sortLectureIds(sectionPool.map(q=>q.collection));
     const chosenLectures=settings.collection==='all'?lectures:settings.collection.filter(id=>lectures.includes(id));
-    const lectureFiltered=settings.origin!=='all'||settings.skill!=='all'||settings.visual!=='all'||(settings.category&&settings.category!=='all'&&chosenCategories.length<categories.length)||settings.filters.length>0||Object.keys(settings.sectionFilters).length>0;
+    const lectureFiltered=settings.origin!=='all'||settings.skill!=='all'||settings.visual!=='all'||(settings.difficulty||'all')!=='all'||(settings.category&&settings.category!=='all'&&chosenCategories.length<categories.length)||settings.filters.length>0||Object.keys(settings.sectionFilters).length>0;
     const combinedSkillPool=combinedPool({...settings,skill:'all'}).filter(q=>selected.has(q.studySection));
     const weakest=weakestSkillInfo();
     const weakestLec=weakestLectureInfo();
@@ -523,6 +524,12 @@ function combinedHome() {
                 <legend>Question format</legend>
                 <div class="format-boxes">
                     ${VISUAL_FILTERS.map(([value,label])=>{const n=combinedPool({...settings,visual:value}).filter(q=>selected.has(q.studySection)).length;return `<label class="select-box"><input type="radio" name="combined-visual" value="${value}" ${settings.visual===value?'checked':''}><span class="box-face"><strong>${label}</strong><small>${n} ${n===1?'Q':'Qs'}</small></span></label>`;}).join('')}
+                </div>
+            </fieldset>
+            <fieldset class="box-group">
+                <legend>Difficulty</legend>
+                <div class="format-boxes difficulty-boxes">
+                    ${DIFFICULTY_FILTERS.map(([value,label,hint])=>{const n=combinedPool({...settings,difficulty:value}).filter(q=>selected.has(q.studySection)).length;return `<label class="select-box"><input type="radio" name="combined-difficulty" value="${value}" aria-label="${label}" ${(settings.difficulty||'all')===value?'checked':''}><span class="box-face"><strong>${label}</strong><small>${n} ${n===1?'Q':'Qs'} · ${hint}</small></span></label>`;}).join('')}
                 </div>
             </fieldset>
             <div class="form-grid">
@@ -592,6 +599,12 @@ function combinedHome() {
         saveSettings();
         combinedHome();
         root.querySelector(`input[name="combined-visual"][value="${el.value}"]`)?.focus({preventScroll:true});
+    });
+    root.querySelectorAll('input[name="combined-difficulty"]').forEach(el=>el.onchange=()=>{
+        settings.difficulty=el.value;
+        saveSettings();
+        combinedHome();
+        root.querySelector(`input[name="combined-difficulty"][value="${el.value}"]`)?.focus({preventScroll:true});
     });
 
     for(const input of root.querySelectorAll('[name=study-section]')){
@@ -1557,6 +1570,7 @@ function combinedSettings(saved){
         origin:sourceTypes.some(([value])=>value===saved?.origin)?saved.origin:
             previous?.length===1&&previous[0]==='supplementary'?'third_party':'all',
         visual:['all','pictures','text'].includes(saved?.visual)?saved.visual:'all',
+        difficulty:['all','easy','medium','hard'].includes(saved?.difficulty)?saved.difficulty:'all',
         category:Array.isArray(saved?.category)?(saved.category.filter(c=>CONTENT_CATEGORIES.includes(c)).length===CONTENT_CATEGORIES.length?'all':saved.category.filter(c=>CONTENT_CATEGORIES.includes(c))):'all',
         skill:Object.hasOwn(STUDY_SKILLS,saved?.skill)?saved.skill:'all',
         mode:saved?.mode==='exam'?'exam':'learn',
