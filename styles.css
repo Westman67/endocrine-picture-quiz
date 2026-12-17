@@ -842,7 +842,7 @@ textarea { min-height: 70px; }
 .lecture-picker .quiet { min-block-size: 36px; padding: 8px 6px; font-size: 12px; }
 .lecture-picker .quiet:disabled { opacity: .4; }
 
-.filter-boxes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; }
+.filter-boxes { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 9px; }
 .filter-boxes .box-face { min-height: 62px; }
 .section-filter { border-top: 1px solid var(--line); padding: 12px 0; }
 .section-filter > strong { display: block; margin-bottom: 6px; }

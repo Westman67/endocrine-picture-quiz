@@ -10,7 +10,7 @@ const combinedMode=CONFIG===COMBINED;
 const lectureSuppliedMode=CONFIG===LECTURE_SUPPLIED;const kathrynMode=CONFIG===KATHRYN_JANO;
 const sectionLabels=Object.fromEntries(STUDY_SECTIONS.map(section=>[section.id,section.label]));
 const combinedLengths=['10','20','40','all','endless'];
-const combinedFilters=[['unseen','Unseen sources'],['incorrect','Previously incorrect'],['marked','Marked for review']];
+const combinedFilters=[['unseen','Unseen sources'],['seen','Seen sources'],['incorrect','Previously incorrect'],['marked','Marked for review']];
 let allBank=[],allCases=[],allStoredQuestions=null,allCaseVisualById=null,allCountsPayload=null,unseenCountsPayload=null,cases=[],retired=[],progressArchive=[];
 let movedQuestionIds=new Set(),movedSourceIds=new Set();
 let examScope=resolveExamScope(window.location.search,(()=>{try{return localStorage.getItem(EXAM_SCOPE_KEY);}catch{return null;}})());
@@ -790,7 +790,7 @@ function home(){
     <summary>More filters${activeMore?` <span class="filter-badge">${activeMore} active</span>`:''}</summary>
     <div class="more-filters-body">
      <div class="form-grid">
-      <div><label for="filter">Question selection</label><select id="filter">${[['all','Mixed practice'],['unseen','Unseen sources'],['incorrect','Previously incorrect'],['marked','Marked for review']].map(([v,t])=>option(v,`${t} (${filtered(bank,gp,{...settings,filter:v}).length})`,settings.filter)).join('')}</select></div>
+      <div><label for="filter">Question selection</label><select id="filter">${[['all','Mixed practice'],['unseen','Unseen sources'],['seen','Seen sources'],['incorrect','Previously incorrect'],['marked','Marked for review']].map(([v,t])=>option(v,`${t} (${filtered(bank,gp,{...settings,filter:v}).length})`,settings.filter)).join('')}</select></div>
       ${skillPicker('skill',filtered(bank,gp,{...settings,skill:'all'}))}
       <div><label for="origin">Source type</label><select id="origin">${sourceTypes.filter(([v])=>v!=='third_party'||bank.some(q=>q.source_origin==='third_party')).map(([v,t])=>option(v,`${t} (${filtered(bank,gp,{...settings,origin:v}).length})`,settings.origin)).join('')}</select></div>
      </div>

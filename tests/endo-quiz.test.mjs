@@ -585,3 +585,15 @@ test('difficulty filter maps easy, medium and hard to reasoning order 1, 2 and 3
     assert.ok(hard.every(q => q.reasoning_order === 3));
     assert.equal(easy.length + medium.length + hard.length, bank.filter(q => [1, 2, 3].includes(q.reasoning_order)).length);
 });
+
+test('seen filter returns only questions whose source group has been seen', () => {
+    assert.equal(normalizeSettings({ filter: 'seen' }, bank).filter, 'seen');
+    const p = empty();
+    assert.equal(filtered(bank, p, { filter: 'seen' }).length, 0);
+    const target = bank[0];
+    p.groups[target.source_group_id] = { times_seen: 1 };
+    const seen = filtered(bank, p, { filter: 'seen' });
+    const unseen = filtered(bank, p, { filter: 'unseen' });
+    assert.ok(seen.length > 0 && seen.every(q => q.source_group_id === target.source_group_id));
+    assert.equal(seen.length + unseen.length, bank.length);
+});
